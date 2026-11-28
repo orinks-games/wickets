@@ -508,6 +508,7 @@ impl Field {
         match release {
             Release::Shot => {
                 sound::play(ctx, sound::LOOSE);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if let Some(seats) = &self.run.seats {
                     let line = seats.turn_line();
                     sound::play(ctx, sound::TURN);
@@ -661,6 +662,7 @@ impl Field {
         };
         let s = ctx.audio.play_at(key, pos, Bus::EFFECTS);
         ctx.audio.set_pitch(s, sound::target_pitch(kind));
+        ctx.rumble(hearken::rumble::Effect::tap());
         let who = match &self.run.seats {
             Some(seats) => format!("{}: ", seats.name(shooter)),
             None => String::new(),
@@ -763,6 +765,9 @@ impl Field {
             }),
             false,
         );
+        if cleared {
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        }
         if let Some(ch) = self.challenge.take() {
             let pages = challenge::finish(ctx, &ch, &self.run);
             let summary = format!("{} result: {} points", ch.title(), self.run.score);

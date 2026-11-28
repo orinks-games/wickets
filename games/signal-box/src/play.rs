@@ -324,6 +324,7 @@ impl Signal {
                         self.passing = sound::play(ctx, sound::SPECIAL);
                     } else {
                         sound::play(ctx, sound::TRAIN_PASS);
+                        ctx.rumble(hearken::rumble::Effect::sweep_left());
                     }
                     if !self.shift.timed() {
                         self.practice_unsaved += 1;
@@ -357,6 +358,7 @@ impl Signal {
                 }
                 Ev::Derailed(miss) => {
                     sound::play(ctx, sound::BRAKE);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.6));
                     ctx.say(format!(
                         "{} {}",
                         derailed_words(self.shift.passed),

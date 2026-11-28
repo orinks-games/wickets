@@ -379,13 +379,22 @@ impl RunScreen {
             match note {
                 Note::Cue(key) => {
                     ctx.audio.play(key, Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::LaneCue(key, lane) => match lane_pos(lane, 1.0) {
                     Some(pos) => {
                         ctx.audio.play_at(key, pos, Bus::EFFECTS);
+                        if let Some(effect) = cues::felt(key) {
+                            ctx.rumble(effect);
+                        }
                     }
                     None => {
                         ctx.audio.play(key, Bus::EFFECTS);
+                        if let Some(effect) = cues::felt(key) {
+                            ctx.rumble(effect);
+                        }
                     }
                 },
                 Note::Say(text) | Note::SayQueued(text) => speak(ctx, text),

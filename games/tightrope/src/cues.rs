@@ -225,3 +225,16 @@ pub const SOUND_CHECK: &[Entry] = &[
         play: Play::Once,
     },
 ];
+
+/// The controller rumble that goes with a cue, if any.
+pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
+    Some(match key {
+        WOBBLE => hearken::rumble::Effect::bump(0.3),
+        SLIP => hearken::rumble::Effect::bump(0.7),
+        GUST_BLAST => hearken::rumble::Effect::sweep_left(),
+        FALL => hearken::rumble::Effect::thump(1.0),
+        NET => hearken::rumble::Effect::bump(0.6),
+        ARRIVE => hearken::rumble::Effect::celebrate(800),
+        _ => return None,
+    })
+}

@@ -445,6 +445,7 @@ impl Floor {
                 match judgment {
                     Judgment::SpotOn => {
                         sound::play(ctx, sound::SPOT_ON);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     Judgment::Close => {
                         sound::play(ctx, sound::CLOSE);
@@ -466,6 +467,7 @@ impl Floor {
             }
             Ev::Missed { step, .. } => {
                 sound::play(ctx, sound::STUMBLE);
+                ctx.rumble(hearken::rumble::Effect::bump(0.6));
                 if self.first("missed") {
                     ctx.say(format!(
                         "Missed. That was {}, {}.",
@@ -476,6 +478,7 @@ impl Floor {
             }
             Ev::Wrong { want, got, .. } => {
                 sound::play(ctx, sound::STUMBLE);
+                ctx.rumble(hearken::rumble::Effect::bump(0.6));
                 if self.run.practice() {
                     let key = Self::step_key(ctx, want);
                     ctx.say(format!(

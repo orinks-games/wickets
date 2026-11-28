@@ -164,3 +164,13 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("Rose's part", "A cello line under the flute.", "rooftop-garden/song/rose", Play::Music),
     e("Jasmine's part", "A glass harmonica. The jasmine sings only from late afternoon until dawn.", "rooftop-garden/song/jasmine", Play::Music),
 ];
+
+/// The controller rumble that goes with a cue, if any.
+pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
+    Some(match key {
+        HARVEST => hearken::rumble::Effect::tap(),
+        PICK => hearken::rumble::Effect::tap(),
+        PLANT => hearken::rumble::Effect::bump(0.2),
+        _ => return None,
+    })
+}

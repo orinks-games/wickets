@@ -213,6 +213,11 @@ pub fn score(
         sound::LOSE
     };
     ctx.audio.play(stinger, Bus::MUSIC);
+    if stinger != sound::LOSE {
+        ctx.rumble(hearken::rumble::Effect::celebrate(
+            if stinger == sound::FINALE { 1500 } else { 1000 },
+        ));
+    }
 
     let pages = vec![summary.clone(), more, per_firework(j)];
     let results = Results::new(summary, pages, Back::Title(TITLE_NAME));
@@ -403,6 +408,11 @@ fn challenge(
         sound::LOSE
     };
     ctx.audio.play(stinger, Bus::MUSIC);
+    if stinger != sound::LOSE {
+        ctx.rumble(hearken::rumble::Effect::celebrate(
+            if stinger == sound::FINALE { 1500 } else { 1000 },
+        ));
+    }
 
     let period = ch.period;
     let pages = vec![summary.clone(), more, per_firework(j)];
@@ -501,6 +511,11 @@ fn night(
         sound::LOSE
     };
     ctx.audio.play(stinger, Bus::MUSIC);
+    if stinger != sound::LOSE {
+        ctx.rumble(hearken::rumble::Effect::celebrate(
+            if stinger == sound::FINALE { 1500 } else { 1000 },
+        ));
+    }
 
     let pages = vec![summary.clone(), more, per_firework(j)];
     let mut results = Results::new(summary, pages, Back::Title(TITLE_NAME));

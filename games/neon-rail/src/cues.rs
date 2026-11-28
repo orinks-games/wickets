@@ -144,3 +144,19 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("Sector clear", "Sector clear bonus: stress eases and the multiplier rises.", SECTOR_CLEAR, Play::Once),
     e("Evacuation train through", "In the monthly Black Sky event, an evacuation train cleared: triple priority points.", CONVOY, Play::Once),
 ];
+
+/// The controller rumble that goes with a cue, if any.
+pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
+    Some(match key {
+        IMPACT => hearken::rumble::Effect::thump(0.7),
+        SMASH => hearken::rumble::Effect::thump(1.0),
+        RAILGUN_HIT => hearken::rumble::Effect::bump(0.5),
+        REPAIR_GET => hearken::rumble::Effect::tap(),
+        SALVAGE_GET => hearken::rumble::Effect::tap(),
+        OVERLOAD => hearken::rumble::Effect::blip(),
+        SECTOR_CLEAR => hearken::rumble::Effect::celebrate(800),
+        BOOST => hearken::rumble::Effect::sweep_right(),
+        SHIELD => hearken::rumble::Effect::bump(0.4),
+        _ => return None,
+    })
+}

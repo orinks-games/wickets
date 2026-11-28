@@ -585,6 +585,7 @@ impl OutingScreen {
                     target,
                 } => {
                     sound::play(ctx, sound::GATHER);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     sound::play_at(ctx, sound::creature(species), Vec3::new(0.0, 0.4, 0.0));
                     if self.lesson {
                         let text = sentence_start(&format!("{}.", species.a_name()));
@@ -595,6 +596,7 @@ impl OutingScreen {
                     let mut text = format!("{creature}. {points} points.");
                     if species.rare() {
                         sound::play(ctx, sound::RARE);
+                        ctx.rumble(hearken::rumble::Effect::celebrate(500));
                         text.push_str(" A rare find.");
                     }
                     if target {
@@ -633,6 +635,7 @@ impl OutingScreen {
                 }
                 Ev::TideIn => {
                     sound::play(ctx, sound::WAVE_CRASH);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     self.finish(ctx, true);
                 }
                 Ev::AllGathered => self.finish(ctx, false),
@@ -823,6 +826,7 @@ impl OutingScreen {
         let pages = vec![pages.join(" ")];
         ctx.audio
             .play_music(Some(if won { sound::WIN } else { sound::HOME }), false);
+        ctx.rumble(hearken::rumble::Effect::celebrate(1000));
         let summary = match (o.plan.mode, &self.challenge) {
             (Mode::Challenge(_), Some(c)) => format!("{} result: score {score}", c.title()),
             (Mode::Practice, _) => format!("Practice pools done. Score {score}"),

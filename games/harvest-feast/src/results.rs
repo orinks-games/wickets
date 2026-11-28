@@ -319,6 +319,11 @@ pub fn score_paced(
     };
     ctx.audio.set_bed(None);
     ctx.audio.play(stinger, Bus::MUSIC);
+    ctx.rumble(if passed {
+        hearken::rumble::Effect::celebrate(1000)
+    } else {
+        hearken::rumble::Effect::thump(0.6)
+    });
 
     let dishes = dish_page(&mode, o, points);
     let pages = vec![summary.clone(), dishes.clone()];

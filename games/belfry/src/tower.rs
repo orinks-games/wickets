@@ -307,6 +307,7 @@ impl Tower {
         match self.peal.ring() {
             Ok(answer) => {
                 sound::play(ctx, sound::ROPE);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let speak = (!self.peal.finished()).then(|| self.answer_words(answer));
                 self.ringer.row(&bells, Some(answer), speak);
                 let due = self.ringer.due();
@@ -388,6 +389,11 @@ impl Tower {
         ctx.audio.set_bed(None);
         let key = if solved { sound::SOLVED } else { sound::LOST };
         ctx.audio.play_music(Some(key), false);
+        ctx.rumble(if solved {
+            hearken::rumble::Effect::celebrate(800)
+        } else {
+            hearken::rumble::Effect::bump(0.5)
+        });
     }
 
     fn finish(&mut self, ctx: &mut Ctx<Parlor>) {

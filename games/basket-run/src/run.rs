@@ -345,6 +345,7 @@ impl RunScreen {
                     sound::CATCH_EGG
                 };
                 ctx.audio.play_at(key, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let text = if kind == Kind::Golden {
                     format!("Golden egg. {held} in the basket.")
                 } else {
@@ -365,6 +366,7 @@ impl RunScreen {
                     sound::CRACK_EGG
                 };
                 ctx.audio.play_at(key, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 ctx.say(format!("Basket full: the {} cracked.", kind.name()));
             }
             Event::Cracked { kind, lane } => {
@@ -374,6 +376,7 @@ impl RunScreen {
                     sound::CRACK_EGG
                 };
                 ctx.audio.play_at(key, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if kind == Kind::Golden {
                     self.chatter(ctx, "Golden egg lost.".to_string());
                 }
@@ -387,8 +390,10 @@ impl RunScreen {
                 self.run_clock.reset();
                 ctx.audio
                     .play_at(sound::SPLAT, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 if spoiled > 0 {
                     ctx.audio.play(sound::SPILL, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.6));
                     self.tell(
                         ctx,
                         format!("Mud! {} spoiled.", sentence_start(&eggs_phrase(spoiled))),
@@ -400,15 +405,18 @@ impl RunScreen {
             Event::MudMissed { lane } => {
                 ctx.audio
                     .play_at(sound::MUD_THUD, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.7));
             }
             Event::Stung { lane, lives } => {
                 self.run_clock.reset();
                 ctx.audio
                     .play_at(sound::STING, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 if self.run.mode == Mode::Practice {
                     self.tell(ctx, "Stung! Free in practice.");
                 } else {
                     ctx.audio.play(sound::LIFE_LOST, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.8));
                     self.tell(
                         ctx,
                         format!("Stung! A basket breaks. {}", baskets_left(lives)),
@@ -421,6 +429,7 @@ impl RunScreen {
             }
             Event::CrackedBasket { lives } => {
                 ctx.audio.play(sound::LIFE_LOST, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::thump(0.8));
                 self.tell_queued(
                     ctx,
                     format!(
@@ -446,6 +455,7 @@ impl RunScreen {
                 ctx.audio.play(sound::BELL, Bus::EFFECTS);
                 if lost > 0 {
                     ctx.audio.play(sound::SPILL, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.6));
                     let note = format!("{eggs} lost.", eggs = sentence_start(&eggs_phrase(lost)));
                     self.tell(ctx, format!("Time. {note}"));
                     self.time_note = Some(note);
@@ -487,6 +497,7 @@ impl RunScreen {
                 };
                 if self.run.phase == Phase::Between {
                     ctx.audio.play_music(Some(sound::ROUND_CLEAR), false);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(600));
                     text.push_str(&format!(
                         " Next, round {}: {}",
                         round + 1,
@@ -580,6 +591,7 @@ impl RunScreen {
         let won = self.run.over() == Some(true);
         ctx.audio
             .play_music(Some(if won { sound::WIN } else { sound::LOSE }), false);
+        ctx.rumble(hearken::rumble::Effect::celebrate(1000));
         let mut lines = Vec::new();
         let mut title = self.headline.take().unwrap_or_default();
         if let Some(s) = self.summary.take() {

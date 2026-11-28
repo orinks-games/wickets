@@ -830,6 +830,11 @@ impl State<Parlor> for ShowerScreen {
                     };
                     let s =
                         sound::play_from(ctx, key, pan, 0.6, if bright { 1.0 } else { 0.8 }, 1.0);
+                    ctx.rumble(if bright {
+                        hearken::rumble::Effect::bump(0.4)
+                    } else {
+                        hearken::rumble::Effect::tap()
+                    });
                     self.streak = Some(s);
                     if !self.told_first {
                         self.told_first = true;

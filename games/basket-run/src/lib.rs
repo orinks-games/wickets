@@ -144,6 +144,7 @@ fn easter_row(ctx: &mut Ctx<Parlor>) -> TitleRow<BasketRun> {
             let today = parlor_core::challenges::today(ctx);
             if easter::run_up(today).is_some() {
                 ctx.audio.play(sound::CATCH_GOLDEN, hearken::Bus::UI);
+                ctx.rumble(hearken::rumble::Effect::tap());
             }
             ctx.say(easter::locked_line(today))
         },

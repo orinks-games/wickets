@@ -631,15 +631,24 @@ impl RunScreen {
                 Note::Queue(text) => ctx.say_queued(text),
                 Note::Cue(key) => {
                     ctx.audio.play(key, Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::At(key, i) => {
                     let pos = plot_pos(&self.garden, i.min(self.garden.plots.len() - 1));
                     ctx.audio.play_at(key, pos, Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::Beyond(key, dr, dc) => {
                     let here = plot_pos(&self.garden, self.garden.here());
                     let pos = Vec3::new(here.x + dc as f32 * 2.0, here.y - dr as f32 * 2.0, 0.0);
                     ctx.audio.play_at(key, pos, Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::Stinger(key) => {
                     let s = ctx.audio.play(key, Bus::MUSIC);

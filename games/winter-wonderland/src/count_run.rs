@@ -172,6 +172,7 @@ impl CountRun {
             NightEvent::Hit { .. } => {}
             NightEvent::Wrong { .. } => {
                 cue(ctx, sound::OOPS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
             }
             NightEvent::Miss(_) => {
                 cue(ctx, sound::MISS);
@@ -311,6 +312,7 @@ impl CountRun {
             cue(ctx, sound::POP);
             cue(ctx, sound::CHEER);
             cue(ctx, sound::FIREWORKS);
+            ctx.rumble(hearken::rumble::Effect::bump(0.4));
             let fanfare = self.fanfare();
             stinger(ctx, fanfare);
         }

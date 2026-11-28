@@ -413,6 +413,7 @@ impl WalkScreen {
                 }
                 Ev::Befriended { bird } => {
                     sound::play(ctx, sound::BEFRIEND);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     lines.extend(self.learn(ctx, bird));
                     let about = self.walk.birds[bird].species.about;
                     if self
@@ -465,6 +466,7 @@ impl WalkScreen {
                 }
                 Ev::Blocked { end } => {
                     sound::play(ctx, sound::BUMP);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     if end && self.walk.y > self.walk.length / 2.0 {
                         lines.push("The trail ends here.".to_string());
                     } else if end {

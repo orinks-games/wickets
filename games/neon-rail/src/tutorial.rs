@@ -81,6 +81,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 ParlorAction::Primary,
                 Box::new(|ctx: &mut Ctx<Parlor>| {
                     ctx.audio.play(cues::BOOST, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::sweep_right());
                     "Boost. It smashes through blockers, then needs time to recharge.".to_string()
                 }),
             ),
@@ -88,6 +89,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 ParlorAction::Secondary,
                 Box::new(|ctx: &mut Ctx<Parlor>| {
                     ctx.audio.play(cues::RAILGUN, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     "Rail gun. It locks onto drones and unstable vehicles in the last second of their approach."
                         .to_string()
                 }),
@@ -188,6 +190,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         |ctx, a| match a {
             ParlorAction::Primary => {
                 ctx.audio.play(cues::SMASH, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::thump(1.0));
                 Reply::done("Breached")
             }
             ParlorAction::Left | ParlorAction::Right => {

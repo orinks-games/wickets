@@ -385,17 +385,29 @@ impl RunScreen {
                 {
                     self.run_clock.reset();
                     ctx.audio.play_at(key, Vec3::new(x, 1.0, 0.0), Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::Say(text) => ctx.say(text),
                 Note::Queue(text) => ctx.say_queued(text),
                 Note::Cue(key) => {
                     ctx.audio.play(key, Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::At(key, x) => {
                     ctx.audio.play_at(key, Vec3::new(x, 1.0, 0.0), Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::Ahead(key, y) => {
                     ctx.audio.play_at(key, Vec3::new(0.0, y, 0.0), Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::Below(key, x) => {
                     let pos = Vec3::new(x, 3.0, -(floors as f32) * 0.4);
@@ -473,6 +485,7 @@ impl RunScreen {
         let x = (gust.side.sign() * 4.0) as f32;
         ctx.audio
             .play_at(cues::GUST_WARNING, Vec3::new(x, 1.0, 0.0), Bus::EFFECTS);
+        ctx.rumble(hearken::rumble::Effect::blip());
     }
 
     fn finish(&mut self, ctx: &mut Ctx<Parlor>, won: bool) {
