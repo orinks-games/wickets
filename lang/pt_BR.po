@@ -673,10 +673,16 @@ msgstr "Sim, sair"
 msgid "No, keep playing"
 msgstr "Não, continuar jogando"
 
+msgid "Back to the online game"
+msgstr ""
+
 msgid "End this run and return to the game's title screen."
 msgstr ""
 
 msgid "Leave without counting this challenge so you can try again later."
+msgstr ""
+
+msgid "Stop here for now. Your seat is kept, and you carry on from here."
 msgstr ""
 
 msgid "Paused"
@@ -924,10 +930,48 @@ msgstr "{label}. {meaning} Vale a partir da próxima partida."
 msgid "{meaning} Applies from the next run."
 msgstr "{meaning} Vale a partir da próxima partida."
 
+msgid "Wait for speech: on"
+msgstr ""
+
+msgid "Wait for speech: off"
+msgstr ""
+
+msgid ""
+"On, timed play waits while speech plays. Off, it keeps going. A change "
+"applies from the next run. Scores share the same boards. Tutorials always "
+"wait."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The clock waits while speech plays."
+msgstr ""
+
+#. placeholders: {wait_label}
+msgid ""
+"{wait_label}. The clock waits while speech plays. Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The clock keeps going through speech."
+msgstr ""
+
+#. placeholders: {wait_label}
+msgid ""
+"{wait_label}. The clock keeps going through speech. Applies from the next "
+"run."
+msgstr ""
+
 msgid "running"
 msgstr "ligado"
 
 msgid "held"
+msgstr ""
+
+msgid "unheld"
 msgstr ""
 
 msgid "bypassed"
@@ -1460,6 +1504,10 @@ msgstr ""
 msgid "{label} on {screen}"
 msgstr "{label} em {screen}"
 
+#. placeholders: {at}, {of}
+msgid "Step {at} of {of}"
+msgstr ""
+
 #. placeholders: {said}
 #. one sentence of a longer line
 msgid "{said}Tutorial done."
@@ -1469,12 +1517,23 @@ msgstr "{said}Tutorial concluído."
 msgid "{said}Tutorial done. {outro}"
 msgstr "{said}Tutorial concluído. {outro}"
 
-#. placeholders: {at}, {steps}
-msgid "Step {at} of {steps}"
-msgstr "Passo {at} de {steps}"
-
 msgid "Tutorial left."
 msgstr "Você saiu do tutorial."
+
+#. placeholders: {name}
+#. one sentence of a longer line
+msgid "{name} tutorial."
+msgstr ""
+
+#. placeholders: {name}, {prompt}
+msgid ""
+"{name} tutorial. {prompt} F1 repeats this. Escape leaves the tutorial."
+msgstr ""
+
+#. placeholders: {prompt}
+#. one sentence of a longer line
+msgid "{prompt} F1 repeats this."
+msgstr ""
 
 msgid "F1 says this step again."
 msgstr "F1 repete este passo."
@@ -3696,6 +3755,28 @@ msgid "If you ask for a line repeatedly, it stops holding after a while."
 msgstr ""
 
 msgid "This works the same at every pace and in every mode."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the meadow keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Wait for speech sits next to Pace in Settings and is on by default."
+msgstr ""
+
+msgid "Turn it off and the meadow keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next run."
+msgstr "A mudança vale a partir da próxima partida."
+
+msgid "Tutorials always wait."
+msgstr ""
+
+msgid "Scores go on the same boards either way."
 msgstr ""
 
 msgid ""
@@ -21053,147 +21134,190 @@ msgstr ""
 msgid "Return to the Fireside Patience title."
 msgstr "Voltar à tela inicial do Fireside Patience."
 
-#. one sentence of a longer line
-msgid "Find the ace of hearts."
-msgstr "Encontre o ás de copas."
+msgid ""
+"That is every key. Finish the deal. F1 repeats the next move, and Escape "
+"leaves the tutorial."
+msgstr ""
+
+msgid "Backspace undoes your last move, as often as you like. Press it now."
+msgstr ""
 
 #. one sentence of a longer line
-msgid "The table has 7 piles, the stock, and 4 foundations in one row."
+msgid "Press it now."
+msgstr "Aperte agora."
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} reads each place's top card."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} reads each place's top card. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} gives a hint whenever you need one."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} gives a hint whenever you need one. Press it now."
+msgstr ""
+
+msgid "You cannot win from here. Backspace undoes a move."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Each foundation takes one suit, from ace to king."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+msgid ""
+"Each foundation takes one suit, from ace to king. {sentence_start} picks up "
+"a card. {sentence_start2} again places it."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} again places it."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} picks up a card."
+msgstr ""
+
+msgid ""
+"Build piles down by rank, alternating red and black. A black 7 goes on a "
+"red 8."
+msgstr ""
+
+msgid "A face-down card turns up when you move all cards off it."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} picks it up at the stock."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} turns up the next stock card."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+msgid ""
+"{sentence_start} turns up the next stock card. {sentence_start2} picks it "
+"up at the stock."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} picks up the chosen card and all cards on it."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} moves deeper into a pile's face-up cards."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+msgid ""
+"{sentence_start} moves deeper into a pile's face-up cards. "
+"{sentence_start2} picks up the chosen card and all cards on it."
+msgstr ""
+
+msgid "Only a king goes on an empty pile."
+msgstr "Só um rei vai numa pilha vazia."
+
+#. one sentence of a longer line
+msgid "The stock is used up."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid ""
+"The stock is used up. {sentence_start} turns it back over, as often as you "
+"like."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} turns it back over, as often as you like."
+msgstr ""
+
+#. placeholders: {card}
+msgid "turn to {card}"
+msgstr ""
+
+msgid "Turn the stock back over."
+msgstr ""
+
+msgid "Turn the stock."
+msgstr ""
+
+msgid "Turn through the rest of the stock."
+msgstr ""
+
+#. placeholders: {name}
+msgid "Turn the stock until the {name} turns up."
+msgstr ""
+
+#. placeholders: {name}
+msgid "the {name}"
+msgstr ""
+
+#. placeholders: {name}
+msgid "the {name} and the card on it"
+msgstr ""
+
+#. placeholders: {name}
+msgid "the {name} and the cards on it"
+msgstr ""
+
+#. placeholders: {p}
+msgid "pile {p}"
+msgstr ""
+
+msgid "the stock"
+msgstr ""
+
+msgid "its foundation"
+msgstr ""
+
+#. placeholders: {what}, {from}
+msgid "Move {what} from {from} to its foundation."
+msgstr ""
+
+#. placeholders: {what}, {from}, {name}, {q}
+msgid "Move {what} from {from} onto the {name} in pile {q}."
+msgstr ""
+
+#. placeholders: {what}, {from}, {q}
+msgid "Move {what} from {from} to empty pile {q}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The row has 7 piles, the stock, then 4 foundations."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}
 msgid ""
-"The table has 7 piles, the stock, and 4 foundations in one row. "
-"{sentence_start} and {r} move along it, naming each place's top card. Find "
-"the ace of hearts."
+"The row has 7 piles, the stock, then 4 foundations. {sentence_start} and "
+"{r} move between them."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}
 #. one sentence of a longer line
-msgid ""
-"{sentence_start} and {r} move along it, naming each place's top card."
-msgstr ""
-
-msgid "There it is."
-msgstr "Aí está."
-
-#. one sentence of a longer line
-msgid "Foundations build one suit from ace up to king."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Put the ace on the hearts foundation, past the stock."
-msgstr "Ponha o ás na fundação de copas, depois do monte."
-
-#. placeholders: {sentence_start}, {p}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} picks up the card under you, and pressing {p} again places "
-"it."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-msgid ""
-"{sentence_start} picks up the card under you, and pressing {p} again places "
-"it. Foundations build one suit from ace up to king. Put the ace on the "
-"hearts foundation, past the stock."
-msgstr ""
-
-msgid "Placed."
-msgstr "Colocada."
-
-msgid ""
-"Piles build down in alternating colours, so a black 7 goes on a red 8. Move "
-"the 7 of spades from pile 3 onto the 8 of diamonds on pile 2."
-msgstr ""
-
-msgid "A face-down card turns up when you move the cards off it."
-msgstr ""
-"Uma carta virada para baixo aparece quando você move as cartas de cima dela."
-
-#. one sentence of a longer line
-msgid "Turn up the 2 of hearts and move it onto its foundation."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} flips a card up from the stock, and {p} picks it up when "
-"you are on the stock."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-msgid ""
-"{sentence_start} flips a card up from the stock, and {p} picks it up when "
-"you are on the stock. Turn up the 2 of hearts and move it onto its "
-"foundation."
-msgstr ""
-
-#. placeholders: {t}
-#. one sentence of a longer line
-msgid ""
-"Press {t} until the ace of clubs appears, then move it to its foundation."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "The other aces hide face down in the piles or deeper in the stock."
-msgstr ""
-
-#. placeholders: {t}
-msgid ""
-"The other aces hide face down in the piles or deeper in the stock. Press "
-"{t} until the ace of clubs appears, then move it to its foundation."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Turn it over now."
-msgstr "Vire agora."
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} flips the stock back over whenever it runs out, as often "
-"as you like."
-msgstr ""
-
-#. placeholders: {sentence_start}
-msgid ""
-"{sentence_start} flips the stock back over whenever it runs out, as often "
-"as you like. Turn it over now."
+msgid "{sentence_start} and {r} move between them."
 msgstr ""
 
 msgid ""
-"Backspace takes back your last move, as many times as you like. Press it "
-"now."
-msgstr ""
-"Backspace desfaz sua última jogada, quantas vezes você quiser. Aperte agora."
-
-msgid ""
-"Settle in by the fire for solitaire: sort all 52 cards onto the four suit "
-"foundations, ace to king. There is no clock and you cannot lose. Try the "
-"basics on a small table."
+"A game of patience by the fire: put all 52 cards on the four foundations by "
+"suit, ace to king. There is no clock, and any move can be taken back. Learn "
+"by playing a whole deal"
 msgstr ""
 
-#. one sentence of a longer line
-msgid "Build all 4 foundations from ace to king to win."
-msgstr ""
-
-#. placeholders: {sentence_start}
-msgid ""
-"Build all 4 foundations from ace to king to win. Only a king can move onto "
-"an empty pile, and {sentence_start} suggests a useful move any time. Pick "
-"Play to deal a full game."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid ""
-"Only a king can move onto an empty pile, and {sentence_start} suggests a "
-"useful move any time."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Pick Play to deal a full game."
+msgid "Play deals a new game."
 msgstr ""
 
 msgid ""
@@ -21772,6 +21896,19 @@ msgid ""
 "This works at every pace and in every mode, though time spent waiting for "
 "speech still counts toward your ride time and ride points."
 msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the street keeps going while a line plays. A change applies from "
+"your next ride. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the street keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next ride."
+msgstr "A mudança vale a partir da próxima corrida."
 
 msgid ""
 "Pace in Settings controls how fast the street runs: relaxed, normal or "
@@ -26762,6 +26899,19 @@ msgid "This works at every pace and in every meal."
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the kitchen keeps going while a line plays. A change applies from "
+"your next meal. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the kitchen keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next meal."
+msgstr "A mudança vale a partir da próxima refeição."
+
+msgid ""
 "Pace in Settings controls how fast the kitchen runs: relaxed, normal or "
 "quick. Normal is the default and sits just a little slower than quick. "
 "Quick is full speed, while relaxed runs at half speed and counts each "
@@ -29972,6 +30122,16 @@ msgstr ""
 msgid ""
 "Time spent during speech still counts toward your floor time and comes off "
 "your time bonus."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the house keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the house keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -39884,10 +40044,6 @@ msgstr ""
 "Um latido agudo no galinheiro. Espante a raposa antes que ela leve uma "
 "galinha."
 
-#. placeholders: {name}
-msgid "the {name}"
-msgstr ""
-
 #. placeholders: {order}, {name}
 msgid ""
 "The {order} settler to arrive plays the {name}, from wherever they are "
@@ -48134,10 +48290,6 @@ msgid ""
 "once more at the top of the swing."
 msgstr ""
 
-#. one sentence of a longer line
-msgid "Press it now."
-msgstr "Aperte agora."
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 msgid "{sentence_start} speaks the frame, the pins standing and your score."
@@ -48581,6 +48733,15 @@ msgid ""
 msgstr ""
 
 msgid "This works the same way at every pace and in every mode."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the rail keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the rail keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -54228,6 +54389,15 @@ msgstr ""
 
 msgid ""
 "Asking for the same line over and over stops holding the game after a while."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the cats keep going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the cats keep going while a line plays."
 msgstr ""
 
 msgid ""
@@ -60571,6 +60741,20 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the clock and the guard keep going while a line plays. A change "
+"applies from your next safe. Tutorials always wait. Scores go on the same "
+"boards either way."
+msgstr ""
+
+msgid ""
+"Turn it off and the clock and the guard keep going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next safe."
+msgstr "Uma mudança vale a partir do próximo cofre."
+
+msgid ""
 "Pace in Settings controls how fast the safe runs: relaxed, normal, or "
 "quick. Normal is the default and sits slightly slower than quick. Quick is "
 "the fastest, while relaxed runs at half speed. Your safe timer, the time "
@@ -62748,6 +62932,10 @@ msgstr ""
 msgid "The number is {n}."
 msgstr "O número é {n}."
 
+#. one sentence of a longer line
+msgid "There it is."
+msgstr "Aí está."
+
 #. placeholders: {n}
 msgid "{n}. There it is. The number is {n}."
 msgstr "{n}. Aí está. O número é {n}."
@@ -62931,6 +63119,16 @@ msgstr ""
 msgid ""
 "Asking for the same line over and over stops pausing the window after a "
 "while."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the answer window keeps going while a line plays. A change applies "
+"from your next run. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+msgid "Turn it off and the answer window keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -68080,253 +68278,6 @@ msgstr "O rio congelou, e a feira está no gelo hoje."
 msgid "Midnight skate"
 msgstr "Patinação da meia-noite"
 
-msgid "Snowfall Skate"
-msgstr "Snowfall Skate"
-
-msgid ""
-"A winter special. Glide across a frozen pond at night, catching lanterns "
-"and landing spins as snow settles on the ice. Play once, even in practice, "
-"to keep it all year."
-msgstr ""
-
-msgid ""
-"Glide across a frozen pond at night, catching lanterns and landing spins as "
-"snow settles on the ice. The Frost Fair returns each winter."
-msgstr ""
-
-msgid ""
-"Snowfall Skate is yours to keep. After the winter, it moves to the Cozy "
-"games."
-msgstr ""
-"Snowfall Skate é seu para sempre. Depois do inverno, ele vai para os Jogos "
-"tranquilos."
-
-msgid ""
-"A winter special. Glide across a frozen pond at night, catching lanterns "
-"and landing spins as snow settles on the ice."
-msgstr ""
-
-#. placeholders: {title}
-msgid "{title}: locked."
-msgstr "{title}: bloqueado."
-
-#. placeholders: {points_words}
-msgid "The Frost Fair: best {points_words}."
-msgstr "A Frost Fair: recorde {points_words}."
-
-msgid "The Frost Fair: not skated yet."
-msgstr "A Frost Fair: ainda não patinada."
-
-msgid "1 Frost Fair ribbon"
-msgstr "1 fita da Frost Fair"
-
-#. one sentence of a longer line
-msgid "Frost Fair ribbons"
-msgstr "fitas da Frost Fair"
-
-#. placeholders: {n}
-msgid "{n} Frost Fair ribbons"
-msgstr "{n} fitas da Frost Fair"
-
-#. placeholders: {b}, {LANTERN_PAIRS}, {whole_tunes}
-msgid ""
-"Lantern skate: best {b} of {LANTERN_PAIRS} in order, the whole tune "
-"{whole_tunes} times."
-msgstr ""
-"Patinação das lanternas: recorde {b} de {LANTERN_PAIRS} em ordem, a melodia "
-"inteira {whole_tunes} vezes."
-
-msgid "Lantern skate: not skated yet."
-msgstr "Patinação das lanternas: ainda não patinada."
-
-#. placeholders: {stars_words}, {join}, {fair}, {lanterns}
-msgid "Records. {stars_words} in all. {join} {fair} {lanterns}"
-msgstr "Recordes. {stars_words} no total. {join} {fair} {lanterns}"
-
-#. placeholders: {stars_words}
-#. one sentence of a longer line
-msgid "{stars_words} in all."
-msgstr "{stars_words} no total."
-
-#. placeholders: {cracks}
-#. one sentence of a longer line
-msgid "Cracks in the ice: {cracks}."
-msgstr "Rachaduras no gelo: {cracks}."
-
-#. placeholders: {lanterns}
-#. one sentence of a longer line
-msgid "Lanterns taken: {lanterns}."
-msgstr "Lanternas pegas: {lanterns}."
-
-#. placeholders: {best_line}
-#. one sentence of a longer line
-msgid "Longest line: {best_line}."
-msgstr "Maior corrente: {best_line}."
-
-#. placeholders: {spins}
-#. one sentence of a longer line
-msgid "Spins landed: {spins}."
-msgstr "Piruetas aterrissadas: {spins}."
-
-#. placeholders: {format}, {lanterns}, {best_line}, {spins}, {drifts}, {cracks}, {sentence_start}
-msgid ""
-"{format}. Lanterns taken: {lanterns}. Longest line: {best_line}. Spins "
-"landed: {spins}. Drifts: {drifts}. Cracks in the ice: {cracks}. "
-"{sentence_start}."
-msgstr ""
-"{format}. Lanternas pegas: {lanterns}. Maior corrente: {best_line}. "
-"Piruetas aterrissadas: {spins}. Montes de neve: {drifts}. Rachaduras no "
-"gelo: {cracks}. {sentence_start}."
-
-msgid "1 skate"
-msgstr "1 patinação"
-
-#. placeholders: {n}
-msgid "{n} skates"
-msgstr "{n} patinações"
-
-#. placeholders: {open}, {stars_words}
-msgid "Choose a pond, {open} of 3 open, {stars_words}"
-msgstr "Escolher lago, {open} de 3 liberados, {stars_words}"
-
-msgid ""
-"Pick any open pond and check its stars, best score, and targets. A star on "
-"one pond opens the next."
-msgstr ""
-
-#. placeholders: {LANTERN_ROW}, {n}, {LANTERN_PAIRS}
-msgid "{LANTERN_ROW}, {n} of {LANTERN_PAIRS} tonight"
-msgstr "{LANTERN_ROW}, {n} de {LANTERN_PAIRS} hoje à noite"
-
-#. placeholders: {LANTERN_ROW}
-msgid "{LANTERN_ROW}, tonight's lanterns"
-msgstr "{LANTERN_ROW}, as lanternas de hoje à noite"
-
-#. one sentence of a longer line
-msgid "Take the first lit of each pair."
-msgstr "Pegue a primeira acesa de cada par."
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid "{sentence_start} in pairs, the same for everyone tonight."
-msgstr "{sentence_start} em pares, iguais para todos hoje à noite."
-
-#. placeholders: {sentence_start}
-msgid ""
-"{sentence_start} in pairs, the same for everyone tonight. Take the first "
-"lit of each pair."
-msgstr ""
-"{sentence_start} em pares, iguais para todos hoje à noite. Pegue a primeira "
-"acesa de cada par."
-
-msgid ""
-"The lantern skate is lit every evening, from 4 in the afternoon to 9 at "
-"night, by your clock."
-msgstr ""
-"A patinação das lanternas fica acesa toda noite, das 4 da tarde às 9 da "
-"noite, pelo seu relógio."
-
-msgid "Lanterns in pairs, every evening by your clock."
-msgstr "Lanternas em pares, toda noite pelo seu relógio."
-
-#. placeholders: {FAIR_ROW}, {points_words}
-msgid "{FAIR_ROW}, best {points_words}"
-msgstr "{FAIR_ROW}, recorde {points_words}"
-
-#. one sentence of a longer line
-msgid "The long skate down the frozen river, past the stalls."
-msgstr "A longa patinação pelo rio congelado, passando pelas barracas."
-
-#. placeholders: {sentence_start}
-msgid ""
-"The long skate down the frozen river, past the stalls. {sentence_start} on "
-"the day earns this winter's ribbon."
-msgstr ""
-"A longa patinação pelo rio congelado, passando pelas barracas. "
-"{sentence_start} no dia rende a fita deste inverno."
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid "{sentence_start} on the day earns this winter's ribbon."
-msgstr "{sentence_start} no dia rende a fita deste inverno."
-
-#. placeholders: {fair_date_words}
-msgid "The Frost Fair opens on {fair_date_words}."
-msgstr "A Frost Fair abre em {fair_date_words}."
-
-msgid ""
-"The river freezes once a winter for the fair, and you skate it for a ribbon."
-msgstr ""
-"O rio congela uma vez por inverno para a feira, e você patina nele por uma "
-"fita."
-
-msgid "Skate the village pond to midnight and the fireworks."
-msgstr "Patine no lago da vila até a meia-noite e os fogos."
-
-msgid ""
-"The midnight skate opens at 11 at night on New Year's Eve, by your clock, "
-"until 1 in the morning."
-msgstr ""
-"A patinação da meia-noite abre às 11 da noite na véspera de Ano-Novo, pelo "
-"seu relógio, até a 1 da manhã."
-
-msgid "Skate to midnight on New Year's Eve."
-msgstr "Patine até a meia-noite na véspera de Ano-Novo."
-
-msgid "Practice skate"
-msgstr "Patinação de treino"
-
-msgid ""
-"Skate the village pond at a slower pace with no snow, no score, and every "
-"lantern named."
-msgstr ""
-
-msgid ""
-"Your stars and best scores on every pond, the Frost Fair, the lantern "
-"skate, your tallies, and your challenge results."
-msgstr ""
-
-msgid ""
-"Preview the lanterns, drifts, thin ice, your partner, and the spin cues."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
-"every player."
-msgstr ""
-"O lago de hoje, a semana do gelo fino e a patinação do auge do inverno: o "
-"mesmo gelo para todos os jogadores."
-
-#. placeholders: {resets}
-msgid ""
-"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
-"every player. {resets}"
-msgstr ""
-"O lago de hoje, a semana do gelo fino e a patinação do auge do inverno: o "
-"mesmo gelo para todos os jogadores. {resets}"
-
-msgid "Spoken call-outs: on. The game also names each lantern's lane."
-msgstr "Avisos falados: ligado. O jogo também diz a faixa de cada lanterna."
-
-msgid "Spoken call-outs: off. The lanterns play without names."
-msgstr "Avisos falados: desligado. As lanternas tocam sem nomes."
-
-msgid "When on, the game also names each lantern's lane as it lights."
-msgstr ""
-"Ligado, o jogo também diz a faixa de cada lanterna quando ela acende."
-
-msgid ""
-"Clear your stars and ribbons, and start Snowfall Skate over? Best scores "
-"and settings are kept."
-msgstr ""
-"Apagar suas estrelas e fitas e recomeçar o Snowfall Skate? Recordes e "
-"configurações ficam."
-
-msgid ""
-"Clears your stars, ribbons and tallies. Best scores and challenges are kept."
-msgstr "Apaga suas estrelas, fitas e contagens. Recordes e desafios ficam."
-
 msgid "waltz-a"
 msgstr ""
 
@@ -68409,6 +68360,9 @@ msgstr "Voltar à tela inicial do Snowfall Skate."
 
 msgid "midnight"
 msgstr ""
+
+msgid "Practice skate"
+msgstr "Patinação de treino"
 
 #. placeholders: {sentence_start2}
 #. one sentence of a longer line
@@ -68927,6 +68881,11 @@ msgid ""
 msgstr ""
 "Lanternas pegas: {taken} de {passed_count}. Maior corrente: {best_line}."
 
+#. placeholders: {best_line}
+#. one sentence of a longer line
+msgid "Longest line: {best_line}."
+msgstr "Maior corrente: {best_line}."
+
 #. placeholders: {wrong}
 msgid "Taken out of order: {wrong}."
 msgstr "Pegas fora de ordem: {wrong}."
@@ -69082,6 +69041,257 @@ msgstr ""
 
 msgid "lantern skate"
 msgstr ""
+
+msgid "Snowfall Skate"
+msgstr "Snowfall Skate"
+
+msgid ""
+"A winter special. Skate a frozen pond at night, taking lanterns as they "
+"light, while the snow comes down. Play once, even in practice, to keep it "
+"all year."
+msgstr ""
+"Um especial de inverno. Patine num lago congelado à noite, pegando "
+"lanternas quando acendem, enquanto a neve cai. Jogue uma vez, mesmo no "
+"treino, para ficar com ele o ano todo."
+
+msgid ""
+"Skate a frozen pond at night, taking lanterns as they light, while the snow "
+"comes down. The Frost Fair opens in winter."
+msgstr ""
+"Patine num lago congelado à noite, pegando lanternas quando acendem, "
+"enquanto a neve cai. A Frost Fair abre no inverno."
+
+msgid ""
+"Snowfall Skate is yours to keep. After the winter, it moves to the Cozy "
+"games."
+msgstr ""
+"Snowfall Skate é seu para sempre. Depois do inverno, ele vai para os Jogos "
+"tranquilos."
+
+msgid ""
+"A winter special. Skate a frozen pond at night, taking lanterns as they "
+"light, while the snow comes down."
+msgstr ""
+"Um especial de inverno. Patine num lago congelado à noite, pegando "
+"lanternas quando acendem, enquanto a neve cai."
+
+#. placeholders: {title}
+msgid "{title}: locked."
+msgstr "{title}: bloqueado."
+
+#. placeholders: {points_words}
+msgid "The Frost Fair: best {points_words}."
+msgstr "A Frost Fair: recorde {points_words}."
+
+msgid "The Frost Fair: not skated yet."
+msgstr "A Frost Fair: ainda não patinada."
+
+msgid "1 Frost Fair ribbon"
+msgstr "1 fita da Frost Fair"
+
+#. one sentence of a longer line
+msgid "Frost Fair ribbons"
+msgstr "fitas da Frost Fair"
+
+#. placeholders: {n}
+msgid "{n} Frost Fair ribbons"
+msgstr "{n} fitas da Frost Fair"
+
+#. placeholders: {b}, {LANTERN_PAIRS}, {whole_tunes}
+msgid ""
+"Lantern skate: best {b} of {LANTERN_PAIRS} in order, the whole tune "
+"{whole_tunes} times."
+msgstr ""
+"Patinação das lanternas: recorde {b} de {LANTERN_PAIRS} em ordem, a melodia "
+"inteira {whole_tunes} vezes."
+
+msgid "Lantern skate: not skated yet."
+msgstr "Patinação das lanternas: ainda não patinada."
+
+#. placeholders: {stars_words}, {join}, {fair}, {lanterns}
+msgid "Records. {stars_words} in all. {join} {fair} {lanterns}"
+msgstr "Recordes. {stars_words} no total. {join} {fair} {lanterns}"
+
+#. placeholders: {stars_words}
+#. one sentence of a longer line
+msgid "{stars_words} in all."
+msgstr "{stars_words} no total."
+
+#. placeholders: {cracks}
+#. one sentence of a longer line
+msgid "Cracks in the ice: {cracks}."
+msgstr "Rachaduras no gelo: {cracks}."
+
+#. placeholders: {lanterns}
+#. one sentence of a longer line
+msgid "Lanterns taken: {lanterns}."
+msgstr "Lanternas pegas: {lanterns}."
+
+#. placeholders: {spins}
+#. one sentence of a longer line
+msgid "Spins landed: {spins}."
+msgstr "Piruetas aterrissadas: {spins}."
+
+#. placeholders: {format}, {lanterns}, {best_line}, {spins}, {drifts}, {cracks}, {sentence_start}
+msgid ""
+"{format}. Lanterns taken: {lanterns}. Longest line: {best_line}. Spins "
+"landed: {spins}. Drifts: {drifts}. Cracks in the ice: {cracks}. "
+"{sentence_start}."
+msgstr ""
+"{format}. Lanternas pegas: {lanterns}. Maior corrente: {best_line}. "
+"Piruetas aterrissadas: {spins}. Montes de neve: {drifts}. Rachaduras no "
+"gelo: {cracks}. {sentence_start}."
+
+msgid "1 skate"
+msgstr "1 patinação"
+
+#. placeholders: {n}
+msgid "{n} skates"
+msgstr "{n} patinações"
+
+#. placeholders: {open}, {stars_words}
+msgid "Choose a pond, {open} of 3 open, {stars_words}"
+msgstr "Escolher lago, {open} de 3 liberados, {stars_words}"
+
+msgid "Every pond with its stars and best. A star on one opens the next."
+msgstr ""
+"Todos os lagos com suas estrelas e recordes. Uma estrela num lago libera o "
+"próximo."
+
+#. placeholders: {LANTERN_ROW}, {n}, {LANTERN_PAIRS}
+msgid "{LANTERN_ROW}, {n} of {LANTERN_PAIRS} tonight"
+msgstr "{LANTERN_ROW}, {n} de {LANTERN_PAIRS} hoje à noite"
+
+#. placeholders: {LANTERN_ROW}
+msgid "{LANTERN_ROW}, tonight's lanterns"
+msgstr "{LANTERN_ROW}, as lanternas de hoje à noite"
+
+#. one sentence of a longer line
+msgid "Take the first lit of each pair."
+msgstr "Pegue a primeira acesa de cada par."
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} in pairs, the same for everyone tonight."
+msgstr "{sentence_start} em pares, iguais para todos hoje à noite."
+
+#. placeholders: {sentence_start}
+msgid ""
+"{sentence_start} in pairs, the same for everyone tonight. Take the first "
+"lit of each pair."
+msgstr ""
+"{sentence_start} em pares, iguais para todos hoje à noite. Pegue a primeira "
+"acesa de cada par."
+
+msgid ""
+"The lantern skate is lit every evening, from 4 in the afternoon to 9 at "
+"night, by your clock."
+msgstr ""
+"A patinação das lanternas fica acesa toda noite, das 4 da tarde às 9 da "
+"noite, pelo seu relógio."
+
+msgid "Lanterns in pairs, every evening by your clock."
+msgstr "Lanternas em pares, toda noite pelo seu relógio."
+
+#. placeholders: {FAIR_ROW}, {points_words}
+msgid "{FAIR_ROW}, best {points_words}"
+msgstr "{FAIR_ROW}, recorde {points_words}"
+
+#. one sentence of a longer line
+msgid "The long skate down the frozen river, past the stalls."
+msgstr "A longa patinação pelo rio congelado, passando pelas barracas."
+
+#. placeholders: {sentence_start}
+msgid ""
+"The long skate down the frozen river, past the stalls. {sentence_start} on "
+"the day earns this winter's ribbon."
+msgstr ""
+"A longa patinação pelo rio congelado, passando pelas barracas. "
+"{sentence_start} no dia rende a fita deste inverno."
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} on the day earns this winter's ribbon."
+msgstr "{sentence_start} no dia rende a fita deste inverno."
+
+#. placeholders: {fair_date_words}
+msgid "The Frost Fair opens on {fair_date_words}."
+msgstr "A Frost Fair abre em {fair_date_words}."
+
+msgid ""
+"The river freezes once a winter for the fair, and you skate it for a ribbon."
+msgstr ""
+"O rio congela uma vez por inverno para a feira, e você patina nele por uma "
+"fita."
+
+msgid "Skate the village pond to midnight and the fireworks."
+msgstr "Patine no lago da vila até a meia-noite e os fogos."
+
+msgid ""
+"The midnight skate opens at 11 at night on New Year's Eve, by your clock, "
+"until 1 in the morning."
+msgstr ""
+"A patinação da meia-noite abre às 11 da noite na véspera de Ano-Novo, pelo "
+"seu relógio, até a 1 da manhã."
+
+msgid "Skate to midnight on New Year's Eve."
+msgstr "Patine até a meia-noite na véspera de Ano-Novo."
+
+msgid ""
+"The village pond, slowly, with no snow and nothing scored. Every lantern is "
+"named."
+msgstr ""
+"O lago da vila, devagar, sem neve e sem pontuação. Cada lanterna é dita "
+"pelo nome."
+
+msgid ""
+"Your stars and bests on every pond, the Frost Fair and the lantern skate, "
+"your tallies, and your challenge results."
+msgstr ""
+"Suas estrelas e recordes em cada lago, na Frost Fair e na patinação das "
+"lanternas, suas contagens e seus resultados de desafios."
+
+msgid ""
+"Plays the lanterns, the drifts, the thin ice, your partner and the spin."
+msgstr ""
+"Toca as lanternas, os montes de neve, o gelo fino, seu par e a pirueta."
+
+#. one sentence of a longer line
+msgid ""
+"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
+"every player."
+msgstr ""
+"O lago de hoje, a semana do gelo fino e a patinação do auge do inverno: o "
+"mesmo gelo para todos os jogadores."
+
+#. placeholders: {resets}
+msgid ""
+"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
+"every player. {resets}"
+msgstr ""
+"O lago de hoje, a semana do gelo fino e a patinação do auge do inverno: o "
+"mesmo gelo para todos os jogadores. {resets}"
+
+msgid "Spoken call-outs: on. The game also names each lantern's lane."
+msgstr "Avisos falados: ligado. O jogo também diz a faixa de cada lanterna."
+
+msgid "Spoken call-outs: off. The lanterns play without names."
+msgstr "Avisos falados: desligado. As lanternas tocam sem nomes."
+
+msgid "When on, the game also names each lantern's lane as it lights."
+msgstr ""
+"Ligado, o jogo também diz a faixa de cada lanterna quando ela acende."
+
+msgid ""
+"Clear your stars and ribbons, and start Snowfall Skate over? Best scores "
+"and settings are kept."
+msgstr ""
+"Apagar suas estrelas e fitas e recomeçar o Snowfall Skate? Recordes e "
+"configurações ficam."
+
+msgid ""
+"Clears your stars, ribbons and tallies. Best scores and challenges are kept."
+msgstr "Apaga suas estrelas, fitas e contagens. Recordes e desafios ficam."
 
 msgid "the middle"
 msgstr "o meio"
@@ -69603,6 +69813,19 @@ msgid ""
 "Asking for the same line over and over stops pausing the descent after a "
 "while."
 msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the lander keeps going while a line plays. A change applies from "
+"your next flight. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+msgid "Turn it off and the lander keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next flight."
+msgstr "Uma mudança vale a partir do próximo voo."
 
 msgid ""
 "Pace in Settings controls how fast the descent runs: relaxed, normal, or "
@@ -71341,6 +71564,18 @@ msgid ""
 msgstr ""
 
 msgid "Asking for a line over and over stops pausing after a while."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the sea keeps going while a line plays. A change applies from your "
+"next dive. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the sea keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next dive."
 msgstr ""
 
 msgid ""
@@ -76845,6 +77080,19 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the shore keeps going while a line plays. A change applies from "
+"your next trip. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the shore keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next trip."
+msgstr "Uma mudança vale a partir do próximo passeio."
+
+msgid ""
 "Pace in Settings adjusts how fast the shore runs between relaxed, normal, "
 "and quick. Normal is the default and sits slightly slower than quick, while "
 "relaxed runs at half speed. Creature timing, gather windows, and the tide "
@@ -79279,6 +79527,15 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the wire keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the wire keeps going while a line plays."
+msgstr ""
+
+msgid ""
 "Pace in Settings controls how fast the wire runs: relaxed, normal, or "
 "quick. Normal is the default and sits a little slower than quick. Quick is "
 "the fastest, and relaxed runs at half speed. Your balance, wind, pigeons, "
@@ -81046,6 +81303,16 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and Gift Sort keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and Gift Sort keeps going while a line plays."
+msgstr ""
+
+msgid ""
 "Pace in Settings applies only to Gift Sort and sets how fast the belt runs: "
 "relaxed, normal, or quick. Normal is the default and sits a little slower "
 "than quick. Quick is the fastest, and relaxed runs at half speed. The Wish "
@@ -82793,6 +83060,14 @@ msgstr ""
 #. placeholders: {bonus}
 msgid " No wrong boxes: {bonus} bonus points."
 msgstr " Nenhuma caixa errada: {bonus} pontos de bônus."
+
+#. placeholders: {bonuses}
+msgid " No wrong boxes: {bonuses} bonus points."
+msgstr ""
+
+#. placeholders: {bonuses}
+msgid " {bonuses} bonus points for stacks with no wrong boxes."
+msgstr ""
 
 msgid "letters"
 msgstr "cartas"
@@ -88584,6 +88859,31 @@ msgstr "Wicket"
 msgid "Theo"
 msgstr "Theo"
 
+#~ msgid "Step {at} of {steps}"
+#~ msgstr "Passo {at} de {steps}"
+
+#~ msgid "Find the ace of hearts."
+#~ msgstr "Encontre o ás de copas."
+
+#~ msgid "Put the ace on the hearts foundation, past the stock."
+#~ msgstr "Ponha o ás na fundação de copas, depois do monte."
+
+#~ msgid "Placed."
+#~ msgstr "Colocada."
+
+#~ msgid "A face-down card turns up when you move the cards off it."
+#~ msgstr ""
+#~ "Uma carta virada para baixo aparece quando você move as cartas de cima dela."
+
+#~ msgid "Turn it over now."
+#~ msgstr "Vire agora."
+
+#~ msgid ""
+#~ "Backspace takes back your last move, as many times as you like. Press it "
+#~ "now."
+#~ msgstr ""
+#~ "Backspace desfaz sua última jogada, quantas vezes você quiser. Aperte agora."
+
 #~ msgid ""
 #~ "{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
 #~ msgstr ""
@@ -90432,9 +90732,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "A mudança vale a partir da próxima partida. Uma partida ou um desafio "
 #~ "mantém o ritmo em que começou até acabar."
-
-#~ msgid "A change applies from your next run."
-#~ msgstr "A mudança vale a partir da próxima partida."
 
 #~ msgid "A run or a challenge keeps the pace it started at until it ends."
 #~ msgstr "Uma partida ou um desafio mantém o ritmo em que começou até acabar."
@@ -96141,9 +96438,6 @@ msgstr "Theo"
 #~ "naipe, do ás ao rei. Não há relógio e não dá para perder. Aprenda numa mesa "
 #~ "pequena"
 
-#~ msgid "Only a king goes on an empty pile."
-#~ msgstr "Só um rei vai numa pilha vazia."
-
 #~ msgid "Play deals a full game."
 #~ msgstr "Jogar distribui uma partida completa."
 
@@ -96960,9 +97254,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "Sua bicicleta, o trânsito, o aviso de cada perigo e o relógio seguem o "
 #~ "ritmo."
-
-#~ msgid "A change applies from your next ride."
-#~ msgstr "A mudança vale a partir da próxima corrida."
 
 #~ msgid ""
 #~ "Relaxed best times, ride points, distances and drops are saved separately, "
@@ -98281,9 +98572,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "A mudança vale a partir da próxima refeição. O Repeteco e os desafios "
 #~ "mantêm o ritmo em que começaram até a partida acabar."
-
-#~ msgid "A change applies from your next meal."
-#~ msgstr "A mudança vale a partir da próxima refeição."
 
 #~ msgid ""
 #~ "Second helpings and a challenge keep the pace they started at until the run "
@@ -110166,9 +110454,6 @@ msgstr "Theo"
 #~ "Uma mudança vale a partir do próximo cofre. Um serviço de desafio mantém o "
 #~ "ritmo em que começou até acabar."
 
-#~ msgid "A change applies from your next safe."
-#~ msgstr "Uma mudança vale a partir do próximo cofre."
-
 #~ msgid "A challenge job keeps the pace it started at until it ends."
 #~ msgstr "Um serviço de desafio mantém o ritmo em que começou até acabar."
 
@@ -112575,53 +112860,6 @@ msgstr "Theo"
 #~ "O lago comprido sob uma nevasca, igual para todos este mês. Cada lanterna "
 #~ "limpa menos o gelo."
 
-#~ msgid ""
-#~ "A winter special. Skate a frozen pond at night, taking lanterns as they "
-#~ "light, while the snow comes down. Play once, even in practice, to keep it "
-#~ "all year."
-#~ msgstr ""
-#~ "Um especial de inverno. Patine num lago congelado à noite, pegando "
-#~ "lanternas quando acendem, enquanto a neve cai. Jogue uma vez, mesmo no "
-#~ "treino, para ficar com ele o ano todo."
-
-#~ msgid ""
-#~ "Skate a frozen pond at night, taking lanterns as they light, while the snow "
-#~ "comes down. The Frost Fair opens in winter."
-#~ msgstr ""
-#~ "Patine num lago congelado à noite, pegando lanternas quando acendem, "
-#~ "enquanto a neve cai. A Frost Fair abre no inverno."
-
-#~ msgid ""
-#~ "A winter special. Skate a frozen pond at night, taking lanterns as they "
-#~ "light, while the snow comes down."
-#~ msgstr ""
-#~ "Um especial de inverno. Patine num lago congelado à noite, pegando "
-#~ "lanternas quando acendem, enquanto a neve cai."
-
-#~ msgid "Every pond with its stars and best. A star on one opens the next."
-#~ msgstr ""
-#~ "Todos os lagos com suas estrelas e recordes. Uma estrela num lago libera o "
-#~ "próximo."
-
-#~ msgid ""
-#~ "The village pond, slowly, with no snow and nothing scored. Every lantern is "
-#~ "named."
-#~ msgstr ""
-#~ "O lago da vila, devagar, sem neve e sem pontuação. Cada lanterna é dita "
-#~ "pelo nome."
-
-#~ msgid ""
-#~ "Your stars and bests on every pond, the Frost Fair and the lantern skate, "
-#~ "your tallies, and your challenge results."
-#~ msgstr ""
-#~ "Suas estrelas e recordes em cada lago, na Frost Fair e na patinação das "
-#~ "lanternas, suas contagens e seus resultados de desafios."
-
-#~ msgid ""
-#~ "Plays the lanterns, the drifts, the thin ice, your partner and the spin."
-#~ msgstr ""
-#~ "Toca as lanternas, os montes de neve, o gelo fino, seu par e a pirueta."
-
 #~ msgid "The village pond, slowly, everything named. Nothing is scored."
 #~ msgstr "O lago da vila, devagar, tudo dito pelo nome. Nada conta pontos."
 
@@ -113060,9 +113298,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "Uma mudança vale a partir do próximo voo. Um desafio e a plataforma de "
 #~ "treino mantêm o ritmo em que começaram até você sair deles."
-
-#~ msgid "A change applies from your next flight."
-#~ msgstr "Uma mudança vale a partir do próximo voo."
 
 #~ msgid ""
 #~ "A challenge and the practice pad keep the pace they started at until you "
@@ -115915,9 +116150,6 @@ msgstr "Theo"
 
 #~ msgid "The creatures, the time to reach in and the tide follow the pace."
 #~ msgstr "As criaturas, o tempo para enfiar a mão e a maré seguem o ritmo."
-
-#~ msgid "A change applies from your next trip."
-#~ msgstr "Uma mudança vale a partir do próximo passeio."
 
 #~ msgid ""
 #~ "Relaxed scores are saved separately, including challenges and calendar "

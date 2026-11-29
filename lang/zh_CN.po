@@ -672,10 +672,16 @@ msgstr "是，退出"
 msgid "No, keep playing"
 msgstr "不，继续玩"
 
+msgid "Back to the online game"
+msgstr ""
+
 msgid "End this run and return to the game's title screen."
 msgstr ""
 
 msgid "Leave without counting this challenge so you can try again later."
+msgstr ""
+
+msgid "Stop here for now. Your seat is kept, and you carry on from here."
 msgstr ""
 
 msgid "Paused"
@@ -923,10 +929,48 @@ msgstr "{label}。{meaning}下一局起生效。"
 msgid "{meaning} Applies from the next run."
 msgstr "{meaning}下一局起生效。"
 
+msgid "Wait for speech: on"
+msgstr ""
+
+msgid "Wait for speech: off"
+msgstr ""
+
+msgid ""
+"On, timed play waits while speech plays. Off, it keeps going. A change "
+"applies from the next run. Scores share the same boards. Tutorials always "
+"wait."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The clock waits while speech plays."
+msgstr ""
+
+#. placeholders: {wait_label}
+msgid ""
+"{wait_label}. The clock waits while speech plays. Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The clock keeps going through speech."
+msgstr ""
+
+#. placeholders: {wait_label}
+msgid ""
+"{wait_label}. The clock keeps going through speech. Applies from the next "
+"run."
+msgstr ""
+
 msgid "running"
 msgstr "运转中"
 
 msgid "held"
+msgstr ""
+
+msgid "unheld"
 msgstr ""
 
 msgid "bypassed"
@@ -1444,6 +1488,10 @@ msgstr ""
 msgid "{label} on {screen}"
 msgstr ""
 
+#. placeholders: {at}, {of}
+msgid "Step {at} of {of}"
+msgstr ""
+
 #. placeholders: {said}
 #. one sentence of a longer line
 msgid "{said}Tutorial done."
@@ -1453,12 +1501,23 @@ msgstr "{said}教程完成。"
 msgid "{said}Tutorial done. {outro}"
 msgstr "{said}教程完成。{outro}"
 
-#. placeholders: {at}, {steps}
-msgid "Step {at} of {steps}"
-msgstr "第{at}步，共{steps}步"
-
 msgid "Tutorial left."
 msgstr "已离开教程。"
+
+#. placeholders: {name}
+#. one sentence of a longer line
+msgid "{name} tutorial."
+msgstr ""
+
+#. placeholders: {name}, {prompt}
+msgid ""
+"{name} tutorial. {prompt} F1 repeats this. Escape leaves the tutorial."
+msgstr ""
+
+#. placeholders: {prompt}
+#. one sentence of a longer line
+msgid "{prompt} F1 repeats this."
+msgstr ""
 
 msgid "F1 says this step again."
 msgstr "F1重听这一步。"
@@ -3651,6 +3710,28 @@ msgid "If you ask for a line repeatedly, it stops holding after a while."
 msgstr ""
 
 msgid "This works the same at every pace and in every mode."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the meadow keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Wait for speech sits next to Pace in Settings and is on by default."
+msgstr ""
+
+msgid "Turn it off and the meadow keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next run."
+msgstr "改动从你的下一局起生效。"
+
+msgid "Tutorials always wait."
+msgstr ""
+
+msgid "Scores go on the same boards either way."
 msgstr ""
 
 msgid ""
@@ -20230,145 +20311,190 @@ msgstr ""
 msgid "Return to the Fireside Patience title."
 msgstr "返回Fireside Patience标题菜单。"
 
-#. one sentence of a longer line
-msgid "Find the ace of hearts."
-msgstr "找到红桃A。"
+msgid ""
+"That is every key. Finish the deal. F1 repeats the next move, and Escape "
+"leaves the tutorial."
+msgstr ""
+
+msgid "Backspace undoes your last move, as often as you like. Press it now."
+msgstr ""
 
 #. one sentence of a longer line
-msgid "The table has 7 piles, the stock, and 4 foundations in one row."
+msgid "Press it now."
+msgstr "现在按一下。"
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} reads each place's top card."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} reads each place's top card. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} gives a hint whenever you need one."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} gives a hint whenever you need one. Press it now."
+msgstr ""
+
+msgid "You cannot win from here. Backspace undoes a move."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Each foundation takes one suit, from ace to king."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+msgid ""
+"Each foundation takes one suit, from ace to king. {sentence_start} picks up "
+"a card. {sentence_start2} again places it."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} again places it."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} picks up a card."
+msgstr ""
+
+msgid ""
+"Build piles down by rank, alternating red and black. A black 7 goes on a "
+"red 8."
+msgstr ""
+
+msgid "A face-down card turns up when you move all cards off it."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} picks it up at the stock."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} turns up the next stock card."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+msgid ""
+"{sentence_start} turns up the next stock card. {sentence_start2} picks it "
+"up at the stock."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} picks up the chosen card and all cards on it."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} moves deeper into a pile's face-up cards."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+msgid ""
+"{sentence_start} moves deeper into a pile's face-up cards. "
+"{sentence_start2} picks up the chosen card and all cards on it."
+msgstr ""
+
+msgid "Only a king goes on an empty pile."
+msgstr "只有K能放到空列上。"
+
+#. one sentence of a longer line
+msgid "The stock is used up."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid ""
+"The stock is used up. {sentence_start} turns it back over, as often as you "
+"like."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} turns it back over, as often as you like."
+msgstr ""
+
+#. placeholders: {card}
+msgid "turn to {card}"
+msgstr ""
+
+msgid "Turn the stock back over."
+msgstr ""
+
+msgid "Turn the stock."
+msgstr ""
+
+msgid "Turn through the rest of the stock."
+msgstr ""
+
+#. placeholders: {name}
+msgid "Turn the stock until the {name} turns up."
+msgstr ""
+
+#. placeholders: {name}
+msgid "the {name}"
+msgstr "{name}"
+
+#. placeholders: {name}
+msgid "the {name} and the card on it"
+msgstr ""
+
+#. placeholders: {name}
+msgid "the {name} and the cards on it"
+msgstr ""
+
+#. placeholders: {p}
+msgid "pile {p}"
+msgstr ""
+
+msgid "the stock"
+msgstr ""
+
+msgid "its foundation"
+msgstr ""
+
+#. placeholders: {what}, {from}
+msgid "Move {what} from {from} to its foundation."
+msgstr ""
+
+#. placeholders: {what}, {from}, {name}, {q}
+msgid "Move {what} from {from} onto the {name} in pile {q}."
+msgstr ""
+
+#. placeholders: {what}, {from}, {q}
+msgid "Move {what} from {from} to empty pile {q}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The row has 7 piles, the stock, then 4 foundations."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}
 msgid ""
-"The table has 7 piles, the stock, and 4 foundations in one row. "
-"{sentence_start} and {r} move along it, naming each place's top card. Find "
-"the ace of hearts."
+"The row has 7 piles, the stock, then 4 foundations. {sentence_start} and "
+"{r} move between them."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}
 #. one sentence of a longer line
-msgid ""
-"{sentence_start} and {r} move along it, naming each place's top card."
-msgstr ""
-
-msgid "There it is."
-msgstr "找到了。"
-
-#. one sentence of a longer line
-msgid "Foundations build one suit from ace up to king."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Put the ace on the hearts foundation, past the stock."
-msgstr "把A放到牌库后面的红桃收牌堆上。"
-
-#. placeholders: {sentence_start}, {p}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} picks up the card under you, and pressing {p} again places "
-"it."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-msgid ""
-"{sentence_start} picks up the card under you, and pressing {p} again places "
-"it. Foundations build one suit from ace up to king. Put the ace on the "
-"hearts foundation, past the stock."
-msgstr ""
-
-msgid "Placed."
-msgstr "放好了。"
-
-msgid ""
-"Piles build down in alternating colours, so a black 7 goes on a red 8. Move "
-"the 7 of spades from pile 3 onto the 8 of diamonds on pile 2."
-msgstr ""
-
-msgid "A face-down card turns up when you move the cards off it."
-msgstr "把压在暗牌上的牌移走，暗牌就会翻开。"
-
-#. one sentence of a longer line
-msgid "Turn up the 2 of hearts and move it onto its foundation."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} flips a card up from the stock, and {p} picks it up when "
-"you are on the stock."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-msgid ""
-"{sentence_start} flips a card up from the stock, and {p} picks it up when "
-"you are on the stock. Turn up the 2 of hearts and move it onto its "
-"foundation."
-msgstr ""
-
-#. placeholders: {t}
-#. one sentence of a longer line
-msgid ""
-"Press {t} until the ace of clubs appears, then move it to its foundation."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "The other aces hide face down in the piles or deeper in the stock."
-msgstr ""
-
-#. placeholders: {t}
-msgid ""
-"The other aces hide face down in the piles or deeper in the stock. Press "
-"{t} until the ace of clubs appears, then move it to its foundation."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Turn it over now."
-msgstr "现在把它翻过来。"
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} flips the stock back over whenever it runs out, as often "
-"as you like."
-msgstr ""
-
-#. placeholders: {sentence_start}
-msgid ""
-"{sentence_start} flips the stock back over whenever it runs out, as often "
-"as you like. Turn it over now."
+msgid "{sentence_start} and {r} move between them."
 msgstr ""
 
 msgid ""
-"Backspace takes back your last move, as many times as you like. Press it "
-"now."
-msgstr "Backspace撤回你的上一步，想撤几次都行。现在按一下。"
-
-msgid ""
-"Settle in by the fire for solitaire: sort all 52 cards onto the four suit "
-"foundations, ace to king. There is no clock and you cannot lose. Try the "
-"basics on a small table."
+"A game of patience by the fire: put all 52 cards on the four foundations by "
+"suit, ace to king. There is no clock, and any move can be taken back. Learn "
+"by playing a whole deal"
 msgstr ""
 
-#. one sentence of a longer line
-msgid "Build all 4 foundations from ace to king to win."
-msgstr ""
-
-#. placeholders: {sentence_start}
-msgid ""
-"Build all 4 foundations from ace to king to win. Only a king can move onto "
-"an empty pile, and {sentence_start} suggests a useful move any time. Pick "
-"Play to deal a full game."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid ""
-"Only a king can move onto an empty pile, and {sentence_start} suggests a "
-"useful move any time."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Pick Play to deal a full game."
+msgid "Play deals a new game."
 msgstr ""
 
 msgid ""
@@ -20947,6 +21073,19 @@ msgid ""
 "This works at every pace and in every mode, though time spent waiting for "
 "speech still counts toward your ride time and ride points."
 msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the street keeps going while a line plays. A change applies from "
+"your next ride. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the street keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next ride."
+msgstr "更改从你下一次骑行开始生效。"
 
 msgid ""
 "Pace in Settings controls how fast the street runs: relaxed, normal or "
@@ -25701,6 +25840,19 @@ msgid "This works at every pace and in every meal."
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the kitchen keeps going while a line plays. A change applies from "
+"your next meal. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the kitchen keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next meal."
+msgstr "更改从你下一顿饭开始生效。"
+
+msgid ""
 "Pace in Settings controls how fast the kitchen runs: relaxed, normal or "
 "quick. Normal is the default and sits just a little slower than quick. "
 "Quick is full speed, while relaxed runs at half speed and counts each "
@@ -28830,6 +28982,16 @@ msgstr ""
 msgid ""
 "Time spent during speech still counts toward your floor time and comes off "
 "your time bonus."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the house keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the house keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -38226,10 +38388,6 @@ msgid ""
 "A sharp yelp at the hen house. Chase the fox off before it takes a hen."
 msgstr "鸡舍那边传来一声尖叫。在狐狸叼走母鸡之前把它赶跑。"
 
-#. placeholders: {name}
-msgid "the {name}"
-msgstr "{name}"
-
 #. placeholders: {order}, {name}
 msgid ""
 "The {order} settler to arrive plays the {name}, from wherever they are "
@@ -46180,10 +46338,6 @@ msgid ""
 "once more at the top of the swing."
 msgstr ""
 
-#. one sentence of a longer line
-msgid "Press it now."
-msgstr "现在按一下。"
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 msgid "{sentence_start} speaks the frame, the pins standing and your score."
@@ -46616,6 +46770,15 @@ msgid ""
 msgstr ""
 
 msgid "This works the same way at every pace and in every mode."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the rail keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the rail keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -51713,6 +51876,15 @@ msgstr ""
 
 msgid ""
 "Asking for the same line over and over stops holding the game after a while."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the cats keep going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the cats keep going while a line plays."
 msgstr ""
 
 msgid ""
@@ -57812,6 +57984,20 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the clock and the guard keep going while a line plays. A change "
+"applies from your next safe. Tutorials always wait. Scores go on the same "
+"boards either way."
+msgstr ""
+
+msgid ""
+"Turn it off and the clock and the guard keep going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next safe."
+msgstr "更改从下一个保险柜开始生效。"
+
+msgid ""
 "Pace in Settings controls how fast the safe runs: relaxed, normal, or "
 "quick. Normal is the default and sits slightly slower than quick. Quick is "
 "the fastest, while relaxed runs at half speed. Your safe timer, the time "
@@ -59854,6 +60040,10 @@ msgstr ""
 msgid "The number is {n}."
 msgstr "数字是{n}。"
 
+#. one sentence of a longer line
+msgid "There it is."
+msgstr "找到了。"
+
 #. placeholders: {n}
 msgid "{n}. There it is. The number is {n}."
 msgstr "{n}。就是这里。数字是{n}。"
@@ -60035,6 +60225,16 @@ msgstr ""
 msgid ""
 "Asking for the same line over and over stops pausing the window after a "
 "while."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the answer window keeps going while a line plays. A change applies "
+"from your next run. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+msgid "Turn it off and the answer window keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -64922,231 +65122,6 @@ msgstr "河面结冰了，今天集市就摆在冰上。"
 msgid "Midnight skate"
 msgstr "午夜滑冰"
 
-msgid "Snowfall Skate"
-msgstr "Snowfall Skate"
-
-msgid ""
-"A winter special. Glide across a frozen pond at night, catching lanterns "
-"and landing spins as snow settles on the ice. Play once, even in practice, "
-"to keep it all year."
-msgstr ""
-
-msgid ""
-"Glide across a frozen pond at night, catching lanterns and landing spins as "
-"snow settles on the ice. The Frost Fair returns each winter."
-msgstr ""
-
-msgid ""
-"Snowfall Skate is yours to keep. After the winter, it moves to the Cozy "
-"games."
-msgstr "Snowfall Skate永远归你了。冬天过后，它会移到休闲游戏里。"
-
-msgid ""
-"A winter special. Glide across a frozen pond at night, catching lanterns "
-"and landing spins as snow settles on the ice."
-msgstr ""
-
-#. placeholders: {title}
-msgid "{title}: locked."
-msgstr "{title}：未解锁。"
-
-#. placeholders: {points_words}
-msgid "The Frost Fair: best {points_words}."
-msgstr "Frost Fair：最高分{points_words}。"
-
-msgid "The Frost Fair: not skated yet."
-msgstr "Frost Fair：还没滑过。"
-
-msgid "1 Frost Fair ribbon"
-msgstr "1条Frost Fair绶带"
-
-#. one sentence of a longer line
-msgid "Frost Fair ribbons"
-msgstr "Frost Fair绶带"
-
-#. placeholders: {n}
-msgid "{n} Frost Fair ribbons"
-msgstr "{n}条Frost Fair绶带"
-
-#. placeholders: {b}, {LANTERN_PAIRS}, {whole_tunes}
-msgid ""
-"Lantern skate: best {b} of {LANTERN_PAIRS} in order, the whole tune "
-"{whole_tunes} times."
-msgstr "灯笼滑冰：最好成绩按顺序拿到{b}对，共{LANTERN_PAIRS}对，完整曲子{whole_tunes}次。"
-
-msgid "Lantern skate: not skated yet."
-msgstr "灯笼滑冰：还没滑过。"
-
-#. placeholders: {stars_words}, {join}, {fair}, {lanterns}
-msgid "Records. {stars_words} in all. {join} {fair} {lanterns}"
-msgstr "纪录。总共{stars_words}。{join}{fair}{lanterns}"
-
-#. placeholders: {stars_words}
-#. one sentence of a longer line
-msgid "{stars_words} in all."
-msgstr "总共{stars_words}。"
-
-#. placeholders: {cracks}
-#. one sentence of a longer line
-msgid "Cracks in the ice: {cracks}."
-msgstr "冰面裂开：{cracks}次。"
-
-#. placeholders: {lanterns}
-#. one sentence of a longer line
-msgid "Lanterns taken: {lanterns}."
-msgstr "拿到的灯笼：{lanterns}盏。"
-
-#. placeholders: {best_line}
-#. one sentence of a longer line
-msgid "Longest line: {best_line}."
-msgstr "最长连串：{best_line}。"
-
-#. placeholders: {spins}
-#. one sentence of a longer line
-msgid "Spins landed: {spins}."
-msgstr "成功落地的旋转：{spins}次。"
-
-#. placeholders: {format}, {lanterns}, {best_line}, {spins}, {drifts}, {cracks}, {sentence_start}
-msgid ""
-"{format}. Lanterns taken: {lanterns}. Longest line: {best_line}. Spins "
-"landed: {spins}. Drifts: {drifts}. Cracks in the ice: {cracks}. "
-"{sentence_start}."
-msgstr ""
-"{format}。拿到的灯笼：{lanterns}盏。最长连串：{best_line}。成功落地的旋转：{spins}次。雪堆：{drifts}次。冰面"
-"裂开：{cracks}次。{sentence_start}。"
-
-msgid "1 skate"
-msgstr "1次滑冰"
-
-#. placeholders: {n}
-msgid "{n} skates"
-msgstr "{n}次滑冰"
-
-#. placeholders: {open}, {stars_words}
-msgid "Choose a pond, {open} of 3 open, {stars_words}"
-msgstr "选择池塘，已解锁{open}个，共3个，{stars_words}"
-
-msgid ""
-"Pick any open pond and check its stars, best score, and targets. A star on "
-"one pond opens the next."
-msgstr ""
-
-#. placeholders: {LANTERN_ROW}, {n}, {LANTERN_PAIRS}
-msgid "{LANTERN_ROW}, {n} of {LANTERN_PAIRS} tonight"
-msgstr "{LANTERN_ROW}，今晚{n}对，共{LANTERN_PAIRS}对"
-
-#. placeholders: {LANTERN_ROW}
-msgid "{LANTERN_ROW}, tonight's lanterns"
-msgstr "{LANTERN_ROW}，今晚的灯笼"
-
-#. one sentence of a longer line
-msgid "Take the first lit of each pair."
-msgstr "拿每对中先亮的那盏。"
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid "{sentence_start} in pairs, the same for everyone tonight."
-msgstr "{sentence_start}成对亮起，今晚每个人都一样。"
-
-#. placeholders: {sentence_start}
-msgid ""
-"{sentence_start} in pairs, the same for everyone tonight. Take the first "
-"lit of each pair."
-msgstr "{sentence_start}成对亮起，今晚每个人都一样。拿每对中先亮的那盏。"
-
-msgid ""
-"The lantern skate is lit every evening, from 4 in the afternoon to 9 at "
-"night, by your clock."
-msgstr "灯笼滑冰每天傍晚亮起，按你的时钟从下午4点到晚上9点。"
-
-msgid "Lanterns in pairs, every evening by your clock."
-msgstr "灯笼成对亮起，按你的时钟每天傍晚。"
-
-#. placeholders: {FAIR_ROW}, {points_words}
-msgid "{FAIR_ROW}, best {points_words}"
-msgstr "{FAIR_ROW}，最高分{points_words}"
-
-#. one sentence of a longer line
-msgid "The long skate down the frozen river, past the stalls."
-msgstr "沿着结冰的河长距离滑冰，经过一个个摊位。"
-
-#. placeholders: {sentence_start}
-msgid ""
-"The long skate down the frozen river, past the stalls. {sentence_start} on "
-"the day earns this winter's ribbon."
-msgstr "沿着结冰的河长距离滑冰，经过一个个摊位。当天{sentence_start}就能得到这个冬天的绶带。"
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid "{sentence_start} on the day earns this winter's ribbon."
-msgstr "当天{sentence_start}就能得到这个冬天的绶带。"
-
-#. placeholders: {fair_date_words}
-msgid "The Frost Fair opens on {fair_date_words}."
-msgstr "Frost Fair在{fair_date_words}开放。"
-
-msgid ""
-"The river freezes once a winter for the fair, and you skate it for a ribbon."
-msgstr "每个冬天河面会为集市结冰一次，你在上面滑冰赢绶带。"
-
-msgid "Skate the village pond to midnight and the fireworks."
-msgstr "在村里的池塘上滑到午夜，看烟花。"
-
-msgid ""
-"The midnight skate opens at 11 at night on New Year's Eve, by your clock, "
-"until 1 in the morning."
-msgstr "午夜滑冰在新年前夜晚上11点开放，按你的时钟，到凌晨1点为止。"
-
-msgid "Skate to midnight on New Year's Eve."
-msgstr "新年前夜滑到午夜。"
-
-msgid "Practice skate"
-msgstr "练习滑冰"
-
-msgid ""
-"Skate the village pond at a slower pace with no snow, no score, and every "
-"lantern named."
-msgstr ""
-
-msgid ""
-"Your stars and best scores on every pond, the Frost Fair, the lantern "
-"skate, your tallies, and your challenge results."
-msgstr ""
-
-msgid ""
-"Preview the lanterns, drifts, thin ice, your partner, and the spin cues."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
-"every player."
-msgstr "今晚的池塘、薄冰周和仲冬滑冰：每位玩家的冰都一样。"
-
-#. placeholders: {resets}
-msgid ""
-"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
-"every player. {resets}"
-msgstr "今晚的池塘、薄冰周和仲冬滑冰：每位玩家的冰都一样。{resets}"
-
-msgid "Spoken call-outs: on. The game also names each lantern's lane."
-msgstr "语音播报：开。游戏还会说出每盏灯笼的冰道。"
-
-msgid "Spoken call-outs: off. The lanterns play without names."
-msgstr "语音播报：关。灯笼只有声音，不报名字。"
-
-msgid "When on, the game also names each lantern's lane as it lights."
-msgstr "打开时，每盏灯笼亮起时游戏还会说出它的冰道。"
-
-msgid ""
-"Clear your stars and ribbons, and start Snowfall Skate over? Best scores "
-"and settings are kept."
-msgstr "清除你的星星和绶带，让Snowfall Skate重新开始吗？最高分和设置会保留。"
-
-msgid ""
-"Clears your stars, ribbons and tallies. Best scores and challenges are kept."
-msgstr "清除你的星星、绶带和统计。最高分和挑战会保留。"
-
 msgid "waltz-a"
 msgstr ""
 
@@ -65228,6 +65203,9 @@ msgstr "返回Snowfall Skate标题菜单。"
 
 msgid "midnight"
 msgstr ""
+
+msgid "Practice skate"
+msgstr "练习滑冰"
 
 #. placeholders: {sentence_start2}
 #. one sentence of a longer line
@@ -65736,6 +65714,11 @@ msgid ""
 "Lanterns taken: {taken} of {passed_count}. Longest line: {best_line}."
 msgstr "拿到的灯笼：{taken}盏，共{passed_count}盏。最长连串：{best_line}。"
 
+#. placeholders: {best_line}
+#. one sentence of a longer line
+msgid "Longest line: {best_line}."
+msgstr "最长连串：{best_line}。"
+
 #. placeholders: {wrong}
 msgid "Taken out of order: {wrong}."
 msgstr "拿错顺序：{wrong}次。"
@@ -65878,6 +65861,221 @@ msgstr ""
 
 msgid "lantern skate"
 msgstr "灯笼滑冰"
+
+msgid "Snowfall Skate"
+msgstr "Snowfall Skate"
+
+msgid ""
+"A winter special. Skate a frozen pond at night, taking lanterns as they "
+"light, while the snow comes down. Play once, even in practice, to keep it "
+"all year."
+msgstr "一个冬季特别篇。夜里下着雪，在结冰的池塘上滑冰，灯笼一亮就去拿。玩一次，即使是练习，就能全年保留它。"
+
+msgid ""
+"Skate a frozen pond at night, taking lanterns as they light, while the snow "
+"comes down. The Frost Fair opens in winter."
+msgstr "夜里下着雪，在结冰的池塘上滑冰，灯笼一亮就去拿。Frost Fair在冬天开放。"
+
+msgid ""
+"Snowfall Skate is yours to keep. After the winter, it moves to the Cozy "
+"games."
+msgstr "Snowfall Skate永远归你了。冬天过后，它会移到休闲游戏里。"
+
+msgid ""
+"A winter special. Skate a frozen pond at night, taking lanterns as they "
+"light, while the snow comes down."
+msgstr "一个冬季特别篇。夜里下着雪，在结冰的池塘上滑冰，灯笼一亮就去拿。"
+
+#. placeholders: {title}
+msgid "{title}: locked."
+msgstr "{title}：未解锁。"
+
+#. placeholders: {points_words}
+msgid "The Frost Fair: best {points_words}."
+msgstr "Frost Fair：最高分{points_words}。"
+
+msgid "The Frost Fair: not skated yet."
+msgstr "Frost Fair：还没滑过。"
+
+msgid "1 Frost Fair ribbon"
+msgstr "1条Frost Fair绶带"
+
+#. one sentence of a longer line
+msgid "Frost Fair ribbons"
+msgstr "Frost Fair绶带"
+
+#. placeholders: {n}
+msgid "{n} Frost Fair ribbons"
+msgstr "{n}条Frost Fair绶带"
+
+#. placeholders: {b}, {LANTERN_PAIRS}, {whole_tunes}
+msgid ""
+"Lantern skate: best {b} of {LANTERN_PAIRS} in order, the whole tune "
+"{whole_tunes} times."
+msgstr "灯笼滑冰：最好成绩按顺序拿到{b}对，共{LANTERN_PAIRS}对，完整曲子{whole_tunes}次。"
+
+msgid "Lantern skate: not skated yet."
+msgstr "灯笼滑冰：还没滑过。"
+
+#. placeholders: {stars_words}, {join}, {fair}, {lanterns}
+msgid "Records. {stars_words} in all. {join} {fair} {lanterns}"
+msgstr "纪录。总共{stars_words}。{join}{fair}{lanterns}"
+
+#. placeholders: {stars_words}
+#. one sentence of a longer line
+msgid "{stars_words} in all."
+msgstr "总共{stars_words}。"
+
+#. placeholders: {cracks}
+#. one sentence of a longer line
+msgid "Cracks in the ice: {cracks}."
+msgstr "冰面裂开：{cracks}次。"
+
+#. placeholders: {lanterns}
+#. one sentence of a longer line
+msgid "Lanterns taken: {lanterns}."
+msgstr "拿到的灯笼：{lanterns}盏。"
+
+#. placeholders: {spins}
+#. one sentence of a longer line
+msgid "Spins landed: {spins}."
+msgstr "成功落地的旋转：{spins}次。"
+
+#. placeholders: {format}, {lanterns}, {best_line}, {spins}, {drifts}, {cracks}, {sentence_start}
+msgid ""
+"{format}. Lanterns taken: {lanterns}. Longest line: {best_line}. Spins "
+"landed: {spins}. Drifts: {drifts}. Cracks in the ice: {cracks}. "
+"{sentence_start}."
+msgstr ""
+"{format}。拿到的灯笼：{lanterns}盏。最长连串：{best_line}。成功落地的旋转：{spins}次。雪堆：{drifts}次。冰面"
+"裂开：{cracks}次。{sentence_start}。"
+
+msgid "1 skate"
+msgstr "1次滑冰"
+
+#. placeholders: {n}
+msgid "{n} skates"
+msgstr "{n}次滑冰"
+
+#. placeholders: {open}, {stars_words}
+msgid "Choose a pond, {open} of 3 open, {stars_words}"
+msgstr "选择池塘，已解锁{open}个，共3个，{stars_words}"
+
+msgid "Every pond with its stars and best. A star on one opens the next."
+msgstr "每个池塘和它的星星与最高分。在一个池塘拿到星星就会解锁下一个。"
+
+#. placeholders: {LANTERN_ROW}, {n}, {LANTERN_PAIRS}
+msgid "{LANTERN_ROW}, {n} of {LANTERN_PAIRS} tonight"
+msgstr "{LANTERN_ROW}，今晚{n}对，共{LANTERN_PAIRS}对"
+
+#. placeholders: {LANTERN_ROW}
+msgid "{LANTERN_ROW}, tonight's lanterns"
+msgstr "{LANTERN_ROW}，今晚的灯笼"
+
+#. one sentence of a longer line
+msgid "Take the first lit of each pair."
+msgstr "拿每对中先亮的那盏。"
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} in pairs, the same for everyone tonight."
+msgstr "{sentence_start}成对亮起，今晚每个人都一样。"
+
+#. placeholders: {sentence_start}
+msgid ""
+"{sentence_start} in pairs, the same for everyone tonight. Take the first "
+"lit of each pair."
+msgstr "{sentence_start}成对亮起，今晚每个人都一样。拿每对中先亮的那盏。"
+
+msgid ""
+"The lantern skate is lit every evening, from 4 in the afternoon to 9 at "
+"night, by your clock."
+msgstr "灯笼滑冰每天傍晚亮起，按你的时钟从下午4点到晚上9点。"
+
+msgid "Lanterns in pairs, every evening by your clock."
+msgstr "灯笼成对亮起，按你的时钟每天傍晚。"
+
+#. placeholders: {FAIR_ROW}, {points_words}
+msgid "{FAIR_ROW}, best {points_words}"
+msgstr "{FAIR_ROW}，最高分{points_words}"
+
+#. one sentence of a longer line
+msgid "The long skate down the frozen river, past the stalls."
+msgstr "沿着结冰的河长距离滑冰，经过一个个摊位。"
+
+#. placeholders: {sentence_start}
+msgid ""
+"The long skate down the frozen river, past the stalls. {sentence_start} on "
+"the day earns this winter's ribbon."
+msgstr "沿着结冰的河长距离滑冰，经过一个个摊位。当天{sentence_start}就能得到这个冬天的绶带。"
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} on the day earns this winter's ribbon."
+msgstr "当天{sentence_start}就能得到这个冬天的绶带。"
+
+#. placeholders: {fair_date_words}
+msgid "The Frost Fair opens on {fair_date_words}."
+msgstr "Frost Fair在{fair_date_words}开放。"
+
+msgid ""
+"The river freezes once a winter for the fair, and you skate it for a ribbon."
+msgstr "每个冬天河面会为集市结冰一次，你在上面滑冰赢绶带。"
+
+msgid "Skate the village pond to midnight and the fireworks."
+msgstr "在村里的池塘上滑到午夜，看烟花。"
+
+msgid ""
+"The midnight skate opens at 11 at night on New Year's Eve, by your clock, "
+"until 1 in the morning."
+msgstr "午夜滑冰在新年前夜晚上11点开放，按你的时钟，到凌晨1点为止。"
+
+msgid "Skate to midnight on New Year's Eve."
+msgstr "新年前夜滑到午夜。"
+
+msgid ""
+"The village pond, slowly, with no snow and nothing scored. Every lantern is "
+"named."
+msgstr "慢慢滑村里的池塘，没有雪，什么都不计分。每盏灯笼都会说出名字。"
+
+msgid ""
+"Your stars and bests on every pond, the Frost Fair and the lantern skate, "
+"your tallies, and your challenge results."
+msgstr "你在每个池塘、Frost Fair和灯笼滑冰上的星星和最高分，你的统计，以及你的挑战成绩。"
+
+msgid ""
+"Plays the lanterns, the drifts, the thin ice, your partner and the spin."
+msgstr "播放灯笼、雪堆、薄冰、你的搭档和旋转。"
+
+#. one sentence of a longer line
+msgid ""
+"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
+"every player."
+msgstr "今晚的池塘、薄冰周和仲冬滑冰：每位玩家的冰都一样。"
+
+#. placeholders: {resets}
+msgid ""
+"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
+"every player. {resets}"
+msgstr "今晚的池塘、薄冰周和仲冬滑冰：每位玩家的冰都一样。{resets}"
+
+msgid "Spoken call-outs: on. The game also names each lantern's lane."
+msgstr "语音播报：开。游戏还会说出每盏灯笼的冰道。"
+
+msgid "Spoken call-outs: off. The lanterns play without names."
+msgstr "语音播报：关。灯笼只有声音，不报名字。"
+
+msgid "When on, the game also names each lantern's lane as it lights."
+msgstr "打开时，每盏灯笼亮起时游戏还会说出它的冰道。"
+
+msgid ""
+"Clear your stars and ribbons, and start Snowfall Skate over? Best scores "
+"and settings are kept."
+msgstr "清除你的星星和绶带，让Snowfall Skate重新开始吗？最高分和设置会保留。"
+
+msgid ""
+"Clears your stars, ribbons and tallies. Best scores and challenges are kept."
+msgstr "清除你的星星、绶带和统计。最高分和挑战会保留。"
 
 msgid "the middle"
 msgstr "中间"
@@ -66367,6 +66565,19 @@ msgid ""
 "Asking for the same line over and over stops pausing the descent after a "
 "while."
 msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the lander keeps going while a line plays. A change applies from "
+"your next flight. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+msgid "Turn it off and the lander keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next flight."
+msgstr "更改从你的下一次飞行开始生效。"
 
 msgid ""
 "Pace in Settings controls how fast the descent runs: relaxed, normal, or "
@@ -68042,6 +68253,18 @@ msgid ""
 msgstr ""
 
 msgid "Asking for a line over and over stops pausing after a while."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the sea keeps going while a line plays. A change applies from your "
+"next dive. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the sea keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next dive."
 msgstr ""
 
 msgid ""
@@ -73259,6 +73482,19 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the shore keeps going while a line plays. A change applies from "
+"your next trip. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the shore keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next trip."
+msgstr "更改从你的下一次出行开始生效。"
+
+msgid ""
 "Pace in Settings adjusts how fast the shore runs between relaxed, normal, "
 "and quick. Normal is the default and sits slightly slower than quick, while "
 "relaxed runs at half speed. Creature timing, gather windows, and the tide "
@@ -75587,6 +75823,15 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the wire keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the wire keeps going while a line plays."
+msgstr ""
+
+msgid ""
 "Pace in Settings controls how fast the wire runs: relaxed, normal, or "
 "quick. Normal is the default and sits a little slower than quick. Quick is "
 "the fastest, and relaxed runs at half speed. Your balance, wind, pigeons, "
@@ -77277,6 +77522,16 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and Gift Sort keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and Gift Sort keeps going while a line plays."
+msgstr ""
+
+msgid ""
 "Pace in Settings applies only to Gift Sort and sets how fast the belt runs: "
 "relaxed, normal, or quick. Normal is the default and sits a little slower "
 "than quick. Quick is the fastest, and relaxed runs at half speed. The Wish "
@@ -78950,6 +79205,14 @@ msgstr "为{from}包好了。加{points}分。第{done}摞回复完了。{bonus}
 #. placeholders: {bonus}
 msgid " No wrong boxes: {bonus} bonus points."
 msgstr "没有错的盒子：奖励分{bonus}。"
+
+#. placeholders: {bonuses}
+msgid " No wrong boxes: {bonuses} bonus points."
+msgstr ""
+
+#. placeholders: {bonuses}
+msgid " {bonuses} bonus points for stacks with no wrong boxes."
+msgstr ""
 
 msgid "letters"
 msgstr "封信"
@@ -84475,6 +84738,29 @@ msgstr "Wicket"
 msgid "Theo"
 msgstr "Theo"
 
+#~ msgid "Step {at} of {steps}"
+#~ msgstr "第{at}步，共{steps}步"
+
+#~ msgid "Find the ace of hearts."
+#~ msgstr "找到红桃A。"
+
+#~ msgid "Put the ace on the hearts foundation, past the stock."
+#~ msgstr "把A放到牌库后面的红桃收牌堆上。"
+
+#~ msgid "Placed."
+#~ msgstr "放好了。"
+
+#~ msgid "A face-down card turns up when you move the cards off it."
+#~ msgstr "把压在暗牌上的牌移走，暗牌就会翻开。"
+
+#~ msgid "Turn it over now."
+#~ msgstr "现在把它翻过来。"
+
+#~ msgid ""
+#~ "Backspace takes back your last move, as many times as you like. Press it "
+#~ "now."
+#~ msgstr "Backspace撤回你的上一步，想撤几次都行。现在按一下。"
+
 #~ msgid ""
 #~ "{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
 #~ msgstr "{sentence_start}在第{lane}道，{relative}，{left}秒后落地。"
@@ -85960,9 +86246,6 @@ msgstr "Theo"
 #~ "A change applies from your next run. A run or a challenge keeps the pace it "
 #~ "started at until it ends."
 #~ msgstr "改动从你的下一局起生效。一局或一个挑战会一直保持开始时的节奏，直到结束。"
-
-#~ msgid "A change applies from your next run."
-#~ msgstr "改动从你的下一局起生效。"
 
 #~ msgid "A run or a challenge keeps the pace it started at until it ends."
 #~ msgstr "一局或一个挑战会一直保持开始时的节奏，直到结束。"
@@ -90476,9 +90759,6 @@ msgstr "Theo"
 #~ "small table"
 #~ msgstr "炉火旁的接龙游戏：把全部52张牌按花色放到四个收牌堆上，从A到K。没有时钟，也不会输。在一张小牌桌上学一学"
 
-#~ msgid "Only a king goes on an empty pile."
-#~ msgstr "只有K能放到空列上。"
-
 #~ msgid "Play deals a full game."
 #~ msgstr "选开始会发一整局牌。"
 
@@ -91120,9 +91400,6 @@ msgstr "Theo"
 #~ "Your bike, the traffic, every hazard's warning and the clock follow the "
 #~ "pace."
 #~ msgstr "你的车子、车流、每个危险的警告和时钟都跟着节奏走。"
-
-#~ msgid "A change applies from your next ride."
-#~ msgstr "更改从你下一次骑行开始生效。"
 
 #~ msgid ""
 #~ "Relaxed best times, ride points, distances and drops are saved separately, "
@@ -92176,9 +92453,6 @@ msgstr "Theo"
 #~ "A change applies from your next meal. Second helpings and a challenge keep "
 #~ "the pace they started at until the run ends."
 #~ msgstr "更改从你下一顿饭开始生效。再来一份和挑战会保持开始时的节奏，直到这一局结束。"
-
-#~ msgid "A change applies from your next meal."
-#~ msgstr "更改从你下一顿饭开始生效。"
 
 #~ msgid ""
 #~ "Second helpings and a challenge keep the pace they started at until the run "
@@ -101508,9 +101782,6 @@ msgstr "Theo"
 #~ "started at until it ends."
 #~ msgstr "更改从下一个保险柜开始生效。挑战任务会一直保持开始时的节奏，直到结束。"
 
-#~ msgid "A change applies from your next safe."
-#~ msgstr "更改从下一个保险柜开始生效。"
-
 #~ msgid "A challenge job keeps the pace it started at until it ends."
 #~ msgstr "挑战任务会一直保持开始时的节奏，直到结束。"
 
@@ -103398,39 +103669,6 @@ msgstr "Theo"
 #~ "lantern keeps less of the ice clear."
 #~ msgstr "大雪中的长湖，本月每个人都一样。每盏灯笼能保持干净的冰面更少。"
 
-#~ msgid ""
-#~ "A winter special. Skate a frozen pond at night, taking lanterns as they "
-#~ "light, while the snow comes down. Play once, even in practice, to keep it "
-#~ "all year."
-#~ msgstr "一个冬季特别篇。夜里下着雪，在结冰的池塘上滑冰，灯笼一亮就去拿。玩一次，即使是练习，就能全年保留它。"
-
-#~ msgid ""
-#~ "Skate a frozen pond at night, taking lanterns as they light, while the snow "
-#~ "comes down. The Frost Fair opens in winter."
-#~ msgstr "夜里下着雪，在结冰的池塘上滑冰，灯笼一亮就去拿。Frost Fair在冬天开放。"
-
-#~ msgid ""
-#~ "A winter special. Skate a frozen pond at night, taking lanterns as they "
-#~ "light, while the snow comes down."
-#~ msgstr "一个冬季特别篇。夜里下着雪，在结冰的池塘上滑冰，灯笼一亮就去拿。"
-
-#~ msgid "Every pond with its stars and best. A star on one opens the next."
-#~ msgstr "每个池塘和它的星星与最高分。在一个池塘拿到星星就会解锁下一个。"
-
-#~ msgid ""
-#~ "The village pond, slowly, with no snow and nothing scored. Every lantern is "
-#~ "named."
-#~ msgstr "慢慢滑村里的池塘，没有雪，什么都不计分。每盏灯笼都会说出名字。"
-
-#~ msgid ""
-#~ "Your stars and bests on every pond, the Frost Fair and the lantern skate, "
-#~ "your tallies, and your challenge results."
-#~ msgstr "你在每个池塘、Frost Fair和灯笼滑冰上的星星和最高分，你的统计，以及你的挑战成绩。"
-
-#~ msgid ""
-#~ "Plays the lanterns, the drifts, the thin ice, your partner and the spin."
-#~ msgstr "播放灯笼、雪堆、薄冰、你的搭档和旋转。"
-
 #~ msgid "The village pond, slowly, everything named. Nothing is scored."
 #~ msgstr "慢慢滑村里的池塘，每样东西都会说出名字。什么都不计分。"
 
@@ -103786,9 +104024,6 @@ msgstr "Theo"
 #~ "A change applies from your next flight. A challenge and the practice pad "
 #~ "keep the pace they started at until you leave them."
 #~ msgstr "更改从你的下一次飞行开始生效。挑战和练习着陆台会一直保持开始时的节奏，直到你离开。"
-
-#~ msgid "A change applies from your next flight."
-#~ msgstr "更改从你的下一次飞行开始生效。"
 
 #~ msgid ""
 #~ "A challenge and the practice pad keep the pace they started at until you "
@@ -106042,9 +106277,6 @@ msgstr "Theo"
 
 #~ msgid "The creatures, the time to reach in and the tide follow the pace."
 #~ msgstr "小生物、伸手的时间和潮水都跟随节奏。"
-
-#~ msgid "A change applies from your next trip."
-#~ msgstr "更改从你的下一次出行开始生效。"
 
 #~ msgid ""
 #~ "Relaxed scores are saved separately, including challenges and calendar "

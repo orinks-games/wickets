@@ -875,11 +875,19 @@ msgid "No, keep playing"
 msgstr ""
 
 #: crates/parlor-core/src/menus/pause.rs
+msgid "Back to the online game"
+msgstr ""
+
+#: crates/parlor-core/src/menus/pause.rs
 msgid "End this run and return to the game's title screen."
 msgstr ""
 
 #: crates/parlor-core/src/menus/pause.rs
 msgid "Leave without counting this challenge so you can try again later."
+msgstr ""
+
+#: crates/parlor-core/src/menus/pause.rs
+msgid "Stop here for now. Your seat is kept, and you carry on from here."
 msgstr ""
 
 #: crates/parlor-core/src/menus/pause.rs hearken/crates/hearken-app/src/screens/pause.rs
@@ -1194,12 +1202,59 @@ msgstr ""
 msgid "{meaning} Applies from the next run."
 msgstr ""
 
+#: crates/parlor-core/src/pace.rs
+msgid "Wait for speech: on"
+msgstr ""
+
+#: crates/parlor-core/src/pace.rs
+msgid "Wait for speech: off"
+msgstr ""
+
+#: crates/parlor-core/src/pace.rs
+msgid ""
+"On, timed play waits while speech plays. Off, it keeps going. A change "
+"applies from the next run. Scores share the same boards. Tutorials always "
+"wait."
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/pace.rs
+msgid "Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/pace.rs
+msgid "The clock waits while speech plays."
+msgstr ""
+
+#. placeholders: {wait_label}
+#: crates/parlor-core/src/pace.rs
+msgid ""
+"{wait_label}. The clock waits while speech plays. Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/pace.rs
+msgid "The clock keeps going through speech."
+msgstr ""
+
+#. placeholders: {wait_label}
+#: crates/parlor-core/src/pace.rs
+msgid ""
+"{wait_label}. The clock keeps going through speech. Applies from the next "
+"run."
+msgstr ""
+
 #: crates/parlor-core/src/pace.rs hearken/crates/hearken-report/src/session.rs
 msgid "running"
 msgstr ""
 
 #: crates/parlor-core/src/pace.rs hearken/crates/hearken-app/src/chat.rs
 msgid "held"
+msgstr ""
+
+#: crates/parlor-core/src/pace.rs
+msgid "unheld"
 msgstr ""
 
 #: crates/parlor-core/src/pace.rs
@@ -1863,6 +1918,11 @@ msgstr ""
 msgid "{label} on {screen}"
 msgstr ""
 
+#. placeholders: {at}, {of}
+#: crates/parlor-core/src/tutorial.rs
+msgid "Step {at} of {of}"
+msgstr ""
+
 #. placeholders: {said}
 #. one sentence of a longer line
 #: crates/parlor-core/src/tutorial.rs
@@ -1874,13 +1934,26 @@ msgstr ""
 msgid "{said}Tutorial done. {outro}"
 msgstr ""
 
-#. placeholders: {at}, {steps}
-#: crates/parlor-core/src/tutorial.rs
-msgid "Step {at} of {steps}"
-msgstr ""
-
 #: crates/parlor-core/src/tutorial.rs
 msgid "Tutorial left."
+msgstr ""
+
+#. placeholders: {name}
+#. one sentence of a longer line
+#: crates/parlor-core/src/tutorial.rs
+msgid "{name} tutorial."
+msgstr ""
+
+#. placeholders: {name}, {prompt}
+#: crates/parlor-core/src/tutorial.rs
+msgid ""
+"{name} tutorial. {prompt} F1 repeats this. Escape leaves the tutorial."
+msgstr ""
+
+#. placeholders: {prompt}
+#. one sentence of a longer line
+#: crates/parlor-core/src/tutorial.rs
+msgid "{prompt} F1 repeats this."
 msgstr ""
 
 #: crates/parlor-core/src/tutorial.rs
@@ -3944,7 +4017,7 @@ msgstr ""
 msgid "little-rapids"
 msgstr ""
 
-#: crates/wickets/src/soundtrack.rs games/snowfall-skate/src/lib.rs
+#: crates/wickets/src/soundtrack.rs games/snowfall-skate/src/public.rs
 msgid "snowfall-skate"
 msgstr ""
 
@@ -4623,6 +4696,34 @@ msgstr ""
 
 #: games/basket-run/help.md
 msgid "This works the same at every pace and in every mode."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the meadow keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "Wait for speech sits next to Pace in Settings and is on by default."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "Turn it off and the meadow keeps going while a line plays."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "A change applies from your next run."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "Tutorials always wait."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "Scores go on the same boards either way."
 msgstr ""
 
 #: games/basket-run/help.md
@@ -23940,7 +24041,7 @@ msgid "All {deals} deals won, in {moves_words} in all."
 msgstr ""
 
 #. placeholders: {moves_words}
-#: games/fireside-patience/src/challenge.rs games/fireside-patience/src/play.rs
+#: games/fireside-patience/src/challenge.rs games/fireside-patience/src/play.rs games/fireside-patience/src/tutorial.rs
 msgid "Deal won in {moves_words}."
 msgstr ""
 
@@ -24417,7 +24518,7 @@ msgstr ""
 msgid " For a fresh deal, Escape, then Back to the title."
 msgstr ""
 
-#: games/fireside-patience/src/play.rs games/fireside-patience/src/rules.rs
+#: games/fireside-patience/src/play.rs games/fireside-patience/src/rules.rs games/fireside-patience/src/tutorial.rs
 msgid "Every card is on the foundations."
 msgstr ""
 
@@ -25298,172 +25399,233 @@ msgstr ""
 msgid "Return to the Fireside Patience title."
 msgstr ""
 
-#. one sentence of a longer line
 #: games/fireside-patience/src/tutorial.rs
-msgid "Find the ace of hearts."
+msgid ""
+"That is every key. Finish the deal. F1 repeats the next move, and Escape "
+"leaves the tutorial."
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "Backspace undoes your last move, as often as you like. Press it now."
 msgstr ""
 
 #. one sentence of a longer line
 #: games/fireside-patience/src/tutorial.rs
-msgid "The table has 7 piles, the stock, and 4 foundations in one row."
+msgid "Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start} reads each place's top card."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start} reads each place's top card. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start} gives a hint whenever you need one."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start} gives a hint whenever you need one. Press it now."
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "You cannot win from here. Backspace undoes a move."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "Each foundation takes one suit, from ace to king."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+#: games/fireside-patience/src/tutorial.rs
+msgid ""
+"Each foundation takes one suit, from ace to king. {sentence_start} picks up "
+"a card. {sentence_start2} again places it."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start2} again places it."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start} picks up a card."
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid ""
+"Build piles down by rank, alternating red and black. A black 7 goes on a "
+"red 8."
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "A face-down card turns up when you move all cards off it."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start2} picks it up at the stock."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start} turns up the next stock card."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+#: games/fireside-patience/src/tutorial.rs
+msgid ""
+"{sentence_start} turns up the next stock card. {sentence_start2} picks it "
+"up at the stock."
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start2} picks up the chosen card and all cards on it."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start} moves deeper into a pile's face-up cards."
+msgstr ""
+
+#. placeholders: {sentence_start}, {sentence_start2}
+#: games/fireside-patience/src/tutorial.rs
+msgid ""
+"{sentence_start} moves deeper into a pile's face-up cards. "
+"{sentence_start2} picks up the chosen card and all cards on it."
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "Only a king goes on an empty pile."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "The stock is used up."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/fireside-patience/src/tutorial.rs
+msgid ""
+"The stock is used up. {sentence_start} turns it back over, as often as you "
+"like."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "{sentence_start} turns it back over, as often as you like."
+msgstr ""
+
+#. placeholders: {card}
+#: games/fireside-patience/src/tutorial.rs
+msgid "turn to {card}"
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "Turn the stock back over."
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "Turn the stock."
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "Turn through the rest of the stock."
+msgstr ""
+
+#. placeholders: {name}
+#: games/fireside-patience/src/tutorial.rs
+msgid "Turn the stock until the {name} turns up."
+msgstr ""
+
+#. placeholders: {name}
+#: games/fireside-patience/src/tutorial.rs games/larkfield/src/menus.rs games/rooftop-garden/src/rules.rs
+msgid "the {name}"
+msgstr ""
+
+#. placeholders: {name}
+#: games/fireside-patience/src/tutorial.rs
+msgid "the {name} and the card on it"
+msgstr ""
+
+#. placeholders: {name}
+#: games/fireside-patience/src/tutorial.rs
+msgid "the {name} and the cards on it"
+msgstr ""
+
+#. placeholders: {p}
+#: games/fireside-patience/src/tutorial.rs
+msgid "pile {p}"
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "the stock"
+msgstr ""
+
+#: games/fireside-patience/src/tutorial.rs
+msgid "its foundation"
+msgstr ""
+
+#. placeholders: {what}, {from}
+#: games/fireside-patience/src/tutorial.rs
+msgid "Move {what} from {from} to its foundation."
+msgstr ""
+
+#. placeholders: {what}, {from}, {name}, {q}
+#: games/fireside-patience/src/tutorial.rs
+msgid "Move {what} from {from} onto the {name} in pile {q}."
+msgstr ""
+
+#. placeholders: {what}, {from}, {q}
+#: games/fireside-patience/src/tutorial.rs
+msgid "Move {what} from {from} to empty pile {q}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/fireside-patience/src/tutorial.rs
+msgid "The row has 7 piles, the stock, then 4 foundations."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}
 #: games/fireside-patience/src/tutorial.rs
 msgid ""
-"The table has 7 piles, the stock, and 4 foundations in one row. "
-"{sentence_start} and {r} move along it, naming each place's top card. Find "
-"the ace of hearts."
+"The row has 7 piles, the stock, then 4 foundations. {sentence_start} and "
+"{r} move between them."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}
 #. one sentence of a longer line
 #: games/fireside-patience/src/tutorial.rs
-msgid ""
-"{sentence_start} and {r} move along it, naming each place's top card."
-msgstr ""
-
-#: games/fireside-patience/src/tutorial.rs
-msgid "There it is."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid "Foundations build one suit from ace up to king."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid "Put the ace on the hearts foundation, past the stock."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"{sentence_start} picks up the card under you, and pressing {p} again places "
-"it."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"{sentence_start} picks up the card under you, and pressing {p} again places "
-"it. Foundations build one suit from ace up to king. Put the ace on the "
-"hearts foundation, past the stock."
-msgstr ""
-
-#: games/fireside-patience/src/tutorial.rs
-msgid "Placed."
+msgid "{sentence_start} and {r} move between them."
 msgstr ""
 
 #: games/fireside-patience/src/tutorial.rs
 msgid ""
-"Piles build down in alternating colours, so a black 7 goes on a red 8. Move "
-"the 7 of spades from pile 3 onto the 8 of diamonds on pile 2."
+"A game of patience by the fire: put all 52 cards on the four foundations by "
+"suit, ace to king. There is no clock, and any move can be taken back. Learn "
+"by playing a whole deal"
 msgstr ""
 
 #: games/fireside-patience/src/tutorial.rs
-msgid "A face-down card turns up when you move the cards off it."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid "Turn up the 2 of hearts and move it onto its foundation."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"{sentence_start} flips a card up from the stock, and {p} picks it up when "
-"you are on the stock."
-msgstr ""
-
-#. placeholders: {sentence_start}, {p}
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"{sentence_start} flips a card up from the stock, and {p} picks it up when "
-"you are on the stock. Turn up the 2 of hearts and move it onto its "
-"foundation."
-msgstr ""
-
-#. placeholders: {t}
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"Press {t} until the ace of clubs appears, then move it to its foundation."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid "The other aces hide face down in the piles or deeper in the stock."
-msgstr ""
-
-#. placeholders: {t}
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"The other aces hide face down in the piles or deeper in the stock. Press "
-"{t} until the ace of clubs appears, then move it to its foundation."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid "Turn it over now."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"{sentence_start} flips the stock back over whenever it runs out, as often "
-"as you like."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"{sentence_start} flips the stock back over whenever it runs out, as often "
-"as you like. Turn it over now."
-msgstr ""
-
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"Backspace takes back your last move, as many times as you like. Press it "
-"now."
-msgstr ""
-
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"Settle in by the fire for solitaire: sort all 52 cards onto the four suit "
-"foundations, ace to king. There is no clock and you cannot lose. Try the "
-"basics on a small table."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid "Build all 4 foundations from ace to king to win."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"Build all 4 foundations from ace to king to win. Only a king can move onto "
-"an empty pile, and {sentence_start} suggests a useful move any time. Pick "
-"Play to deal a full game."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"Only a king can move onto an empty pile, and {sentence_start} suggests a "
-"useful move any time."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/fireside-patience/src/tutorial.rs
-msgid "Pick Play to deal a full game."
+msgid "Play deals a new game."
 msgstr ""
 
 #: games/freewheel/help.md
@@ -26162,6 +26324,22 @@ msgstr ""
 msgid ""
 "This works at every pace and in every mode, though time spent waiting for "
 "speech still counts toward your ride time and ride points."
+msgstr ""
+
+#: games/freewheel/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the street keeps going while a line plays. A change applies from "
+"your next ride. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/freewheel/help.md
+msgid "Turn it off and the street keeps going while a line plays."
+msgstr ""
+
+#: games/freewheel/help.md
+msgid "A change applies from your next ride."
 msgstr ""
 
 #: games/freewheel/help.md
@@ -32068,6 +32246,22 @@ msgstr ""
 
 #: games/harvest-feast/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the kitchen keeps going while a line plays. A change applies from "
+"your next meal. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/harvest-feast/help.md
+msgid "Turn it off and the kitchen keeps going while a line plays."
+msgstr ""
+
+#: games/harvest-feast/help.md
+msgid "A change applies from your next meal."
+msgstr ""
+
+#: games/harvest-feast/help.md
+msgid ""
 "Pace in Settings controls how fast the kitchen runs: relaxed, normal or "
 "quick. Normal is the default and sits just a little slower than quick. "
 "Quick is full speed, while relaxed runs at half speed and counts each "
@@ -35975,6 +36169,18 @@ msgstr ""
 msgid ""
 "Time spent during speech still counts toward your floor time and comes off "
 "your time bonus."
+msgstr ""
+
+#: games/haunted-hallways/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the house keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/haunted-hallways/help.md
+msgid "Turn it off and the house keeps going while a line plays."
 msgstr ""
 
 #: games/haunted-hallways/help.md
@@ -47279,7 +47485,7 @@ msgid ""
 "wherever they are. Off, only the work where you stand."
 msgstr ""
 
-#: games/larkfield/src/lib.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/lib.rs
+#: games/larkfield/src/lib.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
 msgid "Start over"
 msgstr ""
 
@@ -47289,7 +47495,7 @@ msgid ""
 "shelf go. Settings and challenge results are kept."
 msgstr ""
 
-#: games/larkfield/src/lib.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/lib.rs
+#: games/larkfield/src/lib.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
 msgid "Started over"
 msgstr ""
 
@@ -47687,11 +47893,6 @@ msgstr ""
 #: games/larkfield/src/menus.rs
 msgid ""
 "A sharp yelp at the hen house. Chase the fox off before it takes a hen."
-msgstr ""
-
-#. placeholders: {name}
-#: games/larkfield/src/menus.rs games/rooftop-garden/src/rules.rs
-msgid "the {name}"
 msgstr ""
 
 #. placeholders: {order}, {name}
@@ -54607,11 +54808,11 @@ msgid ""
 "over? Best scores and settings are kept."
 msgstr ""
 
-#: games/little-rapids/src/lib.rs games/rooftop-garden/src/public.rs games/snowfall-skate/src/lib.rs
+#: games/little-rapids/src/lib.rs games/rooftop-garden/src/public.rs games/snowfall-skate/src/public.rs
 msgid "Yes, start over"
 msgstr ""
 
-#: games/little-rapids/src/lib.rs games/snowfall-skate/src/lib.rs
+#: games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
 msgid "No, keep everything"
 msgstr ""
 
@@ -57598,11 +57799,6 @@ msgid ""
 "once more at the top of the swing."
 msgstr ""
 
-#. one sentence of a longer line
-#: games/midnight-lanes/src/tutorial.rs
-msgid "Press it now."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/midnight-lanes/src/tutorial.rs
@@ -58131,6 +58327,17 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid "This works the same way at every pace and in every mode."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the rail keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "Turn it off and the rail keeps going while a line plays."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -64353,6 +64560,17 @@ msgstr ""
 #: games/pantry-mouse/help.md
 msgid ""
 "Asking for the same line over and over stops holding the game after a while."
+msgstr ""
+
+#: games/pantry-mouse/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the cats keep going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+#: games/pantry-mouse/help.md
+msgid "Turn it off and the cats keep going while a line plays."
 msgstr ""
 
 #: games/pantry-mouse/help.md
@@ -71928,6 +72146,23 @@ msgstr ""
 
 #: games/safecracker/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the clock and the guard keep going while a line plays. A change "
+"applies from your next safe. Tutorials always wait. Scores go on the same "
+"boards either way."
+msgstr ""
+
+#: games/safecracker/help.md
+msgid ""
+"Turn it off and the clock and the guard keep going while a line plays."
+msgstr ""
+
+#: games/safecracker/help.md
+msgid "A change applies from your next safe."
+msgstr ""
+
+#: games/safecracker/help.md
+msgid ""
 "Pace in Settings controls how fast the safe runs: relaxed, normal, or "
 "quick. Normal is the default and sits slightly slower than quick. Quick is "
 "the fastest, while relaxed runs at half speed. Your safe timer, the time "
@@ -74438,6 +74673,11 @@ msgstr ""
 msgid "The number is {n}."
 msgstr ""
 
+#. one sentence of a longer line
+#: games/safecracker/src/tutorial.rs
+msgid "There it is."
+msgstr ""
+
 #. placeholders: {n}
 #: games/safecracker/src/tutorial.rs
 msgid "{n}. There it is. The number is {n}."
@@ -74657,6 +74897,18 @@ msgstr ""
 msgid ""
 "Asking for the same line over and over stops pausing the window after a "
 "while."
+msgstr ""
+
+#: games/signal-box/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the answer window keeps going while a line plays. A change applies "
+"from your next run. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+#: games/signal-box/help.md
+msgid "Turn it off and the answer window keeps going while a line plays."
 msgstr ""
 
 #: games/signal-box/help.md
@@ -80742,280 +80994,6 @@ msgstr ""
 msgid "Midnight skate"
 msgstr ""
 
-#: games/snowfall-skate/src/lib.rs lang/names.txt
-msgid "Snowfall Skate"
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"A winter special. Glide across a frozen pond at night, catching lanterns "
-"and landing spins as snow settles on the ice. Play once, even in practice, "
-"to keep it all year."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Glide across a frozen pond at night, catching lanterns and landing spins as "
-"snow settles on the ice. The Frost Fair returns each winter."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Snowfall Skate is yours to keep. After the winter, it moves to the Cozy "
-"games."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"A winter special. Glide across a frozen pond at night, catching lanterns "
-"and landing spins as snow settles on the ice."
-msgstr ""
-
-#. placeholders: {title}
-#: games/snowfall-skate/src/lib.rs
-msgid "{title}: locked."
-msgstr ""
-
-#. placeholders: {points_words}
-#: games/snowfall-skate/src/lib.rs
-msgid "The Frost Fair: best {points_words}."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "The Frost Fair: not skated yet."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "1 Frost Fair ribbon"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "Frost Fair ribbons"
-msgstr ""
-
-#. placeholders: {n}
-#: games/snowfall-skate/src/lib.rs
-msgid "{n} Frost Fair ribbons"
-msgstr ""
-
-#. placeholders: {b}, {LANTERN_PAIRS}, {whole_tunes}
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Lantern skate: best {b} of {LANTERN_PAIRS} in order, the whole tune "
-"{whole_tunes} times."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "Lantern skate: not skated yet."
-msgstr ""
-
-#. placeholders: {stars_words}, {join}, {fair}, {lanterns}
-#: games/snowfall-skate/src/lib.rs
-msgid "Records. {stars_words} in all. {join} {fair} {lanterns}"
-msgstr ""
-
-#. placeholders: {stars_words}
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "{stars_words} in all."
-msgstr ""
-
-#. placeholders: {cracks}
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "Cracks in the ice: {cracks}."
-msgstr ""
-
-#. placeholders: {lanterns}
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "Lanterns taken: {lanterns}."
-msgstr ""
-
-#. placeholders: {best_line}
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "Longest line: {best_line}."
-msgstr ""
-
-#. placeholders: {spins}
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "Spins landed: {spins}."
-msgstr ""
-
-#. placeholders: {format}, {lanterns}, {best_line}, {spins}, {drifts}, {cracks}, {sentence_start}
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"{format}. Lanterns taken: {lanterns}. Longest line: {best_line}. Spins "
-"landed: {spins}. Drifts: {drifts}. Cracks in the ice: {cracks}. "
-"{sentence_start}."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "1 skate"
-msgstr ""
-
-#. placeholders: {n}
-#: games/snowfall-skate/src/lib.rs
-msgid "{n} skates"
-msgstr ""
-
-#. placeholders: {open}, {stars_words}
-#: games/snowfall-skate/src/lib.rs
-msgid "Choose a pond, {open} of 3 open, {stars_words}"
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Pick any open pond and check its stars, best score, and targets. A star on "
-"one pond opens the next."
-msgstr ""
-
-#. placeholders: {LANTERN_ROW}, {n}, {LANTERN_PAIRS}
-#: games/snowfall-skate/src/lib.rs
-msgid "{LANTERN_ROW}, {n} of {LANTERN_PAIRS} tonight"
-msgstr ""
-
-#. placeholders: {LANTERN_ROW}
-#: games/snowfall-skate/src/lib.rs
-msgid "{LANTERN_ROW}, tonight's lanterns"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "Take the first lit of each pair."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "{sentence_start} in pairs, the same for everyone tonight."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"{sentence_start} in pairs, the same for everyone tonight. Take the first "
-"lit of each pair."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"The lantern skate is lit every evening, from 4 in the afternoon to 9 at "
-"night, by your clock."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "Lanterns in pairs, every evening by your clock."
-msgstr ""
-
-#. placeholders: {FAIR_ROW}, {points_words}
-#: games/snowfall-skate/src/lib.rs
-msgid "{FAIR_ROW}, best {points_words}"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "The long skate down the frozen river, past the stalls."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"The long skate down the frozen river, past the stalls. {sentence_start} on "
-"the day earns this winter's ribbon."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid "{sentence_start} on the day earns this winter's ribbon."
-msgstr ""
-
-#. placeholders: {fair_date_words}
-#: games/snowfall-skate/src/lib.rs
-msgid "The Frost Fair opens on {fair_date_words}."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"The river freezes once a winter for the fair, and you skate it for a ribbon."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "Skate the village pond to midnight and the fireworks."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"The midnight skate opens at 11 at night on New Year's Eve, by your clock, "
-"until 1 in the morning."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "Skate to midnight on New Year's Eve."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs games/snowfall-skate/src/play.rs
-msgid "Practice skate"
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Skate the village pond at a slower pace with no snow, no score, and every "
-"lantern named."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Your stars and best scores on every pond, the Frost Fair, the lantern "
-"skate, your tallies, and your challenge results."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Preview the lanterns, drifts, thin ice, your partner, and the spin cues."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
-"every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
-"every player. {resets}"
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "Spoken call-outs: on. The game also names each lantern's lane."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "Spoken call-outs: off. The lanterns play without names."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid "When on, the game also names each lantern's lane as it lights."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Clear your stars and ribbons, and start Snowfall Skate over? Best scores "
-"and settings are kept."
-msgstr ""
-
-#: games/snowfall-skate/src/lib.rs
-msgid ""
-"Clears your stars, ribbons and tallies. Best scores and challenges are kept."
-msgstr ""
-
 #: games/snowfall-skate/src/music.rs
 msgid "waltz-a"
 msgstr ""
@@ -81121,6 +81099,10 @@ msgstr ""
 
 #: games/snowfall-skate/src/play.rs games/winter-wonderland/src/count_run.rs
 msgid "midnight"
+msgstr ""
+
+#: games/snowfall-skate/src/play.rs games/snowfall-skate/src/public.rs
+msgid "Practice skate"
 msgstr ""
 
 #. placeholders: {sentence_start2}
@@ -81765,6 +81747,12 @@ msgid ""
 "Lanterns taken: {taken} of {passed_count}. Longest line: {best_line}."
 msgstr ""
 
+#. placeholders: {best_line}
+#. one sentence of a longer line
+#: games/snowfall-skate/src/play.rs
+msgid "Longest line: {best_line}."
+msgstr ""
+
 #. placeholders: {wrong}
 #: games/snowfall-skate/src/play.rs
 msgid "Taken out of order: {wrong}."
@@ -81944,6 +81932,268 @@ msgstr ""
 
 #: games/snowfall-skate/src/progress.rs
 msgid "lantern skate"
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs lang/names.txt
+msgid "Snowfall Skate"
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"A winter special. Skate a frozen pond at night, taking lanterns as they "
+"light, while the snow comes down. Play once, even in practice, to keep it "
+"all year."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Skate a frozen pond at night, taking lanterns as they light, while the snow "
+"comes down. The Frost Fair opens in winter."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Snowfall Skate is yours to keep. After the winter, it moves to the Cozy "
+"games."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"A winter special. Skate a frozen pond at night, taking lanterns as they "
+"light, while the snow comes down."
+msgstr ""
+
+#. placeholders: {title}
+#: games/snowfall-skate/src/public.rs
+msgid "{title}: locked."
+msgstr ""
+
+#. placeholders: {points_words}
+#: games/snowfall-skate/src/public.rs
+msgid "The Frost Fair: best {points_words}."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "The Frost Fair: not skated yet."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "1 Frost Fair ribbon"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "Frost Fair ribbons"
+msgstr ""
+
+#. placeholders: {n}
+#: games/snowfall-skate/src/public.rs
+msgid "{n} Frost Fair ribbons"
+msgstr ""
+
+#. placeholders: {b}, {LANTERN_PAIRS}, {whole_tunes}
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Lantern skate: best {b} of {LANTERN_PAIRS} in order, the whole tune "
+"{whole_tunes} times."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "Lantern skate: not skated yet."
+msgstr ""
+
+#. placeholders: {stars_words}, {join}, {fair}, {lanterns}
+#: games/snowfall-skate/src/public.rs
+msgid "Records. {stars_words} in all. {join} {fair} {lanterns}"
+msgstr ""
+
+#. placeholders: {stars_words}
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "{stars_words} in all."
+msgstr ""
+
+#. placeholders: {cracks}
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "Cracks in the ice: {cracks}."
+msgstr ""
+
+#. placeholders: {lanterns}
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "Lanterns taken: {lanterns}."
+msgstr ""
+
+#. placeholders: {spins}
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "Spins landed: {spins}."
+msgstr ""
+
+#. placeholders: {format}, {lanterns}, {best_line}, {spins}, {drifts}, {cracks}, {sentence_start}
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"{format}. Lanterns taken: {lanterns}. Longest line: {best_line}. Spins "
+"landed: {spins}. Drifts: {drifts}. Cracks in the ice: {cracks}. "
+"{sentence_start}."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "1 skate"
+msgstr ""
+
+#. placeholders: {n}
+#: games/snowfall-skate/src/public.rs
+msgid "{n} skates"
+msgstr ""
+
+#. placeholders: {open}, {stars_words}
+#: games/snowfall-skate/src/public.rs
+msgid "Choose a pond, {open} of 3 open, {stars_words}"
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "Every pond with its stars and best. A star on one opens the next."
+msgstr ""
+
+#. placeholders: {LANTERN_ROW}, {n}, {LANTERN_PAIRS}
+#: games/snowfall-skate/src/public.rs
+msgid "{LANTERN_ROW}, {n} of {LANTERN_PAIRS} tonight"
+msgstr ""
+
+#. placeholders: {LANTERN_ROW}
+#: games/snowfall-skate/src/public.rs
+msgid "{LANTERN_ROW}, tonight's lanterns"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "Take the first lit of each pair."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "{sentence_start} in pairs, the same for everyone tonight."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"{sentence_start} in pairs, the same for everyone tonight. Take the first "
+"lit of each pair."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"The lantern skate is lit every evening, from 4 in the afternoon to 9 at "
+"night, by your clock."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "Lanterns in pairs, every evening by your clock."
+msgstr ""
+
+#. placeholders: {FAIR_ROW}, {points_words}
+#: games/snowfall-skate/src/public.rs
+msgid "{FAIR_ROW}, best {points_words}"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "The long skate down the frozen river, past the stalls."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"The long skate down the frozen river, past the stalls. {sentence_start} on "
+"the day earns this winter's ribbon."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid "{sentence_start} on the day earns this winter's ribbon."
+msgstr ""
+
+#. placeholders: {fair_date_words}
+#: games/snowfall-skate/src/public.rs
+msgid "The Frost Fair opens on {fair_date_words}."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"The river freezes once a winter for the fair, and you skate it for a ribbon."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "Skate the village pond to midnight and the fireworks."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"The midnight skate opens at 11 at night on New Year's Eve, by your clock, "
+"until 1 in the morning."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "Skate to midnight on New Year's Eve."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"The village pond, slowly, with no snow and nothing scored. Every lantern is "
+"named."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Your stars and bests on every pond, the Frost Fair and the lantern skate, "
+"your tallies, and your challenge results."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Plays the lanterns, the drifts, the thin ice, your partner and the spin."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
+"every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
+"every player. {resets}"
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "Spoken call-outs: on. The game also names each lantern's lane."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "Spoken call-outs: off. The lanterns play without names."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid "When on, the game also names each lantern's lane as it lights."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Clear your stars and ribbons, and start Snowfall Skate over? Best scores "
+"and settings are kept."
+msgstr ""
+
+#: games/snowfall-skate/src/public.rs
+msgid ""
+"Clears your stars, ribbons and tallies. Best scores and challenges are kept."
 msgstr ""
 
 #: games/snowfall-skate/src/rules.rs
@@ -82547,6 +82797,22 @@ msgstr ""
 msgid ""
 "Asking for the same line over and over stops pausing the descent after a "
 "while."
+msgstr ""
+
+#: games/soft-landing/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the lander keeps going while a line plays. A change applies from "
+"your next flight. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+#: games/soft-landing/help.md
+msgid "Turn it off and the lander keeps going while a line plays."
+msgstr ""
+
+#: games/soft-landing/help.md
+msgid "A change applies from your next flight."
 msgstr ""
 
 #: games/soft-landing/help.md
@@ -84617,6 +84883,21 @@ msgstr ""
 
 #: games/sonar-dive/help.md
 msgid "Asking for a line over and over stops pausing after a while."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the sea keeps going while a line plays. A change applies from your "
+"next dive. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid "Turn it off and the sea keeps going while a line plays."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid "A change applies from your next dive."
 msgstr ""
 
 #: games/sonar-dive/help.md
@@ -91119,6 +91400,22 @@ msgstr ""
 
 #: games/tide-pools/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the shore keeps going while a line plays. A change applies from "
+"your next trip. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/tide-pools/help.md
+msgid "Turn it off and the shore keeps going while a line plays."
+msgstr ""
+
+#: games/tide-pools/help.md
+msgid "A change applies from your next trip."
+msgstr ""
+
+#: games/tide-pools/help.md
+msgid ""
 "Pace in Settings adjusts how fast the shore runs between relaxed, normal, "
 "and quick. Normal is the default and sits slightly slower than quick, while "
 "relaxed runs at half speed. Creature timing, gather windows, and the tide "
@@ -94005,6 +94302,17 @@ msgstr ""
 
 #: games/tightrope/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the wire keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid "Turn it off and the wire keeps going while a line plays."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid ""
 "Pace in Settings controls how fast the wire runs: relaxed, normal, or "
 "quick. Normal is the default and sits a little slower than quick. Quick is "
 "the fastest, and relaxed runs at half speed. Your balance, wind, pigeons, "
@@ -96101,6 +96409,18 @@ msgstr ""
 
 #: games/winter-wonderland/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and Gift Sort keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/winter-wonderland/help.md
+msgid "Turn it off and Gift Sort keeps going while a line plays."
+msgstr ""
+
+#: games/winter-wonderland/help.md
+msgid ""
 "Pace in Settings applies only to Gift Sort and sets how fast the belt runs: "
 "relaxed, normal, or quick. Normal is the default and sits a little slower "
 "than quick. Quick is the fastest, and relaxed runs at half speed. The Wish "
@@ -98149,6 +98469,16 @@ msgstr ""
 #. placeholders: {bonus}
 #: games/winter-wonderland/src/desk_run.rs
 msgid " No wrong boxes: {bonus} bonus points."
+msgstr ""
+
+#. placeholders: {bonuses}
+#: games/winter-wonderland/src/desk_run.rs
+msgid " No wrong boxes: {bonuses} bonus points."
+msgstr ""
+
+#. placeholders: {bonuses}
+#: games/winter-wonderland/src/desk_run.rs
+msgid " {bonuses} bonus points for stacks with no wrong boxes."
 msgstr ""
 
 #: games/winter-wonderland/src/desk_run.rs
