@@ -3,6 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Period, ScoreResult, StatusKey};
@@ -181,9 +182,15 @@ impl Tower {
             String::new()
         };
         format!(
-            "{} and {r} move between places. {} and {d} change the bell. {p} rings the row, {t} plays it back. {s} gives the status, {rep} the row log{hint}. F1 helps, Escape pauses.",
+            "{} and {r} move between places. {} and {d} change the bell. {} rings the row, {t} plays it back. {} gives the status, {rep} the row log{hint}. {}",
             sentence_start(&l),
-            sentence_start(&u)
+            sentence_start(&u),
+            sentence_start(&p),
+            sentence_start(&s),
+            ctx.keys_or_touch(
+                "F1 helps, Escape pauses.",
+                "A two-finger flick up helps, and a two-finger flick down pauses."
+            ),
         )
     }
 
@@ -387,6 +394,11 @@ impl Tower {
     fn stinger(&self, ctx: &mut Ctx<Parlor>, solved: bool) {
         ctx.audio.set_bed(None);
         let key = if solved { sound::SOLVED } else { sound::LOST };
+        ctx.haptic(if solved {
+            Haptic::Success
+        } else {
+            Haptic::Failure
+        });
         ctx.audio.play_music(Some(key), false);
     }
 
@@ -567,6 +579,10 @@ impl State<Parlor> for Tower {
         TOWER_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         sound::tower_bed(ctx);
         let intro = self.intro();
@@ -580,7 +596,11 @@ impl State<Parlor> for Tower {
             // Knocks and taps were taught on the first peal.
             self.taught.insert(TAUGHT_KNOCK);
             self.taught.insert(TAUGHT_TAP);
-            ctx.say_queued("F1 lists the controls.");
+            let more = ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "A two-finger flick up lists the controls.",
+            );
+            ctx.say_queued(more);
         } else {
             let c = self.controls(ctx);
             ctx.say_queued(c);

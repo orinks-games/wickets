@@ -21,12 +21,11 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `pools`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, u, d, p) = (
+    let (l, r, u, d) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
         k(ParlorAction::Up),
         k(ParlorAction::Down),
-        k(ParlorAction::Primary),
     );
 
     let lean = pools.step(
@@ -41,7 +40,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
 
     let gather = pools.step(
         format!(
-            "An anemone lives in this pool. Press {p} right after it calls to gather it."
+            "An anemone lives in this pool. {} right after it calls to gather it.",
+            ctx.control_prompt(ParlorAction::Primary)
         ),
         |s: &OutingScreen, _| {
             s.outing
@@ -72,7 +72,11 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
     .step(lean)
     .step(gather)
     .step(shy)
-    .outro(
-        "On a real trip, you gather until the tide comes back in, and everything you find comes home to your aquarium. These practice creatures stay in their pools. Press F1 anytime for the rest of the controls.",
-    )
+    .outro(format!(
+        "On a real trip, you gather until the tide comes back in, and everything you find comes home to your aquarium. These practice creatures stay in their pools. {}",
+        ctx.keys_or_touch(
+            "Press F1 anytime for the rest of the controls.",
+            "Flick up with two fingers anytime for the rest of the controls.",
+        )
+    ))
 }
