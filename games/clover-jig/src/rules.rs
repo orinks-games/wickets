@@ -395,6 +395,10 @@ pub struct Dance {
     pub bonus: u32,
     pub luck: u32,
     pub clover: bool,
+    /// Extra milliseconds a step stays open after its window, for a step
+    /// that is reported late (a double tap is known only once no third
+    /// tap follows).
+    pub grace_ms: i64,
 }
 
 impl Dance {
@@ -417,6 +421,7 @@ impl Dance {
             bonus: 0,
             luck: 0,
             clover: false,
+            grace_ms: 0,
         }
     }
 
@@ -594,7 +599,7 @@ impl Dance {
                     });
                     return;
                 }
-                if beat_at + WINDOW_MS < now {
+                if beat_at + WINDOW_MS + self.grace_ms < now {
                     self.judged[i] = Some(Judgment::Missed);
                     self.streak = 0;
                     out.push(Ev::Missed {
@@ -618,6 +623,12 @@ impl Dance {
 
     /// The player dances `step` now.
     pub fn press(&mut self, step: Step) -> Vec<Ev> {
+        self.press_late(step, 0)
+    }
+
+    /// A step reported `late_ms` after the player made it, judged at the
+    /// moment it was made.
+    pub fn press_late(&mut self, step: Step, late_ms: i64) -> Vec<Ev> {
         let mut out = Vec::new();
         if self.ended || self.counting_in() {
             out.push(Ev::Stray(step));
@@ -638,9 +649,10 @@ impl Dance {
             }
             return out;
         }
+        let now = self.now - late_ms;
         let near = (self.first_open..self.plan.calls.len())
             .filter(|&i| self.judged[i].is_none())
-            .map(|i| (i, self.now - self.time_of(self.plan.calls[i].beat as i64)))
+            .map(|i| (i, now - self.time_of(self.plan.calls[i].beat as i64)))
             .take_while(|&(_, off)| off >= -WINDOW_MS)
             .filter(|&(_, off)| off.abs() <= WINDOW_MS)
             .min_by_key(|&(_, off)| off.abs());
@@ -881,8 +893,13 @@ impl Run {
 
     /// The player dances `step`.
     pub fn press(&mut self, step: Step) -> Vec<Ev> {
+        self.press_late(step, 0)
+    }
+
+    /// A step reported `late_ms` after the player made it.
+    pub fn press_late(&mut self, step: Step, late_ms: i64) -> Vec<Ev> {
         match self.phase {
-            Phase::Dancing => self.dance.press(step),
+            Phase::Dancing => self.dance.press_late(step, late_ms),
             _ => vec![Ev::Stray(step)],
         }
     }
