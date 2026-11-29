@@ -168,6 +168,9 @@ pub struct RunScreen {
     /// Only key lines and lines the player asks for hold the clock, or the
     /// drops would stop at every step and every catch.
     passing: bool,
+    /// Whether the voice was quiet at the start of this frame, with no line
+    /// that holds said since: a line queued now waits behind nothing.
+    voice_quiet: bool,
 }
 
 impl RunScreen {
@@ -194,6 +197,7 @@ impl RunScreen {
             score: Score::new(),
             run_clock: RunClock::default(),
             passing: false,
+            voice_quiet: true,
         }
     }
 
@@ -227,6 +231,7 @@ impl RunScreen {
         let text = text.into();
         self.busy_until = self.clock + speech_secs(&text);
         self.passing = false;
+        self.voice_quiet = false;
         ctx.say(text.clone());
         self.last = text;
     }
@@ -236,6 +241,7 @@ impl RunScreen {
         let text = text.into();
         self.busy_until = self.busy_until.max(self.clock) + speech_secs(&text);
         self.passing = false;
+        self.voice_quiet = false;
         ctx.say_queued(text.clone());
         self.last = text;
     }
@@ -256,7 +262,11 @@ impl RunScreen {
     /// it. A `queued` line passes only when nothing that holds is ahead of
     /// it, so a key line still being said keeps its hold.
     fn pass_on(&mut self, queued: bool) {
-        if !queued || self.passing || (self.busy_until <= self.clock && !self.run_clock.held()) {
+        if !queued
+            || self.passing
+            || self.voice_quiet
+            || (self.busy_until <= self.clock && !self.run_clock.held())
+        {
             self.passing = true;
         }
     }
@@ -276,6 +286,7 @@ impl RunScreen {
     /// The next line is a key line: it holds the clock in full.
     fn hold_next(&mut self) {
         self.passing = false;
+        self.voice_quiet = false;
         self.run_clock.reset();
     }
 
@@ -978,13 +989,12 @@ impl State<Parlor> for RunScreen {
             self.run_clock.game_dt(ctx, dt);
             dt
         } else {
-            if self.passing {
-                if ctx.speech_busy() {
-                    // Passing speech: the meadow falls on through it.
-                    self.run_clock.bypass();
-                } else {
-                    self.passing = false;
-                }
+            self.voice_quiet = !ctx.speech_busy();
+            if self.voice_quiet {
+                self.passing = false;
+            } else if self.passing {
+                // Passing speech: the meadow falls on through it.
+                self.run_clock.bypass();
             }
             self.run_clock.game_dt(ctx, dt)
         };

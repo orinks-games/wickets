@@ -254,6 +254,56 @@ fn a_step_or_a_bank_during_a_hold_applies_at_once() {
     assert!(s.borrow().run.score > score);
 }
 
+/// A fast voice finishes a bank's line well before its estimated length.
+/// Drop calls and catch counts queued in that gap pass too: the tester saw
+/// "Egg, lane 2." stop the drops a few seconds after a bank.
+#[test]
+fn passing_lines_after_a_bank_still_pass() {
+    let (mut h, s) = playing(Mode::Meadow, Pace::Quick);
+    let mut heard = h.spoken().len();
+    let mut age = 0.0;
+    let mut checked = 0;
+    for _ in 0..4000 {
+        if s.borrow().run.phase != Phase::Playing {
+            break;
+        }
+        let (lane, cart, held, next) = {
+            let b = s.borrow();
+            let next = b.run.falling.first().map(|f| f.lane);
+            (b.run.lane, b.run.cart_lane(), b.run.basket.len(), next)
+        };
+        if held > 0 && lane == cart {
+            h.press(Key::Space);
+        } else if held >= 2 {
+            h.press(if cart > lane { Key::Right } else { Key::Left });
+        } else if let Some(next) = next {
+            if next != lane {
+                h.press(if next > lane { Key::Right } else { Key::Left });
+            }
+        }
+        tick(&mut h, &s, 0.05);
+        let spoken = h.spoken();
+        if spoken.len() > heard {
+            heard = spoken.len();
+            age = 0.0;
+        }
+        let line = spoken.last().cloned().unwrap_or_default();
+        let passing = line.contains(", lane ")
+            || line.ends_with("in the basket.")
+            || line.starts_with("Streak");
+        if passing && h.app.ctx.speech_busy() {
+            checked += 1;
+            assert!(!s.borrow().run_clock.held(), "{line:?} held the clock");
+        }
+        // A quick voice: every line is done a third of a second in.
+        age += 0.05;
+        if age >= 0.3 {
+            quiet(&mut h);
+        }
+    }
+    assert!(checked > 20, "checked {checked} passing frames");
+}
+
 /// A tester's report: "everything just freezes every few seconds". A step,
 /// a bank, a drop call, a catch count or a streak is said in passing: the
 /// drops keep falling and the clock keeps running while it is said.
