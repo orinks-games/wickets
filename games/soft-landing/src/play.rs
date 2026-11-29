@@ -3,6 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, Sound, State, UiSound, Vec3};
 use parlor_core::challenges::today;
 use parlor_core::menus::{self, labels, Back, Leave, Results};
@@ -157,6 +158,12 @@ impl Descent {
         ctx.control_name(action)
     }
 
+    /// Whether the engine control is down: the primary key, or the
+    /// engine's touch and hold.
+    fn engine_held(ctx: &Ctx<Parlor>) -> bool {
+        ctx.action_held(ParlorAction::Primary) || ctx.held_gesture() == Some(ENGINE)
+    }
+
     fn hints_allowed(&self) -> bool {
         self.job.as_ref().is_none_or(|j| j.plan.hints)
     }
@@ -207,14 +214,15 @@ impl Descent {
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         format!(
-            "Hold {} to fire the main engine, and let go to fall. {} asks for a call-out. {} and {} change how often altitude is called. {} speaks the status, {} repeats the last call-out, {} gives a hint, and Escape pauses.",
-            k(ParlorAction::Primary),
+            "{} to fire the main engine, and let go to fall. {} asks for a call-out. {} and {} change how often altitude is called. {} speaks the status, {} repeats the last call-out, and {} gives a hint. {}",
+            sentence_start(&engine_hold(ctx)),
             sentence_start(&k(ParlorAction::Secondary)),
             sentence_start(&k(ParlorAction::Up)),
             k(ParlorAction::Down),
             sentence_start(&k(ParlorAction::Status)),
             k(ParlorAction::Repeat),
-            k(ParlorAction::Hint)
+            k(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape pauses.", "Flick down with two fingers to pause.")
         )
     }
 
@@ -337,6 +345,7 @@ impl Descent {
                 "{} Then fall freely, and burn near the pad.",
                 self.start_prompt(ctx)
             ),
+            Advice::Climbing if ctx.uses_touch() => "You are climbing. Let go.".to_string(),
             Advice::Climbing => format!("You are climbing. Let go of {p}."),
             Advice::Steady => {
                 "Speed is safe. Burn briefly only when the game says Too fast.".to_string()
@@ -467,6 +476,7 @@ impl Descent {
                 Ev::FuelOut => {
                     self.clock.reset();
                     ctx.play_ui(UiSound::Error);
+                    ctx.haptic(Haptic::Warning);
                     ctx.say("Fuel out. The engine is dead.");
                 }
                 Ev::FuelLow(pct) => {
@@ -520,6 +530,11 @@ impl Descent {
                 }
                 Ev::Touchdown(outcome) => {
                     self.stop_loops(ctx);
+                    ctx.haptic(if outcome.landed() {
+                        Haptic::Success
+                    } else {
+                        Haptic::Failure
+                    });
                     sound::play(
                         ctx,
                         if outcome.landed() {
@@ -827,6 +842,18 @@ pub fn after_challenge(period: Period, summary: String, pages: Vec<String>) -> R
     )
 }
 
+/// The engine on a touch screen: touch and hold fires it until you let go.
+pub const ENGINE: Gesture = Gesture::TOUCH_AND_HOLD;
+
+/// The engine control mid-sentence: "hold Space" or "touch and hold".
+pub fn engine_hold(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        ENGINE.spoken()
+    } else {
+        format!("hold {}", ctx.control_name(ParlorAction::Primary))
+    }
+}
+
 impl State<Parlor> for Descent {
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
@@ -834,6 +861,10 @@ impl State<Parlor> for Descent {
 
     fn name(&self) -> &'static str {
         PLAY_NAME
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -906,8 +937,14 @@ impl State<Parlor> for Descent {
             menus::pause(ctx, HELP, self.leave());
             return;
         }
-        self.clock.asked_by(action);
+        let engine = event.as_gesture() == Some(ENGINE);
+        if engine {
+            self.clock.asked_by(Some(ParlorAction::Primary));
+        } else {
+            self.clock.asked_by(action);
+        }
         match action {
+            _ if engine && !self.flight.started() => self.start(ctx),
             Some(ParlorAction::Primary) => {
                 if !self.flight.started() {
                     self.start(ctx);
@@ -943,7 +980,7 @@ impl State<Parlor> for Descent {
             }
             return;
         }
-        let held = ctx.action_held(ParlorAction::Primary);
+        let held = Self::engine_held(ctx);
         if !held {
             self.await_release = false;
         }
