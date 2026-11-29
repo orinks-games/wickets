@@ -1,6 +1,6 @@
 # Wicket's on iPhone and iPad
 
-Wicket's builds for iOS with `hearken release wickets --ios` (see Hearken's
+Wicket's builds for iOS with `hearken release --ios` (see Hearken's
 `docs/ios.md` and `docs/touch.md`). This page is the gesture scheme every
 screen and every game follows, so a player learns it once.
 `docs/ios-testflight.md` covers TestFlight builds.
@@ -194,10 +194,16 @@ flick down pauses. `crates/wickets/tests/touch.rs` and the gesture tests in
 ```sh
 rustup target add aarch64-apple-ios aarch64-apple-ios-sim
 python3 tools/overlay.py            # with the overlay checked out
-hearken release wickets --ios --udid=<UDID>
+hearken release --ios --udid=<UDID>
 ```
 
-Check what was said in `session.log` in the app's data folder
+`hearken release` seals the records, so it needs the seal key as a desktop
+release does (`docs/releasing.md`). On a machine without the key, set
+`seal = false` and take out `seal-id` in `crates/wickets/Cargo.toml` for the
+Simulator build, and do not commit that.
+
+Check what was said in `Library/Application Support/Wickets/session.log`
+in the app's data folder
 (`xcrun simctl get_app_container <UDID> net.orinks.wickets data`), not on
 the screen. If the Simulator's sound device stops the app, launch with
 `SIMCTL_CHILD_ECHO_PARLOR_AUDIO_BACKEND=silent` and

@@ -47,7 +47,7 @@ Upload runs wait for each other; a run in flight is never cancelled.
 4. Imports the Apple Distribution certificate into a keychain made for the
    run, and stops unless it holds an `Apple Distribution` identity of team
    GANLL6R3Q9.
-5. Runs `hearken release wickets --ios` with `WICKETS_CHANNEL=beta`, and
+5. Runs `hearken release --ios` with `WICKETS_CHANNEL=beta`, and
    `--upload` on an upload run. Hearken finds the active App Store profile
    for the bundle ID that names the certificate, and makes a profile only
    when none is active. It never makes or revokes a certificate.
@@ -97,7 +97,7 @@ upload builds.
 ```sh
 rustup target add aarch64-apple-ios
 python3 tools/overlay.py
-WICKETS_MODE=full WICKETS_CHANNEL=beta hearken release wickets --ios \
+WICKETS_MODE=full WICKETS_CHANNEL=beta hearken release --ios \
   --sign-identity="Apple Distribution: Joshua Tubbs (GANLL6R3Q9)" --profile=Wickets.mobileprovision
 ```
 

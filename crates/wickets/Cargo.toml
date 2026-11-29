@@ -122,7 +122,7 @@ hearken = { workspace = true, features = ["discord"] }
 # The iPhone and iPad app (docs/ios.md) takes its name and bundle ID from
 # the table above.
 [package.metadata.hearken.ios]
-icon = "ios/icon.png"
+icon = "crates/wickets/ios/icon.png"
 
 [build-dependencies]
 wickets-content = { path = "../wickets-content" }

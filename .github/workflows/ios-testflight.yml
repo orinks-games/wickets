@@ -224,7 +224,7 @@ jobs:
           [ -z "$BUILD_NUMBER_INPUT" ] || flags+=(--build="$BUILD_NUMBER_INPUT")
           [ "$UPLOAD" != true ] || flags+=(--upload)
           # macOS bash 3.2 treats an empty array as unset.
-          hearken release wickets --ios ${flags[@]+"${flags[@]}"}
+          hearken release --ios ${flags[@]+"${flags[@]}"}
           ipa="$(ls dist/wickets-*-ios.ipa | head -n1)"
           test -f "$ipa"
           # The signed app must carry this app's bundle id and team.
