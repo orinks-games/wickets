@@ -227,7 +227,7 @@ impl EveningScreen {
         let d = ctx.control_name(ParlorAction::Down);
         let p = ctx.control_name(ParlorAction::Primary);
         let t = ctx.control_name(ParlorAction::Secondary);
-        let s = ctx.control_name(ParlorAction::Status);
+        let s = sentence_start(&ctx.control_name(ParlorAction::Status));
         let h = ctx.control_name(ParlorAction::Hint);
         let rep = ctx.control_name(ParlorAction::Repeat);
         let tab = format!("{} sets the jar free.", sentence_start(&t));

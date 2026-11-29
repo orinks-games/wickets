@@ -97,7 +97,7 @@ impl Night {
         let p = ctx.control_name(ParlorAction::Primary);
         let l = ctx.control_name(ParlorAction::Left);
         let r = ctx.control_name(ParlorAction::Right);
-        let s = ctx.control_name(ParlorAction::Status);
+        let s = sentence_start(&ctx.control_name(ParlorAction::Status));
         let h = ctx.control_name(ParlorAction::Hint);
         format!(
             "{} with each flash brings a straggler back into step. {} and {r} say how many are out of step on each side. {s} for status, {h} for the rhythm. {}",
