@@ -42,27 +42,22 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
         "Taking lanterns one after another builds a line, adding 1 more point each time up to 5 points. Take 3 lanterns in a row.",
         |s: &SkateScreen, _| (s.skate.line >= 3).then(|| "A line of 3.".to_string()),
     );
-    // A drift passed before the step began does not count.
-    let cleared_before = Rc::new(Cell::new(None::<u32>));
+    // Only a drift first heard after the step begins counts.
+    let heard_before = Rc::new(Cell::new(u32::MAX));
     let drift = pond
         .step(
             "Snow drifts sit on the ice between some lanterns, slowing you down and breaking your line if you hit them. Lean around the next drift you meet.",
             {
-                let before = Rc::clone(&cleared_before);
+                let before = Rc::clone(&heard_before);
                 move |s: &SkateScreen, _| {
-                    let cleared = s.skate.tally.patches_cleared;
-                    let from = *before.get().get_or_insert(cleared);
-                    before.set(Some(from));
-                    (cleared > from).then(|| "Clear of the drift.".to_string())
+                    (s.skate.tally.last_drift_cleared > before.get())
+                        .then(|| "Clear of the drift.".to_string())
                 }
             },
         )
         .start({
             let pond = pond.clone();
-            move |_| {
-                let now = pond.with(|s| s.skate.tally.patches_cleared);
-                cleared_before.set(Some(now));
-            }
+            move |_| heard_before.set(pond.with(|s| s.skate.tally.drifts_heard))
         });
     let spin = pond.step(
         format!(

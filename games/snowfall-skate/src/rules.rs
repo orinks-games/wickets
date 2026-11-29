@@ -582,6 +582,10 @@ pub struct Tally {
     pub best_line: u32,
     /// Points from spins.
     pub spin_points: u32,
+    /// Drifts heard so far, and which of them (counted from 1) was the
+    /// last one skated clear of: the tutorial waits for a new one.
+    pub drifts_heard: u32,
+    pub last_drift_cleared: u32,
 }
 
 /// A skate in progress.
@@ -600,6 +604,8 @@ pub struct Skate {
     lit: Vec<bool>,
     patch_heard: Vec<bool>,
     patch_done: Vec<bool>,
+    /// Drifts passed, hit or not, counted the same way as heard ones.
+    drifts_passed: u32,
     stall_heard: Vec<bool>,
     cover: Cover,
     started: bool,
@@ -627,6 +633,7 @@ impl Skate {
             lit: Vec::new(),
             patch_heard: Vec::new(),
             patch_done: Vec::new(),
+            drifts_passed: 0,
             stall_heard: Vec::new(),
             cover: Cover::Clear,
             started: false,
@@ -665,6 +672,8 @@ impl Skate {
         ));
         next.x = self.x;
         next.tally = self.tally;
+        // Drifts heard on the last loop but not yet passed are gone.
+        next.drifts_passed = self.tally.drifts_heard;
         next.started = true;
         *self = next;
     }
@@ -834,14 +843,23 @@ impl Skate {
             let p = self.course.patches[i];
             if !self.patch_heard[i] && now >= p.heard_at() {
                 self.patch_heard[i] = true;
+                if p.kind == PatchKind::Drift {
+                    self.tally.drifts_heard += 1;
+                }
                 evs.push(Ev::PatchHeard { patch: i });
             }
             if self.patch_done[i] || now < p.at {
                 continue;
             }
             self.patch_done[i] = true;
+            if p.kind == PatchKind::Drift {
+                self.drifts_passed += 1;
+            }
             if !p.under(self.x) {
                 self.tally.patches_cleared += 1;
+                if p.kind == PatchKind::Drift {
+                    self.tally.last_drift_cleared = self.drifts_passed;
+                }
                 evs.push(Ev::PatchClear { patch: i });
                 continue;
             }

@@ -214,3 +214,18 @@ fn snow_lines_never_come_round_a_few_seconds_apart() {
         }
     }
 }
+
+#[test]
+fn each_drift_cleared_is_counted_in_the_order_heard() {
+    let (s, _) = bot(Course::new(ponds::PRACTICE, 7, Vec::new()), false);
+    let drifts = s
+        .course
+        .patches
+        .iter()
+        .filter(|p| p.kind == snowfall_skate::rules::PatchKind::Drift)
+        .count() as u32;
+    assert!(drifts > 0);
+    assert_eq!(s.tally.drifts_heard, drifts, "{:?}", s.tally);
+    // The bot clears them all, so the last one cleared is the last heard.
+    assert_eq!(s.tally.last_drift_cleared, drifts, "{:?}", s.tally);
+}
