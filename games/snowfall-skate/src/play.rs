@@ -146,6 +146,8 @@ pub struct SkateScreen {
     last: Option<String>,
     auto: Option<Auto>,
     laps: bool,
+    /// The lane last named while leaning, in practice.
+    lane_named: Option<i32>,
     lapped: bool,
     last_lean: i32,
     at_bank: bool,
@@ -214,6 +216,7 @@ impl SkateScreen {
             last: None,
             auto: None,
             laps: false,
+            lane_named: None,
             lapped: false,
             last_lean: 0,
             at_bank: false,
@@ -1574,6 +1577,13 @@ impl State<Parlor> for SkateScreen {
         }
         if self.skate.started() && self.skate.ended().is_none() {
             let bank = self.skate.x.abs() >= BANK - 0.5;
+            // Practice names each lane as a lean crosses into it, so the
+            // player learns where the lanes are.
+            let lane = nearest_lane(self.skate.x);
+            if self.practice() && lean != 0 && !bank && self.lane_named.is_some_and(|l| l != lane) {
+                ctx.say(sentence_start(lane_words(lane)));
+            }
+            self.lane_named = Some(lane);
             if bank && !self.at_bank {
                 ctx.say("The bank.");
             }

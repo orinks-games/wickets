@@ -142,7 +142,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     let mut heard = Heard::default();
     let bank = table.step(
         format!(
-            "Press {p} to stay in for another roll and grow the pot, or press {t} to bank what the table holds and stand until the next landing. On your first night, press {t} twice to confirm your first bank. Roll once more, then bank."
+            "A 1 on either die ends the landing, and everyone still seated loses what the table holds. Press {p} to stay in for another roll and grow the pot, or press {t} to bank what the table holds and stand until the next landing. On your first night, press {t} twice to confirm your first bank. Roll once more, then bank."
         ),
         move |s: &TableScreen, ctx| {
             let banked = s.table.night.you().banked.is_some();
@@ -158,7 +158,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     .start(move |_ctx| first.set(false));
 
     let one_prompt = format!(
-        "A 1 on either die ends the landing, and everyone still seated loses what the table holds. {ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds anytime. You already banked, so wait for the 1."
+        "{ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds anytime. You already banked, so wait for the 1."
     );
     let wait = speech_secs(&one_prompt);
     let held = table.clone();

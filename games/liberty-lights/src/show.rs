@@ -344,9 +344,14 @@ impl Show {
                 } else {
                     format!("{} since the go", rules::seconds(ms))
                 };
+                // The lesson asks for more than its one-boom show holds.
+                let launched = if self.lesson {
+                    format!("Launched {}", self.round.launches.len())
+                } else {
+                    format!("Launched {} of {n}", self.round.launches.len())
+                };
                 format!(
-                    "Launched {} of {n}, {clock}. {} selected.",
-                    self.round.launches.len(),
+                    "{launched}, {clock}. {} selected.",
                     self.wheel.current().spoken().trim_end_matches('.')
                 )
             }
@@ -634,11 +639,15 @@ impl State<Parlor> for Show {
         vec![
             self.mode.title(),
             format!("{:?}", self.round.phase),
-            format!(
-                "Launched {} of {}",
-                self.round.launches.len(),
-                self.round.show.len()
-            ),
+            if self.lesson {
+                format!("Launched {}", self.round.launches.len())
+            } else {
+                format!(
+                    "Launched {} of {}",
+                    self.round.launches.len(),
+                    self.round.show.len()
+                )
+            },
         ]
     }
 

@@ -672,6 +672,10 @@ msgstr ""
 msgid "Press Enter to read this topic one page at a time."
 msgstr ""
 
+#: crates/parlor-core/src/help.rs
+msgid "Down for the next page, Enter for the rest."
+msgstr ""
+
 #. placeholders: {n}
 #: crates/parlor-core/src/help.rs
 msgid " {n} pages."
@@ -2217,6 +2221,35 @@ msgid "Every game plays with a keyboard or controller."
 msgstr ""
 
 #: crates/wickets/help.md
+msgid "Getting started"
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Story picks a few games for you each part of the day, and it is the easiest "
+"place to start. Play holds every game. Each game starts with a short "
+"tutorial. Controls, the last topic, lists every key."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Story picks a few games for you each part of the day, and it is the easiest "
+"place to start."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Play holds every game."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Each game starts with a short tutorial."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Controls, the last topic, lists every key."
+msgstr ""
+
+#: crates/wickets/help.md
 msgid "Moving around"
 msgstr ""
 
@@ -2259,6 +2292,24 @@ msgstr ""
 msgid ""
 "Every game's pause menu ends with Back to the lobby, keeping you inside the "
 "parlor."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Help works in pages too. Press Enter to open a topic, Up and Down to move "
+"through its pages, Left and Right to switch topics, Enter to read the rest "
+"of the topic, and Escape to return to the topic list."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Help works in pages too."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Press Enter to open a topic, Up and Down to move through its pages, Left "
+"and Right to switch topics, Enter to read the rest of the topic, and Escape "
+"to return to the topic list."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -2406,6 +2457,52 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid ""
+"Happening today sits right below Play in the lobby and shows how many game "
+"events are live. Inside, you find every game event on today, the story's "
+"Happening, and your daily, weekly, and monthly challenge progress in one "
+"list."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Happening today sits right below Play in the lobby and shows how many game "
+"events are live."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Inside, you find every game event on today, the story's Happening, and your "
+"daily, weekly, and monthly challenge progress in one list."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Press Enter on a game event to open that game's title screen, Enter on the "
+"story row to jump straight to the Happening in Story mode, or Enter on a "
+"challenge row to open that period's list. On a quiet day with no events, "
+"the top row names which game has the next one and when. In the lobby, H "
+"moves between Happening today and Help."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Press Enter on a game event to open that game's title screen, Enter on the "
+"story row to jump straight to the Happening in Story mode, or Enter on a "
+"challenge row to open that period's list."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"On a quiet day with no events, the top row names which game has the next "
+"one and when."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "In the lobby, H moves between Happening today and Help."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
 "Every game offers a daily, weekly, and monthly challenge with the same "
 "setup for every player. Open Challenges in the lobby to see them all in one "
 "place, along with what you have finished and your current streak. Each "
@@ -2457,141 +2554,6 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid "Challenge runs never overwrite your regular best scores."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Soundtrack in the lobby collects the music from Wicket's and every game, "
-"organized into one album each. Tracks unlock the first time they play "
-"during a game, so opening a game unlocks its title theme and playing "
-"further unlocks the rest."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Soundtrack in the lobby collects the music from Wicket's and every game, "
-"organized into one album each."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Tracks unlock the first time they play during a game, so opening a game "
-"unlocks its title theme and playing further unlocks the rest."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Press Enter on an album to browse its tracks, Enter to start a track, and "
-"Enter again to stop it. Play all shuffles every unlocked track, and a "
-"locked track says how to unlock it."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Press Enter on an album to browse its tracks, Enter to start a track, and "
-"Enter again to stop it."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Play all shuffles every unlocked track, and a locked track says how to "
-"unlock it."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"The lobby's time-of-day pieces, such as Small hours after midnight, are "
-"available right from the start and marked as not heard yet. Playing one "
-"here marks it as heard."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"The lobby's time-of-day pieces, such as Small hours after midnight, are "
-"available right from the start and marked as not heard yet."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid "Playing one here marks it as heard."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Every track plays the same way it does in the game. Songs built a voice at "
-"a time, like Lantern Lake's, come together in a fresh order each time, and "
-"Rooftop Garden's writes new tunes on the fly. The Sound check never unlocks "
-"soundtrack tracks."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid "Every track plays the same way it does in the game."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Songs built a voice at a time, like Lantern Lake's, come together in a "
-"fresh order each time, and Rooftop Garden's writes new tunes on the fly."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid "The Sound check never unlocks soundtrack tracks."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Games that compose music as you play, such as Rooftop Garden, Lantern Lake, "
-"or Tightrope, also save each run's song in a personal album named for the "
-"time of day and date. It replays the exact voices, timing, and fades from "
-"your run, with menus and pauses left out. Up to 30 songs are kept per game, "
-"and a run's results screen offers Make a sound file of this run's song. "
-"Keep your songs, under Sound in Settings, turns this off."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Games that compose music as you play, such as Rooftop Garden, Lantern Lake, "
-"or Tightrope, also save each run's song in a personal album named for the "
-"time of day and date."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"It replays the exact voices, timing, and fades from your run, with menus "
-"and pauses left out."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Up to 30 songs are kept per game, and a run's results screen offers Make a "
-"sound file of this run's song."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid "Keep your songs, under Sound in Settings, turns this off."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Once you have unlocked every track in an album, Export album saves the "
-"whole set as sound files. Shift and Enter on a single track exports that "
-"track alone. Files go into the Music folder inside your Wicket's folder, "
-"sorted by album name, and Escape cancels an export partway."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Once you have unlocked every track in an album, Export album saves the "
-"whole set as sound files."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid "Shift and Enter on a single track exports that track alone."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Files go into the Music folder inside your Wicket's folder, sorted by album "
-"name, and Escape cancels an export partway."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -2727,52 +2689,6 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid ""
-"Happening today sits right below Play in the lobby and shows how many game "
-"events are live. Inside, you find every game event on today, the story's "
-"Happening, and your daily, weekly, and monthly challenge progress in one "
-"list."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Happening today sits right below Play in the lobby and shows how many game "
-"events are live."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Inside, you find every game event on today, the story's Happening, and your "
-"daily, weekly, and monthly challenge progress in one list."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Press Enter on a game event to open that game's title screen, Enter on the "
-"story row to jump straight to the Happening in Story mode, or Enter on a "
-"challenge row to open that period's list. On a quiet day with no events, "
-"the top row names which game has the next one and when. In the lobby, H "
-"moves between Happening today and Help."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Press Enter on a game event to open that game's title screen, Enter on the "
-"story row to jump straight to the Happening in Story mode, or Enter on a "
-"challenge row to open that period's list."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"On a quiet day with no events, the top row names which game has the next "
-"one and when."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid "In the lobby, H moves between Happening today and Help."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
 "Story and event games, under Games in the lobby's Settings, choose which "
 "categories and games appear in Story mode and daily events. Use Left and "
 "Right on a category to toggle the whole group, or press Enter to open it "
@@ -2811,6 +2727,169 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid "Everything starts turned on, and at least one game stays on."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Stories, tutorials and results"
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Stories, tutorials, and results read one page at a time, and the game's "
+"clock pauses while you read. Press Enter to move on, Up and Down to step "
+"back or forward a page, R to repeat the current page, and Escape to skip to "
+"the end. On a results menu, S repeats the summary."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Stories, tutorials, and results read one page at a time, and the game's "
+"clock pauses while you read."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Press Enter to move on, Up and Down to step back or forward a page, R to "
+"repeat the current page, and Escape to skip to the end."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "On a results menu, S repeats the summary."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Soundtrack in the lobby collects the music from Wicket's and every game, "
+"organized into one album each. Tracks unlock the first time they play "
+"during a game, so opening a game unlocks its title theme and playing "
+"further unlocks the rest."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Soundtrack in the lobby collects the music from Wicket's and every game, "
+"organized into one album each."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Tracks unlock the first time they play during a game, so opening a game "
+"unlocks its title theme and playing further unlocks the rest."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Press Enter on an album to browse its tracks, Enter to start a track, and "
+"Enter again to stop it. Play all shuffles every unlocked track, and a "
+"locked track says how to unlock it."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Press Enter on an album to browse its tracks, Enter to start a track, and "
+"Enter again to stop it."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Play all shuffles every unlocked track, and a locked track says how to "
+"unlock it."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"The lobby's time-of-day pieces, such as Small hours after midnight, are "
+"available right from the start and marked as not heard yet. Playing one "
+"here marks it as heard."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"The lobby's time-of-day pieces, such as Small hours after midnight, are "
+"available right from the start and marked as not heard yet."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Playing one here marks it as heard."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Every track plays the same way it does in the game. Songs built a voice at "
+"a time, like Lantern Lake's, come together in a fresh order each time, and "
+"Rooftop Garden's writes new tunes on the fly. The Sound check never unlocks "
+"soundtrack tracks."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Every track plays the same way it does in the game."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Songs built a voice at a time, like Lantern Lake's, come together in a "
+"fresh order each time, and Rooftop Garden's writes new tunes on the fly."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "The Sound check never unlocks soundtrack tracks."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Games that compose music as you play, such as Rooftop Garden, Lantern Lake, "
+"or Tightrope, also save each run's song in a personal album named for the "
+"time of day and date. It replays the exact voices, timing, and fades from "
+"your run, with menus and pauses left out. Up to 30 songs are kept per game, "
+"and a run's results screen offers Make a sound file of this run's song. "
+"Keep your songs, under Sound in Settings, turns this off."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Games that compose music as you play, such as Rooftop Garden, Lantern Lake, "
+"or Tightrope, also save each run's song in a personal album named for the "
+"time of day and date."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"It replays the exact voices, timing, and fades from your run, with menus "
+"and pauses left out."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Up to 30 songs are kept per game, and a run's results screen offers Make a "
+"sound file of this run's song."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Keep your songs, under Sound in Settings, turns this off."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Once you have unlocked every track in an album, Export album saves the "
+"whole set as sound files. Shift and Enter on a single track exports that "
+"track alone. Files go into the Music folder inside your Wicket's folder, "
+"sorted by album name, and Escape cancels an export partway."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Once you have unlocked every track in an album, Export album saves the "
+"whole set as sound files."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Shift and Enter on a single track exports that track alone."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Files go into the Music folder inside your Wicket's folder, sorted by album "
+"name, and Escape cancels an export partway."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -2992,52 +3071,6 @@ msgid ""
 msgstr ""
 
 #: crates/wickets/help.md
-msgid "Stories, tutorials and results"
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Stories, tutorials, and results read one page at a time, and the game's "
-"clock pauses while you read. Press Enter to move on, Up and Down to step "
-"back or forward a page, R to repeat the current page, and Escape to skip to "
-"the end. On a results menu, S repeats the summary."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Stories, tutorials, and results read one page at a time, and the game's "
-"clock pauses while you read."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Press Enter to move on, Up and Down to step back or forward a page, R to "
-"repeat the current page, and Escape to skip to the end."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid "On a results menu, S repeats the summary."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Help works in pages too. Press Enter to open a topic, Up and Down to move "
-"through its pages, Left and Right to switch topics, Enter to read the rest "
-"of the topic, and Escape to return to the topic list."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid "Help works in pages too."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Press Enter to open a topic, Up and Down to move through its pages, Left "
-"and Right to switch topics, Enter to read the rest of the topic, and Escape "
-"to return to the topic list."
-msgstr ""
-
-#: crates/wickets/help.md
 msgid "Sounds"
 msgstr ""
 
@@ -3105,7 +3138,9 @@ msgstr ""
 msgid ""
 "Arrow keys: move, aim, or choose. Space: main action. Tab: second action. "
 "S: report your status, such as score and lives. R: repeat the last prompt "
-"or pattern. H: ask for a hint, when the game offers one."
+"or pattern. H: ask for a hint, when the game offers one. Escape: pause, or "
+"go back a screen. F1: help for this screen. F2: stop speech. Press S again "
+"for more status."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3130,6 +3165,22 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid "H: ask for a hint, when the game offers one."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Escape: pause, or go back a screen."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "F1: help for this screen."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "F2: stop speech."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Press S again for more status."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3343,6 +3394,10 @@ msgstr ""
 
 #: crates/wickets/src/happening.rs
 msgid "Return."
+msgstr ""
+
+#: crates/wickets/src/lobby.rs
+msgid "New here? Story picks games for you. F1 explains any row."
 msgstr ""
 
 #. placeholders: {game}, {event}
@@ -7933,6 +7988,11 @@ msgstr ""
 #. placeholders: {PLAY}
 #: games/belfry/src/public.rs
 msgid "{PLAY}, Village"
+msgstr ""
+
+#. placeholders: {PLAY}, {name}
+#: games/belfry/src/public.rs
+msgid "{PLAY}, {name}, the easier peal"
 msgstr ""
 
 #. placeholders: {name}
@@ -13446,10 +13506,6 @@ msgstr ""
 msgid ""
 "H: before a dance, preview every step with its call; during a dance, name "
 "the next step, its key, and how many beats away it is."
-msgstr ""
-
-#: games/clover-jig/help.md
-msgid "F2: stop speech."
 msgstr ""
 
 #: games/clover-jig/help.md
@@ -26404,10 +26460,6 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid "Escape: pause."
-msgstr ""
-
-#: games/freewheel/help.md
-msgid "F1: help for this screen."
 msgstr ""
 
 #: games/freewheel/help.md
@@ -53149,15 +53201,19 @@ msgstr ""
 msgid "{seconds} since the go"
 msgstr ""
 
-#. placeholders: {launches}, {n}, {clock}
-#. one sentence of a longer line
+#. placeholders: {launches}
 #: games/liberty-lights/src/show.rs
-msgid "Launched {launches} of {n}, {clock}."
+msgid "Launched {launches}"
 msgstr ""
 
-#. placeholders: {launches}, {n}, {clock}, {trim_end_matches}
+#. placeholders: {launches}, {n}
 #: games/liberty-lights/src/show.rs
-msgid "Launched {launches} of {n}, {clock}. {trim_end_matches} selected."
+msgid "Launched {launches} of {n}"
+msgstr ""
+
+#. placeholders: {launched}, {clock}, {trim_end_matches}
+#: games/liberty-lights/src/show.rs
+msgid "{launched}, {clock}. {trim_end_matches} selected."
 msgstr ""
 
 #. placeholders: {trim_end_matches}
@@ -53364,6 +53420,10 @@ msgstr ""
 msgid "Launch the boom first, with 1 or {control_name}."
 msgstr ""
 
+#: games/liberty-lights/src/tutorial.rs
+msgid "Launch each firework first."
+msgstr ""
+
 #. one sentence of a longer line
 #: games/liberty-lights/src/tutorial.rs
 msgid "Pay attention to when the boom goes up."
@@ -53429,39 +53489,26 @@ msgid ""
 "Each firework scores for the right kind, the right spot and accurate timing."
 msgstr ""
 
+#. placeholders: {digit}, {name}
+#: games/liberty-lights/src/tutorial.rs
+msgid "Press {digit} for a {name}."
+msgstr ""
+
+#: games/liberty-lights/src/tutorial.rs
+msgid "Press Enter when you are done launching."
+msgstr ""
+
 #: games/liberty-lights/src/tutorial.rs
 msgid ""
 "You are the director of the Fourth of July fireworks show. Each level plays "
 "a pattern, and you launch it back on beat. Try it out on a single boom"
 msgstr ""
 
-#. one sentence of a longer line
 #: games/liberty-lights/src/tutorial.rs
 msgid ""
-"Score 60 percent or higher to clear a level, press Enter when you are done "
-"launching, and visit the Practice room anytime to try every firework "
-"without scoring."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/liberty-lights/src/tutorial.rs
-msgid "There are four fireworks on keys 1 to 4."
-msgstr ""
-
-#. placeholders: {join}
-#: games/liberty-lights/src/tutorial.rs
-msgid ""
-"There are four fireworks on keys 1 to 4. {join} Starting at level 11, "
-"fireworks also launch on the left or right. Score 60 percent or higher to "
-"clear a level, press Enter when you are done launching, and visit the "
-"Practice room anytime to try every firework without scoring."
-msgstr ""
-
-#. placeholders: {join}
-#. one sentence of a longer line
-#: games/liberty-lights/src/tutorial.rs
-msgid ""
-"{join} Starting at level 11, fireworks also launch on the left or right."
+"Starting at level 11, fireworks also launch on the left or right. Score 60 "
+"percent or higher to clear a level, and visit the Practice room anytime to "
+"try every firework without scoring."
 msgstr ""
 
 #: games/little-rapids/help.md
@@ -67353,6 +67400,23 @@ msgid ""
 "sum on the table."
 msgstr ""
 
+#. one sentence of a longer line
+#: games/riverboat-dice/src/tutorial.rs
+msgid ""
+"A 1 on either die ends the landing, and everyone still seated loses what "
+"the table holds."
+msgstr ""
+
+#. placeholders: {p}, {t}
+#: games/riverboat-dice/src/tutorial.rs
+msgid ""
+"A 1 on either die ends the landing, and everyone still seated loses what "
+"the table holds. Press {p} to stay in for another roll and grow the pot, or "
+"press {t} to bank what the table holds and stand until the next landing. On "
+"your first night, press {t} twice to confirm your first bank. Roll once "
+"more, then bank."
+msgstr ""
+
 #. placeholders: {t}
 #. one sentence of a longer line
 #: games/riverboat-dice/src/tutorial.rs
@@ -67367,33 +67431,9 @@ msgid ""
 "bank what the table holds and stand until the next landing."
 msgstr ""
 
-#. placeholders: {p}, {t}
-#: games/riverboat-dice/src/tutorial.rs
-msgid ""
-"Press {p} to stay in for another roll and grow the pot, or press {t} to "
-"bank what the table holds and stand until the next landing. On your first "
-"night, press {t} twice to confirm your first bank. Roll once more, then "
-"bank."
-msgstr ""
-
 #. one sentence of a longer line
 #: games/riverboat-dice/src/tutorial.rs
 msgid "Roll once more, then bank."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/riverboat-dice/src/tutorial.rs
-msgid ""
-"A 1 on either die ends the landing, and everyone still seated loses what "
-"the table holds."
-msgstr ""
-
-#. placeholders: {ONE_ROLLS}, {u}
-#: games/riverboat-dice/src/tutorial.rs
-msgid ""
-"A 1 on either die ends the landing, and everyone still seated loses what "
-"the table holds. {ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds "
-"anytime. You already banked, so wait for the 1."
 msgstr ""
 
 #. one sentence of a longer line
@@ -67405,6 +67445,13 @@ msgstr ""
 #. one sentence of a longer line
 #: games/riverboat-dice/src/tutorial.rs
 msgid "{ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds anytime."
+msgstr ""
+
+#. placeholders: {ONE_ROLLS}, {u}
+#: games/riverboat-dice/src/tutorial.rs
+msgid ""
+"{ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds anytime. You "
+"already banked, so wait for the 1."
 msgstr ""
 
 #. placeholders: {kept}
@@ -75117,6 +75164,22 @@ msgstr ""
 msgid "Not {wrong}. {right}: {answer}"
 msgstr ""
 
+#. one sentence of a longer line
+#: games/signal-box/src/play.rs
+msgid "Derailed."
+msgstr ""
+
+#. placeholders: {words}, {open}
+#: games/signal-box/src/play.rs
+msgid "Derailed. {words} Try again: {open} opens the line."
+msgstr ""
+
+#. placeholders: {words}, {open}
+#. one sentence of a longer line
+#: games/signal-box/src/play.rs
+msgid "{words} Try again: {open} opens the line."
+msgstr ""
+
 #. placeholders: {trains_words}
 #. one sentence of a longer line
 #: games/signal-box/src/play.rs
@@ -75762,6 +75825,34 @@ msgstr ""
 #. placeholders: {TRAINS}
 #: games/signal-box/src/tutorial.rs
 msgid "{TRAINS} trains through."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/signal-box/src/tutorial.rs
+msgid "Answer each call before its time runs out."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/signal-box/src/tutorial.rs
+msgid "Now on the clock, like a real shift."
+msgstr ""
+
+#. placeholders: {sentence_start}, {TIMED_TRAINS}
+#: games/signal-box/src/tutorial.rs
+msgid ""
+"Now on the clock, like a real shift. Answer each call before its time runs "
+"out. {sentence_start} opens the line. Send {TIMED_TRAINS} trains through."
+msgstr ""
+
+#. placeholders: {TIMED_TRAINS}
+#. one sentence of a longer line
+#: games/signal-box/src/tutorial.rs
+msgid "Send {TIMED_TRAINS} trains through."
+msgstr ""
+
+#. placeholders: {TIMED_TRAINS}
+#: games/signal-box/src/tutorial.rs
+msgid "{TIMED_TRAINS} trains through."
 msgstr ""
 
 #: games/signal-box/src/tutorial.rs
@@ -81969,6 +82060,15 @@ msgstr ""
 
 #: games/snowfall-skate/src/tutorial.rs
 msgid "Clear of the drift."
+msgstr ""
+
+#: games/snowfall-skate/src/tutorial.rs
+msgid ""
+"Your partner skates just ahead in the safe lane. Lean toward your partner."
+msgstr ""
+
+#: games/snowfall-skate/src/tutorial.rs
+msgid "With your partner."
 msgstr ""
 
 #. one sentence of a longer line

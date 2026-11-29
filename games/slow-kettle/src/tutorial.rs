@@ -173,9 +173,21 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             }
         },
     )
-    .tick(move |ctx, dt| {
+    .tick({
+        // The lesson says once when the steep is ready, so the player
+        // need not count.
+        let mut told = false;
+        move |ctx, dt| {
         let mut b = b2.borrow_mut();
-        for cue in b.service.update(dt) {
+        let ready = strength_words(sencha.steep as f64, sencha.steep as f64);
+        let before = strength_words(b.service.steeped, sencha.steep as f64);
+        let cues = b.service.update(dt);
+        let now = strength_words(b.service.steeped, sencha.steep as f64);
+        if !told && now == ready && before != ready {
+            told = true;
+            ctx.say(format!("{}.", sentence_start(ready)));
+        }
+        for cue in cues {
             match cue {
                 Cue::Tick(_) => {
                     sound::play(ctx, sound::TICK);
@@ -190,6 +202,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             }
         }
         None
+        }
     })
     .start(|ctx| {
         sound::play(ctx, sound::TICK);

@@ -9,6 +9,7 @@ use std::cell::Cell;
 use std::rc::Rc;
 
 use crate::play::{Mode, SkateScreen};
+use crate::rules::nearest_lane;
 use crate::ID;
 
 /// The practice pond, going round again for as long as the lesson needs.
@@ -59,6 +60,22 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
             let pond = pond.clone();
             move |_| heard_before.set(pond.with(|s| s.skate.tally.drifts_heard))
         });
+    // The partner's lane is safe: follow it once it moves.
+    let partner_from = Rc::new(Cell::new(None::<i32>));
+    let moved = Rc::new(Cell::new(false));
+    let partner = pond.step(
+        "Your partner skates just ahead in the safe lane. Lean toward your partner.",
+        move |s: &SkateScreen, _| {
+            let theirs = nearest_lane(s.skate.partner_x());
+            match partner_from.get() {
+                None => partner_from.set(Some(theirs)),
+                Some(l) if l != theirs => moved.set(true),
+                _ => {}
+            }
+            (moved.get() && nearest_lane(s.skate.x) == theirs)
+                .then(|| "With your partner.".to_string())
+        },
+    );
     let spin = pond.step(
         format!(
             "Between lanterns you can spin for bonus points. Hold {go} until the spin is ready, then let go before you wobble. Land a spin."
@@ -74,6 +91,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
     .step(lantern)
     .step(line)
     .step(drift)
+    .step(partner)
     .step(spin)
     .outro(format!(
         "On a real pond, snow settles as you skate and ends the night once it covers the ice, while each lantern sweeps part of the ice clear. Watch for thin ice on later ponds too. {} checks nearby hazards, the next lantern, and your spot on the ice, and pressing it again gives your score, line, and snow depth. {h} tells you which way to lean.",

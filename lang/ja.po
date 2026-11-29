@@ -516,6 +516,9 @@ msgstr "ヘルプ"
 msgid "Press Enter to read this topic one page at a time."
 msgstr ""
 
+msgid "Down for the next page, Enter for the rest."
+msgstr ""
+
 #. placeholders: {n}
 msgid " {n} pages."
 msgstr "全{n}ページ。"
@@ -1723,6 +1726,29 @@ msgstr ""
 msgid "Every game plays with a keyboard or controller."
 msgstr ""
 
+msgid "Getting started"
+msgstr ""
+
+msgid ""
+"Story picks a few games for you each part of the day, and it is the easiest "
+"place to start. Play holds every game. Each game starts with a short "
+"tutorial. Controls, the last topic, lists every key."
+msgstr ""
+
+msgid ""
+"Story picks a few games for you each part of the day, and it is the easiest "
+"place to start."
+msgstr ""
+
+msgid "Play holds every game."
+msgstr ""
+
+msgid "Each game starts with a short tutorial."
+msgstr ""
+
+msgid "Controls, the last topic, lists every key."
+msgstr ""
+
 msgid "Moving around"
 msgstr "移動のしかた"
 
@@ -1758,6 +1784,21 @@ msgstr ""
 msgid ""
 "Every game's pause menu ends with Back to the lobby, keeping you inside the "
 "parlor."
+msgstr ""
+
+msgid ""
+"Help works in pages too. Press Enter to open a topic, Up and Down to move "
+"through its pages, Left and Right to switch topics, Enter to read the rest "
+"of the topic, and Escape to return to the topic list."
+msgstr ""
+
+msgid "Help works in pages too."
+msgstr ""
+
+msgid ""
+"Press Enter to open a topic, Up and Down to move through its pages, Left "
+"and Right to switch topics, Enter to read the rest of the topic, and Escape "
+"to return to the topic list."
 msgstr ""
 
 msgid "Continue"
@@ -1879,6 +1920,45 @@ msgid "Story games do not have lamps of their own in the Long Hall."
 msgstr ""
 
 msgid ""
+"Happening today sits right below Play in the lobby and shows how many game "
+"events are live. Inside, you find every game event on today, the story's "
+"Happening, and your daily, weekly, and monthly challenge progress in one "
+"list."
+msgstr ""
+
+msgid ""
+"Happening today sits right below Play in the lobby and shows how many game "
+"events are live."
+msgstr ""
+
+msgid ""
+"Inside, you find every game event on today, the story's Happening, and your "
+"daily, weekly, and monthly challenge progress in one list."
+msgstr ""
+
+msgid ""
+"Press Enter on a game event to open that game's title screen, Enter on the "
+"story row to jump straight to the Happening in Story mode, or Enter on a "
+"challenge row to open that period's list. On a quiet day with no events, "
+"the top row names which game has the next one and when. In the lobby, H "
+"moves between Happening today and Help."
+msgstr ""
+
+msgid ""
+"Press Enter on a game event to open that game's title screen, Enter on the "
+"story row to jump straight to the Happening in Story mode, or Enter on a "
+"challenge row to open that period's list."
+msgstr ""
+
+msgid ""
+"On a quiet day with no events, the top row names which game has the next "
+"one and when."
+msgstr ""
+
+msgid "In the lobby, H moves between Happening today and Help."
+msgstr "ロビーでは、Hで「今日のイベント」と「ヘルプ」の間を移動します。"
+
+msgid ""
 "Every game offers a daily, weekly, and monthly challenge with the same "
 "setup for every player. Open Challenges in the lobby to see them all in one "
 "place, along with what you have finished and your current streak. Each "
@@ -1923,6 +2003,172 @@ msgstr ""
 
 msgid "Challenge runs never overwrite your regular best scores."
 msgstr ""
+
+msgid "Holidays and events"
+msgstr "祝日とイベント"
+
+msgid ""
+"Wicket's follows the real calendar. Seasonal games build up in the days "
+"leading to their holiday and run a special event on the day itself. Other "
+"games hold events for full moons, meteor showers, Friday the 13th, and "
+"occasions like king tides in Tide Pools. When the lobby opens, it announces "
+"what is on today, Happening today lists everything in one place, and F1 on "
+"any game describes its event."
+msgstr ""
+
+msgid "Wicket's follows the real calendar."
+msgstr ""
+
+msgid ""
+"Seasonal games build up in the days leading to their holiday and run a "
+"special event on the day itself."
+msgstr ""
+
+msgid ""
+"Other games hold events for full moons, meteor showers, Friday the 13th, "
+"and occasions like king tides in Tide Pools."
+msgstr ""
+
+msgid ""
+"When the lobby opens, it announces what is on today, Happening today lists "
+"everything in one place, and F1 on any game describes its event."
+msgstr ""
+
+msgid ""
+"Holidays run from the day before through the day after so players in every "
+"time zone get the full window. Wicket's checks an internet time server for "
+"the date, so changing your system clock does not unlock events early. When "
+"you are offline, it falls back to your computer's clock."
+msgstr ""
+
+msgid ""
+"Holidays run from the day before through the day after so players in every "
+"time zone get the full window."
+msgstr ""
+
+msgid ""
+"Wicket's checks an internet time server for the date, so changing your "
+"system clock does not unlock events early."
+msgstr ""
+
+msgid "When you are offline, it falls back to your computer's clock."
+msgstr ""
+
+msgid "Holiday specials"
+msgstr "季節のスペシャル"
+
+msgid ""
+"Holiday specials appear in Seasonal games around their holiday and stay for "
+"two extra weeks so you have time to catch up. Start playing one, even in "
+"practice mode, and its regular game stays in your collection all year. You "
+"do not need a star or a high score, and earlier play counts too."
+msgstr ""
+
+msgid ""
+"Holiday specials appear in Seasonal games around their holiday and stay for "
+"two extra weeks so you have time to catch up."
+msgstr ""
+
+msgid ""
+"Start playing one, even in practice mode, and its regular game stays in "
+"your collection all year."
+msgstr ""
+
+msgid "You do not need a star or a high score, and earlier play counts too."
+msgstr ""
+
+msgid ""
+"Discovering a new holiday special requires checking the date online. If you "
+"are offline, Seasonal games shows a Check for holiday specials row so you "
+"can try again later. Specials you have already played still open offline."
+msgstr ""
+
+msgid "Discovering a new holiday special requires checking the date online."
+msgstr ""
+
+msgid ""
+"If you are offline, Seasonal games shows a Check for holiday specials row "
+"so you can try again later."
+msgstr ""
+
+msgid "Specials you have already played still open offline."
+msgstr ""
+
+msgid ""
+"Once its season wraps up, any special you kept moves to its usual category, "
+"while its holiday finale still follows the calendar. Specials you have not "
+"played stay hidden until their next season. Press F1 on a listed game to "
+"see what you can keep."
+msgstr ""
+
+msgid ""
+"Once its season wraps up, any special you kept moves to its usual category, "
+"while its holiday finale still follows the calendar."
+msgstr ""
+
+msgid "Specials you have not played stay hidden until their next season."
+msgstr ""
+
+msgid "Press F1 on a listed game to see what you can keep."
+msgstr ""
+
+msgid ""
+"Story and event games, under Games in the lobby's Settings, choose which "
+"categories and games appear in Story mode and daily events. Use Left and "
+"Right on a category to toggle the whole group, or press Enter to open it "
+"and toggle individual games."
+msgstr ""
+
+msgid ""
+"Story and event games, under Games in the lobby's Settings, choose which "
+"categories and games appear in Story mode and daily events."
+msgstr ""
+
+msgid ""
+"Use Left and Right on a category to toggle the whole group, or press Enter "
+"to open it and toggle individual games."
+msgstr ""
+
+msgid ""
+"Turning a game off removes it from story sittings, the Long Hall's lamps, "
+"Happening today, and the lobby's event announcement. You can still play it "
+"and its event modes anytime from Play. Everything starts turned on, and at "
+"least one game stays on."
+msgstr ""
+
+msgid ""
+"Turning a game off removes it from story sittings, the Long Hall's lamps, "
+"Happening today, and the lobby's event announcement."
+msgstr ""
+
+msgid "You can still play it and its event modes anytime from Play."
+msgstr ""
+
+msgid "Everything starts turned on, and at least one game stays on."
+msgstr ""
+
+msgid "Stories, tutorials and results"
+msgstr "ストーリー、チュートリアル、結果"
+
+msgid ""
+"Stories, tutorials, and results read one page at a time, and the game's "
+"clock pauses while you read. Press Enter to move on, Up and Down to step "
+"back or forward a page, R to repeat the current page, and Escape to skip to "
+"the end. On a results menu, S repeats the summary."
+msgstr ""
+
+msgid ""
+"Stories, tutorials, and results read one page at a time, and the game's "
+"clock pauses while you read."
+msgstr ""
+
+msgid ""
+"Press Enter to move on, Up and Down to step back or forward a page, R to "
+"repeat the current page, and Escape to skip to the end."
+msgstr ""
+
+msgid "On a results menu, S repeats the summary."
+msgstr "結果のメニューでは、Sで概要を繰り返します。"
 
 msgid ""
 "Soundtrack in the lobby collects the music from Wicket's and every game, "
@@ -2035,188 +2281,6 @@ msgstr ""
 msgid ""
 "Files go into the Music folder inside your Wicket's folder, sorted by album "
 "name, and Escape cancels an export partway."
-msgstr ""
-
-msgid "Holidays and events"
-msgstr "祝日とイベント"
-
-msgid ""
-"Wicket's follows the real calendar. Seasonal games build up in the days "
-"leading to their holiday and run a special event on the day itself. Other "
-"games hold events for full moons, meteor showers, Friday the 13th, and "
-"occasions like king tides in Tide Pools. When the lobby opens, it announces "
-"what is on today, Happening today lists everything in one place, and F1 on "
-"any game describes its event."
-msgstr ""
-
-msgid "Wicket's follows the real calendar."
-msgstr ""
-
-msgid ""
-"Seasonal games build up in the days leading to their holiday and run a "
-"special event on the day itself."
-msgstr ""
-
-msgid ""
-"Other games hold events for full moons, meteor showers, Friday the 13th, "
-"and occasions like king tides in Tide Pools."
-msgstr ""
-
-msgid ""
-"When the lobby opens, it announces what is on today, Happening today lists "
-"everything in one place, and F1 on any game describes its event."
-msgstr ""
-
-msgid ""
-"Holidays run from the day before through the day after so players in every "
-"time zone get the full window. Wicket's checks an internet time server for "
-"the date, so changing your system clock does not unlock events early. When "
-"you are offline, it falls back to your computer's clock."
-msgstr ""
-
-msgid ""
-"Holidays run from the day before through the day after so players in every "
-"time zone get the full window."
-msgstr ""
-
-msgid ""
-"Wicket's checks an internet time server for the date, so changing your "
-"system clock does not unlock events early."
-msgstr ""
-
-msgid "When you are offline, it falls back to your computer's clock."
-msgstr ""
-
-msgid "Holiday specials"
-msgstr "季節のスペシャル"
-
-msgid ""
-"Holiday specials appear in Seasonal games around their holiday and stay for "
-"two extra weeks so you have time to catch up. Start playing one, even in "
-"practice mode, and its regular game stays in your collection all year. You "
-"do not need a star or a high score, and earlier play counts too."
-msgstr ""
-
-msgid ""
-"Holiday specials appear in Seasonal games around their holiday and stay for "
-"two extra weeks so you have time to catch up."
-msgstr ""
-
-msgid ""
-"Start playing one, even in practice mode, and its regular game stays in "
-"your collection all year."
-msgstr ""
-
-msgid "You do not need a star or a high score, and earlier play counts too."
-msgstr ""
-
-msgid ""
-"Discovering a new holiday special requires checking the date online. If you "
-"are offline, Seasonal games shows a Check for holiday specials row so you "
-"can try again later. Specials you have already played still open offline."
-msgstr ""
-
-msgid "Discovering a new holiday special requires checking the date online."
-msgstr ""
-
-msgid ""
-"If you are offline, Seasonal games shows a Check for holiday specials row "
-"so you can try again later."
-msgstr ""
-
-msgid "Specials you have already played still open offline."
-msgstr ""
-
-msgid ""
-"Once its season wraps up, any special you kept moves to its usual category, "
-"while its holiday finale still follows the calendar. Specials you have not "
-"played stay hidden until their next season. Press F1 on a listed game to "
-"see what you can keep."
-msgstr ""
-
-msgid ""
-"Once its season wraps up, any special you kept moves to its usual category, "
-"while its holiday finale still follows the calendar."
-msgstr ""
-
-msgid "Specials you have not played stay hidden until their next season."
-msgstr ""
-
-msgid "Press F1 on a listed game to see what you can keep."
-msgstr ""
-
-msgid ""
-"Happening today sits right below Play in the lobby and shows how many game "
-"events are live. Inside, you find every game event on today, the story's "
-"Happening, and your daily, weekly, and monthly challenge progress in one "
-"list."
-msgstr ""
-
-msgid ""
-"Happening today sits right below Play in the lobby and shows how many game "
-"events are live."
-msgstr ""
-
-msgid ""
-"Inside, you find every game event on today, the story's Happening, and your "
-"daily, weekly, and monthly challenge progress in one list."
-msgstr ""
-
-msgid ""
-"Press Enter on a game event to open that game's title screen, Enter on the "
-"story row to jump straight to the Happening in Story mode, or Enter on a "
-"challenge row to open that period's list. On a quiet day with no events, "
-"the top row names which game has the next one and when. In the lobby, H "
-"moves between Happening today and Help."
-msgstr ""
-
-msgid ""
-"Press Enter on a game event to open that game's title screen, Enter on the "
-"story row to jump straight to the Happening in Story mode, or Enter on a "
-"challenge row to open that period's list."
-msgstr ""
-
-msgid ""
-"On a quiet day with no events, the top row names which game has the next "
-"one and when."
-msgstr ""
-
-msgid "In the lobby, H moves between Happening today and Help."
-msgstr "ロビーでは、Hで「今日のイベント」と「ヘルプ」の間を移動します。"
-
-msgid ""
-"Story and event games, under Games in the lobby's Settings, choose which "
-"categories and games appear in Story mode and daily events. Use Left and "
-"Right on a category to toggle the whole group, or press Enter to open it "
-"and toggle individual games."
-msgstr ""
-
-msgid ""
-"Story and event games, under Games in the lobby's Settings, choose which "
-"categories and games appear in Story mode and daily events."
-msgstr ""
-
-msgid ""
-"Use Left and Right on a category to toggle the whole group, or press Enter "
-"to open it and toggle individual games."
-msgstr ""
-
-msgid ""
-"Turning a game off removes it from story sittings, the Long Hall's lamps, "
-"Happening today, and the lobby's event announcement. You can still play it "
-"and its event modes anytime from Play. Everything starts turned on, and at "
-"least one game stays on."
-msgstr ""
-
-msgid ""
-"Turning a game off removes it from story sittings, the Long Hall's lamps, "
-"Happening today, and the lobby's event announcement."
-msgstr ""
-
-msgid "You can still play it and its event modes anytime from Play."
-msgstr ""
-
-msgid "Everything starts turned on, and at least one game stays on."
 msgstr ""
 
 msgid "Speech voice"
@@ -2366,44 +2430,6 @@ msgid ""
 "in Settings."
 msgstr ""
 
-msgid "Stories, tutorials and results"
-msgstr "ストーリー、チュートリアル、結果"
-
-msgid ""
-"Stories, tutorials, and results read one page at a time, and the game's "
-"clock pauses while you read. Press Enter to move on, Up and Down to step "
-"back or forward a page, R to repeat the current page, and Escape to skip to "
-"the end. On a results menu, S repeats the summary."
-msgstr ""
-
-msgid ""
-"Stories, tutorials, and results read one page at a time, and the game's "
-"clock pauses while you read."
-msgstr ""
-
-msgid ""
-"Press Enter to move on, Up and Down to step back or forward a page, R to "
-"repeat the current page, and Escape to skip to the end."
-msgstr ""
-
-msgid "On a results menu, S repeats the summary."
-msgstr "結果のメニューでは、Sで概要を繰り返します。"
-
-msgid ""
-"Help works in pages too. Press Enter to open a topic, Up and Down to move "
-"through its pages, Left and Right to switch topics, Enter to read the rest "
-"of the topic, and Escape to return to the topic list."
-msgstr ""
-
-msgid "Help works in pages too."
-msgstr ""
-
-msgid ""
-"Press Enter to open a topic, Up and Down to move through its pages, Left "
-"and Right to switch topics, Enter to read the rest of the topic, and Escape "
-"to return to the topic list."
-msgstr ""
-
 msgid "Sounds"
 msgstr "サウンド"
 
@@ -2464,7 +2490,9 @@ msgstr ""
 msgid ""
 "Arrow keys: move, aim, or choose. Space: main action. Tab: second action. "
 "S: report your status, such as score and lives. R: repeat the last prompt "
-"or pattern. H: ask for a hint, when the game offers one."
+"or pattern. H: ask for a hint, when the game offers one. Escape: pause, or "
+"go back a screen. F1: help for this screen. F2: stop speech. Press S again "
+"for more status."
 msgstr ""
 
 msgid "Arrow keys: move, aim, or choose."
@@ -2483,6 +2511,18 @@ msgid "R: repeat the last prompt or pattern."
 msgstr ""
 
 msgid "H: ask for a hint, when the game offers one."
+msgstr ""
+
+msgid "Escape: pause, or go back a screen."
+msgstr ""
+
+msgid "F1: help for this screen."
+msgstr "F1：この画面のヘルプ。"
+
+msgid "F2: stop speech."
+msgstr "F2：読み上げを止めます。"
+
+msgid "Press S again for more status."
 msgstr ""
 
 msgid ""
@@ -2648,6 +2688,9 @@ msgstr "{label}を答える。"
 
 msgid "Return."
 msgstr "戻ります。"
+
+msgid "New here? Story picks games for you. F1 explains any row."
+msgstr ""
 
 #. placeholders: {game}, {event}
 msgid "Happening today in {game}: {event}."
@@ -6346,6 +6389,10 @@ msgstr "記録。{join}"
 #. placeholders: {PLAY}
 msgid "{PLAY}, Village"
 msgstr "{PLAY}、村"
+
+#. placeholders: {PLAY}, {name}
+msgid "{PLAY}, {name}, the easier peal"
+msgstr ""
 
 #. placeholders: {name}
 msgid "{name}, the easier peal"
@@ -10751,9 +10798,6 @@ msgid ""
 "H: before a dance, preview every step with its call; during a dance, name "
 "the next step, its key, and how many beats away it is."
 msgstr ""
-
-msgid "F2: stop speech."
-msgstr "F2：読み上げを止めます。"
 
 msgid ""
 "Escape: pause the dance, with Resume, Settings, Help, Back to the title, "
@@ -21183,9 +21227,6 @@ msgstr "R：最後のセリフをくり返します。"
 
 msgid "Escape: pause."
 msgstr "Escape：ポーズ。"
-
-msgid "F1: help for this screen."
-msgstr "F1：この画面のヘルプ。"
 
 msgid ""
 "On a controller, the d-pad steers, pedals and brakes, A hops, X sprints and "
@@ -42717,14 +42758,17 @@ msgstr "出番です。カウントを待っています。"
 msgid "{seconds} since the go"
 msgstr "スタートから{seconds}"
 
-#. placeholders: {launches}, {n}, {clock}
-#. one sentence of a longer line
-msgid "Launched {launches} of {n}, {clock}."
-msgstr "{n}発中{launches}発打ち上げ、{clock}。"
+#. placeholders: {launches}
+msgid "Launched {launches}"
+msgstr ""
 
-#. placeholders: {launches}, {n}, {clock}, {trim_end_matches}
-msgid "Launched {launches} of {n}, {clock}. {trim_end_matches} selected."
-msgstr "{n}発中{launches}発打ち上げ、{clock}。{trim_end_matches}を選択中。"
+#. placeholders: {launches}, {n}
+msgid "Launched {launches} of {n}"
+msgstr ""
+
+#. placeholders: {launched}, {clock}, {trim_end_matches}
+msgid "{launched}, {clock}. {trim_end_matches} selected."
+msgstr ""
 
 #. placeholders: {trim_end_matches}
 #. one sentence of a longer line
@@ -42903,6 +42947,9 @@ msgstr "{now}もう一度F1を押すと、すべてのキーを聞けます。"
 msgid "Launch the boom first, with 1 or {control_name}."
 msgstr "まず1か{control_name}でドーンを打ち上げましょう。"
 
+msgid "Launch each firework first."
+msgstr ""
+
 #. one sentence of a longer line
 msgid "Pay attention to when the boom goes up."
 msgstr ""
@@ -42958,34 +43005,22 @@ msgid ""
 "Each firework scores for the right kind, the right spot and accurate timing."
 msgstr ""
 
+#. placeholders: {digit}, {name}
+msgid "Press {digit} for a {name}."
+msgstr ""
+
+msgid "Press Enter when you are done launching."
+msgstr ""
+
 msgid ""
 "You are the director of the Fourth of July fireworks show. Each level plays "
 "a pattern, and you launch it back on beat. Try it out on a single boom"
 msgstr ""
 
-#. one sentence of a longer line
 msgid ""
-"Score 60 percent or higher to clear a level, press Enter when you are done "
-"launching, and visit the Practice room anytime to try every firework "
-"without scoring."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "There are four fireworks on keys 1 to 4."
-msgstr ""
-
-#. placeholders: {join}
-msgid ""
-"There are four fireworks on keys 1 to 4. {join} Starting at level 11, "
-"fireworks also launch on the left or right. Score 60 percent or higher to "
-"clear a level, press Enter when you are done launching, and visit the "
-"Practice room anytime to try every firework without scoring."
-msgstr ""
-
-#. placeholders: {join}
-#. one sentence of a longer line
-msgid ""
-"{join} Starting at level 11, fireworks also launch on the left or right."
+"Starting at level 11, fireworks also launch on the left or right. Score 60 "
+"percent or higher to clear a level, and visit the Practice room anytime to "
+"try every firework without scoring."
 msgstr ""
 
 msgid ""
@@ -54382,6 +54417,21 @@ msgid ""
 "sum on the table."
 msgstr ""
 
+#. one sentence of a longer line
+msgid ""
+"A 1 on either die ends the landing, and everyone still seated loses what "
+"the table holds."
+msgstr ""
+
+#. placeholders: {p}, {t}
+msgid ""
+"A 1 on either die ends the landing, and everyone still seated loses what "
+"the table holds. Press {p} to stay in for another roll and grow the pot, or "
+"press {t} to bank what the table holds and stand until the next landing. On "
+"your first night, press {t} twice to confirm your first bank. Roll once "
+"more, then bank."
+msgstr ""
+
 #. placeholders: {t}
 #. one sentence of a longer line
 msgid "On your first night, press {t} twice to confirm your first bank."
@@ -54394,30 +54444,9 @@ msgid ""
 "bank what the table holds and stand until the next landing."
 msgstr ""
 
-#. placeholders: {p}, {t}
-msgid ""
-"Press {p} to stay in for another roll and grow the pot, or press {t} to "
-"bank what the table holds and stand until the next landing. On your first "
-"night, press {t} twice to confirm your first bank. Roll once more, then "
-"bank."
-msgstr ""
-
 #. one sentence of a longer line
 msgid "Roll once more, then bank."
 msgstr "もう一回振ってから、確保しましょう。"
-
-#. one sentence of a longer line
-msgid ""
-"A 1 on either die ends the landing, and everyone still seated loses what "
-"the table holds."
-msgstr ""
-
-#. placeholders: {ONE_ROLLS}, {u}
-msgid ""
-"A 1 on either die ends the landing, and everyone still seated loses what "
-"the table holds. {ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds "
-"anytime. You already banked, so wait for the 1."
-msgstr ""
 
 #. one sentence of a longer line
 msgid "You already banked, so wait for the 1."
@@ -54426,6 +54455,12 @@ msgstr ""
 #. placeholders: {ONE_ROLLS}, {u}
 #. one sentence of a longer line
 msgid "{ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds anytime."
+msgstr ""
+
+#. placeholders: {ONE_ROLLS}, {u}
+msgid ""
+"{ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds anytime. You "
+"already banked, so wait for the 1."
 msgstr ""
 
 #. placeholders: {kept}
@@ -60670,6 +60705,19 @@ msgstr "{wrong}ではありません。"
 msgid "Not {wrong}. {right}: {answer}"
 msgstr "{wrong}ではありません。{right}：{answer}"
 
+#. one sentence of a longer line
+msgid "Derailed."
+msgstr ""
+
+#. placeholders: {words}, {open}
+msgid "Derailed. {words} Try again: {open} opens the line."
+msgstr ""
+
+#. placeholders: {words}, {open}
+#. one sentence of a longer line
+msgid "{words} Try again: {open} opens the line."
+msgstr ""
+
 #. placeholders: {trains_words}
 #. one sentence of a longer line
 msgid "All {trains_words} through."
@@ -61187,6 +61235,29 @@ msgstr ""
 #. placeholders: {TRAINS}
 msgid "{TRAINS} trains through."
 msgstr "列車{TRAINS}本が通過。"
+
+#. one sentence of a longer line
+msgid "Answer each call before its time runs out."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Now on the clock, like a real shift."
+msgstr ""
+
+#. placeholders: {sentence_start}, {TIMED_TRAINS}
+msgid ""
+"Now on the clock, like a real shift. Answer each call before its time runs "
+"out. {sentence_start} opens the line. Send {TIMED_TRAINS} trains through."
+msgstr ""
+
+#. placeholders: {TIMED_TRAINS}
+#. one sentence of a longer line
+msgid "Send {TIMED_TRAINS} trains through."
+msgstr ""
+
+#. placeholders: {TIMED_TRAINS}
+msgid "{TIMED_TRAINS} trains through."
+msgstr ""
 
 msgid ""
 "You are working the night shift in a country junction signal box, throwing "
@@ -66165,6 +66236,13 @@ msgstr ""
 
 msgid "Clear of the drift."
 msgstr "吹きだまりを避けました。"
+
+msgid ""
+"Your partner skates just ahead in the safe lane. Lean toward your partner."
+msgstr ""
+
+msgid "With your partner."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Between lanterns you can spin for bonus points."
@@ -83847,6 +83925,12 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Launched {launches} of {n}, {clock}."
+#~ msgstr "{n}発中{launches}発打ち上げ、{clock}。"
+
+#~ msgid "Launched {launches} of {n}, {clock}. {trim_end_matches} selected."
+#~ msgstr "{n}発中{launches}発打ち上げ、{clock}。{trim_end_matches}を選択中。"
 
 #~ msgid "{word}, {points} points{tail}."
 #~ msgstr "{word}、{points}点{tail}。"

@@ -916,8 +916,9 @@ fn the_tutorial_launches_one_boom() {
     h.press(Key::Escape);
     assert_eq!(h.app.top_name(), "liberty_lights");
 
-    let sky = tutorial::sky();
-    let lesson = tutorial::lesson_on(&mut h.app.ctx, sky.clone());
+    let done = std::rc::Rc::new(std::cell::Cell::new(false));
+    let sky = tutorial::sky_with(std::rc::Rc::clone(&done));
+    let lesson = tutorial::lesson_on(&mut h.app.ctx, sky.clone(), done);
     h.app.ctx.push(lesson);
     h.frame(0.0);
     h.press(Key::Space);
@@ -944,6 +945,18 @@ fn the_tutorial_launches_one_boom() {
         "{:?}",
         h.spoken()
     );
+    assert!(spoke(&h, "Press 2 for a crackle."), "{:?}", h.spoken());
+    // Enter waits until every firework has gone up.
+    h.press(Key::Return);
+    assert_eq!(last(&h), "Launch each firework first.");
+    h.press(Key::Num2);
+    assert!(spoke(&h, "Press 3 for a whistle."), "{:?}", h.spoken());
+    h.press(Key::Num3);
+    assert!(spoke(&h, "Press 4 for a sparkle."), "{:?}", h.spoken());
+    h.press(Key::Num4);
+    assert!(spoke(&h, "Press Enter when you are done launching."));
+    assert!(!spoke(&h, "Tutorial done."));
+    h.press(Key::Return);
     assert!(spoke(&h, "Tutorial done."));
     assert_eq!(h.app.top_name(), "liberty_lights");
 }

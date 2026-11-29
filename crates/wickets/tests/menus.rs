@@ -629,3 +629,27 @@ fn escape_in_the_lobby_asks_before_quitting() {
     h.press(Key::Return);
     assert!(!h.app.ctx.running);
 }
+
+#[test]
+fn a_new_player_hears_where_to_start() {
+    let mut h = Headless::new(data(), Lobby::new());
+    h.frame(0.0);
+    let said = h.spoken().join(" ");
+    assert!(
+        said.contains("New here? Story picks games for you. F1 explains any row."),
+        "{said}"
+    );
+    // Once a game has been opened, the lobby leaves it out.
+    let mut h = Headless::new(data(), Lobby::new());
+    parlor_core::Records::store(
+        &mut h.app.ctx,
+        wickets::LAST_GAME_KEY,
+        &Some("belfry"),
+    );
+    h.app.ctx.game.events_told = false;
+    h.app.ctx.replace(Lobby::new());
+    h.clear();
+    h.frame(0.0);
+    let said = h.spoken().join(" ");
+    assert!(said.contains("Continue") && !said.contains("New here?"), "{said}");
+}

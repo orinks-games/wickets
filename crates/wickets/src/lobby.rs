@@ -82,6 +82,9 @@ pub fn all_happenings(ctx: &mut Ctx<Parlor>) -> Vec<(GameInfo, Happening)> {
         .collect()
 }
 
+/// Said as the lobby opens until the player has opened a game.
+pub const NEW_HERE: &str = "New here? Story picks games for you. F1 explains any row.";
+
 /// The first time the lobby opens, a word on today's events, or `None`:
 /// "Happening today in Nevermore Manor: The house stirs." for one, and
 /// "6 events today, Nevermore Manor first." for more, so the line stays
@@ -276,6 +279,10 @@ impl Menu for Lobby {
             parlor_core::channel::keep_copy_channel(ctx);
             if let Some(line) = Records::take_notice(ctx) {
                 ctx.say_queued(line);
+            }
+            if last_game(ctx).is_none() {
+                // A new player hears where to start before any events.
+                ctx.say_queued(NEW_HERE);
             }
             if let Some(line) = happenings_line(ctx) {
                 ctx.say_queued(line);

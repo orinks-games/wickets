@@ -83,6 +83,8 @@ pub struct ParlorData {
     pub open: Option<OpenGame>,
     /// Whether the lobby has named today's events yet this session.
     pub events_told: bool,
+    /// Whether help has said how to page through a topic yet this session.
+    pub help_paging_told: bool,
     /// Pins the player's local time for story mode, so tests are not tied
     /// to the clock. `None` (the default) reads the trusted clock.
     pub now: Option<hearken::LocalTime>,
