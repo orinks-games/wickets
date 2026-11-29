@@ -3,7 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
-use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, UiSound, Vec3};
+use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, TouchMode, UiSound, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Period, ScoreResult};
 
@@ -102,8 +102,16 @@ impl Bowl {
 
     /// What to do with the ball in hand.
     fn roll_prompt(&self, ctx: &Ctx<Parlor>) -> String {
+        let again = if ctx.uses_touch() {
+            format!(
+                "{} again at the top.",
+                ctx.control_prompt(ParlorAction::Primary)
+            )
+        } else {
+            "Press it again at the top.".to_string()
+        };
         format!(
-            "{} starts the swing. Press it again at the top.",
+            "{} starts the swing. {again}",
             sentence_start(&Self::key(ctx, ParlorAction::Primary))
         )
     }
@@ -136,7 +144,7 @@ impl Bowl {
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         format!(
-            "{} and {} step one board left or right. {} turns the aim right and {} turns it left. {} starts the swing, and again lets go at the top of the swing. {} speaks the frame, pins and your line, twice for the score, {} repeats the last result, {} suggests a line, and Escape pauses.",
+            "{} and {} step one board left or right. {} turns the aim right and {} turns it left. {} starts the swing, and again lets go at the top of the swing. {} speaks the frame, pins and your line, twice for the score, {} repeats the last result, {} suggests a line, and {}.",
             sentence_start(&k(ParlorAction::Left)),
             k(ParlorAction::Right),
             sentence_start(&k(ParlorAction::Up)),
@@ -144,7 +152,8 @@ impl Bowl {
             sentence_start(&k(ParlorAction::Primary)),
             sentence_start(&k(ParlorAction::Status)),
             k(ParlorAction::Repeat),
-            k(ParlorAction::Hint)
+            k(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape pauses", "a two-finger flick down pauses")
         )
     }
 
@@ -583,6 +592,10 @@ impl State<Parlor> for Bowl {
         PLAY_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         ctx.audio.set_listener(Vec3::ZERO, 0.0);
         sound::alley_bed(ctx);
@@ -592,7 +605,10 @@ impl State<Parlor> for Bowl {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            ctx.say_queued(ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "Flick up with two fingers for the controls.",
+            ));
         }
     }
 
