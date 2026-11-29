@@ -62,7 +62,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, street: Live<DanceScreen>) -> Lesson {
         format!(
             "{} and {r} move your head one lane at a time. The pearl shifts from lane to lane, and {} names its lane whenever you need it. Stay with the pearl for {FOLLOW} beats in a row.",
             sentence_start(&l),
-            sentence_start(&t)
+            t
         ),
         |s: &DanceScreen, _| {
             (s.steps > 0 && s.dance.combo >= FOLLOW).then(|| {

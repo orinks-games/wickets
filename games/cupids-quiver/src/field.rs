@@ -1085,7 +1085,9 @@ impl State<Parlor> for Field {
                     ));
                 }
             }
-            Some(ParlorAction::Primary) => self.draw(ctx),
+            // A double tap cannot be held, so on touch only DRAW_GESTURE draws.
+            Some(ParlorAction::Primary) if event.as_gesture().is_none() => self.draw(ctx),
+            Some(ParlorAction::Primary) => {}
             Some(ParlorAction::Secondary) => {
                 let words = sky_words(&self.run);
                 ctx.say(words);

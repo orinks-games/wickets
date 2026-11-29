@@ -104,6 +104,17 @@ fn a_touch_and_hold_draws_and_lifting_at_full_draw_shoots() {
 }
 
 #[test]
+fn a_double_tap_while_aiming_does_not_start_a_draw() {
+    let mut h = touch_field();
+    h.clear();
+    h.gesture(Gesture::DOUBLE_TAP);
+    wait(&mut h, 0.5);
+    assert!(!played(&h, sound::SLACK), "{:?}", h.played());
+    assert!(!spoke(&h, "Too soon"), "{:?}", h.spoken());
+    assert!(status_line(&h).contains("10 arrows left"));
+}
+
+#[test]
 fn a_real_touch_and_hold_through_the_recognizer_shoots() {
     let mut h = touch_field();
     h.clear();

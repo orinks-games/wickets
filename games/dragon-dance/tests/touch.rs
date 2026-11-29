@@ -192,4 +192,5 @@ fn the_tutorial_names_gestures() {
     let spoken = h.spoken();
     assert!(!spoken.is_empty());
     no_key_names(&spoken);
+    assert!(!spoken.join(" ").contains(", and Triple tap"), "{spoken:?}");
 }
