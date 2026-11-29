@@ -15601,12 +15601,27 @@ msgstr ", zum neuen Jahr"
 msgid "for the new year"
 msgstr "zum neuen Jahr"
 
-#. placeholders: {word}, {points}, {tail}
-msgid "{word}, {points} points{tail}."
-msgstr "{word}, {points} Punkte{tail}."
+msgid " A bit early."
+msgstr ""
+
+msgid " A bit late."
+msgstr ""
+
+#. placeholders: {word}, {points}, {tail}, {off}
+msgid "{word}, {points} points{tail}.{off}"
+msgstr ""
 
 msgid "Gong missed."
 msgstr "Gong verpasst."
+
+msgid "Too early."
+msgstr ""
+
+msgid "Too late."
+msgstr ""
+
+msgid " Combo lost."
+msgstr ""
 
 msgid "No gong. The dance breaks step: combo lost."
 msgstr "Kein Gong. Der Tanz kommt aus dem Schritt: Combo verloren."
@@ -67670,13 +67685,8 @@ msgstr ""
 msgid "This lesson uses Sencha. Choose Sencha from the shelf."
 msgstr "Diese Lektion nutzt Sencha. Wähl Sencha aus dem Regal."
 
-#. one sentence of a longer line
 msgid "Sencha in the pot."
 msgstr "Sencha in der Kanne."
-
-#. placeholders: {needs}
-msgid "Sencha in the pot. {needs}"
-msgstr "Sencha in der Kanne. {needs}"
 
 #. placeholders: {p}
 #. one sentence of a longer line
@@ -88248,6 +88258,12 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{word}, {points} points{tail}."
+#~ msgstr "{word}, {points} Punkte{tail}."
+
+#~ msgid "Sencha in the pot. {needs}"
+#~ msgstr "Sencha in der Kanne. {needs}"
 
 #~ msgid ""
 #~ "Before each run, a short briefing says what the run is. Number keys play "

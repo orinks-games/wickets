@@ -15431,12 +15431,27 @@ msgstr ", yeni yıl için"
 msgid "for the new year"
 msgstr "yeni yıl için"
 
-#. placeholders: {word}, {points}, {tail}
-msgid "{word}, {points} points{tail}."
-msgstr "{word}, {points} puan{tail}."
+msgid " A bit early."
+msgstr ""
+
+msgid " A bit late."
+msgstr ""
+
+#. placeholders: {word}, {points}, {tail}, {off}
+msgid "{word}, {points} points{tail}.{off}"
+msgstr ""
 
 msgid "Gong missed."
 msgstr "Gong kaçırıldı."
+
+msgid "Too early."
+msgstr ""
+
+msgid "Too late."
+msgstr ""
+
+msgid " Combo lost."
+msgstr ""
 
 msgid "No gong. The dance breaks step: combo lost."
 msgstr "Gong yok. Dans adımı bozuldu: kombo kaybedildi."
@@ -66752,13 +66767,8 @@ msgstr ""
 msgid "This lesson uses Sencha. Choose Sencha from the shelf."
 msgstr "Bu derste Sencha kullanılıyor. Raftan Sencha'yı seçin."
 
-#. one sentence of a longer line
 msgid "Sencha in the pot."
 msgstr "Demlikte Sencha."
-
-#. placeholders: {needs}
-msgid "Sencha in the pot. {needs}"
-msgstr "Demlikte Sencha. {needs}"
 
 #. placeholders: {p}
 #. one sentence of a longer line
@@ -87071,6 +87081,12 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{word}, {points} points{tail}."
+#~ msgstr "{word}, {points} puan{tail}."
+
+#~ msgid "Sencha in the pot. {needs}"
+#~ msgstr "Demlikte Sencha. {needs}"
 
 #~ msgid ""
 #~ "Before each run, a short briefing says what the run is. Number keys play "

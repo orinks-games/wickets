@@ -14981,12 +14981,27 @@ msgstr "、新年の分"
 msgid "for the new year"
 msgstr "新年の分"
 
-#. placeholders: {word}, {points}, {tail}
-msgid "{word}, {points} points{tail}."
-msgstr "{word}、{points}点{tail}。"
+msgid " A bit early."
+msgstr ""
+
+msgid " A bit late."
+msgstr ""
+
+#. placeholders: {word}, {points}, {tail}, {off}
+msgid "{word}, {points} points{tail}.{off}"
+msgstr ""
 
 msgid "Gong missed."
 msgstr "銅鑼を逃しました。"
+
+msgid "Too early."
+msgstr ""
+
+msgid "Too late."
+msgstr ""
+
+msgid " Combo lost."
+msgstr ""
 
 msgid "No gong. The dance breaks step: combo lost."
 msgstr "銅鑼はありません。踊りが乱れて、コンボがなくなりました。"
@@ -64294,13 +64309,8 @@ msgstr ""
 msgid "This lesson uses Sencha. Choose Sencha from the shelf."
 msgstr "このレッスンでは煎茶を使います。棚から煎茶を選びましょう。"
 
-#. one sentence of a longer line
 msgid "Sencha in the pot."
 msgstr "ポットに煎茶。"
-
-#. placeholders: {needs}
-msgid "Sencha in the pot. {needs}"
-msgstr "ポットに煎茶。{needs}"
 
 #. placeholders: {p}
 #. one sentence of a longer line
@@ -83837,6 +83847,12 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{word}, {points} points{tail}."
+#~ msgstr "{word}、{points}点{tail}。"
+
+#~ msgid "Sencha in the pot. {needs}"
+#~ msgstr "ポットに煎茶。{needs}"
 
 #~ msgid ""
 #~ "Before each run, a short briefing says what the run is. Number keys play "
