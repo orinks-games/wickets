@@ -170,6 +170,7 @@ impl TableScreen {
                 "Flick up with two fingers for help, down with two fingers to pause."
             ),
             l = sentence_start(&l),
+            s = sentence_start(&s),
         )
     }
 
