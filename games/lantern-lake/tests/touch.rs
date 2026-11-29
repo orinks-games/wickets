@@ -119,3 +119,27 @@ fn help_names_gestures_on_a_touch_screen() {
         no_keys(&t.pages.join(" "));
     }
 }
+
+#[test]
+fn the_tutorial_names_gestures_on_a_touch_screen() {
+    let mut h = Headless::new(Default::default(), Base);
+    h.app.ctx.set_uses_touch(true);
+    let lesson = lantern_lake::tutorial::lesson(&mut h.app.ctx);
+    h.app.ctx.push(lesson);
+    h.frame(0.0);
+    let said = h.spoken().join(" ");
+    assert!(said.contains("Swipe up and hold"), "{said}");
+    no_keys(&said);
+    h.gesture(Gesture::FLICK_UP);
+    for _ in 0..200 {
+        h.frame(0.05);
+        if h.spoken()
+            .iter()
+            .any(|l| l.contains("swipe and hold to keep turning"))
+        {
+            return;
+        }
+        h.gesture(Gesture::FLICK_UP);
+    }
+    panic!("no turning step: {:?}", h.spoken());
+}

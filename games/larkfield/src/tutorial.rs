@@ -48,8 +48,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
     );
     let sow = hamlet.step(
         format!(
-            "{} steps into the fields, one row of plots at a time. Walk onto a dug plot and press {main} to sow a seed.",
-            sentence_start(&up)
+            "{} steps into the fields, one row of plots at a time. Walk onto a dug plot and {} to sow a seed.",
+            sentence_start(&up),
+            ctx.keys_or_touch(&format!("press {main}"), &main),
         ),
         |s: &HamletScreen, _| {
             let h = s.h.borrow();
