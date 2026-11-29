@@ -458,6 +458,11 @@ impl DanceScreen {
                         sound::GONG
                     },
                 );
+                ctx.rumble(if great {
+                    hearken::rumble::Effect::thump(0.5)
+                } else {
+                    hearken::rumble::Effect::bump(0.5)
+                });
             }
             Event::Midnight => {
                 ctx.audio.set_bed(None);
@@ -520,6 +525,7 @@ impl DanceScreen {
                 segments,
             } => {
                 sound::play_at(ctx, sound::ENVELOPE_GET, at_lane(lane, lanes));
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.tell(
                     ctx,
                     format!("Red envelope, {points} points. Dragon {segments} segments long."),
@@ -530,6 +536,7 @@ impl DanceScreen {
             }
             Event::Lantern { lane, kind, points } => {
                 sound::play_at(ctx, sound::LANTERN_GET, at_lane(lane, lanes));
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let new = !self.progress.lanterns.contains(&kind);
                 let name = festival::lantern_name(kind);
                 let text = if new {
@@ -544,6 +551,7 @@ impl DanceScreen {
             }
             Event::Stumble { lane, lost } => {
                 sound::play_at(ctx, sound::STUMBLE, at_lane(lane, lanes));
+                ctx.rumble(hearken::rumble::Effect::bump(0.6));
                 let text = if self.dance.forgiving {
                     "Firecrackers! Free in practice.".to_string()
                 } else {
@@ -553,6 +561,7 @@ impl DanceScreen {
             }
             Event::Crackled { lane } => {
                 sound::play_at(ctx, sound::BURST, at_lane(lane, lanes));
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
             }
             Event::Shop {
                 side, name, cheer, ..
@@ -756,6 +765,7 @@ impl DanceScreen {
                 sound::FINISH
             };
             ctx.audio.play_music(Some(key), false);
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
         }
         let results = results(self.launch, stars, opened, headline, lines);
         ctx.replace(results);

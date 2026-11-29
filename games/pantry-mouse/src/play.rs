@@ -495,6 +495,7 @@ impl Play {
                 }
                 Ev::Bump { open } => {
                     sound::play(ctx, sound::WALL);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     // An arrow held into the same wall thuds; its open ways
                     // were said at the first bump.
                     if !(self.repeating && self.bumped) {
@@ -533,6 +534,7 @@ impl Play {
                 Ev::CatClose { cat } => {
                     let c = self.run.cats[cat].pos;
                     sound::play_at(ctx, sound::CAT_CLOSE, c.x, c.y);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                     if self.warnings < CLOSE_WARNINGS {
                         self.warnings += 1;
                         self.clock.reset();
@@ -550,6 +552,7 @@ impl Play {
                     lost,
                 } => {
                     sound::play(ctx, sound::CAUGHT);
+                    ctx.rumble(hearken::rumble::Effect::thump(1.0));
                     self.clock.reset();
                     self.ticks.clear();
                     self.held = None;
@@ -595,6 +598,7 @@ impl Play {
                 }
                 Ev::Clear { pantry, bonus } => {
                     sound::play(ctx, sound::CLEAR);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(800));
                     self.held = None;
                     let name = match self.run.pantries() {
                         Some(1) => "Maze".to_string(),

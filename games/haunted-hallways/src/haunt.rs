@@ -793,6 +793,7 @@ impl Haunt {
                 }
                 Ev::Bump(side) => {
                     sound::play(ctx, sound::BUMP);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     if self.first("bump") {
                         let st = ctx.control_name(ParlorAction::Status);
                         ctx.say(format!(
@@ -806,6 +807,7 @@ impl Haunt {
                 }
                 Ev::Hole(side) => {
                     sound::play(ctx, sound::BUMP);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     ctx.say(format!("A hole in the floor, {}.", side.name()));
                 }
                 Ev::Groan { dx, dy } => {
@@ -819,6 +821,7 @@ impl Haunt {
                 }
                 Ev::DoorLocked { sealed } => {
                     sound::play(ctx, sound::DOOR_LOCKED);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.2));
                     if sealed {
                         ctx.say(format!(
                             "Sealed. {} offers what you hold.",
@@ -830,6 +833,7 @@ impl Haunt {
                 }
                 Ev::DoorHeld { stairs } => {
                     sound::play(ctx, sound::DOOR_LOCKED);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.2));
                     ctx.say(if stairs {
                         "Stairs barred in practice."
                     } else {
@@ -940,6 +944,7 @@ impl Haunt {
                         }
                         ExitState::Held => {
                             sound::play(ctx, sound::DOOR_LOCKED);
+                            ctx.rumble(hearken::rumble::Effect::bump(0.2));
                             ctx.say(if self.run.room + 1 == self.run.rooms.len() {
                                 "Stairs barred in practice."
                             } else {
@@ -948,6 +953,7 @@ impl Haunt {
                         }
                         ExitState::Sealed | ExitState::Locked => {
                             sound::play(ctx, sound::DOOR_LOCKED);
+                            ctx.rumble(hearken::rumble::Effect::bump(0.2));
                             ctx.say("Locked. Solve the room first.");
                         }
                     }
@@ -1068,6 +1074,11 @@ impl Haunt {
                         _ => sound::CAUGHT,
                     };
                     sound::play(ctx, key);
+                    ctx.rumble(match by {
+                        Threat::Board => hearken::rumble::Effect::thump(0.8),
+                        Threat::Stone => hearken::rumble::Effect::thump(0.6),
+                        _ => hearken::rumble::Effect::thump(1.0),
+                    });
                     if courage > 0 {
                         let what = match by {
                             Threat::Board => "You fall through a rotten board.".to_string(),
@@ -1202,10 +1213,12 @@ impl Haunt {
                 }
                 Ev::Parried => {
                     sound::play(ctx, sound::PARRY);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say("Too soon. He blocks. Step away!");
                 }
                 Ev::Hit { left } => {
                     sound::play(ctx, sound::STRIKE_HIT);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.7));
                     let more = if left == 1 {
                         "1 more hit".to_string()
                     } else {
@@ -1215,6 +1228,7 @@ impl Haunt {
                 }
                 Ev::FounderMissed => {
                     sound::play(ctx, sound::BUMP);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     ctx.say("His blow strikes the floor.");
                 }
                 Ev::Banished { points } => {
@@ -1223,6 +1237,7 @@ impl Haunt {
                 }
                 Ev::FounderInWay(side) => {
                     sound::play(ctx, sound::BUMP);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     ctx.say(format!("The founder blocks the way, {}.", side.name()));
                 }
                 Ev::Shift(_) => {
@@ -1237,6 +1252,7 @@ impl Haunt {
                 }
                 Ev::Landing { courage } => {
                     sound::play(ctx, sound::LANDING);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     ctx.say_queued(format!("A landing. Courage {courage} of {COURAGE}."));
                 }
                 Ev::Warning(secs) => {
@@ -1275,6 +1291,7 @@ impl Haunt {
                     if self.run.next_floor_waiting {
                         ctx.audio.set_bed(None);
                         ctx.audio.play_music(Some(sound::FLOOR_CLEAR), false);
+                        ctx.rumble(hearken::rumble::Effect::celebrate(600));
                         let carry = if self.run.mode.carries_courage() {
                             format!(
                                 " Your courage does not refill: {} of {COURAGE}.",

@@ -86535,6 +86535,16 @@ msgid ""
 "it."
 msgstr "Czy gra reaguje na kontroler. Enter, Left lub Right to zmienia."
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "discord"
 msgstr ""
 

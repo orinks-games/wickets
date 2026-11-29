@@ -402,6 +402,7 @@ impl RunScreen {
                     }
                     Kind::Trinket | Kind::Lantern => {
                         ctx.audio.play_at(sound::TRINKET, at(x), Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     _ => {}
                 }
@@ -434,6 +435,12 @@ impl RunScreen {
                     Some(_) => sound::BUMP_STONE,
                 };
                 ctx.audio.play_at(key, at(x), Bus::EFFECTS);
+                ctx.rumble(match hazard {
+                    None => hearken::rumble::Effect::bump(0.4),
+                    Some(Kind::Duck) => hearken::rumble::Effect::tap(),
+                    Some(Kind::Falls) => hearken::rumble::Effect::thump(0.5),
+                    Some(_) => hearken::rumble::Effect::bump(0.6),
+                });
                 if self.run.course.mode == Mode::Endless && soggy < SOGGY_SINKS {
                     self.tell(ctx, format!("Soggy, {soggy} of {SOGGY_SINKS}."));
                 }
@@ -443,6 +450,7 @@ impl RunScreen {
             }
             Event::NewBest => {
                 ctx.audio.play(sound::NEW_BEST, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::celebrate(800));
                 self.tell(ctx, "New best.");
             }
             Event::Current(on) => {
@@ -462,6 +470,7 @@ impl RunScreen {
             }
             Event::Sank => {
                 ctx.audio.play(sound::SANK, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::thump(0.8));
                 self.tell(ctx, "The boat sank.");
             }
         }

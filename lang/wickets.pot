@@ -102818,6 +102818,19 @@ msgid ""
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Rumble: {else}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
 msgid "discord"
 msgstr ""
 

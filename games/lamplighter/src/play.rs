@@ -295,6 +295,7 @@ impl Round {
                 }
                 Ev::Lit { side } => {
                     sound::play_at(ctx, sound::LIGHT, 0, side);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let left = self.hall.out();
                     if draught {
                         ctx.say("Lit.");
@@ -304,6 +305,7 @@ impl Round {
                 }
                 Ev::Bare { side } => {
                     sound::play_at(ctx, sound::BARE_WALL, 0, side);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     ctx.say(format!("Bare wall on your {}.", side.word()));
                 }
                 Ev::AlreadyBurning { side } => {
@@ -334,6 +336,7 @@ impl Round {
                 }
                 Ev::HallLit { .. } => {
                     sound::play(ctx, sound::HALL_LIT);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(1000));
                     ctx.say("Every lamp is burning.");
                     self.phases.set_for(ctx, HallPhase::Ending, END_PAUSE);
                 }

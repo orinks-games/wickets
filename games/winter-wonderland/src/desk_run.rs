@@ -374,6 +374,7 @@ impl DeskRun {
         match self.stack.wrap() {
             Wrapped::Right { points, from } => {
                 ctx.audio.play_at(sound::DESK_STAMP, pos, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if self.stack.done() {
                     self.stack_done(ctx, from, points);
                 } else if self.lesson {
@@ -503,6 +504,7 @@ impl DeskRun {
     fn finish(&mut self, ctx: &mut Ctx<Parlor>) {
         self.music.stop(ctx);
         stinger(ctx, sound::WIN);
+        ctx.rumble(hearken::rumble::Effect::celebrate(1000));
         let score = self.banked;
         let level = self.level;
         let bonus = self.run_bonus_words();

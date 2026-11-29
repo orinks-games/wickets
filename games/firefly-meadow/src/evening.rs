@@ -313,6 +313,7 @@ impl EveningScreen {
                 }
                 Note::Firework { pos } => {
                     let s = ctx.audio.play_at(sound::FIREWORK, v3(pos), Bus::AMBIENCE);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     ctx.audio.set_volume(s, 0.6);
                     if self.taught.insert("firework") {
                         ctx.say_queued(
@@ -368,6 +369,7 @@ impl EveningScreen {
                 full,
             } => {
                 sound::play(ctx, sound::CATCH);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let new = if self.counts() {
                     progress::note_catch(ctx, species)
                 } else {
@@ -377,6 +379,7 @@ impl EveningScreen {
                 let mut text = format!("Caught {firefly}. {in_jar} in the jar.");
                 if new && self.counts() {
                     sound::play(ctx, sound::NEW_SPECIES);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(600));
                     self.new_species.push(species);
                     let blink_words = species.blink_words();
                     text = format!(

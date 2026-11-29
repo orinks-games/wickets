@@ -72,6 +72,16 @@ pub fn play(ctx: &mut Ctx<Parlor>, key: &str) -> Sound {
 
 /// The dice and the cup come from the dealer's side.
 pub fn play_sfx(ctx: &mut Ctx<Parlor>, sfx: Sfx) -> Sound {
+    let felt = match sfx {
+        Sfx::Land => Some(hearken::rumble::Effect::bump(0.4)),
+        Sfx::Thud => Some(hearken::rumble::Effect::thump(0.6)),
+        Sfx::Snag => Some(hearken::rumble::Effect::thump(0.8)),
+        Sfx::Coin => Some(hearken::rumble::Effect::tap()),
+        _ => None,
+    };
+    if let Some(effect) = felt {
+        ctx.rumble(effect);
+    }
     match sfx {
         Sfx::Rattle | Sfx::Land | Sfx::Thud | Sfx::Snag | Sfx::Moon => {
             ctx.audio.play_at(key(sfx), DEALER, Bus::EFFECTS)

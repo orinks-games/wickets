@@ -104,6 +104,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 }
                 ParlorAction::Primary => {
                     sound::play(ctx, sound::POUR);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.2));
                     b.song.stop(ctx);
                     let heat = b.service.pour();
                     let deg = parlor_core::units::degrees(heat);

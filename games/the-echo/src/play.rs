@@ -244,6 +244,7 @@ impl Tuning {
                 }
                 Ev::InTune { points, .. } => {
                     sound::play(ctx, sound::IN_TUNE);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     if self.mode == Mode::Practice {
                         ctx.say("In tune.");
                     } else {
@@ -329,6 +330,7 @@ impl Tuning {
         }
         if self.tune.is_empty() {
             sound::play(ctx, sound::RANK_TUNED);
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
             self.ending = Some(END_PAUSE);
         }
     }

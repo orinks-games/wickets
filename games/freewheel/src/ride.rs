@@ -953,6 +953,7 @@ impl Ride {
             WorldEvent::DoorOpen(i) => {
                 let pos = self.hazard_pos(i);
                 sound::play_at(ctx, sound::DOOR_OPEN, pos);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 self.call(
                     ctx,
                     "door_open",
@@ -982,6 +983,7 @@ impl Ride {
             }
             WorldEvent::Pothole { flat: true, .. } => {
                 sound::play(ctx, sound::FLAT);
+                ctx.rumble(hearken::rumble::Effect::bump(1.0));
                 // The hop lesson starts over anyway: no tube swap to explain.
                 let training = matches!(self.mode, Mode::Training(_));
                 let line = if !training && first_time("flat") {
@@ -996,6 +998,7 @@ impl Ride {
             }
             WorldEvent::Pothole { flat: false, .. } => {
                 sound::play(ctx, sound::BUMP);
+                ctx.rumble(hearken::rumble::Effect::bump(0.6));
                 self.call(
                     ctx,
                     "bump",
@@ -1006,6 +1009,7 @@ impl Ride {
             WorldEvent::CurbStrike { crash, .. } => {
                 sound::play(ctx, sound::CURB_STRIKE);
                 if !crash {
+                    ctx.rumble(hearken::rumble::Effect::thump(0.4));
                     let tip = if self.world.bike.clears_curbs() {
                         "Curb strike. Hop earlier."
                     } else {
@@ -1021,6 +1025,7 @@ impl Ride {
             }
             WorldEvent::Crash(cause) => {
                 sound::play(ctx, sound::CRASH);
+                ctx.rumble(hearken::rumble::Effect::thump(1.0));
                 self.jumping = false;
                 let why = match cause {
                     Cause::Door => "Doored.",
@@ -1069,6 +1074,11 @@ impl Ride {
                         sound::LAND_CLEAN
                     },
                 );
+                ctx.rumble(if hard {
+                    hearken::rumble::Effect::thump(0.3)
+                } else {
+                    hearken::rumble::Effect::bump(0.4)
+                });
                 if std::mem::take(&mut self.jumping) {
                     self.best_air = self.best_air.max(air);
                     self.tell(ctx, format!("Landed, {:.1} seconds.", air));
@@ -1118,6 +1128,7 @@ impl Ride {
             }
             WorldEvent::TurnWide(i) => {
                 sound::play(ctx, sound::SKID);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 let j = self.world.course.junctions[i];
                 let (lo, hi) = j.turn.band();
                 let x = self.world.rider.x;
@@ -1236,6 +1247,7 @@ impl Ride {
                 if let Some(car) = self.world.oncoming.iter().find(|c| c.id == id) {
                     let pos = place(r.x - car.x, car.gap(&r));
                     sound::play_at(ctx, sound::ONCOMING_HORN, pos);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                 }
                 self.call(
                     ctx,
@@ -1661,6 +1673,14 @@ impl Ride {
         self.finished = true;
         self.stop_all(ctx);
         sound::play(ctx, sound::FINISH);
+        // Only reaching the line celebrates. Time up bumps, and running
+        // out of crashes already thumped at the last crash.
+        let w = &self.world;
+        if w.rider.s >= w.course.length {
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        } else if !w.crash_limit.is_some_and(|n| w.stats.crashes >= n) {
+            ctx.rumble(hearken::rumble::Effect::bump(0.6));
+        }
         let w = &self.world;
         // Time held for speech still counts toward the ride's time.
         let time = w.finished.unwrap_or(w.clock) + self.held;

@@ -469,6 +469,7 @@ impl Crack {
                 }
                 Ev::Clunk => {
                     self.later(wait, sound::CLUNK, self.run.spec.clunk);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     if self.run.unlucky_wheel == Some(self.run.wheel) {
                         self.later(wait + AFTER_CLUNK, sound::YOWL, YOWL_VOLUME);
                     }
@@ -493,12 +494,14 @@ impl Crack {
                 }
                 Ev::Set { wheel, of } => {
                     sound::play(ctx, sound::SET);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     ctx.say(format!("Wheel {wheel} set. {} to go.", of - wheel));
                     let p = self.wheel_prompt();
                     self.prompt(ctx, p);
                 }
                 Ev::PracticeSet { number, sets } => {
                     sound::play(ctx, sound::SET);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     self.practice_unsaved += 1;
                     ctx.say(format!("Set, {number}. {sets} this session. New number."));
                     let p = self.wheel_prompt();
@@ -532,6 +535,7 @@ impl Crack {
                 }
                 Ev::Opened { .. } => {
                     sound::play(ctx, sound::OPEN);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(800));
                 }
                 Ev::Hint(hint) => {
                     sound::play(ctx, sound::HINT);
@@ -576,6 +580,7 @@ impl Crack {
                         ctx.say("He heard something! One more noise and you are caught.");
                     } else {
                         ctx.audio.play_at(sound::CAUGHT, sound::DOOR, Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::thump(1.0));
                     }
                 }
                 Ev::TimeWarning(secs) => {
@@ -595,6 +600,7 @@ impl Crack {
                 Ev::Ended(outcome) => {
                     if outcome == Outcome::Jammed {
                         sound::play(ctx, sound::ALARM);
+                        ctx.rumble(hearken::rumble::Effect::blip());
                     }
                     self.finish(ctx, outcome);
                 }

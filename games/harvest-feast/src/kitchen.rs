@@ -522,6 +522,7 @@ impl Kitchen {
                 Event::Ruined { dish, action } => {
                     let d = &self.meal.dishes[dish];
                     sound::at(ctx, sound::RUINED, d.station());
+                    ctx.rumble(hearken::rumble::Effect::bump(0.7));
                     lines.push(rules::ruined_line(d, action));
                 }
                 Event::Done {
@@ -612,6 +613,7 @@ impl Kitchen {
                 }
                 Event::MealOver => {
                     ctx.audio.play(sound::BELL, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     lines.push("Everything is served. The dinner bell rings.".to_string());
                     self.phase = Phase::Served(SERVED_PAUSE);
                     self.score.stop(ctx);

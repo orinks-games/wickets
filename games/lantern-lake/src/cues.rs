@@ -121,3 +121,12 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("The weeping willow", "A discovery on the shore: leaves whispering.", WILLOW, Play::Loop),
     e("Discovery", "You found a place. It goes in your journal.", FOUND, Play::Once),
 ];
+
+/// The controller rumble that goes with a cue, if any.
+pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
+    Some(match key {
+        GATHER => hearken::rumble::Effect::tap(),
+        BUMP => hearken::rumble::Effect::bump(0.3),
+        _ => return None,
+    })
+}

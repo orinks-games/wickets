@@ -303,6 +303,7 @@ impl Counter {
         let at = self.service.pour();
         self.song.stop(ctx);
         sound::play(ctx, sound::POUR);
+        ctx.rumble(hearken::rumble::Effect::bump(0.2));
         let p = ctx.control_name(ParlorAction::Primary);
         let mut text = format!("Poured at {}. Steeping.", units::degrees(at));
         if self.taught.insert(TAUGHT_TICK) {

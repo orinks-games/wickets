@@ -509,6 +509,7 @@ impl DiveScreen {
             }
             Event::Chest { value, carried } => {
                 ctx.audio.play(cues::CHEST, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.tell(
                     ctx,
                     format!("Treasure chest, {value} coins. Carrying {carried}."),
@@ -528,9 +529,11 @@ impl DiveScreen {
             }
             Event::SalvageClank { pos } => {
                 ctx.audio.play_at(cues::CLANK, at(pos), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.6));
             }
             Event::SalvageDone { value, carried, .. } => {
                 ctx.audio.play(cues::SALVAGED, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.tell(ctx, format!("Salvaged {value} coins. Carrying {carried}."));
             }
             Event::SalvageBroken => {
@@ -551,6 +554,7 @@ impl DiveScreen {
             Event::MineHit { hull, .. } => {
                 self.clock.reset();
                 ctx.audio.play(cues::MINE_BLAST, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::thump(1.0));
                 let practice = self.exp.as_ref().is_some_and(|e| e.dive.practice);
                 if practice {
                     self.tell(ctx, "Mine. No harm in practice.");
@@ -562,6 +566,7 @@ impl DiveScreen {
             Event::Scrape { pos, wall } => {
                 self.clock.reset();
                 ctx.audio.play_at(cues::SCRAPE, at(pos), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 let what = if wall { "the rock wall" } else { "a rock" };
                 if self.scrape_taught {
                     ctx.say(format!("Scraped {what}. All stop."));
@@ -618,6 +623,7 @@ impl DiveScreen {
             Event::Air(w) => {
                 self.clock.reset();
                 ctx.audio.play(cues::AIR_WARNING, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 let left = self.exp.as_ref().map_or(0.0, |e| e.dive.oxygen).round();
                 let at_bell = self
                     .exp
@@ -655,9 +661,11 @@ impl DiveScreen {
         match exp.dive.outcome {
             Some(DiveEnd::Surfaced) => {
                 ctx.audio.play(cues::SURFACE, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
             }
             Some(DiveEnd::Drowned) => {
                 ctx.audio.play(cues::DROWN, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::thump(0.8));
             }
             _ => {}
         }

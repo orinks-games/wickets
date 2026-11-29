@@ -192,8 +192,10 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The ball rolls, and the pins fall by the game's own pin model.
 fn bowl(ctx: &mut Ctx<Parlor>, ball: &mut Ball, line: Line, release: &str) -> Reply {
     sound::play_at(ctx, sound::RELEASE, ball.stand as f64);
+    ctx.rumble(hearken::rumble::Effect::tap());
     if line.gutter() {
         sound::play_at(ctx, sound::GUTTER, line.at);
+        ctx.rumble(hearken::rumble::Effect::bump(0.3));
         return Reply::say(format!(
             "{release} Gutter. The ball left the lane. Press {} to swing again.",
             ctx.control_name(ParlorAction::Primary)
@@ -209,8 +211,14 @@ fn bowl(ctx: &mut Ctx<Parlor>, ball: &mut Ball, line: Line, release: &str) -> Re
             sound::PIN_LIGHT
         },
     );
+    ctx.rumble(if down >= sound::HEAVY {
+        hearken::rumble::Effect::thump(0.5)
+    } else {
+        hearken::rumble::Effect::bump(0.4)
+    });
     if down == 10 {
         sound::play(ctx, sound::STRIKE);
+        ctx.rumble(hearken::rumble::Effect::celebrate(800));
         Reply::done(format!("{release} Strike, all ten pins."))
     } else {
         Reply::done(format!(

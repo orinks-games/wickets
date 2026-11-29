@@ -225,6 +225,7 @@ impl HamletScreen {
                 }
                 Event::GoalMet => {
                     ctx.audio.play(sound::GOAL, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(800));
                 }
                 Event::Arrived(_) => {
                     ctx.audio.play(sound::ARRIVED, Bus::EFFECTS);
@@ -282,6 +283,7 @@ impl HamletScreen {
                 Event::Bite => {
                     ctx.audio
                         .play_at(sound::BITE, sound::place_pos(Place::River), Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
                 Event::SupperBell => {
                     ctx.audio.play(sound::SUPPER_BELL, Bus::EFFECTS);
@@ -291,6 +293,7 @@ impl HamletScreen {
                 Event::Built(b) => {
                     ctx.audio
                         .play_at(sound::BUILT, sound::place_pos(Place::of(b)), Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 }
                 Event::Arrived(_) => {
                     ctx.audio.play(sound::ARRIVED, Bus::EFFECTS);
@@ -300,6 +303,7 @@ impl HamletScreen {
                 }
                 Event::GoalMet => {
                     ctx.audio.play(sound::GOAL, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(800));
                 }
                 Event::AskSeed => {
                     self.waiting = Waiting::Menu;

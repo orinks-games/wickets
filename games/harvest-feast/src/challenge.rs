@@ -614,6 +614,11 @@ pub fn finish(
         sound::FEAST
     };
     ctx.audio.play(stinger, Bus::MUSIC);
+    ctx.rumble(if passed {
+        hearken::rumble::Effect::celebrate(1000)
+    } else {
+        hearken::rumble::Effect::thump(0.6)
+    });
     let ending = if ch.period == Period::Weekly && !passed {
         format!(
             " Sunday dinner ends after {}.",
