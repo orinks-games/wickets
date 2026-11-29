@@ -4,4 +4,5 @@
 
 mod rules;
 mod sounds;
+mod touch;
 mod walkthrough;
