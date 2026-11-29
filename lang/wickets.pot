@@ -436,6 +436,18 @@ msgid "{numbers_line} Enter starts."
 msgstr ""
 
 #: crates/parlor-core/src/briefing.rs
+msgid "Double tap starts."
+msgstr ""
+
+#: crates/parlor-core/src/briefing.rs
+msgid "Flick right to play the sound. Double tap starts."
+msgstr ""
+
+#: crates/parlor-core/src/briefing.rs
+msgid "Flick right and left to play the sounds. Double tap starts."
+msgstr ""
+
+#: crates/parlor-core/src/briefing.rs
 msgid "1 plays the sound."
 msgstr ""
 
@@ -446,6 +458,30 @@ msgstr ""
 
 #: crates/parlor-core/src/briefing.rs
 msgid "1 to 9 and 0 play the sounds."
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/briefing.rs
+msgid "A two-finger flick down goes back."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: crates/parlor-core/src/briefing.rs
+msgid "{sentence_start} repeats the briefing."
+msgstr ""
+
+#. placeholders: {touch_line}
+#. one sentence of a longer line
+#: crates/parlor-core/src/briefing.rs
+msgid "{touch_line} A two-finger flick down goes back."
+msgstr ""
+
+#. placeholders: {touch_line}, {sentence_start}
+#: crates/parlor-core/src/briefing.rs
+msgid ""
+"{touch_line} A two-finger flick down goes back. {sentence_start} repeats "
+"the briefing."
 msgstr ""
 
 #: crates/parlor-core/src/briefing.rs
@@ -467,12 +503,6 @@ msgstr ""
 #. one sentence of a longer line
 #: crates/parlor-core/src/briefing.rs
 msgid "Escape goes back."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-#: crates/parlor-core/src/briefing.rs
-msgid "{sentence_start} repeats the briefing."
 msgstr ""
 
 #: crates/parlor-core/src/calendar.rs
@@ -652,6 +682,10 @@ msgstr ""
 
 #: crates/parlor-core/src/channel.rs
 msgid "dev"
+msgstr ""
+
+#: crates/parlor-core/src/help.rs
+msgid " on a touch screen"
 msgstr ""
 
 #: crates/parlor-core/src/help.rs crates/parlor-core/src/menus/labels.rs crates/wickets/src/lobby.rs hearken/crates/hearken-app/src/screens/help.rs
@@ -1206,36 +1240,30 @@ msgstr ""
 msgid "spent"
 msgstr ""
 
-#. one sentence of a longer line
+#: crates/parlor-core/src/pages.rs
+msgid "Double tap to start."
+msgstr ""
+
 #. Said after the last page of a briefing; Enter is the key name.
 #: crates/parlor-core/src/pages.rs
 msgid "Enter to start."
 msgstr ""
 
-#. placeholders: {page}
 #: crates/parlor-core/src/pages.rs
-msgid "{page} Enter to start."
+msgid "Double tap for more."
 msgstr ""
 
-#. one sentence of a longer line
 #. Said after a page of help when more pages follow; Enter is the key name.
 #: crates/parlor-core/src/pages.rs
 msgid "Enter for more."
 msgstr ""
 
-#. placeholders: {page}
 #: crates/parlor-core/src/pages.rs
-msgid "{page} Enter for more."
+msgid "Double tap to continue."
 msgstr ""
 
-#. one sentence of a longer line
 #: crates/parlor-core/src/pages.rs
 msgid "Enter to continue."
-msgstr ""
-
-#. placeholders: {page}
-#: crates/parlor-core/src/pages.rs
-msgid "{page} Enter to continue."
 msgstr ""
 
 #: crates/parlor-core/src/pages.rs games/basket-run/src/run.rs games/little-rapids/src/run.rs
@@ -1318,7 +1346,7 @@ msgid ""
 "stays available in Play."
 msgstr ""
 
-#: crates/parlor-core/src/preferences.rs games/freewheel/src/progress.rs games/haunted-hallways/src/unlocks.rs hearken/crates/hearken-app/src/screens/report.rs
+#: crates/parlor-core/src/preferences.rs games/freewheel/src/progress.rs games/haunted-hallways/src/unlocks.rs hearken/crates/hearken-app/src/chat.rs
 msgid "off"
 msgstr ""
 
@@ -2217,6 +2245,64 @@ msgid "Every game plays with a keyboard or controller."
 msgstr ""
 
 #: crates/wickets/help.md
+msgid "Moving around on a touch screen"
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Gestures work anywhere on the screen."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Flick right or left to move through any menu. Flick up or down with three "
+"fingers to go to the first or last item. Double tap to pick an item, and "
+"flick down with two fingers to go back a screen. Tap to read the item "
+"again. Flick up or down to change a setting."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Flick right or left to move through any menu."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Flick up or down with three fingers to go to the first or last item."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Double tap to pick an item, and flick down with two fingers to go back a "
+"screen."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Tap to read the item again."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Flick up or down to change a setting."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Flick up with two fingers to read help for wherever you are. Tap with two "
+"fingers to stop speech right away."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Flick up with two fingers to read help for wherever you are."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Tap with two fingers to stop speech right away."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Every game's pause menu ends with Back to the lobby, keeping you inside the "
+"parlor."
+msgstr ""
+
+#: crates/wickets/help.md
 msgid "Moving around"
 msgstr ""
 
@@ -2253,12 +2339,6 @@ msgstr ""
 msgid ""
 "Pressing Escape in the lobby asks whether to quit, with the cursor starting "
 "on No so you never leave by accident."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"Every game's pause menu ends with Back to the lobby, keeping you inside the "
-"parlor."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3089,6 +3169,66 @@ msgstr ""
 #: crates/wickets/help.md
 msgid ""
 "That licence is the Apache License 2.0 with an attribution requirement."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Controls on a touch screen"
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Every game in Wicket's shares the same core gestures."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Flick left, right, up or down: move, aim, or choose. Swipe and hold: keep "
+"moving. Double tap: main action. Triple tap: second action. Tap: report "
+"your status, such as score and lives. Flick left with two fingers: repeat "
+"the last prompt or pattern. Flick right with two fingers: ask for a hint, "
+"when the game offers one. Flick down with two fingers: pause the game. "
+"Flick up with two fingers: read help."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Flick left, right, up or down: move, aim, or choose."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Swipe and hold: keep moving."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Double tap: main action."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Triple tap: second action."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Tap: report your status, such as score and lives."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Flick left with two fingers: repeat the last prompt or pattern."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Flick right with two fingers: ask for a hint, when the game offers one."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Flick down with two fingers: pause the game."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "Flick up with two fingers: read help."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -34487,7 +34627,7 @@ msgstr ""
 msgid "pecan pie"
 msgstr ""
 
-#: games/harvest-feast/src/rules.rs games/haunted-hallways/src/unlocks.rs games/larkfield/src/menus.rs
+#: games/harvest-feast/src/rules.rs games/haunted-hallways/src/unlocks.rs games/larkfield/src/menus.rs hearken/crates/hearken-app/src/chat.rs
 msgid "them"
 msgstr ""
 
@@ -100431,6 +100571,50 @@ msgstr ""
 msgid "an unnamed button"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "spoken"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "sound only"
+msgstr ""
+
+#. placeholders: {spoken}
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "{spoken} says a line to the other players."
+msgstr ""
+
+#. placeholders: {spoken}
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "{spoken} reads the chat back, newest first."
+msgstr ""
+
+#. placeholders: {unwrap_or_else}
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "Say to {unwrap_or_else}"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "Say in {name}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "Say to the other players"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "Type a line, then press Enter to send it. Escape cancels."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "Nothing said yet."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/chat.rs
+msgid "That is the oldest line."
+msgstr ""
+
 #: hearken/crates/hearken-app/src/clock.rs
 msgid "hearken-clock-sync"
 msgstr ""
@@ -100512,6 +100696,11 @@ msgstr ""
 msgid "Speech voice set to automatic."
 msgstr ""
 
+#. placeholders: {control_name}
+#: hearken/crates/hearken-app/src/ctx.rs
+msgid "Press {control_name}"
+msgstr ""
+
 #: hearken/crates/hearken-app/src/ctx.rs
 msgid "the test server"
 msgstr ""
@@ -100537,6 +100726,12 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/menu.rs
 msgid "Up and Down move, Enter chooses, Escape goes back, F2 stops speech."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/menu.rs
+msgid ""
+"Flick right or left to move and double tap to choose. Flick down with two "
+"fingers to go back. Tap with two fingers to stop speech."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/menu.rs
@@ -101049,6 +101244,103 @@ msgstr ""
 msgid "Close the game."
 msgstr ""
 
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Players"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "players"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "No other players yet."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Mute, block or report this player."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid ""
+"The other players in this game. Enter opens one to mute, block or report "
+"them. Escape goes back."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Still asking."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "player"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Unmute"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Hear what {name} says again."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Mute"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Stop hearing what {name} says, in every game. They are not told."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Unblock"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Let {name} and you reach each other again."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Block"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid ""
+"Neither of you hears the other, and Play with anyone never seats you with "
+"{name}. They are not told."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Report"
+msgstr ""
+
+#. placeholders: {name}, {site}
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid ""
+"Report {name} to {site}? What they said in this game goes with the report."
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Reported {name}."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "Send what this player said here to the people who run the server."
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "{name} heard again."
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/players.rs
+msgid "What to do about {name}. Enter chooses, Escape goes back."
+msgstr ""
+
 #: hearken/crates/hearken-app/src/screens/report.rs
 msgid "Describe what happened first."
 msgstr ""
@@ -101506,6 +101798,16 @@ msgstr ""
 msgid "Go to the match."
 msgstr ""
 
+#. placeholders: {players_line}, {new}
+#: hearken/crates/hearken-app/src/screens/rooms.rs
+msgid "Players: {players_line}{new}"
+msgstr ""
+
+#. placeholders: {here}
+#: hearken/crates/hearken-app/src/screens/rooms.rs
+msgid ". {here} here now"
+msgstr ""
+
 #. placeholders: {spoken}
 #: hearken/crates/hearken-app/src/screens/rooms.rs
 msgid "This game is {spoken}."
@@ -101514,6 +101816,28 @@ msgstr ""
 #. placeholders: {s}
 #: hearken/crates/hearken-app/src/screens/rooms.rs
 msgid "Over: {s}."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/rooms.rs
+msgid "Say something"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/rooms.rs
+msgid "Type a line for the other players."
+msgstr ""
+
+#. placeholders: {keys}
+#: hearken/crates/hearken-app/src/screens/rooms.rs
+msgid ""
+"Type a line for the other players. From any screen in the game, {keys}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/rooms.rs
+msgid "Mute or report a player"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/rooms.rs
+msgid "The other players, each with Mute, Block and Report."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/rooms.rs
@@ -101806,6 +102130,21 @@ msgid ""
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "haptics"
+msgstr ""
+
+#. placeholders: {else}
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Haptics: {else}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid ""
+"Whether the phone taps back when a gesture lands. Enter, Left or Right "
+"changes it."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
 msgid "discord"
 msgstr ""
 
@@ -101850,6 +102189,22 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs
 msgid "Connect"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "chat"
+msgstr ""
+
+#. placeholders: {spoken}
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Chat: {spoken}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid ""
+"How other players' lines reach you in a game: spoken as they come, a sound "
+"for each, or nothing. Reading the chat back works either way. Enter, Left "
+"or Right changes it."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs
@@ -102636,6 +102991,156 @@ msgstr ""
 msgid "cap {ch}"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "two-finger "
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "three-finger "
+msgstr ""
+
+#. placeholders: {fingers}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "{fingers}double tap"
+msgstr ""
+
+#. placeholders: {fingers}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "{fingers}triple tap"
+msgstr ""
+
+#. placeholders: {fingers}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "{fingers}tap"
+msgstr ""
+
+#. placeholders: {fingers}, {name}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "{fingers}flick {name}"
+msgstr ""
+
+#. placeholders: {fingers}, {name}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "{fingers}swipe {name} and hold"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "touch and hold"
+msgstr ""
+
+#. placeholders: {fingers}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "{fingers}hold"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid " with two fingers"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid " with three fingers"
+msgstr ""
+
+#. placeholders: {with}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Double tap{with}"
+msgstr ""
+
+#. placeholders: {with}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Triple tap{with}"
+msgstr ""
+
+#. placeholders: {with}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Tap{with}"
+msgstr ""
+
+#. placeholders: {name}, {with}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Flick {name}{with}"
+msgstr ""
+
+#. placeholders: {name}, {with}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Swipe {name}{with} and hold"
+msgstr ""
+
+#. placeholders: {with}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Touch{with} and hold"
+msgstr ""
+
+#. placeholders: {prefix}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "{prefix}tap"
+msgstr ""
+
+#. placeholders: {prefix}
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "{prefix}hold"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Enter, Left or Right"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "a double tap, or a flick up or down,"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Up and Down"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "flicks right and left"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Down and Up"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Left and Right"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "flicks down and up"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Left or Right"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "a flick down or up"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "Press Enter"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "double tap"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "a double tap"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "a two-finger flick down"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "a two-finger flick up"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/touch.rs
+msgid "a two-finger tap"
+msgstr ""
+
 #: hearken/crates/hearken-app/src/updates.rs
 msgid "source"
 msgstr ""
@@ -102877,6 +103382,18 @@ msgid "context"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/client.rs
+msgid "handle"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "mode"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "note"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
 msgid "rooms"
 msgstr ""
 
@@ -102893,11 +103410,11 @@ msgid "Nothing to send."
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/client.rs
-msgid "chat"
+msgid "text"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/client.rs
-msgid "text"
+msgid "tag"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/client.rs
@@ -102968,6 +103485,22 @@ msgid "not-a-member"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/error.rs
+msgid "too-fast"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/error.rs
+msgid "blocked"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/error.rs
+msgid "unknown-player"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/error.rs
+msgid "screened"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/error.rs
 msgid "That game cannot be played online."
 msgstr ""
 
@@ -103013,6 +103546,22 @@ msgstr ""
 msgid "You are not in that game."
 msgstr ""
 
+#: hearken/crates/hearken-rooms/src/error.rs
+msgid "Wait a moment before the next line."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/error.rs
+msgid "You cannot reach that player."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/error.rs
+msgid "No player by that name."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/error.rs
+msgid "That line was not sent."
+msgstr ""
+
 #. placeholders: {site}
 #: hearken/crates/hearken-rooms/src/error.rs
 msgid "{site} did not accept that."
@@ -103036,6 +103585,18 @@ msgstr ""
 
 #: hearken/crates/hearken-rooms/src/protocol.rs
 msgid "abandoned"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/protocol.rs
+msgid "muted"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/protocol.rs
+msgid "heard"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/protocol.rs
+msgid "Someone"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/transport.rs

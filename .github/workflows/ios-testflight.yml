@@ -1,0 +1,265 @@
+name: iOS TestFlight
+
+# Builds Wicket's for iPhone and iPad with `hearken release --ios`, signed
+# with the team's existing Apple Distribution certificate, on the beta
+# channel and with the private overlay. Run by hand only.
+#
+# * upload=false (the default) is a verification run: it checks the secrets,
+#   the certificate and the profile, builds and signs the .ipa, keeps it as
+#   a one-day artifact and uploads nothing.
+# * upload=true sends the build to App Store Connect. TestFlight's Internal
+#   group gets every uploaded build by itself. This workflow never adds a
+#   build to an external group and never submits one for beta review.
+#
+# The app is net.orinks.wickets, App Store Connect app 6840618562, on the
+# team Joshua Tubbs (GANLL6R3Q9). The run stops if the stored certificate
+# belongs to any other team. It never makes or revokes a certificate.
+# docs/ios-testflight.md lists the secrets and the steps.
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: Upload the build to TestFlight (Internal group). Off checks the build and signing only.
+        type: boolean
+        default: false
+      build_number:
+        description: Build number (default, the highest uploaded build plus 1)
+        type: string
+        required: false
+
+# One upload at a time; a run in flight always finishes.
+concurrency:
+  group: ${{ inputs.upload && 'ios-testflight-upload' || format('ios-testflight-verify-{0}', github.run_id) }}
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+  CMAKE_POLICY_VERSION_MINIMUM: "3.5"
+  BUNDLE_ID: net.orinks.wickets
+  ASC_APP_ID: "6840618562"
+  TEAM_ID: GANLL6R3Q9
+  # The channel this copy is built for (parlor_core::channel): TestFlight
+  # builds show what is ready for beta.
+  WICKETS_CHANNEL: beta
+  UPLOAD: ${{ inputs.upload }}
+
+jobs:
+  build:
+    name: build (${{ inputs.upload && 'upload to Internal TestFlight' || 'verify only' }})
+    runs-on: macos-15
+    permissions:
+      contents: read
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check the secrets
+        shell: bash
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          IOS_DISTRIBUTION_P12_BASE64: ${{ secrets.IOS_DISTRIBUTION_P12_BASE64 }}
+          IOS_DISTRIBUTION_P12_PASSWORD: ${{ secrets.IOS_DISTRIBUTION_P12_PASSWORD }}
+          HEARKEN_SEAL_SECRET: ${{ secrets.HEARKEN_SEAL_SECRET }}
+          WICKETS_SECRETS_DEPLOY_KEY: ${{ secrets.WICKETS_SECRETS_DEPLOY_KEY }}
+          BUILD_NUMBER_INPUT: ${{ inputs.build_number }}
+        run: |
+          set -euo pipefail
+          missing=0
+          for name in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8_BASE64 APPLE_TEAM_ID \
+            IOS_DISTRIBUTION_P12_BASE64 IOS_DISTRIBUTION_P12_PASSWORD \
+            HEARKEN_SEAL_SECRET WICKETS_SECRETS_DEPLOY_KEY; do
+            if [ -z "${!name}" ]; then
+              echo "::error::The repository secret $name is empty or missing. See docs/ios-testflight.md."
+              missing=1
+            fi
+          done
+          [ "$missing" = 0 ]
+          if [ "$APPLE_TEAM_ID" != "$TEAM_ID" ]; then
+            echo "::error::APPLE_TEAM_ID is not the team this app belongs to. See docs/ios-testflight.md."
+            exit 1
+          fi
+          if [ -n "$BUILD_NUMBER_INPUT" ] && ! [[ "$BUILD_NUMBER_INPUT" =~ ^[0-9]+(\.[0-9]+){0,2}$ ]]; then
+            echo "::error::The build number is one to three numbers with dots between, such as 42."
+            exit 1
+          fi
+
+      # The private content, the way release.yml takes it: a read-only deploy
+      # key, the commit in .github/overlay-ref if there is one, and
+      # WICKETS_MODE=full so a build without the overlay fails.
+      - name: Read the overlay commit
+        id: overlay
+        shell: bash
+        run: |
+          ref=""
+          if [ -f .github/overlay-ref ]; then
+            ref=$(tr -d '[:space:]' < .github/overlay-ref)
+            [[ "$ref" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::.github/overlay-ref must hold one full commit SHA."; exit 1; }
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      - name: Check out the private overlay
+        uses: actions/checkout@v5
+        with:
+          repository: orinks-games/wickets-secrets
+          ref: ${{ steps.overlay.outputs.ref }}
+          path: secrets
+          ssh-key: ${{ secrets.WICKETS_SECRETS_DEPLOY_KEY }}
+          persist-credentials: false
+      - name: Install the overlay and check the public tree
+        shell: bash
+        run: |
+          test -f secrets/WICKETS_SECRETS
+          python3 tools/overlay.py
+          python3 tools/check_spoilers.py --require
+          python3 tools/check_drift.py --require
+          echo "WICKETS_MODE=full" >> "$GITHUB_ENV"
+
+      - uses: ./.github/actions/rust-setup
+        with:
+          token: ${{ secrets.HEARKEN_TOKEN }}
+          cache-key: ios-testflight
+          save: "false"
+      - name: Add the iPhone target
+        shell: bash
+        run: rustup target add aarch64-apple-ios
+
+      # The hearken CLI at the commit the game is built against, so the
+      # packager and the engine always match.
+      - name: Install the hearken CLI
+        shell: bash
+        run: |
+          set -euo pipefail
+          rev="$(sed -n 's/^hearken = {.*rev = "\([0-9a-f]\{40\}\)".*/\1/p' Cargo.toml | head -n1)"
+          if [ -z "$rev" ]; then
+            echo "::error::Cargo.toml does not pin Hearken to a commit (rev)."
+            exit 1
+          fi
+          root="$RUNNER_TEMP/hearken-cli"
+          cargo install --locked --git https://github.com/orinks-games/hearken --rev "$rev" --root "$root" hearken-cli
+          echo "$root/bin" >> "$GITHUB_PATH"
+
+      - name: Write the App Store Connect key
+        shell: bash
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+        run: |
+          set -euo pipefail
+          SIGNING_DIR="$RUNNER_TEMP/ios-signing"
+          mkdir -p "$SIGNING_DIR"
+          key_path="$SIGNING_DIR/AuthKey_$ASC_KEY_ID.p8"
+          echo "$ASC_KEY_P8_BASE64" | base64 --decode > "$key_path"
+          chmod 600 "$key_path"
+          # Hide every line of the key from the logs.
+          while IFS= read -r line; do
+            case "$line" in
+              ""|-----*) ;;
+              *) echo "::add-mask::$line" ;;
+            esac
+          done < "$key_path"
+          {
+            echo "SIGNING_DIR=$SIGNING_DIR"
+            echo "ASC_KEY_PATH=$key_path"
+          } >> "$GITHUB_ENV"
+
+      - name: Import the stored certificate into a throwaway keychain
+        shell: bash
+        env:
+          IOS_DISTRIBUTION_P12_BASE64: ${{ secrets.IOS_DISTRIBUTION_P12_BASE64 }}
+          IOS_DISTRIBUTION_P12_PASSWORD: ${{ secrets.IOS_DISTRIBUTION_P12_PASSWORD }}
+        run: |
+          set -euo pipefail
+          keychain="$RUNNER_TEMP/wickets-ios.keychain-db"
+          keychain_password="$(uuidgen)"
+          echo "::add-mask::$keychain_password"
+          security create-keychain -p "$keychain_password" "$keychain"
+          security set-keychain-settings -lut 21600 "$keychain"
+          security unlock-keychain -p "$keychain_password" "$keychain"
+          echo "IOS_SIGN_KEYCHAIN=$keychain" >> "$GITHUB_ENV"
+          p12="$SIGNING_DIR/distribution.p12"
+          echo "$IOS_DISTRIBUTION_P12_BASE64" | base64 --decode > "$p12"
+          chmod 600 "$p12"
+          if ! security import "$p12" -k "$keychain" -f pkcs12 \
+              -P "$IOS_DISTRIBUTION_P12_PASSWORD" -T /usr/bin/codesign; then
+            rm -f "$p12"
+            echo "::error::The keychain refused IOS_DISTRIBUTION_P12_BASE64. Check its password secret, and that the .p12 was written with openssl pkcs12 -export -legacy (see docs/ios-testflight.md)."
+            exit 1
+          fi
+          rm -f "$p12"
+          # Apple's intermediates, in case the runner image lacks them.
+          for ca in AppleWWDRCAG3 AppleWWDRCAG6; do
+            if curl -fsSL "https://www.apple.com/certificateauthority/$ca.cer" -o "$RUNNER_TEMP/$ca.cer"; then
+              security import "$RUNNER_TEMP/$ca.cer" -k "$keychain" || true
+            fi
+          done
+          security set-key-partition-list -S apple-tool:,apple: -s \
+            -k "$keychain_password" "$keychain" >/dev/null
+          security list-keychains -d user -s "$keychain" $(security list-keychains -d user | tr -d '"')
+          # Only a distribution identity of this app's team will do.
+          identity="$(security find-identity -v -p codesigning "$keychain" \
+            | sed -n 's/.*"\(Apple Distribution: .*('"$TEAM_ID"')\)".*/\1/p' | head -n1)"
+          if [ -z "$identity" ]; then
+            echo "::error::The stored certificate is not an Apple Distribution certificate of team $TEAM_ID. Nothing was signed."
+            exit 1
+          fi
+          echo "IOS_SIGN_IDENTITY=$identity" >> "$GITHUB_ENV"
+
+      # hearken release finds the active App Store profile for the bundle id
+      # that names the certificate (making a profile only if none is
+      # active), takes the highest uploaded build plus 1 when no build
+      # number is given, builds, signs and writes the .ipa. With --upload it
+      # sends the .ipa to App Store Connect.
+      - name: Build, sign and package
+        shell: bash
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          HEARKEN_SEAL_SECRET: ${{ secrets.HEARKEN_SEAL_SECRET }}
+          BUILD_NUMBER_INPUT: ${{ inputs.build_number }}
+        run: |
+          set -euo pipefail
+          flags=()
+          [ -z "$BUILD_NUMBER_INPUT" ] || flags+=(--build="$BUILD_NUMBER_INPUT")
+          [ "$UPLOAD" != true ] || flags+=(--upload)
+          # macOS bash 3.2 treats an empty array as unset.
+          hearken release wickets --ios ${flags[@]+"${flags[@]}"}
+          ipa="$(ls dist/wickets-*-ios.ipa | head -n1)"
+          test -f "$ipa"
+          # The signed app must carry this app's bundle id and team.
+          signed="$(codesign -dv --verbose=4 dist/ios/*.app 2>&1)"
+          echo "$signed" | grep -q "^Identifier=$BUNDLE_ID$"
+          echo "$signed" | grep -q "^TeamIdentifier=$TEAM_ID$"
+          echo "IPA=$ipa" >> "$GITHUB_ENV"
+
+      # The .ipa holds the overlay's content, so it is kept one day only and
+      # only for a verification run.
+      - name: Keep the signed build for one day (verification run)
+        if: ${{ env.UPLOAD != 'true' }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: wickets-ios-verification-ipa
+          path: ${{ env.IPA }}
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: Say whether anything was uploaded
+        if: always()
+        shell: bash
+        run: |
+          if [ "$UPLOAD" = "true" ]; then
+            echo "### Upload requested: a successful run sent the build to TestFlight for the Internal group. If this run failed, check the build step for whether the upload happened." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "### Verification run: nothing was uploaded to TestFlight." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Remove the signing material
+        if: always()
+        shell: bash
+        run: |
+          if [ -n "${IOS_SIGN_KEYCHAIN:-}" ]; then
+            security delete-keychain "$IOS_SIGN_KEYCHAIN" || true
+          fi
+          rm -rf "${SIGNING_DIR:-$RUNNER_TEMP/ios-signing}" \
+            "$HOME/Library/MobileDevice/Provisioning Profiles"/*.mobileprovision
