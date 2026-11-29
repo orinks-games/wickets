@@ -4,6 +4,16 @@
 
 Step out onto ten rooftop wires strung high above the city, from the corner bakery all the way up to the Skyline Spire. Shift your weight to stay centered over the swaying wire, brace against incoming gusts of wind, and shoo bold pigeons out of your path. Every crossing stretches longer, climbs higher, and hits you with stiffer wind than the one before.
 
+## Your balance on a touch screen
+
+Follow the balance cue or tap at any time to check which way you are leaning. Sound check on the title menu lets you hear the balance cue along with the other cues you need on the wire.
+
+A lean builds on its own once you start tipping. Flick left or right to shift your weight in the opposite direction: if you are leaning left, flick right. Each flick gives a single shift, and holding at the end of a flick adds nothing more. Let your balance settle before flicking again, or you can easily swing past center.
+
+Take a step once your balance is back near center. The game warns you if you lean hard left or right, and leaning all the way sends you down into the safety net.
+
+A tap always reads your current lean.
+
 ## Your balance
 
 Follow the balance cue or press S at any time to check which way you are leaning. Sound check on the title menu lets you hear the balance cue along with the other cues you need on the wire.
@@ -13,6 +23,14 @@ Just like on a real wire, a lean builds on its own once you start tipping. Press
 Take a step once your balance is back near center. The game warns you if you lean hard left or right, and leaning all the way sends you down into the safety net.
 
 Pressing S always tells you your current lean.
+
+## Walking on a touch screen
+
+Double tap to take a step forward, leaving a brief beat between steps. Every step jolts the wire slightly, so give yourself a moment to settle before stepping again.
+
+Only step when you are balanced. Stepping while leaning past the safe line causes a wobble that throws you even further toward that side. The game also refuses a step if you double tap too soon after the last one or while you are crouched.
+
+The game calls out when you reach halfway, 3 steps out, and 1 step out from the far roof.
 
 ## Walking
 
@@ -96,6 +114,20 @@ Each briefing reads the rule and when the next challenge arrives, and Escape bac
 ## Sound check
 
 Sound check on the title menu lists and plays the sounds you need on the wire, starting with a demonstration of the balance tone centered and then leaning further left and right.
+
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+- Flick left and flick right: shift your weight once per flick.
+- Double tap: take a step.
+- Flick down: crouch. Flick up: stand back up.
+- Triple tap: shoo a pigeon within 2 steps.
+- Tap: report your step, lean, and any gust or pigeon. Tap again straight away for your lives, score, time on the wire, and which crossing you are on.
+- Two-finger flick left: repeat the last announcement.
+- Two-finger flick right: get a hint for the current moment.
+- Two-finger flick down: pause. From the pause menu you can resume, open Settings or this help, go back to the title, or return to the lobby. During a challenge, the leave row is Leave the challenge.
+- Two-finger flick up: read help for the current screen. Two-finger tap stops speech.
 
 ## Controls
 
