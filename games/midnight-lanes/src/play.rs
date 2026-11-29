@@ -672,7 +672,15 @@ impl State<Parlor> for Bowl {
             Some(ParlorAction::Right) => self.session.step(1),
             Some(ParlorAction::Up) => self.session.turn(1),
             Some(ParlorAction::Down) => self.session.turn(-1),
-            Some(ParlorAction::Primary) => self.session.primary(),
+            Some(ParlorAction::Primary) => {
+                // A double tap is known only once no third tap follows it.
+                let lag = if event.as_gesture() == Some(hearken::touch::Gesture::DOUBLE_TAP) {
+                    hearken::touch::Tuning::default().double_tap_seconds
+                } else {
+                    0.0
+                };
+                self.session.primary_late(lag)
+            }
             Some(ParlorAction::Secondary) => {
                 ctx.say("No spin. A ball rolls straight along your aim.");
                 return;
