@@ -163,6 +163,14 @@ pub struct RunScreen {
     status_key: parlor_core::StatusKey,
     /// The meadow's clock: it holds for speech, at the run's pace.
     pub run_clock: RunClock,
+    /// Whether what is being said now is passing speech (a step, a drop
+    /// call, a catch count, a bank): the meadow keeps falling through it.
+    /// Only key lines and lines the player asks for hold the clock, or the
+    /// drops would stop at every step and every catch.
+    passing: bool,
+    /// Whether the voice was quiet at the start of this frame, with no line
+    /// that holds said since: a line queued now waits behind nothing.
+    voice_quiet: bool,
 }
 
 impl RunScreen {
@@ -188,6 +196,8 @@ impl RunScreen {
             done: false,
             score: Score::new(),
             run_clock: RunClock::default(),
+            passing: false,
+            voice_quiet: true,
         }
     }
 
@@ -214,10 +224,14 @@ impl RunScreen {
     }
 
     /// An important line: said now, remembered for the repeat key, and
-    /// protected from drop calls until it is likely done.
+    /// protected from drop calls until it is likely done. It holds the
+    /// clock as far as the information budget allows (or in full, after
+    /// [`RunScreen::hold_next`]); a bank marks itself passing afterwards.
     fn tell(&mut self, ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
         let text = text.into();
         self.busy_until = self.clock + speech_secs(&text);
+        self.passing = false;
+        self.voice_quiet = false;
         ctx.say(text.clone());
         self.last = text;
     }
@@ -226,6 +240,8 @@ impl RunScreen {
     fn tell_queued(&mut self, ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
         let text = text.into();
         self.busy_until = self.busy_until.max(self.clock) + speech_secs(&text);
+        self.passing = false;
+        self.voice_quiet = false;
         ctx.say_queued(text.clone());
         self.last = text;
     }
@@ -236,10 +252,42 @@ impl RunScreen {
     fn chatter(&mut self, ctx: &mut Ctx<Parlor>, text: String) {
         let wait = self.busy_until - self.clock;
         if wait <= 0.0 {
-            ctx.say(text);
+            self.say_passing(ctx, text);
         } else if wait <= CHATTER_WAIT {
-            ctx.say_queued(text);
+            self.say_passing_queued(ctx, text);
         }
+    }
+
+    /// Marks the line just said as passing speech: the clock runs through
+    /// it. A `queued` line passes only when nothing that holds is ahead of
+    /// it, so a key line still being said keeps its hold.
+    fn pass_on(&mut self, queued: bool) {
+        if !queued
+            || self.passing
+            || self.voice_quiet
+            || (self.busy_until <= self.clock && !self.run_clock.held())
+        {
+            self.passing = true;
+        }
+    }
+
+    /// A passing line said now, cutting off what is being said.
+    fn say_passing(&mut self, ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
+        ctx.say(text.into());
+        self.pass_on(false);
+    }
+
+    /// A passing line queued after what is being said.
+    fn say_passing_queued(&mut self, ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
+        ctx.say_queued(text.into());
+        self.pass_on(true);
+    }
+
+    /// The next line is a key line: it holds the clock in full.
+    fn hold_next(&mut self) {
+        self.passing = false;
+        self.voice_quiet = false;
+        self.run_clock.reset();
     }
 
     fn lanes(&self) -> usize {
@@ -316,7 +364,7 @@ impl RunScreen {
         let lanes = self.lanes();
         match event {
             Event::Go => {
-                self.run_clock.reset();
+                self.hold_next();
                 ctx.audio.play(sound::READY, Bus::EFFECTS);
                 ctx.say_queued("Go.");
             }
@@ -353,7 +401,7 @@ impl RunScreen {
                 self.chatter(ctx, text);
             }
             Event::BasketFull => {
-                self.run_clock.reset();
+                self.hold_next();
                 ctx.audio.play(sound::FULL, Bus::EFFECTS);
                 let cart = self.cart_text();
                 self.tell_queued(ctx, format!("Basket full. {cart}"));
@@ -365,7 +413,7 @@ impl RunScreen {
                     sound::CRACK_EGG
                 };
                 ctx.audio.play_at(key, ground(lane, lanes), Bus::EFFECTS);
-                ctx.say(format!("Basket full: the {} cracked.", kind.name()));
+                self.say_passing(ctx, format!("Basket full: the {} cracked.", kind.name()));
             }
             Event::Cracked { kind, lane } => {
                 let key = if kind == Kind::Golden {
@@ -378,13 +426,15 @@ impl RunScreen {
                     self.chatter(ctx, "Golden egg lost.".to_string());
                 }
             }
-            Event::StreakBroken(n) => ctx.say_queued(format!("Streak of {n} broken.")),
+            Event::StreakBroken(n) => {
+                self.say_passing_queued(ctx, format!("Streak of {n} broken."));
+            }
             Event::Streak(n) => {
                 ctx.audio.play(sound::STREAK, Bus::EFFECTS);
-                ctx.say_queued(format!("Streak {n}."));
+                self.say_passing_queued(ctx, format!("Streak {n}."));
             }
             Event::Splat { lane, spoiled } => {
-                self.run_clock.reset();
+                self.hold_next();
                 ctx.audio
                     .play_at(sound::SPLAT, ground(lane, lanes), Bus::EFFECTS);
                 if spoiled > 0 {
@@ -402,7 +452,7 @@ impl RunScreen {
                     .play_at(sound::MUD_THUD, ground(lane, lanes), Bus::EFFECTS);
             }
             Event::Stung { lane, lives } => {
-                self.run_clock.reset();
+                self.hold_next();
                 ctx.audio
                     .play_at(sound::STING, ground(lane, lanes), Bus::EFFECTS);
                 if self.run.mode == Mode::Practice {
@@ -430,7 +480,7 @@ impl RunScreen {
                 );
             }
             Event::Warning => {
-                self.run_clock.reset();
+                self.hold_next();
                 ctx.audio.play(sound::WARNING, Bus::EFFECTS);
                 if self.run.basket.is_empty() {
                     self.tell(ctx, "Ten seconds left.");
@@ -536,7 +586,7 @@ impl RunScreen {
             }
             Event::Finished => self.add_to_summary("Today's meadow is done.".to_string()),
             Event::Pattern { pattern, lane } => {
-                self.run_clock.reset();
+                self.hold_next();
                 ctx.audio.play(sound::PATTERN_CALL, Bus::EFFECTS);
                 let text = pattern_call(pattern, lane, self.lanes(), self.callouts);
                 self.tell(ctx, text);
@@ -727,7 +777,7 @@ impl State<Parlor> for RunScreen {
     }
 
     fn resume(&mut self, ctx: &mut Ctx<Parlor>) {
-        self.run_clock.reset();
+        self.hold_next();
         if self.run.mode != Mode::Practice {
             // Settings, from the pause menu, may have changed the call-outs.
             // Switching them on ends the by-ear bonus for this run; switching
@@ -788,6 +838,12 @@ impl State<Parlor> for RunScreen {
             return;
         };
         self.run_clock.asked_by(Some(action));
+        // A step or a bank answers in passing; every other key's line is
+        // asked for, and holds as the information budget allows.
+        let passing = matches!(
+            action,
+            ParlorAction::Left | ParlorAction::Right | ParlorAction::Primary
+        );
         if matches!(
             action,
             ParlorAction::Secondary | ParlorAction::Up | ParlorAction::Down
@@ -909,6 +965,7 @@ impl State<Parlor> for RunScreen {
                 ));
             }
         }
+        self.passing = passing;
     }
 
     fn update(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) {
@@ -932,6 +989,13 @@ impl State<Parlor> for RunScreen {
             self.run_clock.game_dt(ctx, dt);
             dt
         } else {
+            self.voice_quiet = !ctx.speech_busy();
+            if self.voice_quiet {
+                self.passing = false;
+            } else if self.passing {
+                // Passing speech: the meadow falls on through it.
+                self.run_clock.bypass();
+            }
             self.run_clock.game_dt(ctx, dt)
         };
         self.run.update(game_dt);
