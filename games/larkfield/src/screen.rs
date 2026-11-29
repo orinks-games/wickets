@@ -563,7 +563,12 @@ impl State<Parlor> for HamletScreen {
     }
 
     fn resume(&mut self, ctx: &mut Ctx<Parlor>) {
+        let from_overlay = self.waiting == Waiting::Nothing;
         self.resume_quiet(ctx);
+        if from_overlay && !self.done && self.h.borrow().phase == Phase::Day {
+            let line = self.h.borrow().where_line();
+            ctx.say(line);
+        }
     }
 
     fn resume_quiet(&mut self, ctx: &mut Ctx<Parlor>) {
