@@ -55,6 +55,8 @@ On the Practice wire, falling costs nothing.
 
 The wire pauses whenever a line is still being spoken, holding your balance, the wind, and any pigeons still until speech finishes. Once a gust starts whooshing in, the wire keeps running through speech until the gust hits. Asking for a line over and over stops pausing after a while. This works at every pace and in every mode, and time spent listening still counts toward your crossing time and par bonus.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the wire keeps going while a line plays. A change applies from your next run. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings controls how fast the wire runs: relaxed, normal, or quick. Normal is the default and sits a little slower than quick. Quick is the fastest, and relaxed runs at half speed. Your balance, wind, pigeons, and crossing clock all scale together.
 
 A pace change takes effect on your next run, while any run or challenge already under way keeps its starting pace until it ends.

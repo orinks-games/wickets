@@ -30,6 +30,8 @@ Faster deliveries and longer streaks earn higher points, multiplied by the shift
 
 The belt, the gift's ride, and the shift clock all pause while wishes, a change of plans, or any other line is being spoken. Asking for a line over and over stops pausing after a while. This works at every pace and in every Gift Sort run, though time spent listening still comes off your remaining time for the clock bonus.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and Gift Sort keeps going while a line plays. A change applies from your next run. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings applies only to Gift Sort and sets how fast the belt runs: relaxed, normal, or quick. Normal is the default and sits a little slower than quick. Quick is the fastest, and relaxed runs at half speed. The Wish Desk has no clock, and Midnight Countdown keeps the band's beat at every pace.
 
 A pace change takes effect on your next run, while a run already under way keeps its starting pace across every shift and into the Wish Desk in story mode.

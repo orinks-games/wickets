@@ -59,6 +59,8 @@ You earn points every second for distance, plus points for every clean pass, dod
 
 The rail pauses briefly while a call-out or message is being spoken, holding arrivals, tool timers, and the sector clock in place. Asking for the same line over and over stops holding the rail after a while. This works the same way at every pace and in every mode.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the rail keeps going while a line plays. A change applies from your next run. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings lets you choose how fast the rail runs: relaxed, normal, or quick. Normal is the default and sits just below quick. Quick is the fastest, while relaxed runs at half speed.
 
 Pace changes take effect on your next run, and a run keeps its starting pace through every sector.

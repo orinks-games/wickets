@@ -44,6 +44,8 @@ Press S for your status in the same order every time: where each cat is relative
 
 The cats and your freeze timer pause while a line is being spoken. Pressing an arrow during speech moves you right away, and holding an arrow steps on as soon as speech finishes. Asking for the same line over and over stops holding the game after a while. This works the same way at every pace and in every mode.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the cats keep going while a line plays. A change applies from your next run. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings sets how quickly the cats move: relaxed, normal, or quick. Normal is the default and sits just below quick. Quick is the fastest, while relaxed runs at half speed. The cats, your freezes, and the pauses between pantries all follow your chosen pace.
 
 Pace changes apply on your next run, and any run or challenge keeps its starting pace until it ends.

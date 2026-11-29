@@ -70,6 +70,8 @@ The tide turns halfway through your trip, and you get reminders then, with about
 
 The shore and the tide pause while a spoken line is still playing. Creatures wait to call, shy ones wait to creep out, and your window to gather holds steady until the line finishes. Repeating a line over and over eventually stops holding the clock, and this works the same at every pace on every trip.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the shore keeps going while a line plays. A change applies from your next trip. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings adjusts how fast the shore runs between relaxed, normal, and quick. Normal is the default and sits slightly slower than quick, while relaxed runs at half speed. Creature timing, gather windows, and the tide all follow your pace, taking effect on your next trip.
 
 Relaxed scores are tracked separately, including challenges and calendar events, while normal and quick share their scoreboards. Your aquarium and shore unlocks count at every pace.

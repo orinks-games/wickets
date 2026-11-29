@@ -92,6 +92,8 @@ Spoken call-outs, found in Settings from the title or pause menu, controls how o
 
 The street pauses while a spoken line finishes, holding your bike, traffic, hazards and the clock in place. If you hold a key to pedal, brake, steer or sprint, the street keeps rolling right through speech. Repeating a line over and over stops holding the street after a while. This works at every pace and in every mode, though time spent waiting for speech still counts toward your ride time and ride points.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the street keeps going while a line plays. A change applies from your next ride. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings controls how fast the street runs: relaxed, normal or quick. Normal is the default and sits a little slower than quick. Quick is full speed, and relaxed runs at half speed, scaling your bike, traffic, hazard warnings and the clock together. Changes take effect on your next ride.
 
 Relaxed best times, ride points, distances and drops are saved on their own boards, including challenges and special rides. Normal and quick share boards, and cash, lessons, bikes and districts count at every pace.

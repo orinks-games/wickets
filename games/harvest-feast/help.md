@@ -41,6 +41,8 @@ With spoken call-outs turned on, the kitchen also calls out when a dish needs yo
 
 Every dish pauses its timer while a recipe call or another spoken line is playing, though repeating the same line over and over stops holding the clock after a while. This works at every pace and in every meal.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the kitchen keeps going while a line plays. A change applies from your next meal. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings controls how fast the kitchen runs: relaxed, normal or quick. Normal is the default and sits just a little slower than quick. Quick is full speed, while relaxed runs at half speed and counts each chopping or whisking stroke for you.
 
 Pace changes take effect on your next meal, and Second helpings or a challenge stays at the pace it started on until the run finishes.

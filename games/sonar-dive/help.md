@@ -74,6 +74,8 @@ When an expedition wraps up, the game reads how it ended, your haul, and how it 
 
 The sea pauses whenever a line is still being spoken, so your air, sub, mines, currents, bell, buoys, and grab arm wait until speech finishes. While you hold a turn key or wait for a ping's echoes to return, the sea keeps running through speech. Asking for a line over and over stops pausing after a while. This works at every pace and in every mode.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the sea keeps going while a line plays. A change applies from your next dive. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings sets how fast the sea runs: relaxed, normal, or quick. Normal is the default and sits a little slower than quick. Quick is the fastest, and relaxed runs at half speed. Everything scales together, including your air, speed, echoes, mine ticks, bell, buoys, and salvage, so a later echo still means a farther target.
 
 A pace change takes effect on your next expedition. Once an expedition starts, it keeps that pace until it ends.

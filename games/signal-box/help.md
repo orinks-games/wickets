@@ -24,6 +24,8 @@ The answer window is how much time you have to respond to a call before the trai
 
 The answer window pauses while a call or spoken line finishes, so speech never eats into your reaction time. Asking for the same line over and over stops pausing the window after a while. This works the same way at every pace and in every mode.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the answer window keeps going while a line plays. A change applies from your next run. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings controls how fast the shift runs: relaxed, normal, or quick. Normal is the default and sits slightly slower than quick. Quick is the fastest, while relaxed runs at half speed. The answer window, the gaps between trains, and the timing cue all follow your chosen pace.
 
 Changing pace takes effect on your next run. A shift or timetable keeps the pace it started on until it finishes.
