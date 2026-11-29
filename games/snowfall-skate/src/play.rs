@@ -887,8 +887,11 @@ impl SkateScreen {
             self.music.stop(&mut ctx.audio, 2500);
             let won = self.won();
             sound::play(ctx, if won { sound::WON } else { sound::LOST });
-            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
-            ctx.rumble(hearken::rumble::Effect::bump(0.6));
+            ctx.rumble(if won {
+                hearken::rumble::Effect::celebrate(1000)
+            } else {
+                hearken::rumble::Effect::bump(0.6)
+            });
             self.ending = Some(END_PAUSE);
         }
     }

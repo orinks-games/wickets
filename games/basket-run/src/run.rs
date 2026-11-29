@@ -591,7 +591,11 @@ impl RunScreen {
         let won = self.run.over() == Some(true);
         ctx.audio
             .play_music(Some(if won { sound::WIN } else { sound::LOSE }), false);
-        ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        ctx.rumble(if won {
+            hearken::rumble::Effect::celebrate(1000)
+        } else {
+            hearken::rumble::Effect::thump(0.6)
+        });
         let mut lines = Vec::new();
         let mut title = self.headline.take().unwrap_or_default();
         if let Some(s) = self.summary.take() {

@@ -1008,8 +1008,8 @@ impl Ride {
             }
             WorldEvent::CurbStrike { crash, .. } => {
                 sound::play(ctx, sound::CURB_STRIKE);
-                ctx.rumble(hearken::rumble::Effect::thump(0.4));
                 if !crash {
+                    ctx.rumble(hearken::rumble::Effect::thump(0.4));
                     let tip = if self.world.bike.clears_curbs() {
                         "Curb strike. Hop earlier."
                     } else {
@@ -1673,7 +1673,14 @@ impl Ride {
         self.finished = true;
         self.stop_all(ctx);
         sound::play(ctx, sound::FINISH);
-        ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        // Only reaching the line celebrates. Time up bumps, and running
+        // out of crashes already thumped at the last crash.
+        let w = &self.world;
+        if w.rider.s >= w.course.length {
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        } else if !w.crash_limit.is_some_and(|n| w.stats.crashes >= n) {
+            ctx.rumble(hearken::rumble::Effect::bump(0.6));
+        }
         let w = &self.world;
         // Time held for speech still counts toward the ride's time.
         let time = w.finished.unwrap_or(w.clock) + self.held;

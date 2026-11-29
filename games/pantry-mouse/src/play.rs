@@ -471,7 +471,6 @@ impl Play {
                     sound::play(ctx, sound::STEP);
                     if crumb {
                         sound::play(ctx, sound::NIBBLE);
-                        ctx.rumble(hearken::rumble::Effect::tap());
                         if self.mode == Mode::Practice {
                             self.practice_unsaved += 1;
                         }

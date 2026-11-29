@@ -826,7 +826,9 @@ impl OutingScreen {
         let pages = vec![pages.join(" ")];
         ctx.audio
             .play_music(Some(if won { sound::WIN } else { sound::HOME }), false);
-        ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        if won {
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        }
         let summary = match (o.plan.mode, &self.challenge) {
             (Mode::Challenge(_), Some(c)) => format!("{} result: score {score}", c.title()),
             (Mode::Practice, _) => format!("Practice pools done. Score {score}"),

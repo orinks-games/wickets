@@ -503,6 +503,10 @@ impl RunScreen {
             }),
             false,
         );
+        // A lost run already rumbled at its crash.
+        if won {
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        }
         if !report.unlocks.is_empty() {
             ctx.audio.play(cues::UNLOCK, Bus::UI);
         }

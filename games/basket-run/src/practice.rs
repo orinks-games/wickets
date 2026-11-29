@@ -223,7 +223,6 @@ impl Menu for SoundCheck {
                         0.0,
                     );
                     ctx.audio.play_at(sound::CATCH_EGG, pos, Bus::EFFECTS);
-                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
             }
         }
