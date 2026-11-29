@@ -227,6 +227,9 @@ pub struct Night {
     origin: f64,
     phrase_errors: u32,
     low_warned: bool,
+    /// Seconds a press can reach the game after the player made it: a
+    /// note is not missed until a press that late could no longer come.
+    pub late_press: f64,
     rng: Rng,
 }
 
@@ -258,6 +261,7 @@ impl Night {
             origin: 0.0,
             phrase_errors: 0,
             low_warned: false,
+            late_press: 0.0,
             rng,
         }
     }
@@ -468,7 +472,7 @@ impl Night {
             self.calls.remove(0);
             out.push(NightEvent::Call(note.inst));
         }
-        let late = self.window(self.spec.good);
+        let late = self.window(self.spec.good + self.late_press);
         let now = self.beat;
         let overdue: Vec<usize> = self
             .expects

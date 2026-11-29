@@ -455,6 +455,11 @@ impl State<Parlor> for CountRun {
             self.celebrate(ctx, dt);
             return;
         }
+        self.night.late_press = if ctx.uses_touch() {
+            hearken::touch::Tuning::default().double_tap_seconds
+        } else {
+            0.0
+        };
         let events = self.night.update(dt);
         self.after(ctx, events);
     }
