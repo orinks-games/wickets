@@ -2,10 +2,10 @@
 //! star traced.
 
 use hearken::text::sentence_start;
-use hearken::{Ctx, Key};
+use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::screens::NightScreen;
+use crate::screens::{is_home, NightScreen};
 use crate::sky::Body;
 use crate::ID;
 
@@ -13,8 +13,7 @@ use crate::ID;
 /// kept back: the lesson ends before the night is summed up.
 pub fn hill(ctx: &mut Ctx<Parlor>) -> Live<NightScreen> {
     Live::new(NightScreen::free(ctx).for_tutorial()).guard(|_, _, event| {
-        matches!(event.pressed(), Some(Key::Return | Key::KpEnter))
-            .then(|| "Stay a little longer: the tutorial ends with a traced star.".to_string())
+        is_home(event).then(|| "Stay a little longer: the tutorial ends with a traced star.".to_string())
     })
 }
 
@@ -91,7 +90,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
     .step(guide)
     .step(trace)
     .outro(format!(
-        "The sky follows the real calendar, and more constellations rise as your journal grows. {} reports where your point is, and pressing Enter twice heads home.",
-        sentence_start(&s)
+        "The sky follows the real calendar, and more constellations rise as your journal grows. {} reports where your point is, and {}",
+        sentence_start(&s),
+        ctx.keys_or_touch("pressing Enter twice heads home.", "touching and holding twice heads home.")
     ))
 }
