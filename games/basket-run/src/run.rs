@@ -878,6 +878,7 @@ impl State<Parlor> for RunScreen {
                 ctx.say(text);
             }
             ParlorAction::Status => {
+                self.run_clock.bypass();
                 let layers = self.run.status_layers();
                 self.status_key.speak(ctx, layers);
             }
@@ -890,6 +891,7 @@ impl State<Parlor> for RunScreen {
                 }
             }
             ParlorAction::Hint => {
+                self.run_clock.bypass();
                 let text = if matches!(self.run.phase, Phase::LeadIn(_)) {
                     format!(
                         "At the cart. {} starts the round.",
@@ -1060,7 +1062,11 @@ impl State<Parlor> for RunScreen {
     /// held still until they close.
     fn help_pressed(&mut self, ctx: &mut Ctx<Parlor>) {
         let help = self.help(ctx);
-        parlor_core::explain(ctx, help);
+        if self.run.phase == Phase::Playing {
+            parlor_core::explain_holding(ctx, help);
+        } else {
+            parlor_core::explain(ctx, help);
+        }
     }
 }
 
@@ -1076,7 +1082,7 @@ pub struct PlayPage {
 impl PlayPage {
     pub fn new(text: impl Into<String>) -> PlayPage {
         PlayPage {
-            inner: Pages::new([text.into()]),
+            inner: Pages::new([text.into()]).holding(),
         }
     }
 }

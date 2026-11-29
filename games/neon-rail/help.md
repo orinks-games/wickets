@@ -16,7 +16,7 @@ Use Sound check from the title to practise recognising each lane position and ga
 
 ## Traffic you join
 
-Move into the lane of friendly traffic or pickups before they reach you.
+Move into the lane of friendly traffic or pickups before they reach you. Friendly traffic is safe to enter, and meeting it in its lane scores a clean pass instead of a crash.
 
 - Flow vehicle: meeting it scores points and eases stress. Missing it raises stress.
 - Fast passer: you get a short warning before it tears past. Meet it in its lane or have a slowdown pulse active, or it clips the corridor for hull damage and stress.

@@ -239,6 +239,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     .step(kettle)
     .step(steep)
     .step(hint)
-    .outro("In the tea house, guests come in and tell you what they are in the mood for. Play opens the doors for an afternoon, and Practice brewing gives you a calm counter to try out any tea on your shelf.")
+    .outro(format!(
+        "In the tea house, guests come in and say what they want. During a steep, the clock ticks each second and calls out every 5 seconds, so {t} checks the steam until you buy the sand timer. Play opens the doors for an afternoon, and Practice brewing lets you try any tea on your shelf."
+    ))
     .on_exit(move |ctx| b.borrow_mut().song.stop(ctx))
 }

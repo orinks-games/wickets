@@ -48626,7 +48626,18 @@ msgid "Traffic you join"
 msgstr "Verkehr, dem du dich anschließt"
 
 msgid ""
+"Move into the lane of friendly traffic or pickups before they reach you. "
+"Friendly traffic is safe to enter, and meeting it in its lane scores a "
+"clean pass instead of a crash."
+msgstr ""
+
+msgid ""
 "Move into the lane of friendly traffic or pickups before they reach you."
+msgstr ""
+
+msgid ""
+"Friendly traffic is safe to enter, and meeting it in its lane scores a "
+"clean pass instead of a crash."
 msgstr ""
 
 msgid ""
@@ -67941,10 +67952,29 @@ msgid ""
 "Brew a cup of Sencha to get the feel of the counter"
 msgstr ""
 
+#. placeholders: {t}
+#. one sentence of a longer line
 msgid ""
-"In the tea house, guests come in and tell you what they are in the mood "
-"for. Play opens the doors for an afternoon, and Practice brewing gives you "
-"a calm counter to try out any tea on your shelf."
+"During a steep, the clock ticks each second and calls out every 5 seconds, "
+"so {t} checks the steam until you buy the sand timer."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "In the tea house, guests come in and say what they want."
+msgstr ""
+
+#. placeholders: {t}
+msgid ""
+"In the tea house, guests come in and say what they want. During a steep, "
+"the clock ticks each second and calls out every 5 seconds, so {t} checks "
+"the steam until you buy the sand timer. Play opens the doors for an "
+"afternoon, and Practice brewing lets you try any tea on your shelf."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Play opens the doors for an afternoon, and Practice brewing lets you try "
+"any tea on your shelf."
 msgstr ""
 
 msgid ""
