@@ -66612,13 +66612,19 @@ msgid ""
 "there. {sentence_start2} checks the current temperature."
 msgstr ""
 
-#. placeholders: {deg}
-#. one sentence of a longer line
-msgid "Poured at {deg}, right for Sencha."
+msgid "a little hot"
 msgstr ""
 
-#. placeholders: {deg}
-msgid "Poured at {deg}, right for Sencha. The leaves are steeping."
+msgid "a little cool"
+msgstr ""
+
+#. placeholders: {deg}, {how}
+#. one sentence of a longer line
+msgid "Poured at {deg}, {how} for Sencha."
+msgstr ""
+
+#. placeholders: {deg}, {how}
+msgid "Poured at {deg}, {how} for Sencha. The leaves are steeping."
 msgstr ""
 
 #. one sentence of a longer line

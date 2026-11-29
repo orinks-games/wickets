@@ -109,7 +109,15 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                     let deg = parlor_core::units::degrees(heat);
                     let want = sencha.heat as f64;
                     if (heat - want).abs() <= NEAR {
-                        Reply::done(format!("Poured at {deg}, right for Sencha. The leaves are steeping."))
+                        // Close enough to go on, but only a near pour is right.
+                        let how = if (heat - want).abs() <= crate::rules::HEAT_SLACK {
+                            "right"
+                        } else if heat > want {
+                            "a little hot"
+                        } else {
+                            "a little cool"
+                        };
+                        Reply::done(format!("Poured at {deg}, {how} for Sencha. The leaves are steeping."))
                     } else {
                         let why = if heat > want {
                             "too hot: green tea turns bitter"
