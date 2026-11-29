@@ -455,7 +455,10 @@ impl RunScreen {
                 ctx.audio.play(sound::BELL, Bus::EFFECTS);
                 if lost > 0 {
                     ctx.audio.play(sound::SPILL, Bus::EFFECTS);
-                    ctx.rumble(hearken::rumble::Effect::bump(0.6));
+                    // A run lost at the bell thumps once, at its end.
+                    if self.run.over() != Some(false) {
+                        ctx.rumble(hearken::rumble::Effect::bump(0.6));
+                    }
                     let note = format!("{eggs} lost.", eggs = sentence_start(&eggs_phrase(lost)));
                     self.tell(ctx, format!("Time. {note}"));
                     self.time_note = Some(note);
