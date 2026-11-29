@@ -20,7 +20,7 @@ on:
   # once it is on the default branch. A push never uploads.
   push:
     branches: [ios-port]
-    paths: [.github/workflows/ios-testflight.yml]
+    paths: [.github/workflows/ios-testflight.yml, .github/overlay-ref]
   workflow_dispatch:
     inputs:
       upload:
