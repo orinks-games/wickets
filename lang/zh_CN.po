@@ -14958,12 +14958,27 @@ msgstr "，迎接新年"
 msgid "for the new year"
 msgstr "迎接新年"
 
-#. placeholders: {word}, {points}, {tail}
-msgid "{word}, {points} points{tail}."
-msgstr "{word}，{points}分{tail}。"
+msgid " A bit early."
+msgstr ""
+
+msgid " A bit late."
+msgstr ""
+
+#. placeholders: {word}, {points}, {tail}, {off}
+msgid "{word}, {points} points{tail}.{off}"
+msgstr ""
 
 msgid "Gong missed."
 msgstr "错过了锣声。"
+
+msgid "Too early."
+msgstr ""
+
+msgid "Too late."
+msgstr ""
+
+msgid " Combo lost."
+msgstr ""
 
 msgid "No gong. The dance breaks step: combo lost."
 msgstr "没有锣声。舞步乱了：连击中断。"
@@ -64028,13 +64043,8 @@ msgstr ""
 msgid "This lesson uses Sencha. Choose Sencha from the shelf."
 msgstr "这一课用煎茶。从茶架上选煎茶。"
 
-#. one sentence of a longer line
 msgid "Sencha in the pot."
 msgstr "煎茶放进壶里了。"
-
-#. placeholders: {needs}
-msgid "Sencha in the pot. {needs}"
-msgstr "煎茶放进壶里了。{needs}"
 
 #. placeholders: {p}
 #. one sentence of a longer line
@@ -83506,6 +83516,12 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{word}, {points} points{tail}."
+#~ msgstr "{word}，{points}分{tail}。"
+
+#~ msgid "Sencha in the pot. {needs}"
+#~ msgstr "煎茶放进壶里了。{needs}"
 
 #~ msgid ""
 #~ "Before each run, a short briefing says what the run is. Number keys play "

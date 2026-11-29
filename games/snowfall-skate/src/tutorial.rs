@@ -5,6 +5,9 @@ use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
+use std::cell::Cell;
+use std::rc::Rc;
+
 use crate::play::{Mode, SkateScreen};
 use crate::ID;
 
@@ -39,12 +42,23 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
         "Taking lanterns one after another builds a line, adding 1 more point each time up to 5 points. Take 3 lanterns in a row.",
         |s: &SkateScreen, _| (s.skate.line >= 3).then(|| "A line of 3.".to_string()),
     );
-    let drift = pond.step(
-        "Snow drifts sit on the ice between some lanterns, slowing you down and breaking your line if you hit them. Lean around the next drift you meet.",
-        |s: &SkateScreen, _| {
-            (s.skate.tally.patches_cleared >= 1).then(|| "Clear of the drift.".to_string())
-        },
-    );
+    // Only a drift first heard after the step begins counts.
+    let heard_before = Rc::new(Cell::new(u32::MAX));
+    let drift = pond
+        .step(
+            "Snow drifts sit on the ice between some lanterns, slowing you down and breaking your line if you hit them. Lean around the next drift you meet.",
+            {
+                let before = Rc::clone(&heard_before);
+                move |s: &SkateScreen, _| {
+                    (s.skate.tally.last_drift_cleared > before.get())
+                        .then(|| "Clear of the drift.".to_string())
+                }
+            },
+        )
+        .start({
+            let pond = pond.clone();
+            move |_| heard_before.set(pond.with(|s| s.skate.tally.drifts_heard))
+        });
     let spin = pond.step(
         format!(
             "Between lanterns you can spin for bonus points. Hold {go} until the spin is ready, then let go before you wobble. Land a spin."
