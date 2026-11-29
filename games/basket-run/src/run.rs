@@ -940,7 +940,7 @@ impl State<Parlor> for RunScreen {
             dt
         } else {
             if self.bypass_speech {
-                if ctx.is_speaking() {
+                if ctx.speech.is_speaking() {
                     self.run_clock.bypass();
                 } else {
                     self.bypass_speech = false;
