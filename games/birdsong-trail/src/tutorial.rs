@@ -35,7 +35,12 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `glade`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, glade: Live<WalkScreen>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, u, d, p, rep, h, tab) = (
+    let home = ctx.control_prompt(ParlorAction::Secondary);
+    let home = match ctx.uses_touch() {
+        true => home.to_lowercase(),
+        false => home.replacen("Press", "press", 1),
+    };
+    let (l, r, u, d, p, rep, h) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
         k(ParlorAction::Up),
@@ -43,7 +48,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, glade: Live<WalkScreen>) -> Lesson {
         k(ParlorAction::Primary),
         k(ParlorAction::Repeat),
         k(ParlorAction::Hint),
-        k(ParlorAction::Secondary),
     );
 
     let approach = glade.step(
@@ -81,6 +85,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, glade: Live<WalkScreen>) -> Lesson {
     .step(approach)
     .step(answer)
     .outro(format!(
-        "Out on a trail, {p} names the nearest birds around you, and {h} points you toward the nearest new bird. Walk to the landmark at the end of the trail to finish, or press {tab} twice to head home. The birds change with the real seasons."
+        "Out on a trail, {p} names the nearest birds around you, and {h} points you toward the nearest new bird. Walk to the landmark at the end of the trail to finish, or {home} twice to head home. The birds change with the real seasons."
     ))
 }

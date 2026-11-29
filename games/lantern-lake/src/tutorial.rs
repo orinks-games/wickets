@@ -38,8 +38,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
 
     let paddle = pond.step(
         format!(
-            "{} paddles straight ahead toward the first lantern. Hold it to keep moving, and use {d} to slow the canoe down.",
+            "{} paddles straight ahead toward the first lantern. {}, and use {d} to slow the canoe down.",
             sentence_start(&u),
+            ctx.keys_or_touch("Hold it to keep moving", "Swipe up and hold to keep moving"),
         ),
         |s: &RunScreen, _| {
             (s.lake().gathered >= 1).then(String::new)
@@ -48,8 +49,12 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
 
     let turn = pond.step(
         format!(
-            "{} and {r} turn the canoe: tap to turn a little, or hold to keep turning. The second lantern sits off to your right, so turn until it is straight ahead and paddle over to gather it.",
-            sentence_start(&l)
+            "{} and {r} turn the canoe: {}. The second lantern sits off to your right, so turn until it is straight ahead and paddle over to gather it.",
+            sentence_start(&l),
+            ctx.keys_or_touch(
+                "tap to turn a little, or hold to keep turning",
+                "flick to turn a little, or swipe and hold to keep turning",
+            ),
         ),
         |s: &RunScreen, _| {
             (s.lake().gathered >= 2).then(String::new)
@@ -64,6 +69,12 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
     .step(paddle)
     .step(turn)
     .outro(
-        "Frogs and other creatures stay in the same spots all night to serve as your landmarks, and reeds brushing the canoe mean you have reached the shore. Press F1 anytime to review your controls.",
+        format!(
+            "Frogs and other creatures stay in the same spots all night to serve as your landmarks, and reeds brushing the canoe mean you have reached the shore. {}",
+            ctx.keys_or_touch(
+                "Press F1 anytime to review your controls.",
+                "Flick up with two fingers anytime to review your controls.",
+            )
+        ),
     )
 }
