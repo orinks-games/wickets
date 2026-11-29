@@ -394,9 +394,9 @@ impl TableScreen {
         let n = self.opponents();
         let at = if self.cursor == 0 {
             if forward {
-                1
-            } else {
                 n
+            } else {
+                1
             }
         } else if forward {
             self.cursor % n + 1

@@ -341,6 +341,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
     .step(door3)
     .step(shadow)
     .outro(
-        "Deeper floors bring new dangers, and the house introduces each one the first time you meet it. Press F1 anytime you need a reminder, and choose Play when you are ready to start your climb.",
+        "Deeper floors bring new dangers, and the house introduces each one the first time you meet it. Press F1 anytime you need a reminder, and choose Play when you are ready to start your descent.",
     )
 }

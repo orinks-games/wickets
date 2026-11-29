@@ -1,6 +1,9 @@
 //! The tutorial: a petal caught, a ride on the current and a clean catch,
 //! in slow practice water where nothing can go wrong.
 
+use std::cell::Cell;
+use std::rc::Rc;
+
 use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
@@ -32,21 +35,39 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
         k(ParlorAction::Status),
         sentence_start(&k(ParlorAction::Hint)),
     );
-    let catch = water.step(
-        format!(
-            "{} launches your boat. Hold {l} or {r} to paddle across the stream. A petal is floating toward you, so steer until it is straight ahead as it reaches you.",
-            sentence_start(&go)
-        ),
-        |s: &RunScreen, _| (s.run.caught >= 1).then(|| "Caught.".to_string()),
-    );
-    let current = water.step(
-        "Ahead of you is the current, the fastest water in the stream. Steer into it and ride along for a few beats to score points on every beat.",
-        |s: &RunScreen, _| (s.run.flow_beats >= 6).then(|| "Riding the current.".to_string()),
-    );
-    let clean = water.step(
-        "Catching something right at the middle of your boat is a clean catch and scores double. Line one up dead centre.",
-        |s: &RunScreen, _| (s.run.clean >= 1).then(|| "Clean.".to_string()),
-    );
+    // Place the boat off-centre so the player must steer to catch the first
+    // petal and enter the current.
+    let offset = water.clone();
+    let catch = water
+        .step(
+            format!(
+                "{} launches your boat. Hold {l} or {r} to paddle across the stream. A petal is floating toward you, so steer until it is straight ahead as it reaches you.",
+                sentence_start(&go)
+            ),
+            |s: &RunScreen, _| (s.run.caught >= 1).then(|| "Caught.".to_string()),
+        )
+        .start(move |_| offset.with_mut(|s| s.run.x = -2.2));
+    let flow_base = Rc::new(Cell::new(0u32));
+    let flow_set = Rc::clone(&flow_base);
+    let flow_water = water.clone();
+    let current = water
+        .step(
+            "Ahead of you is the current, the fastest water in the stream. Steer into it and ride along for a few beats to score points on every beat.",
+            move |s: &RunScreen, _| {
+                (s.run.flow_beats >= flow_base.get() + 6)
+                    .then(|| "Riding the current.".to_string())
+            },
+        )
+        .start(move |_| flow_water.with(|s| flow_set.set(s.run.flow_beats)));
+    let clean_base = Rc::new(Cell::new(0u32));
+    let clean_set = Rc::clone(&clean_base);
+    let clean_water = water.clone();
+    let clean = water
+        .step(
+            "Catching something right at the middle of your boat is a clean catch and scores double. Line one up dead centre.",
+            move |s: &RunScreen, _| (s.run.clean > clean_base.get()).then(|| "Clean.".to_string()),
+        )
+        .start(move |_| clean_water.with(|s| clean_set.set(s.run.clean)));
     let quiet = water.clone();
     Lesson::new(
         ID,

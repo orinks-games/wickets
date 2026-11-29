@@ -4774,10 +4774,9 @@ msgstr "{lanes}レーン中{lane}番、荷車の前、かごは{capacity}個中{
 msgid "Lane {lane} of {lanes}, basket {basket} of {capacity}."
 msgstr "{lanes}レーン中{lane}番、かごは{capacity}個中{basket}個。"
 
-#. placeholders: {sentence_start}, {lane}, {relative}, {left}
-msgid ""
-"{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
-msgstr "{sentence_start}、{lane}番レーン、{relative}、あと{left}秒で落ちます。"
+#. placeholders: {sentence_start}, {lane}, {relative}, {soon_words}
+msgid "{sentence_start} in lane {lane}, {relative}, lands {soon_words}."
+msgstr ""
 
 msgid "Getting ready."
 msgstr "準備中。"
@@ -4823,13 +4822,11 @@ msgstr "きれいに取りきったパターン：{patterns_done}。"
 msgid "Nothing is falling right now."
 msgstr "今は何も落ちてきていません。"
 
-#. placeholders: {with_article}, {left}, {with_article2}
+#. placeholders: {with_article}, {soon_words}, {with_article2}
 msgid ""
-"Stay here: {with_article} lands in your lane in {left} seconds. Then step "
-"aside: {with_article2} follows it."
+"Stay here: {with_article} lands in your lane {soon_words}. Then step aside: "
+"{with_article2} follows it."
 msgstr ""
-"そのままで。{with_article}が、あと{left}秒で自分のレーンに落ちます。そのあと横によけましょう。{with_article2}が続いて"
-"来ます。"
 
 #. placeholders: {with_article2}
 #. one sentence of a longer line
@@ -4844,15 +4841,14 @@ msgstr "{way}に動きましょう。"
 msgid "Step {n} lanes {way}, to lane {to}."
 msgstr "{way}に{n}レーン動いて、{to}番レーンへ。"
 
-#. placeholders: {sentence_start}, {left}
+#. placeholders: {sentence_start}, {soon_words}
 #. one sentence of a longer line
-msgid "{sentence_start} is coming down in your lane in {left} seconds."
-msgstr "{sentence_start}が、あと{left}秒で自分のレーンに落ちてきます。"
+msgid "{sentence_start} is coming down in your lane {soon_words}."
+msgstr ""
 
-#. placeholders: {sentence_start}, {left}, {step}
-msgid ""
-"{sentence_start} is coming down in your lane in {left} seconds. {step}"
-msgstr "{sentence_start}が、あと{left}秒で自分のレーンに落ちてきます。{step}"
+#. placeholders: {sentence_start}, {soon_words}, {step}
+msgid "{sentence_start} is coming down in your lane {soon_words}. {step}"
+msgstr ""
 
 msgid "Your basket is full and you are at the cart: bank it now."
 msgstr "かごがいっぱいで、荷車のところにいます。今すぐ納めましょう。"
@@ -4871,15 +4867,14 @@ msgid ""
 "Your basket is full. The cart is {lanes_phrase} {to_cart}, in lane {cart}."
 msgstr "かごがいっぱいです。荷車は{to_cart}に{lanes_phrase}、{cart}番レーンです。"
 
-#. placeholders: {with_article}, {left}
-msgid "Stay here: {with_article} lands in your lane in {left} seconds."
-msgstr "そのままで。{with_article}が、あと{left}秒で自分のレーンに落ちます。"
+#. placeholders: {with_article}, {soon_words}
+msgid "Stay here: {with_article} lands in your lane {soon_words}."
+msgstr ""
 
-#. placeholders: {way}, {with_article}, {lane}, {relative}, {left}
+#. placeholders: {way}, {with_article}, {lane}, {relative}, {soon_words}
 msgid ""
-"Move {way}: {with_article} lands in lane {lane}, {relative}, in {left} "
-"seconds."
-msgstr "{way}に動きましょう。{with_article}が{lane}番レーン、{relative}に、あと{left}秒で落ちます。"
+"Move {way}: {with_article} lands in lane {lane}, {relative}, {soon_words}."
+msgstr ""
 
 #. placeholders: {lanes_phrase}, {to_cart}
 #. one sentence of a longer line
@@ -4925,6 +4920,16 @@ msgstr "卵1個"
 #. placeholders: {n}
 msgid "{n} eggs"
 msgstr "卵{n}個"
+
+msgid "right away"
+msgstr ""
+
+msgid "in 1 second"
+msgstr ""
+
+#. placeholders: {n}
+msgid "in {n} seconds"
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Escape pauses."
@@ -28175,10 +28180,6 @@ msgid ""
 msgstr ""
 
 #. one sentence of a longer line
-msgid "Start the cranberries on the left burner."
-msgstr "左のコンロでクランベリーを始めましょう。"
-
-#. one sentence of a longer line
 msgid "Starting before its call is a fumble."
 msgstr "呼ばれる前に始めると失敗になります。"
 
@@ -28190,7 +28191,14 @@ msgstr "料理を作る間、レシピが料理を一つずつ呼びます。"
 msgid ""
 "The recipe calls out each dish as you cook. Move to its station with {l} "
 "and {r}, then press {p} to get it going. Starting before its call is a "
-"fumble. Start the cranberries on the left burner."
+"fumble. Wait for the recipe to call the cranberries, then press {p} to "
+"start them."
+msgstr ""
+
+#. placeholders: {p}
+#. one sentence of a longer line
+msgid ""
+"Wait for the recipe to call the cranberries, then press {p} to start them."
 msgstr ""
 
 #. one sentence of a longer line
@@ -32868,7 +32876,7 @@ msgstr ""
 msgid ""
 "Deeper floors bring new dangers, and the house introduces each one the "
 "first time you meet it. Press F1 anytime you need a reminder, and choose "
-"Play when you are ready to start your climb."
+"Play when you are ready to start your descent."
 msgstr ""
 
 msgid "Modes"
@@ -45443,9 +45451,9 @@ msgstr "{sentence_start2}で狙いを右へ、{k2}で左へ向けます。"
 #. placeholders: {sentence_start3}
 #. one sentence of a longer line
 msgid ""
-"{sentence_start3} starts the swing, and again lets go at the top of the "
-"swing."
-msgstr "{sentence_start3}でスイングを始め、スイングの頂点でもう一度押して離します。"
+"{sentence_start3} starts the swing, and pressing it again throws the ball "
+"at the top of the swing."
+msgstr ""
 
 #. placeholders: {sentence_start4}, {k3}, {k4}
 #. one sentence of a longer line
@@ -45466,13 +45474,11 @@ msgstr "{sentence_start}と{k}で一ボード左右に動きます。"
 msgid ""
 "{sentence_start} and {k} step one board left or right. {sentence_start2} "
 "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
-"swing, and again lets go at the top of the swing. {sentence_start4} speaks "
-"the frame, pins and your line, twice for the score, {k3} repeats the last "
-"result, {k4} suggests a line, and Escape pauses."
+"swing, and pressing it again throws the ball at the top of the swing. "
+"{sentence_start4} speaks the frame, pins and your line, twice for the "
+"score, {k3} repeats the last result, {k4} suggests a line, and Escape "
+"pauses."
 msgstr ""
-"{sentence_start}と{k}で一ボード左右に動きます。{sentence_start2}で狙いを右へ、{k2}で左へ向けます。{senten"
-"ce_start3}でスイングを始め、スイングの頂点でもう一度押して離します。{sentence_start4}でフレーム、ピン、ラインを聞き、二回押す"
-"とスコア、{k3}で最後の結果を繰り返し、{k4}でラインの提案、Escapeで一時停止します。"
 
 msgid "Game over."
 msgstr "ゲーム終了。"
@@ -45627,13 +45633,13 @@ msgid "Mid swing."
 msgstr "スイング中。"
 
 #. placeholders: {sentence_start}
-msgid "Mid swing. {sentence_start} lets go."
-msgstr "スイング中。{sentence_start}で離します。"
+msgid "Mid swing. {sentence_start} throws the ball."
+msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} lets go."
-msgstr "{sentence_start}で離します。"
+msgid "{sentence_start} throws the ball."
+msgstr ""
 
 msgid "The last ball is bowled."
 msgstr "最後の一投を投げました。"
@@ -45793,13 +45799,13 @@ msgid "Board {stand}, {aim_words}"
 msgstr "ボード{stand}、{aim_words}"
 
 #. placeholders: {sentence_start}
-msgid "Mid swing. {sentence_start} lets go at the top of the swing."
-msgstr "スイング中。スイングの頂点で{sentence_start}を押して離します。"
+msgid "Mid swing. {sentence_start} throws the ball at the top of the swing."
+msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} lets go at the top of the swing."
-msgstr "スイングの頂点で{sentence_start}を押して離します。"
+msgid "{sentence_start} throws the ball at the top of the swing."
+msgstr ""
 
 msgid "Ball rolling."
 msgstr "ボールが転がっています。"
@@ -46176,21 +46182,21 @@ msgid ""
 "gives you a much better shot at a strike."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {POCKET_STAND}
+#. placeholders: {l}, {r}, {POCKET_STAND}
 #. one sentence of a longer line
-msgid "Use {sentence_start} and {r} to step left to board {POCKET_STAND}."
+msgid "Use {l} and {r} to step left to board {POCKET_STAND}."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "You are starting on board 20, straight in line with the head pin."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {POCKET_STAND}
+#. placeholders: {l}, {r}, {POCKET_STAND}
 msgid ""
 "You are starting on board 20, straight in line with the head pin. Rolling "
 "dead centre often leaves a split, so angling in from off centre gives you a "
-"much better shot at a strike. Use {sentence_start} and {r} to step left to "
-"board {POCKET_STAND}."
+"much better shot at a strike. Use {l} and {r} to step left to board "
+"{POCKET_STAND}."
 msgstr ""
 
 #. placeholders: {POCKET_AT}
@@ -46243,21 +46249,22 @@ msgstr ""
 msgid "Swing."
 msgstr "スイング。"
 
-#. placeholders: {control_name}
+#. placeholders: {primary}, {primary}
 #. one sentence of a longer line
 msgid ""
-"Press {control_name} again, and let go right at the top of the swing."
-msgstr "もう一度{control_name}を押して、スイングの頂点ぴったりで離しましょう。"
+"Press {primary} to start again, then press {primary} once more at the top "
+"of the swing."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "The swing ran out."
 msgstr "スイングが終わってしまいました。"
 
-#. placeholders: {control_name}
+#. placeholders: {primary}
 msgid ""
-"The swing ran out. Press {control_name} again, and let go right at the top "
-"of the swing."
-msgstr "スイングが終わってしまいました。もう一度{control_name}を押して、スイングの頂点ぴったりで離しましょう。"
+"The swing ran out. Press {primary} to start again, then press {primary} "
+"once more at the top of the swing."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Press it now."
@@ -52840,10 +52847,6 @@ msgstr "右に{a}マス、下に{b}マス"
 msgid "{w} seconds"
 msgstr "{w}秒"
 
-#. placeholders: {w}, {p}
-msgid "{w}.{p} seconds"
-msgstr "{w}.{p}秒"
-
 msgid "a juicy chew"
 msgstr "じゅわっとかむ音"
 
@@ -53285,8 +53288,8 @@ msgstr ""
 msgid ""
 "Your score is your banked night total, and players tied for first share the "
 "win. Records tracks your best night, how many nights you have won, and the "
-"longest stay, meaning the most rolls anyone stayed seated through in a "
-"single landing."
+"longest stay, meaning the most rolls you stayed seated through in a single "
+"landing."
 msgstr ""
 
 msgid ""
@@ -53296,8 +53299,8 @@ msgstr ""
 
 msgid ""
 "Records tracks your best night, how many nights you have won, and the "
-"longest stay, meaning the most rolls anyone stayed seated through in a "
-"single landing."
+"longest stay, meaning the most rolls you stayed seated through in a single "
+"landing."
 msgstr ""
 
 msgid ""
@@ -57708,9 +57711,9 @@ msgstr "ホイールの数字を探す"
 
 msgid ""
 "Every safe has between two and five wheels, and each wheel has its own "
-"secret number. Turn the dial and pay attention to the tumbler-clunk cue, "
-"which marks the right number right after the dial click. When you land on "
-"it, Space sets the wheel and moves you to the next one."
+"secret number. Turn the dial until the tumbler drops into place right after "
+"the dial click. When you land on it, Space sets the wheel and moves you to "
+"the next one."
 msgstr ""
 
 msgid ""
@@ -57719,8 +57722,7 @@ msgid ""
 msgstr "金庫には二つから五つのホイールがあり、それぞれに秘密の数字があります。"
 
 msgid ""
-"Turn the dial and pay attention to the tumbler-clunk cue, which marks the "
-"right number right after the dial click."
+"Turn the dial until the tumbler drops into place right after the dial click."
 msgstr ""
 
 msgid ""
@@ -57728,15 +57730,16 @@ msgid ""
 msgstr ""
 
 msgid ""
-"If the tumbler drops during a spin of ten, the secret number is somewhere "
-"in the ten numbers you just passed. Step back one number at a time until it "
-"drops again, then set it. Under the direction rule, from the jeweller's "
-"safe on, spin back ten instead and step forward in the required direction."
+"If the tumbler drops during a spin of ten, the secret number is either the "
+"number you landed on or one of the nine you just passed. Step back one "
+"number at a time until it drops again, then set it. Under the direction "
+"rule, from the jeweller's safe on, spin back ten instead and step forward "
+"in the required direction."
 msgstr ""
 
 msgid ""
-"If the tumbler drops during a spin of ten, the secret number is somewhere "
-"in the ten numbers you just passed."
+"If the tumbler drops during a spin of ten, the secret number is either the "
+"number you landed on or one of the nine you just passed."
 msgstr ""
 
 msgid "Step back one number at a time until it drops again, then set it."
@@ -57812,9 +57815,9 @@ msgstr "偽のゲート"
 
 msgid ""
 "From the pawnbroker's safe on, wheels include false gates at wrong numbers. "
-"Ignore the false-gate cue and only set the wheel on the real tumbler-clunk "
-"cue. If you want to get used to telling them apart, Sound check plays both "
-"cues."
+"Ignore a false gate and only set the wheel when the real tumbler drops into "
+"place. If you want to get used to telling them apart, Sound check plays "
+"both cues."
 msgstr ""
 
 msgid ""
@@ -57822,8 +57825,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Ignore the false-gate cue and only set the wheel on the real tumbler-clunk "
-"cue."
+"Ignore a false gate and only set the wheel when the real tumbler drops into "
+"place."
 msgstr ""
 
 msgid ""
@@ -76810,22 +76813,21 @@ msgstr "落下なし。"
 msgid "Across."
 msgstr "渡りきった。"
 
-#. placeholders: {to}, {t}, {par}, {clean_text}, {bonus}, {score}
+#. placeholders: {to}, {secs}, {par}, {clean_text}, {bonus}, {score}
 msgid ""
-"Across. You step onto {to}. {t} seconds, par {par}.{clean_text} Bonus "
-"{bonus}. Score {score}."
+"Across. You step onto {to}. {secs}, par {par}.{clean_text} Bonus {bonus}. "
+"Score {score}."
 msgstr ""
-"渡りきった。{to}に足を下ろしました。{t}秒、規定タイム{par}。{clean_text}ボーナス{bonus}。スコア{score}。"
 
 #. placeholders: {to}
 #. one sentence of a longer line
 msgid "You step onto {to}."
 msgstr "{to}に足を下ろしました。"
 
-#. placeholders: {t}, {par}, {clean_text}, {bonus}
+#. placeholders: {secs}, {par}, {clean_text}, {bonus}
 #. one sentence of a longer line
-msgid "{t} seconds, par {par}.{clean_text} Bonus {bonus}."
-msgstr "{t}秒、規定タイム{par}。{clean_text}ボーナス{bonus}。"
+msgid "{secs}, par {par}.{clean_text} Bonus {bonus}."
+msgstr ""
 
 #. placeholders: {SKYLINE_LEN}
 #. one sentence of a longer line
@@ -76936,15 +76938,26 @@ msgstr "プレイは終わりました。"
 msgid "Wind pushing you {name}: press {into}."
 msgstr "風が{name}へ押しています：{into}を押しましょう。"
 
-#. placeholders: {into}, {crouch}
+#. placeholders: {from_words}, {plural}, {into}
+msgid ""
+"Crouching. Wind {from_words} in {plural}. Hold steady or lean into it with "
+"{into}."
+msgstr ""
+
+#. placeholders: {into}
 #. one sentence of a longer line
-msgid "Lean into it with {into}, or crouch with {crouch}."
-msgstr "{into}で風上に傾くか、{crouch}でかがみましょう。"
+msgid "Hold steady or lean into it with {into}."
+msgstr ""
 
 #. placeholders: {from_words}, {plural}
 #. one sentence of a longer line
 msgid "Wind {from_words} in {plural}."
 msgstr "{plural}後に{from_words}風。"
+
+#. placeholders: {into}, {crouch}
+#. one sentence of a longer line
+msgid "Lean into it with {into}, or crouch with {crouch}."
+msgstr "{into}で風上に傾くか、{crouch}でかがみましょう。"
 
 #. placeholders: {from_words}, {plural}, {into}, {crouch}
 msgid ""
@@ -77131,13 +77144,9 @@ msgstr "今週のプレイ"
 msgid "Opening the Tightrope challenge."
 msgstr "Tightropeのチャレンジを開いています。"
 
-#. placeholders: {t}
-msgid " {t} seconds, par "
-msgstr "{t}秒、規定タイム"
-
-#. placeholders: {timed}
-msgid " {timed} seconds, par "
-msgstr "{timed}秒、規定タイム"
+#. placeholders: {secs}
+msgid " {secs}, par "
+msgstr ""
 
 #. placeholders: {old_score}
 msgid ". Score {old_score}."
@@ -83954,6 +83963,90 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ""
+#~ "{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
+#~ msgstr "{sentence_start}、{lane}番レーン、{relative}、あと{left}秒で落ちます。"
+
+#~ msgid ""
+#~ "Stay here: {with_article} lands in your lane in {left} seconds. Then step "
+#~ "aside: {with_article2} follows it."
+#~ msgstr ""
+#~ "そのままで。{with_article}が、あと{left}秒で自分のレーンに落ちます。そのあと横によけましょう。{with_article2}が続いて"
+#~ "来ます。"
+
+#~ msgid "{sentence_start} is coming down in your lane in {left} seconds."
+#~ msgstr "{sentence_start}が、あと{left}秒で自分のレーンに落ちてきます。"
+
+#~ msgid ""
+#~ "{sentence_start} is coming down in your lane in {left} seconds. {step}"
+#~ msgstr "{sentence_start}が、あと{left}秒で自分のレーンに落ちてきます。{step}"
+
+#~ msgid "Stay here: {with_article} lands in your lane in {left} seconds."
+#~ msgstr "そのままで。{with_article}が、あと{left}秒で自分のレーンに落ちます。"
+
+#~ msgid ""
+#~ "Move {way}: {with_article} lands in lane {lane}, {relative}, in {left} "
+#~ "seconds."
+#~ msgstr "{way}に動きましょう。{with_article}が{lane}番レーン、{relative}に、あと{left}秒で落ちます。"
+
+#~ msgid "Start the cranberries on the left burner."
+#~ msgstr "左のコンロでクランベリーを始めましょう。"
+
+#~ msgid ""
+#~ "{sentence_start3} starts the swing, and again lets go at the top of the "
+#~ "swing."
+#~ msgstr "{sentence_start3}でスイングを始め、スイングの頂点でもう一度押して離します。"
+
+#~ msgid ""
+#~ "{sentence_start} and {k} step one board left or right. {sentence_start2} "
+#~ "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
+#~ "swing, and again lets go at the top of the swing. {sentence_start4} speaks "
+#~ "the frame, pins and your line, twice for the score, {k3} repeats the last "
+#~ "result, {k4} suggests a line, and Escape pauses."
+#~ msgstr ""
+#~ "{sentence_start}と{k}で一ボード左右に動きます。{sentence_start2}で狙いを右へ、{k2}で左へ向けます。{senten"
+#~ "ce_start3}でスイングを始め、スイングの頂点でもう一度押して離します。{sentence_start4}でフレーム、ピン、ラインを聞き、二回押す"
+#~ "とスコア、{k3}で最後の結果を繰り返し、{k4}でラインの提案、Escapeで一時停止します。"
+
+#~ msgid "Mid swing. {sentence_start} lets go."
+#~ msgstr "スイング中。{sentence_start}で離します。"
+
+#~ msgid "{sentence_start} lets go."
+#~ msgstr "{sentence_start}で離します。"
+
+#~ msgid "Mid swing. {sentence_start} lets go at the top of the swing."
+#~ msgstr "スイング中。スイングの頂点で{sentence_start}を押して離します。"
+
+#~ msgid "{sentence_start} lets go at the top of the swing."
+#~ msgstr "スイングの頂点で{sentence_start}を押して離します。"
+
+#~ msgid ""
+#~ "Press {control_name} again, and let go right at the top of the swing."
+#~ msgstr "もう一度{control_name}を押して、スイングの頂点ぴったりで離しましょう。"
+
+#~ msgid ""
+#~ "The swing ran out. Press {control_name} again, and let go right at the top "
+#~ "of the swing."
+#~ msgstr "スイングが終わってしまいました。もう一度{control_name}を押して、スイングの頂点ぴったりで離しましょう。"
+
+#~ msgid "{w}.{p} seconds"
+#~ msgstr "{w}.{p}秒"
+
+#~ msgid ""
+#~ "Across. You step onto {to}. {t} seconds, par {par}.{clean_text} Bonus "
+#~ "{bonus}. Score {score}."
+#~ msgstr ""
+#~ "渡りきった。{to}に足を下ろしました。{t}秒、規定タイム{par}。{clean_text}ボーナス{bonus}。スコア{score}。"
+
+#~ msgid "{t} seconds, par {par}.{clean_text} Bonus {bonus}."
+#~ msgstr "{t}秒、規定タイム{par}。{clean_text}ボーナス{bonus}。"
+
+#~ msgid " {t} seconds, par "
+#~ msgstr "{t}秒、規定タイム"
+
+#~ msgid " {timed} seconds, par "
+#~ msgstr "{timed}秒、規定タイム"
 
 #~ msgid ""
 #~ "How games say distances and speeds: metric, or US feet and miles. Enter, "

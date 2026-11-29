@@ -4855,11 +4855,9 @@ msgstr "Faixa {lane} de {lanes}, no carrinho, cesta {basket} de {capacity}."
 msgid "Lane {lane} of {lanes}, basket {basket} of {capacity}."
 msgstr "Faixa {lane} de {lanes}, cesta {basket} de {capacity}."
 
-#. placeholders: {sentence_start}, {lane}, {relative}, {left}
-msgid ""
-"{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
+#. placeholders: {sentence_start}, {lane}, {relative}, {soon_words}
+msgid "{sentence_start} in lane {lane}, {relative}, lands {soon_words}."
 msgstr ""
-"{sentence_start} na faixa {lane}, {relative}, cai em {left} segundos."
 
 msgid "Getting ready."
 msgstr "Preparando."
@@ -4905,13 +4903,11 @@ msgstr "Padrões pegos sem erro: {patterns_done}."
 msgid "Nothing is falling right now."
 msgstr "Nada está caindo agora."
 
-#. placeholders: {with_article}, {left}, {with_article2}
+#. placeholders: {with_article}, {soon_words}, {with_article2}
 msgid ""
-"Stay here: {with_article} lands in your lane in {left} seconds. Then step "
-"aside: {with_article2} follows it."
+"Stay here: {with_article} lands in your lane {soon_words}. Then step aside: "
+"{with_article2} follows it."
 msgstr ""
-"Fique aqui: {with_article} cai na sua faixa em {left} segundos. Depois saia "
-"do caminho: {with_article2} vem logo atrás."
 
 #. placeholders: {with_article2}
 #. one sentence of a longer line
@@ -4926,16 +4922,14 @@ msgstr "Vá para a {way}."
 msgid "Step {n} lanes {way}, to lane {to}."
 msgstr "Ande {n} faixas para a {way}, até a faixa {to}."
 
-#. placeholders: {sentence_start}, {left}
+#. placeholders: {sentence_start}, {soon_words}
 #. one sentence of a longer line
-msgid "{sentence_start} is coming down in your lane in {left} seconds."
-msgstr "{sentence_start} está caindo na sua faixa em {left} segundos."
-
-#. placeholders: {sentence_start}, {left}, {step}
-msgid ""
-"{sentence_start} is coming down in your lane in {left} seconds. {step}"
+msgid "{sentence_start} is coming down in your lane {soon_words}."
 msgstr ""
-"{sentence_start} está caindo na sua faixa em {left} segundos. {step}"
+
+#. placeholders: {sentence_start}, {soon_words}, {step}
+msgid "{sentence_start} is coming down in your lane {soon_words}. {step}"
+msgstr ""
 
 msgid "Your basket is full and you are at the cart: bank it now."
 msgstr "Sua cesta está cheia e você está no carrinho: guarde agora."
@@ -4956,17 +4950,14 @@ msgstr ""
 "Sua cesta está cheia. O carrinho está a {lanes_phrase} {to_cart}, na faixa "
 "{cart}."
 
-#. placeholders: {with_article}, {left}
-msgid "Stay here: {with_article} lands in your lane in {left} seconds."
-msgstr "Fique aqui: {with_article} cai na sua faixa em {left} segundos."
-
-#. placeholders: {way}, {with_article}, {lane}, {relative}, {left}
-msgid ""
-"Move {way}: {with_article} lands in lane {lane}, {relative}, in {left} "
-"seconds."
+#. placeholders: {with_article}, {soon_words}
+msgid "Stay here: {with_article} lands in your lane {soon_words}."
 msgstr ""
-"Vá para a {way}: {with_article} cai na faixa {lane}, {relative}, em {left} "
-"segundos."
+
+#. placeholders: {way}, {with_article}, {lane}, {relative}, {soon_words}
+msgid ""
+"Move {way}: {with_article} lands in lane {lane}, {relative}, {soon_words}."
+msgstr ""
 
 #. placeholders: {lanes_phrase}, {to_cart}
 #. one sentence of a longer line
@@ -5014,6 +5005,16 @@ msgstr "1 ovo"
 #. placeholders: {n}
 msgid "{n} eggs"
 msgstr "{n} ovos"
+
+msgid "right away"
+msgstr ""
+
+msgid "in 1 second"
+msgstr ""
+
+#. placeholders: {n}
+msgid "in {n} seconds"
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Escape pauses."
@@ -29271,10 +29272,6 @@ msgid ""
 msgstr ""
 
 #. one sentence of a longer line
-msgid "Start the cranberries on the left burner."
-msgstr "Comece as cranberries na boca esquerda."
-
-#. one sentence of a longer line
 msgid "Starting before its call is a fumble."
 msgstr "Começar antes da chamada é uma trapalhada."
 
@@ -29286,7 +29283,14 @@ msgstr "A receita chama cada prato enquanto você cozinha."
 msgid ""
 "The recipe calls out each dish as you cook. Move to its station with {l} "
 "and {r}, then press {p} to get it going. Starting before its call is a "
-"fumble. Start the cranberries on the left burner."
+"fumble. Wait for the recipe to call the cranberries, then press {p} to "
+"start them."
+msgstr ""
+
+#. placeholders: {p}
+#. one sentence of a longer line
+msgid ""
+"Wait for the recipe to call the cranberries, then press {p} to start them."
 msgstr ""
 
 #. one sentence of a longer line
@@ -34163,7 +34167,7 @@ msgstr ""
 msgid ""
 "Deeper floors bring new dangers, and the house introduces each one the "
 "first time you meet it. Press F1 anytime you need a reminder, and choose "
-"Play when you are ready to start your climb."
+"Play when you are ready to start your descent."
 msgstr ""
 
 msgid "Modes"
@@ -47235,10 +47239,9 @@ msgstr ""
 #. placeholders: {sentence_start3}
 #. one sentence of a longer line
 msgid ""
-"{sentence_start3} starts the swing, and again lets go at the top of the "
-"swing."
+"{sentence_start3} starts the swing, and pressing it again throws the ball "
+"at the top of the swing."
 msgstr ""
-"{sentence_start3} começa o balanço, e de novo solta no alto do balanço."
 
 #. placeholders: {sentence_start4}, {k3}, {k4}
 #. one sentence of a longer line
@@ -47261,16 +47264,11 @@ msgstr ""
 msgid ""
 "{sentence_start} and {k} step one board left or right. {sentence_start2} "
 "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
-"swing, and again lets go at the top of the swing. {sentence_start4} speaks "
-"the frame, pins and your line, twice for the score, {k3} repeats the last "
-"result, {k4} suggests a line, and Escape pauses."
+"swing, and pressing it again throws the ball at the top of the swing. "
+"{sentence_start4} speaks the frame, pins and your line, twice for the "
+"score, {k3} repeats the last result, {k4} suggests a line, and Escape "
+"pauses."
 msgstr ""
-"{sentence_start} e {k} movem uma tábua para a esquerda ou para a direita. "
-"{sentence_start2} vira a mira para a direita e {k2} para a esquerda. "
-"{sentence_start3} começa o balanço, e de novo solta no alto do balanço. "
-"{sentence_start4} diz o frame, os pinos e sua linha, duas vezes para a "
-"pontuação, {k3} repete o último resultado, {k4} sugere uma linha, e Escape "
-"pausa."
 
 msgid "Game over."
 msgstr "Fim de jogo."
@@ -47425,13 +47423,13 @@ msgid "Mid swing."
 msgstr "No meio do balanço."
 
 #. placeholders: {sentence_start}
-msgid "Mid swing. {sentence_start} lets go."
-msgstr "No meio do balanço. {sentence_start} solta."
+msgid "Mid swing. {sentence_start} throws the ball."
+msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} lets go."
-msgstr "{sentence_start} solta."
+msgid "{sentence_start} throws the ball."
+msgstr ""
 
 msgid "The last ball is bowled."
 msgstr "A última bola foi jogada."
@@ -47600,13 +47598,13 @@ msgid "Board {stand}, {aim_words}"
 msgstr "Tábua {stand}, {aim_words}"
 
 #. placeholders: {sentence_start}
-msgid "Mid swing. {sentence_start} lets go at the top of the swing."
-msgstr "No meio do balanço. {sentence_start} solta no alto do balanço."
+msgid "Mid swing. {sentence_start} throws the ball at the top of the swing."
+msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} lets go at the top of the swing."
-msgstr "{sentence_start} solta no alto do balanço."
+msgid "{sentence_start} throws the ball at the top of the swing."
+msgstr ""
 
 msgid "Ball rolling."
 msgstr "A bola está rolando."
@@ -48021,21 +48019,21 @@ msgid ""
 "gives you a much better shot at a strike."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {POCKET_STAND}
+#. placeholders: {l}, {r}, {POCKET_STAND}
 #. one sentence of a longer line
-msgid "Use {sentence_start} and {r} to step left to board {POCKET_STAND}."
+msgid "Use {l} and {r} to step left to board {POCKET_STAND}."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "You are starting on board 20, straight in line with the head pin."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {POCKET_STAND}
+#. placeholders: {l}, {r}, {POCKET_STAND}
 msgid ""
 "You are starting on board 20, straight in line with the head pin. Rolling "
 "dead centre often leaves a split, so angling in from off centre gives you a "
-"much better shot at a strike. Use {sentence_start} and {r} to step left to "
-"board {POCKET_STAND}."
+"much better shot at a strike. Use {l} and {r} to step left to board "
+"{POCKET_STAND}."
 msgstr ""
 
 #. placeholders: {POCKET_AT}
@@ -48088,23 +48086,22 @@ msgstr ""
 msgid "Swing."
 msgstr "Balanço."
 
-#. placeholders: {control_name}
+#. placeholders: {primary}, {primary}
 #. one sentence of a longer line
 msgid ""
-"Press {control_name} again, and let go right at the top of the swing."
-msgstr "Aperte {control_name} de novo e solte bem no alto do balanço."
+"Press {primary} to start again, then press {primary} once more at the top "
+"of the swing."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "The swing ran out."
 msgstr "O balanço acabou."
 
-#. placeholders: {control_name}
+#. placeholders: {primary}
 msgid ""
-"The swing ran out. Press {control_name} again, and let go right at the top "
-"of the swing."
+"The swing ran out. Press {primary} to start again, then press {primary} "
+"once more at the top of the swing."
 msgstr ""
-"O balanço acabou. Aperte {control_name} de novo e solte bem no alto do "
-"balanço."
 
 #. one sentence of a longer line
 msgid "Press it now."
@@ -55182,10 +55179,6 @@ msgstr "{a} casas à direita e {b} para baixo"
 msgid "{w} seconds"
 msgstr "{w} segundos"
 
-#. placeholders: {w}, {p}
-msgid "{w}.{p} seconds"
-msgstr "{w},{p} segundos"
-
 msgid "a juicy chew"
 msgstr "uma mordida suculenta"
 
@@ -55644,8 +55637,8 @@ msgstr ""
 msgid ""
 "Your score is your banked night total, and players tied for first share the "
 "win. Records tracks your best night, how many nights you have won, and the "
-"longest stay, meaning the most rolls anyone stayed seated through in a "
-"single landing."
+"longest stay, meaning the most rolls you stayed seated through in a single "
+"landing."
 msgstr ""
 
 msgid ""
@@ -55655,8 +55648,8 @@ msgstr ""
 
 msgid ""
 "Records tracks your best night, how many nights you have won, and the "
-"longest stay, meaning the most rolls anyone stayed seated through in a "
-"single landing."
+"longest stay, meaning the most rolls you stayed seated through in a single "
+"landing."
 msgstr ""
 
 msgid ""
@@ -60243,9 +60236,9 @@ msgstr "Achando o número de um disco"
 
 msgid ""
 "Every safe has between two and five wheels, and each wheel has its own "
-"secret number. Turn the dial and pay attention to the tumbler-clunk cue, "
-"which marks the right number right after the dial click. When you land on "
-"it, Space sets the wheel and moves you to the next one."
+"secret number. Turn the dial until the tumbler drops into place right after "
+"the dial click. When you land on it, Space sets the wheel and moves you to "
+"the next one."
 msgstr ""
 
 msgid ""
@@ -60255,8 +60248,7 @@ msgstr ""
 "Todo cofre tem de dois a cinco discos, e cada disco tem seu número secreto."
 
 msgid ""
-"Turn the dial and pay attention to the tumbler-clunk cue, which marks the "
-"right number right after the dial click."
+"Turn the dial until the tumbler drops into place right after the dial click."
 msgstr ""
 
 msgid ""
@@ -60264,15 +60256,16 @@ msgid ""
 msgstr ""
 
 msgid ""
-"If the tumbler drops during a spin of ten, the secret number is somewhere "
-"in the ten numbers you just passed. Step back one number at a time until it "
-"drops again, then set it. Under the direction rule, from the jeweller's "
-"safe on, spin back ten instead and step forward in the required direction."
+"If the tumbler drops during a spin of ten, the secret number is either the "
+"number you landed on or one of the nine you just passed. Step back one "
+"number at a time until it drops again, then set it. Under the direction "
+"rule, from the jeweller's safe on, spin back ten instead and step forward "
+"in the required direction."
 msgstr ""
 
 msgid ""
-"If the tumbler drops during a spin of ten, the secret number is somewhere "
-"in the ten numbers you just passed."
+"If the tumbler drops during a spin of ten, the secret number is either the "
+"number you landed on or one of the nine you just passed."
 msgstr ""
 
 msgid "Step back one number at a time until it drops again, then set it."
@@ -60348,9 +60341,9 @@ msgstr "Falsos entalhes"
 
 msgid ""
 "From the pawnbroker's safe on, wheels include false gates at wrong numbers. "
-"Ignore the false-gate cue and only set the wheel on the real tumbler-clunk "
-"cue. If you want to get used to telling them apart, Sound check plays both "
-"cues."
+"Ignore a false gate and only set the wheel when the real tumbler drops into "
+"place. If you want to get used to telling them apart, Sound check plays "
+"both cues."
 msgstr ""
 
 msgid ""
@@ -60358,8 +60351,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Ignore the false-gate cue and only set the wheel on the real tumbler-clunk "
-"cue."
+"Ignore a false gate and only set the wheel when the real tumbler drops into "
+"place."
 msgstr ""
 
 msgid ""
@@ -80279,23 +80272,21 @@ msgstr " Sem quedas."
 msgid "Across."
 msgstr "Do outro lado."
 
-#. placeholders: {to}, {t}, {par}, {clean_text}, {bonus}, {score}
+#. placeholders: {to}, {secs}, {par}, {clean_text}, {bonus}, {score}
 msgid ""
-"Across. You step onto {to}. {t} seconds, par {par}.{clean_text} Bonus "
-"{bonus}. Score {score}."
+"Across. You step onto {to}. {secs}, par {par}.{clean_text} Bonus {bonus}. "
+"Score {score}."
 msgstr ""
-"Do outro lado. Você pisa em {to}. {t} segundos, tempo-alvo "
-"{par}.{clean_text} Bônus {bonus}. Pontuação {score}."
 
 #. placeholders: {to}
 #. one sentence of a longer line
 msgid "You step onto {to}."
 msgstr "Você pisa em {to}."
 
-#. placeholders: {t}, {par}, {clean_text}, {bonus}
+#. placeholders: {secs}, {par}, {clean_text}, {bonus}
 #. one sentence of a longer line
-msgid "{t} seconds, par {par}.{clean_text} Bonus {bonus}."
-msgstr "{t} segundos, tempo-alvo {par}.{clean_text} Bônus {bonus}."
+msgid "{secs}, par {par}.{clean_text} Bonus {bonus}."
+msgstr ""
 
 #. placeholders: {SKYLINE_LEN}
 #. one sentence of a longer line
@@ -80408,15 +80399,26 @@ msgstr "A partida acabou."
 msgid "Wind pushing you {name}: press {into}."
 msgstr "Vento empurrando você para a {name}: aperte {into}."
 
-#. placeholders: {into}, {crouch}
+#. placeholders: {from_words}, {plural}, {into}
+msgid ""
+"Crouching. Wind {from_words} in {plural}. Hold steady or lean into it with "
+"{into}."
+msgstr ""
+
+#. placeholders: {into}
 #. one sentence of a longer line
-msgid "Lean into it with {into}, or crouch with {crouch}."
-msgstr "Incline contra ele com {into}, ou agache com {crouch}."
+msgid "Hold steady or lean into it with {into}."
+msgstr ""
 
 #. placeholders: {from_words}, {plural}
 #. one sentence of a longer line
 msgid "Wind {from_words} in {plural}."
 msgstr "Vento {from_words} em {plural}."
+
+#. placeholders: {into}, {crouch}
+#. one sentence of a longer line
+msgid "Lean into it with {into}, or crouch with {crouch}."
+msgstr "Incline contra ele com {into}, ou agache com {crouch}."
 
 #. placeholders: {from_words}, {plural}, {into}, {crouch}
 msgid ""
@@ -80622,13 +80624,9 @@ msgstr "A corrida da semana"
 msgid "Opening the Tightrope challenge."
 msgstr "Abrindo o desafio de Tightrope."
 
-#. placeholders: {t}
-msgid " {t} seconds, par "
-msgstr " {t} segundos, tempo-alvo "
-
-#. placeholders: {timed}
-msgid " {timed} seconds, par "
-msgstr " {timed} segundos, tempo-alvo "
+#. placeholders: {secs}
+msgid " {secs}, par "
+msgstr ""
 
 #. placeholders: {old_score}
 msgid ". Score {old_score}."
@@ -87746,6 +87744,101 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ""
+#~ "{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
+#~ msgstr ""
+#~ "{sentence_start} na faixa {lane}, {relative}, cai em {left} segundos."
+
+#~ msgid ""
+#~ "Stay here: {with_article} lands in your lane in {left} seconds. Then step "
+#~ "aside: {with_article2} follows it."
+#~ msgstr ""
+#~ "Fique aqui: {with_article} cai na sua faixa em {left} segundos. Depois saia "
+#~ "do caminho: {with_article2} vem logo atrás."
+
+#~ msgid "{sentence_start} is coming down in your lane in {left} seconds."
+#~ msgstr "{sentence_start} está caindo na sua faixa em {left} segundos."
+
+#~ msgid ""
+#~ "{sentence_start} is coming down in your lane in {left} seconds. {step}"
+#~ msgstr ""
+#~ "{sentence_start} está caindo na sua faixa em {left} segundos. {step}"
+
+#~ msgid "Stay here: {with_article} lands in your lane in {left} seconds."
+#~ msgstr "Fique aqui: {with_article} cai na sua faixa em {left} segundos."
+
+#~ msgid ""
+#~ "Move {way}: {with_article} lands in lane {lane}, {relative}, in {left} "
+#~ "seconds."
+#~ msgstr ""
+#~ "Vá para a {way}: {with_article} cai na faixa {lane}, {relative}, em {left} "
+#~ "segundos."
+
+#~ msgid "Start the cranberries on the left burner."
+#~ msgstr "Comece as cranberries na boca esquerda."
+
+#~ msgid ""
+#~ "{sentence_start3} starts the swing, and again lets go at the top of the "
+#~ "swing."
+#~ msgstr ""
+#~ "{sentence_start3} começa o balanço, e de novo solta no alto do balanço."
+
+#~ msgid ""
+#~ "{sentence_start} and {k} step one board left or right. {sentence_start2} "
+#~ "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
+#~ "swing, and again lets go at the top of the swing. {sentence_start4} speaks "
+#~ "the frame, pins and your line, twice for the score, {k3} repeats the last "
+#~ "result, {k4} suggests a line, and Escape pauses."
+#~ msgstr ""
+#~ "{sentence_start} e {k} movem uma tábua para a esquerda ou para a direita. "
+#~ "{sentence_start2} vira a mira para a direita e {k2} para a esquerda. "
+#~ "{sentence_start3} começa o balanço, e de novo solta no alto do balanço. "
+#~ "{sentence_start4} diz o frame, os pinos e sua linha, duas vezes para a "
+#~ "pontuação, {k3} repete o último resultado, {k4} sugere uma linha, e Escape "
+#~ "pausa."
+
+#~ msgid "Mid swing. {sentence_start} lets go."
+#~ msgstr "No meio do balanço. {sentence_start} solta."
+
+#~ msgid "{sentence_start} lets go."
+#~ msgstr "{sentence_start} solta."
+
+#~ msgid "Mid swing. {sentence_start} lets go at the top of the swing."
+#~ msgstr "No meio do balanço. {sentence_start} solta no alto do balanço."
+
+#~ msgid "{sentence_start} lets go at the top of the swing."
+#~ msgstr "{sentence_start} solta no alto do balanço."
+
+#~ msgid ""
+#~ "Press {control_name} again, and let go right at the top of the swing."
+#~ msgstr "Aperte {control_name} de novo e solte bem no alto do balanço."
+
+#~ msgid ""
+#~ "The swing ran out. Press {control_name} again, and let go right at the top "
+#~ "of the swing."
+#~ msgstr ""
+#~ "O balanço acabou. Aperte {control_name} de novo e solte bem no alto do "
+#~ "balanço."
+
+#~ msgid "{w}.{p} seconds"
+#~ msgstr "{w},{p} segundos"
+
+#~ msgid ""
+#~ "Across. You step onto {to}. {t} seconds, par {par}.{clean_text} Bonus "
+#~ "{bonus}. Score {score}."
+#~ msgstr ""
+#~ "Do outro lado. Você pisa em {to}. {t} segundos, tempo-alvo "
+#~ "{par}.{clean_text} Bônus {bonus}. Pontuação {score}."
+
+#~ msgid "{t} seconds, par {par}.{clean_text} Bonus {bonus}."
+#~ msgstr "{t} segundos, tempo-alvo {par}.{clean_text} Bônus {bonus}."
+
+#~ msgid " {t} seconds, par "
+#~ msgstr " {t} segundos, tempo-alvo "
+
+#~ msgid " {timed} seconds, par "
+#~ msgstr " {timed} segundos, tempo-alvo "
 
 #~ msgid ""
 #~ "How games say distances and speeds: metric, or US feet and miles. Enter, "

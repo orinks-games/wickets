@@ -4770,10 +4770,9 @@ msgstr "第{lane}道，共{lanes}道，在推车旁，篮子里{basket}个，能
 msgid "Lane {lane} of {lanes}, basket {basket} of {capacity}."
 msgstr "第{lane}道，共{lanes}道，篮子里{basket}个，能装{capacity}个。"
 
-#. placeholders: {sentence_start}, {lane}, {relative}, {left}
-msgid ""
-"{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
-msgstr "{sentence_start}在第{lane}道，{relative}，{left}秒后落地。"
+#. placeholders: {sentence_start}, {lane}, {relative}, {soon_words}
+msgid "{sentence_start} in lane {lane}, {relative}, lands {soon_words}."
+msgstr ""
 
 msgid "Getting ready."
 msgstr "准备中。"
@@ -4819,11 +4818,11 @@ msgstr "干净利落接完的花样：{patterns_done}。"
 msgid "Nothing is falling right now."
 msgstr "现在没有东西在掉落。"
 
-#. placeholders: {with_article}, {left}, {with_article2}
+#. placeholders: {with_article}, {soon_words}, {with_article2}
 msgid ""
-"Stay here: {with_article} lands in your lane in {left} seconds. Then step "
-"aside: {with_article2} follows it."
-msgstr "待在这里：{with_article}{left}秒后落在你这条道。然后闪开：{with_article2}紧跟在后面。"
+"Stay here: {with_article} lands in your lane {soon_words}. Then step aside: "
+"{with_article2} follows it."
+msgstr ""
 
 #. placeholders: {with_article2}
 #. one sentence of a longer line
@@ -4838,15 +4837,14 @@ msgstr "往{way}走一步。"
 msgid "Step {n} lanes {way}, to lane {to}."
 msgstr "往{way}走{n}条道，到第{to}道。"
 
-#. placeholders: {sentence_start}, {left}
+#. placeholders: {sentence_start}, {soon_words}
 #. one sentence of a longer line
-msgid "{sentence_start} is coming down in your lane in {left} seconds."
-msgstr "{sentence_start}{left}秒后落在你这条道。"
+msgid "{sentence_start} is coming down in your lane {soon_words}."
+msgstr ""
 
-#. placeholders: {sentence_start}, {left}, {step}
-msgid ""
-"{sentence_start} is coming down in your lane in {left} seconds. {step}"
-msgstr "{sentence_start}{left}秒后落在你这条道。{step}"
+#. placeholders: {sentence_start}, {soon_words}, {step}
+msgid "{sentence_start} is coming down in your lane {soon_words}. {step}"
+msgstr ""
 
 msgid "Your basket is full and you are at the cart: bank it now."
 msgstr "你的篮子满了，你就在推车旁：现在存进去。"
@@ -4865,15 +4863,14 @@ msgid ""
 "Your basket is full. The cart is {lanes_phrase} {to_cart}, in lane {cart}."
 msgstr "你的篮子满了。推车往{to_cart}{lanes_phrase}，在第{cart}道。"
 
-#. placeholders: {with_article}, {left}
-msgid "Stay here: {with_article} lands in your lane in {left} seconds."
-msgstr "待在这里：{with_article}{left}秒后落在你这条道。"
+#. placeholders: {with_article}, {soon_words}
+msgid "Stay here: {with_article} lands in your lane {soon_words}."
+msgstr ""
 
-#. placeholders: {way}, {with_article}, {lane}, {relative}, {left}
+#. placeholders: {way}, {with_article}, {lane}, {relative}, {soon_words}
 msgid ""
-"Move {way}: {with_article} lands in lane {lane}, {relative}, in {left} "
-"seconds."
-msgstr "往{way}移：{with_article}{left}秒后落在第{lane}道，{relative}。"
+"Move {way}: {with_article} lands in lane {lane}, {relative}, {soon_words}."
+msgstr ""
 
 #. placeholders: {lanes_phrase}, {to_cart}
 #. one sentence of a longer line
@@ -4919,6 +4916,16 @@ msgstr "1个蛋"
 #. placeholders: {n}
 msgid "{n} eggs"
 msgstr "{n}个蛋"
+
+msgid "right away"
+msgstr ""
+
+msgid "in 1 second"
+msgstr ""
+
+#. placeholders: {n}
+msgid "in {n} seconds"
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Escape pauses."
@@ -28125,10 +28132,6 @@ msgid ""
 msgstr ""
 
 #. one sentence of a longer line
-msgid "Start the cranberries on the left burner."
-msgstr "在左灶上开始做蔓越莓。"
-
-#. one sentence of a longer line
 msgid "Starting before its call is a fumble."
 msgstr "还没报到就开始算失误。"
 
@@ -28140,7 +28143,14 @@ msgstr "你做菜时，菜谱会报出每样菜。"
 msgid ""
 "The recipe calls out each dish as you cook. Move to its station with {l} "
 "and {r}, then press {p} to get it going. Starting before its call is a "
-"fumble. Start the cranberries on the left burner."
+"fumble. Wait for the recipe to call the cranberries, then press {p} to "
+"start them."
+msgstr ""
+
+#. placeholders: {p}
+#. one sentence of a longer line
+msgid ""
+"Wait for the recipe to call the cranberries, then press {p} to start them."
 msgstr ""
 
 #. one sentence of a longer line
@@ -32806,7 +32816,7 @@ msgstr ""
 msgid ""
 "Deeper floors bring new dangers, and the house introduces each one the "
 "first time you meet it. Press F1 anytime you need a reminder, and choose "
-"Play when you are ready to start your climb."
+"Play when you are ready to start your descent."
 msgstr ""
 
 msgid "Modes"
@@ -45325,9 +45335,9 @@ msgstr "{sentence_start2}让瞄准向右转，{k2}让瞄准向左转。"
 #. placeholders: {sentence_start3}
 #. one sentence of a longer line
 msgid ""
-"{sentence_start3} starts the swing, and again lets go at the top of the "
-"swing."
-msgstr "{sentence_start3}开始摆臂，在摆臂最高点再按一次出手。"
+"{sentence_start3} starts the swing, and pressing it again throws the ball "
+"at the top of the swing."
+msgstr ""
 
 #. placeholders: {sentence_start4}, {k3}, {k4}
 #. one sentence of a longer line
@@ -45347,13 +45357,11 @@ msgstr "{sentence_start}和{k}向左或向右移一板。"
 msgid ""
 "{sentence_start} and {k} step one board left or right. {sentence_start2} "
 "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
-"swing, and again lets go at the top of the swing. {sentence_start4} speaks "
-"the frame, pins and your line, twice for the score, {k3} repeats the last "
-"result, {k4} suggests a line, and Escape pauses."
+"swing, and pressing it again throws the ball at the top of the swing. "
+"{sentence_start4} speaks the frame, pins and your line, twice for the "
+"score, {k3} repeats the last result, {k4} suggests a line, and Escape "
+"pauses."
 msgstr ""
-"{sentence_start}和{k}向左或向右移一板。{sentence_start2}让瞄准向右转，{k2}让瞄准向左转。{sentence_st"
-"art3}开始摆臂，在摆臂最高点再按一次出手。{sentence_start4}报出第几格、球瓶和你的路线，按两次听得分，{k3}重复上一个结果，{k4"
-"}建议路线，Escape暂停。"
 
 msgid "Game over."
 msgstr "比赛结束。"
@@ -45508,13 +45516,13 @@ msgid "Mid swing."
 msgstr "摆臂中。"
 
 #. placeholders: {sentence_start}
-msgid "Mid swing. {sentence_start} lets go."
-msgstr "摆臂中。{sentence_start}出手。"
+msgid "Mid swing. {sentence_start} throws the ball."
+msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} lets go."
-msgstr "{sentence_start}出手。"
+msgid "{sentence_start} throws the ball."
+msgstr ""
 
 msgid "The last ball is bowled."
 msgstr "最后一球已经打完。"
@@ -45674,13 +45682,13 @@ msgid "Board {stand}, {aim_words}"
 msgstr "第{stand}板，{aim_words}"
 
 #. placeholders: {sentence_start}
-msgid "Mid swing. {sentence_start} lets go at the top of the swing."
-msgstr "摆臂中。{sentence_start}在摆臂最高点出手。"
+msgid "Mid swing. {sentence_start} throws the ball at the top of the swing."
+msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} lets go at the top of the swing."
-msgstr "{sentence_start}在摆臂最高点出手。"
+msgid "{sentence_start} throws the ball at the top of the swing."
+msgstr ""
 
 msgid "Ball rolling."
 msgstr "球在滚动。"
@@ -46057,21 +46065,21 @@ msgid ""
 "gives you a much better shot at a strike."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {POCKET_STAND}
+#. placeholders: {l}, {r}, {POCKET_STAND}
 #. one sentence of a longer line
-msgid "Use {sentence_start} and {r} to step left to board {POCKET_STAND}."
+msgid "Use {l} and {r} to step left to board {POCKET_STAND}."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "You are starting on board 20, straight in line with the head pin."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {POCKET_STAND}
+#. placeholders: {l}, {r}, {POCKET_STAND}
 msgid ""
 "You are starting on board 20, straight in line with the head pin. Rolling "
 "dead centre often leaves a split, so angling in from off centre gives you a "
-"much better shot at a strike. Use {sentence_start} and {r} to step left to "
-"board {POCKET_STAND}."
+"much better shot at a strike. Use {l} and {r} to step left to board "
+"{POCKET_STAND}."
 msgstr ""
 
 #. placeholders: {POCKET_AT}
@@ -46124,21 +46132,22 @@ msgstr ""
 msgid "Swing."
 msgstr "摆臂。"
 
-#. placeholders: {control_name}
+#. placeholders: {primary}, {primary}
 #. one sentence of a longer line
 msgid ""
-"Press {control_name} again, and let go right at the top of the swing."
-msgstr "再按{control_name}，正好在摆臂最高点出手。"
+"Press {primary} to start again, then press {primary} once more at the top "
+"of the swing."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "The swing ran out."
 msgstr "摆臂结束了。"
 
-#. placeholders: {control_name}
+#. placeholders: {primary}
 msgid ""
-"The swing ran out. Press {control_name} again, and let go right at the top "
-"of the swing."
-msgstr "摆臂结束了。再按{control_name}，正好在摆臂最高点出手。"
+"The swing ran out. Press {primary} to start again, then press {primary} "
+"once more at the top of the swing."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Press it now."
@@ -52611,10 +52620,6 @@ msgstr "右边{a}格，下面{b}格"
 msgid "{w} seconds"
 msgstr "{w}秒"
 
-#. placeholders: {w}, {p}
-msgid "{w}.{p} seconds"
-msgstr "{w}.{p}秒"
-
 msgid "a juicy chew"
 msgstr "多汁的咀嚼声"
 
@@ -53055,8 +53060,8 @@ msgstr ""
 msgid ""
 "Your score is your banked night total, and players tied for first share the "
 "win. Records tracks your best night, how many nights you have won, and the "
-"longest stay, meaning the most rolls anyone stayed seated through in a "
-"single landing."
+"longest stay, meaning the most rolls you stayed seated through in a single "
+"landing."
 msgstr ""
 
 msgid ""
@@ -53066,8 +53071,8 @@ msgstr ""
 
 msgid ""
 "Records tracks your best night, how many nights you have won, and the "
-"longest stay, meaning the most rolls anyone stayed seated through in a "
-"single landing."
+"longest stay, meaning the most rolls you stayed seated through in a single "
+"landing."
 msgstr ""
 
 msgid ""
@@ -57472,9 +57477,9 @@ msgstr "找出转轮的数字"
 
 msgid ""
 "Every safe has between two and five wheels, and each wheel has its own "
-"secret number. Turn the dial and pay attention to the tumbler-clunk cue, "
-"which marks the right number right after the dial click. When you land on "
-"it, Space sets the wheel and moves you to the next one."
+"secret number. Turn the dial until the tumbler drops into place right after "
+"the dial click. When you land on it, Space sets the wheel and moves you to "
+"the next one."
 msgstr ""
 
 msgid ""
@@ -57483,8 +57488,7 @@ msgid ""
 msgstr "每个保险柜有两到五个转轮，每个转轮都有自己的秘密数字。"
 
 msgid ""
-"Turn the dial and pay attention to the tumbler-clunk cue, which marks the "
-"right number right after the dial click."
+"Turn the dial until the tumbler drops into place right after the dial click."
 msgstr ""
 
 msgid ""
@@ -57492,15 +57496,16 @@ msgid ""
 msgstr ""
 
 msgid ""
-"If the tumbler drops during a spin of ten, the secret number is somewhere "
-"in the ten numbers you just passed. Step back one number at a time until it "
-"drops again, then set it. Under the direction rule, from the jeweller's "
-"safe on, spin back ten instead and step forward in the required direction."
+"If the tumbler drops during a spin of ten, the secret number is either the "
+"number you landed on or one of the nine you just passed. Step back one "
+"number at a time until it drops again, then set it. Under the direction "
+"rule, from the jeweller's safe on, spin back ten instead and step forward "
+"in the required direction."
 msgstr ""
 
 msgid ""
-"If the tumbler drops during a spin of ten, the secret number is somewhere "
-"in the ten numbers you just passed."
+"If the tumbler drops during a spin of ten, the secret number is either the "
+"number you landed on or one of the nine you just passed."
 msgstr ""
 
 msgid "Step back one number at a time until it drops again, then set it."
@@ -57576,9 +57581,9 @@ msgstr "假锁口"
 
 msgid ""
 "From the pawnbroker's safe on, wheels include false gates at wrong numbers. "
-"Ignore the false-gate cue and only set the wheel on the real tumbler-clunk "
-"cue. If you want to get used to telling them apart, Sound check plays both "
-"cues."
+"Ignore a false gate and only set the wheel when the real tumbler drops into "
+"place. If you want to get used to telling them apart, Sound check plays "
+"both cues."
 msgstr ""
 
 msgid ""
@@ -57586,8 +57591,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Ignore the false-gate cue and only set the wheel on the real tumbler-clunk "
-"cue."
+"Ignore a false gate and only set the wheel when the real tumbler drops into "
+"place."
 msgstr ""
 
 msgid ""
@@ -76523,21 +76528,21 @@ msgstr "一次也没掉。"
 msgid "Across."
 msgstr "过去了。"
 
-#. placeholders: {to}, {t}, {par}, {clean_text}, {bonus}, {score}
+#. placeholders: {to}, {secs}, {par}, {clean_text}, {bonus}, {score}
 msgid ""
-"Across. You step onto {to}. {t} seconds, par {par}.{clean_text} Bonus "
-"{bonus}. Score {score}."
-msgstr "过去了。你踏上了{to}。{t}秒，标准时间{par}。{clean_text}奖励分{bonus}。得分{score}。"
+"Across. You step onto {to}. {secs}, par {par}.{clean_text} Bonus {bonus}. "
+"Score {score}."
+msgstr ""
 
 #. placeholders: {to}
 #. one sentence of a longer line
 msgid "You step onto {to}."
 msgstr "你踏上了{to}。"
 
-#. placeholders: {t}, {par}, {clean_text}, {bonus}
+#. placeholders: {secs}, {par}, {clean_text}, {bonus}
 #. one sentence of a longer line
-msgid "{t} seconds, par {par}.{clean_text} Bonus {bonus}."
-msgstr "{t}秒，标准时间{par}。{clean_text}奖励分{bonus}。"
+msgid "{secs}, par {par}.{clean_text} Bonus {bonus}."
+msgstr ""
 
 #. placeholders: {SKYLINE_LEN}
 #. one sentence of a longer line
@@ -76648,15 +76653,26 @@ msgstr "这一局结束了。"
 msgid "Wind pushing you {name}: press {into}."
 msgstr "风把你推向{name}：按{into}。"
 
-#. placeholders: {into}, {crouch}
+#. placeholders: {from_words}, {plural}, {into}
+msgid ""
+"Crouching. Wind {from_words} in {plural}. Hold steady or lean into it with "
+"{into}."
+msgstr ""
+
+#. placeholders: {into}
 #. one sentence of a longer line
-msgid "Lean into it with {into}, or crouch with {crouch}."
-msgstr "用{into}迎风倾斜，或者用{crouch}蹲下。"
+msgid "Hold steady or lean into it with {into}."
+msgstr ""
 
 #. placeholders: {from_words}, {plural}
 #. one sentence of a longer line
 msgid "Wind {from_words} in {plural}."
 msgstr "{plural}后风{from_words}来。"
+
+#. placeholders: {into}, {crouch}
+#. one sentence of a longer line
+msgid "Lean into it with {into}, or crouch with {crouch}."
+msgstr "用{into}迎风倾斜，或者用{crouch}蹲下。"
 
 #. placeholders: {from_words}, {plural}, {into}, {crouch}
 msgid ""
@@ -76839,13 +76855,9 @@ msgstr "本周之旅"
 msgid "Opening the Tightrope challenge."
 msgstr "正在打开Tightrope挑战。"
 
-#. placeholders: {t}
-msgid " {t} seconds, par "
-msgstr "{t}秒，标准时间"
-
-#. placeholders: {timed}
-msgid " {timed} seconds, par "
-msgstr "{timed}秒，标准时间"
+#. placeholders: {secs}
+msgid " {secs}, par "
+msgstr ""
 
 #. placeholders: {old_score}
 msgid ". Score {old_score}."
@@ -83623,6 +83635,87 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ""
+#~ "{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
+#~ msgstr "{sentence_start}在第{lane}道，{relative}，{left}秒后落地。"
+
+#~ msgid ""
+#~ "Stay here: {with_article} lands in your lane in {left} seconds. Then step "
+#~ "aside: {with_article2} follows it."
+#~ msgstr "待在这里：{with_article}{left}秒后落在你这条道。然后闪开：{with_article2}紧跟在后面。"
+
+#~ msgid "{sentence_start} is coming down in your lane in {left} seconds."
+#~ msgstr "{sentence_start}{left}秒后落在你这条道。"
+
+#~ msgid ""
+#~ "{sentence_start} is coming down in your lane in {left} seconds. {step}"
+#~ msgstr "{sentence_start}{left}秒后落在你这条道。{step}"
+
+#~ msgid "Stay here: {with_article} lands in your lane in {left} seconds."
+#~ msgstr "待在这里：{with_article}{left}秒后落在你这条道。"
+
+#~ msgid ""
+#~ "Move {way}: {with_article} lands in lane {lane}, {relative}, in {left} "
+#~ "seconds."
+#~ msgstr "往{way}移：{with_article}{left}秒后落在第{lane}道，{relative}。"
+
+#~ msgid "Start the cranberries on the left burner."
+#~ msgstr "在左灶上开始做蔓越莓。"
+
+#~ msgid ""
+#~ "{sentence_start3} starts the swing, and again lets go at the top of the "
+#~ "swing."
+#~ msgstr "{sentence_start3}开始摆臂，在摆臂最高点再按一次出手。"
+
+#~ msgid ""
+#~ "{sentence_start} and {k} step one board left or right. {sentence_start2} "
+#~ "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
+#~ "swing, and again lets go at the top of the swing. {sentence_start4} speaks "
+#~ "the frame, pins and your line, twice for the score, {k3} repeats the last "
+#~ "result, {k4} suggests a line, and Escape pauses."
+#~ msgstr ""
+#~ "{sentence_start}和{k}向左或向右移一板。{sentence_start2}让瞄准向右转，{k2}让瞄准向左转。{sentence_st"
+#~ "art3}开始摆臂，在摆臂最高点再按一次出手。{sentence_start4}报出第几格、球瓶和你的路线，按两次听得分，{k3}重复上一个结果，{k4"
+#~ "}建议路线，Escape暂停。"
+
+#~ msgid "Mid swing. {sentence_start} lets go."
+#~ msgstr "摆臂中。{sentence_start}出手。"
+
+#~ msgid "{sentence_start} lets go."
+#~ msgstr "{sentence_start}出手。"
+
+#~ msgid "Mid swing. {sentence_start} lets go at the top of the swing."
+#~ msgstr "摆臂中。{sentence_start}在摆臂最高点出手。"
+
+#~ msgid "{sentence_start} lets go at the top of the swing."
+#~ msgstr "{sentence_start}在摆臂最高点出手。"
+
+#~ msgid ""
+#~ "Press {control_name} again, and let go right at the top of the swing."
+#~ msgstr "再按{control_name}，正好在摆臂最高点出手。"
+
+#~ msgid ""
+#~ "The swing ran out. Press {control_name} again, and let go right at the top "
+#~ "of the swing."
+#~ msgstr "摆臂结束了。再按{control_name}，正好在摆臂最高点出手。"
+
+#~ msgid "{w}.{p} seconds"
+#~ msgstr "{w}.{p}秒"
+
+#~ msgid ""
+#~ "Across. You step onto {to}. {t} seconds, par {par}.{clean_text} Bonus "
+#~ "{bonus}. Score {score}."
+#~ msgstr "过去了。你踏上了{to}。{t}秒，标准时间{par}。{clean_text}奖励分{bonus}。得分{score}。"
+
+#~ msgid "{t} seconds, par {par}.{clean_text} Bonus {bonus}."
+#~ msgstr "{t}秒，标准时间{par}。{clean_text}奖励分{bonus}。"
+
+#~ msgid " {t} seconds, par "
+#~ msgstr "{t}秒，标准时间"
+
+#~ msgid " {timed} seconds, par "
+#~ msgstr "{timed}秒，标准时间"
 
 #~ msgid ""
 #~ "How games say distances and speeds: metric, or US feet and miles. Enter, "

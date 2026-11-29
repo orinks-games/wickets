@@ -169,6 +169,9 @@ fn bank(h: &mut Headless<Parlor>, exp: Expedition, pace: Pace) -> String {
     h.frame(0.0);
     until_the_dive_ends(h);
     assert_eq!(h.app.top_name(), "sonar_dive_surface", "{:?}", h.spoken());
+    let arrival = h.spoken().join(" ");
+    assert!(arrival.contains("Surfaced."), "boat arrival silent: {arrival}");
+    assert!(arrival.contains("Dive 2"), "boat row missing: {arrival}");
     h.press(Key::End);
     h.clear();
     h.press(Key::Return);

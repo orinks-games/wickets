@@ -49,8 +49,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b = Rc::clone(&ball);
     let stand = Step::new(
         format!(
-            "You are starting on board 20, straight in line with the head pin. Rolling dead centre often leaves a split, so angling in from off centre gives you a much better shot at a strike. Use {} and {r} to step left to board {POCKET_STAND}.",
-            sentence_start(&l)
+            "You are starting on board 20, straight in line with the head pin. Rolling dead centre often leaves a split, so angling in from off centre gives you a much better shot at a strike. Use {l} and {r} to step left to board {POCKET_STAND}."
         ),
         move |ctx, a| {
             let mut ball = b.borrow_mut();
@@ -132,9 +131,9 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         }
         ctx.audio.stop(s, 40);
         ball.swing = None;
+        let primary = ctx.control_name(ParlorAction::Primary);
         Some(Reply::say(format!(
-            "The swing ran out. Press {} again, and let go right at the top of the swing.",
-            ctx.control_name(ParlorAction::Primary)
+            "The swing ran out. Press {primary} to start again, then press {primary} once more at the top of the swing."
         )))
     });
 

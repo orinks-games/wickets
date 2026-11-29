@@ -16,12 +16,11 @@ pub fn kitchen() -> Live<Kitchen> {
     Live::new(Kitchen::with_course(Mode::Course(1), course(1)).in_lesson())
 }
 
-/// Holds the meal's clock while `line` is read, about 0.4 seconds plus
-/// 15 characters a second, so no call or "Hurry" talks over the step.
-fn hold_for(kitchen: &Live<Kitchen>, line: &str) -> impl FnMut(&mut Ctx<Parlor>) {
+/// Brief beat after a step prompt before the meal's clock resumes; the
+/// kitchen's own `RunClock` already holds the clock while speech plays.
+fn hold_for(kitchen: &Live<Kitchen>, _line: &str) -> impl FnMut(&mut Ctx<Parlor>) {
     let kitchen = kitchen.clone();
-    let secs = 0.4 + line.chars().count() as f64 / 15.0;
-    move |_ctx| kitchen.with_mut(|k| k.hold = secs)
+    move |_ctx| kitchen.with_mut(|k| k.hold = 0.5)
 }
 
 /// "Perfect." for a step's timing score.
@@ -50,7 +49,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
     );
 
     let start_text = format!(
-        "The recipe calls out each dish as you cook. Move to its station with {l} and {r}, then press {p} to get it going. Starting before its call is a fumble. Start the cranberries on the left burner."
+        "The recipe calls out each dish as you cook. Move to its station with {l} and {r}, then press {p} to get it going. Starting before its call is a fumble. Wait for the recipe to call the cranberries, then press {p} to start them."
     );
     let start_hold = hold_for(&kitchen, &start_text);
     let start = kitchen
