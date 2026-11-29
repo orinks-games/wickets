@@ -240,7 +240,7 @@ impl State<Parlor> for Pages {
         if action == Some(ParlorAction::Up) || key == Some(Key::Up) {
             if self.at == 0 {
                 ctx.play_ui(UiSound::Back);
-                ctx.say(self.pages[0].clone());
+                self.speak(ctx);
             } else {
                 self.at -= 1;
                 self.speak(ctx);
@@ -251,7 +251,7 @@ impl State<Parlor> for Pages {
             let last = self.pages.len().saturating_sub(1);
             if self.at >= last {
                 ctx.play_ui(UiSound::Back);
-                ctx.say(self.pages[last].clone());
+                self.speak(ctx);
             } else {
                 self.at += 1;
                 self.read = self.read.max(self.at);
@@ -261,7 +261,9 @@ impl State<Parlor> for Pages {
         }
         match key {
             Some(Key::Return | Key::KpEnter | Key::Space) => {
-                learn_enter(ctx);
+                if !self.hold || self.pages.len() > 1 {
+                    learn_enter(ctx);
+                }
                 // Enter goes on: to the first page not yet heard, or out
                 // once all have been, never back through pages re-read
                 // with Up.
