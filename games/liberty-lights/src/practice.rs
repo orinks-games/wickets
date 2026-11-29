@@ -3,12 +3,13 @@
 
 use hearken::menu::{Label, Menu, MenuCore, MenuItem};
 use hearken::text::sentence_start;
+use hearken::touch::TouchMode;
 use hearken::{Bus, Ctx, InputEvent, Key, State};
 use parlor_core::menus::labels;
 use parlor_core::{Parlor, ParlorAction};
 
 use crate::controls::{
-    aim_for, aim_line, held_pos, kind_for, wheel_line, wheel_step, Pick, Wheel, KEYS_LINE,
+    aim_for, aim_line, held_pos, kind_for, launch_line, wheel_line, wheel_step, Pick, Wheel,
     RANGE_PICKS,
 };
 use crate::rules::{Kind, Launch, Pos};
@@ -222,15 +223,17 @@ impl Range {
 
     fn prompt(&self, ctx: &Ctx<Parlor>) -> String {
         format!(
-            "Practice room, a launch range with nothing to score. {KEYS_LINE} {} {} {} launches it. Each firework is named after it goes up. Escape pauses.",
+            "Practice room, a launch range with nothing to score. {} {} {} {} launches it. Each firework is named after it goes up. {}",
+            launch_line(ctx),
             aim_line(ctx),
             wheel_line(ctx, false),
-            sentence_start(&ctx.control_name(ParlorAction::Primary))
+            sentence_start(&ctx.control_name(ParlorAction::Primary)),
+            ctx.keys_or_touch("Escape pauses.", "Flick down with two fingers to pause.")
         )
     }
 
     fn fire(&mut self, ctx: &mut Ctx<Parlor>, kind: Kind) {
-        let pos = held_pos(ctx);
+        let pos = self.wheel.take_aim(held_pos(ctx));
         sound::launch(ctx, Launch::new(kind, pos, 0));
         self.launched += 1;
         ctx.say(format!("{} {}.", sentence_start(kind.name()), pos.phrase()));
@@ -262,6 +265,10 @@ impl State<Parlor> for Range {
         ctx.say("Practice room.");
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
         if event.is_repeat() || (event.pressed().is_none() && ctx.action_for(event).is_none()) {
             return;
@@ -284,10 +291,13 @@ impl State<Parlor> for Range {
         if let Some(step) = wheel_step(ctx, event) {
             let pick = self.wheel.step(step);
             ctx.audio.play(sound::SELECT, Bus::UI);
-            ctx.say(pick.spoken());
+            ctx.say(pick.said(ctx));
             return;
         }
         if let Some(pos) = aim_for(ctx, event) {
+            if event.as_gesture().is_some() {
+                self.wheel.aim(pos);
+            }
             sound::aim(ctx, pos);
             ctx.say(format!("Aiming {}.", pos.name()));
             return;

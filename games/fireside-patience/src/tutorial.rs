@@ -194,7 +194,11 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, screen: Live<PlayScreen>) -> Lesson {
     let mut most = 0;
     let mut heard = Heard::default();
     let undo = screen.step(
-        "Backspace takes back your last move, as many times as you like. Press it now.",
+        crate::play::touch_words(
+            ctx,
+            "Backspace takes back your last move, as many times as you like. Press it now."
+                .to_string(),
+        ),
         move |s: &PlayScreen, ctx| {
             most = most.max(s.game.moves);
             heard.after(s.game.moves < most, ctx).then(String::new)

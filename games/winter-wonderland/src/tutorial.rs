@@ -121,9 +121,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
         },
     );
     let wrap = desk.step(
-        format!(
+        crate::touch::words(ctx, format!(
             "Hold {p} to wrap it. Keep holding until it is wrapped. Let go early and nothing is wrapped."
-        ),
+        )),
         |s: &DeskRun, _| {
             (s.stack().answered() >= 1).then(|| "Wrapped and stamped. A wrong box goes back on the shelf and costs points, never time.".to_string())
         },

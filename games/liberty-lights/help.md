@@ -117,6 +117,23 @@ Sound check plays the cues used to match a show. On any firework row, press Ente
 
 On a controller, A is the main action: it plays the show, starts your count-in and launches your chosen firework. Up and Down on the d-pad choose a firework, take back or finish, and holding Left or Right aims to that side. X replays the show, Y reports status, the left bumper gives a hint, clicking the right stick repeats instructions, Back reads help and B or Start pauses.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+- Double tap: start the show, begin your count-in or launch the firework chosen with flick up and flick down.
+- Flick up or flick down: choose what double tap does, whether a firework, take back or finish.
+- Flick left or flick right: aim the next firework to that side. Swipe and hold to keep aiming there.
+- Touch and hold: finish your show and score it.
+- Three-finger tap: take back your last firework.
+- Triple tap: replay the show from the start.
+- Two-finger flick left: repeat the instructions for the current step.
+- Tap: check the level, firework count, how many you have launched and the time since the go cue. Tap again straight away for the level style, any twist and your points so far.
+- Two-finger flick right: describe the show as a hint, at the cost of 15 points.
+- Two-finger flick up: help for the current screen.
+- Two-finger flick down: pause the game for help, settings or returning to the title or challenges.
+- Two-finger tap: stop speech.
+
 ## Controls
 
 These are the default keys. If you change them in Settings, the game's instructions follow your bindings.
