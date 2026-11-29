@@ -572,6 +572,17 @@ impl Night {
         let good = self.window(self.spec.good);
         let perfect = self.window(self.spec.perfect);
         let now = self.beat - lag / self.spec.beat_seconds();
+        // A note this press came too late for is missed first, so the
+        // press is scored after it.
+        for i in 0..self.expects.len() {
+            let note = self.expects[i].note;
+            if !self.expects[i].judged && now > note.beat + good {
+                self.expects[i].judged = true;
+                self.misses += 1;
+                self.fault();
+                out.push(NightEvent::Miss(note.inst));
+            }
+        }
         let nearest = self
             .expects
             .iter()
