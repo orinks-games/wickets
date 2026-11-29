@@ -18697,13 +18697,33 @@ msgstr ""
 msgid "for the new year"
 msgstr ""
 
-#. placeholders: {word}, {points}, {tail}
 #: games/dragon-dance/src/dance.rs
-msgid "{word}, {points} points{tail}."
+msgid " A bit early."
+msgstr ""
+
+#: games/dragon-dance/src/dance.rs
+msgid " A bit late."
+msgstr ""
+
+#. placeholders: {word}, {points}, {tail}, {off}
+#: games/dragon-dance/src/dance.rs
+msgid "{word}, {points} points{tail}.{off}"
 msgstr ""
 
 #: games/dragon-dance/src/dance.rs
 msgid "Gong missed."
+msgstr ""
+
+#: games/dragon-dance/src/dance.rs
+msgid "Too early."
+msgstr ""
+
+#: games/dragon-dance/src/dance.rs
+msgid "Too late."
+msgstr ""
+
+#: games/dragon-dance/src/dance.rs
+msgid " Combo lost."
 msgstr ""
 
 #: games/dragon-dance/src/dance.rs
@@ -79638,14 +79658,8 @@ msgstr ""
 msgid "This lesson uses Sencha. Choose Sencha from the shelf."
 msgstr ""
 
-#. one sentence of a longer line
 #: games/slow-kettle/src/tutorial.rs
 msgid "Sencha in the pot."
-msgstr ""
-
-#. placeholders: {needs}
-#: games/slow-kettle/src/tutorial.rs
-msgid "Sencha in the pot. {needs}"
 msgstr ""
 
 #. placeholders: {p}

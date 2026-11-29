@@ -66,7 +66,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                     }
                     sound::play(ctx, sound::TIN);
                     b.service.choose(tea);
-                    return Reply::done(format!("Sencha in the pot. {}", tea.needs()));
+                    // The next step says what Sencha wants, so it is not said twice.
+                    return Reply::done("Sencha in the pot.");
                 }
                 _ => return Reply::Nudge,
             }

@@ -494,7 +494,12 @@ impl DanceScreen {
                     Grade::Good => "Good rear",
                 };
                 let tail = if great { ", for the new year" } else { "" };
-                self.tell(ctx, format!("{word}, {points} points{tail}."));
+                let off = match (grade, self.dance.last_rear_off) {
+                    (Grade::Good, Some(o)) if o < 0.0 => " A bit early.",
+                    (Grade::Good, Some(_)) => " A bit late.",
+                    _ => "",
+                };
+                self.tell(ctx, format!("{word}, {points} points{tail}.{off}"));
             }
             Event::GongMissed { .. } => {
                 sound::play(ctx, sound::GONG_MISSED);
@@ -504,7 +509,11 @@ impl DanceScreen {
             }
             Event::Stray { broke } => {
                 sound::play(ctx, sound::REAR_STRAY);
-                if broke {
+                if let Some(o) = self.dance.last_rear_off {
+                    let when = if o < 0.0 { "Too early." } else { "Too late." };
+                    let tail = if broke { " Combo lost." } else { "" };
+                    self.tell(ctx, format!("{when}{tail}"));
+                } else if broke {
                     self.tell(ctx, "No gong. The dance breaks step: combo lost.");
                 } else {
                     self.tell(ctx, "No gong to rear on.");

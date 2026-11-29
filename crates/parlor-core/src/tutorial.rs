@@ -73,6 +73,9 @@ pub struct Step {
     own_repeat: bool,
     /// The player is already past it, so the lesson goes straight on.
     skip: Option<Skip>,
+    /// The prompt waits behind what the game just said, such as a room's
+    /// name and its first row, instead of cutting it off.
+    queued: bool,
 }
 
 impl Step {
@@ -92,6 +95,7 @@ impl Step {
             live: None,
             own_repeat: false,
             skip: None,
+            queued: false,
         }
     }
 
@@ -186,6 +190,13 @@ impl Step {
     }
 
     /// The step's prompt, as it is spoken.
+    /// Says the prompt after what the game is saying as the step begins,
+    /// such as a room's name and first row, instead of over it.
+    pub fn after_screen(mut self) -> Step {
+        self.queued = true;
+        self
+    }
+
     pub fn prompt(&self) -> &str {
         &self.prompt
     }
@@ -497,7 +508,12 @@ impl Lesson {
         };
         if self.at < self.steps.len() {
             ctx.audio.play(PAGE_SOUND, Bus::UI);
-            ctx.say(format!("{said}{}", self.steps[self.at].prompt));
+            let line = format!("{said}{}", self.steps[self.at].prompt);
+            if self.steps[self.at].queued {
+                ctx.say_queued(line);
+            } else {
+                ctx.say(line);
+            }
             self.start_step(ctx);
         } else {
             self.finish(ctx, said);

@@ -616,6 +616,9 @@ pub struct Dance {
     step: FixedStep,
     events: Vec<Event>,
     pub finished: bool,
+    /// How far the last rear was from the nearest gong, in seconds, when
+    /// one was within a beat: below 0 is early.
+    pub last_rear_off: Option<f64>,
 }
 
 impl Dance {
@@ -664,6 +667,7 @@ impl Dance {
             step: FixedStep::hz(STEP_HZ),
             events: Vec::new(),
             finished: false,
+            last_rear_off: None,
         }
     }
 
@@ -937,6 +941,14 @@ impl Dance {
         }
         let clock = self.clock;
         let beat_len = self.street.beat_len();
+        // The nearest gong, struck or not, says whether a rear was early
+        // or late.
+        self.last_rear_off = self
+            .gong_states
+            .iter()
+            .map(|g| clock - (g.beat + LEAD_IN) as f64 * beat_len)
+            .filter(|off| off.abs() <= beat_len)
+            .min_by(|a, b| a.abs().total_cmp(&b.abs()));
         let nearest = self
             .gong_states
             .iter_mut()
