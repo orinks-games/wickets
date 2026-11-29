@@ -6,4 +6,5 @@ mod challenges;
 mod common;
 mod dates;
 mod rules;
+mod touch;
 mod walkthrough;

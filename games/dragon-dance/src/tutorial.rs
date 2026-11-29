@@ -62,7 +62,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, street: Live<DanceScreen>) -> Lesson {
         format!(
             "{} and {r} move your head one lane at a time. The pearl shifts from lane to lane, and {} names its lane whenever you need it. Stay with the pearl for {FOLLOW} beats in a row.",
             sentence_start(&l),
-            sentence_start(&t)
+            t
         ),
         |s: &DanceScreen, _| {
             (s.steps > 0 && s.dance.combo >= FOLLOW).then(|| {
@@ -77,20 +77,23 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, street: Live<DanceScreen>) -> Lesson {
     // before the step was taught, would end it as soon as it opened.
     let before = Rc::new(Cell::new(0));
     let (at_start, gong_street) = (Rc::clone(&before), street.clone());
-    let gong = street
-        .step(
-            format!(
-                "Every so often a gong strikes. Press {} right on the gong to rear the dragon up. Keep following the pearl, and rear up on the next gong.",
-                sentence_start(&p)
-            ),
-            move |s: &DanceScreen, _| {
-                (s.dance.perfect + s.dance.good > before.get())
-                    .then(|| "A rear on the gong.".to_string())
-            },
+    let gong_prompt = if ctx.uses_touch() {
+        format!(
+            "Every so often a gong strikes. {} right on the gong to rear the dragon up, with the second tap on the gong. Keep following the pearl, and rear up on the next gong.",
+            ctx.control_prompt(ParlorAction::Primary)
         )
-        .start(move |_ctx| {
-            gong_street.with(|s| at_start.set(s.dance.perfect + s.dance.good))
-        });
+    } else {
+        format!(
+            "Every so often a gong strikes. Press {} right on the gong to rear the dragon up. Keep following the pearl, and rear up on the next gong.",
+            sentence_start(&p)
+        )
+    };
+    let gong = street
+        .step(gong_prompt, move |s: &DanceScreen, _| {
+            (s.dance.perfect + s.dance.good > before.get())
+                .then(|| "A rear on the gong.".to_string())
+        })
+        .start(move |_ctx| gong_street.with(|s| at_start.set(s.dance.perfect + s.dance.good)));
 
     Lesson::new(
         ID,
