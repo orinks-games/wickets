@@ -5,4 +5,5 @@
 mod challenges;
 mod independence;
 mod review;
+mod touch;
 mod walkthrough;

@@ -2,6 +2,7 @@
 //! turning the stock, undo, and the end of a deal.
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, TouchMode};
 use hearken::{Ctx, InputEvent, Key, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{
@@ -22,6 +23,50 @@ pub const PLAY_NAME: &str = "fireside_patience_table";
 
 /// The game's own key: Backspace takes back the last move.
 pub const UNDO_KEY: Key = Key::Backspace;
+/// On a touch screen: takes back the last move, as Backspace does.
+pub const UNDO_GESTURE: Gesture = Gesture::THREE_FINGER_TAP;
+/// On a touch screen: the first pile, as Home goes to.
+pub const FIRST_GESTURE: Gesture = Gesture::THREE_FINGER_FLICK_UP;
+/// On a touch screen: the last foundation, as End goes to.
+pub const LAST_GESTURE: Gesture = Gesture::THREE_FINGER_FLICK_DOWN;
+
+/// `line` as said on a touch screen: the game's own keys, help and pause
+/// named by their gestures. Unchanged on a keyboard or controller.
+pub fn touch_words(ctx: &Ctx<Parlor>, line: String) -> String {
+    if !ctx.uses_touch() {
+        return line;
+    }
+    let undo = UNDO_GESTURE.spoken();
+    line.replace(
+        "Backspace takes back your last move, as many times as you like. Press it now.",
+        &format!(
+            "A {undo} takes back your last move, as many times as you like. {} now.",
+            UNDO_GESTURE.instruction()
+        ),
+    )
+    .replace("Backspace undoes.", &format!("A {undo} undoes."))
+    .replace("Backspace puts", &format!("A {undo} puts"))
+    .replace(
+        "Home and End jump to the first pile and the last foundation.",
+        &format!(
+            "A {} or {} jumps to the first pile or the last foundation.",
+            FIRST_GESTURE.spoken(),
+            LAST_GESTURE.spoken()
+        ),
+    )
+    .replace(
+        " For a fresh deal, Escape, then Back to the title.",
+        " For a fresh deal, flick down with two fingers, then choose Back to the title.",
+    )
+    .replace(
+        "F1 lists the controls.",
+        "A two-finger flick up lists the controls.",
+    )
+    .replace(
+        "F1 helps, Escape pauses.",
+        "A two-finger flick up helps, a two-finger flick down pauses.",
+    )
+}
 
 /// The places along the row: the seven piles, the stock, then the four
 /// foundations.
@@ -226,10 +271,13 @@ impl PlayScreen {
         let s = ctx.control_name(ParlorAction::Status);
         let rep = ctx.control_name(ParlorAction::Repeat);
         let h = ctx.control_name(ParlorAction::Hint);
-        format!(
-            "{} and {r} move along the piles, the stock and the foundations. {u} and {d} move within a pile. {p} picks up and places. {t} turns the stock. Backspace undoes. Home and End jump to the first pile and the last foundation. {s} says what you hold and where you are, twice for the count, {rep} reads the table, {h} gives a hint.",
-            sentence_start(&l),
-            u = sentence_start(&u),
+        touch_words(
+            ctx,
+            format!(
+                "{} and {r} move along the piles, the stock and the foundations. {u} and {d} move within a pile. {p} picks up and places. {t} turns the stock. Backspace undoes. Home and End jump to the first pile and the last foundation. {s} says what you hold and where you are, twice for the count, {rep} reads the table, {h} gives a hint.",
+                sentence_start(&l),
+                u = sentence_start(&u),
+            ),
         )
     }
 
@@ -663,7 +711,7 @@ impl PlayScreen {
         if !self.told_hold {
             self.told_hold = true;
             let drop_keys = ctx.control_name(ParlorAction::Primary);
-            ctx.say_queued(if count == 1 {
+            ctx.say_queued(touch_words(ctx, if count == 1 {
                 format!(
                     "Move to a pile or a foundation, and {drop_keys} places it. Backspace puts it back."
                 )
@@ -671,7 +719,7 @@ impl PlayScreen {
                 format!(
                     "Move to a pile or a foundation, and {drop_keys} places them. Backspace puts them back."
                 )
-            });
+            }));
         }
     }
 
@@ -758,7 +806,7 @@ impl PlayScreen {
         {
             self.told_stuck = true;
             self.stuck_up = self.game.table.on_foundations();
-            ctx.say_queued(PlayScreen::stuck_words());
+            ctx.say_queued(touch_words(ctx, PlayScreen::stuck_words()));
         }
     }
 
@@ -1025,6 +1073,10 @@ pub fn after_job(period: Period, summary: String, pages: Vec<String>) -> Results
 }
 
 impl State<Parlor> for PlayScreen {
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
@@ -1048,7 +1100,7 @@ impl State<Parlor> for PlayScreen {
             let taught = parlor_core::tutorial::tutorial_done(ctx, crate::ID)
                 || progress::Progress::load(ctx).deals > 1;
             if taught {
-                ctx.say_queued("F1 lists the controls.");
+                ctx.say_queued(touch_words(ctx, "F1 lists the controls.".to_string()));
             } else {
                 let c = self.controls(ctx);
                 ctx.say_queued(c);
@@ -1122,10 +1174,16 @@ impl State<Parlor> for PlayScreen {
                 ctx.say(text);
             }
             Some(ParlorAction::Hint) => {
-                let text = self.hint_words(ctx);
+                let text = touch_words(ctx, self.hint_words(ctx));
                 ctx.say(text);
             }
             None => {
+                match event.as_gesture() {
+                    Some(UNDO_GESTURE) => self.undo(ctx),
+                    Some(FIRST_GESTURE) => self.jump(ctx, 0),
+                    Some(LAST_GESTURE) => self.jump(ctx, PLACES - 1),
+                    _ => {}
+                }
                 if let InputEvent::KeyDown {
                     key, repeat: false, ..
                 } = event
@@ -1191,7 +1249,7 @@ impl State<Parlor> for PlayScreen {
                 challenge::name(job.period)
             ));
         }
-        format!("{now} {} F1 helps, Escape pauses.", self.controls(ctx))
+        touch_words(ctx, format!("{now} {} F1 helps, Escape pauses.", self.controls(ctx)))
     }
 
     /// F1 during play: a long explanation is read as pages, with the game

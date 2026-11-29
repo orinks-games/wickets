@@ -1,5 +1,7 @@
 //! The keys every launching screen reads the same way.
 
+use hearken::text::sentence_start;
+use hearken::touch::{Gesture, Tuning};
 use hearken::{Ctx, InputEvent, Key};
 use parlor_core::{Parlor, ParlorAction};
 
@@ -27,6 +29,62 @@ pub fn held_pos(ctx: &Ctx<Parlor>) -> Pos {
     } else {
         Pos::Center
     }
+}
+
+/// On a touch screen: finishes the show, as Enter does.
+pub const FINISH_GESTURE: Gesture = Gesture::TOUCH_AND_HOLD;
+
+/// On a touch screen: takes back the last firework, as Backspace does.
+pub const TAKE_BACK_GESTURE: Gesture = Gesture::THREE_FINGER_TAP;
+
+/// Enter, or the finish gesture.
+pub fn is_finish(event: &InputEvent) -> bool {
+    is_enter(event) || (event.as_gesture() == Some(FINISH_GESTURE) && !event.is_repeat())
+}
+
+/// Backspace, or the take-back gesture.
+pub fn is_take_back(event: &InputEvent) -> bool {
+    event.pressed() == Some(Key::Backspace) || event.as_gesture() == Some(TAKE_BACK_GESTURE)
+}
+
+/// How late a double tap arrives after the finger lifts: the recognizer
+/// waits that long for a third tap. A launch on it is timed back by this.
+pub fn touch_lag_ms(event: &InputEvent) -> i32 {
+    if event.as_gesture() == Some(Gesture::DOUBLE_TAP) {
+        (Tuning::default().double_tap_seconds * 1000.0).round() as i32
+    } else {
+        0
+    }
+}
+
+/// "Press Enter" or "Touch and hold", to start a sentence about finishing.
+pub fn finish_prompt(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        FINISH_GESTURE.instruction()
+    } else {
+        "Press Enter".to_string()
+    }
+}
+
+/// How to take back the last firework, as a sentence.
+pub fn take_back_line(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        format!(
+            "{} to take back the last firework.",
+            TAKE_BACK_GESTURE.instruction()
+        )
+    } else {
+        "Backspace takes back the last firework.".to_string()
+    }
+}
+
+/// How to launch and finish on a touch screen, for the longer help.
+pub fn touch_finish_line() -> String {
+    format!(
+        "{} to take back the last firework. {} to finish the show.",
+        TAKE_BACK_GESTURE.instruction(),
+        FINISH_GESTURE.instruction()
+    )
 }
 
 /// A press of an aiming control: Left or A, Right or D.
@@ -72,6 +130,14 @@ impl Pick {
             Pick::Finish => "Finish the show and score it.".to_string(),
         }
     }
+
+    /// As `spoken`, without the number key on a touch screen.
+    pub fn said(self, ctx: &Ctx<Parlor>) -> String {
+        match self {
+            Pick::Fire(kind) if ctx.uses_touch() => format!("{}.", sentence_start(kind.name())),
+            _ => self.spoken(),
+        }
+    }
 }
 
 /// Every pick of a show or freestyle: the four fireworks, take back, finish.
@@ -97,11 +163,17 @@ pub const RANGE_PICKS: [Pick; 4] = [
 pub struct Wheel {
     picks: &'static [Pick],
     at: usize,
+    /// Where the next launch goes, chosen with a flick on a touch screen.
+    aimed: Pos,
 }
 
 impl Wheel {
     pub fn new(picks: &'static [Pick]) -> Wheel {
-        Wheel { picks, at: 0 }
+        Wheel {
+            picks,
+            at: 0,
+            aimed: Pos::Center,
+        }
     }
 
     pub fn current(&self) -> Pick {
@@ -113,6 +185,22 @@ impl Wheel {
         let n = self.picks.len() as i32;
         self.at = (self.at as i32 + delta.signum()).rem_euclid(n) as usize;
         self.current()
+    }
+
+    /// Aims the next launch, as a flick does on a touch screen.
+    pub fn aim(&mut self, pos: Pos) {
+        self.aimed = pos;
+    }
+
+    /// Where a launch goes: a held aim wins, else the flicked one, which
+    /// lasts for one launch.
+    pub fn take_aim(&mut self, held: Pos) -> Pos {
+        let aimed = std::mem::replace(&mut self.aimed, Pos::Center);
+        if held == Pos::Center {
+            aimed
+        } else {
+            held
+        }
     }
 
     /// Selects a firework directly, as its number key does.
@@ -151,6 +239,13 @@ pub fn wheel_line(ctx: &Ctx<Parlor>, finish: bool) -> String {
 /// "Hold the Left arrow or A for the left, the Right arrow or D for the
 /// right."
 pub fn aim_line(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        return format!(
+            "{} aims the next firework left, {} aims it right. Otherwise it goes up in the center.",
+            sentence_start(&ctx.control_name(ParlorAction::Left)),
+            ctx.control_name(ParlorAction::Right)
+        );
+    }
     if on_pad(ctx) {
         return format!(
             "Hold {} to launch on the left, {} for the right. Otherwise it goes up in the center.",
@@ -172,11 +267,24 @@ pub fn on_pad(ctx: &Ctx<Parlor>) -> bool {
 
 /// How to launch, for the device in use: the number keys, or the wheel.
 pub fn keys_line(ctx: &Ctx<Parlor>) -> String {
-    if on_pad(ctx) {
+    if on_pad(ctx) || ctx.uses_touch() {
         format!(
             "{} launches the chosen firework. {}",
             hearken::text::sentence_start(&ctx.control_name(ParlorAction::Primary)),
             wheel_line(ctx, true)
+        )
+    } else {
+        KEYS_LINE.to_string()
+    }
+}
+
+/// How to launch: the number keys, or on a touch screen the chosen
+/// firework.
+pub fn launch_line(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        format!(
+            "{} launches the chosen firework.",
+            sentence_start(&ctx.control_name(ParlorAction::Primary))
         )
     } else {
         KEYS_LINE.to_string()

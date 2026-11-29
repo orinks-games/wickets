@@ -104,6 +104,64 @@ When a run finishes, the game reads your results and opens the results menu, off
 
 On the title menu you will find Play, story mode, and Blizzard story, which stays locked until you finish story mode. Below those sit Gift Sort, the Wish Desk, and Midnight Countdown, where Left and Right pick your shift, stack, or night, followed by Muddled post, Challenges, Practice rhythm, Tutorial, Help, Sound check, Records, Settings, and Back to the parlor. On your first visit, the title starts on Tutorial.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen. If you change them in Settings, the game's instructions follow your bindings.
+
+In Gift Sort:
+
+Double tap: start the belt, then shake the gift.
+
+Flick left: send the gift to the person on your left.
+
+Flick up: send it to the person straight ahead.
+
+Flick right: send it to the person on your right.
+
+Flick down: drop it in the return sack, from shift 3.
+
+Two-finger flick left: repeat the wishes.
+
+Tap: report the gift on the belt and the clock. Tap again straight away for the shift, gifts sorted, and score.
+
+Two-finger flick right: get a hint about the gift you just shook, for half its points.
+
+At the Wish Desk:
+
+Double tap: open the first letter, then shake the box in front of you.
+
+Touch and hold: wrap the box for the letter. Lift your finger early and nothing is wrapped.
+
+Flick left and flick right: walk along the shelf.
+
+Flick up and flick down: jump to the first or last box.
+
+Two-finger flick left: read the letter again.
+
+Tap: report where you stand and the current letter. Tap again straight away for the stack and score.
+
+Two-finger flick right: get a hint for half the letter's points.
+
+In Midnight Countdown:
+
+Double tap: play the bell, and restart the music when it is paused.
+
+Flick down: play the drum.
+
+Flick up: play the horn.
+
+Two-finger flick left: read the last call with its beats.
+
+Tap: report the minutes to midnight, party energy, score, and combo.
+
+Two-finger flick right: list your instruments.
+
+Everywhere:
+
+Two-finger flick up: read help for what you are doing right now. Two-finger tap stops speech.
+
+Two-finger flick down: pause, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge. Resuming Midnight Countdown mid-song counts you back in with a bar and replays the call, keeping any notes you already answered.
+
 ## Controls
 
 These are the default keys. If you change them in Settings, the game's instructions follow your bindings.

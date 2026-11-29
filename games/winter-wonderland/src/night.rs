@@ -555,13 +555,19 @@ impl Night {
 
     /// The player plays `inst`.
     pub fn press(&mut self, inst: Inst) -> Vec<NightEvent> {
+        self.press_late(inst, 0.0)
+    }
+
+    /// `press` for a press that reaches the game `lag` seconds after the
+    /// player made it, judged on the beat it was made.
+    pub fn press_late(&mut self, inst: Inst, lag: f64) -> Vec<NightEvent> {
         let mut out = Vec::new();
         if self.stage != Stage::Playing {
             return out;
         }
         let good = self.window(self.spec.good);
         let perfect = self.window(self.spec.perfect);
-        let now = self.beat;
+        let now = self.beat - lag / self.spec.beat_seconds();
         let nearest = self
             .expects
             .iter()

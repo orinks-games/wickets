@@ -72,6 +72,32 @@ Every player gets the same winnable deal that day, and turning the stock costs n
 
 Sound check on the title plays every card and table cue you need during a deal.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+Flick left and flick right: move along the piles, the stock, and the foundations. Swipe and hold to keep moving.
+
+Flick up and flick down: step deeper into a pile's face-up cards, or back toward the top card.
+
+Double tap: pick up the cards under you, or place the cards you are holding.
+
+Triple tap: turn the stock.
+
+Three-finger tap: undo your last move, or put back the cards you are holding.
+
+Three-finger flick up and three-finger flick down: jump straight to the first pile or the last foundation.
+
+Tap: what you hold and where you are. Tap twice for the full table counts.
+
+Two-finger flick left: read the whole table.
+
+Two-finger flick right: suggest a useful move.
+
+Two-finger flick up: help for what you are doing right now. Two-finger tap stops speech.
+
+Two-finger flick down: pause, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
+
 ## Controls
 
 Left and Right: move along the piles, the stock, and the foundations.
