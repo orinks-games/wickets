@@ -90,6 +90,8 @@ fn playing(mode: Mode, pace: Pace) -> (Headless<Parlor>, Screen) {
     let s = open_at(&mut h, mode, pace);
     h.press(Key::Space);
     quiet(&mut h);
+    // A frame of no time: the meadow hears that "Go." has ended.
+    tick(&mut h, &s, 0.0);
     assert_eq!(s.borrow().run.phase, Phase::Playing);
     (h, s)
 }
@@ -181,10 +183,13 @@ fn the_drops_stand_still_while_a_line_is_spoken() {
             break;
         }
     }
+    // The drop's own call passes; let it end before a line that holds.
+    quiet(&mut h);
+    tick(&mut h, &s, 0.0);
     let still: Vec<f64> = s.borrow().run.falling.iter().map(|f| f.left).collect();
     assert!(!still.is_empty(), "something is falling");
     for _ in 0..10 {
-        h.app.ctx.say("Egg, lane 2.");
+        h.app.ctx.say("Mud! 2 eggs spoiled.");
         tick(&mut h, &s, 0.1);
     }
     let now: Vec<f64> = s.borrow().run.falling.iter().map(|f| f.left).collect();
@@ -247,7 +252,59 @@ fn a_step_or_a_bank_during_a_hold_applies_at_once() {
     h.press(Key::Space);
     assert!(s.borrow().run.basket.is_empty());
     assert!(s.borrow().run.score > score);
-    assert!(s.borrow().run_clock.held(), "still holding for the line");
+}
+
+/// A tester's report: "everything just freezes every few seconds". A step,
+/// a bank, a drop call, a catch count or a streak is said in passing: the
+/// drops keep falling and the clock keeps running while it is said.
+#[test]
+fn passing_lines_never_stop_the_meadow() {
+    let (mut h, s) = playing(Mode::Meadow, Pace::Quick);
+    for _ in 0..40 {
+        quiet(&mut h);
+        tick(&mut h, &s, 0.1);
+        if !s.borrow().run.falling.is_empty() {
+            break;
+        }
+    }
+    assert!(!s.borrow().run.falling.is_empty(), "something is falling");
+    // Steps back and forth, each answered by a line still being spoken.
+    let mut right = s.borrow().run.lane == 0;
+    for _ in 0..8 {
+        let before = time_left(&s);
+        h.press(if right { Key::Right } else { Key::Left });
+        right = !right;
+        assert!(h.app.ctx.speech_busy(), "the step's line is being said");
+        tick(&mut h, &s, 0.1);
+        assert!(time_left(&s) < before, "the clock runs through a step");
+        assert!(!s.borrow().run_clock.held());
+    }
+    // Plays on with the voice never quiet: every line the meadow says in
+    // passing lets it run. Only its key lines (mud, a sting, a pattern, a
+    // full basket, the warning) may hold.
+    let mut held = 0;
+    let mut ran = 0;
+    for _ in 0..600 {
+        if s.borrow().run.phase != Phase::Playing {
+            break;
+        }
+        let lane = s.borrow().run.lane;
+        let next = s.borrow().run.falling.first().map(|f| f.lane);
+        if let Some(next) = next {
+            if next > lane {
+                h.press(Key::Right);
+            } else if next < lane {
+                h.press(Key::Left);
+            }
+        }
+        tick(&mut h, &s, 0.05);
+        if s.borrow().run_clock.held() {
+            held += 1;
+        } else {
+            ran += 1;
+        }
+    }
+    assert!(ran > held * 3, "ran {ran} frames, held {held}");
 }
 
 #[test]
