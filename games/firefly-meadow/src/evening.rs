@@ -4,6 +4,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::challenges::today;
 use parlor_core::menus::{self, labels, Back, Leave, Results};
@@ -19,6 +20,51 @@ use crate::rules::{
 use crate::sound;
 use crate::species::{jar_notes, jar_species, list_words, Species};
 use crate::{HELP, ID, TITLE_NAME};
+
+/// Heads home on a touch screen, as Enter does on a keyboard.
+pub const HOME: Gesture = Gesture::TOUCH_AND_HOLD;
+
+/// Whether `event` asks to head home: Enter, or touch and hold.
+pub fn heads_home(event: &InputEvent) -> bool {
+    matches!(event.pressed(), Some(Key::Return | Key::KpEnter))
+        || (event.as_gesture() == Some(HOME) && !event.is_repeat())
+}
+
+/// "Enter" or "touch and hold", mid-sentence.
+fn home_name(ctx: &Ctx<Parlor>) -> String {
+    ctx.keys_or_touch("Enter", &HOME.spoken()).to_string()
+}
+
+/// "press Space" or "double tap", mid-sentence.
+pub fn press(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
+    let prompt = ctx.control_prompt(action);
+    let mut chars = prompt.chars();
+    match chars.next() {
+        Some(first) => first.to_lowercase().chain(chars).collect(),
+        None => prompt,
+    }
+}
+
+/// "Press" on a keyboard, or the catching gesture on a touch screen, to
+/// start a sentence with no key named.
+pub fn press_verb(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        ctx.control_prompt(ParlorAction::Primary)
+    } else {
+        "Press".to_string()
+    }
+}
+
+/// How long after the player made it a press reaches the game: a single or
+/// double tap is only known once no further tap follows it.
+pub fn lateness(event: &InputEvent) -> f64 {
+    match event.as_gesture() {
+        Some(Gesture::Tap { taps, .. }) if taps < 3 => {
+            hearken::Tuning::default().double_tap_seconds
+        }
+        _ => 0.0,
+    }
+}
 
 /// The play screen's `State::name`.
 pub const EVENING_NAME: &str = "firefly_meadow_evening";
@@ -53,10 +99,10 @@ pub fn plan_for(ctx: &mut Ctx<Parlor>, mode: Mode) -> Plan {
 
 /// The page read before an evening.
 pub fn intro_page(ctx: &Ctx<Parlor>, plan: &Plan, mode: Mode) -> String {
-    let p = ctx.control_name(ParlorAction::Primary);
+    let p = press(ctx, ParlorAction::Primary);
     match mode {
         Mode::Practice => format!(
-            "The practice patch: a small summer meadow with one Dipper just ahead of you. It flashes once, long and low, then waits in the dark. Walk up to it, and press {p} while it glows. It never runs out."
+            "The practice patch: a small summer meadow with one Dipper just ahead of you. It flashes once, long and low, then waits in the dark. Walk up to it, and {p} while it glows. It never runs out."
         ),
         Mode::Challenge(period) => challenge::intro(period, plan),
         Mode::Walk(_) => {
@@ -187,8 +233,15 @@ impl EveningScreen {
         let tab = format!("{} sets the jar free.", sentence_start(&t));
         let catch = format!("{} catches a firefly as it glows.", sentence_start(&p));
         format!(
-            "{}, {d}, {l} and {r} walk: {u} is north. {catch} {tab} {s} for status, {h} for the nearest glow, {rep} repeats. Enter heads home, Escape pauses.",
-            sentence_start(&u)
+            "{}, {d}, {l} and {r} walk: {u} is north. {catch} {tab} {s} for status, {h} for the nearest glow, {rep} repeats. {}",
+            sentence_start(&u),
+            ctx.keys_or_touch(
+                "Enter heads home, Escape pauses.",
+                &format!(
+                    "{} heads home, a two-finger flick down pauses.",
+                    sentence_start(&HOME.spoken())
+                ),
+            )
         )
     }
 
@@ -359,9 +412,9 @@ impl EveningScreen {
         }
     }
 
-    fn catch(&mut self, ctx: &mut Ctx<Parlor>) {
+    fn catch(&mut self, ctx: &mut Ctx<Parlor>, late: f64) {
         let t = ctx.control_name(ParlorAction::Secondary);
-        match self.evening.catch() {
+        match self.evening.catch_late(late) {
             Catch::Caught {
                 species,
                 in_jar,
@@ -427,7 +480,7 @@ impl EveningScreen {
                         "Nothing in reach. Nearest glow: {}.",
                         direction_words(self.evening.pos, pos)
                     ),
-                    None => format!("Nothing in reach. {}", self.none_out_words()),
+                    None => format!("Nothing in reach. {}", self.none_out_words(ctx)),
                 };
                 self.say(ctx, text);
             }
@@ -443,13 +496,13 @@ impl EveningScreen {
     }
 
     /// Why nothing glows, when nothing does.
-    fn none_out_words(&self) -> String {
+    fn none_out_words(&self, ctx: &Ctx<Parlor>) -> String {
         if self.plan().delay > 0.0 && self.evening.live() == 0 && self.evening.caught == 0 {
             "No fireflies yet.".to_string()
         } else if self.plan().respawn {
             "Resting. More soon.".to_string()
         } else {
-            "No fireflies now. Enter heads home.".to_string()
+            format!("No fireflies now. {} heads home.", sentence_start(&home_name(ctx)))
         }
     }
 
@@ -512,17 +565,17 @@ impl EveningScreen {
         let e = &self.evening;
         let Some((fly, d)) = e.nearest() else {
             sound::play(ctx, sound::NOTHING);
-            let text = self.none_out_words();
+            let text = self.none_out_words(ctx);
             self.say(ctx, text);
             return;
         };
         let (species, pos) = (fly.species, fly.pos);
         ctx.audio
             .play_at(sound::glow(species), v3(pos), Bus::EFFECTS);
-        let p = ctx.control_name(ParlorAction::Primary);
+        let p = sentence_start(&press(ctx, ParlorAction::Primary));
         let text = if d <= REACH {
             format!(
-                "In reach. Press {p} as it glows. {}",
+                "In reach. {p} as it glows. {}",
                 Self::flashes_words(species)
             )
         } else {
@@ -538,7 +591,16 @@ impl EveningScreen {
         if !self.confirm_home {
             self.confirm_home = true;
             sound::play(ctx, sound::NOTHING);
-            ctx.say("Head home? Enter again heads home. Any other key keeps walking.");
+            let line = ctx
+                .keys_or_touch(
+                    "Head home? Enter again heads home. Any other key keeps walking.",
+                    &format!(
+                        "Head home? {} again heads home. Any other gesture keeps walking.",
+                        sentence_start(&HOME.spoken())
+                    ),
+                )
+                .to_string();
+            ctx.say(line);
             return;
         }
         self.evening.head_home();
@@ -704,6 +766,10 @@ impl State<Parlor> for EveningScreen {
         EVENING_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.start_sounds(ctx);
         let text = self.out_words();
@@ -751,7 +817,7 @@ impl State<Parlor> for EveningScreen {
         if event.is_repeat() && !walking {
             return;
         }
-        if action.is_none() && matches!(event.pressed(), Some(Key::Return | Key::KpEnter)) {
+        if action.is_none() && heads_home(event) {
             self.head_home(ctx);
             return;
         }
@@ -764,7 +830,7 @@ impl State<Parlor> for EveningScreen {
             Some(ParlorAction::Down) => self.walk(ctx, Dir::South, held),
             Some(ParlorAction::Left) => self.walk(ctx, Dir::West, held),
             Some(ParlorAction::Right) => self.walk(ctx, Dir::East, held),
-            Some(ParlorAction::Primary) => self.catch(ctx),
+            Some(ParlorAction::Primary) => self.catch(ctx, lateness(event)),
             Some(ParlorAction::Secondary) => self.release(ctx),
             Some(ParlorAction::Status) => {
                 let layers = self.status_layers();
@@ -787,6 +853,9 @@ impl State<Parlor> for EveningScreen {
                     if !is_quiet_key(*key) {
                         self.confirm_home = false;
                     }
+                }
+                if event.as_gesture().is_some() {
+                    self.confirm_home = false;
                 }
             }
         }
@@ -830,9 +899,9 @@ impl State<Parlor> for EveningScreen {
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {
         let mut now = format!(
-            "{} Walk toward a firefly, and press {} while it glows. A firefly that flashes more than once needs every flash of one blink answered.",
+            "{} Walk toward a firefly, and {} while it glows. A firefly that flashes more than once needs every flash of one blink answered.",
             self.status(),
-            ctx.control_name(ParlorAction::Primary)
+            press(ctx, ParlorAction::Primary)
         );
         if let Mode::Challenge(period) = self.mode {
             now.push_str(&format!(

@@ -1,5 +1,9 @@
 # Graveyard Shuffle
 
+## About the game on a touch screen
+
+Doctor Volt's newest monster sat up on the slab and started to shuffle, and by midnight the whole graveyard wants in. You lead the dance while the graveyard band plays: each monster steps up one beat ahead, and you make that monster's gesture right on the beat to nail its signature move. Tighter timing scores higher, and every song plays all the way to the finish.
+
 ## About the game
 
 Doctor Volt's newest monster sat up on the slab and started to shuffle, and by midnight the whole graveyard wants in. You lead the dance while the graveyard band plays: each monster steps up one beat ahead, and you hit that monster's key right on the beat to nail its signature move. Tighter timing scores higher, and every song plays all the way to the finish.
@@ -11,6 +15,19 @@ Graveyard Shuffle appears in the Seasonal games around Halloween, from October 1
 Start a dance or a practice session during that window and the game is yours to keep, even if you leave early. Once the season ends, it moves into the Action games with all your progress and stars intact. If you never try it during the season, it leaves the list until next Halloween.
 
 Night 4, Doctor Volt's laboratory, is where the dance began, and it only opens around Halloween. The rest of the year, the laboratory and its three songs in the practice room stay locked until October 17.
+
+## The monsters and their moves on a touch screen
+
+Six monsters join the floor across the four nights, each with a signature move.
+
+- Zombie, the drag: flick down.
+- Skeleton, the rattle: flick up.
+- Mummy, the unwrap: double tap.
+- Vampire, the swoop: flick left. The vampire joins on night 2.
+- Werewolf, the howl: flick right. The werewolf joins on night 3.
+- Ghost, the float: triple tap. The ghost also joins on night 3.
+
+The first time each monster steps up in a dance, the game names it and its gesture, or introduces new monsters before a night begins. After that they stay out of the way, and a two-finger flick up gives a reminder any time. Before a song starts, a two-finger flick right previews every monster with its move, and any move gesture previews that monster on its own.
 
 ## The monsters and their moves
 
@@ -57,6 +74,10 @@ Earning at least 1 star on every song of a night unlocks the next night, though 
 - Night 3: Bat Wing Boogie, The Full Moon Stomp, and The Bell Tower Bop.
 - Night 4: Lightning Rod Rock, Off the Slab, and The Graveyard Shuffle.
 
+## The practice room on a touch screen
+
+The practice room lets you work through any song from a night you have unlocked at your own pace. Whenever a move's beat arrives, the music holds and names the monster and its gesture, then continues once you dance it. A wrong gesture names the right one, and nothing is scored.
+
 ## The practice room
 
 The practice room lets you work through any song from a night you have unlocked at your own pace. Whenever a move's beat arrives, the music holds and names the monster and its key, then continues once you dance it. A wrong key reminds you of the right one, and nothing is scored.
@@ -75,9 +96,30 @@ Your score totals every move and streak bonus you earn. Picking Leave the challe
 
 Turn on Spoken call-outs in Settings from the title or the pause menu if you want the game to announce each monster's name aloud as it steps up. It starts off by default.
 
+## Pausing on a touch screen
+
+Flick down with two fingers any time to pause and hold the music. When you resume, three count-in beats bring you right back in where you left off.
+
 ## Pausing
 
 Press Escape any time to pause and hold the music. When you resume, three count-in beats bring you right back in where you left off.
+
+## Controls on a touch screen
+
+- Flick down: the zombie's drag.
+- Flick up: the skeleton's rattle.
+- Double tap: the mummy's unwrap, or start the dance before the music begins.
+- Flick left: the vampire's swoop.
+- Flick right: the werewolf's howl.
+- Triple tap: the ghost's float.
+- Tap: report the bar, score, and streak. Tap again for the song name and move breakdown.
+- Two-finger flick left: repeat and replay the last monster.
+- Two-finger flick right: before a dance, preview every monster with its move. During a dance, name the next monster, its gesture, and how many beats away it is.
+- Two-finger flick up: help for the current screen.
+- Two-finger tap: stop speech.
+- Two-finger flick down: pause the dance, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
+
+A keyboard or controller works as well. If you change a control in Settings, the game's instructions follow your bindings.
 
 ## Controls
 

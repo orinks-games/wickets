@@ -8,6 +8,16 @@ use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 use crate::play::{Floor, Mode};
 use crate::ID;
 
+/// "press H" or "flick right with two fingers", mid-sentence.
+fn press(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
+    let prompt = ctx.control_prompt(action);
+    let mut chars = prompt.chars();
+    match chars.next() {
+        Some(first) => first.to_lowercase().chain(chars).collect(),
+        None => prompt,
+    }
+}
+
 /// Brings up the zombie, the skeleton and the mummy, in that order, first.
 pub const SEED: u64 = 12;
 /// Steps the lesson asks for while the song waits.
@@ -27,17 +37,20 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `room`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (u, d, p, h) = (
+    let (u, d, p) = (
         k(ParlorAction::Up),
         k(ParlorAction::Down),
         k(ParlorAction::Primary),
-        k(ParlorAction::Hint),
     );
 
     let start = room.step(
         format!(
-            "{} starts the song after four count-in beats. Press it whenever you are ready.",
-            sentence_start(&p)
+            "{} starts the song after four count-in beats. {}",
+            sentence_start(&p),
+            ctx.keys_or_touch(
+                "Press it whenever you are ready.",
+                "Start whenever you are ready."
+            )
         ),
         |f: &Floor, _| {
             f.run
@@ -85,6 +98,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     .step(dance)
     .step(in_time)
     .outro(format!(
-        "In a real night, the music never stops. Before any song starts, press {h} to preview every monster and its move. Choose Play on the title when you are ready for the first night."
+        "In a real night, the music never stops. Before any song starts, {} to preview every monster and its move. Choose Play on the title when you are ready for the first night.",
+        press(ctx, ParlorAction::Hint)
     ))
 }
