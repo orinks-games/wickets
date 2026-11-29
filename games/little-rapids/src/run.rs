@@ -180,6 +180,7 @@ impl RunScreen {
         let course = course_for(self.launch.mode, &progress, today);
         let boat = boat_for(self.launch.mode, &progress, seed);
         let mut run = Run::new(course, boat, Rng::seeded(seed));
+        run.x = self.run.x;
         run.clean_width = progress.clean_width();
         run.shelf = progress.trinkets.clone();
         run.introduce = self.launch.mode != Mode::Practice;
