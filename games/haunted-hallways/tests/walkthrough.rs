@@ -134,7 +134,7 @@ fn the_tutorial_walks_the_practice_house() {
     said(&h, "Good, you are moving through the house.");
     h.press(Key::S);
     h.press(Key::S);
-    said(&h, "That second press gives the full picture");
+    said(&h, "That second check gives the full picture");
     // The lesson names the thing, and so does the second S.
     said(&h, "This room wants the ticking clock");
     said(&h, "Puzzle: find the ticking clock.");
