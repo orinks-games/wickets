@@ -583,6 +583,9 @@ impl Night {
                 out.push(NightEvent::Miss(note.inst));
             }
         }
+        if !out.is_empty() && self.check_energy(&mut out) {
+            return out;
+        }
         let nearest = self
             .expects
             .iter()
