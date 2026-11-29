@@ -64,6 +64,12 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
     .step(paddle)
     .step(turn)
     .outro(
-        "Frogs and other creatures stay in the same spots all night to serve as your landmarks, and reeds brushing the canoe mean you have reached the shore. Press F1 anytime to review your controls.",
+        format!(
+            "Frogs and other creatures stay in the same spots all night to serve as your landmarks, and reeds brushing the canoe mean you have reached the shore. {}",
+            ctx.keys_or_touch(
+                "Press F1 anytime to review your controls.",
+                "Flick up with two fingers anytime to review your controls.",
+            )
+        ),
     )
 }

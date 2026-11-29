@@ -718,6 +718,8 @@ pub struct Keys {
     pub home: String,
     pub status: String,
     pub hint: String,
+    /// How to keep turning, as the middle of a sentence.
+    pub turn_around: String,
 }
 
 impl Default for Keys {
@@ -731,6 +733,7 @@ impl Default for Keys {
             home: "Tab".into(),
             status: "S".into(),
             hint: "H".into(),
+            turn_around: "hold the Left arrow or the Right arrow".into(),
         }
     }
 }
@@ -1286,8 +1289,8 @@ impl Lake {
                     let paddle_keys = &self.keys.paddle;
                     format!("It is straight ahead: paddle with {paddle_keys}.")
                 } else if rel.abs() >= 150.0 {
-                    let (left_keys, right_keys) = (&self.keys.left, &self.keys.right);
-                    format!("It is behind you: hold {left_keys} or {right_keys} to turn around.")
+                    let turn_keys = &self.keys.turn_around;
+                    format!("It is behind you: {turn_keys} to turn around.")
                 } else {
                     let (turn_keys, amount) = if rel < 0.0 {
                         (&self.keys.left, -rel)
