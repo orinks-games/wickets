@@ -143,8 +143,9 @@ pub fn stage_sound(stage: Stage) -> &'static str {
 }
 
 /// Every cue with its name and meaning, for the sound check.
-pub fn catalog() -> Vec<(&'static str, &'static str)> {
-    vec![
+pub fn catalog() -> Vec<(&'static str, String)> {
+    let d = parlor_core::units::degrees;
+    let list: Vec<(&'static str, &'static str)> = vec![
         (
             BELL,
             "Door bell: a small brass bell. A guest comes in.",
@@ -155,15 +156,15 @@ pub fn catalog() -> Vec<(&'static str, &'static str)> {
         (KETTLE_ON, "Kettle switch: a click. The kettle is on."),
         (
             RUMBLE,
-            "Rumble: the kettle's low song as it starts to warm, up to about 65 degrees.",
+            "",
         ),
         (
             HISS,
-            "Hiss: the kettle's rushing song from about 80 degrees, rising toward the boil.",
+            "",
         ),
         (
             WHISTLE,
-            "Whistle: a gentle whistle. The kettle is at the boil, 100 degrees.",
+            "",
         ),
         (POUR, "Pour: water from the kettle onto the leaves. The steep begins."),
         (TICK, "Clock tick: one second of steeping."),
@@ -179,5 +180,26 @@ pub fn catalog() -> Vec<(&'static str, &'static str)> {
         (KIND, "Kind cup: one soft note. The guest is still pleased."),
         (COINS, "Coins: coins on the counter, for the cup and any tip."),
         (NOPE, "Soft thud: nothing to do just now."),
-    ]
+    ];
+    // The kettle's songs name temperatures in the player's units.
+    list.into_iter()
+        .map(|(key, meaning)| {
+            let meaning = match key {
+                RUMBLE => format!(
+                    "Rumble: the kettle's low song as it starts to warm, up to about {}.",
+                    d(65.0)
+                ),
+                HISS => format!(
+                    "Hiss: the kettle's rushing song from about {}, rising toward the boil.",
+                    d(80.0)
+                ),
+                WHISTLE => format!(
+                    "Whistle: a gentle whistle. The kettle is at the boil, {}.",
+                    d(100.0)
+                ),
+                _ => meaning.to_string(),
+            };
+            (key, meaning)
+        })
+        .collect()
 }

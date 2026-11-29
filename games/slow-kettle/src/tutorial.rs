@@ -81,8 +81,9 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b2 = Rc::clone(&brew);
     let kettle = Step::new(
         format!(
-            "{} puts the kettle on to heat. Sencha wants water around 75 degrees, well before a full boil, so press {p} again to pour when it gets there. {} checks the current temperature.",
+            "{} puts the kettle on to heat. Sencha wants water around {}, well before a full boil, so press {p} again to pour when it gets there. {} checks the current temperature.",
             sentence_start(&p),
+            parlor_core::units::degrees(sencha.heat as f64),
             sentence_start(&s)
         ),
         move |ctx, a| {
@@ -90,8 +91,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             let heating = b.song.playing();
             match a {
                 ParlorAction::Status => Reply::say(format!(
-                    "{} degrees, {}.",
-                    b.service.kettle.degrees(),
+                    "{}, {}.",
+                    b.service.kettle.temp_words(),
                     b.service.kettle.stage().words()
                 )),
                 ParlorAction::Primary if !heating => {
@@ -105,10 +106,10 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                     sound::play(ctx, sound::POUR);
                     b.song.stop(ctx);
                     let heat = b.service.pour();
-                    let deg = heat.round() as u32;
+                    let deg = parlor_core::units::degrees(heat);
                     let want = sencha.heat as f64;
                     if (heat - want).abs() <= NEAR {
-                        Reply::done(format!("Poured at {deg} degrees, right for Sencha. The leaves are steeping."))
+                        Reply::done(format!("Poured at {deg}, right for Sencha. The leaves are steeping."))
                     } else {
                         let why = if heat > want {
                             "too hot: green tea turns bitter"
@@ -118,7 +119,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                         b.service.kettle.temp = crate::rules::ROOM;
                         b.service.choose(sencha);
                         Reply::say(format!(
-                            "Poured at {deg} degrees, {why}. Fresh water in the kettle. Press {} to try again.",
+                            "Poured at {deg}, {why}. Fresh water in the kettle. Press {} to try again.",
                             ctx.control_name(ParlorAction::Primary)
                         ))
                     }

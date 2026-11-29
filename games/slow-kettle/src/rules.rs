@@ -6,6 +6,7 @@ use std::cell::Cell;
 use std::collections::BTreeMap;
 
 use parlor_core::sim::FixedStep;
+use parlor_core::units;
 use parlor_core::{Date, Period, Rng};
 
 use crate::days::{self, coming, occasion_on, Occasion};
@@ -73,15 +74,17 @@ impl Stage {
         }
     }
 
-    /// The call-out as the song reaches this stage: "Soft hiss, 80 degrees."
-    pub fn call_out(self) -> &'static str {
+    /// The call-out as the song reaches this stage: "Soft hiss, about 80
+    /// degrees." Temperatures follow the Units setting.
+    pub fn call_out(self) -> String {
+        let about = units::degrees;
         match self {
-            Stage::Quiet => "Quiet.",
-            Stage::Rumble => "Low rumble, about 40 degrees.",
-            Stage::Bubbles => "Small bubbles, about 65 degrees.",
-            Stage::Hiss => "Soft hiss, about 80 degrees.",
-            Stage::Rolling => "Rolling hiss, about 92 degrees.",
-            Stage::Boil => "The boil. The kettle whistles.",
+            Stage::Quiet => "Quiet.".to_string(),
+            Stage::Rumble => format!("Low rumble, about {}.", about(40.0)),
+            Stage::Bubbles => format!("Small bubbles, about {}.", about(65.0)),
+            Stage::Hiss => format!("Soft hiss, about {}.", about(80.0)),
+            Stage::Rolling => format!("Rolling hiss, about {}.", about(92.0)),
+            Stage::Boil => "The boil. The kettle whistles.".to_string(),
         }
     }
 }
@@ -117,6 +120,11 @@ impl Kettle {
 
     pub fn degrees(&self) -> u32 {
         self.temp.round() as u32
+    }
+
+    /// The temperature in the player's units: "80 degrees".
+    pub fn temp_words(&self) -> String {
+        units::degrees(self.temp)
     }
 
     pub fn stage(&self) -> Stage {

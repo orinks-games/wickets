@@ -132,8 +132,8 @@ impl Tea {
     /// "75 degrees, just before the boil" or "100 degrees, at the boil".
     pub fn heat_words(&self) -> String {
         let when = self.when_words();
-        let degrees = self.heat;
-        format!("{degrees} degrees, {when}")
+        let degrees = parlor_core::units::degrees(self.heat as f64);
+        format!("{degrees}, {when}")
     }
 
     /// "at the boil", "just before the boil".

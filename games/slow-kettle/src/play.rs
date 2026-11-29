@@ -6,7 +6,7 @@ use std::collections::HashSet;
 use hearken::text::sentence_start;
 use hearken::{Ctx, InputEvent, Key, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
-use parlor_core::{challenges, Challenge, Date, Pages, Parlor, ParlorAction, Period, Records, Rng};
+use parlor_core::{challenges, units, Challenge, Date, Pages, Parlor, ParlorAction, Period, Records, Rng};
 
 use crate::challenge::{self, CHALLENGES_NAME};
 use crate::days::{coming, occasion_on, Occasion};
@@ -304,7 +304,7 @@ impl Counter {
         self.song.stop(ctx);
         sound::play(ctx, sound::POUR);
         let p = ctx.control_name(ParlorAction::Primary);
-        let mut text = format!("Poured at {} degrees. Steeping.", at.round() as u32);
+        let mut text = format!("Poured at {}. Steeping.", units::degrees(at));
         if self.taught.insert(TAUGHT_TICK) {
             text.push_str(&format!(
                 " {} lifts the leaves out when it tastes right.",
@@ -434,15 +434,15 @@ impl Counter {
         let mut house = House::load(ctx);
         house.practice_cups += 1;
         house.store(ctx);
-        let heat = self.service.poured_at.round() as u32;
+        let heat = units::degrees(self.service.poured_at);
         let secs = self.service.steeped.round() as u32;
         let p = ctx.control_name(ParlorAction::Primary);
         let text = format!(
-            "A {} cup, {} points. Poured at {heat} degrees, {} wants {}. Steeped {}, it likes {}. {} brews another.",
+            "A {} cup, {} points. Poured at {heat}, {} wants {}. Steeped {}, it likes {}. {} brews another.",
             v.grade.word(),
             v.points,
             tea.name,
-            tea.heat,
+            units::from_celsius(tea.heat as f64).round() as i64,
             talk::seconds_words(secs),
             tea.steep,
             sentence_start(&p)
@@ -655,15 +655,15 @@ impl Counter {
                 let tea = t.name;
                 first.push(format!("{tea} in the pot"));
                 first.push("kettle cold".to_string());
-                let degrees = t.heat;
-                first.push(format!("it wants {degrees} degrees"));
+                let degrees = units::degrees(t.heat as f64);
+                first.push(format!("it wants {degrees}"));
                 first.push(t.when_words().to_string());
             }
             Phase::Heating => {
                 let t = s.tea.unwrap_or(self.tea());
                 first.push(format!(
-                    "kettle at {} degrees, {}",
-                    s.kettle.degrees(),
+                    "kettle at {}, {}",
+                    s.kettle.temp_words(),
                     s.kettle.stage().words()
                 ));
                 first.push(format!("{} wants {}", t.name, t.heat_words()));
@@ -791,9 +791,9 @@ impl Counter {
             }
             Phase::Ready => s.tea.unwrap_or(self.tea()).needs(),
             Phase::Heating => format!(
-                "The kettle: {}, {} degrees.",
+                "The kettle: {}, {}.",
                 s.kettle.stage().words(),
-                s.kettle.degrees()
+                s.kettle.temp_words()
             ),
             Phase::Steeping => {
                 let t = s.tea.unwrap_or(self.tea());

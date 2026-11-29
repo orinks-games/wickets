@@ -1488,6 +1488,10 @@ msgstr "{prompt} {again} Escape opuszcza samouczek."
 msgid "units"
 msgstr ""
 
+#. placeholders: {from_celsius}
+msgid "{from_celsius} degrees"
+msgstr ""
+
 msgid "1 metre"
 msgstr "1 metr"
 
@@ -1563,11 +1567,9 @@ msgid "Units: US. Feet, miles and miles an hour."
 msgstr "Jednostki: amerykańskie. Stopy, mile i mile na godzinę."
 
 msgid ""
-"How games say distances and speeds: metric, or US feet and miles. Enter, "
-"Left or Right changes it."
+"How games say distances, speeds and temperatures: metric, or US feet, miles "
+"and Fahrenheit. Enter, Left or Right changes it."
 msgstr ""
-"Jak gry podają odległości i prędkości: w metrach albo w amerykańskich "
-"stopach i milach. Enter, Left lub Right zmienia ustawienie."
 
 msgid "Units: metric"
 msgstr "Jednostki: metryczne"
@@ -63968,8 +63970,9 @@ msgstr ""
 msgid ""
 "Different teas want different water temperatures. Green and white teas like "
 "around 75 or 80 degrees, oolongs and roasted teas like about 90, and black "
-"teas and herbs want 100 degrees. S reads the current temperature alongside "
-"what the tea wants, and Tab checks the kettle up close."
+"teas and herbs want 100 degrees. These are in Celsius; set Units to US in "
+"Settings to hear Fahrenheit. S reads the current temperature alongside what "
+"the tea wants, and Tab checks the kettle up close."
 msgstr ""
 
 msgid "Different teas want different water temperatures."
@@ -63978,6 +63981,10 @@ msgstr ""
 msgid ""
 "Green and white teas like around 75 or 80 degrees, oolongs and roasted teas "
 "like about 90, and black teas and herbs want 100 degrees."
+msgstr ""
+
+msgid ""
+"These are in Celsius; set Units to US in Settings to hear Fahrenheit."
 msgstr ""
 
 msgid ""
@@ -64023,10 +64030,10 @@ msgid ""
 "Your guest takes a sip and tells you how it turned out: perfect, lovely, "
 "pleasant, or kind. Every cup scores up to 100 points. Picking a tea that "
 "matches the guest's taste matters most, followed by water within 3 degrees "
-"of the target and a steep within 1 second. A matching cup adds a small "
-"bonus, and 90 or higher makes a perfect cup. Whenever a cup falls short of "
-"perfect, the guest mentions the one change that would help most, like \"A "
-"little strong\" or \"It wanted hotter water.\""
+"Celsius of the target and a steep within 1 second. A matching cup adds a "
+"small bonus, and 90 or higher makes a perfect cup. Whenever a cup falls "
+"short of perfect, the guest mentions the one change that would help most, "
+"like \"A little strong\" or \"It wanted hotter water.\""
 msgstr ""
 
 msgid ""
@@ -64039,7 +64046,7 @@ msgstr ""
 
 msgid ""
 "Picking a tea that matches the guest's taste matters most, followed by "
-"water within 3 degrees of the target and a steep within 1 second."
+"water within 3 degrees Celsius of the target and a steep within 1 second."
 msgstr ""
 
 msgid ""
@@ -65332,14 +65339,14 @@ msgstr " {sentence_start} mówi, jakiej temperatury chce ta herbata."
 msgid "Kettle on."
 msgstr "Czajnik nastawiony."
 
-#. placeholders: {at}
+#. placeholders: {degrees}
 #. one sentence of a longer line
-msgid "Poured at {at} degrees."
-msgstr "Nalane przy {at} {at:stopniu|stopniach|stopniach}."
+msgid "Poured at {degrees}."
+msgstr ""
 
-#. placeholders: {at}
-msgid "Poured at {at} degrees. Steeping."
-msgstr "Nalane przy {at} {at:stopniu|stopniach|stopniach}. Parzy się."
+#. placeholders: {degrees}
+msgid "Poured at {degrees}. Steeping."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Steeping."
@@ -65401,21 +65408,17 @@ msgstr " Liścik na spodeczku: {note}"
 msgid "A {word} cup, {points} points."
 msgstr "Filiżanka: {word}, {points} pkt."
 
-#. placeholders: {word}, {points}, {heat}, {name}, {heat2}, {seconds_words}, {steep}, {sentence_start}
+#. placeholders: {word}, {points}, {heat}, {name}, {from_celsius}, {seconds_words}, {steep}, {sentence_start}
 msgid ""
-"A {word} cup, {points} points. Poured at {heat} degrees, {name} wants "
-"{heat2}. Steeped {seconds_words}, it likes {steep}. {sentence_start} brews "
-"another."
+"A {word} cup, {points} points. Poured at {heat}, {name} wants "
+"{from_celsius}. Steeped {seconds_words}, it likes {steep}. {sentence_start} "
+"brews another."
 msgstr ""
-"Filiżanka: {word}, {points} pkt. Nalane przy {heat} "
-"{heat:stopniu|stopniach|stopniach}, {name} chce {heat2}. Parzenie: "
-"{seconds_words}, ta herbata lubi {steep}. {sentence_start} parzy następną."
 
-#. placeholders: {heat}, {name}, {heat2}
+#. placeholders: {heat}, {name}, {from_celsius}
 #. one sentence of a longer line
-msgid "Poured at {heat} degrees, {name} wants {heat2}."
+msgid "Poured at {heat}, {name} wants {from_celsius}."
 msgstr ""
-"Nalane przy {heat} {heat:stopniu|stopniach|stopniach}, {name} chce {heat2}."
 
 #. placeholders: {seconds_words}, {steep}
 #. one sentence of a longer line
@@ -65543,12 +65546,12 @@ msgid "kettle cold"
 msgstr "czajnik zimny"
 
 #. placeholders: {degrees}
-msgid "it wants {degrees} degrees"
-msgstr "potrzebuje {degrees} {degrees:stopnia|stopni|stopni}"
+msgid "it wants {degrees}"
+msgstr ""
 
-#. placeholders: {degrees}, {words}
-msgid "kettle at {degrees} degrees, {words}"
-msgstr "czajnik: {degrees} {degrees:stopień|stopnie|stopni}, {words}"
+#. placeholders: {temp_words}, {words}
+msgid "kettle at {temp_words}, {words}"
+msgstr ""
 
 #. placeholders: {name}, {heat_words}
 msgid "{name} wants {heat_words}"
@@ -65655,9 +65658,9 @@ msgstr "Gość podchodzi do lady."
 msgid "{about} {needs} It tastes {join}."
 msgstr "{about} {needs} Pasuje na coś {join}."
 
-#. placeholders: {words}, {degrees}
-msgid "The kettle: {words}, {degrees} degrees."
-msgstr "Czajnik: {words}, {degrees} {degrees:stopień|stopnie|stopni}."
+#. placeholders: {words}, {temp_words}
+msgid "The kettle: {words}, {temp_words}."
+msgstr ""
 
 #. placeholders: {strength_words}, {secs}
 msgid "You breathe in the steam: {strength_words}, {secs}."
@@ -65951,17 +65954,21 @@ msgstr "wrzenie, z cichym gwizdem"
 msgid "Quiet."
 msgstr "Cisza."
 
-msgid "Low rumble, about 40 degrees."
-msgstr "Niskie dudnienie, około 40 stopni."
+#. placeholders: {about}
+msgid "Low rumble, about {about}."
+msgstr ""
 
-msgid "Small bubbles, about 65 degrees."
-msgstr "Drobne bąbelki, około 65 stopni."
+#. placeholders: {about}
+msgid "Small bubbles, about {about}."
+msgstr ""
 
-msgid "Soft hiss, about 80 degrees."
-msgstr "Ciche syczenie, około 80 stopni."
+#. placeholders: {about}
+msgid "Soft hiss, about {about}."
+msgstr ""
 
-msgid "Rolling hiss, about 92 degrees."
-msgstr "Narastające syczenie, około 92 stopni."
+#. placeholders: {about}
+msgid "Rolling hiss, about {about}."
+msgstr ""
 
 msgid "The boil. The kettle whistles."
 msgstr "Wrzenie. Czajnik gwiżdże."
@@ -66221,43 +66228,6 @@ msgid "a click. The kettle is on."
 msgstr "kliknięcie. Czajnik jest nastawiony."
 
 #. the name or the meaning of a longer line
-msgid "Rumble"
-msgstr "Dudnienie"
-
-msgid ""
-"Rumble: the kettle's low song as it starts to warm, up to about 65 degrees."
-msgstr ""
-"Dudnienie: niski śpiew czajnika, gdy zaczyna się grzać, do około 65 stopni."
-
-#. the name or the meaning of a longer line
-msgid "the kettle's low song as it starts to warm, up to about 65 degrees."
-msgstr "niski śpiew czajnika, gdy zaczyna się grzać, do około 65 stopni."
-
-#. the name or the meaning of a longer line
-msgid "Hiss"
-msgstr "Syczenie"
-
-msgid ""
-"Hiss: the kettle's rushing song from about 80 degrees, rising toward the "
-"boil."
-msgstr ""
-"Syczenie: szumiący śpiew czajnika od około 80 stopni, narastający aż do "
-"wrzenia."
-
-#. the name or the meaning of a longer line
-msgid ""
-"the kettle's rushing song from about 80 degrees, rising toward the boil."
-msgstr ""
-"szumiący śpiew czajnika od około 80 stopni, narastający aż do wrzenia."
-
-msgid "Whistle: a gentle whistle. The kettle is at the boil, 100 degrees."
-msgstr "Gwizd: cichy gwizd. Czajnik wrze, 100 stopni."
-
-#. the name or the meaning of a longer line
-msgid "a gentle whistle. The kettle is at the boil, 100 degrees."
-msgstr "cichy gwizd. Czajnik wrze, 100 stopni."
-
-#. the name or the meaning of a longer line
 msgid "Pour"
 msgstr "Nalewanie"
 
@@ -66375,6 +66345,55 @@ msgstr "Głuche stuknięcie"
 
 msgid "Soft thud: nothing to do just now."
 msgstr "Głuche stuknięcie: teraz nie ma nic do zrobienia."
+
+#. the name or the meaning of a longer line
+msgid "Rumble"
+msgstr "Dudnienie"
+
+#. placeholders: {d}
+msgid "Rumble: the kettle's low song as it starts to warm, up to about {d}."
+msgstr ""
+
+#. placeholders: {d}
+#. the name or the meaning of a longer line
+msgid "the kettle's low song as it starts to warm, up to about {d}."
+msgstr ""
+
+#. the name or the meaning of a longer line
+msgid "Hiss"
+msgstr "Syczenie"
+
+#. placeholders: {d}
+msgid ""
+"Hiss: the kettle's rushing song from about {d}, rising toward the boil."
+msgstr ""
+
+#. placeholders: {d}
+#. the name or the meaning of a longer line
+msgid "the kettle's rushing song from about {d}, rising toward the boil."
+msgstr ""
+
+#. placeholders: {d}
+#. one sentence of a longer line
+msgid "The kettle is at the boil, {d}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Whistle: a gentle whistle."
+msgstr ""
+
+#. placeholders: {d}
+msgid "Whistle: a gentle whistle. The kettle is at the boil, {d}."
+msgstr ""
+
+#. the name or the meaning of a longer line
+msgid "a gentle whistle."
+msgstr ""
+
+#. placeholders: {d}
+#. the name or the meaning of a longer line
+msgid "a gentle whistle. The kettle is at the boil, {d}."
+msgstr ""
 
 msgid "One of the cups, set down on the counter."
 msgstr "Jedna z filiżanek, postawiona na ladzie."
@@ -67119,10 +67138,10 @@ msgstr "Ta lekcja używa Senchy. Wybierz Senchę z półki."
 msgid "Sencha in the pot."
 msgstr "Sencha w dzbanku."
 
-#. placeholders: {p}
+#. placeholders: {degrees}, {p}
 #. one sentence of a longer line
 msgid ""
-"Sencha wants water around 75 degrees, well before a full boil, so press {p} "
+"Sencha wants water around {degrees}, well before a full boil, so press {p} "
 "again to pour when it gets there."
 msgstr ""
 
@@ -67136,28 +67155,21 @@ msgstr ""
 msgid "{sentence_start} puts the kettle on to heat."
 msgstr ""
 
-#. placeholders: {sentence_start}, {p}, {sentence_start2}
+#. placeholders: {sentence_start}, {degrees}, {p}, {sentence_start2}
 msgid ""
-"{sentence_start} puts the kettle on to heat. Sencha wants water around 75 "
-"degrees, well before a full boil, so press {p} again to pour when it gets "
+"{sentence_start} puts the kettle on to heat. Sencha wants water around "
+"{degrees}, well before a full boil, so press {p} again to pour when it gets "
 "there. {sentence_start2} checks the current temperature."
 msgstr ""
 
-#. placeholders: {degrees}, {words}
-msgid "{degrees} degrees, {words}."
-msgstr "{degrees} {degrees:stopień|stopnie|stopni}, {words}."
-
 #. placeholders: {deg}
 #. one sentence of a longer line
-msgid "Poured at {deg} degrees, right for Sencha."
+msgid "Poured at {deg}, right for Sencha."
 msgstr ""
-"Nalane przy {deg} {deg:stopniu|stopniach|stopniach}, w sam raz dla Senchy."
 
 #. placeholders: {deg}
-msgid "Poured at {deg} degrees, right for Sencha. The leaves are steeping."
+msgid "Poured at {deg}, right for Sencha. The leaves are steeping."
 msgstr ""
-"Nalane przy {deg} {deg:stopniu|stopniach|stopniach}, w sam raz dla Senchy. "
-"Liście się parzą."
 
 #. one sentence of a longer line
 msgid "The leaves are steeping."
@@ -67175,16 +67187,14 @@ msgstr "Świeża woda w czajniku."
 
 #. placeholders: {deg}, {why}
 #. one sentence of a longer line
-msgid "Poured at {deg} degrees, {why}."
-msgstr "Nalane przy {deg} {deg:stopniu|stopniach|stopniach}, {why}."
+msgid "Poured at {deg}, {why}."
+msgstr ""
 
 #. placeholders: {deg}, {why}, {control_name}
 msgid ""
-"Poured at {deg} degrees, {why}. Fresh water in the kettle. Press "
-"{control_name} to try again."
+"Poured at {deg}, {why}. Fresh water in the kettle. Press {control_name} to "
+"try again."
 msgstr ""
-"Nalane przy {deg} {deg:stopniu|stopniach|stopniach}, {why}. Świeża woda w "
-"czajniku. Naciśnij {control_name}, by spróbować jeszcze raz."
 
 #. placeholders: {control_name}
 #. one sentence of a longer line
@@ -87561,6 +87571,101 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ""
+#~ "How games say distances and speeds: metric, or US feet and miles. Enter, "
+#~ "Left or Right changes it."
+#~ msgstr ""
+#~ "Jak gry podają odległości i prędkości: w metrach albo w amerykańskich "
+#~ "stopach i milach. Enter, Left lub Right zmienia ustawienie."
+
+#~ msgid "Poured at {at} degrees."
+#~ msgstr "Nalane przy {at} {at:stopniu|stopniach|stopniach}."
+
+#~ msgid "Poured at {at} degrees. Steeping."
+#~ msgstr "Nalane przy {at} {at:stopniu|stopniach|stopniach}. Parzy się."
+
+#~ msgid ""
+#~ "A {word} cup, {points} points. Poured at {heat} degrees, {name} wants "
+#~ "{heat2}. Steeped {seconds_words}, it likes {steep}. {sentence_start} brews "
+#~ "another."
+#~ msgstr ""
+#~ "Filiżanka: {word}, {points} pkt. Nalane przy {heat} "
+#~ "{heat:stopniu|stopniach|stopniach}, {name} chce {heat2}. Parzenie: "
+#~ "{seconds_words}, ta herbata lubi {steep}. {sentence_start} parzy następną."
+
+#~ msgid "Poured at {heat} degrees, {name} wants {heat2}."
+#~ msgstr ""
+#~ "Nalane przy {heat} {heat:stopniu|stopniach|stopniach}, {name} chce {heat2}."
+
+#~ msgid "it wants {degrees} degrees"
+#~ msgstr "potrzebuje {degrees} {degrees:stopnia|stopni|stopni}"
+
+#~ msgid "kettle at {degrees} degrees, {words}"
+#~ msgstr "czajnik: {degrees} {degrees:stopień|stopnie|stopni}, {words}"
+
+#~ msgid "The kettle: {words}, {degrees} degrees."
+#~ msgstr "Czajnik: {words}, {degrees} {degrees:stopień|stopnie|stopni}."
+
+#~ msgid "Low rumble, about 40 degrees."
+#~ msgstr "Niskie dudnienie, około 40 stopni."
+
+#~ msgid "Small bubbles, about 65 degrees."
+#~ msgstr "Drobne bąbelki, około 65 stopni."
+
+#~ msgid "Soft hiss, about 80 degrees."
+#~ msgstr "Ciche syczenie, około 80 stopni."
+
+#~ msgid "Rolling hiss, about 92 degrees."
+#~ msgstr "Narastające syczenie, około 92 stopni."
+
+#~ msgid ""
+#~ "Rumble: the kettle's low song as it starts to warm, up to about 65 degrees."
+#~ msgstr ""
+#~ "Dudnienie: niski śpiew czajnika, gdy zaczyna się grzać, do około 65 stopni."
+
+#~ msgid "the kettle's low song as it starts to warm, up to about 65 degrees."
+#~ msgstr "niski śpiew czajnika, gdy zaczyna się grzać, do około 65 stopni."
+
+#~ msgid ""
+#~ "Hiss: the kettle's rushing song from about 80 degrees, rising toward the "
+#~ "boil."
+#~ msgstr ""
+#~ "Syczenie: szumiący śpiew czajnika od około 80 stopni, narastający aż do "
+#~ "wrzenia."
+
+#~ msgid ""
+#~ "the kettle's rushing song from about 80 degrees, rising toward the boil."
+#~ msgstr ""
+#~ "szumiący śpiew czajnika od około 80 stopni, narastający aż do wrzenia."
+
+#~ msgid "Whistle: a gentle whistle. The kettle is at the boil, 100 degrees."
+#~ msgstr "Gwizd: cichy gwizd. Czajnik wrze, 100 stopni."
+
+#~ msgid "a gentle whistle. The kettle is at the boil, 100 degrees."
+#~ msgstr "cichy gwizd. Czajnik wrze, 100 stopni."
+
+#~ msgid "{degrees} degrees, {words}."
+#~ msgstr "{degrees} {degrees:stopień|stopnie|stopni}, {words}."
+
+#~ msgid "Poured at {deg} degrees, right for Sencha."
+#~ msgstr ""
+#~ "Nalane przy {deg} {deg:stopniu|stopniach|stopniach}, w sam raz dla Senchy."
+
+#~ msgid "Poured at {deg} degrees, right for Sencha. The leaves are steeping."
+#~ msgstr ""
+#~ "Nalane przy {deg} {deg:stopniu|stopniach|stopniach}, w sam raz dla Senchy. "
+#~ "Liście się parzą."
+
+#~ msgid "Poured at {deg} degrees, {why}."
+#~ msgstr "Nalane przy {deg} {deg:stopniu|stopniach|stopniach}, {why}."
+
+#~ msgid ""
+#~ "Poured at {deg} degrees, {why}. Fresh water in the kettle. Press "
+#~ "{control_name} to try again."
+#~ msgstr ""
+#~ "Nalane przy {deg} {deg:stopniu|stopniach|stopniach}, {why}. Świeża woda w "
+#~ "czajniku. Naciśnij {control_name}, by spróbować jeszcze raz."
 
 #~ msgid "Launched {launches} of {n}, {clock}."
 #~ msgstr "Wystrzelono {launches} z {n}, {clock}."
