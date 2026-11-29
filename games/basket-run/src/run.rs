@@ -163,6 +163,8 @@ pub struct RunScreen {
     status_key: parlor_core::StatusKey,
     /// The meadow's clock: it holds for speech, at the run's pace.
     pub run_clock: RunClock,
+    /// True while Status/Hint speech is playing so drops keep falling.
+    bypass_speech: bool,
 }
 
 impl RunScreen {
@@ -188,6 +190,7 @@ impl RunScreen {
             done: false,
             score: Score::new(),
             run_clock: RunClock::default(),
+            bypass_speech: false,
         }
     }
 
@@ -878,6 +881,7 @@ impl State<Parlor> for RunScreen {
                 ctx.say(text);
             }
             ParlorAction::Status => {
+                self.bypass_speech = true;
                 self.run_clock.bypass();
                 let layers = self.run.status_layers();
                 self.status_key.speak(ctx, layers);
@@ -891,6 +895,7 @@ impl State<Parlor> for RunScreen {
                 }
             }
             ParlorAction::Hint => {
+                self.bypass_speech = true;
                 self.run_clock.bypass();
                 let text = if matches!(self.run.phase, Phase::LeadIn(_)) {
                     format!(
@@ -934,6 +939,13 @@ impl State<Parlor> for RunScreen {
             self.run_clock.game_dt(ctx, dt);
             dt
         } else {
+            if self.bypass_speech {
+                if ctx.is_speaking() {
+                    self.run_clock.bypass();
+                } else {
+                    self.bypass_speech = false;
+                }
+            }
             self.run_clock.game_dt(ctx, dt)
         };
         self.run.update(game_dt);
@@ -1094,6 +1106,10 @@ impl State<Parlor> for PlayPage {
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.inner.enter(ctx);
+    }
+
+    fn exit(&mut self, ctx: &mut Ctx<Parlor>) {
+        self.inner.exit(ctx);
     }
 
     fn resume(&mut self, ctx: &mut Ctx<Parlor>) {
