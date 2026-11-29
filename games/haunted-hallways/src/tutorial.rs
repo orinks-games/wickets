@@ -221,7 +221,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
         ),
         |h: &Haunt, _| {
             h.heard_more.then(|| {
-                "That second press gives the full picture: the room, its puzzle and where you stand."
+                "That second check gives the full picture: the room, its puzzle and where you stand."
                     .to_string()
             })
         },
