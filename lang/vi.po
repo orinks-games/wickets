@@ -85073,6 +85073,16 @@ msgstr ""
 "Trò chơi có nhận tay cầm chơi game hay không. Enter, Left hoặc Right thay "
 "đổi mục này."
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "discord"
 msgstr ""
 

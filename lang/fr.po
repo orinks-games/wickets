@@ -86740,6 +86740,16 @@ msgid ""
 "it."
 msgstr "Si le jeu écoute une manette. Enter, Left ou Right le change."
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "discord"
 msgstr ""
 

@@ -85371,6 +85371,16 @@ msgstr ""
 "Oyunun bir oyun kumandasını dinleyip dinlemeyeceği. Enter, Left ya da Right "
 "değiştirir."
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "discord"
 msgstr ""
 
