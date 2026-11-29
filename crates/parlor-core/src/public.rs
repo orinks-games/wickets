@@ -44,7 +44,7 @@ pub use calendar::{Happening, Holiday, Nearness, Season};
 pub use challenges::{Challenge, Challenges, Date, Period};
 pub use help::Help;
 pub use pace::{Pace, RunClock};
-pub use pages::{explain, Pages};
+pub use pages::{explain, explain_holding, Pages};
 pub use records::{Records, ScoreResult};
 pub use rng::Rng;
 pub use score::{Mood, Score, Stem};

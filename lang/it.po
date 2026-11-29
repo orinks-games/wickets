@@ -947,6 +947,27 @@ msgid "{page} Enter to start."
 msgstr "{page} Enter per iniziare."
 
 #. one sentence of a longer line
+msgid "Enter for more, Escape to return."
+msgstr ""
+
+#. placeholders: {page}, {n}
+#. one sentence of a longer line
+msgid "{page} {n} pages."
+msgstr ""
+
+#. placeholders: {page}, {n}
+msgid "{page} {n} pages. Enter for more, Escape to return."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Enter or Escape to return."
+msgstr ""
+
+#. placeholders: {page}
+msgid "{page} Enter or Escape to return."
+msgstr ""
+
+#. one sentence of a longer line
 #. Said after a page of help when more pages follow; Enter is the key name.
 msgid "Enter for more."
 msgstr "Enter per altro."
@@ -21079,6 +21100,11 @@ msgstr "Tocco sordo: lì per ora non c'è niente da fare."
 msgid "nothing to do there just now."
 msgstr "lì per ora non c'è niente da fare."
 
+msgid ""
+"Up and Down choose a sound, Enter plays it, F1 explains it, Escape goes "
+"back."
+msgstr ""
+
 msgid "Return to the Fireside Patience title."
 msgstr "Torna al menu del titolo di Fireside Patience."
 
@@ -36904,6 +36930,11 @@ msgstr "Da qualche parte, in qualche notte, ascolta: {heard}."
 
 msgid "Return to the Lantern Lake title."
 msgstr "Torna al menu del titolo di Lantern Lake."
+
+msgid ""
+"Up and Down move through the sounds you need in play. Enter plays the "
+"chosen sound. F1 explains it. Escape goes back."
+msgstr ""
 
 msgid ""
 "Paddle a quiet lake at night and gather floating lanterns, each adding a "
@@ -58852,10 +58883,8 @@ msgstr ""
 
 msgid ""
 "Up and Down move through the sounds you need in play. Enter plays the "
-"selected sound. Escape goes back."
+"selected sound. F1 explains it. Escape goes back."
 msgstr ""
-"Up e Down scorrono i suoni che servono in gioco. Enter suona il suono "
-"scelto. Escape torna indietro."
 
 msgid ""
 "Grow a rooftop garden of plants that bloom into layers of music, cross new "
@@ -62883,8 +62912,16 @@ msgstr ""
 msgid "Click and clunk"
 msgstr "Scatto e tonfo"
 
+msgid ""
+"Dial click together with the tumbler dropping into place on the right "
+"number."
+msgstr ""
+
 msgid "Quiet clunk"
 msgstr "Tonfo debole"
+
+msgid "The quieter tumbler drop on the hardest safes."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "The dial runs from 0 to 99."
@@ -77748,6 +77785,11 @@ msgstr ""
 msgid "Opening the Tide Pools challenge."
 msgstr "Apertura della sfida di Tide Pools."
 
+msgid ""
+"Up and Down move through the game's sounds, Enter plays one, F1 explains "
+"it, Escape goes back."
+msgstr ""
+
 msgid "Two creatures, one in the pool on each side of you."
 msgstr "Due creature, una nella pozza da ciascun lato."
 
@@ -80026,6 +80068,13 @@ msgstr "Torna al menu del titolo di Tightrope."
 
 msgid "Tightrope"
 msgstr "Tightrope"
+
+msgid ""
+"Up and Down move through the sounds you need in play. Enter plays the "
+"selected sound. Escape goes back."
+msgstr ""
+"Up e Down scorrono i suoni che servono in gioco. Enter suona il suono "
+"scelto. Escape torna indietro."
 
 msgid "Balance tone"
 msgstr "Tono dell'equilibrio"

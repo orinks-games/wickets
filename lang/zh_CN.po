@@ -945,6 +945,27 @@ msgid "{page} Enter to start."
 msgstr "{page}按Enter开始。"
 
 #. one sentence of a longer line
+msgid "Enter for more, Escape to return."
+msgstr ""
+
+#. placeholders: {page}, {n}
+#. one sentence of a longer line
+msgid "{page} {n} pages."
+msgstr ""
+
+#. placeholders: {page}, {n}
+msgid "{page} {n} pages. Enter for more, Escape to return."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Enter or Escape to return."
+msgstr ""
+
+#. placeholders: {page}
+msgid "{page} Enter or Escape to return."
+msgstr ""
+
+#. one sentence of a longer line
 #. Said after a page of help when more pages follow; Enter is the key name.
 msgid "Enter for more."
 msgstr "按Enter听更多。"
@@ -20201,6 +20222,11 @@ msgstr "钝响：那里暂时没什么可做的。"
 msgid "nothing to do there just now."
 msgstr "那里暂时没什么可做的。"
 
+msgid ""
+"Up and Down choose a sound, Enter plays it, F1 explains it, Escape goes "
+"back."
+msgstr ""
+
 msgid "Return to the Fireside Patience title."
 msgstr "返回Fireside Patience标题菜单。"
 
@@ -35252,6 +35278,11 @@ msgstr "在某一夜的某个地方，听听{heard}。"
 
 msgid "Return to the Lantern Lake title."
 msgstr "返回Lantern Lake标题菜单。"
+
+msgid ""
+"Up and Down move through the sounds you need in play. Enter plays the "
+"chosen sound. F1 explains it. Escape goes back."
+msgstr ""
 
 msgid ""
 "Paddle a quiet lake at night and gather floating lanterns, each adding a "
@@ -55923,8 +55954,8 @@ msgstr "新品种、传家品种和完成的请求各得一颗星。"
 
 msgid ""
 "Up and Down move through the sounds you need in play. Enter plays the "
-"selected sound. Escape goes back."
-msgstr "Up和Down浏览游戏中需要的声音。Enter播放所选声音。Escape返回。"
+"selected sound. F1 explains it. Escape goes back."
+msgstr ""
 
 msgid ""
 "Grow a rooftop garden of plants that bloom into layers of music, cross new "
@@ -59720,8 +59751,16 @@ msgstr "锁片落下后一声轻而短的猫叫。13号星期五倒霉保险柜�
 msgid "Click and clunk"
 msgstr "咔嗒和锁片声"
 
+msgid ""
+"Dial click together with the tumbler dropping into place on the right "
+"number."
+msgstr ""
+
 msgid "Quiet clunk"
 msgstr "轻的锁片声"
+
+msgid "The quieter tumbler drop on the hardest safes."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "The dial runs from 0 to 99."
@@ -73775,6 +73814,11 @@ msgstr ""
 msgid "Opening the Tide Pools challenge."
 msgstr "正在打开Tide Pools挑战。"
 
+msgid ""
+"Up and Down move through the game's sounds, Enter plays one, F1 explains "
+"it, Escape goes back."
+msgstr ""
+
 msgid "Two creatures, one in the pool on each side of you."
 msgstr "两只生物，你两边的潮池里各一只。"
 
@@ -75952,6 +75996,11 @@ msgstr "回到Tightrope标题菜单。"
 
 msgid "Tightrope"
 msgstr "Tightrope"
+
+msgid ""
+"Up and Down move through the sounds you need in play. Enter plays the "
+"selected sound. Escape goes back."
+msgstr "Up和Down浏览游戏中需要的声音。Enter播放所选声音。Escape返回。"
 
 msgid "Balance tone"
 msgstr "平衡音"

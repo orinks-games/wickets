@@ -18,7 +18,7 @@ impl SoundCheck {
     pub fn new() -> Self {
         SoundCheck {
             menu: MenuCore::new("Sound check")
-                .with_intro_help("Up and Down choose a sound, Enter plays it, Escape goes back."),
+                .with_intro_help("Up and Down choose a sound, Enter plays it, F1 explains it, Escape goes back."),
             playing: Vec::new(),
         }
     }
@@ -90,7 +90,7 @@ impl Menu for SoundCheck {
                     },
                 )
                 .select_sound(None)
-                .help("Enter plays it."),
+                .help(meaning),
             );
         }
         items.push(

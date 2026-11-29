@@ -345,12 +345,22 @@ impl State<Parlor> for Reader {
         let last = self.current().pages.len().saturating_sub(1);
         match key {
             Key::Down => {
-                self.page = (self.page + 1).min(last);
-                self.speak_page(ctx);
+                if self.page >= last {
+                    ctx.play_ui(UiSound::Back);
+                    ctx.say(self.page_text());
+                } else {
+                    self.page += 1;
+                    self.speak_page(ctx);
+                }
             }
             Key::Up => {
-                self.page = self.page.saturating_sub(1);
-                self.speak_page(ctx);
+                if self.page == 0 {
+                    ctx.play_ui(UiSound::Back);
+                    ctx.say(self.page_text());
+                } else {
+                    self.page -= 1;
+                    self.speak_page(ctx);
+                }
             }
             Key::Home => {
                 self.page = 0;

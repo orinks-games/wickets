@@ -947,6 +947,27 @@ msgid "{page} Enter to start."
 msgstr "{page} Enter để bắt đầu."
 
 #. one sentence of a longer line
+msgid "Enter for more, Escape to return."
+msgstr ""
+
+#. placeholders: {page}, {n}
+#. one sentence of a longer line
+msgid "{page} {n} pages."
+msgstr ""
+
+#. placeholders: {page}, {n}
+msgid "{page} {n} pages. Enter for more, Escape to return."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Enter or Escape to return."
+msgstr ""
+
+#. placeholders: {page}
+msgid "{page} Enter or Escape to return."
+msgstr ""
+
+#. one sentence of a longer line
 #. Said after a page of help when more pages follow; Enter is the key name.
 msgid "Enter for more."
 msgstr "Enter để nghe thêm."
@@ -20781,6 +20802,11 @@ msgstr "Gõ đục: lúc này ở đó không có gì để làm."
 msgid "nothing to do there just now."
 msgstr "lúc này ở đó không có gì để làm."
 
+msgid ""
+"Up and Down choose a sound, Enter plays it, F1 explains it, Escape goes "
+"back."
+msgstr ""
+
 msgid "Return to the Fireside Patience title."
 msgstr "Về màn hình chính của Fireside Patience."
 
@@ -36344,6 +36370,11 @@ msgstr "Ở đâu đó vào một đêm nào đó, hãy lắng nghe {heard}."
 
 msgid "Return to the Lantern Lake title."
 msgstr "Về màn hình chính của Lantern Lake."
+
+msgid ""
+"Up and Down move through the sounds you need in play. Enter plays the "
+"chosen sound. F1 explains it. Escape goes back."
+msgstr ""
 
 msgid ""
 "Paddle a quiet lake at night and gather floating lanterns, each adding a "
@@ -57977,10 +58008,8 @@ msgstr ""
 
 msgid ""
 "Up and Down move through the sounds you need in play. Enter plays the "
-"selected sound. Escape goes back."
+"selected sound. F1 explains it. Escape goes back."
 msgstr ""
-"Up và Down đi qua các âm thanh bạn cần khi chơi. Enter phát âm thanh đang "
-"chọn. Escape quay lại."
 
 msgid ""
 "Grow a rooftop garden of plants that bloom into layers of music, cross new "
@@ -61933,8 +61962,16 @@ msgstr ""
 msgid "Click and clunk"
 msgstr "Tiếng tách và tiếng cạch"
 
+msgid ""
+"Dial click together with the tumbler dropping into place on the right "
+"number."
+msgstr ""
+
 msgid "Quiet clunk"
 msgstr "Tiếng cạch khẽ"
+
+msgid "The quieter tumbler drop on the hardest safes."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "The dial runs from 0 to 99."
@@ -76635,6 +76672,11 @@ msgstr ""
 msgid "Opening the Tide Pools challenge."
 msgstr "Đang mở thử thách Tide Pools."
 
+msgid ""
+"Up and Down move through the game's sounds, Enter plays one, F1 explains "
+"it, Escape goes back."
+msgstr ""
+
 msgid "Two creatures, one in the pool on each side of you."
 msgstr "Hai sinh vật, mỗi bên bạn một vũng."
 
@@ -78883,6 +78925,13 @@ msgstr "Quay về màn hình chính của Tightrope."
 
 msgid "Tightrope"
 msgstr "Tightrope"
+
+msgid ""
+"Up and Down move through the sounds you need in play. Enter plays the "
+"selected sound. Escape goes back."
+msgstr ""
+"Up và Down đi qua các âm thanh bạn cần khi chơi. Enter phát âm thanh đang "
+"chọn. Escape quay lại."
 
 msgid "Balance tone"
 msgstr "Âm thăng bằng"

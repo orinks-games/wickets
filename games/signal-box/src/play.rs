@@ -808,7 +808,11 @@ impl State<Parlor> for Signal {
     /// held still until they close.
     fn help_pressed(&mut self, ctx: &mut Ctx<Parlor>) {
         let help = self.help(ctx);
-        parlor_core::explain(ctx, help);
+        if self.shift.started() {
+            parlor_core::explain_holding(ctx, help);
+        } else {
+            parlor_core::explain(ctx, help);
+        }
     }
 }
 
