@@ -5,8 +5,8 @@ name: iOS TestFlight
 # channel and with the private overlay. Run by hand only.
 #
 # * upload=false (the default) is a verification run: it checks the secrets,
-#   the certificate and the profile, builds and signs the .ipa, keeps it as
-#   a one-day artifact and uploads nothing.
+#   the certificate and the profile, builds and signs the .ipa, checks its
+#   signature and uploads nothing. It keeps no artifact.
 # * upload=true sends the build to App Store Connect. TestFlight's Internal
 #   group gets every uploaded build by itself. This workflow never adds a
 #   build to an external group and never submits one for beta review.
@@ -238,16 +238,20 @@ jobs:
           echo "$signed" | grep -q "^TeamIdentifier=$TEAM_ID$"
           echo "IPA=$ipa" >> "$GITHUB_ENV"
 
-      # The .ipa holds the overlay's content, so it is kept one day only and
-      # only for a verification run.
-      - name: Keep the signed build for one day (verification run)
+      # The .ipa holds the overlay's content and this repository is public,
+      # so a verification run keeps no artifact: it reads the package and
+      # reports what it found.
+      - name: Check the signed package (verification run)
         if: ${{ env.UPLOAD != 'true' }}
-        uses: actions/upload-artifact@v5
-        with:
-          name: wickets-ios-verification-ipa
-          path: ${{ env.IPA }}
-          retention-days: 1
-          if-no-files-found: error
+        shell: bash
+        run: |
+          set -euo pipefail
+          unzip -q "$IPA" -d "$RUNNER_TEMP/ipa"
+          app="$(ls -d "$RUNNER_TEMP"/ipa/Payload/*.app | head -n1)"
+          codesign --verify --strict "$app"
+          test -f "$app/embedded.mobileprovision"
+          echo "Signed package: $(basename "$IPA"), $(stat -f %z "$IPA") bytes, sha256 $(shasum -a 256 "$IPA" | cut -d' ' -f1)"
+          rm -rf "$RUNNER_TEMP/ipa"
 
       - name: Say whether anything was uploaded
         if: always()

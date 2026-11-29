@@ -25,7 +25,7 @@ gh workflow run ios-testflight.yml -R orinks-games/wickets -f upload=true -f bui
 
 - `upload` is off by default. Off is a verification run: it checks the
   secrets, imports the certificate, finds the profile, builds with the
-  overlay, signs, and keeps the `.ipa` as a run artifact for one day.
+  overlay, signs, and checks the signed `.ipa`. The run keeps no artifact.
   Nothing is sent to Apple.
 - `upload=true` also sends the `.ipa` to App Store Connect. The Internal
   group gets every uploaded build once Apple has processed it. The workflow
