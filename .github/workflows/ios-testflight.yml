@@ -16,11 +16,6 @@ name: iOS TestFlight
 # belongs to any other team. It never makes or revokes a certificate.
 # docs/ios-testflight.md lists the secrets and the steps.
 on:
-  # Temporary, removed before merge: GitHub starts a workflow by hand only
-  # once it is on the default branch. A push never uploads.
-  push:
-    branches: [ios-port]
-    paths: [.github/workflows/ios-testflight.yml, .github/overlay-ref]
   workflow_dispatch:
     inputs:
       upload:
