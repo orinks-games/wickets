@@ -1128,6 +1128,9 @@ impl Ride {
                 }
             }
             WorldEvent::Ride(RideEvent::Spent) => {
+                // A touch sprint stays on until it is tapped off, and stamina
+                // only comes back once the sprint ends.
+                self.touch.sprint = false;
                 sound::play(ctx, sound::SPENT);
                 self.call(
                     ctx,
