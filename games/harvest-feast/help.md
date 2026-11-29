@@ -99,9 +99,31 @@ Each course tightens the reaction window a little more than the one before.
 
 Serve course 8, the full feast, to unlock Second helpings: an endless run of random meals starting on three stations, then four, then all five, speeding up every round. The run goes until a meal earns no stars, saving your best points and highest round count. Until you unlock it, it stays locked on the title.
 
+## Results on a touch screen
+
+After a meal is scored, the results menu walks through how you did. Next course sits at the top whenever you earn at least one star, or Next round in Second helpings. Play again, or Try again after a no-star meal, restarts the same course from the top. Hear the results again replays the summary and each dish's quality, and Back to the title or a two-finger flick down returns to the menu. After a challenge, you can replay the challenge or head back to the challenges list.
+
 ## Results
 
 After a meal is scored, the results menu walks through how you did. Next course sits at the top whenever you earn at least one star, or Next round in Second helpings. Play again, or Try again after a no-star meal, restarts the same course from the top. Hear the results again replays the summary and each dish's quality, and Back to the title or Escape returns to the menu. After a challenge, you can replay the challenge or head back to the challenges list.
+
+## Challenges on a touch screen
+
+Challenges, on the title, give every player the exact same menus: a new daily each day, a new weekly every Monday, and a new monthly each month, all on UTC dates. Each row shows the challenge name, whether you have played it, your best score and your streak, and a two-finger flick up reads its full rule and reset time. Every challenge starts with a short briefing covering its rule, twist and time left; double tap on the last page to start cooking, or flick down with two fingers to go back. Choosing Leave the challenge from the pause menu does not count the run.
+
+- Daily, Tonight's dinner: one seeded meal on four stations with a daily twist.
+- Weekly, Sunday dinner: three courses back to back, a starter on three stations, a main course on four and dessert on all five, speeding up each course with the week's twist. Each course needs at least one star to bring out the next, and your points add up across all three.
+- Monthly, the harvest banquet: ten dishes, two on every station, with each second dish waiting for the first to be served. Its golden plates rule awards 200 bonus points for every dish served at quality 90 or better.
+
+The twists:
+
+- Rush hour: the guests arrived early, so everything cooks a fifth faster.
+- A picky guest: Uncle Walt only eats one dish, named before you start. It scores double, but serving it below 75 makes him send it back for zero points. The kitchen announces how he liked it when it is served.
+- A hot burner: either the left or right burner, named before you start, runs hot, so its dishes come due much sooner and burn faster.
+- A quiet kitchen: spoken call-outs are off regardless of your setting. The recipe still calls each dish, no voice warns when a dish needs you, and the no-call-outs bonus applies.
+- Butterfingers: every fumble costs 20 points instead of 5.
+
+Tap, a two-finger flick up and the kitchen's intro all remind you of the active twist.
 
 ## Challenges
 
@@ -120,6 +142,24 @@ The twists:
 - Butterfingers: every fumble costs 20 points instead of 5.
 
 S, F1 and the kitchen's intro all remind you of the active twist.
+
+## Thanksgiving dinner on a touch screen
+
+On Thanksgiving Day, the fourth Thursday of November, the Thanksgiving dinner row on the title opens the family's big dinner. It stays open from Wednesday through Friday so you can play on Thanksgiving wherever you are. The rest of the year it stays locked on the title, and a two-finger flick up gives the countdown to next year.
+
+This is the biggest meal in the game: twelve dishes in three waves across all five stations, including five dishes made only for Thanksgiving:
+
+- Sweet potato casserole, in the oven: turn the tray, then pull it out.
+- Maple carrots, on the right burner: stir twice, then drain.
+- Skillet cornbread, on the griddle: flip, then plate.
+- The carved turkey, on the cutting board: eight strokes, once the celery is chopped.
+- Pecan pie, in the oven: turn the tray, then pull it out.
+
+Each year a different relative visits and asks for one of those five dishes, named in the intro. That favourite dish scores double, counting its quality twice in your points.
+
+During the ten days leading up to Thanksgiving, a double tap on the row reads the countdown, who is visiting this year, and the full menu.
+
+Once you serve the dinner, it is saved as that year's keepsake with your best points, most stars and how well you cooked the favourite. You can browse every year's keepsake in Records.
 
 ## Thanksgiving dinner
 

@@ -144,7 +144,7 @@ Two-finger flick up: help for what you are doing right now. A two-finger tap sto
 
 Two-finger flick down: pause, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
 
-A keyboard or controller works as well. If you change a key in Settings, the game's instructions follow your bindings.
+A keyboard or controller works as well. If you change a control in Settings, the game's instructions follow your bindings.
 
 ## Controls
 
