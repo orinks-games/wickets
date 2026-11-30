@@ -90342,6 +90342,12 @@ msgstr "{label} ora è {now}."
 msgid "{sentence_start} is already used for {label}. {hint}"
 msgstr "{sentence_start} è già usato per {label}. {hint}"
 
+#. placeholders: {current}
+msgid ""
+"A gesture is not a keyboard shortcut. Press a key on the keyboard. A "
+"two-finger flick down keeps {current}."
+msgstr ""
+
 msgid "Every keyboard shortcut is back to its default."
 msgstr "Tutte le scorciatoie da tastiera sono tornate a quelle predefinite."
 

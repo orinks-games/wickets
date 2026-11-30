@@ -89970,6 +89970,12 @@ msgstr "{label} agora é {now}."
 msgid "{sentence_start} is already used for {label}. {hint}"
 msgstr "{sentence_start} já é usado para {label}. {hint}"
 
+#. placeholders: {current}
+msgid ""
+"A gesture is not a keyboard shortcut. Press a key on the keyboard. A "
+"two-finger flick down keeps {current}."
+msgstr ""
+
 msgid "Every keyboard shortcut is back to its default."
 msgstr "Todos os atalhos de teclado voltaram ao padrão."
 

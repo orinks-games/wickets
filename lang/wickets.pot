@@ -107126,6 +107126,13 @@ msgstr ""
 msgid "{sentence_start} is already used for {label}. {hint}"
 msgstr ""
 
+#. placeholders: {current}
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"A gesture is not a keyboard shortcut. Press a key on the keyboard. A "
+"two-finger flick down keeps {current}."
+msgstr ""
+
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Every keyboard shortcut is back to its default."
 msgstr ""

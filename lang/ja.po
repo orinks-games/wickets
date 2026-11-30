@@ -86423,6 +86423,12 @@ msgstr "{label}は{now}になりました。"
 msgid "{sentence_start} is already used for {label}. {hint}"
 msgstr "{sentence_start}はすでに{label}に使われています。{hint}"
 
+#. placeholders: {current}
+msgid ""
+"A gesture is not a keyboard shortcut. Press a key on the keyboard. A "
+"two-finger flick down keeps {current}."
+msgstr ""
+
 msgid "Every keyboard shortcut is back to its default."
 msgstr "すべてのショートカットキーを既定に戻しました。"
 
