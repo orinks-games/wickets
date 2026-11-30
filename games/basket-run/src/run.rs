@@ -163,8 +163,6 @@ pub struct RunScreen {
     status_key: parlor_core::StatusKey,
     /// The meadow's clock: it holds for speech, at the run's pace.
     pub run_clock: RunClock,
-    /// True while Status/Hint speech is playing so drops keep falling.
-    bypass_speech: bool,
     /// Whether what is being said now is passing speech (a step, a drop
     /// call, a catch count, a bank): the meadow keeps falling through it.
     /// Only key lines and lines the player asks for hold the clock, or the
@@ -198,7 +196,6 @@ impl RunScreen {
             done: false,
             score: Score::new(),
             run_clock: RunClock::default(),
-            bypass_speech: false,
             passing: false,
             voice_quiet: true,
         }
@@ -956,8 +953,6 @@ impl State<Parlor> for RunScreen {
                 ctx.say(text);
             }
             ParlorAction::Status => {
-                self.bypass_speech = true;
-                self.run_clock.bypass();
                 let layers = self.run.status_layers();
                 self.status_key.speak(ctx, layers);
             }
@@ -970,8 +965,6 @@ impl State<Parlor> for RunScreen {
                 }
             }
             ParlorAction::Hint => {
-                self.bypass_speech = true;
-                self.run_clock.bypass();
                 let text = if matches!(self.run.phase, Phase::LeadIn(_)) {
                     format!(
                         "At the cart. {} starts the round.",
@@ -1018,9 +1011,8 @@ impl State<Parlor> for RunScreen {
             self.voice_quiet = !ctx.speech_busy();
             if self.voice_quiet {
                 self.passing = false;
-                self.bypass_speech = false;
-            } else if self.passing || self.bypass_speech {
-                // Passing or Status/Hint speech: the meadow falls on through it.
+            } else if self.passing {
+                // Passing speech: the meadow falls on through it.
                 self.run_clock.bypass();
             }
             self.run_clock.game_dt(ctx, dt)
