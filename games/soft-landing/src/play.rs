@@ -291,6 +291,7 @@ impl Descent {
         match self.mode {
             Mode::FullMoon => {
                 sound::play(ctx, sound::RADIO_CLICK);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 sound::play_vol(ctx, sound::CRICKETS, sound::CRICKETS_VOLUME);
                 self.first(ctx, "crickets")
                     .then_some("Crickets on the radio. Only atmosphere.")
@@ -302,6 +303,7 @@ impl Descent {
             }
             _ => {
                 sound::play(ctx, sound::RADIO_CLICK);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 None
             }
         }

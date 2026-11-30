@@ -459,11 +459,13 @@ impl Crack {
                         (_, d) => d,
                     };
                     sound::play(ctx, sound::detent(detent));
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     wait = AFTER_CLICK;
                 }
                 Ev::Spin { .. } => {
                     self.hush_yowl(ctx);
                     sound::play(ctx, sound::SPIN);
+                    ctx.rumble(hearken::rumble::Effect::sweep_right());
                     wait = AFTER_SPIN;
                     spun = true;
                 }
@@ -509,6 +511,7 @@ impl Crack {
                 }
                 Ev::Wrong { why, strikes } => {
                     sound::play(ctx, sound::SPRING);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     let text = if self.run.practice() {
                         match why {
                             Wrong::Number => {
@@ -543,6 +546,7 @@ impl Crack {
                 }
                 Ev::NoHints => {
                     sound::play(ctx, sound::NOPE);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say("No hints left for this safe.");
                 }
                 Ev::GuardComing => {
@@ -556,6 +560,7 @@ impl Crack {
                     self.clock.reset();
                     self.stop_steps(ctx);
                     ctx.audio.play_at(sound::STOP, sound::DOOR, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     if self.run.suspicion > 0 {
                         // He heard you before: one more noise is the end.
                         ctx.say("He is back. One more noise and you are caught.");

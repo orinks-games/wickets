@@ -459,9 +459,11 @@ impl Floor {
                 match luck {
                     Luck::Shamrock => {
                         sound::play(ctx, sound::SHAMROCK);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     Luck::Clover => {
                         sound::play(ctx, sound::CLOVER_CALL);
+                        ctx.rumble(hearken::rumble::Effect::blip());
                         let night = self.night.clone();
                         progress::clover_called(ctx, &night);
                     }
@@ -479,6 +481,7 @@ impl Floor {
                     }
                     Judgment::Close => {
                         sound::play(ctx, sound::CLOSE);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     _ => {}
                 }
@@ -517,18 +520,21 @@ impl Floor {
             }
             Ev::Streak { run, bonus } => {
                 sound::play(ctx, sound::CLAP);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if self.first("streak") {
                     ctx.say(format!("{run} in a row. Bonus {bonus}."));
                 }
             }
             Ev::Shamrock { luck } => {
                 sound::play(ctx, sound::LUCKY);
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 if self.first("luck") {
                     ctx.say(format!("Shamrock. {}.", sentence_start(&luck_words(luck))));
                 }
             }
             Ev::Clover => {
                 sound::play(ctx, sound::CLOVER);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 ctx.say(format!("Four-leaf clover found. {CLOVER_BONUS} points."));
             }
             Ev::Wait { step, .. } => {
@@ -539,6 +545,7 @@ impl Floor {
             Ev::Go => self.release_parts(ctx),
             Ev::Ended => {
                 sound::play(ctx, sound::APPLAUSE);
+                ctx.rumble(hearken::rumble::Effect::celebrate(600));
             }
         }
     }

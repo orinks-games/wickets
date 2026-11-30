@@ -606,6 +606,7 @@ impl ShowerScreen {
         match self.watch.wish() {
             Wish::Made { bright } => {
                 sound::play(ctx, sound::WISH);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let n = self.watch.wishes;
                 let count = match n {
                     1 => "1 wish tonight".to_string(),
@@ -624,6 +625,7 @@ impl ShowerScreen {
             }
             Wish::Already => {
                 sound::play(ctx, sound::NOT_YET);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.say(ctx, "Already wished on that one.".to_string());
             }
             Wish::NoMeteor => {

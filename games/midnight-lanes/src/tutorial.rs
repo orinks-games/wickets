@@ -60,6 +60,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 _ => return Reply::Nudge,
             }
             sound::play_at(ctx, sound::STEP, ball.stand as f64);
+            ctx.rumble(hearken::rumble::Effect::tap());
             let words = board_words(ball.stand);
             if ball.stand == POCKET_STAND {
                 Reply::done(words)

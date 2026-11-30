@@ -227,6 +227,7 @@ impl Tuning {
             match ev {
                 Ev::Moved { .. } => {
                     sound::play(ctx, sound::SLIDE);
+                    ctx.rumble(hearken::rumble::Effect::sweep_right());
                     self.sound_pipe(ctx);
                 }
                 Ev::Limit => ctx.say("The pipe will go no further that way."),
@@ -256,6 +257,7 @@ impl Tuning {
                 }
                 Ev::NotYet { near } => {
                     sound::play(ctx, sound::NOT_YET);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let line = if near {
                         "Nearly. The wobble is slow, but it is still there."
                     } else {

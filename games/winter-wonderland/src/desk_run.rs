@@ -290,9 +290,11 @@ impl DeskRun {
         let pos = self.pos();
         if self.stack.here().gone {
             ctx.audio.play_at(sound::DESK_EMPTY, pos, Bus::EFFECTS);
+            ctx.rumble(hearken::rumble::Effect::tap());
             ctx.say(format!("Box {}, gone.", self.stack.at + 1));
         } else {
             ctx.audio.play_at(sound::DESK_STEP, pos, Bus::EFFECTS);
+            ctx.rumble(hearken::rumble::Effect::tap());
             ctx.say(format!("Box {}.", self.stack.at + 1));
         }
     }
@@ -302,6 +304,7 @@ impl DeskRun {
         match self.stack.shake() {
             Shake::Gift(kind) => {
                 ctx.audio.play_at(sound::gift(kind), pos, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 if self.stack.spec.level == 1 {
                     let sound = kind.with_article();
                     self.pending = Some((1.1, format!("It sounds like {sound}.")));
@@ -309,6 +312,7 @@ impl DeskRun {
             }
             Shake::Straw => {
                 ctx.audio.play_at(sound::DESK_STRAW, pos, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if !self.told_straw {
                     self.told_straw = true;
                     let p = Self::name(ctx, ParlorAction::Primary);
@@ -320,6 +324,7 @@ impl DeskRun {
             }
             Shake::Empty => {
                 ctx.audio.play_at(sound::DESK_EMPTY, pos, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say("Nothing here. That gift is wrapped and gone.");
             }
         }
@@ -385,6 +390,7 @@ impl DeskRun {
             }
             Wrapped::Wrong { from, .. } => {
                 ctx.audio.play_at(sound::DESK_WRONG, pos, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let more = if !self.told_wrap {
                     self.told_wrap = true;
                     format!(
@@ -400,6 +406,7 @@ impl DeskRun {
             }
             Wrapped::Empty => {
                 ctx.audio.play_at(sound::DESK_EMPTY, pos, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say("Nothing here to wrap.");
             }
         }

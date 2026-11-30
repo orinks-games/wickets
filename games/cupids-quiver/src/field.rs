@@ -476,6 +476,7 @@ impl Field {
 
     fn start_round(&mut self, ctx: &mut Ctx<Parlor>) {
         sound::play(ctx, sound::ROUND_START);
+        ctx.rumble(hearken::rumble::Effect::bump(0.3));
         let intro = self.round_intro();
         self.tell(ctx, intro);
     }
@@ -490,10 +491,12 @@ impl Field {
             }
             Err(Refusal::Empty) => {
                 sound::play(ctx, sound::EMPTY);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say("The quiver is empty.");
             }
             Err(Refusal::Drawing) => {
                 sound::play(ctx, sound::CREAK);
+                ctx.rumble(hearken::rumble::Effect::tap());
             }
             Err(Refusal::NotPlaying) => {
                 sound::play(ctx, sound::NOPE);
@@ -512,11 +515,13 @@ impl Field {
                 if let Some(seats) = &self.run.seats {
                     let line = seats.turn_line();
                     sound::play(ctx, sound::TURN);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.sky_chatter(ctx, line);
                 }
             }
             Release::TooSoft(d) => {
                 sound::play(ctx, sound::SLACK);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 let p = ctx.control_name(ParlorAction::Primary);
                 let pct = (d * 100.0).round() as u32;
                 if !self.teach(
@@ -542,6 +547,7 @@ impl Field {
             Event::Gone { id, .. } => self.stop_loop(ctx, id),
             Event::FullDraw => {
                 sound::play(ctx, sound::FULL);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 self.teach(ctx, "full", "Full draw. Let go to shoot.".to_string());
             }
             Event::Sights(Some(id)) => {
@@ -653,6 +659,7 @@ impl Field {
         self.stop_loop(ctx, id);
         let pos = sky_pos(angle, range);
         ctx.audio.play_at(sound::POP, pos, Bus::EFFECTS);
+        ctx.rumble(hearken::rumble::Effect::bump(0.4));
         let key = match kind {
             Kind::Heart(_) if sweetheart => sound::SWEETHEART,
             Kind::Heart(_) => sound::CHIME,
@@ -697,6 +704,7 @@ impl Field {
             Some(i) => {
                 progress.store(ctx);
                 sound::play(ctx, sound::KEEPSAKE);
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 let n = progress.notes_found();
                 self.tell(
                     ctx,
@@ -782,6 +790,7 @@ impl Field {
         let saved = progress::save_end(ctx, &self.run);
         if saved.keepsake.is_some() {
             sound::play(ctx, sound::KEEPSAKE);
+            ctx.rumble(hearken::rumble::Effect::bump(0.5));
         }
         let pages = result_pages(&self.run, &saved);
         let summary = result_summary(&self.run);
@@ -936,6 +945,7 @@ impl State<Parlor> for Field {
         if self.lesson {
             // The lesson's intro and prompt say where the player is.
             sound::play(ctx, sound::ROUND_START);
+            ctx.rumble(hearken::rumble::Effect::bump(0.3));
             return;
         }
         self.start_round(ctx);
@@ -1007,6 +1017,7 @@ impl State<Parlor> for Field {
                     }
                 } else {
                     sound::play(ctx, sound::EDGE);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     ctx.say(format!(
                         "As far as the bow turns, {}.",
                         aim_words(self.run.aim)
@@ -1024,6 +1035,7 @@ impl State<Parlor> for Field {
                 if self.run.cancel_draw() {
                     self.stop_creak(ctx);
                     sound::play(ctx, sound::SLACK);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     ctx.say("String eased.");
                 } else if self.run.endless_arrows() {
                     ctx.say("Endless arrows on the practice field.");

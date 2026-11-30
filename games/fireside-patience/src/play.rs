@@ -515,6 +515,7 @@ impl PlayScreen {
 
     fn nope(&self, ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
         sound::play(ctx, sound::NOPE);
+        ctx.rumble(hearken::rumble::Effect::tap());
         ctx.say(text.into());
     }
 
@@ -693,6 +694,7 @@ impl PlayScreen {
         }
         let Some(mv) = self.target() else {
             sound::play(ctx, sound::PLACE_REFUSED);
+            ctx.rumble(hearken::rumble::Effect::tap());
             ctx.say("Not on the stock.");
             return;
         };
@@ -713,6 +715,7 @@ impl PlayScreen {
             }
             Err(refusal) => {
                 sound::play(ctx, sound::PLACE_REFUSED);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say(refusal.words());
             }
         }
@@ -728,6 +731,7 @@ impl PlayScreen {
         }
         if let Some(card) = played.flipped {
             sound::play(ctx, sound::CARD_FLIP);
+            ctx.rumble(hearken::rumble::Effect::tap());
             if let Spot::Pile(p) = played.mv.from {
                 ctx.say_queued(format!("Turned up in pile {}: {}.", p + 1, card.name()));
             }
@@ -774,6 +778,7 @@ impl PlayScreen {
         match self.game.turn() {
             Ok(Turned::Drew(cards)) => {
                 sound::play(ctx, sound::STOCK_TURN);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let left = to_turn(self.game.table.stock.len());
                 let top = cards.last().copied();
                 let left = sentence_start(&left);
@@ -799,6 +804,7 @@ impl PlayScreen {
             }
             Ok(Turned::Refilled(n)) => {
                 sound::play(ctx, sound::STOCK_TURN);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say(format!("{back}Stock refilled, {}.", to_turn(n)));
             }
             Err(refusal) => {
@@ -817,6 +823,7 @@ impl PlayScreen {
             self.depth = 0;
             self.told_stuck = false;
             sound::play(ctx, sound::UNDO);
+            ctx.rumble(hearken::rumble::Effect::tap());
             ctx.say(format!(
                 "Move taken back. {}.",
                 sentence_start(&moves_words(self.game.moves))

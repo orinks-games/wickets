@@ -356,6 +356,7 @@ impl RunScreen {
             Event::BasketFull => {
                 self.run_clock.reset();
                 ctx.audio.play(sound::FULL, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 let cart = self.cart_text();
                 self.tell_queued(ctx, format!("Basket full. {cart}"));
             }
@@ -384,6 +385,7 @@ impl RunScreen {
             Event::StreakBroken(n) => ctx.say_queued(format!("Streak of {n} broken.")),
             Event::Streak(n) => {
                 ctx.audio.play(sound::STREAK, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say_queued(format!("Streak {n}."));
             }
             Event::Splat { lane, spoiled } => {
@@ -441,6 +443,7 @@ impl RunScreen {
             Event::Warning => {
                 self.run_clock.reset();
                 ctx.audio.play(sound::WARNING, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 if self.run.basket.is_empty() {
                     self.tell(ctx, "Ten seconds left.");
                 } else {
@@ -557,6 +560,7 @@ impl RunScreen {
             }
             Event::PatternDone { pattern, bonus } => {
                 ctx.audio.play(sound::PATTERN_DONE, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let text = format!(
                     "{} caught. {bonus} bonus points.",
                     sentence_start(pattern.name())
@@ -565,6 +569,7 @@ impl RunScreen {
             }
             Event::PatternBroken { pattern } => {
                 ctx.audio.play(sound::PATTERN_BROKEN, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 self.chatter(
                     ctx,
                     format!(
@@ -820,6 +825,7 @@ impl State<Parlor> for RunScreen {
                 match self.run.step(delta) {
                     Move::Moved { lane, at_cart } => {
                         ctx.audio.play(sound::STEP, Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                         sound::listen_from(ctx, lane, self.lanes());
                         if at_cart {
                             ctx.audio.play_at(
@@ -834,6 +840,7 @@ impl State<Parlor> for RunScreen {
                     }
                     Move::Edge => {
                         ctx.audio.play(sound::EDGE, Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::bump(0.3));
                         let side = if delta < 0 { "left" } else { "right" };
                         ctx.say(format!(
                             "The fence on the {side}. Lane {}.",
@@ -851,6 +858,7 @@ impl State<Parlor> for RunScreen {
             ParlorAction::Primary => match self.run.bank() {
                 Bank::Banked { eggs, points, full } => {
                     ctx.audio.play(sound::BANK, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     let eggs_phrase = eggs_phrase(eggs);
                     let score = self.run.score;
                     let mut text = if full {

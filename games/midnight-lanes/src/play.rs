@@ -240,6 +240,7 @@ impl Bowl {
             match ev {
                 Ev::Step(board) => {
                     sound::play_at(ctx, sound::STEP, board as f64);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say(board_words(board));
                 }
                 Ev::StepEdge(board) => {
@@ -335,9 +336,11 @@ impl Bowl {
                 }
                 Ev::NewRack => {
                     sound::play(ctx, sound::PINSETTER);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 }
                 Ev::Ready => {
                     sound::play_at(ctx, sound::BALL_RETURN, self.session.stand as f64);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     if self.session.leaves().is_some() {
                         let n = self.session.leave + 1;
                         ctx.say_queued(format!("Leave {n}. {}", self.rack_line()));

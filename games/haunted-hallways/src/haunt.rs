@@ -842,6 +842,7 @@ impl Haunt {
                 }
                 Ev::DoorShut => {
                     sound::play(ctx, sound::DOOR_SHUT);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     ctx.say("That door is shut. No going back.");
                 }
                 Ev::DoorOpened => {
@@ -849,6 +850,7 @@ impl Haunt {
                     self.stop_shadow(ctx);
                     self.clue.clear();
                     sound::play(ctx, sound::DOOR_OPEN);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     ctx.say("Through the door.");
                 }
                 Ev::OnItem { item, spent } => {
@@ -866,10 +868,12 @@ impl Haunt {
                 }
                 Ev::PickedUp(item) => {
                     sound::play(ctx, sound::PICKUP);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say(format!("Took the {}.", item.name()));
                 }
                 Ev::SeanceStep { done, of, .. } => {
                     sound::play(ctx, sound::SEANCE_STEP);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let left = of - done;
                     let line = if left == 1 {
                         format!("{done} of {of}. Last one.")
@@ -885,6 +889,7 @@ impl Haunt {
                 }
                 Ev::WrongItem(item) => {
                     sound::play(ctx, sound::WRONG);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     let order = if self.run.current().puzzle.wanted().contains(&item) {
                         " Wrong order."
                     } else {
@@ -898,6 +903,7 @@ impl Haunt {
                 }
                 Ev::Mimic(item) => {
                     sound::play(ctx, sound::MIMIC);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.6));
                     ctx.say(format!(
                         "A mimic {}. {} lost.",
                         item.name(),
@@ -906,6 +912,7 @@ impl Haunt {
                 }
                 Ev::Solved { points, .. } => {
                     sound::play(ctx, sound::SOLVED);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(600));
                     sound::play(ctx, sound::DOOR_UNLOCK);
                     self.clue.clear();
                     let follow = if !self.run.practice && self.first("draft") {
@@ -964,6 +971,7 @@ impl Haunt {
                 }
                 Ev::OfferAccepted(item) => {
                     sound::play(ctx, sound::OFFER_OK);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     sound::play(ctx, sound::item(item));
                     if !self.run.practice {
                         ctx.say(format!("The spirit takes the {}.", item.name()));
@@ -971,6 +979,7 @@ impl Haunt {
                 }
                 Ev::OfferRefused(item) => {
                     sound::play(ctx, sound::OFFER_BAD);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     ctx.say(format!(
                         "Refused, not the {}. {} lost.",
                         item.name(),
@@ -1042,12 +1051,14 @@ impl Haunt {
                 Ev::GhostNear(g) => {
                     if g.kind.hunts_stillness() {
                         sound::play(ctx, sound::HOWL);
+                        ctx.rumble(hearken::rumble::Effect::blip());
                         if self.run.spec.call_freeze || self.first("howl") {
                             self.clock.reset();
                             ctx.say("Keep walking!");
                         }
                     } else {
                         sound::play(ctx, sound::FREEZE);
+                        ctx.rumble(hearken::rumble::Effect::thump(0.5));
                         if self.run.spec.call_freeze || self.first("freeze") {
                             self.clock.reset();
                             ctx.say("Freeze!");
@@ -1057,6 +1068,7 @@ impl Haunt {
                 Ev::GhostPassed { kind, points } => {
                     self.fade_ghost(ctx, 1500);
                     sound::play(ctx, sound::PASSED);
+                    ctx.rumble(hearken::rumble::Effect::sweep_left());
                     // In the practice house the lesson says it, without points.
                     let say = self.run.spec.call_freeze || self.first("passed");
                     if say && !self.run.practice {
@@ -1112,6 +1124,7 @@ impl Haunt {
                 }
                 Ev::Charm(kind) => {
                     sound::play(ctx, sound::CHARM_TAKE);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let line = match kind {
                         CharmKind::Salt => {
                             let n = self.run.salt;
@@ -1139,6 +1152,7 @@ impl Haunt {
                 Ev::Warded(by) => {
                     self.stop_ghost(ctx);
                     sound::play(ctx, sound::SALT);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let left = match self.run.salt {
                         0 => "No salt left.".to_string(),
                         1 => "1 pinch left.".to_string(),
@@ -1159,6 +1173,7 @@ impl Haunt {
                 }
                 Ev::Splash => {
                     sound::play(ctx, sound::SPLASH);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     if self.first("splash") {
                         ctx.say("Deep water. Slow, and it draws ghosts.");
                     }
@@ -1178,6 +1193,7 @@ impl Haunt {
                 }
                 Ev::Dust => {
                     sound::play(ctx, sound::DUST);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say("Dust! Step off.");
                 }
                 Ev::StoneFell { dx, dy } => {
@@ -1188,6 +1204,7 @@ impl Haunt {
                 }
                 Ev::FounderEnters { dx, dy } => {
                     sound::play(ctx, sound::DOOR_OPEN);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     self.play_at(ctx, sound::FOUNDER_STEP, dx, dy);
                     if self.first("founder") {
                         let p = ctx.control_name(ParlorAction::Primary);
@@ -1242,6 +1259,7 @@ impl Haunt {
                 }
                 Ev::Shift(_) => {
                     sound::play(ctx, sound::SHIFT);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     let door = self.run.door_words(self.run.current().exit);
                     if !self.prompt_door.is_empty() {
                         self.last_prompt = self.last_prompt.replace(&self.prompt_door, &door);
@@ -1257,6 +1275,7 @@ impl Haunt {
                 }
                 Ev::Warning(secs) => {
                     sound::play(ctx, sound::TOLL);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     ctx.say(format!(
                         "{time} left.",
                         time = sentence_start(&clock_words(secs))
@@ -1272,11 +1291,13 @@ impl Haunt {
                     self.stop_shadow(ctx);
                     self.score.stop(ctx);
                     sound::play(ctx, sound::STAIRS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     let pace = self.clock.pace();
                     let saved = progress::save_floor(ctx, self.run.mode, pace, number, time);
                     let names = unlocks::on_floor(ctx, &self.run, number);
                     if !names.is_empty() {
                         sound::play(ctx, sound::UNLOCK);
+                        ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     }
                     self.earned.extend(names.iter().cloned());
                     self.announced.extend(names.iter().cloned());
@@ -1337,6 +1358,7 @@ impl Haunt {
         let names = unlocks::on_end(ctx, &self.run, won);
         if !names.is_empty() {
             sound::play(ctx, sound::UNLOCK);
+            ctx.rumble(hearken::rumble::Effect::bump(0.4));
         }
         self.earned.extend(names);
         let run = &self.run;

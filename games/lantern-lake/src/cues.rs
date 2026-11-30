@@ -125,8 +125,13 @@ pub const SOUND_CHECK: &[Entry] = &[
 /// The controller rumble that goes with a cue, if any.
 pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
     Some(match key {
-        GATHER => hearken::rumble::Effect::tap(),
-        BUMP => hearken::rumble::Effect::bump(0.3),
+        GATHER => hearken::rumble::Effect::bump(0.3),
+        BUMP => hearken::rumble::Effect::bump(0.4),
+        STROKE => hearken::rumble::Effect::tap(),
+        BACKSTROKE => hearken::rumble::Effect::tap(),
+        REEDS => hearken::rumble::Effect::bump(0.2),
+        FOUND => hearken::rumble::Effect::celebrate(400),
+        DOCK => hearken::rumble::Effect::bump(0.3),
         _ => return None,
     })
 }

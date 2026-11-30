@@ -448,6 +448,7 @@ impl Floor {
                     }
                     Judgment::Close => {
                         sound::play(ctx, sound::CLOSE);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     _ => {}
                 }
@@ -499,6 +500,7 @@ impl Floor {
             }
             Ev::Streak { run, bonus } => {
                 sound::play(ctx, sound::CLAP);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if self.first("streak") {
                     ctx.say(format!("{run} in a row. Bonus {bonus}."));
                 }
@@ -511,6 +513,7 @@ impl Floor {
             Ev::Go => self.release_parts(ctx),
             Ev::Ended => {
                 sound::play(ctx, sound::APPLAUSE);
+                ctx.rumble(hearken::rumble::Effect::celebrate(600));
             }
         }
     }

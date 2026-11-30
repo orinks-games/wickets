@@ -281,6 +281,7 @@ impl EveningScreen {
                 }
                 Note::Near { .. } => {
                     sound::play(ctx, sound::NEAR);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let text = format!(
                         "A firefly is in reach. {} catches it as it glows.",
                         sentence_start(&p)
@@ -291,6 +292,7 @@ impl EveningScreen {
                 }
                 Note::Missed { species } => {
                     sound::play(ctx, sound::MISSED);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     let n = species.pattern().flashes;
                     let text = if self.taught.insert("missed") {
                         format!("It drifted on. Answer all {n} flashes.")
@@ -347,10 +349,12 @@ impl EveningScreen {
         match self.evening.walk(dir, held) {
             Walk::Stepped => {
                 sound::play(ctx, sound::STEP_GRASS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.place_listener(ctx);
             }
             Walk::Edge(dir) => {
                 sound::play(ctx, sound::EDGE);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if !held {
                     let text = format!("Tall grass: the {} edge of the meadow.", dir.edge_words());
                     self.say(ctx, text);
@@ -396,6 +400,7 @@ impl EveningScreen {
             }
             Catch::Answered { left, .. } => {
                 sound::play(ctx, sound::ANSWER);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let more = match left {
                     1 => "1 more flash".to_string(),
                     n => format!("{n} more flashes"),
@@ -409,10 +414,12 @@ impl EveningScreen {
             }
             Catch::Already => {
                 sound::play(ctx, sound::EARLY);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.say(ctx, "Answered. Wait for the next.".to_string());
             }
             Catch::Early { species } => {
                 sound::play(ctx, sound::EARLY);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let text = if self.taught.insert("early") {
                     format!(
                         "Not yet: it is dark. Wait for its glow. {}",
@@ -436,6 +443,7 @@ impl EveningScreen {
             }
             Catch::Full => {
                 sound::play(ctx, sound::FULL);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 self.say(
                     ctx,
                     format!("The jar is full. {} sets them free.", sentence_start(&t)),
@@ -478,6 +486,7 @@ impl EveningScreen {
             return;
         };
         sound::play(ctx, sound::RELEASE);
+        ctx.rumble(hearken::rumble::Effect::sweep_right());
         let distinct = jar_species(&r.jar);
         self.bloom(&distinct, 0.35);
         let new = if self.counts() {

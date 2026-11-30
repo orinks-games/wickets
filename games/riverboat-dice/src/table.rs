@@ -279,6 +279,7 @@ impl TableScreen {
 
     fn nope(&self, ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
         sound::play(ctx, sound::NOPE);
+        ctx.rumble(hearken::rumble::Effect::tap());
         ctx.say(text.into());
     }
 
@@ -423,6 +424,7 @@ impl TableScreen {
     fn stinger(&self, ctx: &mut Ctx<Parlor>) {
         if self.night().winners().contains(&YOU) {
             sound::play_sfx(ctx, Sfx::Cheer);
+            ctx.rumble(hearken::rumble::Effect::celebrate(500));
         }
     }
 
@@ -494,6 +496,7 @@ impl TableScreen {
     fn stinger_for(&self, ctx: &mut Ctx<Parlor>, night: &Night) {
         if night.winners().contains(&YOU) {
             sound::play_sfx(ctx, Sfx::Cheer);
+            ctx.rumble(hearken::rumble::Effect::celebrate(500));
         }
     }
 

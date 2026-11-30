@@ -365,9 +365,11 @@ impl WalkScreen {
         self.learned.push((i, learned));
         if learned.new_bird {
             sound::play(ctx, sound::NEW_SONG);
+            ctx.rumble(hearken::rumble::Effect::tap());
             lines.push("New in your field guide.".to_string());
         } else if learned.new_verse {
             sound::play(ctx, sound::NEW_SONG);
+            ctx.rumble(hearken::rumble::Effect::tap());
             lines.push(format!(
                 "A new song for your guide, {} of {}.",
                 learned.verses,
@@ -432,6 +434,7 @@ impl WalkScreen {
                 }
                 Ev::Missed { bird, .. } => {
                     sound::play(ctx, sound::AGAIN);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     lines.push(self.key_lines(ctx, bird, true));
                 }
                 Ev::Busy { bird } => {
@@ -493,6 +496,7 @@ impl WalkScreen {
                 }
                 Ev::ReachedEnd => {
                     sound::play(ctx, sound::ARRIVE);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     lines.push(format!(
                         "Trail's end: {}. {} of {} birds befriended.",
                         self.walk.trail.end_name(),

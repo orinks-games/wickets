@@ -269,12 +269,15 @@ impl Tower {
             match cue {
                 Cue::Bell(b) => {
                     sound::play(ctx, sound::bell(b));
+                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
                 Cue::Knock => {
                     sound::play(ctx, sound::KNOCK);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 }
                 Cue::Tap => {
                     sound::play(ctx, sound::TAP);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
                 Cue::Speak(text) => {
                     ctx.say(text.clone());
@@ -295,6 +298,7 @@ impl Tower {
             .collect();
         if spoken.is_empty() && !self.peal.finished() {
             sound::play(ctx, sound::NOPE);
+            ctx.rumble(hearken::rumble::Effect::tap());
             ctx.say("Skipped.");
         } else {
             self.play_cues(ctx, spoken);
@@ -315,6 +319,7 @@ impl Tower {
             }
             Err(_) => {
                 sound::play(ctx, sound::NOPE);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say("The peal is over.");
             }
         }
@@ -363,6 +368,7 @@ impl Tower {
             }
             Err(why) => {
                 sound::play(ctx, sound::NOPE);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say(match why {
                     Refusal::HintsOff => "No hints in the cathedral.",
                     Refusal::HintNeedsRows => "No hint: it would use your last row.",
@@ -425,6 +431,7 @@ impl Tower {
             let intro = challenge::next_words(job);
             self.peal = next;
             sound::play(ctx, sound::NEXT_PEAL);
+            ctx.rumble(hearken::rumble::Effect::bump(0.4));
             if first {
                 ctx.say(done);
             } else {
@@ -672,6 +679,7 @@ impl State<Parlor> for Tower {
             Some(ParlorAction::Up | ParlorAction::Down) => {
                 let b = self.peal.change_bell(action == Some(ParlorAction::Up));
                 sound::play(ctx, sound::bell(b));
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say(format!("{}.", bell_words(b, self.bells())));
             }
             Some(ParlorAction::Primary) => self.ring(ctx),

@@ -430,6 +430,7 @@ impl Kitchen {
         let there = here + delta;
         if there < 0 || there >= used.len() as i32 {
             sound::at(ctx, sound::EDGE, self.focus);
+            ctx.rumble(hearken::rumble::Effect::bump(0.3));
             let side = if delta < 0 { "left" } else { "right" };
             ctx.say(format!(
                 "The {} is the last station on the {side} this course.",
@@ -443,6 +444,7 @@ impl Kitchen {
     fn jump(&mut self, ctx: &mut Ctx<Parlor>, station: Station) {
         if !self.meal.uses(station) {
             sound::at(ctx, sound::EDGE, station);
+            ctx.rumble(hearken::rumble::Effect::bump(0.3));
             ctx.say(format!(
                 "The {}, key {}, is not in use this course.",
                 station.name(),
@@ -471,6 +473,7 @@ impl Kitchen {
                 if let Some(s) = d.current() {
                     if d.clock < s.wait - rules::EARLY_GRACE {
                         sound::at(ctx, sound::EARLY, d.station());
+                        ctx.rumble(hearken::rumble::Effect::tap());
                         let dish = d.name();
                         let line = match (s.action == rules::Action::Start, d.kind.plural()) {
                             (true, false) => format!("Not yet: the {dish} is not called."),
@@ -533,6 +536,7 @@ impl Kitchen {
                     let d = &self.meal.dishes[dish];
                     let grade = Grade::for_score(score);
                     sound::at(ctx, sound::action(d.station(), action), d.station());
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.audio.play(sound::grade(grade), Bus::UI);
                     if action == rules::Action::Start {
                         // In the lesson, the step's own line says it.
@@ -555,10 +559,12 @@ impl Kitchen {
                     let d = &self.meal.dishes[dish];
                     let action = d.current().map_or(rules::Action::Chop, |s| s.action);
                     sound::at(ctx, sound::action(d.station(), action), d.station());
+                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
                 Event::Fumble { dish, action } => {
                     let d = &self.meal.dishes[dish];
                     sound::at(ctx, sound::EARLY, d.station());
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let (dish, cost) = (d.name(), d.fumble_cost);
                     lines.push(match (action == rules::Action::Start, d.kind.plural()) {
                         (true, false) => format!("Not yet: the {dish} is not called. Minus {cost}."),
@@ -573,6 +579,7 @@ impl Kitchen {
                 Event::Served(i) => {
                     let d = &self.meal.dishes[i];
                     sound::at(ctx, sound::PLATE, d.station());
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     lines.push(format!(
                         "{} served, quality {}.",
                         sentence(d.name()),
@@ -601,6 +608,7 @@ impl Kitchen {
                 }
                 Event::Empty(station) => {
                     sound::at(ctx, sound::EMPTY, station);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     // Moving here already said the station is all served.
                     if self.meal.uses(station) && self.meal.active_at(station).is_none() {
                         lines.push("Nothing to do here.".to_string());

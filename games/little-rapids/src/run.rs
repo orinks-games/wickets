@@ -374,6 +374,7 @@ impl RunScreen {
         match event {
             Event::Go => {
                 ctx.audio.play(sound::LAUNCH, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::sweep_right());
             }
             Event::Heard { .. } => {}
             Event::Introduce(kind) => {
@@ -394,6 +395,7 @@ impl RunScreen {
                     .catch_note(ctx, combo, if clean { 1.0 } else { 0.8 });
                 if clean {
                     ctx.audio.play_at(sound::CLEAN, at(x), Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
                 match kind {
                     Kind::Scrap => {
@@ -465,6 +467,7 @@ impl RunScreen {
             }
             Event::Mouth => {
                 ctx.audio.play(sound::MOUTH, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 self.tell(ctx, "River mouth.");
             }
             Event::Sank => {
@@ -584,6 +587,7 @@ impl RunScreen {
                     ));
                     title.push_str(&format!(" Ribbon: {}.", ribbon.name.to_lowercase()));
                     ctx.audio.play(sound::RIBBON, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(600));
                 }
             }
         }

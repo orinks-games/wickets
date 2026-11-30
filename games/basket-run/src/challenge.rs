@@ -75,6 +75,7 @@ pub fn briefing(ctx: &mut Ctx<Parlor>, period: Period) -> Pages {
     let ch = Challenge::current(ctx, ID, period);
     if period == Period::Daily {
         ctx.audio.play(sound::TWIST, hearken::Bus::EFFECTS);
+        ctx.rumble(hearken::rumble::Effect::blip());
     }
     let pages = vec![format!(
         "{}: {}",

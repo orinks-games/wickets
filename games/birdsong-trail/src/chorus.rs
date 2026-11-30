@@ -144,6 +144,7 @@ impl ChorusScreen {
                 ChorusEv::Target(_) => lines.push(self.target_line()),
                 ChorusEv::Found { species, first_try } => {
                     sound::play(ctx, sound::FOUND);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     let mut g = Guide::load(ctx);
                     let new = g.hear(species, guide::special_where(Kind::Trail));
                     g.store(ctx);
@@ -165,6 +166,7 @@ impl ChorusScreen {
                     place_of_target: _,
                 } => {
                     sound::play(ctx, sound::AGAIN);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let line = match got {
                         Some(s) => format!("That is the {}.", s.name),
                         None => "No bird there.".to_string(),
@@ -182,6 +184,7 @@ impl ChorusScreen {
                 ChorusEv::Arrived { .. } => {}
                 ChorusEv::Finished => {
                     sound::play(ctx, sound::ARRIVE);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     lines.push(format!(
                         "Every bird found, {} on the first try.",
                         self.chorus.first_tries

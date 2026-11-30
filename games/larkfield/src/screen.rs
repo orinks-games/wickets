@@ -229,6 +229,7 @@ impl HamletScreen {
                 }
                 Event::Arrived(_) => {
                     ctx.audio.play(sound::ARRIVED, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 }
                 _ => {}
             }
@@ -269,6 +270,7 @@ impl HamletScreen {
                 }
                 Event::Edge => {
                     ctx.audio.play(sound::EDGE, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 }
                 Event::Moved => {
                     let key = match self.h.borrow().at {
@@ -287,6 +289,7 @@ impl HamletScreen {
                 }
                 Event::SupperBell => {
                     ctx.audio.play(sound::SUPPER_BELL, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     self.waiting = Waiting::Supper;
                     ctx.push(SupperMenu::new(self.h.clone()));
                 }
@@ -297,6 +300,7 @@ impl HamletScreen {
                 }
                 Event::Arrived(_) => {
                     ctx.audio.play(sound::ARRIVED, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 }
                 Event::Keepsake(_) => {
                     ctx.audio.play(sound::KEEPSAKE, Bus::EFFECTS);
