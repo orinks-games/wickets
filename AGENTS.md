@@ -155,6 +155,23 @@ game", "the overlay" or "a holiday test date" instead. Put the details in
 the paired wickets-secrets PR, which is private. Nothing in CI checks this,
 so it is on whoever writes the text.
 
+## Building and playing
+
+`hearken play` (or `hearken release`) in the checkout is the whole build:
+Hearken runs `tools/prepare.py` first (`prepare` in
+`crates/wickets/Cargo.toml`). With the overlay cloned at `secrets/`, it
+puts the overlay on the commit that builds with this checkout, copies its
+sounds in and pins `WICKETS_MODE=full`. A branch with a same-named overlay
+branch takes that branch; any other checkout takes the overlay main of its
+day; an overlay branch checked out by hand is kept, and the public
+checkout follows it to a same-named branch. So a change made in both
+repositories uses the same branch name in each, as CI already expects.
+`python3 tools/prepare.py --dry-run` says what it would pick. In CI
+(`CI` set) it pairs nothing and only copies the sounds.
+
+Both commands build for the computer they run on. `--ios` builds for
+iPhone and iPad on a Mac.
+
 ## Touch screens
 
 Wicket's also runs on iPhone and iPad. `docs/ios.md` is the gesture scheme

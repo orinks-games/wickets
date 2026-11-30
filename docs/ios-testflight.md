@@ -96,8 +96,7 @@ upload builds.
 
 ```sh
 rustup target add aarch64-apple-ios
-python3 tools/overlay.py
-WICKETS_MODE=full WICKETS_CHANNEL=beta hearken release --ios \
+WICKETS_CHANNEL=beta hearken release --ios \
   --sign-identity="Apple Distribution: Joshua Tubbs (GANLL6R3Q9)" --profile=Wickets.mobileprovision
 ```
 
