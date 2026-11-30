@@ -35,6 +35,10 @@ update = true
 update-key = "ed25519:a03d280b19505838690fd8d43347bba108a74c73f35cbdc90df0a8f93adca438"
 # Built for WebAssembly too, so orinks.net can replay a ranked run.
 rules = "wickets-rules"
+# Before every `hearken play` or `hearken release`: pair the private overlay
+# (secrets/) with this checkout, copy its sounds in and pin the full build,
+# so checking out any pull request and running `hearken play` is enough.
+prepare = "tools/prepare.py"
 
 [lib]
 # No unit tests or doc examples here (tools/check_test_targets.py keeps
