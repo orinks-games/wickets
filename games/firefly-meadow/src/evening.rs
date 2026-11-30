@@ -373,7 +373,7 @@ impl EveningScreen {
                 full,
             } => {
                 sound::play(ctx, sound::CATCH);
-                ctx.rumble(hearken::rumble::Effect::tap());
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 let new = if self.counts() {
                     progress::note_catch(ctx, species)
                 } else {
@@ -564,6 +564,7 @@ impl EveningScreen {
         self.ended = true;
         self.stop_sounds(ctx);
         ctx.audio.play_music(Some(sound::HOME_MUSIC), false);
+        ctx.rumble(hearken::rumble::Effect::bump(0.4));
         if let (Mode::Challenge(period), Some(ch)) = (self.mode, self.challenge.take()) {
             let pages = challenge::finish(ctx, &ch, &self.evening);
             let summary = format!("{} result: {} points", ch.title(), self.evening.score());

@@ -471,7 +471,10 @@ impl Crack {
                 }
                 Ev::Clunk => {
                     self.later(wait, sound::CLUNK, self.run.spec.clunk);
-                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
+                    // As loud as the clunk, so the pad gives nothing away.
+                    ctx.rumble(hearken::rumble::Effect::bump(
+                        0.5 * f64::from(self.run.spec.clunk),
+                    ));
                     if self.run.unlucky_wheel == Some(self.run.wheel) {
                         self.later(wait + AFTER_CLUNK, sound::YOWL, YOWL_VOLUME);
                     }

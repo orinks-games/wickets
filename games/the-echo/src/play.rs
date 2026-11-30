@@ -225,9 +225,13 @@ impl Tuning {
     fn voice(&mut self, ctx: &mut Ctx<Parlor>, evs: Vec<Ev>) {
         for ev in evs {
             match ev {
-                Ev::Moved { .. } => {
+                Ev::Moved { up } => {
                     sound::play(ctx, sound::SLIDE);
-                    ctx.rumble(hearken::rumble::Effect::sweep_right());
+                    ctx.rumble(if up {
+                        hearken::rumble::Effect::sweep_right()
+                    } else {
+                        hearken::rumble::Effect::sweep_left()
+                    });
                     self.sound_pipe(ctx);
                 }
                 Ev::Limit => ctx.say("The pipe will go no further that way."),

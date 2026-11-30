@@ -157,3 +157,20 @@ pub fn catalog() -> Vec<Entry> {
     ];
     list
 }
+
+/// The rumble that goes with a sky sound, if any.
+pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
+    use hearken::rumble::Effect;
+    Some(match key {
+        STEP => Effect::tap(),
+        EDGE => Effect::bump(0.3),
+        TRACE => Effect::bump(0.4),
+        FOUND_STAR => Effect::bump(0.5),
+        RISE => Effect::tap(),
+        ALL_TRACED => Effect::celebrate(800),
+        WONDER_FOUND => Effect::celebrate(600),
+        MOON_GREET => Effect::bump(0.4),
+        SHIMMER => Effect::tap(),
+        _ => return None,
+    })
+}

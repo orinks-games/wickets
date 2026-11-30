@@ -423,6 +423,7 @@ impl RunScreen {
                     sound::GATE
                 };
                 ctx.audio.play_at(key, at(x), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
             }
             Event::Passed { .. } | Event::Around { .. } => {}
             Event::Bump {

@@ -266,6 +266,7 @@ impl DeskRun {
         self.cancel_wrap(ctx, false);
         if !self.stack.step(by) {
             cue(ctx, sound::DESK_END);
+            ctx.rumble(hearken::rumble::Effect::bump(0.3));
             ctx.say(format!("End of the shelf. Box {}.", self.stack.at + 1));
             return;
         }
@@ -278,6 +279,7 @@ impl DeskRun {
         let to = if last { self.stack.shelf.len() - 1 } else { 0 };
         if self.stack.at == to {
             cue(ctx, sound::DESK_END);
+            ctx.rumble(hearken::rumble::Effect::bump(0.3));
             ctx.say(format!("Already at box {}.", to + 1));
             return;
         }

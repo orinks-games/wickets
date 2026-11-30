@@ -644,7 +644,6 @@ impl DiveScreen {
             }
             Event::Bell => {
                 ctx.audio.play_at(cues::BELL, at(V2::ZERO), Bus::EFFECTS);
-                ctx.rumble(hearken::rumble::Effect::bump(0.3));
             }
             Event::BuoyBeep { pos, .. } => {
                 ctx.audio.play_at(cues::BUOY_BEEP, at(pos), Bus::EFFECTS);

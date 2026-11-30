@@ -177,6 +177,7 @@ pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
         REVIVE => hearken::rumble::Effect::bump(0.3),
         RAILING => hearken::rumble::Effect::bump(0.3),
         NO => hearken::rumble::Effect::tap(),
+        STEP => hearken::rumble::Effect::tap(),
         PEST_ARRIVE => hearken::rumble::Effect::blip(),
         WILT => hearken::rumble::Effect::blip(),
         BLOOM => hearken::rumble::Effect::tap(),

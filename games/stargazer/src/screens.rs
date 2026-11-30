@@ -219,6 +219,9 @@ impl NightScreen {
                     pitch,
                 } => {
                     sound::play_from(ctx, key, pan, ahead, gain, pitch);
+                    if let Some(effect) = sound::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Cue::Say(text) => self.say(ctx, text),
                 Cue::Queue(text) => self.queue(ctx, text),

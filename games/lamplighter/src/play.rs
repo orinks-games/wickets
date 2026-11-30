@@ -273,6 +273,7 @@ impl Round {
                     };
                     self.left_foot = !self.left_foot;
                     sound::play(ctx, key);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.pass_burning(ctx);
                     self.pulse = PULSE_AFTER_STEP;
                     ctx.say(format!("{}.", to + 1));

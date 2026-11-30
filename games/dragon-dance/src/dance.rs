@@ -393,7 +393,6 @@ impl DanceScreen {
             }
             Event::Beat { beat, down } => {
                 sound::play(ctx, if down { sound::DRUM_DOWN } else { sound::DRUM });
-                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if self.dance.run_up && beat % 2 == 1 {
                     ctx.audio.play(sound::LION, Bus::EFFECTS);
                     ctx.rumble(hearken::rumble::Effect::bump(0.4));

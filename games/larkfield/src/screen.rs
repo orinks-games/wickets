@@ -267,6 +267,9 @@ impl HamletScreen {
                     if at == here || self.work_sounds {
                         sound::cue(ctx, id, at, if at == here { 0.9 } else { 0.6 });
                     }
+                    if at == here {
+                        ctx.rumble(hearken::rumble::Effect::tap());
+                    }
                 }
                 Event::Edge => {
                     ctx.audio.play(sound::EDGE, Bus::EFFECTS);
@@ -279,6 +282,7 @@ impl HamletScreen {
                         At::Plot(..) => sound::STEP_FIELD,
                     };
                     ctx.audio.play(key, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let here = self.here();
                     sound::listen_at(ctx, here);
                 }

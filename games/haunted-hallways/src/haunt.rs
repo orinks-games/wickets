@@ -1355,6 +1355,9 @@ impl Haunt {
         let pace = self.clock.pace();
         let saved = progress::save_end(ctx, &self.run, pace);
         let won = outcome == Outcome::Escaped;
+        if outcome == Outcome::TimeUp {
+            ctx.rumble(hearken::rumble::Effect::thump(0.8));
+        }
         let names = unlocks::on_end(ctx, &self.run, won);
         if !names.is_empty() {
             sound::play(ctx, sound::UNLOCK);

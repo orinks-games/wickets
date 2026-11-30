@@ -578,6 +578,7 @@ impl Field {
             Event::Miss { aim, .. } => {
                 ctx.audio
                     .play_at(sound::MISS, sky_pos(aim, Range::Far), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if !self.teach(
                     ctx,
                     "miss",
@@ -729,6 +730,7 @@ impl Field {
     ) {
         self.stop_loops(ctx);
         sound::play(ctx, sound::ROUND_END);
+        ctx.rumble(hearken::rumble::Effect::bump(0.5));
         if !more {
             self.finish(ctx);
             return;

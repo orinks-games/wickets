@@ -409,6 +409,7 @@ impl Show {
                     } else {
                         sound::launch(ctx, l);
                     }
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 }
                 Cue::TurnBegins => {
                     ctx.audio.play(sound::FUSE, Bus::EFFECTS);
@@ -429,6 +430,7 @@ impl Show {
             Phase::Playing => {
                 if let Some(l) = self.round.launch(kind, pos) {
                     sound::launch(ctx, l);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.5));
                 }
             }
             Phase::YourTurn => ctx.say(format!(

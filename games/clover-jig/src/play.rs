@@ -478,6 +478,7 @@ impl Floor {
                 match judgment {
                     Judgment::SpotOn => {
                         sound::play(ctx, sound::SPOT_ON);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     Judgment::Close => {
                         sound::play(ctx, sound::CLOSE);

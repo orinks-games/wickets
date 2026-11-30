@@ -470,6 +470,7 @@ impl OutingScreen {
                     };
                     self.step_left = !self.step_left;
                     sound::play(ctx, key);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.place_pool(ctx);
                     let mut text = format!("Pool {}", pool + 1);
                     if pool + 1 == of {
@@ -503,6 +504,7 @@ impl OutingScreen {
                         sound::LEAN_BACK
                     };
                     sound::play(ctx, key);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.place_pool(ctx);
                     let mut text = sentence_start(lean.words());
                     text.push('.');
@@ -528,6 +530,7 @@ impl OutingScreen {
                     lean,
                 } => {
                     sound::play_at(ctx, sound::creature(species), sound::pool_at(offset, lean));
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     if offset == 0 {
                         if self.named.insert(species) {
                             let sound = sentence_start(species.sound_words());

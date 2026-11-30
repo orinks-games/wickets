@@ -131,7 +131,9 @@ pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
         BACKSTROKE => hearken::rumble::Effect::tap(),
         REEDS => hearken::rumble::Effect::bump(0.2),
         FOUND => hearken::rumble::Effect::celebrate(400),
-        DOCK => hearken::rumble::Effect::bump(0.3),
+        DOCK | ISLAND | FIREFLIES | STREAM | LILY_PADS | BUOY | BEAVER | WILLOW => {
+            hearken::rumble::Effect::bump(0.3)
+        }
         _ => return None,
     })
 }
