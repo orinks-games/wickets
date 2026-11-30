@@ -5,6 +5,7 @@
 use std::collections::HashSet;
 
 use hearken::text::{end_sentence, sentence_start};
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{challenges, Challenge, Pages, Parlor, ParlorAction, Period, Records, Season};
@@ -145,6 +146,7 @@ impl ChorusScreen {
                 ChorusEv::Found { species, first_try } => {
                     sound::play(ctx, sound::FOUND);
                     ctx.rumble(hearken::rumble::Effect::bump(0.4));
+                    ctx.haptic(Haptic::Success);
                     let mut g = Guide::load(ctx);
                     let new = g.hear(species, guide::special_where(Kind::Trail));
                     g.store(ctx);
@@ -167,6 +169,7 @@ impl ChorusScreen {
                 } => {
                     sound::play(ctx, sound::AGAIN);
                     ctx.rumble(hearken::rumble::Effect::tap());
+                    ctx.haptic(Haptic::Warning);
                     let line = match got {
                         Some(s) => format!("That is the {}.", s.name),
                         None => "No bird there.".to_string(),
@@ -275,7 +278,13 @@ impl ChorusScreen {
             let tab = sentence_start(&ctx.control_name(ParlorAction::Secondary));
             self.say(
                 ctx,
-                format!("Head home? {tab} again heads home. Any other key keeps playing."),
+                format!(
+                    "Head home? {tab} again heads home. {}",
+                    ctx.keys_or_touch(
+                        "Any other key keeps playing.",
+                        "Any other gesture keeps playing."
+                    )
+                ),
             );
         }
     }
@@ -419,6 +428,10 @@ impl State<Parlor> for ChorusScreen {
             out.push(format!("Find: {}", t.name));
         }
         out
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {

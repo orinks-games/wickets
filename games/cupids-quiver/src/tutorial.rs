@@ -4,7 +4,7 @@ use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::field::{Field, Launch};
+use crate::field::{Field, Launch, DRAW_GESTURE};
 use crate::rules::Mode;
 use crate::ID;
 
@@ -27,28 +27,40 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let field = Live::new(Field::new(Launch::seeded(Mode::Practice, SEED)).in_lesson());
 
     let mut turned = false;
-    let turn = field.step(
+    let touch = ctx.uses_touch();
+    let turn_prompt = if touch {
+        format!(
+            "{} and {r} turn your bow 5 degrees at a time, turning the sky with you. Turn to one side, then {} to face straight ahead again.",
+            sentence_start(&l),
+            u.to_lowercase()
+        )
+    } else {
         format!(
             "{} and {r} turn your bow 5 degrees at a time, turning the sky with you. Turn to one side, then press {u} to face straight ahead again.",
             sentence_start(&l)
-        ),
-        move |f: &Field, _| {
-            if f.run.aim != 0.0 {
-                turned = true;
-            }
-            (turned && f.run.aim == 0.0).then(|| {
-                "The bow faces straight ahead again.".to_string()
-            })
-        },
-    );
+        )
+    };
+    let turn = field.step(turn_prompt, move |f: &Field, _| {
+        if f.run.aim != 0.0 {
+            turned = true;
+        }
+        (turned && f.run.aim == 0.0).then(|| "The bow faces straight ahead again.".to_string())
+    });
 
-    let draw = field.step(
+    let draw_prompt = if touch {
+        format!(
+            "{} anywhere to draw the bowstring, and let go once it reaches full draw to loose an arrow. Letting go early keeps the arrow. Go ahead and fire one arrow.",
+            DRAW_GESTURE.instruction()
+        )
+    } else {
         format!(
             "Hold {p} to draw the bowstring, and let go once it reaches full draw to loose an arrow. {} eases the string without shooting. Go ahead and fire one arrow.",
             sentence_start(&d)
-        ),
-        |f: &Field, _| (f.run.tally.shots >= 1).then(|| "That is a shot.".to_string()),
-    );
+        )
+    };
+    let draw = field.step(draw_prompt, |f: &Field, _| {
+        (f.run.tally.shots >= 1).then(|| "That is a shot.".to_string())
+    });
 
     let hit = field.step(
         format!(

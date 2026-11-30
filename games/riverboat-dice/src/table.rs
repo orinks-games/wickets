@@ -4,6 +4,7 @@
 use std::cell::Cell;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Period, Records, ScoreResult};
@@ -162,9 +163,14 @@ impl TableScreen {
         let rep = ctx.control_name(ParlorAction::Repeat);
         let h = ctx.control_name(ParlorAction::Hint);
         format!(
-            "{} stays in for a roll, {t} banks. {l} and {r} name each player, {u} the odds, {d} the night totals. {s} gives the status, twice for more, {rep} the last roll, {h} a hint. F1 helps, Escape pauses.",
+            "{} stays in for a roll, {t} banks. {l} and {r} name each player, {u} the odds, {d} the night totals. {s} gives the status, twice for more, {rep} the last roll, {h} a hint. {}",
             sentence_start(&p),
+            ctx.keys_or_touch(
+                "F1 helps, Escape pauses.",
+                "Flick up with two fingers for help, down with two fingers to pause."
+            ),
             l = sentence_start(&l),
+            s = sentence_start(&s),
         )
     }
 
@@ -289,6 +295,11 @@ impl TableScreen {
             match cue {
                 Cue::Sound(sfx) => {
                     sound::play_sfx(ctx, sfx);
+                    match sfx {
+                        Sfx::Coin => ctx.haptic(Haptic::Success),
+                        Sfx::Thud | Sfx::Snag => ctx.haptic(Haptic::Failure),
+                        _ => {}
+                    }
                 }
                 Cue::Chair(seat) => {
                     sound::chair(ctx, seat, opponents);
@@ -715,6 +726,10 @@ impl State<Parlor> for TableScreen {
         TABLE_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         let today = parlor_core::challenges::today(ctx);
         self.high_water = !self.is_challenge() && events::high_water(today);
@@ -730,7 +745,11 @@ impl State<Parlor> for TableScreen {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            let more = format!(
+                "{} lists the controls.",
+                ctx.keys_or_touch("F1", &Gesture::TWO_FINGER_FLICK_UP.spoken())
+            );
+            ctx.say_queued(sentence_start(&more));
         }
         let n = self.night();
         let first = format!(

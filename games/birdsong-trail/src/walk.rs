@@ -4,6 +4,7 @@
 use std::collections::HashSet;
 
 use hearken::text::{end_sentence, sentence_start};
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{challenges, Challenge, Pages, Parlor, ParlorAction, Period, Season};
@@ -416,6 +417,7 @@ impl WalkScreen {
                 Ev::Befriended { bird } => {
                     sound::play(ctx, sound::BEFRIEND);
                     ctx.rumble(hearken::rumble::Effect::tap());
+                    ctx.haptic(Haptic::Success);
                     lines.extend(self.learn(ctx, bird));
                     let about = self.walk.birds[bird].species.about;
                     if self
@@ -435,6 +437,7 @@ impl WalkScreen {
                 Ev::Missed { bird, .. } => {
                     sound::play(ctx, sound::AGAIN);
                     ctx.rumble(hearken::rumble::Effect::tap());
+                    ctx.haptic(Haptic::Warning);
                     lines.push(self.key_lines(ctx, bird, true));
                 }
                 Ev::Busy { bird } => {
@@ -661,7 +664,13 @@ impl WalkScreen {
             let tab = sentence_start(&Self::key(ctx, ParlorAction::Secondary));
             self.say(
                 ctx,
-                format!("Head home? {tab} again heads home. Any other key keeps walking."),
+                format!(
+                    "Head home? {tab} again heads home. {}",
+                    ctx.keys_or_touch(
+                        "Any other key keeps walking.",
+                        "Any other gesture keeps walking."
+                    )
+                ),
             );
         }
     }
@@ -733,7 +742,11 @@ impl State<Parlor> for WalkScreen {
         if !known || self.mode == Mode::Practice {
             ctx.say_queued(Self::controls(ctx));
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            let more = ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "A two-finger flick up lists the controls.",
+            );
+            ctx.say_queued(more);
         }
     }
 
@@ -891,6 +904,10 @@ impl State<Parlor> for WalkScreen {
             out.push(format!("With: {}", w.birds[i].species.name));
         }
         out
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {

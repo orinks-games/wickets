@@ -777,6 +777,9 @@ pub struct Keys {
     pub status: String,
     pub repeat: String,
     pub hint: String,
+    pub bench: String,
+    pub requests: String,
+    pub help: String,
 }
 
 impl Keys {
@@ -789,6 +792,9 @@ impl Keys {
             status: "S".into(),
             repeat: "R".into(),
             hint: "H".into(),
+            bench: "Enter".into(),
+            requests: "N".into(),
+            help: "F1".into(),
         }
     }
 }
@@ -1238,8 +1244,9 @@ impl Garden {
         };
         let here = self.describe_here();
         let (status_key, hint_key) = (sentence(&self.keys.status), &self.keys.hint);
+        let help_key = &self.keys.help;
         s.push_str(&format!(
-            " {here} {status_key} for status, {hint_key} for a hint, F1 for controls."
+            " {here} {status_key} for status, {hint_key} for a hint, {help_key} for controls."
         ));
         s
     }
@@ -1333,8 +1340,8 @@ impl Garden {
         }
         match self.book.requests.len() {
             0 => {}
-            1 => s.push_str(" 1 request: N reads it."),
-            n => s.push_str(&format!(" {n} requests: N reads them.")),
+            1 => s.push_str(&format!(" 1 request: {} reads it.", self.keys.requests)),
+            n => s.push_str(&format!(" {n} requests: {} reads them.", self.keys.requests)),
         }
         vec![first, s]
     }
@@ -1417,7 +1424,10 @@ impl Garden {
             let pointer = self.pointer(i, &format!("the {name}"), "needs water soon");
             return format!("All content. {pointer}");
         }
-        "All content. Enter sits on the bench to pass time.".to_string()
+        format!(
+            "All content. {} sits on the bench to pass time.",
+            sentence(&self.keys.bench)
+        )
     }
 
     /// "1 up and 2 to the right, the squash has aphids." or "Right here, the squash has aphids."

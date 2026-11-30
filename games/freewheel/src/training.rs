@@ -7,7 +7,7 @@ use parlor_core::{Pages, Parlor, ParlorAction};
 
 use crate::bike::Bike;
 use crate::course::{Course, Hazard, HazardKind, DOOR_EDGE, PARKED_EDGE};
-use crate::ride::Ride;
+use crate::ride::{hold_prompt, mid, Ride};
 
 /// How many lessons there are.
 pub const LESSONS: u32 = 5;
@@ -54,19 +54,25 @@ pub const BRAKE_FROM: f64 = 5.0;
 /// The lesson's page, read before it starts.
 pub fn page(ctx: &Ctx<Parlor>, n: u32) -> String {
     let k = |a| ctx.control_name(a);
-    let up = k(ParlorAction::Up);
-    let down = k(ParlorAction::Down);
     let left = k(ParlorAction::Left);
     let right = k(ParlorAction::Right);
     let p = k(ParlorAction::Primary);
     match n {
         1 => format!(
-            "Lesson 1 of {LESSONS}: pedal and coast. Hold {up} to pedal, and let go to coast. Pedal up to {}, then coast for 2 seconds.",
+            "Lesson 1 of {LESSONS}: pedal and coast. {} to pedal, and {}. Pedal up to {}, then coast for 2 seconds.",
+            hold_prompt(ctx, ParlorAction::Up),
+            ctx.keys_or_touch("let go to coast", "flick down to coast"),
             parlor_core::units::per_hour(20.0)
         ),
         2 => format!(
-            "Lesson 2 of {LESSONS}: brake. Hold {down} to brake. Your brakes build up over a moment, so start early. Pedal up to {}, then brake to a full stop.",
+            "Lesson 2 of {LESSONS}: brake. {} to brake. Your brakes build up over a moment, so start early. Pedal up to {}, then brake to a full stop.",
+            hold_prompt(ctx, ParlorAction::Down),
             parlor_core::units::per_hour(BRAKE_FROM * 3.6)
+        ),
+        3 if ctx.uses_touch() => format!(
+            "Lesson 3 of {LESSONS}: steer. {} or {} to slide across the road, with a painted line separating the bike lane from the traffic lane. Get moving, steer out into the traffic lane, then back into the bike lane.",
+            hold_prompt(ctx, ParlorAction::Left),
+            mid(hold_prompt(ctx, ParlorAction::Right))
         ),
         3 => format!(
             "Lesson 3 of {LESSONS}: steer. {} and {right} slide you across the road while you hold them, with a painted line separating the bike lane from the traffic lane. Get moving, steer out into the traffic lane, then back into the bike lane.",
@@ -85,18 +91,20 @@ pub fn page(ctx: &Ctx<Parlor>, n: u32) -> String {
 
 /// The line said as the lesson's ride starts.
 pub fn goal(ctx: &Ctx<Parlor>, n: u32) -> String {
-    let k = |a| ctx.control_name(a);
     match n {
-        1 => format!("Lesson 1. Hold {} to pedal.", k(ParlorAction::Up)),
-        2 => format!("Lesson 2. Hold {} to get up to speed.", k(ParlorAction::Up)),
+        1 => format!("Lesson 1. {} to pedal.", hold_prompt(ctx, ParlorAction::Up)),
+        2 => format!(
+            "Lesson 2. {} to get up to speed.",
+            hold_prompt(ctx, ParlorAction::Up)
+        ),
         3 => format!(
-            "Lesson 3. Get moving, then hold {} to steer into the traffic lane.",
-            k(ParlorAction::Left)
+            "Lesson 3. Get moving, then {} to steer into the traffic lane.",
+            mid(hold_prompt(ctx, ParlorAction::Left))
         ),
         4 => "Lesson 4. Ride on, and move left when a door is about to open.".to_string(),
         _ => format!(
-            "Lesson 5. Ride on in the bike lane and press {} as you reach a pothole.",
-            k(ParlorAction::Primary)
+            "Lesson 5. Ride on in the bike lane and {} as you reach a pothole.",
+            mid(ctx.control_prompt(ParlorAction::Primary))
         ),
     }
 }

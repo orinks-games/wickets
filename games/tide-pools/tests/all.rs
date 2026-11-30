@@ -6,4 +6,5 @@ mod common;
 mod events;
 mod pacing;
 mod rules;
+mod touch;
 mod walkthrough;

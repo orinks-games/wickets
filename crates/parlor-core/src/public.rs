@@ -164,7 +164,11 @@ impl hearken::Game for Parlor {
         }
     }
 
+    /// A phone has no Discord client to tell.
     fn discord() -> Option<hearken::DiscordConfig> {
+        if hearken::platform::MOBILE {
+            return None;
+        }
         presence::config()
     }
 

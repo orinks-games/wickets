@@ -2,6 +2,7 @@
 //! results after it, and challenge runs.
 
 use hearken::text::sentence_start;
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self as shared, labels, Back, Leave, Results};
 use parlor_core::score::{DANGER, HURRY};
@@ -44,9 +45,14 @@ pub fn controls_pages(ctx: &Ctx<Parlor>) -> Vec<String> {
     let k = keys(ctx);
     vec![
         format!(
-            "{} and {} shift your weight once per press, opposite your lean. Holding adds no further shift; release between presses. {} steps, only when balanced. {} says your lean; again for lives and score.",
+            "{} and {} shift your weight once per {}, opposite your lean. {} {} steps, only when balanced. {} says your lean; again for lives and score.",
             sentence_start(&k.left),
             k.right,
+            ctx.keys_or_touch("press", "flick"),
+            ctx.keys_or_touch(
+                "Holding adds no further shift; release between presses.",
+                "Holding adds no further shift."
+            ),
             sentence_start(&k.step),
             sentence_start(&k.status),
         ),
@@ -57,9 +63,10 @@ pub fn controls_pages(ctx: &Ctx<Parlor>) -> Vec<String> {
             sentence_start(&k.shoo),
         ),
         format!(
-            "{} repeats. {} gives advice. Escape pauses.",
+            "{} repeats. {} gives advice. {}",
             sentence_start(&ctx.control_name(ParlorAction::Repeat)),
             sentence_start(&k.hint),
+            ctx.keys_or_touch("Escape pauses.", "Flick down with two fingers to pause."),
         ),
     ]
 }
@@ -372,6 +379,21 @@ impl RunScreen {
         let floors = self.run.level().floors;
         let mut notes = self.run.drain_notes();
         self.count_wire_held(&mut notes);
+        for note in &notes {
+            let key = match note {
+                Note::At(key, _) | Note::Cue(key) | Note::Ahead(key, _) | Note::Below(key, _) => {
+                    *key
+                }
+                _ => continue,
+            };
+            if key == cues::ARRIVE {
+                ctx.haptic(Haptic::Success);
+            } else if key == cues::FALL {
+                ctx.haptic(Haptic::Failure);
+            } else if key == cues::DANGER {
+                ctx.haptic(Haptic::Warning);
+            }
+        }
         for note in notes {
             match note {
                 // The screen plays the riser itself, in real time.
@@ -549,6 +571,10 @@ impl State<Parlor> for RunScreen {
 
     fn name(&self) -> &'static str {
         RUN_NAME
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {

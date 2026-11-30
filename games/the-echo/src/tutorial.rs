@@ -71,10 +71,18 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `rank`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (up, down, p, h, tab, right) = (
+    let set = ctx.control_prompt(ParlorAction::Primary);
+    let early = if ctx.uses_touch() {
+        "setting a pipe too early".to_string()
+    } else {
+        format!(
+            "pressing {} too early",
+            ctx.control_name(ParlorAction::Primary)
+        )
+    };
+    let (up, down, h, tab, right) = (
         k(ParlorAction::Up),
         k(ParlorAction::Down),
-        k(ParlorAction::Primary),
         k(ParlorAction::Hint),
         k(ParlorAction::Secondary),
         k(ParlorAction::Right),
@@ -82,7 +90,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
 
     let first = rank.step(
         format!(
-            "This pipe is out of tune with its target note, so it wobbles. {} raises the pipe and {down} lowers it. Find the direction that slows the wobble, keep going until it settles still, then press {p} to set the pipe.",
+            "This pipe is out of tune with its target note, so it wobbles. {} raises the pipe and {down} lowers it. Find the direction that slows the wobble, and keep going until it settles still. {set} to set the pipe.",
             sentence_start(&up)
         ),
         {
@@ -113,7 +121,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
     .step(first)
     .step(second)
     .outro(format!(
-        "A full rank runs through several pipes from low to high, and {} steps up the rank by hand. In a scored rank, using a hint or pressing {p} too early costs a few points, though every tuned pipe still scores at least 2.",
+        "A full rank runs through several pipes from low to high, and {} steps up the rank by hand. In a scored rank, using a hint or {early} costs a few points, though every tuned pipe still scores at least 2.",
         right
     ))
 }

@@ -10,11 +10,23 @@ Every ride runs down a single city street. Parked cars line the curb on your rig
 
 A painted line separates the bike lane from the traffic lane, which stretches out to the centre line. You can steer anywhere between the parked cars and the centre line, and you cannot cross either edge.
 
+## Riding on a touch screen
+
+Flick up to pedal, and flick down to stop pedalling and coast. Swipe down and hold to brake. Your brakes build up over a moment, so give yourself room to slow down.
+
+Flick left or flick right to steer a little. Swipe left or right and hold to keep steering across the street. Triple tap while pedalling to sprint for extra speed until you run out of breath or stop pedalling. Triple tap again ends the sprint. Your stamina recovers while you ride without sprinting.
+
 ## Riding
 
 Hold Up arrow to pedal and Down arrow to brake. Your brakes build up over a moment, so give yourself room to slow down. Let go of both to coast.
 
 Hold Left arrow or Right arrow to steer across the street. Hold Tab while pedalling to sprint for extra speed until you run out of breath, and your stamina recovers while you ride without sprinting.
+
+## Hops and jumps on a touch screen
+
+Double tap to hop while you are moving. The BMX hops about 40 centimetres, plenty to clear a curb. The road bike and e-bike only hop about 10 centimetres, so steer around curbs on those. The moped cannot hop at all, so you need to ride around curbs and potholes.
+
+Double tap right at a ramp's lip to launch into a jump and earn airtime points.
 
 ## Hops and jumps
 
@@ -80,6 +92,14 @@ The mountain bike rides on knobbly tyres that roll through potholes, hop curbs a
 
 Riverside's wet streets give your brakes less grip, so you need more room to stop. Old Town's cobbles slow down bikes with thin road tyres.
 
+## Status, hint and call-outs on a touch screen
+
+Tap for a quick status check with danger first: any close hazard or oncoming car, a flat tyre, then your speed and lane. Tap a second time soon after for the rest, including what else is ahead, your distance from the parked cars or centre line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
+
+Flick right with two fingers to find out what the next hazard is, how soon you will reach it, and what to do. Flick left with two fingers to repeat the last line.
+
+Spoken call-outs, found in Settings from the title or pause menu, controls how often the game names upcoming hazards. Once per session is the default, naming each kind the first time it appears after you start Wicket's. Every time names them all, and Off stays quiet while keeping status and hint available.
+
 ## Status, hint and call-outs
 
 Press S for a quick status check with danger first: any close hazard or oncoming car, a flat tyre, then your speed and lane. Press S a second time right away for the rest, including what else is ahead, your distance from the parked cars or centre line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
@@ -120,6 +140,14 @@ Every course saves your best time on each bike. Ride points reward speed: finish
 
 Every player rides the exact same challenge courses. Morning run is a new 700 metre course each day, alternating between the road bike and the BMX by weekday. Rush hour is a new 1200 metre course every Monday in heavy traffic. Cross-town ride is a new 2200 metre course every month with 3 junction turns. Your best ride points count, and finishing a ride keeps your streak alive. Choosing Leave the challenge from the pause menu does not count.
 
+## Special rides on a touch screen
+
+Two special rides live under Events on the title and open only on their own days. Each saves its own best time and ride points per bike, separate from the regular time trial boards. Once an event closes, Play again on its results screen will not start a new run.
+
+Leaf season ride runs from 17 October to the end of November, and stays locked under Events the rest of the year. It is 1000 metres of autumn Downtown, identical all season for every rider, with leaf piles sitting in the middle of the bike lane. Each pile signals its spot once the hazards ahead of it are behind you. Ride through a pile for 1000 ride points; leaf piles are never hazards, and hopping goes right over them. The status tap counts the piles you have hit, and the hint names the next one.
+
+Car-free Sunday opens on the third Sunday of every month with a 1200 metre course seeded from that day's date, shared by every rider, on streets closed to cars. On other days it stays locked under Events and shows when it opens next.
+
 ## Special rides
 
 Two special rides live under Events on the title and open only on their own days. Each saves its own best time and ride points per bike, separate from the regular time trial boards. Once an event closes, Play again on its results screen will not start a new run.
@@ -127,6 +155,23 @@ Two special rides live under Events on the title and open only on their own days
 Leaf season ride runs from 17 October to the end of November, and stays locked under Events the rest of the year. It is 1000 metres of autumn Downtown, identical all season for every rider, with leaf piles sitting in the middle of the bike lane. Each pile signals its spot once the hazards ahead of it are behind you. Ride through a pile for 1000 ride points; leaf piles are never hazards, and hopping goes right over them. S counts the piles you have hit, and H names the next one.
 
 Car-free Sunday opens on the third Sunday of every month with a 1200 metre course seeded from that day's date, shared by every rider, on streets closed to cars. On other days it stays locked under Events and shows when it opens next.
+
+## Controls on a touch screen
+
+Every gesture works anywhere on the screen.
+
+- Flick up: start pedalling. On the moped, it opens the throttle.
+- Flick down: stop pedalling and coast.
+- Swipe down and hold: brake.
+- Flick left and flick right: steer a little. Swipe and hold to keep steering.
+- Double tap: hop, or jump at a ramp's lip.
+- Triple tap: sprint while pedalling. Triple tap again to stop.
+- Tap: status. Tap twice for the clock and stamina.
+- Two-finger flick right: hint for the next hazard.
+- Two-finger flick left: repeat the last line.
+- Two-finger flick down: pause.
+- Two-finger flick up: help for this screen.
+- Two-finger tap: stop speech.
 
 ## Controls
 

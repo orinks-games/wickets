@@ -3,6 +3,7 @@
 //! calling once, and you count each flock.
 
 use hearken::text::sentence_start;
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{challenges, Challenge, Pages, Parlor, ParlorAction, Period, Records};
@@ -133,6 +134,7 @@ impl CountScreen {
                         3 => {
                             sound::play(ctx, sound::FOUND);
                             ctx.rumble(hearken::rumble::Effect::bump(0.4));
+                            ctx.haptic(Haptic::Success);
                             format!(
                                 "{size}, exactly right. A flock of {size} {}.",
                                 plural(species.name)
@@ -401,7 +403,9 @@ impl State<Parlor> for CountScreen {
                 Vec::new()
             }
             Some(ParlorAction::Secondary) => {
-                self.say(ctx, "The flocks are still coming. Escape pauses.");
+                let pause =
+                    ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses.");
+                self.say(ctx, format!("The flocks are still coming. {pause}"));
                 Vec::new()
             }
             Some(_) => {
@@ -438,6 +442,10 @@ impl State<Parlor> for CountScreen {
             format!("Points: {}", c.score()),
             format!("Count: {}", c.guess),
         ]
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {

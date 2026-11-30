@@ -1,6 +1,7 @@
 //! The kitchen: a meal cooked by ear, station by station.
 
 use hearken::text::sentence_start;
+use hearken::touch::TouchMode;
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, Leave};
 use parlor_core::score::{DANGER, HURRY};
@@ -761,6 +762,10 @@ impl State<Parlor> for Kitchen {
         "harvest_feast_kitchen"
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         let progress = Progress::load(ctx);
         self.callouts = progress.callouts;
@@ -959,9 +964,11 @@ impl State<Parlor> for Kitchen {
         let head = "Stations this meal";
         let keyed = join(&stations);
         format!(
-            "{title}.{rule} {head}: {keyed}. {left} and {right} move between them, or press a station's number. {p} starts, stirs, flips, bastes or pulls out the dish in front of you: wait until it needs you, then act at once. {up} describes the dish in front of you, {down} reads the recipe card, {t} says what is happening at that station. {s} says what needs you now, again for every station, {r} repeats the last call, {h} says what needs you most. Escape pauses.",
+            "{title}.{rule} {head}: {keyed}. {left} and {right} move between them{jump}. {p} starts, stirs, flips, bastes or pulls out the dish in front of you: wait until it needs you, then act at once. {up} describes the dish in front of you, {down} reads the recipe card, {t} says what is happening at that station. {s} says what needs you now, again for every station, {r} repeats the last call, {h} says what needs you most. {pause}",
             left = sentence_start(&left),
             up = sentence_start(&up),
+            jump = ctx.keys_or_touch(", or press a station's number", ""),
+            pause = ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses."),
         )
     }
 

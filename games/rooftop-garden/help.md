@@ -139,6 +139,26 @@ Reach the goal and the garden celebrates as the challenge finishes. If the days 
 
 Sound check on the title menu plays the gameplay cues and every plant's part in the song.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+- Flick up, down, left or right: step one planter that way. Swipe and hold to keep stepping. Up and down switch rows. Row 1 is the far row ahead of you, and planter 1 is on the left.
+- Double tap: water the plant at your planter, or open your seed packet on empty soil. Watering soil that is already moist waterlogs it.
+- In the seed packet, flick right and left choose a seed, double tap plants it, and a two-finger flick down plants nothing.
+- Triple tap: tend the plant at your planter, picking off aphids first, then harvesting a ripe crop, then pruning leggy stems.
+- Touch and hold: sit on the bench or stand back up. Sitting speeds time up 6 times, and you stand automatically as soon as a plant needs you.
+- Three-finger tap: list every planter, row by row.
+- Three-finger flick up: read open neighbours' requests.
+- Three-finger flick down: pull up a plant and compost it, after asking to confirm.
+- Three-finger flick left: set or move the cold frame onto your current planter, once unlocked.
+- Three-finger flick right: select a plant for the potting bench, once unlocked.
+- Tap: check status, giving what needs you, any rain, and your current planter. Tap again right away for the day, time of day, weather, harmony, and harvests.
+- Two-finger flick left: repeat the last line spoken.
+- Two-finger flick right: get a hint pointing to the nearest job.
+- Two-finger flick down: pause, with Resume, Settings, Help, Back to the title, and Back to the lobby. Your garden saves when you leave.
+- Two-finger flick up: hear what the gestures do on the current screen.
+
 ## Controls
 
 These are the default keys. If you change them in Settings, the game's instructions follow your bindings.

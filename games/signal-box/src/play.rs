@@ -3,6 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, Sound, State, UiSound, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{
@@ -176,9 +177,10 @@ impl Signal {
     /// What to do before the line opens.
     fn open_prompt(&self, ctx: &Ctx<Parlor>) -> String {
         format!(
-            "{} opens the line. {} plays every call with its key.",
+            "{} opens the line. {} plays every call with its {}.",
             sentence_start(&Self::key(ctx, ParlorAction::Primary)),
-            sentence_start(&Self::key(ctx, ParlorAction::Hint))
+            sentence_start(&Self::key(ctx, ParlorAction::Hint)),
+            ctx.keys_or_touch("key", "gesture")
         )
     }
 
@@ -198,14 +200,15 @@ impl Signal {
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         format!(
-            "{} throws the points left and {} the points right. {} raises the signal and {} lowers it. {} rings the bell back. {} speaks the status, {} repeats the call, and Escape pauses.",
+            "{} throws the points left and {} the points right. {} raises the signal and {} lowers it. {} rings the bell back. {} speaks the status, and {} repeats the call. {}",
             sentence_start(&k(ParlorAction::Left)),
             k(ParlorAction::Right),
             sentence_start(&k(ParlorAction::Up)),
             k(ParlorAction::Down),
             sentence_start(&k(ParlorAction::Primary)),
             sentence_start(&k(ParlorAction::Status)),
-            k(ParlorAction::Repeat)
+            k(ParlorAction::Repeat),
+            ctx.keys_or_touch("Escape pauses.", "Flick down with two fingers to pause.")
         )
     }
 
@@ -337,6 +340,7 @@ impl Signal {
                 Ev::Streak { trains, bonus } => {
                     sound::play(ctx, sound::STREAK);
                     ctx.rumble(hearken::rumble::Effect::bump(0.4));
+                    ctx.haptic(Haptic::Success);
                     ctx.say(format!(
                         "{} in a row. Bonus {}.",
                         sentence_start(&trains_words(trains)),
@@ -352,6 +356,7 @@ impl Signal {
                 Ev::NoCall => ctx.say("No call yet."),
                 Ev::Wrong { call, got } => {
                     ctx.play_ui(UiSound::Error);
+                    ctx.haptic(Haptic::Warning);
                     let key = Self::key(ctx, call.action());
                     let wrong = got.word().to_lowercase();
                     let right = call.word();
@@ -361,6 +366,7 @@ impl Signal {
                 Ev::Derailed(miss) => {
                     sound::play(ctx, sound::BRAKE);
                     ctx.rumble(hearken::rumble::Effect::thump(0.6));
+                    ctx.haptic(Haptic::Failure);
                     ctx.say(format!(
                         "{} {}",
                         derailed_words(self.shift.passed),
@@ -371,6 +377,7 @@ impl Signal {
                 Ev::Cleared => {
                     sound::play(ctx, sound::STREAK);
                     ctx.rumble(hearken::rumble::Effect::bump(0.4));
+                    ctx.haptic(Haptic::Success);
                     ctx.say(format!(
                         "Timetable cleared. All {} through.",
                         trains_words(self.shift.passed)
@@ -646,6 +653,10 @@ impl State<Parlor> for Signal {
 
     fn name(&self) -> &'static str {
         PLAY_NAME
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {

@@ -9,6 +9,16 @@ use crate::kitchen::{Kitchen, Mode, Phase};
 use crate::rules::{course, Grade};
 use crate::ID;
 
+/// "press Space" or "double tap", mid-sentence.
+fn press(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
+    let prompt = ctx.control_prompt(action);
+    let mut chars = prompt.chars();
+    match chars.next() {
+        Some(first) => first.to_lowercase().chain(chars).collect(),
+        None => prompt,
+    }
+}
+
 /// The kitchen the lesson cooks in: course 1's saucepan. The lesson ends
 /// as the dish is done, before the meal is served and scored. The helper
 /// never steps in, so sitting idle can't finish the lesson.
@@ -37,11 +47,14 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `kitchen`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, p, h) = (
+    let (l, r, p) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
         k(ParlorAction::Primary),
-        k(ParlorAction::Hint),
+    );
+    let (pp, hh) = (
+        press(ctx, ParlorAction::Primary),
+        sentence_start(&press(ctx, ParlorAction::Hint)),
     );
 
     let begin = kitchen.step(
@@ -50,7 +63,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
     );
 
     let start_text = format!(
-        "The recipe calls out each dish as you cook. Move to its station with {l} and {r}, then press {p} to get it going. Starting before its call is a fumble. Start the cranberries on the left burner."
+        "The recipe calls out each dish as you cook. Move to its station with {l} and {r}, then {pp} to get it going. Starting before its call is a fumble. Start the cranberries on the left burner."
     );
     let start_hold = hold_for(&kitchen, &start_text);
     let start = kitchen
@@ -62,7 +75,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         .start(start_hold);
 
     let tend_text = format!(
-        "When the sauce bubbles up, press {p} to stir right away for a perfect score. Stir it twice, then take it off the heat."
+        "When the sauce bubbles up, {pp} to stir right away for a perfect score. Stir it twice, then take it off the heat."
     );
     let tend_hold = hold_for(&kitchen, &tend_text);
     let tend = kitchen
@@ -87,7 +100,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
     .step(start)
     .step(tend)
     .outro(format!(
-        "Later courses bring in more stations, and you move between them with {l} and {r}. Press {} anytime to find out what needs you most. Choose Play to start course 1.",
-        sentence_start(&h)
+        "Later courses bring in more stations, and you move between them with {l} and {r}. {hh} anytime to find out what needs you most. Choose Play to start course 1."
     ))
 }

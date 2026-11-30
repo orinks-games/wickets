@@ -4,6 +4,19 @@
 
 Step onto the floor at the village ceili, where a live band plays jigs and reels while the caller shouts each move a beat ahead. Hit the matching key right on the beat to keep your streak going, earn stars across four livelier sets, and dance every tune all the way to the final applause.
 
+## The steps on a touch screen
+
+Six steps can appear across the sets, starting simple and building up as you unlock later venues.
+
+- Left: flick left.
+- Right: flick right.
+- Hop: double tap.
+- Turn: triple tap. Turns join the dance in set 2.
+- Forward: flick up.
+- Back: flick down. Forward and back join the dance in set 3.
+
+Before a dance begins, flick right with two fingers to preview every step used in that run along with its call, or dance any step on its own to try it out.
+
 ## The steps
 
 Six steps can appear across the sets, starting simple and building up as you unlock later venues.
@@ -42,6 +55,10 @@ The main game has four sets of three tunes, each set a little faster than the la
 
 Earning at least 1 star on every tune in a set unlocks the next set. Play jumps straight into the first set you have not cleared yet, while Set select lets you dance any set you have unlocked.
 
+## The practice room on a touch screen
+
+The practice room lets you work through any tune from a set you have unlocked at your own pace. Whenever a step arrives on the beat, the music holds and names the step and its gesture, then continues once you dance it. A wrong step names the right one, and nothing is scored.
+
 ## The practice room
 
 The practice room lets you work through any tune from a set you have unlocked at your own pace. Whenever a step arrives on the beat, the music holds and names the step and its key, then continues once you dance it. A wrong key reminds you of the right one, and nothing is scored.
@@ -79,6 +96,21 @@ The caller is a recorded voice woven into the music. If you want the game to spe
 ## Pausing
 
 Press Escape any time to pause and hold the music. When you resume, three count-in beats bring you right back in where you left off.
+
+## Controls on a touch screen
+
+- Flick left: dance left.
+- Flick right: dance right.
+- Double tap: hop, or start the dance before the music begins.
+- Triple tap: turn.
+- Flick up: dance forward.
+- Flick down: dance back.
+- Tap: report the bar, score, streak, and luck during Saint Patrick's week; tap again for the tune name and step breakdown.
+- Two-finger flick left: repeat and replay the last call.
+- Two-finger flick right: before a dance, preview every step with its call; during a dance, name the next step, its gesture, and how many beats away it is.
+- Two-finger flick up: open help for the current screen.
+- Two-finger tap: stop speech.
+- Two-finger flick down: pause the dance, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
 
 ## Controls
 

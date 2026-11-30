@@ -9,6 +9,7 @@ use hearken::text::sentence_start;
 use hearken::{Bus, Ctx, InputEvent, Sound, State};
 use parlor_core::{Pace, Pages, Parlor, ParlorAction, Rng};
 
+use crate::touch::WRAP_GESTURE;
 use crate::challenge::{self, Part};
 use crate::desk::{Shake, Stack, StackSpec, Wrapped, STACKS};
 use crate::desk_music::Conductor;
@@ -44,6 +45,8 @@ pub struct DeskRun {
     rng: Rng,
     /// Seconds Space has been held on this press, while it is held.
     held: Option<f64>,
+    /// The wrap gesture is held on the touch screen.
+    touch_wrap: bool,
     /// The wrapping paper's sound, while wrapping.
     paper: Sound,
     /// "It sounds like a squish." waits for the shake to finish.
@@ -93,6 +96,7 @@ impl DeskRun {
             phase: Phase::Briefing,
             rng,
             held: None,
+            touch_wrap: false,
             paper: Sound::NONE,
             pending: None,
             told_straw: false,
@@ -186,12 +190,12 @@ impl DeskRun {
             spec.level, spec.letters, spec.boxes
         );
         if spec.level == 1 || self.mode.is_story() {
-            text.push_str(&format!(
+            text.push_str(&crate::touch::words(ctx, format!(
                 " {} and {} walk the shelf. {} shakes a box. Hold {primary} to wrap it for the letter.",
                 sentence_start(&Self::name(ctx, ParlorAction::Left)),
                 Self::name(ctx, ParlorAction::Right),
                 sentence_start(&primary),
-            ));
+            )));
         }
         if spec.level == 3 && !spec.straw {
             text.push_str(" From now on, the letters do not say how each wish sounds.");
@@ -348,7 +352,7 @@ impl DeskRun {
     /// Runs a held Space: the paper starts, then the ribbon snaps.
     fn follow_hold(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) {
         let Some(t) = self.held else { return };
-        if !ctx.action_held(ParlorAction::Primary) {
+        if !ctx.action_held(ParlorAction::Primary) && !self.touch_wrap {
             self.cancel_wrap(ctx, true);
             return;
         }
@@ -628,17 +632,21 @@ impl DeskRun {
                 sentence_start(&p),
                 Self::name(ctx, ParlorAction::Repeat)
             ),
-            Phase::Playing => format!(
+            Phase::Playing => crate::touch::words(ctx, format!(
                 "{} and {} walk the shelf. {} shakes, hold it to wrap. F1 explains the keys.",
                 sentence_start(&Self::name(ctx, ParlorAction::Left)),
                 Self::name(ctx, ParlorAction::Right),
                 sentence_start(&p)
-            ),
+            )),
         }
     }
 }
 
 impl State<Parlor> for DeskRun {
+    fn touch_mode(&self) -> hearken::touch::TouchMode {
+        hearken::touch::TouchMode::Play
+    }
+
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
@@ -681,6 +689,22 @@ impl State<Parlor> for DeskRun {
         if event.is_repeat() {
             return;
         }
+        if let InputEvent::GestureEnd { gesture } = event {
+            if *gesture == WRAP_GESTURE {
+                self.touch_wrap = false;
+            }
+            return;
+        }
+        if event.as_gesture() == Some(WRAP_GESTURE) {
+            if self.phase == Phase::Playing {
+                self.shake(ctx);
+                if !self.stack.here().gone {
+                    self.held = Some(0.0);
+                    self.touch_wrap = true;
+                }
+            }
+            return;
+        }
         let action = ctx.action_for(event);
         let Some(action) = action else {
             match event.pressed() {
@@ -696,7 +720,7 @@ impl State<Parlor> for DeskRun {
             }
             return;
         };
-        if event.pressed().is_none() {
+        if event.pressed().is_none() && event.as_gesture().is_none() {
             return;
         }
         match (self.phase, action) {
@@ -803,13 +827,13 @@ impl State<Parlor> for DeskRun {
     fn help(&self, ctx: &Ctx<Parlor>) -> String {
         let n = |a| ctx.control_name(a);
         match self.phase {
-            Phase::Briefing => format!(
+            Phase::Briefing => crate::touch::words(ctx, format!(
                 "Wish Desk briefing. {} opens the first letter. {} repeats the briefing, {} speaks the stack, Escape pauses.",
                 sentence_start(&n(ParlorAction::Primary)),
                 sentence_start(&n(ParlorAction::Repeat)),
                 n(ParlorAction::Status)
-            ),
-            Phase::Playing => format!(
+            )),
+            Phase::Playing => crate::touch::words(ctx, format!(
                 "Wish Desk. {} and {} walk the shelf, {} and {} jump to its ends. {} shakes the box in front of you. Hold {} to wrap it for the letter, until it is wrapped; let go sooner to stop. {} reads the letter again, {} says where you are, {} gives a hint at half points. Escape pauses.",
                 sentence_start(&n(ParlorAction::Left)),
                 n(ParlorAction::Right),
@@ -820,7 +844,7 @@ impl State<Parlor> for DeskRun {
                 sentence_start(&n(ParlorAction::Repeat)),
                 sentence_start(&n(ParlorAction::Status)),
                 sentence_start(&n(ParlorAction::Hint))
-            ),
+            )),
         }
     }
 

@@ -27,15 +27,18 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `pantry`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, u, d, p, t, s, h) = (
+    let (l, r, u, d, h) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
         k(ParlorAction::Up),
         k(ParlorAction::Down),
-        k(ParlorAction::Primary),
-        k(ParlorAction::Secondary),
-        k(ParlorAction::Status),
         k(ParlorAction::Hint),
+    );
+    let prompt = |a| ctx.control_prompt(a);
+    let (sniff, freeze_now, check) = (
+        prompt(ParlorAction::Primary),
+        prompt(ParlorAction::Secondary),
+        prompt(ParlorAction::Status),
     );
     // How long the cat wanders off the scent while the freeze step is read.
     const LESSON_GRACE_MS: u32 = 8000;
@@ -46,7 +49,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
 
     let crumbs = pantry.step(
         format!(
-            "Move one cell at a time with {l}, {r}, {u}, and {d}. Press {p} to sniff out the nearest crumbs, or {h} to point toward a safe crumb. Go eat {CRUMBS} crumbs."
+            "Move one cell at a time with {l}, {r}, {u}, and {d}. {sniff} to sniff out the nearest crumbs, or {h} to point toward a safe crumb. Go eat {CRUMBS} crumbs."
         ),
         |p: &Play, _| {
             (p.run.eaten >= CRUMBS).then(|| {
@@ -57,7 +60,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
 
     let freeze = pantry.step(
         format!(
-            "Track the cat as it prowls nearby; a short warning means it is within 2 steps. In a real run, getting caught costs a whisker. Press {t} to freeze in place for 3 seconds so the nearest cat loses your scent. Try freezing now."
+            "Track the cat as it prowls nearby; a short warning means it is within 2 steps. In a real run, getting caught costs a whisker. {freeze_now} to freeze in place for 3 seconds so the nearest cat loses your scent. Try freezing now."
         ),
         move |p: &Play, _| {
             // The game keeps quiet on this step, so the line is said once.
@@ -92,6 +95,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
     .step(crumbs)
     .step(freeze)
     .outro(format!(
-        "The ginger cat chases straight after you, while the tabby wanders until you get close. Press {s} whenever you want to check where every cat is."
+        "The ginger cat chases straight after you, while the tabby wanders until you get close. {check} whenever you want to check where every cat is."
     ))
 }

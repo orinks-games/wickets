@@ -32,9 +32,14 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
         k(ParlorAction::Status),
         sentence_start(&k(ParlorAction::Hint)),
     );
+    let paddle = if ctx.uses_touch() {
+        "Swipe left or right and hold to paddle across the stream.".to_string()
+    } else {
+        format!("Hold {l} or {r} to paddle across the stream.")
+    };
     let catch = water.step(
         format!(
-            "{} launches your boat. Hold {l} or {r} to paddle across the stream. A petal is floating toward you, so steer until it is straight ahead as it reaches you.",
+            "{} launches your boat. {paddle} A petal is floating toward you, so steer until it is straight ahead as it reaches you.",
             sentence_start(&go)
         ),
         |s: &RunScreen, _| (s.run.caught >= 1).then(|| "Caught.".to_string()),

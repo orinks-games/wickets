@@ -1,6 +1,7 @@
 //! Tuning a rank of the Echo's pipes: the play screen.
 
 use hearken::text::sentence_start;
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Period, ScoreResult};
@@ -113,7 +114,7 @@ impl Tuning {
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         format!(
-            "{} and {} raise and lower the pipe, and {} sets it once the wobble is still. {} and {} step down and up the rank. {} plays the true note alone, {} checks your status, {} repeats the pipe, {} tells you which way it is out, and Escape pauses.",
+            "{} and {} raise and lower the pipe, and {} sets it once the wobble is still. {} and {} step down and up the rank. {} plays the true note alone, {} checks your status, {} repeats the pipe, {} tells you which way it is out. {}",
             sentence_start(&k(ParlorAction::Up)),
             k(ParlorAction::Down),
             sentence_start(&k(ParlorAction::Primary)),
@@ -122,7 +123,8 @@ impl Tuning {
             sentence_start(&k(ParlorAction::Secondary)),
             k(ParlorAction::Status),
             k(ParlorAction::Repeat),
-            k(ParlorAction::Hint)
+            k(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses.")
         )
     }
 
@@ -250,6 +252,7 @@ impl Tuning {
                 Ev::InTune { points, .. } => {
                     sound::play(ctx, sound::IN_TUNE);
                     ctx.rumble(hearken::rumble::Effect::tap());
+                    ctx.haptic(Haptic::Success);
                     if self.mode == Mode::Practice {
                         ctx.say("In tune.");
                     } else {
@@ -262,6 +265,7 @@ impl Tuning {
                 Ev::NotYet { near } => {
                     sound::play(ctx, sound::NOT_YET);
                     ctx.rumble(hearken::rumble::Effect::tap());
+                    ctx.haptic(Haptic::Warning);
                     let line = if near {
                         "Nearly. The wobble is slow, but it is still there."
                     } else {
@@ -442,6 +446,10 @@ impl State<Parlor> for Tuning {
         PLAY_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         sound::cellar_bed(ctx);
         self.sound_pipe(ctx);
@@ -454,7 +462,11 @@ impl State<Parlor> for Tuning {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            let more = ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "A two-finger flick up lists the controls.",
+            );
+            ctx.say_queued(more);
         }
     }
 

@@ -1,6 +1,7 @@
 //! The play screens: a night under the stars, and a meteor watch.
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
 use parlor_core::challenges::today;
 use parlor_core::menus::{self, labels, Back, Leave, Results};
@@ -44,6 +45,37 @@ fn night_seed(date: Date, n: u32) -> u64 {
 /// Seconds a first Enter waits for the second that heads home.
 pub const HOME_WINDOW: f64 = 4.0;
 
+/// Touch and hold: the gesture that heads home, twice, as Enter does on a
+/// keyboard.
+pub const HOME: Gesture = Gesture::TOUCH_AND_HOLD;
+
+/// Whether `event` is the home control: Enter, or a touch and hold.
+pub fn is_home(event: &InputEvent) -> bool {
+    matches!(
+        event,
+        InputEvent::KeyDown {
+            key: Key::Return | Key::KpEnter,
+            repeat: false,
+            ..
+        } | InputEvent::Gesture {
+            gesture: HOME,
+            repeat: false,
+        }
+    )
+}
+
+/// "Enter twice heads home.", or its gesture on a touch screen.
+fn home_words(ctx: &Ctx<Parlor>, text: String) -> String {
+    if ctx.uses_touch() {
+        text.replace(
+            "Enter twice heads home.",
+            "Touch and hold twice to head home.",
+        )
+    } else {
+        text
+    }
+}
+
 /// Enter twice heads home, so a double tap from the title does not end
 /// the night at once.
 #[derive(Default)]
@@ -60,7 +92,10 @@ impl HomeKey {
             return true;
         }
         self.armed = HOME_WINDOW;
-        ctx.say("Enter again heads home.");
+        ctx.say(ctx.keys_or_touch(
+            "Enter again heads home.",
+            "Touch and hold again to head home.",
+        ));
         false
     }
 
@@ -171,9 +206,15 @@ impl NightScreen {
             "{} and {r} sweep the listening point round the sky, {u} and {d} raise and lower it. {p} traces the star you rest on. {h} gives a hint, {t} the guide tone. {s} says where you are, twice for more, {rep} repeats. {}",
             sentence_start(&l),
             if tutorial {
-                "Escape leaves the tutorial."
+                ctx.keys_or_touch(
+                    "Escape leaves the tutorial.",
+                    "A two-finger flick down leaves the tutorial.",
+                )
             } else {
-                "Enter twice heads home, Escape pauses."
+                ctx.keys_or_touch(
+                    "Enter twice heads home, Escape pauses.",
+                    "Touch and hold twice to head home, flick down with two fingers to pause.",
+                )
             }
         )
     }
@@ -223,9 +264,10 @@ impl NightScreen {
                         ctx.rumble(effect);
                     }
                 }
-                Cue::Say(text) => self.say(ctx, text),
-                Cue::Queue(text) => self.queue(ctx, text),
+                Cue::Say(text) => self.say(ctx, home_words(ctx, text)),
+                Cue::Queue(text) => self.queue(ctx, home_words(ctx, text)),
                 Cue::Traced(c) => {
+                    ctx.haptic(Haptic::Success);
                     ctx.audio
                         .play(&sound::motif(CONSTELLATIONS[c].id), Bus::MUSIC);
                     let mut journal = Journal::load(ctx);
@@ -378,6 +420,10 @@ impl State<Parlor> for NightScreen {
         NIGHT_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         sound::hill(ctx, self.night.season());
         let intro = self.intro();
@@ -401,7 +447,13 @@ impl State<Parlor> for NightScreen {
         if self.tutorial || !known {
             extra.push(NightScreen::controls(ctx, self.tutorial));
         } else {
-            extra.push("F1 lists the controls.".to_string());
+            extra.push(
+                ctx.keys_or_touch(
+                    "F1 lists the controls.",
+                    "A two-finger flick up lists the controls.",
+                )
+                .to_string(),
+            );
         }
         let text = extra.join(" ");
         self.queue(ctx, text);
@@ -465,15 +517,8 @@ impl State<Parlor> for NightScreen {
                 return;
             }
             None => {
-                if let InputEvent::KeyDown {
-                    key: Key::Return | Key::KpEnter,
-                    repeat: false,
-                    ..
-                } = event
-                {
-                    if self.home.press(ctx) {
-                        self.finish(ctx);
-                    }
+                if is_home(event) && self.home.press(ctx) {
+                    self.finish(ctx);
                 }
                 return;
             }
@@ -578,8 +623,12 @@ impl ShowerScreen {
         let t = ctx.control_name(ParlorAction::Secondary);
         let s = ctx.control_name(ParlorAction::Status);
         format!(
-            "{} makes a wish while a shooting star passes. {t} tells the shower's story, {s} counts your wishes. Enter twice heads home, Escape pauses.",
-            sentence_start(&p)
+            "{} makes a wish while a shooting star passes. {t} tells the shower's story, {s} counts your wishes. {}",
+            sentence_start(&p),
+            ctx.keys_or_touch(
+                "Enter twice heads home, Escape pauses.",
+                "Touch and hold twice to head home, flick down with two fingers to pause.",
+            )
         )
     }
 
@@ -723,6 +772,10 @@ impl State<Parlor> for ShowerScreen {
         SHOWER_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         sound::hill(ctx, almanac::sky_season(self.date));
         ctx.audio.play_music(Some(sound::MUSIC_SHOWER), true);
@@ -736,7 +789,10 @@ impl State<Parlor> for ShowerScreen {
         // The tutorial never teaches wishes or Tab, so only a past watch counts.
         let known = Journal::load(ctx).watches > 0;
         if known {
-            ctx.say_queued("F1 lists the controls.");
+            ctx.say_queued(ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "A two-finger flick up lists the controls.",
+            ));
         } else {
             ctx.say_queued(ShowerScreen::controls(ctx));
         }
@@ -791,7 +847,7 @@ impl State<Parlor> for ShowerScreen {
                 }
             }
             Some(ParlorAction::Hint) => {
-                let p = ctx.control_name(ParlorAction::Primary);
+                let p = ctx.control_prompt(ParlorAction::Primary);
                 let often = if self.tonight.is_peak() {
                     "every few seconds"
                 } else {
@@ -799,7 +855,7 @@ impl State<Parlor> for ShowerScreen {
                 };
                 self.say(
                     ctx,
-                    format!("Shooting stars come {often} tonight. Press {p} while one passes."),
+                    format!("Shooting stars come {often} tonight. {p} while one passes."),
                 );
             }
             Some(_) => {
@@ -807,14 +863,8 @@ impl State<Parlor> for ShowerScreen {
                 self.say(ctx, "No need to move: you watch the whole sky.".to_string());
             }
             None => {
-                if let InputEvent::KeyDown {
-                    key: Key::Return | Key::KpEnter,
-                    ..
-                } = event
-                {
-                    if self.home.press(ctx) {
-                        self.finish(ctx);
-                    }
+                if is_home(event) && self.home.press(ctx) {
+                    self.finish(ctx);
                 }
             }
         }

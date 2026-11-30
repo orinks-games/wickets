@@ -22,6 +22,7 @@ pub mod sort_run;
 pub mod sound;
 pub mod soundcheck;
 pub mod title;
+pub mod touch;
 pub mod tutorial;
 
 use std::cell::Cell;

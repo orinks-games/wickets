@@ -3,6 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::score::{DANGER, HURRY};
@@ -267,6 +268,8 @@ impl Haunt {
         let p = ctx.control_name(ParlorAction::Primary);
         let r = sentence_start(&ctx.control_name(ParlorAction::Repeat));
         let t = ctx.control_name(ParlorAction::Secondary);
+        let pl = press(ctx, ParlorAction::Primary);
+        let pp = sentence_start(&pl);
         let room = self.run.current();
         let real = room.items.iter().filter(|i| !i.mimic).count();
         let decoys = if full && real > room.puzzle.wanted().len() {
@@ -276,7 +279,7 @@ impl Haunt {
         };
         match (room.puzzle, full) {
             (Puzzle::Find(item), true) => format!(
-                "Find the {}: {}. Press {p} on it.{decoys}",
+                "Find the {}: {}. {pp} on it.{decoys}",
                 item.name(),
                 item.sound()
             ),
@@ -284,18 +287,18 @@ impl Haunt {
                 format!("Find the {}: {}.", item.name(), item.sound())
             }
             (Puzzle::Match(_), true) => format!(
-                "Match the phonograph's sound: press {p} on the thing that makes it. {r} replays it.{decoys}"
+                "Match the phonograph's sound: {pl} on the thing that makes it. {r} replays it.{decoys}"
             ),
             (Puzzle::Match(_), false) => format!("Match the phonograph. {r} replays it."),
             (Puzzle::Riddle(item), true) => format!(
-                "A riddle. {} Press {p} on the answer. {r} repeats it.{decoys}",
+                "A riddle. {} {pp} on the answer. {r} repeats it.{decoys}",
                 item.riddle()
             ),
             (Puzzle::Riddle(item), false) => {
                 format!("A riddle. {} {r} repeats it.", item.riddle())
             }
             (Puzzle::Missing(_), true) => format!(
-                "The phonograph plays every sound here but one. Press {p} on the missing one. {r} replays it.{decoys}"
+                "The phonograph plays every sound here but one. {pp} on the missing one. {r} replays it.{decoys}"
             ),
             (Puzzle::Missing(_), false) => {
                 format!("Find the missing sound. {r} replays the phonograph.")
@@ -314,7 +317,7 @@ impl Haunt {
                 let which = if room.stage > 0 {
                     format!(" {} of {n} found.", room.stage)
                 } else if full {
-                    format!(" Press {p} on each thing in turn. Wrong order costs time.")
+                    format!(" {pp} on each thing in turn. Wrong order costs time.")
                 } else {
                     String::new()
                 };
@@ -835,9 +838,9 @@ impl Haunt {
                     sound::play(ctx, sound::DOOR_LOCKED);
                     ctx.rumble(hearken::rumble::Effect::bump(0.2));
                     ctx.say(if stairs {
-                        "Stairs barred in practice."
+                        "Stairs barred in practice.".to_string()
                     } else {
-                        "Not yet. F1 says what the lesson asks."
+                        not_yet(ctx)
                     });
                 }
                 Ev::DoorShut => {
@@ -953,9 +956,9 @@ impl Haunt {
                             sound::play(ctx, sound::DOOR_LOCKED);
                             ctx.rumble(hearken::rumble::Effect::bump(0.2));
                             ctx.say(if self.run.room + 1 == self.run.rooms.len() {
-                                "Stairs barred in practice."
+                                "Stairs barred in practice.".to_string()
                             } else {
-                                "Not yet. F1 says what the lesson asks."
+                                not_yet(ctx)
                             });
                         }
                         ExitState::Sealed | ExitState::Locked => {
@@ -1329,7 +1332,7 @@ impl Haunt {
                         } else {
                             String::new()
                         };
-                        let leave = leave_words(self.run.mode);
+                        let leave = leave_words_for(ctx, self.run.mode);
                         ctx.push(Pages::new([
                             page,
                             format!(
@@ -1624,6 +1627,38 @@ pub fn after_challenge(period: Period, summary: String, pages: Vec<String>) -> R
     )
 }
 
+/// Lists what you carry on a touch screen, as I does on a keyboard.
+pub const INVENTORY: Gesture = Gesture::TOUCH_AND_HOLD;
+
+/// "press Space" or "double tap", mid-sentence.
+pub fn press(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
+    let prompt = ctx.control_prompt(action);
+    let mut chars = prompt.chars();
+    match chars.next() {
+        Some(first) => first.to_lowercase().chain(chars).collect(),
+        None => prompt,
+    }
+}
+
+/// A lesson step not done yet.
+fn not_yet(ctx: &Ctx<Parlor>) -> String {
+    ctx.keys_or_touch(
+        "Not yet. F1 says what the lesson asks.",
+        "Not yet. A two-finger flick up says what the lesson asks.",
+    )
+    .to_string()
+}
+
+/// [`leave_words`] with the pause control of the device in use.
+pub fn leave_words_for(ctx: &Ctx<Parlor>, mode: Mode) -> String {
+    let words = leave_words(mode);
+    if ctx.uses_touch() {
+        words.replacen("Escape pauses", "A two-finger flick down pauses", 1)
+    } else {
+        words.to_string()
+    }
+}
+
 /// What leaving between floors keeps, for the stairs page.
 pub fn leave_words(mode: Mode) -> &'static str {
     match mode {
@@ -1690,6 +1725,10 @@ impl State<Parlor> for Haunt {
 
     fn name(&self) -> &'static str {
         "haunted_hallways_haunt"
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -1811,7 +1850,9 @@ impl State<Parlor> for Haunt {
                 return;
             }
             None => {
-                if event.pressed() == Some(Key::I) {
+                if event.pressed() == Some(Key::I)
+                    || (event.as_gesture() == Some(INVENTORY) && !event.is_repeat())
+                {
                     self.clock.asked();
                     let text = if self.run.inventory.is_empty() {
                         "You carry nothing.".to_string()
@@ -2055,10 +2096,16 @@ impl State<Parlor> for Haunt {
             "No hints on this floor.".to_string()
         };
         format!(
-            "{challenge}{ghost}{dangers}{now} {arrows} walk one step; you face north. {} picks up or offers, {t} chooses what you hold, I lists what you carry. {} says any danger, the clock, your courage and the way to the exit; press it again for the room, the puzzle and where you stand. {} repeats the room's clue. {hint} Escape pauses.",
+            "{challenge}{ghost}{dangers}{now} {arrows} walk one step; you face north. {} picks up or offers, {t} chooses what you hold, {inv}. {} says any danger, the clock, your courage and the way to the exit; {again} for the room, the puzzle and where you stand. {} repeats the room's clue. {hint} {pause}",
             sentence_start(&p),
             sentence_start(&s),
             sentence_start(&r),
+            inv = ctx.keys_or_touch(
+                "I lists what you carry",
+                &format!("{} lists what you carry", INVENTORY.spoken())
+            ),
+            again = ctx.keys_or_touch("press it again", "tap again"),
+            pause = ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses."),
         )
     }
 

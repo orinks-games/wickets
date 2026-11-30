@@ -84,6 +84,21 @@ Press S during a skate to check nearby hazards, the next lantern's lane, whether
 
 Open Sound check from the title to preview the lanterns, obstacles, your partner, and spin cues. Select any row to play the cue in its place on the ice.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+- Double tap: push off.
+- Swipe and hold left or right: lean across the ice while your finger stays down.
+- Flick left or flick right: move one lane.
+- Touch and hold: wind a spin. Lift your finger once it is ready.
+- Tap: check your status. Tap again right away for your score, line, and snow depth.
+- Two-finger flick right: get a hint on which way to lean. Before pushing off, it previews what you will meet on the ice.
+- Two-finger flick left: repeat the last spoken line.
+- Two-finger flick up: check what the gestures do on the current screen.
+- Two-finger flick down: pause the skate.
+- Two-finger tap: stop speech.
+
 ## Controls
 
 These are the default keys. If you change them in Settings, the game's instructions follow your bindings.

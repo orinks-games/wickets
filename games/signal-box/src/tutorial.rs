@@ -33,6 +33,11 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>) -> Lesson {
         k(ParlorAction::Status),
         k(ParlorAction::Repeat),
     );
+    let (key, press) = if ctx.uses_touch() {
+        ("gesture", "Try each gesture")
+    } else {
+        ("key", "Press each key")
+    };
     let keys: Vec<String> = Call::ALL
         .iter()
         .map(|c| format!("{} {}", sentence_start(&k(c.action())), c.deed()))
@@ -40,7 +45,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>) -> Lesson {
 
     let calls = Step::each(
         format!(
-            "There are five dispatcher calls, and each one has its own key. {}. Press each key to try out its call.",
+            "There are five dispatcher calls, and each one has its own {key}. {}. {press} to try out its call.",
             keys.join(". ")
         ),
         Call::ALL
@@ -58,7 +63,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>) -> Lesson {
 
     let trains = room.step(
         format!(
-            "Now you are in the practice room, where there is no clock. {} opens the line. Match each dispatcher call with its key. {} repeats the call whenever you need it. Send {TRAINS} trains through.",
+            "Now you are in the practice room, where there is no clock. {} opens the line. Match each dispatcher call with its {key}. {} repeats the call whenever you need it. Send {TRAINS} trains through.",
             sentence_start(&p),
             sentence_start(&rep)
         ),
