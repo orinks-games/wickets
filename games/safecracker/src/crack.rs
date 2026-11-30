@@ -492,6 +492,11 @@ impl Crack {
                 }
                 Ev::FalseGate => {
                     self.later(wait, sound::FALSE_GATE, self.run.spec.clunk * GATE_VOLUME);
+                    // A false gate feels like a real one, so the pad gives
+                    // nothing away.
+                    ctx.rumble(hearken::rumble::Effect::bump(
+                        0.5 * f64::from(self.run.spec.clunk),
+                    ));
                     wait += 0.25;
                     if self.teaching(3) && self.first("false") {
                         ctx.say("A false gate. Ignore it.");
