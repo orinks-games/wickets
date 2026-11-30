@@ -932,8 +932,10 @@ fn the_tutorial_launches_one_boom() {
     );
     // The lesson's own step speaks on the turn, not the show's line too.
     assert!(!spoke(&h, "Your turn. Press Space for your count-in"));
+    // Enter is not taught here: it says nothing.
+    h.clear();
     h.press(Key::Return);
-    assert_eq!(last(&h), "Launch the boom first, with 1 or Space.");
+    assert!(h.spoken().is_empty(), "{:?}", h.spoken());
     h.press(Key::Space);
     // The count in, then the boom a second after the go.
     for _ in 0..(60 * 5 / 2) {
@@ -946,9 +948,10 @@ fn the_tutorial_launches_one_boom() {
         h.spoken()
     );
     assert!(spoke(&h, "Press 2 for a crackle"), "{:?}", h.spoken());
-    // Enter waits until every firework has gone up.
+    // Enter is taught only once every firework has gone up.
+    h.clear();
     h.press(Key::Return);
-    assert_eq!(last(&h), "Launch each firework first.");
+    assert!(h.spoken().is_empty(), "{:?}", h.spoken());
     h.press(Key::Num2);
     assert!(spoke(&h, "Press 3 for a whistle"), "{:?}", h.spoken());
     h.press(Key::Num3);

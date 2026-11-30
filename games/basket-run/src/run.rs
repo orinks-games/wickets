@@ -152,6 +152,9 @@ pub struct RunScreen {
     time_note: Option<String>,
     intro_pending: Vec<Kind>,
     introducing: Option<Kind>,
+    /// In the tutorial, a new kind is explained in a line, not a page that
+    /// stops the lesson, and the egg not at all: the lesson teaches it.
+    pub in_lesson: bool,
     frozen: bool,
     summary: Option<String>,
     /// The ending in a few words, for the results' spoken title.
@@ -190,6 +193,7 @@ impl RunScreen {
             time_note: None,
             intro_pending: Vec::new(),
             introducing: None,
+            in_lesson: false,
             frozen: false,
             summary: None,
             headline: None,
@@ -368,6 +372,14 @@ impl RunScreen {
                 self.hold_next();
                 ctx.audio.play(sound::READY, Bus::EFFECTS);
                 ctx.say_queued("Go.");
+            }
+            Event::Introduce(kind) if self.in_lesson => {
+                if kind != Kind::Egg {
+                    ctx.say_queued(introduction(kind));
+                }
+                let mut progress = Progress::load(ctx);
+                progress.meet(kind);
+                progress.save(ctx);
             }
             Event::Introduce(kind) => {
                 self.intro_pending.push(kind);

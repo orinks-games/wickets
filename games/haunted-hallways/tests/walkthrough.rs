@@ -258,43 +258,23 @@ fn the_practice_house_holds_each_door_until_its_lesson_is_done() {
         }
     };
 
-    // The foyer, solved before the walking and status steps are done:
-    // its door stays held, and walking, Space and S all say so.
-    solve(&mut h, &house);
-    assert_eq!(house.with(|x| x.run.exit_state()), ExitState::Held);
-    let room = house.with(|x| x.run.current().clone());
-    walk(&mut h, &house, room.inside(room.exit));
-    h.clear();
-    h.press(key_for(room.exit.side));
-    assert!(
-        spoke(&h, "Not yet. F1 says what the lesson asks."),
-        "{:?}",
-        h.spoken()
-    );
-    assert_eq!(house.with(|x| x.run.room), 0);
+    // The foyer: Space is not taught before the find step, so it says
+    // nothing and solves nothing until then.
     h.clear();
     h.press(Key::Space);
-    assert!(spoke(&h, "Not yet."), "{:?}", h.spoken());
-    assert!(!spoke(&h, "Open."), "{:?}", h.spoken());
-    h.clear();
-    h.press(Key::S);
-    assert!(
-        spoke(&h, "Exit door held for the lesson"),
-        "{:?}",
-        h.spoken()
-    );
-
-    // Status twice finishes the walking and status steps, the find step
-    // sees the solved room, and the door opens.
+    assert!(h.spoken().is_empty(), "{:?}", h.spoken());
+    assert!(!house.with(|x| x.run.current().solved));
+    // Walking to the clue finishes the walking step, status twice the
+    // status step, and the find step opens the door.
+    let goal = house.with(|x| x.run.goal());
+    walk(&mut h, &house, goal);
     h.press(Key::S);
     h.press(Key::S);
     wait(&mut h, 0.1);
+    solve(&mut h, &house);
     assert_eq!(house.with(|x| x.run.exit_state()), ExitState::Open);
-    // Past the second-press window, S starts again at its first layer.
-    wait(&mut h, 7.0);
-    h.clear();
-    h.press(Key::S);
-    assert!(spoke(&h, "Exit door open"), "{:?}", h.spoken());
+    let room = house.with(|x| x.run.current().clone());
+    walk(&mut h, &house, room.inside(room.exit));
     h.press(key_for(room.exit.side));
     assert_eq!(house.with(|x| x.run.room), 1);
 

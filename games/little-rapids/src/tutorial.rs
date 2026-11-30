@@ -18,7 +18,10 @@ pub fn water() -> Live<RunScreen> {
         mode: Mode::Practice,
         seed: Some(7),
     };
-    Live::new(RunScreen::new(launch, None))
+    let mut screen = RunScreen::new(launch, None);
+    // The boat waits for the start key the lesson teaches.
+    screen.run.wait_for_start = true;
+    Live::new(screen)
 }
 
 pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
@@ -49,7 +52,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
                 "{} launches your boat. {paddle} Lapping water means a bank is close on that side. A petal is a soft bell that rises in pitch as it floats up to you. Steer until it is straight ahead as it reaches you.",
                 sentence_start(&go)
             ),
-            |s: &RunScreen, _| (s.run.caught >= 1).then(|| "Caught.".to_string()),
+            {
+                let mut missed = 0;
+                move |s: &RunScreen, ctx: &mut Ctx<Parlor>| {
+                    if s.run.caught >= 1 {
+                        return Some("Caught.".to_string());
+                    }
+                    if s.run.offered > missed {
+                        missed = s.run.offered;
+                        ctx.say_queued("Missed. Steer until the next petal's bell is straight ahead as it reaches you.");
+                    }
+                    None
+                }
+            },
         )
         .start(move |_| offset.with_mut(|s| s.run.x = -2.2))
         .teaches(&[ParlorAction::Primary, ParlorAction::Left, ParlorAction::Right]);

@@ -238,8 +238,8 @@ impl Step {
         self
     }
     /// The controls this step teaches. Once any step of a lesson names
-    /// what it teaches, only the controls the lesson teaches work in it,
-    /// and any other key is silent: a key the tutorial is not about does
+    /// what it teaches, only the controls taught so far work in it, and
+    /// any other key is silent: a key the lesson has not reached does
     /// nothing. Escape and F1 always work. [`Step::press`] and
     /// [`Step::each`] count their own controls as taught.
     pub fn teaches(mut self, actions: &[ParlorAction]) -> Step {
@@ -673,15 +673,15 @@ impl Lesson {
         self.steps.iter().any(|s| s.declares)
     }
 
-    /// Whether this press is for a control or key the lesson teaches. Releases,
+    /// Whether this press is for a control or key taught so far. Releases,
     /// sticks and the game's own gestures always go through.
     fn taught(&self, ctx: &Ctx<Parlor>, event: &InputEvent) -> bool {
         if !self.limits_keys() {
             return true;
         }
-        // Any step's keys: a key the lesson teaches later still works, so
-        // a player who knows the game is not held back.
-        let upto = &self.steps;
+        // Only what the lesson has taught so far: a key a later step
+        // teaches stays silent until then, so the player goes step by step.
+        let upto = &self.steps[..=self.at.min(self.steps.len() - 1)];
         if let Some(action) = ctx.action_for(event) {
             return upto.iter().any(|s| s.teaches.contains(&action));
         }

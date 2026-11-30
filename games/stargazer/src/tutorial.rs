@@ -44,8 +44,15 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
             sentence_start(&l),
             sentence_start(&h)
         ),
-        |s: &NightScreen, _| {
+        {
+            // The night may open on a star: only a star the player moves
+            // onto counts.
+            let mut start = None;
+            move |s: &NightScreen, _| {
             let n = &s.night;
+            if *start.get_or_insert(n.point()) == n.point() {
+                return None;
+            }
             // A faint star counts: it chimes like any other, and the
             // trace step says which stars belong to a pattern.
             match n.sky.object_at(n.point()).map(|o| o.body) {
@@ -57,6 +64,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
                         .to_string(),
                 ),
                 _ => None,
+            }
             }
         },
     )

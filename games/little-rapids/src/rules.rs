@@ -678,6 +678,8 @@ pub struct Run {
     pub introduce: bool,
     /// The best to beat, for the new best line.
     pub best: Option<u64>,
+    /// The lead-in waits for the start key, as the tutorial does.
+    pub wait_for_start: bool,
     said_best: bool,
     events: Vec<Event>,
 }
@@ -725,6 +727,7 @@ impl Run {
             met: Vec::new(),
             introduce: false,
             best: None,
+            wait_for_start: false,
             said_best: false,
             events: Vec::new(),
         };
@@ -1351,6 +1354,7 @@ impl Run {
     /// Advances the run by `dt` seconds.
     pub fn update(&mut self, dt: f64) {
         match self.phase {
+            Phase::LeadIn(_) if self.wait_for_start => return,
             Phase::LeadIn(left) => {
                 let left = left - dt;
                 if left <= 0.0 {

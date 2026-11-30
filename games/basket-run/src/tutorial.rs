@@ -15,7 +15,9 @@ pub fn lanes() -> Live<RunScreen> {
         mode: Mode::Practice,
         seed: Some(3),
     };
-    Live::new(RunScreen::new(launch, None))
+    let mut screen = RunScreen::new(launch, None);
+    screen.in_lesson = true;
+    Live::new(screen)
 }
 
 /// The tutorial, naming the player's own controls.

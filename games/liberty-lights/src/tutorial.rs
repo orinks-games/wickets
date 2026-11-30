@@ -96,22 +96,24 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>, done: Rc<Cell<bool>>) -
     )
     .teaches(&[ParlorAction::Primary]);
 
-    let again = sentence_start(&t);
+    let tab = t.clone();
+    let count_in = if touch {
+        sentence_start(&p)
+    } else {
+        format!("Press {p}")
+    };
     let launch = sky
-        .step(launch_prompt, {
-            let mut tries = 0;
-            move |show: &Show, ctx: &mut Ctx<Parlor>| {
-                let n = show.round.launches.len();
-                if n <= tries {
-                    return None;
-                }
-                tries = n;
-                let l = show.round.launches.last()?;
+        .step_mut(launch_prompt, {
+            move |show: &mut Show, ctx: &mut Ctx<Parlor>| {
+                let l = *show.round.launches.first()?;
                 let word = timing_word(l.ms - BOOM_MS);
                 if matches!(word, "poor" | "very poor" | "missed") {
+                    // Back to the start of the turn, for a fresh count-in.
+                    show.round.launches.clear();
+                    show.round.phase = Phase::YourTurn;
                     ctx.say_queued(format!(
-                        "{} timing. Launch it at the same moment the boom went up after the go cue. {again} replays the show.",
-                        sentence_start(word)
+                        "{} timing. Launch it at the same moment the boom went up after the go cue. {count_in} for a new count-in, or {tab} replays the show.",
+                        sentence_start(word),
                     ));
                     return None;
                 }

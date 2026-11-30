@@ -156,6 +156,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 
     let b = Rc::clone(&brew);
     let b2 = Rc::clone(&brew);
+    let p_lift = p.clone();
     let steep = Step::new(
         format!(
             "Sencha likes a 6-second steep. The clock ticks once for each second of steeping. {} checks the steam to tell how strong it is getting, and {p} lifts the leaves out when it is ready, with a drip and a swish.",
@@ -167,6 +168,13 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             match a {
                 ParlorAction::Secondary => Reply::say(format!("You breathe in the steam: {words}.")),
                 ParlorAction::Primary => {
+                    let ready = strength_words(sencha.steep as f64, sencha.steep as f64);
+                    if words != ready && b.service.steeped < sencha.steep as f64 {
+                        // Too soon: the leaves stay in for another try.
+                        return Reply::say(format!(
+                            "Still {words}. Wait until it is {ready}, then {p_lift} lifts the leaves."
+                        ));
+                    }
                     sound::play(ctx, sound::LIFT);
                     let secs = b.service.seconds();
                     b.service.lift();
