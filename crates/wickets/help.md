@@ -13,6 +13,21 @@ Story picks a few games for you each part of the day, and it is the easiest
 place to start. Play holds every game. Each game starts with a short
 tutorial. Controls, the last topic, lists every key.
 
+## Moving around on a touch screen
+
+Gestures work anywhere on the screen.
+
+Flick right or left to move through any menu. Flick up or down with three
+fingers to go to the first or last item. Double tap to pick an item, and
+flick down with two fingers to go back a screen. Tap to read the item again.
+Flick up or down to change a setting.
+
+Flick up with two fingers to read help for wherever you are. Tap with two
+fingers to stop speech right away.
+
+Every game's pause menu ends with Back to the lobby, keeping you inside the
+parlor.
+
 ## Moving around
 
 Use Up and Down to move through any menu, or Home and End to jump straight
@@ -222,6 +237,22 @@ Sound synthesis powered by Klang. Parts of blal1's genny, the procedural sound
 generator that made the game's sounds, are derived from the Klang procedural
 sound library, Copyright 2025 Chris Nash, under the Klang Open License 1.0.
 That licence is the Apache License 2.0 with an attribution requirement.
+
+## Controls on a touch screen
+
+Every game in Wicket's shares the same core gestures.
+
+Flick left, right, up or down: move, aim, or choose.
+Swipe and hold: keep moving.
+Double tap: main action.
+Triple tap: second action.
+Tap: report your status, such as score and lives.
+Flick left with two fingers: repeat the last prompt or pattern.
+Flick right with two fingers: ask for a hint, when the game offers one.
+Flick down with two fingers: pause the game.
+Flick up with two fingers: read help.
+
+Some games add a few gestures of their own, listed in each game's help.
 
 ## Controls
 

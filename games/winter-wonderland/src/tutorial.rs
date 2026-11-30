@@ -104,7 +104,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
             "Next is the Wish Desk, where there is no clock. Children write in for one gift each, and the boxes wait on a shelf in front of you. {} opens the first letter.",
             sentence_start(&p)
         ),
-        |s: &DeskRun, _| s.playing().then(|| "The first letter is open.".to_string()),
+        |s: &DeskRun, _| {
+            s.playing()
+                .then(|| format!("The first letter is open. {}", s.letter_text()))
+        },
     );
     let find = desk.step(
         format!(
@@ -121,9 +124,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
         },
     );
     let wrap = desk.step(
-        format!(
+        crate::touch::words(ctx, format!(
             "Hold {p} to wrap it. Keep holding until it is wrapped. Let go early and nothing is wrapped."
-        ),
+        )),
         |s: &DeskRun, _| {
             (s.stack().answered() >= 1).then(|| "Wrapped and stamped. A wrong box goes back on the shelf and costs points, never time.".to_string())
         },

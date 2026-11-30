@@ -80,6 +80,28 @@ Records tracks the afternoons and evenings you have worked, cups served, perfect
 
 Sound check on the title plays the gameplay cues.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+Flick up or down: move along the shelf. Swipe up or down and hold to keep moving.
+
+Flick left or right: choose a cup.
+
+Double tap: pick the tea, put the kettle on, pour, lift the leaves, pour each cup of a pot, and welcome the next guest.
+
+Triple tap: more detail on the tea, check the kettle up close, or check the steam.
+
+Tap: status, reading the kettle, steep, or cups, or what the guest asked for while you choose. Tap again right away for which guest you are serving, their request, and your coins.
+
+Two-finger flick left: repeat the guest's request.
+
+Two-finger flick right: ask for a hint.
+
+Two-finger flick up: help for what you are doing right now. Two-finger tap stops speech.
+
+Two-finger flick down: pause menu, with Resume, Settings, Help, Back to the title, and Back to the lobby.
+
 ## Controls
 
 Up and Down: move along the shelf.

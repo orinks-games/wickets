@@ -217,7 +217,8 @@ impl Trouble {
                 keys.main
             ),
             Trouble::Lost(n) => format!(
-                "Go into the woods and press Enter to find {n} before supper."
+                "Go into the woods and {} to find {n} before supper.",
+                keys.talk_press
             ),
         }
     }

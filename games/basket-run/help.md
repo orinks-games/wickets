@@ -4,11 +4,23 @@
 
 It is Easter morning, and eggs are tumbling down over the meadow. You run across the lanes catching eggs in your basket, darting back to the cart to bank them before the bell rings, and dodging mud clods and diving bees along the way. Eight rounds grow wider and busier as you go, and you can turn on spoken call-outs if you want every drop announced.
 
+## The meadow and your lanes on a touch screen
+
+The meadow is laid out as a row of lanes, numbered from 1 on the far left. You start with three lanes, then open up to four, and finally five. Flick left or right to move one lane, announcing each lane as you step. You bump the fence at either edge.
+
+Drops come down relative to where you stand: straight ahead means your lane, a little to the left is one lane over, and further to the left is further across the meadow.
+
 ## The meadow and your lanes
 
 The meadow is laid out as a row of lanes, numbered from 1 on the far left. You start with three lanes, then open up to four, and finally five. Left and Right arrows move you one lane at a time, announcing each lane as you step, and you bump the fence at either edge.
 
 Drops come down relative to where you stand: straight ahead means your lane, a little to the left is one lane over, and further to the left is further across the meadow.
+
+## The cart on a touch screen
+
+The cart sits at one edge of the meadow. In the main meadow and the weekly marathon, it is on the left for odd rounds and on the right for even rounds. In endless, daily, festival, and practice modes, it always stays on the left. Triple tap any time to locate the cart and find out how far away it is.
+
+Stand in the cart's lane and double tap to bank your basket. Your eggs roll into the cart and turn into points. A double tap in another lane names the way to the cart.
 
 ## The cart
 
@@ -38,6 +50,18 @@ A regular egg is worth 10 points, and a golden egg is worth 50. Every egg you ca
 Banking a full basket adds a 25 point bonus. Clearing a round earns 50 points times the round number, plus 100 more if not a single egg cracked.
 
 You can toggle Spoken call-outs in Settings, either from the title or from the pause menu during a run. If you play an entire run with call-outs off, everything you bank is worth a tenth more. Turning them back on mid-run ends that bonus for the rest of the run.
+
+## Rounds and the clock on a touch screen
+
+Each round opens with its details, followed by "Go". Nothing falls until the announcement has had time to finish, or you can double tap to start right away. Play pauses whenever a message page opens, such as a first-time introduction or a round summary. Double tap closes it, and tap reads it again.
+
+Each round runs on a clock, with warnings at ten seconds left and on each of the final five seconds. When the bell rings, any eggs still sitting in your basket are lost, so bank in time.
+
+In the meadow, you must bank a target share of each round's eggs, named in the round's opening. Fall short and the run ends. You also start with 3 baskets; lose all three to bee stings and the run ends too.
+
+The meadow runs for eight rounds. Round 2 introduces mud clods and moves the cart to the right edge. Round 3 opens a fourth lane, brings in golden eggs and bees, and upgrades your basket to hold five.
+
+Round 4 starts sending eggs in pairs, one right behind the other in a nearby lane. Round 5 adds a fifth lane and bees that dive straight behind an egg in the same lane, so catch the egg and step aside fast. Each round after that picks up speed.
 
 ## Rounds and the clock
 
@@ -112,6 +136,18 @@ Practice lanes gives you three slow lanes with every kind of drop, introduced th
 ## Results
 
 When a run wraps up, results announce your score, whether you set a new best, and your streak for challenges. From there you can pick Play again or Try again, Hear the results again, or go Back to the title. After a challenge, the first option replays the same challenge and the last returns to the challenges list, just like pressing Escape.
+
+## Controls on a touch screen
+
+- Flick left or right: step one lane.
+- Double tap: bank your basket when you are in the cart's lane, or start a round right away during the opening announcement.
+- Triple tap: ring the cart's bell and report where the cart is.
+- Tap: report your lane, how full your basket is, and the next two drops to land. Tap again right away for the clock, eggs banked and needed, and baskets left, and a third time for your score and streak.
+- Two-finger flick left: repeat the last announcement.
+- Two-finger flick right: get a hint for what to do right now.
+- Two-finger flick up: open help for the current screen.
+- Two-finger tap: stop speech.
+- Two-finger flick down: pause the run, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
 
 ## Controls
 

@@ -6,4 +6,5 @@ mod challenges;
 mod easter;
 mod pacing;
 mod rules;
+mod touch;
 mod walkthrough;

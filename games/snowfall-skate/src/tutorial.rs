@@ -8,7 +8,7 @@ use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 use std::cell::Cell;
 use std::rc::Rc;
 
-use crate::play::{Mode, SkateScreen};
+use crate::play::{Mode, SkateScreen, SPIN_GESTURE};
 use crate::rules::nearest_lane;
 use crate::ID;
 
@@ -32,9 +32,16 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
         k(ParlorAction::Status),
         sentence_start(&k(ParlorAction::Hint)),
     );
+    let touch = ctx.uses_touch();
+    let lean = if touch {
+        "Swipe and hold left or right to lean across the five lanes. A flick moves you one lane."
+            .to_string()
+    } else {
+        format!("Hold {l} or {r} to lean across the five lanes.")
+    };
     let lantern = pond.step(
         format!(
-            "{} pushes off onto the ice. Hold {l} or {r} to lean across the five lanes. A lantern lights ahead of you, so line up in its lane as it reaches you to take it.",
+            "{} pushes off onto the ice. {lean} A lantern lights ahead of you, so line up in its lane as it reaches you to take it.",
             sentence_start(&go)
         ),
         |s: &SkateScreen, _| (s.skate.tally.taken >= 1).then(|| "Taken.".to_string()),
@@ -76,10 +83,16 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
                 .then(|| "With your partner.".to_string())
         },
     );
-    let spin = pond.step(
+    let wind = if touch {
         format!(
-            "Between lanterns you can spin for bonus points. Hold {go} until the spin is ready, then let go before you wobble. Land a spin."
-        ),
+            "{} until the spin is ready, then lift your finger before you wobble.",
+            SPIN_GESTURE.instruction()
+        )
+    } else {
+        format!("Hold {go} until the spin is ready, then let go before you wobble.")
+    };
+    let spin = pond.step(
+        format!("Between lanterns you can spin for bonus points. {wind} Land a spin."),
         |s: &SkateScreen, _| (s.skate.tally.spins >= 1).then(|| "Landed.".to_string()),
     );
     let quiet = pond.clone();

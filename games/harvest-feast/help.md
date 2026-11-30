@@ -16,6 +16,15 @@ Your five stations sit in an arc right in front of you, always in the same order
 
 Earlier courses only use a few stations, adding more as the feast grows.
 
+## The recipe on a touch screen
+
+The recipe calls out each dish in turn, such as "Recipe: put the cranberries on the left burner." Move to that station once it is ready and double tap to get the dish going.
+
+- Starting a dish before the recipe calls it counts as a fumble.
+- Wait too long and the station gives an urgent reminder. Wait even longer and someone starts the dish for you, costing you the points for that step.
+- In the full feast, a station can take a second dish once its first is served, and the kitchen announces when the station is free.
+- At most two dishes ever need you at the same time. Any other dish that is nearly ready holds off until you handle one of them.
+
 ## The recipe
 
 The recipe calls out each dish in turn, such as "Recipe: put the cranberries on the left burner." Move to that station once it is ready and press Space to get the dish going.
@@ -48,6 +57,14 @@ Pace in Settings controls how fast the kitchen runs: relaxed, normal or quick. N
 Pace changes take effect on your next meal, and Second helpings or a challenge stays at the pace it started on until the run finishes.
 
 Stars and unlocks count at every pace. Relaxed scores are saved on their own boards, including challenges and Thanksgiving dinner, while normal and quick share boards.
+
+## Timing and quality on a touch screen
+
+Jump in as soon as a dish needs you for a perfect score, or a moment later for a good score. You can still rescue a burning dish for fewer points, though leaving it too long means someone rescues it for no points.
+
+A double tap on a dish that is not ready yet is a fumble and takes 5 points off that dish.
+
+Each dish's quality, out of 100, is the average of its step scores minus any fumbles. Once you finish a dish's final step, it is served and you get its quality score.
 
 ## Timing and quality
 
@@ -84,9 +101,31 @@ Each course tightens the reaction window a little more than the one before.
 
 Serve course 8, the full feast, to unlock Second helpings: an endless run of random meals starting on three stations, then four, then all five, speeding up every round. The run goes until a meal earns no stars, saving your best points and highest round count. Until you unlock it, it stays locked on the title.
 
+## Results on a touch screen
+
+After a meal is scored, the results menu walks through how you did. Next course sits at the top whenever you earn at least one star, or Next round in Second helpings. Play again, or Try again after a no-star meal, restarts the same course from the top. Hear the results again replays the summary and each dish's quality, and Back to the title or a two-finger flick down returns to the menu. After a challenge, you can replay the challenge or head back to the challenges list.
+
 ## Results
 
 After a meal is scored, the results menu walks through how you did. Next course sits at the top whenever you earn at least one star, or Next round in Second helpings. Play again, or Try again after a no-star meal, restarts the same course from the top. Hear the results again replays the summary and each dish's quality, and Back to the title or Escape returns to the menu. After a challenge, you can replay the challenge or head back to the challenges list.
+
+## Challenges on a touch screen
+
+Challenges, on the title, give every player the exact same menus: a new daily each day, a new weekly every Monday, and a new monthly each month, all on UTC dates. Each row shows the challenge name, whether you have played it, your best score and your streak, and a two-finger flick up reads its full rule and reset time. Every challenge starts with a short briefing covering its rule, twist and time left; double tap on the last page to start cooking, or flick down with two fingers to go back. Choosing Leave the challenge from the pause menu does not count the run.
+
+- Daily, Tonight's dinner: one seeded meal on four stations with a daily twist.
+- Weekly, Sunday dinner: three courses back to back, a starter on three stations, a main course on four and dessert on all five, speeding up each course with the week's twist. Each course needs at least one star to bring out the next, and your points add up across all three.
+- Monthly, the harvest banquet: ten dishes, two on every station, with each second dish waiting for the first to be served. Its golden plates rule awards 200 bonus points for every dish served at quality 90 or better.
+
+The twists:
+
+- Rush hour: the guests arrived early, so everything cooks a fifth faster.
+- A picky guest: Uncle Walt only eats one dish, named before you start. It scores double, but serving it below 75 makes him send it back for zero points. The kitchen announces how he liked it when it is served.
+- A hot burner: either the left or right burner, named before you start, runs hot, so its dishes come due much sooner and burn faster.
+- A quiet kitchen: spoken call-outs are off regardless of your setting. The recipe still calls each dish, no voice warns when a dish needs you, and the no-call-outs bonus applies.
+- Butterfingers: every fumble costs 20 points instead of 5.
+
+Tap, a two-finger flick up and the kitchen's intro all remind you of the active twist.
 
 ## Challenges
 
@@ -106,6 +145,24 @@ The twists:
 
 S, F1 and the kitchen's intro all remind you of the active twist.
 
+## Thanksgiving dinner on a touch screen
+
+On Thanksgiving Day, the fourth Thursday of November, the Thanksgiving dinner row on the title opens the family's big dinner. It stays open from Wednesday through Friday so you can play on Thanksgiving wherever you are. The rest of the year it stays locked on the title, and a two-finger flick up gives the countdown to next year.
+
+This is the biggest meal in the game: twelve dishes in three waves across all five stations, including five dishes made only for Thanksgiving:
+
+- Sweet potato casserole, in the oven: turn the tray, then pull it out.
+- Maple carrots, on the right burner: stir twice, then drain.
+- Skillet cornbread, on the griddle: flip, then plate.
+- The carved turkey, on the cutting board: eight strokes, once the celery is chopped.
+- Pecan pie, in the oven: turn the tray, then pull it out.
+
+Each year a different relative visits and asks for one of those five dishes, named in the intro. That favourite dish scores double, counting its quality twice in your points.
+
+During the ten days leading up to Thanksgiving, a double tap on the row reads the countdown, who is visiting this year, and the full menu.
+
+Once you serve the dinner, it is saved as that year's keepsake with your best points, most stars and how well you cooked the favourite. You can browse every year's keepsake in Records.
+
 ## Thanksgiving dinner
 
 On Thanksgiving Day, the fourth Thursday of November, the Thanksgiving dinner row on the title opens the family's big dinner. It stays open from Wednesday through Friday so you can play on Thanksgiving wherever you are. The rest of the year it stays locked on the title, and F1 gives the countdown to next year.
@@ -124,12 +181,35 @@ During the ten days leading up to Thanksgiving, pressing Enter on the row reads 
 
 Once you serve the dinner, it is saved as that year's keepsake with your best points, most stars and how well you cooked the favourite. You can browse every year's keepsake in Records.
 
+## Tips on a touch screen
+
+- Start each dish as soon as the recipe calls it, because a late start costs just as much as a late stir.
+- Stay aware of the whole kitchen, and flick left or right to reach a station when things get busy.
+- Flick up to check how long until the dish in front of you is ready if you are unsure before acting.
+- Flick right with two fingers anytime to find out which station needs you most.
+
 ## Tips
 
 - Start each dish as soon as the recipe calls it, because a late start costs just as much as a late stir.
 - Stay aware of the whole kitchen, and use the number keys 1 to 5 to jump straight to a station when things get busy.
 - Press Up arrow to check how long until the dish in front of you is ready if you are unsure before acting.
 - Press H anytime to find out which station needs you most.
+
+## Controls on a touch screen
+
+- Flick left or right: move between the stations in use, naming each station and its dish. You cannot move past either end.
+- Double tap: the main action at the station in front of you. Start a dish, stir, whisk, flip, baste, turn the tray, pull out, drain or plate, whatever the dish needs next. On the cutting board, double tap once per stroke.
+- Flick up: check the dish in front of you, including its current step, what comes next and when.
+- Flick down: read the recipe card with every dish on the menu and its current state.
+- Triple tap: check what is happening at the station in front of you.
+- Tap: status, starting with any station that needs you now, where you stand and how many dishes are served. Tap again right away for every other station and the time, and a third time for the course and its rule.
+- Two-finger flick left: repeat the last call.
+- Two-finger flick right: hint, naming what needs you most and how to get there.
+- Two-finger flick down: pause, with help and a way back to the title or out of a challenge.
+- Two-finger flick up: help for the current screen.
+- Two-finger tap: stop speech.
+
+A keyboard or controller works as well. If you change a control in Settings, the game's instructions follow your bindings.
 
 ## Controls
 

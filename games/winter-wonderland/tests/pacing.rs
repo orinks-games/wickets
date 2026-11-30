@@ -525,3 +525,63 @@ fn a_run_that_scores_0_goes_on_no_board() {
     );
     assert_eq!(best_text(ctx, GIFT_BOARD), "Best 120");
 }
+
+#[test]
+fn wish_desk_controller_a_opens_letter_and_shakes_without_repeating_instructions() {
+    use hearken::{ControllerButton, InputEvent};
+
+    let mut h = headless();
+    h.connect_pad();
+    let lesson = winter_wonderland::tutorial::lesson(&mut h.app.ctx);
+    h.app.ctx.push(lesson);
+    h.frame(0.0);
+
+    // Advance past the Gift Sort steps to the Wish Desk opening step.
+    for i in 0..40 {
+        if h.spoken()
+            .last()
+            .is_some_and(|l| l.contains("opens the first letter"))
+        {
+            break;
+        }
+        match i % 3 {
+            0 => h.press(Key::Space),
+            1 => h.press(Key::Left),
+            _ => h.press(Key::Right),
+        }
+        quiet(&mut h);
+        h.frame(0.5);
+    }
+    assert!(
+        h.spoken()
+            .last()
+            .is_some_and(|l| l.contains("opens the first letter")),
+        "never reached Wish Desk open step: {:?}",
+        h.spoken()
+    );
+
+    // Pressing controller A opens the first letter and reads what the child wants.
+    h.clear();
+    h.send(InputEvent::button(ControllerButton::A));
+    h.send(InputEvent::button_up(ControllerButton::A));
+    let opened = h.spoken().join(" ");
+    assert!(
+        opened.contains("The first letter is open."),
+        "expected letter-open confirmation: {opened:?}"
+    );
+    assert!(
+        opened.contains("It would"),
+        "expected the first letter to be read aloud when opened: {opened:?}"
+    );
+
+    // Pressing controller A again shakes the box instead of repeating instructions.
+    h.clear();
+    h.send(InputEvent::button(ControllerButton::A));
+    h.send(InputEvent::button_up(ControllerButton::A));
+    h.frame(1.2);
+    let shook = h.spoken().join(" ");
+    assert!(
+        !shook.contains("moves along the shelf"),
+        "controller A repeated the reminder instead of shaking: {shook:?}"
+    );
+}

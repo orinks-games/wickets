@@ -163,3 +163,10 @@ None of them name anything that lives only in the overlay. Say "a private
 game", "the overlay" or "a holiday test date" instead. Put the details in
 the paired wickets-secrets PR, which is private. Nothing in CI checks this,
 so it is on whoever writes the text.
+
+## Touch screens
+
+Wicket's also runs on iPhone and iPad. `docs/ios.md` is the gesture scheme
+every screen and game follows: which gestures the engine and the shared
+screens own, which a game may use, how help and tutorials name gestures,
+and how to test them. Read it before adding a control to a game.

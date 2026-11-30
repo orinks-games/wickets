@@ -7,7 +7,7 @@ use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::controls::{is_enter, Pick};
+use crate::controls::{is_finish, Pick};
 use crate::rules::{timing_word, Kind, Launch, Phase, Pos};
 use crate::show::{Mode, Show};
 use crate::ID;
@@ -28,20 +28,22 @@ pub fn sky_with(done: Rc<Cell<bool>>) -> Live<Show> {
     let mut sky = Show::with_show(Mode::Level { level: 1, total: 0 }, show);
     sky.lesson = true;
     Live::new(sky).guard(move |show: &Show, ctx, event| {
-        if is_enter(event) && launched_every_kind(show) {
+        if is_finish(event) && launched_every_kind(show) {
             done.set(true);
             return Some(String::new());
         }
-        let finishing = is_enter(event)
+        let finishing = is_finish(event)
             || (ctx.action_for(event) == Some(ParlorAction::Primary)
                 && show.round.phase == Phase::Playing
                 && show.wheel.current() != Pick::Fire(Kind::Boom));
         finishing.then(|| {
             if show.round.launches.is_empty() {
-                format!(
-                    "Launch the boom first, with 1 or {}.",
-                    ctx.control_name(ParlorAction::Primary)
-                )
+                let p = ctx.control_name(ParlorAction::Primary);
+                if ctx.uses_touch() {
+                    format!("Launch the boom first, with {p}.")
+                } else {
+                    format!("Launch the boom first, with 1 or {p}.")
+                }
             } else {
                 "Launch each firework first.".to_string()
             }
@@ -67,6 +69,19 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>, done: Rc<Cell<bool>>) -> Lesson {
     let p = ctx.control_name(ParlorAction::Primary);
     let t = ctx.control_name(ParlorAction::Secondary);
+    let touch = ctx.uses_touch();
+    let launch_prompt = if touch {
+        format!(
+            "{} for your own count-in, then after the go cue {p} again to launch a boom at the same moment. {} replays the show if you want another try.",
+            sentence_start(&p),
+            sentence_start(&t)
+        )
+    } else {
+        format!(
+            "Press {p} for your own count-in, then after the go cue press 1 to launch a boom at the same moment. {} replays the show if you want another try.",
+            sentence_start(&t)
+        )
+    };
 
     let listen = sky.step(
         format!(
@@ -80,10 +95,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>, done: Rc<Cell<bool>>) -
     );
 
     let launch = sky.step(
-        format!(
-            "Press {p} for your own count-in, then after the go cue press 1 to launch a boom at the same moment. {} replays the show if you want another try.",
-            sentence_start(&t)
-        ),
+        launch_prompt,
         |show: &Show, _| {
             let l = show.round.launches.first()?;
             let word = timing_word(l.ms - BOOM_MS);

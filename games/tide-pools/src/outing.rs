@@ -3,6 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::score::{DANGER, HURRY};
@@ -433,15 +434,17 @@ impl OutingScreen {
         self.outing.note_hint();
         let o = &self.outing;
         let up = ctx.control_name(ParlorAction::Up);
-        let p = ctx.control_name(ParlorAction::Primary);
         if o.pool().left() > 0 {
             if o.lean != Lean::In {
-                return format!("Something lives here. Lean in with {up}.");
+                return format!("Something lives here. {}.", lean_line(ctx, &up));
             }
             if o.hiding_here() {
                 return "Something shy is hiding. Keep still until it creeps out.".to_string();
             }
-            return format!("Something is out. Press {p} right after it calls.");
+            return format!(
+                "Something is out. {} right after it calls.",
+                ctx.control_prompt(ParlorAction::Primary)
+            );
         }
         match o.nearest() {
             Some(off) => {
@@ -557,7 +560,10 @@ impl OutingScreen {
                     self.clock.reset();
                     sound::play_at(ctx, sound::EMERGE, sound::pool_at(0, self.outing.lean));
                     if self.first("emerge") {
-                        ctx.say_queued(format!("It crept out. Press {p} after it calls."));
+                        ctx.say_queued(format!(
+                            "It crept out. {} after it calls.",
+                            ctx.control_prompt(ParlorAction::Primary)
+                        ));
                     }
                 }
                 Ev::TooSoon => {
@@ -568,7 +574,10 @@ impl OutingScreen {
                     sound::play(ctx, sound::EMPTY);
                     self.prompt(
                         ctx,
-                        format!("Only water. Press {p} right after a creature calls."),
+                        format!(
+                            "Only water. {} right after a creature calls.",
+                            ctx.control_prompt(ParlorAction::Primary)
+                        ),
                     );
                 }
                 Ev::EmptyPool => {
@@ -577,7 +586,8 @@ impl OutingScreen {
                 }
                 Ev::OutOfReach => {
                     sound::play(ctx, sound::REACH);
-                    self.prompt(ctx, format!("Out of reach. Lean in with {up}."));
+                    let lean = lean_line(ctx, &up);
+                    self.prompt(ctx, format!("Out of reach. {lean}."));
                 }
                 Ev::Gathered {
                     species,
@@ -586,6 +596,7 @@ impl OutingScreen {
                 } => {
                     sound::play(ctx, sound::GATHER);
                     ctx.rumble(hearken::rumble::Effect::tap());
+                    ctx.haptic(Haptic::Success);
                     sound::play_at(ctx, sound::creature(species), Vec3::new(0.0, 0.4, 0.0));
                     if self.lesson {
                         let text = sentence_start(&format!("{}.", species.a_name()));
@@ -943,7 +954,7 @@ impl OutingScreen {
 
     fn controls_line(ctx: &Ctx<Parlor>) -> String {
         format!(
-            "{} and {} walk between pools, {} leans in, {} steps back, {} reaches in after a creature calls. {} gives the pool and the tide, again for what you have gathered, a third time for the shore. {} gives a hint, F1 helps, Escape pauses.",
+            "{} and {} walk between pools, {} leans in, {} steps back, {} reaches in after a creature calls. {} gives the pool and the tide, again for what you have gathered, a third time for the shore. {} gives a hint. {}",
             sentence_start(&ctx.control_name(ParlorAction::Left)),
             ctx.control_name(ParlorAction::Right),
             ctx.control_name(ParlorAction::Up),
@@ -951,7 +962,21 @@ impl OutingScreen {
             ctx.control_name(ParlorAction::Primary),
             sentence_start(&ctx.control_name(ParlorAction::Status)),
             ctx.control_name(ParlorAction::Hint),
+            ctx.keys_or_touch(
+                "F1 helps, Escape pauses.",
+                "A two-finger flick up helps, and a two-finger flick down pauses."
+            ),
         )
+    }
+}
+
+/// "Lean in with the Up arrow" at a keyboard, "Flick up to lean in" on a
+/// touch screen, with no full stop.
+fn lean_line(ctx: &Ctx<Parlor>, up: &str) -> String {
+    if ctx.uses_touch() {
+        format!("{} to lean in", ctx.control_prompt(ParlorAction::Up))
+    } else {
+        format!("Lean in with {up}")
     }
 }
 
@@ -962,6 +987,10 @@ impl State<Parlor> for OutingScreen {
 
     fn name(&self) -> &'static str {
         OUTING_NAME
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -989,7 +1018,11 @@ impl State<Parlor> for OutingScreen {
         let o = &self.outing;
         let text = format!("Pool 1 of {}, at the water's edge.", o.pools.len());
         let controls = if menus::tutorial_read(ctx, crate::ID) {
-            "F1 lists the controls.".to_string()
+            ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "A two-finger flick up lists the controls.",
+            )
+            .to_string()
         } else {
             Self::controls_line(ctx)
         };
@@ -1159,10 +1192,12 @@ impl State<Parlor> for OutingScreen {
                 "Something shy is hiding in this pool: keep still until it creeps back out, then wait for it to call.".to_string()
             }
             Lean::In => format!(
-                "You are leaning in. When a creature calls in this pool, press {p} right after to gather it."
+                "You are leaning in. When a creature calls in this pool, {} right after to gather it.",
+                if ctx.uses_touch() { p.clone() } else { format!("press {p}") }
             ),
             Lean::Edge => format!(
-                "You are at the water's edge, taking in this pool and the next either side. Lean in with {up} to reach in."
+                "You are at the water's edge, taking in this pool and the next either side. {} to reach in.",
+                lean_line(ctx, &up)
             ),
             Lean::Back => format!(
                 "You are standing back, taking in two pools either side. {} brings you to the edge.",

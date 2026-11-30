@@ -293,13 +293,19 @@ impl Session {
 
     /// The main action: start the swing, or let go of the ball.
     pub fn primary(&mut self) -> Vec<Ev> {
+        self.primary_late(0.0)
+    }
+
+    /// `primary` for a press that reaches the game `lag` seconds after the
+    /// player made it: the ball leaves the hand where the swing was then.
+    pub fn primary_late(&mut self, lag: f64) -> Vec<Ev> {
         match self.phase {
             Phase::Ready => {
                 self.phase = Phase::Swing { steps: 0 };
                 self.clock.reset();
                 self.emit(Ev::Swing);
             }
-            Phase::Swing { steps } => self.release(steps),
+            Phase::Swing { steps } => self.release(steps, lag),
             _ => {
                 let b = self.busy().unwrap_or(Busy::Rolling);
                 self.emit(Ev::Busy(b));
@@ -341,8 +347,8 @@ impl Session {
         self.throw.map(|t| t.line.board_at(p))
     }
 
-    fn release(&mut self, steps: u32) {
-        let error = steps as f64 / RATE - SWING_TOP;
+    fn release(&mut self, steps: u32, lag: f64) {
+        let error = (steps as f64 / RATE - lag).max(0.0) - SWING_TOP;
         let pulled = pull(error, &mut self.rng);
         let line = Line::new(self.stand, self.aim, pulled);
         let knocked = pinfall_live(self.rack, &line, &mut self.rng);
@@ -374,7 +380,7 @@ impl Session {
                 let steps = steps + 1;
                 self.phase = Phase::Swing { steps };
                 if steps as f64 / RATE >= SWING_END - 1e-9 {
-                    self.release(steps);
+                    self.release(steps, 0.0);
                 }
             }
             Phase::Rolling { t } => {

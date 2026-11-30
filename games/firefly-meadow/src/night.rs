@@ -2,6 +2,7 @@
 //! bonfire, and the year's keepsake after it.
 
 use hearken::text::sentence_start;
+use hearken::touch::TouchMode;
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::challenges::today;
 use parlor_core::menus::{self, labels, Back, Leave, Results};
@@ -27,9 +28,9 @@ fn v3(p: (f64, f64)) -> Vec3 {
 
 /// The page before the show.
 pub fn intro_page(ctx: &Ctx<Parlor>) -> String {
-    let p = ctx.control_name(ParlorAction::Primary);
+    let p = sentence_start(&crate::evening::press(ctx, ParlorAction::Primary));
     format!(
-        "Midsummer night. A bonfire burns in the middle of the meadow, and the fireflies gather round it. They flash together, {FLASHES} flashes in a row, then rest. Some drift out of step and flash a moment late. Press {p} with each flash to bring a straggler back into the chorus. The show lasts {ROUNDS} rounds."
+        "Midsummer night. A bonfire burns in the middle of the meadow, and the fireflies gather round it. They flash together, {FLASHES} flashes in a row, then rest. Some drift out of step and flash a moment late. {p} with each flash to bring a straggler back into the chorus. The show lasts {ROUNDS} rounds."
     )
 }
 
@@ -96,12 +97,13 @@ impl Night {
         let p = ctx.control_name(ParlorAction::Primary);
         let l = ctx.control_name(ParlorAction::Left);
         let r = ctx.control_name(ParlorAction::Right);
-        let s = ctx.control_name(ParlorAction::Status);
+        let s = sentence_start(&ctx.control_name(ParlorAction::Status));
         let h = ctx.control_name(ParlorAction::Hint);
         format!(
-            "{} with each flash brings a straggler back into step. {} and {r} say how many are out of step on each side. {s} for status, {h} for the rhythm. Escape pauses.",
+            "{} with each flash brings a straggler back into step. {} and {r} say how many are out of step on each side. {s} for status, {h} for the rhythm. {}",
             sentence_start(&p),
-            sentence_start(&l)
+            sentence_start(&l),
+            ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses.")
         )
     }
 
@@ -154,8 +156,8 @@ impl Night {
         }
     }
 
-    fn press(&mut self, ctx: &mut Ctx<Parlor>) {
-        match self.show.press() {
+    fn press(&mut self, ctx: &mut Ctx<Parlor>, late: f64) {
+        match self.show.press_late(late) {
             Press::OnBeat { rejoined, left } => {
                 sound::play(ctx, sound::IN_STEP);
                 if rejoined && left == 0 {
@@ -166,9 +168,10 @@ impl Night {
                 sound::play(ctx, sound::OFF_BEAT);
                 if !self.taught_off {
                     self.taught_off = true;
+                    let p = crate::evening::press_verb(ctx);
                     self.say(
                         ctx,
-                        "Off the beat. Press with the chorus flash, not between.".to_string(),
+                        format!("Off the beat. {p} with the chorus flash, not between."),
                     );
                 }
             }
@@ -249,6 +252,10 @@ impl State<Parlor> for Night {
         NIGHT_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.start_sounds(ctx);
         self.say(
@@ -284,7 +291,7 @@ impl State<Parlor> for Night {
             return;
         }
         match action {
-            Some(ParlorAction::Primary) => self.press(ctx),
+            Some(ParlorAction::Primary) => self.press(ctx, crate::evening::lateness(event)),
             Some(ParlorAction::Left | ParlorAction::Right) => {
                 let left = action == Some(ParlorAction::Left);
                 let n = self.show.stragglers_on(left);
@@ -325,10 +332,11 @@ impl State<Parlor> for Night {
             Some(ParlorAction::Hint) => {
                 sound::play(ctx, sound::CHORUS);
                 let dark = ROUND_BEATS - FLASHES;
+                let p = crate::evening::press_verb(ctx);
                 self.say(
                     ctx,
                     format!(
-                        "The chorus flashes {FLASHES} times, close together, then rests for {dark} beats. Press with each flash."
+                        "The chorus flashes {FLASHES} times, close together, then rests for {dark} beats. {p} with each flash."
                     ),
                 );
             }
@@ -350,9 +358,9 @@ impl State<Parlor> for Night {
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {
         format!(
-            "{} The whole meadow flashes together. A late flash is a straggler: press {} with the chorus to bring it back. {}",
+            "{} The whole meadow flashes together. A late flash is a straggler: {} with the chorus to bring it back. {}",
             self.status(),
-            ctx.control_name(ParlorAction::Primary),
+            crate::evening::press(ctx, ParlorAction::Primary),
             self.controls(ctx)
         )
     }

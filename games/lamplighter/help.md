@@ -10,9 +10,17 @@ The hall stretches step by step from the lobby door to the far wall. At every st
 
 Each unlit lamp calls out every second and a half from its own wall, ahead of you or behind you, growing stronger as you get closer. You can pick up lamps from up to 4 steps away. Lit lamps let you know as you pass them, while bare alcoves stay quiet.
 
+## Lighting a lamp on a touch screen
+
+Flick left to reach to the left wall, and flick right to reach to the right wall. If there is an unlit lamp in that alcove, you light it and learn how many are still out. Reaching toward a bare wall or a lamp that is already burning leaves everything as it is.
+
 ## Lighting a lamp
 
 Left reaches to the left wall and Right reaches to the right wall. If there is an unlit lamp in that alcove, you light it and learn how many are still out. Reaching toward a bare wall or a lamp that is already burning leaves everything as it is.
+
+## The taper on a touch screen
+
+In the evening round and the challenges, your taper burns down while you work. Double tap to light it and start the clock; until then you can take your bearings from the doorway, but you cannot walk down the hall. A warning marks when 20 seconds remain. If the taper burns out, Mabel hands you a fresh one so you can finish the hall, and only the taper bonus is lost. The practice hall has no taper.
 
 ## The taper
 
@@ -41,6 +49,22 @@ The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 minute
 The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper of 3 minutes 30 seconds and 3 draughts. A new hall arrives on the first of every month.
 
 Choosing Leave the challenge from the pause menu stops without counting the run, so you can come back and try again later.
+
+## Controls on a touch screen
+
+Gestures work anywhere on the screen. If you change them in Settings, the game's instructions follow your bindings.
+
+- Flick up: walk one step toward the far wall.
+- Flick down: walk one step back toward the lobby door.
+- Flick left: reach to the left wall and light the lamp there if it is out.
+- Flick right: reach to the right wall and light the lamp there if it is out.
+- Double tap: light your taper and start the round.
+- Tap: status with lamps still out, your step and taper time left. Tap again for the hall's length and your score.
+- Two-finger flick left: check what is on the left and right walls at your current step.
+- Two-finger flick right: point to the nearest unlit lamp.
+- Two-finger flick up: context help for what you are doing right now.
+- Two-finger tap: stop speech.
+- Two-finger flick down: pause for Resume, Settings, Help, Back to the title and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
 
 ## Controls
 

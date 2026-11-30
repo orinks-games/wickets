@@ -5,7 +5,7 @@ use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction, Rng};
 
 use crate::rules::{wrap, Config, Dive, Expedition, Kind, Layout, BELL_REACH, V2};
-use crate::screens::{DiveScreen, Mode};
+use crate::screens::{DiveScreen, Keys, Mode};
 use crate::ID;
 
 /// How far off east the sub may point and still face the chest: within
@@ -70,11 +70,17 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
 
     let turn = sea.step(
         format!(
-            "Hold {l} or {r} to turn the sub. When you let go, your heading is spoken. Turn until the chest is straight ahead, and ping to check."
+            "{} When you let go, your heading is spoken. Turn until the chest is straight ahead, and ping to check.",
+            if ctx.uses_touch() {
+                Keys::of(ctx).turn
+            } else {
+                format!("Hold {l} or {r} to turn the sub.")
+            }
         ),
         |s: &DiveScreen, ctx| {
-            let turning =
-                ctx.action_held(ParlorAction::Left) || ctx.action_held(ParlorAction::Right);
+            let turning = ctx.action_held(ParlorAction::Left)
+                || ctx.action_held(ParlorAction::Right)
+                || s.touch_turning();
             // Ahead means toward the chest from wherever the sub has got to.
             let d = dive(s)?;
             let want = (CHEST - d.pos).heading();

@@ -731,6 +731,10 @@ pub struct Keys {
     pub second: String,
     pub up: String,
     pub down: String,
+    /// Talking, at the start of a sentence: "Enter".
+    pub talk: String,
+    /// Talking, as an instruction mid-sentence: "press Enter".
+    pub talk_press: String,
 }
 
 impl Default for Keys {
@@ -740,6 +744,8 @@ impl Default for Keys {
             second: "Tab".into(),
             up: "Up".into(),
             down: "Down".into(),
+            talk: "Enter".into(),
+            talk_press: "press Enter".into(),
         }
     }
 }
@@ -1838,12 +1844,17 @@ impl Hamlet {
         match spot {
             Spot::Gate => match &self.caller {
                 Some(Caller::Stranger(s)) => format!(
-                    "The gate. {}, a {}, asks to stay. Enter talks.",
+                    "The gate. {}, a {}, asks to stay. {} talks.",
                     s.name,
-                    s.trade.name()
+                    s.trade.name(),
+                    self.keys.talk
                 ),
                 Some(Caller::Visitor(v)) => {
-                    format!("The gate. {}. Enter talks.", sentence_case(v.who()))
+                    format!(
+                        "The gate. {}. {} talks.",
+                        sentence_case(v.who()),
+                        self.keys.talk
+                    )
                 }
                 None => "The gate. Nobody here.".to_string(),
             },
@@ -3326,15 +3337,16 @@ impl Hamlet {
         }
         if let Some(s) = self.settlers.iter().find(|s| s.warned > 0 && !s.away()) {
             return format!(
-                "{} is thinking of leaving. Find them {}, press Enter to talk, and see to what they want.",
+                "{} is thinking of leaving. Find them {}, {} to talk, and see to what they want.",
                 s.name,
-                s.place().where_at()
+                s.place().where_at(),
+                self.keys.talk_press
             );
         }
         if let Some(Caller::Stranger(s)) = &self.caller {
             return format!(
-                "{} waits at the gate. Go to the gate and press Enter to meet them.",
-                s.name
+                "{} waits at the gate. Go to the gate and {} to meet them.",
+                s.name, self.keys.talk_press
             );
         }
         if let Some(s) = self
@@ -3343,10 +3355,11 @@ impl Hamlet {
             .find(|s| s.wobble.is_some() && !s.away())
         {
             return format!(
-                "{} is {}, {}. Go there and press Enter to talk {} round.",
+                "{} is {}, {}. Go there and {} to talk {} round.",
                 s.name,
                 s.wobble.map_or("", |w| w.doing()),
                 s.place().where_at(),
+                self.keys.talk_press,
                 s.name
             );
         }

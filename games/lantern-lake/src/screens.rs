@@ -6,6 +6,7 @@ use std::rc::Rc;
 
 use hearken::screens::ConfirmScreen;
 use hearken::text::sentence_start;
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self as shared, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Challenges, Pages, Parlor, ParlorAction, Period, Rng, ScoreResult};
@@ -35,6 +36,15 @@ pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
         home: ctx.control_name(ParlorAction::Secondary),
         status: ctx.control_name(ParlorAction::Status),
         hint: ctx.control_name(ParlorAction::Hint),
+        turn_around: if ctx.uses_touch() {
+            "swipe left or right and hold".to_string()
+        } else {
+            format!(
+                "hold {} or {}",
+                ctx.control_name(ParlorAction::Left),
+                ctx.control_name(ParlorAction::Right)
+            )
+        },
     }
 }
 
@@ -42,16 +52,25 @@ pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
 pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
     let k = keys(ctx);
     format!(
-        "On the lake. {} and {} turn the canoe: press briefly for a little, hold to keep turning. {} paddles a stroke; hold it to keep paddling. {} back-paddles to slow down. {} looks around and rings every lantern once. {} heads home and ends the night. {} says your lanterns and where the nearest one is. {} repeats the last thing said. {} says which way to turn. Escape pauses.",
+        "On the lake. {} and {} turn the canoe: {} {} paddles a stroke; {} {} back-paddles to slow down. {} looks around and rings every lantern once. {} heads home and ends the night. {} says your lanterns and where the nearest one is. {} repeats the last thing said. {} says which way to turn. {}",
         sentence_start(&k.left),
         k.right,
+        ctx.keys_or_touch(
+            "press briefly for a little, hold to keep turning.",
+            "flick for a little, swipe and hold to keep turning.",
+        ),
         sentence_start(&k.paddle),
+        ctx.keys_or_touch(
+            "hold it to keep paddling.",
+            "swipe up and hold to keep paddling.",
+        ),
         sentence_start(&k.back),
         sentence_start(&k.look),
         sentence_start(&k.home),
         sentence_start(&k.status),
         sentence_start(&ctx.control_name(ParlorAction::Repeat)),
         sentence_start(&k.hint),
+        ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses."),
     )
 }
 
@@ -287,7 +306,12 @@ pub struct RunScreen {
     done: bool,
     /// S, in layers: a second press reads the rest.
     status_key: parlor_core::StatusKey,
+    /// The swipe and hold in progress, and seconds since it last repeated.
+    swipe: Option<(ParlorAction, f64)>,
 }
+
+/// How long a swipe and hold counts as held after its last repeat.
+const SWIPE_GAP: f64 = 0.45;
 
 /// Each song voice's volume: ten together stay under speech.
 pub const LAYER_VOLUME: f32 = 0.55;
@@ -301,6 +325,7 @@ impl RunScreen {
     pub fn new(launch: Launch, challenge: Option<Challenge>) -> RunScreen {
         RunScreen {
             status_key: Default::default(),
+            swipe: None,
             lake: launch.build(),
             launch,
             challenge,
@@ -422,6 +447,7 @@ impl RunScreen {
                     ctx.audio.set_volume(s, 0.7);
                 }
                 Note::Layer(n) => {
+                    ctx.haptic(Haptic::Success);
                     if !self.pending.contains(&n) {
                         self.pending.push(n);
                     }
@@ -500,12 +526,14 @@ impl RunScreen {
         }
     }
 
-    fn held(ctx: &Ctx<Parlor>) -> Held {
+    fn held(&self, ctx: &Ctx<Parlor>) -> Held {
+        let swiped = |action| self.swipe.is_some_and(|(a, _)| a == action);
+        let held = |action| ctx.action_held(action) || swiped(action);
         Held {
-            left: ctx.action_held(ParlorAction::Left),
-            right: ctx.action_held(ParlorAction::Right),
-            up: ctx.action_held(ParlorAction::Up),
-            down: ctx.action_held(ParlorAction::Down),
+            left: held(ParlorAction::Left),
+            right: held(ParlorAction::Right),
+            up: held(ParlorAction::Up),
+            down: held(ParlorAction::Down),
         }
     }
 
@@ -618,6 +646,10 @@ impl State<Parlor> for RunScreen {
         RUN_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         ctx.audio.play_music(None, false);
         parlor_core::songs::begin(ctx);
@@ -654,6 +686,18 @@ impl State<Parlor> for RunScreen {
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
         // A pad's X, Y and bumpers stand for no key, only for actions.
         let action = ctx.action_for(event);
+        if event.is_repeat() && event.as_gesture().is_some() {
+            if let Some(
+                a @ (ParlorAction::Left
+                | ParlorAction::Right
+                | ParlorAction::Up
+                | ParlorAction::Down),
+            ) = action
+            {
+                self.swipe = Some((a, 0.0));
+            }
+            return;
+        }
         if event.is_repeat() || (event.pressed().is_none() && action.is_none()) {
             return;
         }
@@ -716,10 +760,16 @@ impl State<Parlor> for RunScreen {
         if self.done {
             return;
         }
+        if let Some((_, since)) = self.swipe.as_mut() {
+            *since += dt;
+            if *since > SWIPE_GAP {
+                self.swipe = None;
+            }
+        }
         let held = if self.ending.is_some() {
             Held::default()
         } else {
-            RunScreen::held(ctx)
+            self.held(ctx)
         };
         self.lake.update(dt as f32, held);
         self.play_notes(ctx);

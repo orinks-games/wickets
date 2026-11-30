@@ -4,7 +4,7 @@ use std::cell::Cell;
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
-use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
+use hearken::{Bus, Ctx, Gesture, Haptic, InputEvent, Key, Sound, State, TouchMode};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Rng, ScoreResult};
 
@@ -59,8 +59,14 @@ pub fn speech_secs(text: &str) -> f64 {
     0.4 + text.chars().count() as f64 / 15.0
 }
 
+/// The touch screen's draw: touch and hold, let go to shoot.
+pub const DRAW_GESTURE: Gesture = Gesture::TOUCH_AND_HOLD;
+
 /// The controls in one line, naming the player's own keys.
 pub fn controls_line(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        return touch_controls_line(ctx);
+    }
     let l = ctx.control_name(ParlorAction::Left);
     let r = ctx.control_name(ParlorAction::Right);
     let p = ctx.control_name(ParlorAction::Primary);
@@ -74,8 +80,29 @@ pub fn controls_line(ctx: &Ctx<Parlor>) -> String {
     )
 }
 
+/// The touch screen's controls in a paragraph: the bow draws on a touch
+/// and hold, since a double tap cannot be held.
+fn touch_controls_line(ctx: &Ctx<Parlor>) -> String {
+    let t = ctx.control_name(ParlorAction::Secondary);
+    let s = ctx.control_name(ParlorAction::Status);
+    let h = ctx.control_name(ParlorAction::Hint);
+    format!(
+        "Flick left and right to turn the bow. {} to draw, then let go at full draw when your sights line up on a heart. {} lists the sky, {s} reports status, and {h} gives a hint.",
+        DRAW_GESTURE.instruction(),
+        sentence_start(&t)
+    )
+}
+
 /// The full controls, for F1.
 pub fn controls_full(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        let rep = ctx.control_name(ParlorAction::Repeat);
+        return format!(
+            "{} Flick up to face straight ahead. Flick down to count your arrows. {} repeats the last announcement. Letting go before full draw eases the string. Two-finger flick down pauses.",
+            controls_line(ctx),
+            sentence_start(&rep)
+        );
+    }
     let u = ctx.control_name(ParlorAction::Up);
     let d = ctx.control_name(ParlorAction::Down);
     let rep = ctx.control_name(ParlorAction::Repeat);
@@ -160,6 +187,8 @@ pub struct Field {
     challenge: Option<Challenge>,
     loops: Vec<(u32, Sound)>,
     creak: Option<Sound>,
+    /// A finger is down drawing the bow on a touch screen.
+    touch_draw: bool,
     last: String,
     taught: HashSet<&'static str>,
     clock: f64,
@@ -178,6 +207,7 @@ pub struct Field {
 impl Field {
     pub fn new(launch: Launch) -> Field {
         Field {
+            touch_draw: false,
             status_key: Default::default(),
             run: Run::with_twist(launch.mode, launch.twist, Rng::seeded(launch.seed)),
             launch,
@@ -517,13 +547,16 @@ impl Field {
             }
             Release::TooSoft(d) => {
                 sound::play(ctx, sound::SLACK);
-                let p = ctx.control_name(ParlorAction::Primary);
                 let pct = (d * 100.0).round() as u32;
-                if !self.teach(
-                    ctx,
-                    "slack",
-                    format!("Too soon, {pct} percent. Hold {p} to full draw."),
-                ) {
+                let hold = if ctx.uses_touch() {
+                    format!("{} to full draw.", DRAW_GESTURE.instruction())
+                } else {
+                    format!(
+                        "Hold {} to full draw.",
+                        ctx.control_name(ParlorAction::Primary)
+                    )
+                };
+                if !self.teach(ctx, "slack", format!("Too soon, {pct} percent. {hold}")) {
                     ctx.say(format!("Too soon, {pct} percent."));
                 }
             }
@@ -541,6 +574,7 @@ impl Field {
             } => self.on_spawn(ctx, kind, from_left, partner),
             Event::Gone { id, .. } => self.stop_loop(ctx, id),
             Event::FullDraw => {
+                ctx.haptic(Haptic::Step);
                 sound::play(ctx, sound::FULL);
                 self.teach(ctx, "full", "Full draw. Let go to shoot.".to_string());
             }
@@ -922,6 +956,10 @@ impl State<Parlor> for Field {
         FIELD_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         let today = parlor_core::challenges::today(ctx);
         if !self.run.mode.is_challenge() {
@@ -967,11 +1005,29 @@ impl State<Parlor> for Field {
         if self.ended {
             return;
         }
+        if let InputEvent::GestureEnd { gesture } = event {
+            if *gesture == DRAW_GESTURE {
+                self.touch_draw = false;
+            }
+            return;
+        }
+        if event.as_gesture() == Some(DRAW_GESTURE) {
+            if !event.is_repeat() {
+                self.touch_draw = true;
+                if self.run.phase == Phase::Between {
+                    self.next_round(ctx);
+                } else {
+                    self.draw(ctx);
+                }
+            }
+            return;
+        }
         let action = ctx.action_for(event);
         if action.is_none() && event.pressed() == Some(Key::Escape) {
             if event.is_repeat() {
                 return;
             }
+            self.touch_draw = false;
             if self.run.cancel_draw() {
                 self.stop_creak(ctx);
             }
@@ -1034,7 +1090,9 @@ impl State<Parlor> for Field {
                     ));
                 }
             }
-            Some(ParlorAction::Primary) => self.draw(ctx),
+            // A double tap cannot be held, so on touch only DRAW_GESTURE draws.
+            Some(ParlorAction::Primary) if event.as_gesture().is_none() => self.draw(ctx),
+            Some(ParlorAction::Primary) => {}
             Some(ParlorAction::Secondary) => {
                 let words = sky_words(&self.run);
                 ctx.say(words);
@@ -1066,7 +1124,8 @@ impl State<Parlor> for Field {
         }
         self.clock += dt;
         // The run steps first, so a draw that reaches full this frame counts.
-        let let_go = self.run.drawing() && !ctx.action_held(ParlorAction::Primary);
+        let let_go =
+            self.run.drawing() && !self.touch_draw && !ctx.action_held(ParlorAction::Primary);
         for e in self.run.update(dt) {
             self.on_event(ctx, e);
             if self.ended {

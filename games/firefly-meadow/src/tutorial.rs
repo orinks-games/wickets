@@ -1,10 +1,10 @@
 //! The tutorial: the real practice patch, one skill at a time.
 
 use hearken::text::sentence_start;
-use hearken::{Ctx, Key};
+use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::evening::{plan_for, EveningScreen, Mode};
+use crate::evening::{heads_home, plan_for, EveningScreen, Mode};
 use crate::ID;
 
 const SEED: u64 = 5;
@@ -18,8 +18,7 @@ pub fn patch(ctx: &mut Ctx<Parlor>) -> Live<EveningScreen> {
     // The lesson's own steps say when a firefly is in reach.
     screen.taught_already(&["near"]);
     Live::new(screen).guard(|_, _, event| {
-        matches!(event.pressed(), Some(Key::Return | Key::KpEnter))
-            .then(|| "Stay out a little longer: the lesson ends in the meadow.".to_string())
+        heads_home(event).then(|| "Stay out a little longer: the lesson ends in the meadow.".to_string())
     })
 }
 
@@ -58,8 +57,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
 
     let catch = patch.step(
         format!(
-            "{} catches a firefly in reach, as long as it is glowing. Press it right as the firefly lights up.",
-            sentence_start(&p)
+            "{} catches a firefly in reach, as long as it is glowing. {} right as the firefly lights up.",
+            sentence_start(&p),
+            if ctx.uses_touch() { ctx.control_prompt(ParlorAction::Primary) } else { "Press it".to_string() }
         ),
         // The meadow says what was caught; the lesson goes on without a
         // second line.
@@ -82,5 +82,5 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
     .step(walk)
     .step(catch)
     .step(release)
-    .outro("Some species flash two or three times in a row, so press once for every flash. Your jar holds 6 fireflies, and named chords are saved in your journal. Pick Play to walk the home meadow.")
+    .outro(format!("Some species flash two or three times in a row, so {} once for every flash. Your jar holds 6 fireflies, and named chords are saved in your journal. Pick Play to walk the home meadow.", crate::evening::press(ctx, ParlorAction::Primary)))
 }

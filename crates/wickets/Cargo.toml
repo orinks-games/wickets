@@ -68,9 +68,8 @@ ureq = { version = "=2.12.1", default-features = false, features = ["tls"] }
 serde.workspace = true
 serde_json.workspace = true
 # Hearken must be a direct dependency: build.rs reads Prism's link arguments
-# from it. `discord`: the "Playing Wicket's" status (see
-# parlor-core's presence module).
-hearken = { workspace = true, features = ["discord"] }
+# from it.
+hearken.workspace = true
 parlor-core.workspace = true
 # GAMES-BEGIN (one line per game; the launcher lists them in src/games.rs)
 liberty-lights = { path = "../../games/liberty-lights" }
@@ -115,6 +114,16 @@ wickets-slot-f = { path = "../../extras/slot-f" }
 wickets-slot-g = { path = "../../extras/slot-g" }
 wickets-slot-h = { path = "../../extras/slot-h" }
 wickets-slot-i = { path = "../../extras/slot-i" }
+
+# `discord`: the "Playing Wicket's" status (see parlor-core's presence
+# module), on a computer only.
+[target.'cfg(not(any(target_os = "ios", target_os = "android")))'.dependencies]
+hearken = { workspace = true, features = ["discord"] }
+
+# The iPhone and iPad app (docs/ios.md) takes its name and bundle ID from
+# the table above.
+[package.metadata.hearken.ios]
+icon = "crates/wickets/ios/icon.png"
 
 [build-dependencies]
 wickets-content = { path = "../wickets-content" }

@@ -690,14 +690,14 @@ impl SortRun {
                 let left_keys = sentence_start(&Self::name(ctx, ParlorAction::Left));
                 let right_keys = Self::name(ctx, ParlorAction::Right);
                 if self.shift.spec.recipients == 2 {
-                    format!(
+                    crate::touch::words(ctx, format!(
                         "{shake_keys} shakes the gift. {left_keys} and {right_keys} send it. F1 explains the keys."
-                    )
+                    ))
                 } else {
                     let ahead_keys = Self::name(ctx, ParlorAction::Up);
-                    format!(
+                    crate::touch::words(ctx, format!(
                         "{shake_keys} shakes the gift. {left_keys}, {ahead_keys} and {right_keys} send it. F1 explains the keys."
-                    )
+                    ))
                 }
             }
         }
@@ -705,6 +705,10 @@ impl SortRun {
 }
 
 impl State<Parlor> for SortRun {
+    fn touch_mode(&self) -> hearken::touch::TouchMode {
+        hearken::touch::TouchMode::Play
+    }
+
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
@@ -898,9 +902,9 @@ impl State<Parlor> for SortRun {
                 let start_key = sentence_start(&n(ParlorAction::Primary));
                 let repeat_key = sentence_start(&n(ParlorAction::Repeat));
                 let status_key = n(ParlorAction::Status);
-                format!(
+                crate::touch::words(ctx, format!(
                     "Gift Sort briefing. {start_key} starts the belt. {repeat_key} repeats the wishes, {status_key} speaks the shift, Escape pauses."
-                )
+                ))
             }
             Phase::Playing => {
                 let shake_keys = sentence_start(&n(ParlorAction::Primary));
@@ -924,9 +928,9 @@ impl State<Parlor> for SortRun {
                 let repeat_keys = sentence_start(&n(ParlorAction::Repeat));
                 let status_keys = sentence_start(&n(ParlorAction::Status));
                 let hint_keys = sentence_start(&n(ParlorAction::Hint));
-                format!(
+                crate::touch::words(ctx, format!(
                     "Gift Sort. {shake_keys} shakes the gift. {send} {repeat_keys} repeats the wishes, {status_keys} speaks the clock and score, {hint_keys} gives a hint at half points. Escape pauses."
-                )
+                ))
             }
         }
     }

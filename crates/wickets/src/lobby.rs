@@ -398,17 +398,27 @@ impl Menu for Lobby {
                 ctx.push(Pages::new(ABOUT))
             })
             .help("Version details and credits for Wicket's."),
-            MenuItem::new("Quit", |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
-                ctx.push(parlor_core::menus::quit_confirm())
-            })
-            .help("Close Wicket's."),
         ]);
+        // A phone closes its apps itself, so the lobby has no Quit there.
+        if !hearken::platform::MOBILE {
+            items.push(
+                MenuItem::new("Quit", |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
+                    ctx.push(parlor_core::menus::quit_confirm())
+                })
+                .help("Close Wicket's."),
+            );
+        }
         items
     }
 
-    /// The root of the stack never pops: Escape asks whether to quit.
+    /// The root of the stack never pops: Escape asks whether to quit, and
+    /// on a phone says where the player is.
     fn on_escape(&mut self, ctx: &mut Ctx<Parlor>) {
-        ctx.push(parlor_core::menus::quit_confirm());
+        if hearken::platform::MOBILE {
+            self.announce(ctx);
+        } else {
+            ctx.push(parlor_core::menus::quit_confirm());
+        }
     }
 }
 

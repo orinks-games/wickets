@@ -3,7 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
-use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, UiSound, Vec3};
+use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, TouchMode, UiSound, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pace, Pages, Parlor, ParlorAction, Period, RunClock, ScoreResult};
 
@@ -266,12 +266,17 @@ impl Play {
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         format!(
-            "The arrows move one cell, and holding one keeps moving. {} sniffs for the nearest crumbs. {} freezes, so the nearest cat loses you. {} speaks the cats, crumbs and whiskers, twice for the rest, {} repeats the last line, {} points to a safe crumb, and Escape pauses.",
+            "{} {} sniffs for the nearest crumbs. {} freezes, so the nearest cat loses you. {} speaks the cats, crumbs and whiskers, twice for the rest, {} repeats the last line, {} points to a safe crumb, and {}.",
+            ctx.keys_or_touch(
+                "The arrows move one cell, and holding one keeps moving.",
+                "A flick moves one cell, and a swipe and hold keeps moving.",
+            ),
             sentence_start(&k(ParlorAction::Primary)),
             sentence_start(&k(ParlorAction::Secondary)),
             sentence_start(&k(ParlorAction::Status)),
             k(ParlorAction::Repeat),
-            k(ParlorAction::Hint)
+            k(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape pauses", "a two-finger flick down pauses")
         )
     }
 
@@ -834,6 +839,10 @@ impl State<Parlor> for Play {
         PLAY_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         // The pace is fixed for the run: a change in Settings applies from
         // the next one.
@@ -851,7 +860,10 @@ impl State<Parlor> for Play {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            ctx.say_queued(ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "Flick up with two fingers for the controls.",
+            ));
         }
     }
 
@@ -877,7 +889,9 @@ impl State<Parlor> for Play {
     }
 
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
-        if self.ending.is_some() || self.run.finished() || event.is_repeat() {
+        // A swipe and hold repeats its flick: each repeat is a step.
+        let key_repeat = event.is_repeat() && event.as_gesture().is_none();
+        if self.ending.is_some() || self.run.finished() || key_repeat {
             return;
         }
         let action = ctx.action_for(event);
@@ -895,7 +909,9 @@ impl State<Parlor> for Play {
         }
         if !matches!(
             event,
-            InputEvent::KeyDown { .. } | InputEvent::ControllerButtonDown { .. }
+            InputEvent::KeyDown { .. }
+                | InputEvent::ControllerButtonDown { .. }
+                | InputEvent::Gesture { .. }
         ) {
             return;
         }

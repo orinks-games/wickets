@@ -184,16 +184,21 @@ fn through(house: &Live<Haunt>, to: usize, done: &'static str) -> parlor_core::S
 /// The tutorial on `house`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (u, d, l, r, p, t, s, rep, h) = (
+    let (u, d, l, r, t, s, rep, h) = (
         k(ParlorAction::Up),
         k(ParlorAction::Down),
         k(ParlorAction::Left),
         k(ParlorAction::Right),
-        k(ParlorAction::Primary),
         k(ParlorAction::Secondary),
         k(ParlorAction::Status),
         k(ParlorAction::Repeat),
         k(ParlorAction::Hint),
+    );
+    let (pp, ps, prep, ph) = (
+        crate::haunt::press(ctx, ParlorAction::Primary),
+        crate::haunt::press(ctx, ParlorAction::Status),
+        crate::haunt::press(ctx, ParlorAction::Repeat),
+        crate::haunt::press(ctx, ParlorAction::Hint),
     );
     let start = house.with(|h| (h.run.x, h.run.y));
 
@@ -210,12 +215,13 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let status = house.step(
         format!(
-            "{} gives a quick status check: nearby dangers, the haunt clock, your courage and how far the exit door is. Press {s}, then press it a second time straight away.",
-            sentence_start(&s)
+            "{} gives a quick status check: nearby dangers, the haunt clock, your courage and how far the exit door is. {}, then {ps} a second time straight away.",
+            sentence_start(&s),
+            sentence_start(&ps)
         ),
         |h: &Haunt, _| {
             h.heard_more.then(|| {
-                "That second press gives the full picture: the room, its puzzle and where you stand."
+                "That second check gives the full picture: the room, its puzzle and where you stand."
                     .to_string()
             })
         },
@@ -223,7 +229,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let find = house.step(
         format!(
-            "Objects lie scattered around each room. This room wants the {}: walk onto it and press {p} to pick it up. {} repeats the clue whenever you need it.",
+            "Objects lie scattered around each room. This room wants the {}: walk onto it and {pp} to pick it up. {} repeats the clue whenever you need it.",
             first_find(),
             sentence_start(&rep)
         ),
@@ -266,7 +272,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let matching = house.step(
         format!(
-            "This room's clue plays on a phonograph without naming the object. Find the object that matches it and press {p} on it, or press {rep} to replay the clue. Watch out for the decoy here, because touching the wrong thing costs time.",
+            "This room's clue plays on a phonograph without naming the object. Find the object that matches it and {pp} on it, or {prep} to replay the clue. Watch out for the decoy here, because touching the wrong thing costs time.",
         ),
         |h: &Haunt, _| {
             h.run.rooms[1]
@@ -277,8 +283,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let hint = house.step(
         format!(
-            "{} gives you a hint pointing toward what you need, for a few seconds off the haunt clock. Try pressing {h} now.",
-            sentence_start(&h)
+            "{} gives you a hint pointing toward what you need, for a few seconds off the haunt clock. {} now.",
+            sentence_start(&h),
+            sentence_start(&ph)
         ),
         |h: &Haunt, _| {
             (h.run.hints >= 1).then(|| "Hints cost a little more time the deeper you go.".to_string())
@@ -298,7 +305,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let offering = house.step(
         format!(
-            "The spirit wants something you already picked up. {} cycles through what you carry, and once you have the match, press {p} here to offer it. {} replays what the spirit wants.",
+            "The spirit wants something you already picked up. {} cycles through what you carry, and once you have the match, {pp} here to offer it. {} replays what the spirit wants.",
             sentence_start(&t),
             sentence_start(&rep)
         ),
@@ -313,7 +320,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let shadow = house.step(
         format!(
-            "A shadow is stalking this room, moving one cell at a time toward your footsteps. Stand still and it wanders off. Find the candle while keeping the shadow off you, and press {s} to check where it is.",
+            "A shadow is stalking this room, moving one cell at a time toward your footsteps. Stand still and it wanders off. Find the candle while keeping the shadow off you, and {ps} to check where it is.",
         ),
         |h: &Haunt, _| {
             h.run.rooms[3]
@@ -340,7 +347,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
     .step(offering)
     .step(door3)
     .step(shadow)
-    .outro(
-        "Deeper floors bring new dangers, and the house introduces each one the first time you meet it. Press F1 anytime you need a reminder, and choose Play when you are ready to start your descent.",
-    )
+    .outro(format!(
+        "Deeper floors bring new dangers, and the house introduces each one the first time you meet it. {} anytime you need a reminder, and choose Play when you are ready to start your descent.",
+        ctx.keys_or_touch("Press F1", "Flick up with two fingers")
+    ))
 }

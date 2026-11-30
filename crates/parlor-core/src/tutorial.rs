@@ -17,11 +17,18 @@
 //! In a drill the repeat control says the step again, with its sound; in a
 //! live step the game keeps its own keys. F1 says which step this is and
 //! what it asks; Escape leaves.
+//!
+//! On a touch screen a drill takes the shared controls' gestures (a
+//! double tap is the main action) and a live step takes whatever its
+//! screen does. A prompt built with `ctx.control_name` names the gesture
+//! by itself; [`Step::gesture`] is a drill for a gesture no shared control
+//! has. See `docs/ios.md`.
 
 use std::cell::{Cell, RefCell};
 use std::rc::Rc;
 
 use hearken::text::end_sentence;
+use hearken::touch::{Gesture, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, State, UiSound};
 
 use crate::pages::PAGE_SOUND;
@@ -68,6 +75,8 @@ pub struct Step {
     on_tick: Option<OnTick>,
     /// Enter (with no action bound to it) finishes the step.
     on_enter: Option<String>,
+    /// A gesture of the game's own that finishes the step.
+    on_gesture: Option<(Gesture, Reaction)>,
     /// The game screen a live step runs, and what ends the step.
     live: Option<(Rc<dyn LiveScreen>, Check)>,
     /// The step answers the repeat control itself, so F1 says the step.
@@ -95,12 +104,28 @@ impl Step {
             on_action: Box::new(on_action),
             on_tick: None,
             on_enter: None,
+            on_gesture: None,
             live: None,
             own_repeat: false,
             skip: None,
             queued: false,
             now: None,
         }
+    }
+
+    /// Make one gesture that no shared control has, such as a touch and
+    /// hold the game reads itself. `react` plays what the game plays for
+    /// it and gives the line that ends the step. Name the gesture in the
+    /// prompt with `gesture.instruction()` or `gesture.spoken()`. Only for
+    /// a lesson a touch screen gets: a keyboard cannot finish the step.
+    pub fn gesture(
+        prompt: impl Into<String>,
+        gesture: Gesture,
+        react: impl FnMut(&mut Ctx<Parlor>) -> String + 'static,
+    ) -> Step {
+        let mut step = Step::new(prompt, |_ctx, _a| Reply::Nudge);
+        step.on_gesture = Some((gesture, Box::new(react)));
+        step
     }
 
     /// Press one control. `react` plays what the game plays for it and
@@ -258,6 +283,7 @@ trait LiveScreen {
     fn end(&self, ctx: &mut Ctx<Parlor>);
     fn lines(&self, ctx: &Ctx<Parlor>) -> Vec<String>;
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene;
+    fn touch_mode(&self) -> TouchMode;
 }
 
 impl<S: State<Parlor>> LiveScreen for LiveCell<S> {
@@ -297,6 +323,9 @@ impl<S: State<Parlor>> LiveScreen for LiveCell<S> {
     }
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.screen.borrow().visuals(ctx)
+    }
+    fn touch_mode(&self) -> TouchMode {
+        self.screen.borrow().touch_mode()
     }
 }
 
@@ -583,6 +612,15 @@ impl State<Parlor> for Lesson {
         "lesson"
     }
 
+    /// A drill reads the shared controls' gestures; a live step reads
+    /// what its screen reads.
+    fn touch_mode(&self) -> TouchMode {
+        match self.steps.get(self.at).and_then(|s| s.live.as_ref()) {
+            Some((live, _)) => live.touch_mode(),
+            None => TouchMode::Play,
+        }
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         if self.begun {
             return self.resume(ctx);
@@ -663,6 +701,17 @@ impl State<Parlor> for Lesson {
         if event.is_repeat() {
             return;
         }
+        if let Some(made) = event.as_gesture() {
+            if let Some((gesture, react)) = self.steps[self.at].on_gesture.as_mut() {
+                let reply = if *gesture == made {
+                    Reply::Done(react(ctx))
+                } else {
+                    Reply::Nudge
+                };
+                self.reply(ctx, reply);
+                return;
+            }
+        }
         if let Some(action) = ctx.action_for(event) {
             let reply = (self.steps[self.at].on_action)(ctx, action);
             if matches!(reply, Reply::Nudge) && action == ParlorAction::Repeat {
@@ -683,6 +732,8 @@ impl State<Parlor> for Lesson {
                 None => self.reply(ctx, Reply::Nudge),
             },
             Some(_) => self.reply(ctx, Reply::Nudge),
+            // A gesture no control has says the step again, as a key does.
+            None if event.as_gesture().is_some() => self.reply(ctx, Reply::Nudge),
             None => {}
         }
     }
@@ -1121,5 +1172,76 @@ mod tests {
         assert!(!has_played(&mut h.app.ctx, "other"));
         Records::record(&mut h.app.ctx, "other", "best", 3);
         assert!(has_played(&mut h.app.ctx, "other"));
+    }
+
+    #[test]
+    fn a_drill_takes_the_shared_gestures() {
+        let mut h = open(lesson());
+        h.clear();
+        h.gesture(Gesture::FLICK_LEFT);
+        assert_eq!(h.spoken(), ["Board 19"]);
+        h.gesture(Gesture::FLICK_LEFT);
+        h.clear();
+        // A tap is the status control, which this step does not ask for.
+        h.gesture(Gesture::TAP);
+        assert_eq!(h.spoken(), ["Space bowls."]);
+        h.gesture(Gesture::DOUBLE_TAP);
+        assert_eq!(h.app.top_name(), "base");
+        assert!(tutorial_done(&mut h.app.ctx, "dummy"));
+    }
+
+    #[test]
+    fn a_gesture_step_ends_on_its_gesture() {
+        let hold = Gesture::TOUCH_AND_HOLD;
+        let l = Lesson::new("dummy", "Dummy", "Intro.")
+            .step(Step::gesture(
+                format!("{} to pick up the lamp.", hold.instruction()),
+                hold,
+                |_| "Lamp in hand".to_string(),
+            ))
+            .step(Step::press("Press Right.", ParlorAction::Right, |_| String::new()));
+        let mut h = open(l);
+        let prompt = h.spoken()[0].clone();
+        h.clear();
+        h.gesture(Gesture::THREE_FINGER_TAP);
+        assert_eq!(h.spoken().len(), 1);
+        assert!(prompt.ends_with(&h.spoken()[0]));
+        h.clear();
+        h.gesture(hold);
+        assert_eq!(h.spoken(), ["Lamp in hand. Press Right."]);
+    }
+
+    #[test]
+    fn help_and_leaving_use_the_two_finger_flicks() {
+        let mut h = open(lesson());
+        h.clear();
+        h.gesture(Gesture::TWO_FINGER_FLICK_UP);
+        let help = h.spoken().join(" ");
+        assert!(
+            help.contains("Two-finger flick left says this step again."),
+            "{help}"
+        );
+        assert!(
+            help.contains("A two-finger flick down leaves the tutorial."),
+            "{help}"
+        );
+        h.gesture(Gesture::TWO_FINGER_FLICK_DOWN);
+        assert_eq!(h.app.top_name(), "base");
+    }
+
+    #[test]
+    fn the_shared_controls_are_named_by_their_gestures() {
+        let mut h = Headless::new(Default::default(), Base);
+        let ctx = &mut h.app.ctx;
+        ctx.set_uses_touch(true);
+        assert_eq!(ctx.control_name(ParlorAction::Primary), "double tap");
+        assert_eq!(ctx.control_name(ParlorAction::Secondary), "triple tap");
+        assert_eq!(ctx.control_name(ParlorAction::Status), "tap");
+        assert_eq!(
+            ctx.control_prompt(ParlorAction::Hint),
+            "Flick right with two fingers"
+        );
+        ctx.set_uses_touch(false);
+        assert_eq!(ctx.control_name(ParlorAction::Primary), "Space");
     }
 }

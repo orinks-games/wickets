@@ -5,6 +5,7 @@ use std::cell::RefCell;
 use std::rc::Rc;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, Back, Leave, Results};
 use parlor_core::{Challenge, Challenges, Pages, Parlor, ParlorAction, ScoreResult, StatusKey};
@@ -424,11 +425,15 @@ impl HamletScreen {
             }
             return;
         }
-        let Some(key) = event.pressed() else {
-            return;
+        let command = match (event.pressed(), event.as_gesture()) {
+            (Some(Key::Return | Key::KpEnter), _) | (_, Some(TALK)) => Key::Return,
+            (Some(Key::J), _) | (_, Some(JOBS)) => Key::J,
+            (Some(Key::L), _) | (_, Some(LIST)) => Key::L,
+            (Some(Key::P), _) | (_, Some(PEOPLE)) => Key::P,
+            _ => return,
         };
-        match key {
-            Key::Return | Key::KpEnter => self.h.borrow_mut().talk(),
+        match command {
+            Key::Return => self.h.borrow_mut().talk(),
             Key::J => {
                 self.waiting = Waiting::Menu;
                 ctx.push(JobBoard::new(self.h.clone()));
@@ -443,18 +448,19 @@ impl HamletScreen {
                 let pages = settler_pages(&self.h.borrow());
                 ctx.push(Pages::new(pages));
             }
-            Key::LCtrl
-            | Key::RCtrl
-            | Key::LShift
-            | Key::RShift
-            | Key::LAlt
-            | Key::RAlt
-            | Key::Insert
-            | Key::Other(_) => {}
             _ => {}
         }
     }
 }
+
+/// Talk to whoever is here.
+pub const TALK: Gesture = Gesture::TOUCH_AND_HOLD;
+/// Open the job board.
+pub const JOBS: Gesture = Gesture::THREE_FINGER_TAP;
+/// List what is around you.
+pub const LIST: Gesture = Gesture::THREE_FINGER_FLICK_DOWN;
+/// Describe everyone in Larkfield.
+pub const PEOPLE: Gesture = Gesture::THREE_FINGER_FLICK_UP;
 
 /// The player's own key names.
 fn keys(ctx: &Ctx<Parlor>) -> crate::rules::Keys {
@@ -464,6 +470,8 @@ fn keys(ctx: &Ctx<Parlor>) -> crate::rules::Keys {
         second: k(ParlorAction::Secondary),
         up: k(ParlorAction::Up),
         down: k(ParlorAction::Down),
+        talk: sentence_start(ctx.keys_or_touch("Enter", &TALK.spoken())),
+        talk_press: ctx.keys_or_touch("press Enter", &TALK.spoken()).to_string(),
     }
 }
 
@@ -527,6 +535,10 @@ impl State<Parlor> for HamletScreen {
 
     fn name(&self) -> &'static str {
         HAMLET_NAME
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -687,15 +699,27 @@ pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
         k(ParlorAction::Hint),
         k(ParlorAction::Repeat),
     );
+    let touch_commands = format!(
+        "{} talks to whoever is here. {} opens the job board, {} lists what is around you, and {} describes everyone in Larkfield.",
+        sentence_start(&TALK.spoken()),
+        sentence_start(&JOBS.spoken()),
+        LIST.spoken(),
+        PEOPLE.spoken(),
+    );
     format!(
-        "{} and {right} walk the lane, or move inside a place. {} goes into a place, {down} back out. {} does the job in front of you: dig, sow, water, harvest, chop, fish, build or trade. {} pulls weeds and feeds animals. Enter talks to whoever is here. J opens the job board, L lists what is around you, and P describes everyone in Larkfield. {} says what needs you, and again for more. {} says what to do next. {} repeats the last line. Escape pauses.",
+        "{} and {right} walk the lane, or move inside a place. {} goes into a place, {down} back out. {} does the job in front of you: dig, sow, water, harvest, chop, fish, build or trade. {} pulls weeds and feeds animals. {} {} says what needs you, and again for more. {} says what to do next. {} repeats the last line. {}",
         sentence_start(&left),
         sentence_start(&up),
         sentence_start(&main),
         sentence_start(&second),
+        ctx.keys_or_touch(
+            "Enter talks to whoever is here. J opens the job board, L lists what is around you, and P describes everyone in Larkfield.",
+            &touch_commands,
+        ),
         sentence_start(&status),
         sentence_start(&hint),
         sentence_start(&repeat),
+        ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses."),
     )
 }
 

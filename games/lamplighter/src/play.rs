@@ -1,6 +1,7 @@
 //! Lighting the Long Hall: the play screen.
 
 use hearken::text::sentence_start;
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, Phase, Phases, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Period, ScoreResult};
@@ -175,14 +176,15 @@ impl Round {
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         format!(
-            "{} and {} walk the hall, toward the far wall and back toward the lobby door. {} and {} reach to that wall and light a lamp that is out. {} speaks the status, {} says what is at this step, {} finds the nearest lamp out, and Escape pauses.",
+            "{} and {} walk the hall, toward the far wall and back toward the lobby door. {} and {} reach to that wall and light a lamp that is out. {} speaks the status, {} says what is at this step, {} finds the nearest lamp out, and {}.",
             sentence_start(&k(ParlorAction::Up)),
             k(ParlorAction::Down),
             sentence_start(&k(ParlorAction::Left)),
             k(ParlorAction::Right),
             sentence_start(&k(ParlorAction::Status)),
             k(ParlorAction::Repeat),
-            k(ParlorAction::Hint)
+            k(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape pauses", "a two-finger flick down pauses")
         )
     }
 
@@ -296,6 +298,7 @@ impl Round {
                 Ev::Lit { side } => {
                     sound::play_at(ctx, sound::LIGHT, 0, side);
                     ctx.rumble(hearken::rumble::Effect::tap());
+                    ctx.haptic(Haptic::Success);
                     let left = self.hall.out();
                     if draught {
                         ctx.say("Lit.");
@@ -314,15 +317,18 @@ impl Round {
                 }
                 Ev::TaperLow => {
                     sound::play(ctx, sound::TAPER_LOW);
+                    ctx.haptic(Haptic::Warning);
                     ctx.say(format!("Taper low. {} left.", time_words(TAPER_LOW as u32)));
                 }
                 Ev::TaperOut => {
                     sound::play(ctx, sound::TAPER_OUT);
+                    ctx.haptic(Haptic::Failure);
                     sound::play(ctx, sound::NEW_TAPER);
                     ctx.say("Taper out. Mabel lights a fresh one. Taper bonus gone.");
                 }
                 Ev::Draught { step, side } => {
                     sound::play(ctx, sound::DRAUGHT);
+                    ctx.haptic(Haptic::Warning);
                     let ahead = step as i32 - self.hall.pos as i32;
                     let count = if lit {
                         format!(" {} to go.", self.hall.out())
@@ -337,6 +343,7 @@ impl Round {
                 Ev::HallLit { .. } => {
                     sound::play(ctx, sound::HALL_LIT);
                     ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+                    ctx.haptic(Haptic::Success);
                     ctx.say("Every lamp is burning.");
                     self.phases.set_for(ctx, HallPhase::Ending, END_PAUSE);
                 }
@@ -500,6 +507,10 @@ impl State<Parlor> for Round {
         Some(self.phases.name())
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.hear_from_here(ctx);
         sound::hall_bed(ctx);
@@ -510,7 +521,11 @@ impl State<Parlor> for Round {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            let more = ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "A two-finger flick up lists the controls.",
+            );
+            ctx.say_queued(more);
         }
     }
 
@@ -532,10 +547,16 @@ impl State<Parlor> for Round {
     }
 
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
-        if self.over() || event.is_repeat() {
+        if self.over() {
             return;
         }
         let action = ctx.action_for(event);
+        // A swipe and hold keeps walking; held keys do not.
+        let walking = matches!(action, Some(ParlorAction::Up | ParlorAction::Down))
+            && event.as_gesture().is_some();
+        if event.is_repeat() && !walking {
+            return;
+        }
         if action.is_none() && event.pressed() == Some(Key::Escape) {
             let leave = if self.challenge.is_some() {
                 Leave::Challenge(CHALLENGES_NAME)

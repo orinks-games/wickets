@@ -8,6 +8,12 @@ Step into the head of a paper dragon and lead it down a bustling Lunar New Year 
 
 Each street has 3, 4, or 5 lanes, numbered from 1 on the far left. Left and Right move the dragon's head one lane at a time, announcing the lane you step into. At either edge of the street your head stays put, and anything in your own lane sits straight ahead.
 
+## Following the pearl on a touch screen
+
+The pearl travels in one lane at a time: to your left, straight ahead, or to your right. It only changes lanes on the first beat of a bar, and that beat is free, giving you until the next beat to catch up.
+
+Once your head reaches the pearl's lane, an arrival cue confirms you are on it. Triple tap any time to check the pearl's lane again. With Spoken call-outs on, every move is also announced, such as "Pearl, lane 3."
+
 ## Following the pearl
 
 The pearl travels in one lane at a time: to your left, straight ahead, or to your right. It only changes lanes on the first beat of a bar, and that beat is free, giving you until the next beat to catch up.
@@ -19,6 +25,10 @@ Once your head reaches the pearl's lane, an arrival cue confirms you are on it. 
 The drum keeps every beat and marks the start of each bar. On every beat your head spends in the pearl's lane, the dragon dances and scores 1 point for each segment of its body.
 
 Consecutive beats on the pearl build your combo, earning 50 bonus points for every 16 beats in a row. Ducking away for a single beat to grab an envelope or dodge a hazard keeps your combo alive, while two beats away in a row break it.
+
+## Gongs and rearing up on a touch screen
+
+When the drum roll starts, a gong is 2 beats away. Double tap right on the gong to rear up for a perfect 100 points, or close to it for a good 60 points. Time the second tap to the gong. Missing a gong scores nothing, and rearing when no gong is coming breaks your combo, so wait for the roll.
 
 ## Gongs and rearing up
 
@@ -86,6 +96,10 @@ Your score is recorded when the street finishes. Picking Leave the challenge on 
 
 Toggle Spoken call-outs in Settings from the title or the pause menu. When on, a voice announces the pearl's lane as it moves, each red envelope, lantern, and firecracker string as it starts approaching, and each cheering shop. When off, those stay silent in regular play, though Practice street always keeps them on, and Status, Up, and Hint work either way.
 
+## Status, what is coming and hints on a touch screen
+
+Tap for your lane, the pearl's lane, everything approaching with its lane and beats, and the next gong; tap again right away for your score, dragon length, combo, and bar. Flick up to check only what is coming. Flick down to check your dragon's length, envelopes caught, and combos. Flick left with two fingers to repeat the last call, and flick right with two fingers for a hint on what to do right now.
+
 ## Status, what is coming and hints
 
 Press S for your lane, the pearl's lane, everything approaching with its lane and beats, and the next gong; press S again right away for your score, dragon length, combo, and bar. Press Up to check only what is coming, Down to check your dragon's length, envelopes caught, and combos, R to repeat the last call, and H for a hint on what to do right now.
@@ -93,6 +107,21 @@ Press S for your lane, the pearl's lane, everything approaching with its lane an
 ## Sound check
 
 Open Sound check on the title screen to preview every gameplay cue you need on the parade route.
+
+## Controls on a touch screen
+
+- Flick left or right: move the dragon's head one lane.
+- Double tap: rear up as the gong strikes.
+- Triple tap: check the pearl's lane.
+- Flick up: report what is coming down the lanes and the next gong.
+- Flick down: report your dragon's length and combo.
+- Tap: report your lane, the pearl, upcoming items, and the next gong; tap again for score, length, combo, and bar.
+- Two-finger flick left: repeat the last call.
+- Two-finger flick right: get a hint for right now.
+- Two-finger flick up: open help for the current screen.
+- Two-finger tap: stop speech.
+- Two-finger flick down: pause the parade, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
+- Flick right or left: on the briefing before a street, preview the cues for that street; double tap starts the parade.
 
 ## Controls
 

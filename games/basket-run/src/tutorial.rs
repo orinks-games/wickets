@@ -45,15 +45,20 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, lanes: Live<RunScreen>) -> Lesson {
         },
     );
 
-    let banked = lanes.step(
+    let bank_prompt = if ctx.uses_touch() {
+        format!(
+            "Caught eggs only count once you bank them. The cart sits in an edge lane, and {} rings its bell so you can find it. Head over to that lane and {bank} to bank your basket.",
+            cart.to_lowercase()
+        )
+    } else {
         format!(
             "Caught eggs only count once you bank them. The cart sits in an edge lane, and {} rings its bell so you can find it. Head over to that lane and press {bank} to bank your basket.",
             sentence_start(&cart)
-        ),
-        |s: &RunScreen, _| {
-            (s.run.banked_total >= 1).then(|| "Banked as points.".to_string())
-        },
-    );
+        )
+    };
+    let banked = lanes.step(bank_prompt, |s: &RunScreen, _| {
+        (s.run.banked_total >= 1).then(|| "Banked as points.".to_string())
+    });
 
     Lesson::new(
         ID,
@@ -62,8 +67,16 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, lanes: Live<RunScreen>) -> Lesson {
     )
     .step(catch)
     .step(banked)
-    .outro(format!(
-        "In a real run, step out of the way of mud clods and diving bees. Golden eggs are worth five regular eggs, and you need to bank before the bell ends the round. Press {} for your lane and what lands next, press it again for the clock, and press {h} whenever you want a hint.",
-        sentence_start(&s)
-    ))
+    .outro(if ctx.uses_touch() {
+        format!(
+            "In a real run, step out of the way of mud clods and diving bees. Golden eggs are worth five regular eggs, and you need to bank before the bell ends the round. {} for your lane and what lands next, and again for the clock. {} whenever you want a hint.",
+            ctx.control_prompt(ParlorAction::Status),
+            ctx.control_prompt(ParlorAction::Hint)
+        )
+    } else {
+        format!(
+            "In a real run, step out of the way of mud clods and diving bees. Golden eggs are worth five regular eggs, and you need to bank before the bell ends the round. Press {} for your lane and what lands next, press it again for the clock, and press {h} whenever you want a hint.",
+            sentence_start(&s)
+        )
+    })
 }

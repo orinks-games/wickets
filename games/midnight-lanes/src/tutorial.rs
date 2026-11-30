@@ -41,6 +41,14 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         k(ParlorAction::Primary),
     );
     let (s, h) = (k(ParlorAction::Status), k(ParlorAction::Hint));
+    let again = ctx.control_prompt(ParlorAction::Primary);
+    let now = |a| {
+        if ctx.uses_touch() {
+            format!("{} now.", ctx.control_prompt(a))
+        } else {
+            "Press it now.".to_string()
+        }
+    };
     let ball = Rc::new(RefCell::new(Ball {
         stand: CENTRE,
         ..Ball::default()
@@ -96,7 +104,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b2 = Rc::clone(&ball);
     let swing = Step::new(
         format!(
-            "{} starts your swing as it climbs to the top and falls back down. Press {p} again right at the top to release the ball cleanly.",
+            "{} starts your swing as it climbs to the top and falls back down. {again} again right at the top to release the ball cleanly.",
             sentence_start(&p)
         ),
         move |ctx, a| {
@@ -133,15 +141,17 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         ball.swing = None;
         let primary = ctx.control_name(ParlorAction::Primary);
         Some(Reply::say(format!(
-            "The swing ran out. Press {primary} to start again, then press {primary} once more at the top of the swing."
+            "The swing ran out. {} again, then press {primary} once more at the top of the swing.",
+            ctx.control_prompt(ParlorAction::Primary)
         )))
     });
 
     let b = Rc::clone(&ball);
     let status = Step::press(
         format!(
-            "{} speaks the frame, the pins standing and your score. Press it now.",
-            sentence_start(&s)
+            "{} speaks the frame, the pins standing and your score. {}",
+            sentence_start(&s),
+            now(ParlorAction::Status)
         ),
         ParlorAction::Status,
         move |_| {
@@ -160,8 +170,9 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b = Rc::clone(&ball);
     let hint = Step::press(
         format!(
-            "{} suggests a board and an aim for your next ball. Press it now.",
-            sentence_start(&h)
+            "{} suggests a board and an aim for your next ball. {}",
+            sentence_start(&h),
+            now(ParlorAction::Hint)
         ),
         ParlorAction::Hint,
         move |_| {
@@ -197,8 +208,8 @@ fn bowl(ctx: &mut Ctx<Parlor>, ball: &mut Ball, line: Line, release: &str) -> Re
         sound::play_at(ctx, sound::GUTTER, line.at);
         ctx.rumble(hearken::rumble::Effect::bump(0.3));
         return Reply::say(format!(
-            "{release} Gutter. The ball left the lane. Press {} to swing again.",
-            ctx.control_name(ParlorAction::Primary)
+            "{release} Gutter. The ball left the lane. {} to swing again.",
+            ctx.control_prompt(ParlorAction::Primary)
         ));
     }
     ball.down = pinfall(Rack::FULL, &line);

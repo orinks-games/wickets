@@ -106,6 +106,21 @@ A challenge run counts once it ends at the boat or at sea. Picking Leave the cha
 
 Sound check includes the pearl cues.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+- Swipe left and hold or swipe right and hold: turn while held. Letting go announces your heading.
+- Flick left or flick right: turn one hour of the clock.
+- Flick up or flick down: move the engine telegraph one step between slow astern, all stop, slow ahead, half ahead, and full ahead.
+- Double tap: send a sonar ping.
+- Triple tap: drop a marker buoy where you are.
+- Tap: report your air, hull, any current, and where the bell is. Tap again straight away for your heading, throttle, coins aboard and banked, and the dive number and depth.
+- Two-finger flick left: repeat the last message.
+- Two-finger flick right: give a hint with the nearest treasure and how to take it, any nearby mine, and a warning when it is time to head home.
+- Two-finger flick down: pause. From the pause menu you can resume, open Settings or this help, go back to the title, or return to the lobby. During a challenge, the leave row is Leave the challenge.
+- Two-finger flick up: read help for the current screen. Two-finger tap stops speech.
+
 ## Controls
 
 These are the default keys. If you change them in Settings, the game's instructions follow your bindings.

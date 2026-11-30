@@ -79,6 +79,23 @@ Rank, credits, parts, intel, unlocks, and story progress all count at every pace
 
 Each mode tracks its own best score, shown on its title row and in Records.
 
+## Challenges on a touch screen
+
+Open Challenges from the title menu. Each row gives the period, a summary of the run, and your current record, either not played yet or your best score and streak. Flick up with two fingers on any row for the full rule and reset timer. Double tap opens the briefing with the rule, your record, the reset time, and the controls, then starts the run. A two-finger flick down on the briefing backs out without starting.
+
+Every pilot flies the exact same rail in each period on a standard skimmer: 100 hull, two slowdown pulses, and two priority overrides. Workshop parts and rank bonuses stay in the hangar, though you still earn credits and parts at the debrief and cleared routes count toward the archive.
+
+- Daily, the sector sprint: one 60-second sector at fourth-sector difficulty along a daily route, either a standard rush, an ambush corridor, or the storm rail. Clear the sector to win. Each day adds one twist, announced in the briefing and at launch:
+  - Dense traffic: arrivals come more than a quarter closer together.
+  - Boost offline: boost does nothing. Heavy blockers replace full blockades, so dodge or shoot everything.
+  - Fog: every warning is a quarter shorter, so shift as soon as an arrival appears.
+- Weekly, the long haul: three sectors on a fixed route ending in the extraction sprint, with its own weekly twist. You fit an upgrade after the first two sectors, while the route ahead stays locked to one choice.
+- Monthly, the Black Sky event, Blackout Convoy: three evacuation convoy sectors followed by the extraction sprint. Priority vehicles become evacuation trains, called out as "Evacuation train". Each train you clear pays triple, while each delay costs double stress. Stress starts at 30, and you carry three priority overrides. The briefing reads the event's story log, and finishing the event adds that log to your story archive.
+
+During a challenge, the status tap includes the active twist or rule, and the help gesture adds the challenge rule as its final page.
+
+A challenge counts as soon as the run ends, win or lose. You get your result, whether you beat your best, your streak, and when the next challenge arrives. Leaving from the pause menu does not count. Only a higher score replaces your best, while any finished run keeps your streak alive. Daily challenges reset at midnight UTC, weekly ones on Monday, and monthly ones on the first of the month. Afterward, the results menu lets you fly the same rail again or head back to the challenges list.
+
 ## Challenges
 
 Open Challenges from the title menu. Each row gives the period, a summary of the run, and your current record, either not played yet or your best score and streak. Press F1 on any row for the full rule and reset timer. Enter opens the briefing with the rule, your record, the reset time, and the controls, then starts the run. Escape on the briefing backs out without starting.
@@ -96,11 +113,29 @@ During a challenge, S includes the active twist or rule, and F1 adds the challen
 
 A challenge counts as soon as the run ends, win or lose. You get your result, whether you beat your best, your streak, and when the next challenge arrives. Leaving from the pause menu does not count. Only a higher score replaces your best, while any finished run keeps your streak alive. Daily challenges reset at midnight UTC, weekly ones on Monday, and monthly ones on the first of the month. Afterward, the results menu lets you fly the same rail again or head back to the challenges list.
 
+## Special nights on a touch screen
+
+Ghost cars run from 17 October through Halloween and the day after. In the guided run, Black Sky Runs, the endless rail, the challenge corridor, and cold starts, flow vehicles turn into ghost cars. Meet them just like normal flow traffic for the same points. The briefing announces them, the status tap names the night, and the hint calls them ghost cars. They do not appear in daily, weekly, or monthly challenges.
+
+Friday night run opens on the last Friday of every month as its own row on the title menu. On other days the row stays locked and tells you when it returns. You fly three sectors built from that Friday's date on a standard skimmer, the same rail for every pilot: a salvage stretch, one more route, then extraction. You fit an upgrade between sectors, though the route is fixed. Salvage appears as cargo crates worth double. It keeps its own board, pays no credits, parts, or intel, and leaves your rank and story untouched. Once Friday ends, Play again on the results screen lets you know and will not start another run.
+
 ## Special nights
 
 Ghost cars run from 17 October through Halloween and the day after. In the guided run, Black Sky Runs, the endless rail, the challenge corridor, and cold starts, flow vehicles turn into ghost cars. Meet them just like normal flow traffic for the same points. The briefing announces them, S names the night, and the hint key calls them ghost cars. They do not appear in daily, weekly, or monthly challenges.
 
 Friday night run opens on the last Friday of every month as its own row on the title menu. On other days the row stays locked and tells you when it returns. You fly three sectors built from that Friday's date on a standard skimmer, the same rail for every pilot: a salvage stretch, one more route, then extraction. You fit an upgrade between sectors, though the route is fixed. Salvage appears as cargo crates worth double. It keeps its own board, pays no credits, parts, or intel, and leaves your rank and story untouched. Once Friday ends, Play again on the results screen lets you know and will not start another run.
+
+## Routes and upgrades on a touch screen
+
+Between sectors you pick your next route. The three options always include whichever open route you have cleared the fewest times:
+
+- Standard rush: mixed traffic with normal pay.
+- Salvage stretch: extra pickups and fewer threats, for a smaller sector bonus.
+- Ambush corridor: heavy waves of drones and unstable vehicles, paying one and a half times the bonus.
+- Data relay: lighter traffic, plus it recovers an intel fragment.
+- Storm rail: fast traffic with short warnings, paying nearly double the bonus. Unlock it in the workshop from rank 3.
+
+Upgrades stay fitted for the rest of the run: shield plating, boost coils, heavy rounds for the rail gun, a hull patch, extra pulse or override cells, a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts unlock four extra upgrades for every run's pool. Reach sector 4 for Hard lock, which extends your rail gun lock window. Reach sector 7 for Scrap mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold start for the Dead man's switch, which saves you from one hull breach per run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 clean plays instead of 4. Pilot progress lists them all. Tap during an intermission to check your skimmer, or flick right with two fingers for advice.
 
 ## Routes and upgrades
 
@@ -122,15 +157,40 @@ The workshop trades credits and parts for permanent upgrades: a reinforced frame
 
 The story archive is grouped into strands. The data core's twelve logs form the main thread: early logs unlock as you finish runs, last longer, and reach extraction, while later ones open one per run as you gather intel fragments. Each side strand unlocks one log per run from a specific style of play: the unions from salvage stretches, the hunters from standard rushes, security from ambush corridors, the weather service from the storm rail, the signal from data relays, the Black box from lost runs, the deep rail from endless rail depth, the hangar from your own record, and Origin from extractions after finishing the data core. The Blackout Convoy event log opens once you complete a monthly Black Sky event. Logs found mid-run pause the rail while they play; the rest appear at the debrief and in the archive on the title menu, where every strand explains how it unlocks.
 
+## The title and results on a touch screen
+
+From the title menu you can choose Play, Challenge corridor, Endless rail, and Cold start, with locked modes marked until you open them. Below those are Challenges, Practice run, Tutorial, Help, and Sound check. You also have Records for best scores, pilot rank, credits, bonuses, and challenge results, plus Workshop, Story archive, Settings for Spoken call-outs and Pace, and Back to the parlor. On your first visit, the title starts on Tutorial.
+
+After a debrief, the results menu offers Play again or Try again, Hear the results again, Pilot progress, Archive for your story logs, and Back to the title. After the guided run, Next launches straight into a Black Sky Run. After a challenge, the top row flies the same challenge again and the bottom row returns to the challenges menu. A two-finger flick down acts like the last row.
+
 ## The title and results
 
 From the title menu you can choose Play, Challenge corridor, Endless rail, and Cold start, with locked modes marked until you open them. Below those are Challenges, Practice run, Tutorial, Help, and Sound check. You also have Records for best scores, pilot rank, credits, bonuses, and challenge results, plus Workshop, Story archive, Settings for Spoken call-outs and Pace, and Back to the parlor. On your first visit, the title starts on Tutorial.
 
 After a debrief, the results menu offers Play again or Try again, Hear the results again, Pilot progress, Archive for your story logs, and Back to the title. After the guided run, Next launches straight into a Black Sky Run. After a challenge, the top row flies the same challenge again and the bottom row returns to the challenges menu. Escape acts like the last row.
 
+## Pages on a touch screen
+
+Story, tutorial, and debrief text is read one page at a time. Double tap moves to the next unread page, flick right and flick left step back and forth through pages, tap repeats the current page, and a two-finger flick down skips to the end. On pre-run briefings, a two-finger flick down backs out without starting the run.
+
 ## Pages
 
 Story, tutorial, and debrief text is read one page at a time. Enter moves to the next unread page, Up and Down step back and forth through pages, R repeats the current page, and Escape skips to the end. On pre-run briefings, Escape backs out without starting the run.
+
+## Controls on a touch screen
+
+Every gesture works anywhere on the screen.
+
+- Flick left and flick right: shift one lane.
+- Double tap: boost for just under a second. Recharges in five seconds.
+- Triple tap: fire the rail gun at the nearest drone or unstable vehicle as it closes in.
+- Flick down: trigger a slowdown pulse.
+- Flick up: activate priority override.
+- Tap: check your lane, hull, and stress. Tap again soon after for tool states, and a third time for the sector, time left, score, and multiplier.
+- Two-finger flick left: repeat the last call-out or message.
+- Two-finger flick right: check what arrives next, where it is, how soon it hits, and what to do.
+- Two-finger flick down: pause, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
+- Two-finger flick up: help for the current screen. During a run it pauses the rail and reads the controls a page at a time. Two-finger tap stops speech.
 
 ## Controls
 

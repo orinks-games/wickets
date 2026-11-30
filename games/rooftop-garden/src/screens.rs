@@ -8,6 +8,7 @@ use std::rc::Rc;
 use hearken::audio::Start;
 use hearken::menu::{Menu, MenuCore, MenuItem};
 use hearken::screens::ConfirmScreen;
+use hearken::touch::{Gesture, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{
@@ -59,17 +60,53 @@ pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
         status: ctx.control_name(ParlorAction::Status),
         repeat: ctx.control_name(ParlorAction::Repeat),
         hint: ctx.control_name(ParlorAction::Hint),
+        bench: named(ctx, "Enter", BENCH),
+        requests: named(ctx, "N", REQUESTS),
+        help: named(ctx, "F1", Gesture::TWO_FINGER_FLICK_UP),
+    }
+}
+
+/// Touch and hold: sit on the bench, or get up (Enter on a keyboard).
+pub const BENCH: Gesture = Gesture::TOUCH_AND_HOLD;
+/// Three-finger tap: list every planter (L).
+pub const LIST: Gesture = Gesture::THREE_FINGER_TAP;
+/// Three-finger flick up: read the neighbours' requests (N).
+pub const REQUESTS: Gesture = Gesture::THREE_FINGER_FLICK_UP;
+/// Three-finger flick down: compost the plant here (Delete).
+pub const COMPOST: Gesture = Gesture::THREE_FINGER_FLICK_DOWN;
+/// Three-finger flick left: set the cold frame (C).
+pub const COLD_FRAME: Gesture = Gesture::THREE_FINGER_FLICK_LEFT;
+/// Three-finger flick right: use the potting bench (P).
+pub const POTTING: Gesture = Gesture::THREE_FINGER_FLICK_RIGHT;
+
+/// A garden command's name: its key, or its gesture on a touch screen.
+fn named(ctx: &Ctx<Parlor>, key: &str, gesture: Gesture) -> String {
+    if ctx.uses_touch() {
+        gesture.spoken()
+    } else {
+        key.to_string()
     }
 }
 
 /// The garden's controls in one paragraph, for F1.
 pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
     let k = keys(ctx);
+    let compost = named(ctx, "Delete", COMPOST);
+    let list = named(ctx, "L", LIST);
+    let (cold, pot) = (named(ctx, "C", COLD_FRAME), named(ctx, "P", POTTING));
+    let pause = ctx.keys_or_touch(
+        "Escape pauses; the garden saves when you leave.",
+        "Flick down with two fingers to pause; the garden saves when you leave.",
+    );
     format!(
-        "In the garden. {} step between planters: up and down change row. {} waters, or plants in empty soil; watering moist soil waterlogs it. {} picks aphids, harvests or prunes. Delete composts a plant. Enter sits on the bench to pass time faster. L lists every planter. N reads the neighbours' requests. With those keepsakes, C sets the cold frame and P uses the potting bench. {} says what needs you; press it twice for the day, weather and harmony. {} repeats. {} points to the nearest job. Escape pauses; the garden saves when you leave.",
+        "In the garden. {} step between planters: up and down change row. {} waters, or plants in empty soil; watering moist soil waterlogs it. {} picks aphids, harvests or prunes. {} composts a plant. {} sits on the bench to pass time faster. {} lists every planter. {} reads the neighbours' requests. With those keepsakes, {cold} sets the cold frame and {pot} uses the potting bench. {} says what needs you; do it twice for the day, weather and harmony. {} repeats. {} points to the nearest job. {pause}",
         sentence(&k.arrows),
         sentence(&k.water),
         sentence(&k.tend),
+        sentence(&compost),
+        sentence(&k.bench),
+        sentence(&list),
+        sentence(&k.requests),
         sentence(&k.status),
         sentence(&k.repeat),
         sentence(&k.hint),
@@ -789,6 +826,27 @@ impl RunScreen {
         self.sync(ctx);
     }
 
+    /// A garden command with no shared action, by its gesture.
+    fn gesture(&mut self, ctx: &mut Ctx<Parlor>, gesture: Gesture) {
+        if self.done {
+            return;
+        }
+        let g = &mut self.garden;
+        let mut ask = Ask::Nothing;
+        match gesture {
+            BENCH => g.bench(),
+            LIST => g.speak_list(),
+            REQUESTS => g.speak_requests(),
+            COLD_FRAME => g.set_cold_frame(),
+            POTTING => g.pot(),
+            COMPOST => ask = g.ask_compost(),
+            _ => return,
+        }
+        self.play_notes(ctx);
+        self.sync(ctx);
+        self.handle_ask(ctx, ask);
+    }
+
     fn handle_ask(&mut self, ctx: &mut Ctx<Parlor>, ask: Ask) {
         match ask {
             Ask::Nothing => {}
@@ -905,6 +963,10 @@ impl State<Parlor> for RunScreen {
         RUN_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         ctx.audio.play_music(None, false);
         parlor_core::songs::begin(ctx);
@@ -955,6 +1017,17 @@ impl State<Parlor> for RunScreen {
     }
 
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
+        self.garden.keys = keys(ctx);
+        if let InputEvent::Gesture {
+            gesture,
+            repeat: false,
+        } = *event
+        {
+            if ctx.action_for(event).is_none() {
+                self.gesture(ctx, gesture);
+                return;
+            }
+        }
         // A pad's X, Y and bumpers stand for no key, only for actions.
         let Some(key) = event
             .pressed()
