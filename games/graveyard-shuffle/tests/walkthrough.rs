@@ -115,6 +115,8 @@ fn the_tutorial_teaches_in_the_practice_room() {
         !spoke(&h, "Zombie, the Down arrow."),
         "the wait names each move, so the call does not"
     );
+    // The lesson waits on its closing line for Enter.
+    h.press(hearken::Key::Return);
     assert_eq!(h.app.top_name(), TITLE_NAME);
 }
 

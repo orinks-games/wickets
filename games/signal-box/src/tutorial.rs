@@ -73,18 +73,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>, timed: Live<Signal>)
 
     let trains = room.step(
         format!(
-            "Now you are in the practice room, where there is no clock. {} opens the line. Match each dispatcher call with its {key}. {} repeats the call whenever you need it. Send {TRAINS} trains through.",
+            "Now you are in the practice room, where there is no clock. {} opens the line. Match each dispatcher call with its {key}. A rush from left to right means your answer was right and the train is through. {} repeats the call whenever you need it. Send {TRAINS} trains through.",
             sentence_start(&p),
             sentence_start(&rep)
         ),
         |sig: &Signal, _| {
             (sig.shift.passed >= TRAINS).then(|| format!("{TRAINS} trains through."))
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary, ParlorAction::Repeat]);
 
     let timed = timed.step(
         format!(
-            "Now on the clock, like a real shift. Answer each call before its time runs out. {} opens the line. Send {TIMED_TRAINS} trains through.",
+            "Now on the clock, like a real shift. A dry, quiet tick keeps the tempo, and it quickens as the time to answer shrinks. Answer each call before its time runs out. A long squeal and a crash means a wrong or late answer derailed the train, and the shift starts over. {} opens the line. Send {TIMED_TRAINS} trains through.",
             sentence_start(&p)
         ),
         |sig: &Signal, _| {

@@ -57,7 +57,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b = Rc::clone(&ball);
     let stand = Step::new(
         format!(
-            "You are starting on board 20, straight in line with the head pin. Rolling dead centre often leaves a split, so angling in from off centre gives you a much better shot at a strike. Use {l} and {r} to step left to board {POCKET_STAND}."
+            "You are starting on board 20, straight in line with the head pin. Rolling dead centre often leaves a split, so angling in from off centre gives you a much better shot at a strike. Use {l} and {r} to step left to board {POCKET_STAND}. Each soft shoe step sounds from where you stand."
         ),
         move |ctx, a| {
             let mut ball = b.borrow_mut();
@@ -74,12 +74,13 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(words)
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     let b = Rc::clone(&ball);
     let aim = Step::new(
         format!(
-            "{} turns your aim one step right, and {d} turns it one step left. Aim right until your line crosses board {POCKET_AT}, the pocket right beside the head pin.",
+            "{} turns your aim one step right, and {d} turns it one step left. A soft high tone sounds from where the ball would cross the pins. Aim right until your line crosses board {POCKET_AT}, the pocket right beside the head pin.",
             sentence_start(&u)
         ),
         move |ctx, a| {
@@ -98,13 +99,14 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(line)
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
     let b = Rc::clone(&ball);
     let b2 = Rc::clone(&ball);
     let swing = Step::new(
         format!(
-            "{} starts your swing as it climbs to the top and falls back down. {again} again right at the top to release the ball cleanly.",
+            "{} starts your swing. A hum rises as the swing climbs to the top, then falls as it comes back down. Tap it, don't hold it. {again} again right as the hum stops rising, to release the ball cleanly. A thump is the ball meeting the lane, and a low rumble rolls toward the pins.",
             sentence_start(&p)
         ),
         move |ctx, a| {
@@ -144,7 +146,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             "The swing ran out. {} again, then press {primary} once more at the top of the swing.",
             ctx.control_prompt(ParlorAction::Primary)
         )))
-    });
+    })
+    .teaches(&[ParlorAction::Primary]);
 
     let b = Rc::clone(&ball);
     let status = Step::press(
@@ -208,7 +211,7 @@ fn bowl(ctx: &mut Ctx<Parlor>, ball: &mut Ball, line: Line, release: &str) -> Re
         sound::play_at(ctx, sound::GUTTER, line.at);
         ctx.rumble(hearken::rumble::Effect::bump(0.3));
         return Reply::say(format!(
-            "{release} Gutter. The ball left the lane. {} to swing again.",
+            "{release} A hollow rattle is the gutter: the ball left the lane. {} to swing again.",
             ctx.control_prompt(ParlorAction::Primary)
         ));
     }

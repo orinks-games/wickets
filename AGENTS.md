@@ -60,11 +60,17 @@ nothing about the interface itself.
 - No filler openers or hedges: "note that", "keep in mind", "remember",
   "simply", "just", "as mentioned", "see above", "as you may have noticed".
   Say the fact.
-- A sound is named and described only in the sound check. Tutorials, F1
-  help, `help.md` and Settings help never mention a sound, not even by a cue
-  name: the game plays it, and the text says what is happening and what to
-  do. Before: "A sharp stab sounds: freeze." After: "A ghost is coming:
-  freeze."
+- F1 help, `help.md` and Settings help never describe a sound, not even by
+  a cue name: the game plays it, and the text says what is happening and
+  what to do. Before: "A sharp stab sounds: freeze." After: "A ghost is
+  coming: freeze."
+- Tutorials are the exception: each step tells the player what each sound
+  in it means and how to act on it, in a short plain line. "A rising
+  shimmer means the spin is ready: let go then." A wrong try gets a line on
+  what to change, and the step waits until the player gets it right. Only
+  the keys a step has taught work during the tutorial (`Step::teaches`);
+  other keys stay silent. The tutorial ends on its closing line and waits
+  for Enter or A to go back.
 - No timing numbers in spoken lines: "a moment", "straight away", "soon",
   not "0.2 seconds" or "10 s". `help.md` may give a rule's clock in whole
   seconds or minutes when the number is the rule.

@@ -204,14 +204,20 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let walk = house.step(
         format!(
-            "Every room is a grid of floorboards, and you always face north. {} walks north, {d} south, {l} west and {r} east. Take a couple of steps to get a feel for it.",
+            "Every room is a grid of floorboards, and you always face north. {} walks north, {d} south, {l} west and {r} east. A thud means a wall, and you did not move. Take a couple of steps to get a feel for it.",
             sentence_start(&u)
         ),
         move |h: &Haunt, _| {
             let moved = (h.run.x - start.0).abs() + (h.run.y - start.1).abs();
             (moved >= 2).then(|| "Good, you are moving through the house.".to_string())
         },
-    );
+    )
+    .teaches(&[
+        ParlorAction::Up,
+        ParlorAction::Down,
+        ParlorAction::Left,
+        ParlorAction::Right,
+    ]);
 
     let status = house.step(
         format!(
@@ -225,20 +231,22 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
                     .to_string()
             })
         },
-    );
+    )
+    .teaches(&[ParlorAction::Status]);
 
     let find = house.step(
         format!(
-            "Objects lie scattered around each room. This room wants the {}: walk onto it and {pp} to pick it up. {} repeats the clue whenever you need it.",
+            "Objects lie scattered around each room. This room wants the {}: walk onto it and {pp} to pick it up. A puff of dust means nothing is there. {} repeats the clue whenever you need it.",
             first_find(),
             sentence_start(&rep)
         ),
         |h: &Haunt, _| {
             h.run.rooms[0]
                 .solved
-                .then(|| "Solving a room unlocks its exit, and a cold draught blows from the open door.".to_string())
+                .then(|| "A bolt sliding back means solved. Solving a room unlocks its exit, and a cold draught blows from the open door.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary, ParlorAction::Repeat]);
 
     let door1 = through(
         &house,
@@ -248,22 +256,33 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let ghost = house
         .step(
-            "Ghosts roam these halls, approaching from far off. When one is right beside you, freeze and do not take a step until it drifts away. One is coming now.",
-            |h: &Haunt, _| {
-                (h.run.ghosts_evaded >= 1).then(|| {
-                    "It drifts away without spotting you. Every ghost you let pass scores points."
-                        .to_string()
-                })
+            "Ghosts roam these halls, approaching from far off. When a sharp stab sounds, one is right beside you: freeze and do not take a step until it drifts away. One is coming now.",
+            {
+                let mut caught = None;
+                move |h: &Haunt, ctx: &mut Ctx<Parlor>| {
+                    if h.run.ghosts_evaded >= 1 {
+                        return Some(
+                            "A long breath out: it drifts away without spotting you. Every ghost you let pass scores points."
+                                .to_string(),
+                        );
+                    }
+                    let was = *caught.get_or_insert(h.run.times_caught);
+                    if h.run.times_caught > was {
+                        caught = Some(h.run.times_caught);
+                        ctx.say_queued("That scream means it caught you. Another ghost is coming: on the sharp stab, stand still.");
+                    }
+                    None
+                }
             },
         )
         .start(send_ghosts(&house, &[GhostKind::Widow]));
 
     let charm = house
         .step(
-            "There is a charm on the floor here. Walk onto it to pick it up.",
+            "A soft glass chime means a charm is lying in the room. Walk onto it to pick it up.",
             |h: &Haunt, _| {
                 (h.run.stats.charms >= 1).then(|| {
-                    "That is salt, which wards off one catch. You will find charms in some rooms starting on floor 3."
+                    "A bright pluck: you took it. That is salt, which wards off one catch. You will find charms in some rooms starting on floor 3."
                         .to_string()
                 })
             },
@@ -272,7 +291,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let matching = house.step(
         format!(
-            "This room's clue plays on a phonograph without naming the object. Find the object that matches it and {pp} on it, or {prep} to replay the clue. Watch out for the decoy here, because touching the wrong thing costs time.",
+            "This room's clue plays on a phonograph without naming the object: a crackle, then the clue's sound. Find the object that matches it and {pp} on it, or {prep} to replay the clue. Watch out for the decoy here: a mocking laugh means the wrong thing, and it costs time.",
         ),
         |h: &Haunt, _| {
             h.run.rooms[1]
@@ -290,12 +309,13 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
         |h: &Haunt, _| {
             (h.run.hints >= 1).then(|| "Hints cost a little more time the deeper you go.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Hint]);
 
     let door2 = through(&house, 2, "");
 
     let board = house.step(
-        "A rotten board lies right beside you, and stepping on it drops you through the floor. Walk around it to the sealed exit door at column 4 of the north wall, where a spirit is waiting.",
+        "A rotten board lies right beside you, groaning from its side, and stepping on it drops you through the floor. Walk around it to the sealed exit door at column 4 of the north wall, where a spirit is waiting.",
         |h: &Haunt, _| {
             let room = &h.run.rooms[2];
             (h.run.room == 2 && room.inside(room.exit) == (h.run.x, h.run.y))
@@ -305,7 +325,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
 
     let offering = house.step(
         format!(
-            "The spirit wants something you already picked up. {} cycles through what you carry, and once you have the match, {pp} here to offer it. {} replays what the spirit wants.",
+            "The spirit wants something you already picked up. {} cycles through what you carry, with a rustle for each. Once you have the match, {pp} here to offer it. A sigh means the spirit accepts, and a shriek means the wrong thing. {} replays what the spirit wants.",
             sentence_start(&t),
             sentence_start(&rep)
         ),
@@ -314,13 +334,14 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
                 .solved
                 .then(|| "The spirit accepts your offering, and the door unlocks.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Secondary]);
 
     let door3 = through(&house, 3, "");
 
     let shadow = house.step(
         format!(
-            "A shadow is stalking this room, moving one cell at a time toward your footsteps. Stand still and it wanders off. Find the candle while keeping the shadow off you, and {ps} to check where it is.",
+            "A shadow is stalking this room, a low breathing drone moving one cell at a time toward your footsteps. Stand still and it wanders off. Find the candle while keeping the shadow off you, and {ps} to check where it is.",
         ),
         |h: &Haunt, _| {
             h.run.rooms[3]

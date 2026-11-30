@@ -116,6 +116,8 @@ fn the_tutorial_teaches_in_the_practice_room() {
         "{:?}",
         &h.spoken()[h.spoken().len().saturating_sub(8)..]
     );
+    // The lesson waits on its closing line for Enter.
+    h.press(Key::Return);
     assert_eq!(h.app.top_name(), TITLE_NAME);
 }
 

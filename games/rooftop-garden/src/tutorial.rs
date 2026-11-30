@@ -1,7 +1,7 @@
 //! The tutorial: a small practice garden, planted, watered and tended. It is
 //! never saved over your own.
 
-use hearken::Ctx;
+use hearken::{Ctx, Key};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction, Rng};
 
 use crate::rules::{Garden, Plant, Species, Stage};
@@ -38,7 +38,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
     );
 
     let act = |a| lower(&ctx.control_prompt(a));
-    let (press_w, press_t) = (ctx.control_prompt(ParlorAction::Primary), act(ParlorAction::Secondary));
+    let (press_w, press_t) = (
+        ctx.control_prompt(ParlorAction::Primary),
+        act(ParlorAction::Secondary),
+    );
     let pick = if ctx.uses_touch() {
         "pick a seed with flick right and flick left, and double tap to plant it".to_string()
     } else {
@@ -48,11 +51,17 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
 
     let walk = plot.step(
         format!(
-            "Use {u}, {d}, {l}, and {r} to step between planters. Row 1 is the far row, and planter 1 is on the left. Step onto an empty planter."
+            "Use {u}, {d}, {l}, and {r} to step between planters. Row 1 is the far row, and planter 1 is on the left. A hollow knock as you step means an empty planter, and the railing is the edge of your garden. Step onto an empty planter."
         ),
         // The game has just said "…: empty soil.", so the step adds nothing.
         |s: &RunScreen, _| s.garden().plant_here().is_none().then(String::new),
-    );
+    )
+    .teaches(&[
+        ParlorAction::Up,
+        ParlorAction::Down,
+        ParlorAction::Left,
+        ParlorAction::Right,
+    ]);
 
     // Planting means a new plant, not stepping onto the tomato already here.
     let count = |s: &RunScreen| s.garden().plots.iter().flatten().count();
@@ -63,9 +72,11 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
         ),
         move |s: &RunScreen, _| {
             (count(s) > planted && s.garden().plant_here().is_some())
-                .then(|| "Seeds sprout after part of a day.".to_string())
+                .then(|| "Seeds sprout after part of a day. Seeds are silent, sprouts hum, and grown plants sing their part of the song.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary])
+    .teaches_keys(&[Key::Return, Key::KpEnter]);
 
     let water = plot.step(
         format!("{press_w} on a planted planter to water it. Give your new seed a drink."),
@@ -74,7 +85,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
                 .plant_here()
                 .is_some_and(|p| p.water >= 1.0)
                 .then(|| {
-                    "Wait to water again until a plant gets thirsty, because watering moist soil waterlogs it and pauses growth for a while."
+                    "Wait to water again until a plant gets thirsty: its soil crackles when it is dry. Watering moist soil waterlogs it with a squelch and pauses growth for a while."
                         .to_string()
                 })
         },
@@ -82,7 +93,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
 
     let tend = plot.step(
         format!(
-            "Aphids stop a plant from growing. The squash in row 1, planter 1 has aphids right now: step over there and {press_t} to pick them off."
+            "Aphids stop a plant from growing, and they buzz on the plant they land on. The squash in row 1, planter 1 has aphids right now: step over there and {press_t} to pick them off."
         ),
         |s: &RunScreen, _| {
             s.garden().plots[SQUASH]
@@ -90,7 +101,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
                 .is_some_and(|p| !p.pest)
                 .then(String::new)
         },
-    );
+    )
+    .teaches(&[ParlorAction::Secondary]);
 
     Lesson::new(
         ID,
@@ -102,7 +114,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
     .step(water)
     .step(tend)
     .outro(format!(
-        "When a plant ripens, {press_t} to harvest it. Harvesting beside a different blooming or ripe plant can cross them into new seeds. {bench} to sit on the bench and pass time faster, {s} to check what needs you, or {h} to point to the nearest job."
+        "When a plant ripens, it sparkles: {press_t} to harvest it. Harvesting beside a different blooming or ripe plant can cross them into new seeds. {bench} to sit on the bench and pass time faster, {s} to check what needs you, or {h} to point to the nearest job."
     ))
 }
 

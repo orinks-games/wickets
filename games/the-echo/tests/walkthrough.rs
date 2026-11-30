@@ -264,6 +264,8 @@ fn the_tutorial_tunes_two_pipes() {
         }
         h.frame(DT);
     }
+    // The lesson waits on its closing line for Enter.
+    h.press(hearken::Key::Return);
     assert_eq!(h.app.top_name(), "base", "{:?}", h.spoken());
     // Both notes of the playback are heard before the lesson ends.
     assert_eq!(h.played().iter().filter(|k| *k == sound::NOTE).count(), 2);
@@ -439,6 +441,8 @@ fn the_tutorial_ends_promptly_when_both_pipes_are_tuned_at_once() {
     }
     assert!(rank.with(|t| t.rank.finished()));
     wait(&mut h, 30.0);
+    // The lesson waits on its closing line for Enter.
+    h.press(hearken::Key::Return);
     assert_eq!(h.app.top_name(), "base", "{:?}", h.spoken());
     assert!(spoke(&h, "Tutorial done."), "{:?}", h.spoken());
 }

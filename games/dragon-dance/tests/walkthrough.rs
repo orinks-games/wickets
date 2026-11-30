@@ -70,7 +70,7 @@ fn the_tutorial_teaches_on_the_practice_street() {
     ));
     let dt = 1.0 / 60.0;
     for _ in 0..(60 * 200) {
-        if h.app.top_name() != "lesson" {
+        if h.app.top_name() != "lesson" || spoke(&h, "Tutorial done.") {
             break;
         }
         let (lane, pearl, clock, gong) = street.with(|s| {
@@ -95,7 +95,10 @@ fn the_tutorial_teaches_on_the_practice_street() {
         }
     }
     assert!(spoke(&h, "beats in a row."));
-    assert!(spoke(&h, "A rear on the gong. Tutorial done."));
+    assert!(spoke(&h, "A rear on the gong."));
+    assert!(spoke(&h, "Tutorial done."));
+    // The lesson waits on its closing line for Enter.
+    h.press(Key::Return);
     assert_eq!(h.app.top_name(), TITLE_NAME);
 }
 

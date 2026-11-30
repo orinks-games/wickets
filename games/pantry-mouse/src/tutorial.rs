@@ -49,18 +49,26 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
 
     let crumbs = pantry.step(
         format!(
-            "Move one cell at a time with {l}, {r}, {u}, and {d}. {sniff} to sniff out the nearest crumbs, or {h} to point toward a safe crumb. Go eat {CRUMBS} crumbs."
+            "Move one cell at a time with {l}, {r}, {u}, and {d}. A soft tap on the boards is a step, and a dull thud is a wall. {sniff} to sniff out the nearest crumbs: each tiny bright tick is a crumb, from its direction, nearest first. {h} points toward a safe crumb. A quick crunch means you ate one. Go eat {CRUMBS} crumbs."
         ),
         |p: &Play, _| {
             (p.run.eaten >= CRUMBS).then(|| {
                 format!("{CRUMBS} crumbs eaten, worth {CRUMB_POINTS} points each. Clear every crumb to finish a pantry.")
             })
         },
-    );
+    )
+    .teaches(&[
+        ParlorAction::Left,
+        ParlorAction::Right,
+        ParlorAction::Up,
+        ParlorAction::Down,
+        ParlorAction::Primary,
+        ParlorAction::Hint,
+    ]);
 
     let freeze = pantry.step(
         format!(
-            "Track the cat as it prowls nearby; a short warning means it is within 2 steps. In a real run, getting caught costs a whisker. {freeze_now} to freeze in place for 3 seconds so the nearest cat loses your scent. Try freezing now."
+            "Track the cat as it prowls nearby. The ginger cat has a bell on its collar, and the tabby pads softly. A short rising meow from the cat's side means it is within 2 steps. In a real run, a pounce and a squeak means you were caught, and it costs a whisker. {freeze_now} to freeze in place for 3 seconds so the nearest cat loses your scent. An indrawn breath means you froze, and a soft breath out means you can move again. Try freezing now."
         ),
         move |p: &Play, _| {
             // The game keeps quiet on this step, so the line is said once.
@@ -68,7 +76,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
         },
     );
     let watch = pantry.clone();
-    let freeze = freeze.start(move |_| {
+    let freeze = freeze.teaches(&[ParlorAction::Secondary]).start(move |_| {
         watch.with_mut(|p| {
             p.lesson_says_freeze = true;
             // Freezes spent while eating would leave nothing to practise.

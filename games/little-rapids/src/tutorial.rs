@@ -46,18 +46,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
     let catch = water
         .step(
             format!(
-                "{} launches your boat. {paddle} A petal is floating toward you, so steer until it is straight ahead as it reaches you.",
+                "{} launches your boat. {paddle} Lapping water means a bank is close on that side. A petal is a soft bell that rises in pitch as it floats up to you. Steer until it is straight ahead as it reaches you.",
                 sentence_start(&go)
             ),
             |s: &RunScreen, _| (s.run.caught >= 1).then(|| "Caught.".to_string()),
         )
-        .start(move |_| offset.with_mut(|s| s.run.x = -2.2));
+        .start(move |_| offset.with_mut(|s| s.run.x = -2.2))
+        .teaches(&[ParlorAction::Primary, ParlorAction::Left, ParlorAction::Right]);
     let flow_base = Rc::new(Cell::new(0u32));
     let flow_set = Rc::clone(&flow_base);
     let flow_water = water.clone();
     let current = water
         .step(
-            "Ahead of you is the current, the fastest water in the stream. Steer into it and ride along for a few beats to score points on every beat.",
+            "Ahead of you is the current, the fastest water in the stream. A rising swish means you slipped into it, and its hiss stays ahead of you while you ride it. Steer into it and ride along for a few beats to score points on every beat.",
             move |s: &RunScreen, _| {
                 (s.run.flow_beats >= flow_base.get() + 6)
                     .then(|| "Riding the current.".to_string())
@@ -69,7 +70,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
     let clean_water = water.clone();
     let clean = water
         .step(
-            "Catching something right at the middle of your boat is a clean catch and scores double. Line one up dead centre.",
+            "Catching something right at the middle of your boat is a clean catch and scores double. A bright ring on top of the note means clean. Line one up dead center.",
             move |s: &RunScreen, _| (s.run.clean > clean_base.get()).then(|| "Clean.".to_string()),
         )
         .start(move |_| clean_water.with(|s| clean_set.set(s.run.clean)));
@@ -83,7 +84,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
     .step(current)
     .step(clean)
     .outro(format!(
-        "On a real stream, steer clear of stones and the banks, because a bump resets your combo. {} checks your combo and multiplier, and pressing it again right away gives your score and progress. {h} tells you where the current is and what is coming next.",
+        "On a real stream, steer clear of stones, with their low gurgle, and the banks, because a bump resets your combo. A bump is a wooden knock and a splash. {} checks your combo and multiplier, and pressing it again right away gives your score and progress. {h} tells you where the current is and what is coming next.",
         sentence_start(&s)
     ))
     .on_exit(move |ctx| {

@@ -159,6 +159,8 @@ fn the_tutorial_gathers_an_anemone_and_a_shy_crab() {
         "{:?}",
         t.h.spoken()
     );
+    // The lesson waits on its closing line for Enter.
+    t.h.press(hearken::Key::Return);
     assert_eq!(t.h.app.top_name(), "tide_pools");
     assert_eq!(pools.with(|s| s.outing.gathered.len()), 2);
     assert_eq!(Aquarium::load(&mut t.h.app.ctx).kinds(), 0);

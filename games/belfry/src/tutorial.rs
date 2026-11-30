@@ -128,7 +128,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(words)
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
     let pl = Rc::clone(&peal);
     let places = Step::new(
@@ -149,7 +150,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(words)
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     // The first ring: the step ends once the bells, knocks and taps are
     // done and the answer is spoken.
@@ -157,7 +159,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let rg_tick = Rc::clone(&ringer);
     let first_ring = Step::new(
         format!(
-            "{} rings your row, and the apprentice answers with two counts. In place means a right bell in its right spot. Misplaced means a right bell in the wrong spot. Ring your row now.",
+            "{} pulls the rope and rings your row. After the bells, a firm knock on the beam means a right bell in its right spot: in place. A soft tap means a right bell in the wrong spot: misplaced. Then the apprentice says both counts. Ring your row now.",
             sentence_start(&p)
         ),
         move |ctx, a| {
@@ -175,15 +177,16 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     .tick(move |ctx, dt| {
         let cues = rg_tick.borrow_mut().update(dt);
         play_cues(ctx, cues).map(Reply::done)
-    });
+    })
+    .teaches(&[ParlorAction::Primary]);
 
     let (pl, rg) = (Rc::clone(&peal), Rc::clone(&ringer));
     let (pl_tick, rg_tick) = (Rc::clone(&peal), Rc::clone(&ringer));
     let p_name = p.clone();
     let solve = Step::new(
         format!(
-            "Now solve the peal. Change bells, move between places, and ring your row until both bells are in place. {} reads back every row you have rung so far.",
-            sentence_start(&rep)
+            "Now solve the peal. Change bells, move between places, and ring your row until both bells are in place. {} says your row, and {rep} reads back every row you have rung so far. When every bell rings out three times, the peal is found.",
+            sentence_start(&k(ParlorAction::Status))
         ),
         move |ctx, a| {
             let mut peal = pl.borrow_mut();
@@ -219,7 +222,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         let words = play_cues(ctx, cues)?;
         Some(answered(ctx, &pl_tick.borrow(), words))
     })
-    .own_repeat();
+    .own_repeat()
+    .teaches(&[ParlorAction::Status, ParlorAction::Repeat]);
 
     Lesson::new(
         ID,

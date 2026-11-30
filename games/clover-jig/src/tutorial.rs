@@ -47,52 +47,76 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     let touch = ctx.uses_touch();
     let start_prompt = if touch {
         format!(
-            "{} starts the dance after four count-in beats. {} whenever you are ready.",
+            "{} starts the dance. Four deep drum beats count you in. {} whenever you are ready.",
             sentence_start(&p),
             sentence_start(&p)
         )
     } else {
         format!(
-            "{} starts the dance after four count-in beats. Press it whenever you are ready.",
+            "{} starts the dance. Four deep drum beats count you in. Press it whenever you are ready.",
             sentence_start(&p)
         )
     };
-    let start = room.step(start_prompt, |f: &Floor, _| {
-        f.run
-            .dance
-            .music_started()
-            .then(|| "Here comes the tune.".to_string())
-    });
+    let start = room
+        .step(start_prompt, |f: &Floor, _| {
+            f.run
+                .dance
+                .music_started()
+                .then(|| "Here comes the tune.".to_string())
+        })
+        .teaches(&[ParlorAction::Primary]);
 
     let names = if touch { "gesture" } else { "key" };
     let dance = room.step(
         format!(
-            "The caller names each step one beat ahead. {} dances left, {r} dances right, and {p} hops. In the practice room, the music pauses at each step and names the {names} for you. Try dancing {STEPS} steps.",
+            "The caller names each step one beat ahead. {} dances left, {r} dances right, and {p} hops. In the practice room, the music pauses at each step and names the {names} for you. A scuff and a thud is a stumble: the wrong step, or none. Try dancing {STEPS} steps.",
             sentence_start(&l)
         ),
-        |f: &Floor, _| {
-            (f.run.dance.tally().hits() >= STEPS || f.run.finished()).then(|| format!("{STEPS} steps danced."))
+        {
+            let mut missed = 0;
+            move |f: &Floor, ctx: &mut Ctx<Parlor>| {
+                let t = f.run.dance.tally();
+                if t.hits() >= STEPS || f.run.finished() {
+                    return Some(format!("{STEPS} steps danced."));
+                }
+                if t.missed > missed {
+                    missed = t.missed;
+                    ctx.say_queued("That was a stumble. Listen for the call, then dance that step.");
+                }
+                None
+            }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     // One stretch where the tune goes on, as in a real dance, so timing is
     // practised and the spot-on chime is heard.
     // Steps judged before this one began do not count toward it.
     let before = Rc::new(Cell::new(Tally::default()));
     let (live_room, at_start) = (room.clone(), Rc::clone(&before));
-    let live_prompt = "Now the tune keeps moving like a real dance, after three count-in beats. Hit each step right on the beat after the call. Spot on earns 3 points.";
+    let live_prompt = "Now the tune keeps moving like a real dance, after three count-in beats. Hit each step right on the beat after the call. A small bright chime with your step means spot on, for 3 points. A soft dull tick means close: a little early or late. Dance until you get one spot on.";
     // The tune waits while this is said, then counts in, so its first
     // call is not lost under the words.
     let page = format!("{STEPS} steps danced. {live_prompt}");
     let live = room
-        .step(live_prompt, move |f: &Floor, _| {
-            let (t, b) = (f.run.dance.tally(), before.get());
-            let live = (t.good + t.close + t.missed) - (b.good + b.close + b.missed);
-            if t.spot_on > b.spot_on {
-                Some("Spot on: 3 points.".to_string())
-            } else if live >= LIVE_STEPS || f.run.finished() {
-                Some("Right on the beat scores 3 points.".to_string())
-            } else {
+        .step(live_prompt, {
+            let mut seen = 0;
+            move |f: &Floor, ctx: &mut Ctx<Parlor>| {
+                let (t, b) = (f.run.dance.tally(), before.get());
+                let live = (t.good + t.close + t.missed) - (b.good + b.close + b.missed);
+                if t.spot_on > b.spot_on {
+                    return Some("Spot on: 3 points.".to_string());
+                }
+                if f.run.finished() {
+                    return Some("Right on the beat scores 3 points.".to_string());
+                }
+                // Every few steps without a spot on, say how to get one.
+                if live >= seen + LIVE_STEPS / 2 {
+                    seen = live;
+                    ctx.say_queued(
+                        "Not spot on yet. Dance each step right on the beat after the call.",
+                    );
+                }
                 None
             }
         })

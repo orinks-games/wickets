@@ -55,25 +55,28 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hall: Live<Round>) -> Lesson {
 
     let walk = hall.step(
         format!(
-            "You are standing at the lobby end of the Long Hall, with a wall on either side. {} walks toward the far wall and {down} walks back. There is an unlit lamp ahead of you, so walk down the hall until it is right beside you.",
+            "You are standing at the lobby end of the Long Hall, with a wall on either side. {} walks toward the far wall and {down} walks back, one footstep on the boards at a time. An unlit lamp is a thin whistle of draught across empty glass, louder as you come near. There is one ahead of you, so walk down the hall until it is right beside you.",
             sentence_start(&up)
         ),
         |r: &Round, _| beside_out(r).then(|| "You are right beside an unlit lamp.".to_string()),
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
     let light = hall.step(
         format!(
-            "{} reaches to the left wall and {right} reaches to the right. Reach toward the lamp's wall to light it.",
+            "{} reaches to the left wall and {right} reaches to the right. Reach toward the whistling wall to light the lamp. A match strike flaring into a glass ting means it is lit. One dull knock means a bare wall: reach to the other side.",
             sentence_start(&left)
         ),
         |r: &Round, _| (r.hall.lit >= 1).then(String::new),
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
     let rest = hall.step(
         format!(
-            "Now light the rest of the hall. {} points to the nearest unlit lamp, and {r} tells you what is at your current step.",
+            "Now light the rest of the hall. A lit lamp flutters like a candle flame as you pass, and a soft felt knock means that lamp is lit already. {} points to the nearest unlit lamp, and {r} tells you what is at your current step.",
             sentence_start(&h)
         ),
         |r: &Round, _| (r.hall.out() == 0).then(String::new),
-    );
+    )
+    .teaches(&[ParlorAction::Hint, ParlorAction::Repeat]);
 
     Lesson::new(
         ID,

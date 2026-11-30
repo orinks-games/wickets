@@ -67,7 +67,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
 
     let fall = pad.step(
         format!(
-            "Lesson 1 of 4, the fall. You are hovering {} above the pad. {} starts the descent, then let go and fall freely.",
+            "Lesson 1 of 4, the fall. You are hovering {} above the pad. {} starts the descent, then let go and fall freely. The tone rises as you fall faster. A soft ping from the pad below quickens as you get closer.",
             parlor_core::units::length(moon.height),
             sentence_start(&p)
         ),
@@ -77,11 +77,12 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
                 format!("Falling {}. Too fast to land.", speed_words(f.speed()))
             })
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary]);
 
     let engine = pad.step(
         format!(
-            "Lesson 2 of 4, the engine. {} to fire the thrusters and slow down, then let go as soon as you reach Safe speed.",
+            "Lesson 2 of 4, the engine. {} to fire the thrusters and slow down, then let go as soon as you reach Safe speed. A low roar means the engine is on.",
             sentence_start(&hold)
         ),
         |d: &Descent, _| {
@@ -106,6 +107,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
                 (d.hints > asked.get()).then(|| d.hint_words(ctx))
             },
         )
+        .teaches(&[ParlorAction::Hint])
         .start(move |_| {
             base.set(watch.with(|d| d.hints));
             // The step speaks the hint itself; the game's own would be
@@ -116,10 +118,13 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
     let mut coach = Coach::default();
     let burn_now = format!("Burn now. {} until Safe speed.", sentence_start(&hold));
     let ease = format!("Let go. If the game says Too fast, {hold} until Safe speed.");
-    let late = format!("{} as soon as the game says Burn now.", sentence_start(&hold));
+    let late = format!(
+        "{} as soon as the game says Burn now.",
+        sentence_start(&hold)
+    );
     let tap = format!("Each time the game says Too fast, {hold} until Safe speed.");
     let land = pad.step(
-        "Lesson 4 of 4, the landing. Fall freely until you get the Burn now call.",
+        "Lesson 4 of 4, the landing. Fall freely until you get the Burn now call. A radio click comes before each call. A thud and a creak means you landed safely. A heavy crunch means you came down too fast, and you start again from the top.",
         move |d: &Descent, ctx| {
             let f = &d.flight;
             match f.outcome {

@@ -4,7 +4,7 @@ use std::cell::Cell;
 use std::rc::Rc;
 
 use hearken::text::sentence_start;
-use hearken::Ctx;
+use hearken::{Ctx, Key};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
 use crate::controls::{is_finish, Pick};
@@ -85,32 +85,56 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>, done: Rc<Cell<bool>>) -
 
     let listen = sky.step(
         format!(
-            "{} plays the show, starting with three count-in beats and a go cue that marks time zero. Pay attention to when the boom goes up.",
-            sentence_start(&p)
+            "{} plays the show, starting with three count-in beats and a go cue that marks time zero. The boom is {}. Pay attention to when it goes up.",
+            sentence_start(&p),
+            Kind::Boom.describe()
         ),
         |show: &Show, _| {
             (show.round.phase == Phase::YourTurn)
                 .then(|| "The show is over, and now it is your turn.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary]);
 
-    let launch = sky.step(
-        launch_prompt,
-        |show: &Show, _| {
-            let l = show.round.launches.first()?;
-            let word = timing_word(l.ms - BOOM_MS);
-            Some(format!(
-                "Boom launched, {word} timing. Each firework scores for the right kind, the right spot and accurate timing."
-            ))
-        },
-    );
+    let again = sentence_start(&t);
+    let launch = sky
+        .step(launch_prompt, {
+            let mut tries = 0;
+            move |show: &Show, ctx: &mut Ctx<Parlor>| {
+                let n = show.round.launches.len();
+                if n <= tries {
+                    return None;
+                }
+                tries = n;
+                let l = show.round.launches.last()?;
+                let word = timing_word(l.ms - BOOM_MS);
+                if matches!(word, "poor" | "very poor" | "missed") {
+                    ctx.say_queued(format!(
+                        "{} timing. Launch it at the same moment the boom went up after the go cue. {again} replays the show.",
+                        sentence_start(word)
+                    ));
+                    return None;
+                }
+                Some(format!(
+                    "Boom launched, {word} timing. Each firework scores for the right kind, the right spot and accurate timing."
+                ))
+            }
+        })
+        // Left and Right aim a launch at its spot.
+        .teaches(&[ParlorAction::Secondary, ParlorAction::Left, ParlorAction::Right])
+        .teaches_keys(&[Key::Num1, Key::Kp1]);
 
     // One step for each of the other fireworks.
     let others: Vec<_> = Kind::ALL[1..]
         .iter()
         .map(|&k| {
+            let keys = match k {
+                Kind::Crackle => [Key::Num2, Key::Kp2],
+                Kind::Whistle => [Key::Num3, Key::Kp3],
+                _ => [Key::Num4, Key::Kp4],
+            };
             sky.step(
-                format!("Press {} for a {}.", k.digit(), k.name()),
+                format!("Press {} for a {}: {}.", k.digit(), k.name(), k.describe()),
                 move |show: &Show, _| {
                     show.round
                         .launches
@@ -119,12 +143,15 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>, done: Rc<Cell<bool>>) -
                         .then(String::new)
                 },
             )
+            .teaches_keys(&keys)
         })
         .collect();
-    let finish = sky.step(
-        "Press Enter when you are done launching.",
-        move |_: &Show, _| done.get().then(String::new),
-    );
+    let finish = sky
+        .step(
+            "Press Enter when you are done launching.",
+            move |_: &Show, _| done.get().then(String::new),
+        )
+        .teaches_keys(&[Key::Return, Key::KpEnter]);
 
     let lesson = Lesson::new(
         ID,

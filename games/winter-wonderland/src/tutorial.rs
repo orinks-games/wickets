@@ -50,7 +50,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     // opening line and this prompt.
     let wishes = belt.with(|s| s.wishes(ctx));
     let brief_prompt = format!(
-        "First up is Gift Sort. Here is who is waiting and how each wish sounds inside a box. {wishes} Press {} to start the belt.",
+        "First up is Gift Sort. Here is who is waiting and how each wish sounds inside a box. {wishes} Press {} to start the belt. A soft thump means a gift has landed.",
         sentence_start(&p)
     );
     let held = belt.clone();
@@ -61,6 +61,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
             (s.playing() && s.shift().gift.is_some())
                 .then(|| "The belt is running. A gift has landed.".to_string())
         })
+        .teaches(&[ParlorAction::Primary])
         .start(move |_| held.with_mut(|s| s.lesson_prompt()));
 
     // The gift waits on the belt while this is said, then rides its whole
@@ -80,11 +81,12 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
                     .then(|| MATCHED.to_string())
             },
         )
+        .teaches(&[ParlorAction::Primary])
         .start(move |_| held.with_mut(|s| s.lesson_prompt()));
 
     const MATCHED: &str = "Now match that gift to a wish.";
     let sort_prompt = format!(
-        "{} sends the gift to the person on your left, and {r} sends it to the person on your right. A wrong delivery costs clock time. {} repeats the wishes. Sort {GIFTS} gifts to move on.",
+        "{} sends the gift to the person on your left, and {r} sends it to the person on your right. A whoosh and a bright bell chime mean it reached the right person. A low buzz means a wrong guess, which costs clock time: shake it again and try someone else. A short high beep means the gift is near the edge. {} repeats the wishes. Sort {GIFTS} gifts to move on.",
         sentence_start(&l),
         sentence_start(&rep)
     );
@@ -97,6 +99,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
                 format!("{GIFTS} gifts sorted. A gift left too long rides off the edge of the belt, and if it falls it breaks.")
             })
         })
+        .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Repeat])
         .start(move |_| held.with_mut(|s| s.lesson_prompt()));
 
     let open = desk.step(
@@ -108,10 +111,11 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
             s.playing()
                 .then(|| format!("The first letter is open. {}", s.letter_text()))
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary]);
     let find = desk.step(
         format!(
-            "{} and {r} walk along the shelf, and {} shakes the box in front of you. Find the box that matches the wish, or press {} to read the letter again.",
+            "{} and {r} walk along the shelf, and {} shakes the box in front of you. Each step taps the box there, and a dull bump means the end of the shelf. A dry rustle means only straw. Find the box that matches the wish, or press {} to read the letter again.",
             sentence_start(&l),
             sentence_start(&p),
             sentence_start(&rep)
@@ -122,15 +126,17 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
                 .is_some_and(|a| a == st.at && st.shelf[a].shakes > 0)
                 .then(|| "That is the one.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Repeat]);
     let wrap = desk.step(
         crate::touch::words(ctx, format!(
-            "Hold {p} to wrap it. Keep holding until it is wrapped. Let go early and nothing is wrapped."
+            "Hold {p} to wrap it. Paper rustles as you hold. Keep holding until the ribbon pulls tight and the stamp comes down. Let go early and nothing is wrapped."
         )),
         |s: &DeskRun, _| {
-            (s.stack().answered() >= 1).then(|| "Wrapped and stamped. A wrong box goes back on the shelf and costs points, never time.".to_string())
+            (s.stack().answered() >= 1).then(|| "Wrapped and stamped. Paper pulled off and a low sigh means a wrong box. It goes back on the shelf and costs points, never time.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary]);
 
     Lesson::new(
         ID,

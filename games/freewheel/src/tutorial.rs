@@ -36,9 +36,17 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rides: Vec<Live<Ride>>) -> Lesson {
         // "Lesson 1 of 5: pedal and coast. ..." without its heading.
         let page = training::page(ctx, n);
         let text = page.split_once(": ").map_or(page.as_str(), |(_, t)| t);
-        let step = live.step(sentence_start(text), |r: &Ride, _| {
-            r.passed.then(|| "Passed.".to_string())
-        });
+        let keys: &[ParlorAction] = match n {
+            1 => &[ParlorAction::Up],
+            2 => &[ParlorAction::Down],
+            3 => &[ParlorAction::Left, ParlorAction::Right],
+            _ => &[ParlorAction::Primary],
+        };
+        let step = live
+            .step(sentence_start(text), |r: &Ride, _| {
+                r.passed.then(|| "Passed.".to_string())
+            })
+            .teaches(keys);
         lesson = lesson.step(step);
     }
     lesson.outro(format!(

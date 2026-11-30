@@ -63,9 +63,9 @@ fn a_first_visit_starts_on_the_tutorial() {
     press_action(&mut h, ParlorAction::Up);
     assert!(spoke(&h, "Hold Space to draw the bowstring"));
     shoot(&mut h);
-    assert!(spoke(&h, "That is a shot."));
+    assert!(spoke(&h, "that is a shot."));
     for _ in 0..30 {
-        if h.app.top_name() != "lesson" {
+        if h.app.top_name() != "lesson" || spoke(&h, "Tutorial done.") {
             break;
         }
         h.clear();
@@ -94,15 +94,17 @@ fn a_first_visit_starts_on_the_tutorial() {
             wait(&mut h, 1.0);
         }
     }
-    assert_eq!(h.app.top_name(), TITLE_NAME);
-    assert!(spoke(&h, "A hit. Tutorial done."));
+    assert!(spoke(&h, "a hit. Tutorial done."));
     // The hit that ends the lesson brings no new heart over the closing line.
     let said = h.spoken();
     let at = said
         .iter()
-        .position(|s| s.starts_with("A hit. Tutorial done."))
+        .position(|s| s.contains("a hit. Tutorial done."))
         .unwrap();
     assert!(!said[at - 1].contains("second"), "{said:?}");
+    // The lesson waits on its closing line for Enter.
+    h.press(Key::Return);
+    assert_eq!(h.app.top_name(), TITLE_NAME);
 }
 
 #[test]

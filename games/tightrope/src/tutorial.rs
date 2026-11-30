@@ -41,22 +41,31 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, wire: Live<RunScreen>) -> Lesson {
 
     let steps = wire.step(
         format!(
-            "The tone tracks your balance, and centered is safe. {} and {r} each shift your weight once per {}, always opposite your lean. {} takes a step once you are balanced. Try taking 3 steps.",
+            "The tone tracks your balance, and centered is safe. {} and {r} each shift your weight once per {}, always opposite your lean. A steady chime means you are balanced again and safe to step. An alarm from the side you lean to means you are close to falling. {} takes a step once you are balanced. Try taking 3 steps.",
             sentence_start(&l),
             ctx.keys_or_touch("press, so tap and release rather than holding", "flick"),
             sentence_start(&p)
         ),
         |s: &RunScreen, _| (s.run().pos >= 3).then(|| "3 steps out.".to_string()),
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Primary]);
 
     let across = wire.step(
         format!(
-            "Keep walking all the way to the garage roof. A gust and then a pigeon will come along, and each is explained as it arrives. Falls cost nothing here. {} reports your lean, and {h} gives advice.",
+            "Keep walking all the way to the garage roof. Its rooftop chime is straight ahead, louder as you get close. A gust and then a pigeon will come along, and each is explained as it arrives. Falls cost nothing here. {} reports your lean, and {h} gives advice.",
             sentence_start(&s)
         ),
         // The arrival is already said: nothing to add before the outro.
         |s: &RunScreen, _| matches!(s.run().phase, Phase::Crossed { .. }).then(String::new),
-    );
+    )
+    // The gust and the pigeon teach crouch, stand and shoo as they come.
+    .teaches(&[
+        ParlorAction::Status,
+        ParlorAction::Hint,
+        ParlorAction::Down,
+        ParlorAction::Up,
+        ParlorAction::Secondary,
+    ]);
 
     Lesson::new(
         ID,

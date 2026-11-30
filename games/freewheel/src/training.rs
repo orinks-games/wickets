@@ -59,31 +59,31 @@ pub fn page(ctx: &Ctx<Parlor>, n: u32) -> String {
     let p = k(ParlorAction::Primary);
     match n {
         1 => format!(
-            "Lesson 1 of {LESSONS}: pedal and coast. {} to pedal, and {}. Pedal up to {}, then coast for 2 seconds.",
+            "Lesson 1 of {LESSONS}: pedal and coast. {} to pedal, and {}. The chain purrs while you pedal, and the freewheel ticks while you coast. The tires and the wind grow with your speed. Pedal up to {}, then coast for 2 seconds.",
             hold_prompt(ctx, ParlorAction::Up),
             ctx.keys_or_touch("let go to coast", "flick down to coast"),
             parlor_core::units::per_hour(20.0)
         ),
         2 => format!(
-            "Lesson 2 of {LESSONS}: brake. {} to brake. Your brakes build up over a moment, so start early. Pedal up to {}, then brake to a full stop.",
+            "Lesson 2 of {LESSONS}: brake. {} to brake. The brakes squeal as they bite, and they build up over a moment, so start early. Pedal up to {}, then brake to a full stop.",
             hold_prompt(ctx, ParlorAction::Down),
             parlor_core::units::per_hour(BRAKE_FROM * 3.6)
         ),
         3 if ctx.uses_touch() => format!(
-            "Lesson 3 of {LESSONS}: steer. {} or {} to slide across the road, with a painted line separating the bike lane from the traffic lane. Get moving, steer out into the traffic lane, then back into the bike lane.",
+            "Lesson 3 of {LESSONS}: steer. {} or {} to slide across the road, with a painted line separating the bike lane from the traffic lane. A short thrum means you crossed the line, and a low rumble means you are pressed against the parked cars or the center line. Get moving, steer out into the traffic lane, then back into the bike lane.",
             hold_prompt(ctx, ParlorAction::Left),
             mid(hold_prompt(ctx, ParlorAction::Right))
         ),
         3 => format!(
-            "Lesson 3 of {LESSONS}: steer. {} and {right} slide you across the road while you hold them, with a painted line separating the bike lane from the traffic lane. Get moving, steer out into the traffic lane, then back into the bike lane.",
+            "Lesson 3 of {LESSONS}: steer. {} and {right} slide you across the road while you hold them, with a painted line separating the bike lane from the traffic lane. A short thrum means you crossed the line, and a low rumble means you are pressed against the parked cars or the center line. Get moving, steer out into the traffic lane, then back into the bike lane.",
             sentence_start(&left)
         ),
         4 => format!(
-            "Lesson 4 of {LESSONS}: the door zone. Parked car doors can swing open into your path. {} steers left, so move out of the door zone before they open and make it past both doors.",
+            "Lesson 4 of {LESSONS}: the door zone. Parked car doors can swing open into your path. A faint murmur of parked cars means you are in the door zone. A sharp click from a car is its door handle, and the door creaks open a moment later. {} steers left, so move out of the door zone before they open and make it past both doors.",
             sentence_start(&left)
         ),
         _ => format!(
-            "Lesson 5 of {LESSONS}: hop. {} hops while you are moving. Two potholes sit ahead in the bike lane, so hop over one of them as you reach it.",
+            "Lesson 5 of {LESSONS}: hop. {} hops while you are moving. Two potholes sit ahead in the bike lane. A pothole ticks from its side, faster and higher as you get closer. Hop over one of them as you reach it. A light double thump is a clean landing, and a deep thud means you went through it.",
             sentence_start(&p)
         ),
     }

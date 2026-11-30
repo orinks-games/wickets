@@ -41,11 +41,12 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
     };
     let lantern = pond.step(
         format!(
-            "{} pushes off onto the ice. {lean} A lantern lights ahead of you, so line up in its lane as it reaches you to take it.",
+            "{} pushes off onto the ice. {lean} A lantern lights ahead of you with a soft bell in its lane, and a crackling flame comes toward you. Line up in its lane as it reaches you to take it. A bright chime means you took it, and a low falling note behind you means you missed it.",
             sentence_start(&go)
         ),
         |s: &SkateScreen, _| (s.skate.tally.taken >= 1).then(|| "Taken.".to_string()),
-    );
+    )
+    .teaches(&[ParlorAction::Primary, ParlorAction::Left, ParlorAction::Right]);
     let line = pond.step(
         "Taking lanterns one after another builds a line, adding 1 more point each time up to 5 points. Take 3 lanterns in a row.",
         |s: &SkateScreen, _| (s.skate.line >= 3).then(|| "A line of 3.".to_string()),
@@ -54,7 +55,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
     let heard_before = Rc::new(Cell::new(u32::MAX));
     let drift = pond
         .step(
-            "Snow drifts sit on the ice between some lanterns, slowing you down and breaking your line if you hit them. Lean around the next drift you meet.",
+            "Snow drifts sit on the ice between some lanterns, slowing you down and breaking your line if you hit them. A drift ahead is soft blown snow coming toward you, and a soft crunch and a slide means you skated into it. Lean around the next drift you meet.",
             {
                 let before = Rc::clone(&heard_before);
                 move |s: &SkateScreen, _| {
@@ -71,7 +72,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
     let partner_from = Rc::new(Cell::new(None::<i32>));
     let moved = Rc::new(Cell::new(false));
     let partner = pond.step(
-        "Your partner skates just ahead in the safe lane. Lean toward your partner.",
+        "Your partner skates just ahead in the safe lane: another pair of blades, a little ahead. Lean toward your partner.",
         move |s: &SkateScreen, _| {
             let theirs = nearest_lane(s.skate.partner_x());
             match partner_from.get() {
@@ -89,10 +90,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
             SPIN_GESTURE.instruction()
         )
     } else {
-        format!("Hold {go} until the spin is ready, then let go before you wobble.")
+        format!("Hold {go}. A rising shimmer means the spin is ready: let go then. Hold too long and a scuffing stagger means you wobbled.")
     };
     let spin = pond.step(
-        format!("Between lanterns you can spin for bonus points. {wind} Land a spin."),
+        format!("Between lanterns you can spin for bonus points. {wind} A clean scrape and a ring means you landed it. Land a spin."),
         |s: &SkateScreen, _| (s.skate.tally.spins >= 1).then(|| "Landed.".to_string()),
     );
     let quiet = pond.clone();
@@ -107,7 +108,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
     .step(partner)
     .step(spin)
     .outro(format!(
-        "On a real pond, snow settles as you skate and ends the night once it covers the ice, while each lantern sweeps part of the ice clear. Watch for thin ice on later ponds too. {} checks nearby hazards, the next lantern, and your spot on the ice, and pressing it again gives your score, line, and snow depth. {h} tells you which way to lean.",
+        "On a real pond, snow settles as you skate and ends the night once it covers the ice, while each lantern sweeps part of the ice clear. Watch for thin ice on later ponds too: ice creaking and ticking comes toward you, so lean out of its way. {} checks nearby hazards, the next lantern, and your spot on the ice, and pressing it again gives your score, line, and snow depth. {h} tells you which way to lean.",
         sentence_start(&s)
     ))
     .on_exit(move |ctx| {

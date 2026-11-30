@@ -2,7 +2,7 @@
 //! settler, in a practice hamlet that is never kept.
 
 use hearken::text::sentence_start;
-use hearken::Ctx;
+use hearken::{Ctx, Key};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
 use crate::rules::{Hamlet, Place, Plot};
@@ -38,17 +38,18 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
     });
     let walk = hamlet.step(
         format!(
-            "You are standing on the lane by the cottages. {} and {right} walk from the gate all the way to the woods. Head past the green to the fields.",
+            "You are standing on the lane by the cottages. {} and {right} walk from the gate all the way to the woods. Gravel underfoot means the lane, soft grass means you are inside a place, and a knock on a fence post means the end of the way. Head past the green to the fields.",
             sentence_start(&left)
         ),
         |s: &HamletScreen, _| {
             let at = s.h.borrow().at;
             (at.place() == Place::Fields).then(String::new)
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
     let sow = hamlet.step(
         format!(
-            "{} steps into the fields, one row of plots at a time. Walk onto a dug plot and {} to sow a seed.",
+            "{} steps into the fields, one row of plots at a time, on soft earth. Walk onto a dug plot and {} to sow a seed.",
             sentence_start(&up),
             ctx.keys_or_touch(&format!("press {main}"), &main),
         ),
@@ -59,7 +60,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
                 .any(|p| matches!(p, Plot::Sown { .. }))
                 .then(String::new)
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down, ParlorAction::Primary]);
     let water = hamlet.step(
         format!(
             "Freshly sown seeds need water. {} on that same plot waters it.",
@@ -87,7 +89,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
                 .any(|st| st.talked_today)
                 .then(|| "A quick chat cheers a settler up, and they will tell you what they want.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Status])
+    .teaches_keys(&[Key::Return, Key::KpEnter]);
     let quiet = hamlet.clone();
     Lesson::new(
         ID,
@@ -99,7 +103,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
     .step(water)
     .step(talk)
     .outro(format!(
-        "Settlers pick their own work based on what they are best at, and everyone gathers for supper from the larder at dusk. {} suggests what to do next whenever you are not sure.",
+        "Settlers pick their own work based on what they are best at, and each one plays their own instrument while they work. Everyone gathers for supper from the larder at dusk. Crackling and a rung bell mean a fire: follow the sound and throw water on it. A sharp yelp at the hen house is a fox: chase it off. {} suggests what to do next whenever you are not sure.",
         sentence_start(&hint)
     ))
     .on_exit(move |ctx| {

@@ -38,14 +38,16 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
 
     let paddle = pond.step(
         format!(
-            "{} paddles straight ahead toward the first lantern. {}, and use {d} to slow the canoe down.",
+            "{} paddles straight ahead toward the first lantern. {}, and use {d} to slow the canoe down. Each lantern rings its bell from where it floats, faster as you get near. Water rushes past the hull louder the faster you go.",
             sentence_start(&u),
             ctx.keys_or_touch("Hold it to keep moving", "Swipe up and hold to keep moving"),
         ),
         |s: &RunScreen, _| {
+            // The game says the lantern is gathered.
             (s.lake().gathered >= 1).then(String::new)
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
     let turn = pond.step(
         format!(
@@ -59,7 +61,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
         |s: &RunScreen, _| {
             (s.lake().gathered >= 2).then(String::new)
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     Lesson::new(
         ID,

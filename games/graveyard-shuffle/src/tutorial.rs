@@ -43,38 +43,49 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
         k(ParlorAction::Primary),
     );
 
-    let start = room.step(
-        format!(
-            "{} starts the song after four count-in beats. {}",
-            sentence_start(&p),
-            ctx.keys_or_touch(
-                "Press it whenever you are ready.",
-                "Start whenever you are ready."
-            )
-        ),
-        |f: &Floor, _| {
-            f.run
-                .dance
-                .music_started()
-                .then(|| "Here comes the band.".to_string())
-        },
-    );
+    let start = room
+        .step(
+            format!(
+                "{} starts the song. Four knocks on a coffin lid count you in. {}",
+                sentence_start(&p),
+                ctx.keys_or_touch(
+                    "Press it whenever you are ready.",
+                    "Start whenever you are ready."
+                )
+            ),
+            |f: &Floor, _| {
+                f.run
+                    .dance
+                    .music_started()
+                    .then(|| "Here comes the band.".to_string())
+            },
+        )
+        .teaches(&[ParlorAction::Primary]);
 
     let dance = room.step(
         format!(
-            "Each monster steps up one beat before its move. {} dances the zombie's drag, {u} dances the skeleton's rattle, and {p} dances the mummy's unwrap. In the practice room, the music pauses for each move and names its key. Try dancing {STEPS} moves.",
-            sentence_start(&d)
+            "Each monster steps up with its own sound one beat before its move. A low groan is the zombie: {d} dances its drag. A rattle of dry bones is the skeleton: {u} dances its rattle. A dusty moan is the mummy: {p} dances its unwrap. In the practice room, the music pauses for each move and names its key. A thud and a clatter of bones is a stumble: the wrong move, or none. Try dancing {STEPS} moves.",
         ),
-        |f: &Floor, _| {
-            (f.run.dance.tally().hits() >= STEPS || f.run.finished()).then(|| {
-                "Right on the beat is spot on, for 3 points.".to_string()
-            })
+        {
+            let mut missed = 0;
+            move |f: &Floor, ctx: &mut Ctx<Parlor>| {
+                let t = f.run.dance.tally();
+                if t.hits() >= STEPS || f.run.finished() {
+                    return Some("Right on the beat is spot on, for 3 points.".to_string());
+                }
+                if t.missed > missed {
+                    missed = t.missed;
+                    ctx.say_queued("That was a stumble. Listen for the monster, then dance its move.");
+                }
+                None
+            }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Down, ParlorAction::Up]);
 
     let mut before = None;
     let in_time = room.step(
-        "Now try one in time: hit the next move right on its beat before the music pauses for it.",
+        "Now try one in time: hit the next move right on its beat before the music pauses for it. A small spooky chime means spot on. A soft dull tick means close: a little early or late.",
         move |f: &Floor, _| {
             let t = f.run.dance.tally();
             let on_beat = t.hits() - t.waited;

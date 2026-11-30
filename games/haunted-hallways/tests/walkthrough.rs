@@ -153,12 +153,12 @@ fn the_tutorial_walks_the_practice_house() {
     // The library: a ghost to freeze for, a charm, a phonograph, a hint.
     assert!(spoke(&h, "One is coming now."));
     for _ in 0..30 * 4 {
-        if spoke(&h, "It drifts away without spotting you.") {
+        if spoke(&h, "drifts away without spotting you.") {
             break;
         }
         wait(&mut h, 0.25);
     }
-    said(&h, "It drifts away without spotting you.");
+    said(&h, "drifts away without spotting you.");
     assert_eq!(house.with(|x| x.run.courage), 3);
     walk(&mut h, &house, (4, 1));
     said(&h, "That is salt, which wards off one catch.");
@@ -207,6 +207,8 @@ fn the_tutorial_walks_the_practice_house() {
     assert!(!spoke(&h, "hound"), "{:?}", h.spoken());
     said(&h, "Tutorial done.");
     said(&h, "Deeper floors bring new dangers");
+    // The lesson waits on its closing line for Enter.
+    h.press(Key::Return);
     assert_eq!(h.app.top_name(), "haunted_hallways");
 }
 

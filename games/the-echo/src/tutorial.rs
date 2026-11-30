@@ -90,17 +90,18 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
 
     let first = rank.step(
         format!(
-            "This pipe is out of tune with its target note, so it wobbles. {} raises the pipe and {down} lowers it. Find the direction that slows the wobble, and keep going until it settles still. {set} to set the pipe.",
+            "Two soft organ tones play together: this pipe and its true note. Out of tune, they wobble. {} raises the pipe and {down} lowers it, with a tiny brass tick for each step. Find the direction that slows the wobble, and keep going until it settles still. {set} to set the pipe. A clear bell means it is in tune. A dull thud means it still wobbles, so it did not set: keep tuning.",
             sentence_start(&up)
         ),
         {
             let mut heard = Heard::default();
             move |t: &Tuning, ctx| heard.after(t.rank.tuned() >= 1, ctx).then(String::new)
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down, ParlorAction::Primary]);
     let second = rank.step(
         format!(
-            "The next pipe is higher, and you tune it the same way. {} tells you which way it is out, and {tab} plays the true note on its own.",
+            "The next pipe is higher, and you tune it the same way. {} tells you which way it is out, with a soft felt knock, and {tab} plays the true note on its own. Once every pipe is in tune, rising bells ring over an organ chord, and the Echo plays the rank back as a tune.",
             sentence_start(&h)
         ),
         {
@@ -111,7 +112,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
                 (heard.after(t.rank.finished(), ctx) && t.played_back()).then(String::new)
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Hint, ParlorAction::Secondary]);
 
     Lesson::new(
         ID,

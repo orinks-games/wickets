@@ -452,7 +452,7 @@ impl Guide {
         let k = &self.keys;
         match topic {
             Topic::Foundation => format!(
-                "Each foundation takes one suit, from ace to king. {} picks up a card. {} again places it.",
+                "Each foundation takes one suit, from ace to king. {} picks up a card. {} again places it. A soft tap means placed. A muffled thud means it cannot go there, and you keep holding it.",
                 sentence_start(&k.pick),
                 sentence_start(&k.pick)
             ),
@@ -682,7 +682,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, screen: Live<PlayScreen>) -> Lesson {
     let deal = screen
         .step(
             format!(
-                "The row has 7 piles, the stock, then 4 foundations. {} and {r} move between them.",
+                "The row has 7 piles, the stock, then 4 foundations. {} and {r} move between them, and a chime means you crossed to the stock or the foundations. Each suit has its own sound: hearts a warm low bell, diamonds a bright high bell, clubs a soft wooden knock, spades a deep wooden knock.",
                 sentence_start(&l)
             ),
             move |s: &PlayScreen, ctx| {
