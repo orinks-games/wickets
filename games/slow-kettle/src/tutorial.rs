@@ -172,7 +172,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                     if words != ready && b.service.steeped < sencha.steep as f64 {
                         // Too soon: the leaves stay in for another try.
                         return Reply::say(format!(
-                            "Still {words}. Wait until it is {ready}, then {p_lift} lifts the leaves."
+                            "Not yet: {words}. Wait until it is {ready}, then {p_lift} lifts the leaves."
                         ));
                     }
                     sound::play(ctx, sound::LIFT);
