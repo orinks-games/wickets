@@ -10,15 +10,31 @@ Left and Right turn the bow 5 degrees per press, up to 70 degrees in either dire
 
 Press Up any time to face straight ahead again. Each step of the bow announces your current aim, such as "15 degrees right", unless Spoken aim is turned off in Settings.
 
+## Drawing and shooting on a touch screen
+
+Touch and hold anywhere to draw the bow. It reaches full draw after nearly a second, and lifting your finger after the full-draw cue looses your arrow. If you let go too early, you keep the arrow instead.
+
 ## Drawing and shooting
 
 Hold Space to draw the bow. It reaches full draw after nearly a second, and releasing after the full-draw cue looses your arrow. If you let go too early, you keep the arrow instead. Press Down while drawing to ease the string back without shooting.
+
+## Leading a heart on a touch screen
+
+Hearts keep drifting while your arrow is in flight. A near heart takes a quarter of a second to reach, while a far one takes nearly three quarters of a second, so distant targets need more lead.
+
+Aim a little ahead of a heart in the direction it is drifting. Your sights cue marks the moment a shot released now will meet the target. Flick right with two fingers any time to get the best target and the exact angle to meet it.
 
 ## Leading a heart
 
 Hearts keep drifting while your arrow is in flight. A near heart takes a quarter of a second to reach, while a far one takes nearly three quarters of a second, so distant targets need more lead.
 
 Aim a little ahead of a heart in the direction it is drifting. Your sights cue marks the moment a shot released now will meet the target. Press H any time to get the best target and the exact angle to meet it.
+
+## Sweetheart pairs on a touch screen
+
+Hearts drift across the sky in pairs of matching colour: red, pink, peach, violet, or white. The second heart of a pair arrives a moment after the first from either side.
+
+Hit both hearts of a pair one after the other to score a sweetheart pair for 50 bonus points. A miss, or hitting a different target in between, breaks the pair. Tap, triple tap and the two-finger flick right always name every heart's colour.
 
 ## Sweetheart pairs
 
@@ -73,6 +89,21 @@ Spoken targets names each target as it enters the sky, such as "Pink heart, from
 ## Sound check
 
 Open Sound check on the title screen to preview every gameplay cue you need on the rooftops.
+
+## Controls on a touch screen
+
+- Flick left or right: turn the bow 5 degrees. Swipe and hold to keep turning.
+- Flick up: face straight ahead.
+- Flick down: count your remaining arrows.
+- Touch and hold: draw the bow. Let go at full draw to shoot, or before it to keep the arrow.
+- Double tap: climb to the next rooftop between rounds.
+- Triple tap: list everything in the sky from left to right.
+- Tap: report whose turn it is in For two, your aim, draw progress, arrows left, and hearts hit and needed; tap again right away for the round, score, and target count.
+- Two-finger flick left: repeat the last announcement.
+- Two-finger flick right: get a hint naming the best target and how far to turn to meet it.
+- Two-finger flick up: open help for the current screen.
+- Two-finger tap: stop speech.
+- Two-finger flick down: pause the game, with Resume, Settings, Help, Back to the title, and Back to the lobby. In a challenge, Back to the title becomes Leave the challenge.
 
 ## Controls
 

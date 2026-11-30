@@ -6,11 +6,27 @@ Wander a rocky shoreline at low tide, leaning close to rock pools to gather shel
 
 Every trip brings fresh weather, tides, and rare visitors before the rising water sends you home, and everything you gather stays in your aquarium to visit anytime.
 
+## Walking the shore on a touch screen
+
+Flick left or right to walk along the rocks from one pool to the next. You cannot walk past the pools at either end of the shore.
+
+You always face out toward the sea, so the pools stretch across the shore from your left to your right.
+
 ## Walking the shore
 
 Use the Left and Right arrows to walk along the rocks from one pool to the next. You cannot walk past the pools at either end of the shore.
 
 You always face out toward the sea, so the pools stretch across the shore from your left to your right.
+
+## Leaning in and stepping back on a touch screen
+
+Flick up to lean closer to the water, and flick down to step back. You can take three positions at any pool:
+
+- Standing back on the rocks: lets you survey the pool in front of you along with two pools on either side, which is handy for spotting active pools.
+- At the water's edge: lets you survey the pool in front of you and one pool on either side. Walking to a new pool always puts you at the water's edge.
+- Leaning in close: focuses on only the pool directly in front of you so you can reach in and gather.
+
+If you lean in over an empty pool, you will find only clear water and weed.
 
 ## Leaning in and stepping back
 
@@ -21,6 +37,12 @@ Press Up to lean closer to the water, and Down to step back. You can take three 
 - Leaning in close: focuses on only the pool directly in front of you so you can reach in and gather.
 
 If you lean in over an empty pool, you will find only clear water and weed.
+
+## Gathering on a touch screen
+
+Lean in close and double tap right after a creature calls. You have about three seconds after its call to scoop it up.
+
+A double tap without a recent call gathers nothing, and if you are not leaning in close yet, flick up first. The first time a creature calls in your pool during a trip, the game names it for you, and you can triple tap at any time to check the last creature that called in your pool.
 
 ## Gathering
 
@@ -74,15 +96,33 @@ Pace in Settings adjusts how fast the shore runs between relaxed, normal, and qu
 
 Relaxed scores are tracked separately, including challenges and calendar events, while normal and quick share their scoreboards. Your aquarium and shore unlocks count at every pace.
 
+## After a trip on a touch screen
+
+When a trip wraps up, a single summary page lists what you gathered, your score, and anything new for your aquarium. A short menu then offers Play again, Hear the results again, Your aquarium, and Back to the title. After a challenge, Play again becomes Play this challenge again, and the last row returns to the challenges menu, just like a two-finger flick down.
+
 ## After a trip
 
 When a trip wraps up, a single summary page lists what you gathered, your score, and anything new for your aquarium. A short menu then offers Play again, Hear the results again, Your aquarium, and Back to the title. After a challenge, Play again becomes Play this challenge again, and the last row returns to the challenges menu, just like pressing Escape.
+
+## Your aquarium on a touch screen
+
+Everything you gather comes home to your growing aquarium. Even if you leave a trip early from the pause menu, you still keep what you found, though only finished trips count toward a shore's best score. Visit Your aquarium from the title menu, where each species lives in its own spot from left to right and calls out now and then, more often as your tank fills up.
+
+Inside the aquarium, flick left and right to walk along the tanks and check each species, how many you have, and where you first found it. Double tap plays that creature again, triple tap plays a tour across the whole tank from left to right, tap sums up your collection, and a two-finger flick right names a species you are still missing and where to look for it.
 
 ## Your aquarium
 
 Everything you gather comes home to your growing aquarium. Even if you leave a trip early from the pause menu, you still keep what you found, though only finished trips count toward a shore's best score. Visit Your aquarium from the title menu, where each species lives in its own spot from left to right and calls out now and then, more often as your tank fills up.
 
 Inside the aquarium, Left and Right walk along the tanks to check each species, how many you have, and where you first found it. Space plays that creature again, Tab plays a tour across the whole tank from left to right, S sums up your collection, and H names a species you are still missing and where to look for it.
+
+## Stretches of shore on a touch screen
+
+- Sandy Cove: 6 pools and about 3 minutes, with easygoing creatures that come out quickly.
+- Rocky Point: 9 pools and about 4 minutes, adding gobies, hermit crabs, and better odds of rare finds. Opens when your aquarium holds 4 kinds.
+- The Far Reef: 12 pools and about 5 minutes, home to every common creature, the shyest visitors, and the highest odds of rare finds. Opens at 7 kinds.
+
+Each find adds to your score, and every shore tracks your personal best. On the title menu, flick up or down on the Play row to pick a shore and check its best score, or double tap a locked shore to see how many kinds unlock it. Records on the title menu lists all your best scores and challenge results.
 
 ## Stretches of shore
 
@@ -106,6 +146,15 @@ Challenges give every player the exact same shore for a day, a week, or a month,
 
 The Challenges menu shows your best score, your streak, and how long remains until the next reset.
 
+## Calendar events on a touch screen
+
+On special days, the shore opens an extra event row right below Play on the title menu. While an event is closed, its row shows as locked and tells you when it opens next. Event trips take you to the farthest shore you have unlocked and keep their own best score, without changing ordinary shores or challenges. If an event ends before you select Play again, the game lets you know and returns you to the title.
+
+- King tide: within a day of a new or full moon from November to February. The sea pulls far back, opening two extra pools at each end of the shore on a longer spring tide. This is the game's own take on winter tides, not a real tide table.
+- Moonlit pools: every full moon night all year. A nighttime trip where moon jellyfish and baby octopuses can appear regardless of the weather.
+
+Tap during a trip to check which calendar event is active.
+
 ## Calendar events
 
 On special days, the shore opens an extra event row right below Play on the title menu. While an event is closed, its row shows as locked and tells you when it opens next. Event trips take you to the farthest shore you have unlocked and keep their own best score, without changing ordinary shores or challenges. If an event ends before you select Play again, the game lets you know and returns you to the title.
@@ -114,6 +163,20 @@ On special days, the shore opens an extra event row right below Play on the titl
 - Moonlit pools: every full moon night all year. A nighttime trip where moon jellyfish and baby octopuses can appear regardless of the weather.
 
 Press S during a trip to check which calendar event is active.
+
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+- Flick left and flick right: walk along the rocks from pool to pool.
+- Flick up: lean closer to the water. Flick down: step back.
+- Double tap: reach in and gather right after a creature calls.
+- Triple tap: check the last creature that called in your pool.
+- Tap: check which pool you are at and how long until the tide returns. Tap again right away for what you have gathered and your score, and a third time for the shore and weather.
+- Two-finger flick right: get a hint on what to do at this pool or which way the nearest creature lies.
+- Two-finger flick left: repeat the last spoken line.
+- Two-finger flick up: check what the gestures do on the current screen. A two-finger tap stops speech.
+- Two-finger flick down: pause for Resume, Settings, Help, Back to the title, or Back to the lobby. During a challenge, Back to the title becomes Leave the challenge.
 
 ## Controls
 

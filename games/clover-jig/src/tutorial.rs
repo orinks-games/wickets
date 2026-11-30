@@ -44,22 +44,30 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
         k(ParlorAction::Hint),
     );
 
-    let start = room.step(
+    let touch = ctx.uses_touch();
+    let start_prompt = if touch {
+        format!(
+            "{} starts the dance after four count-in beats. {} whenever you are ready.",
+            sentence_start(&p),
+            sentence_start(&p)
+        )
+    } else {
         format!(
             "{} starts the dance after four count-in beats. Press it whenever you are ready.",
             sentence_start(&p)
-        ),
-        |f: &Floor, _| {
-            f.run
-                .dance
-                .music_started()
-                .then(|| "Here comes the tune.".to_string())
-        },
-    );
+        )
+    };
+    let start = room.step(start_prompt, |f: &Floor, _| {
+        f.run
+            .dance
+            .music_started()
+            .then(|| "Here comes the tune.".to_string())
+    });
 
+    let names = if touch { "gesture" } else { "key" };
     let dance = room.step(
         format!(
-            "The caller names each step one beat ahead. {} dances left, {r} dances right, and {p} hops. In the practice room, the music pauses at each step and names the key for you. Try dancing {STEPS} steps.",
+            "The caller names each step one beat ahead. {} dances left, {r} dances right, and {p} hops. In the practice room, the music pauses at each step and names the {names} for you. Try dancing {STEPS} steps.",
             sentence_start(&l)
         ),
         |f: &Floor, _| {
@@ -104,7 +112,14 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     .step(start)
     .step(dance)
     .step(live)
-    .outro(format!(
-        "Before any dance starts, press {h} to preview every step with its call. Choose Play on the title when you are ready for the first set."
-    ))
+    .outro(if touch {
+        format!(
+            "Before any dance starts, {} to preview every step with its call. Choose Play on the title when you are ready for the first set.",
+            ctx.control_prompt(ParlorAction::Hint).to_lowercase()
+        )
+    } else {
+        format!(
+            "Before any dance starts, press {h} to preview every step with its call. Choose Play on the title when you are ready for the first set."
+        )
+    })
 }

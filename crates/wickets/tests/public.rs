@@ -9,4 +9,5 @@ mod menu_sounds;
 mod menus;
 mod seasonal_discovery;
 mod today;
+mod touch;
 mod visuals;

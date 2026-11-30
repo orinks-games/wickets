@@ -80,6 +80,21 @@ Your result counts once you finish the goal or head home with Enter twice. Picki
 
 Sound check on the title menu plays each sound you need under the sky, and Tutorial walks you through the basics hands-on.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+- Flick left or right: sweep the listening point one step around the sky. Swipe and hold to keep sweeping.
+- Flick up or down: raise and lower the point.
+- Double tap: trace the star under the point, log a wonder, or greet the moon. During a meteor watch, make a wish.
+- Triple tap: toggle the guide tone on or off. During a meteor watch, read the shower's story.
+- Tap: report where the point is, what it rests on, and any constellation you are partway through. Tap again straight away for tonight's progress, the guide tone, and the moon.
+- Two-finger flick left: repeat the last thing spoken.
+- Two-finger flick right: get a hint naming the next star to find and how many steps away it is.
+- Touch and hold twice: head home and end the night, with the second hold within 4 seconds.
+- Two-finger flick down: pause. From the pause menu you can resume, open Settings or this help, go back to the title, or return to the lobby.
+- Two-finger flick up: read what the gestures do on the current screen.
+
 ## Controls
 
 These are the default keys. If you change them in Settings, the game's instructions follow your bindings.

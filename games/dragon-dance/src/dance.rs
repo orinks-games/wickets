@@ -2,7 +2,7 @@
 //! pearl, and the results when the street ends.
 
 use hearken::text::{end_sentence, sentence_start};
-use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
+use hearken::{Bus, Ctx, Gesture, Haptic, InputEvent, Key, Sound, State, TouchMode, Tuning};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{
     challenges, Challenge, Challenges, Parlor, ParlorAction, Period, Records, ScoreResult,
@@ -208,8 +208,12 @@ impl DanceScreen {
         let rep = Self::key(ctx, ParlorAction::Repeat);
         let h = Self::key(ctx, ParlorAction::Hint);
         format!(
-            "{} and {r} change lanes. {p} rears up on a gong. {t} finds the pearl, {u} what is coming, {s} the status, twice for more, {rep} repeats, {h} a hint. F1 helps, Escape pauses.",
-            sentence_start(&l)
+            "{} and {r} change lanes. {p} rears up on a gong. {t} finds the pearl, {u} what is coming, {s} the status, twice for more, {rep} repeats, {h} a hint. {}",
+            sentence_start(&l),
+            ctx.keys_or_touch(
+                "F1 helps, Escape pauses.",
+                "Two-finger flick up helps, two-finger flick down pauses."
+            )
         )
     }
 
@@ -479,6 +483,7 @@ impl DanceScreen {
                 points,
                 great,
             } => {
+                ctx.haptic(Haptic::Success);
                 let key = match grade {
                     Grade::Perfect => sound::REAR_PERFECT,
                     Grade::Good => sound::REAR_GOOD,
@@ -543,6 +548,7 @@ impl DanceScreen {
                 sound::play_at(ctx, sound::ENVELOPE_MISS, at_lane(lane, lanes));
             }
             Event::Stumble { lane, lost } => {
+                ctx.haptic(Haptic::Warning);
                 sound::play_at(ctx, sound::STUMBLE, at_lane(lane, lanes));
                 let text = if self.dance.forgiving {
                     "Firecrackers! Free in practice.".to_string()
@@ -841,6 +847,10 @@ impl State<Parlor> for DanceScreen {
         DANCE_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.progress = Progress::load(ctx);
         self.callouts = !self.progress.quiet || self.launch.mode == Mode::Practice;
@@ -927,7 +937,7 @@ impl State<Parlor> for DanceScreen {
                 }
             }
             Some(ParlorAction::Primary) => {
-                self.dance.rear();
+                self.dance.rear_late(reported_late(event));
                 for e in self.dance.take_events() {
                     self.on_event(ctx, e);
                 }
@@ -969,6 +979,13 @@ impl State<Parlor> for DanceScreen {
         if self.done {
             return;
         }
+        // On a touch screen a gong stays open until a late double tap
+        // can arrive.
+        self.dance.tap_grace = if ctx.uses_touch() {
+            Tuning::default().double_tap_seconds
+        } else {
+            0.0
+        };
         self.dance.update(dt);
         for e in self.dance.take_events() {
             self.on_event(ctx, e);
@@ -1029,6 +1046,16 @@ impl State<Parlor> for DanceScreen {
     fn help_pressed(&mut self, ctx: &mut Ctx<Parlor>) {
         let help = self.help(ctx);
         parlor_core::explain(ctx, help);
+    }
+}
+
+/// How long after the player's last tap a double tap is reported: the
+/// recognizer waits to see whether a third tap follows.
+pub fn reported_late(event: &InputEvent) -> f64 {
+    if event.as_gesture() == Some(Gesture::DOUBLE_TAP) {
+        Tuning::default().double_tap_seconds
+    } else {
+        0.0
     }
 }
 

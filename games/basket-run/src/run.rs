@@ -1,7 +1,7 @@
 //! The meadow itself, and the results after a run.
 
 use hearken::text::sentence_start;
-use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
+use hearken::{Bus, Ctx, Gesture, Haptic, InputEvent, Key, Sound, State, TouchMode};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{
     Challenge, Challenges, Mood, Pace, Pages, Parlor, ParlorAction, Rng, RunClock, Score,
@@ -67,13 +67,14 @@ pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
     let repeat = ctx.control_name(ParlorAction::Repeat);
     let hint = ctx.control_name(ParlorAction::Hint);
     format!(
-        "{} and {right} move you one lane at a time. {} banks your basket when you are in the cart's lane. {} rings the cart's bell and reports where it is. {} reads your lane, basket, and next drops; press it again for the clock and baskets left, and a third time for your score. {} repeats the last announcement. {} gives a hint for right now. Escape pauses.",
+        "{} and {right} move you one lane at a time. {} banks your basket when you are in the cart's lane. {} rings the cart's bell and reports where it is. {} reads your lane, basket, and next drops; press it again for the clock and baskets left, and a third time for your score. {} repeats the last announcement. {} gives a hint for right now. {}",
         sentence_start(&left),
         sentence_start(&bank),
         sentence_start(&cart),
         sentence_start(&status),
         sentence_start(&repeat),
         sentence_start(&hint),
+        ctx.keys_or_touch("Escape pauses.", "Two-finger flick down pauses."),
     )
 }
 
@@ -452,6 +453,7 @@ impl RunScreen {
                     .play_at(sound::MUD_THUD, ground(lane, lanes), Bus::EFFECTS);
             }
             Event::Stung { lane, lives } => {
+                ctx.haptic(Haptic::Failure);
                 self.hold_next();
                 ctx.audio
                     .play_at(sound::STING, ground(lane, lanes), Bus::EFFECTS);
@@ -749,6 +751,10 @@ impl State<Parlor> for RunScreen {
 
     fn name(&self) -> &'static str {
         RUN_NAME
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -1165,14 +1171,21 @@ impl State<Parlor> for PlayPage {
         let passes = matches!(
             event.pressed(),
             Some(Key::Return | Key::KpEnter | Key::Escape)
-        ) || ctx.action_for(event) == Some(ParlorAction::Repeat);
+        ) || ctx.action_for(event) == Some(ParlorAction::Repeat)
+            || event.as_gesture() == Some(Gesture::TAP);
         if passes {
             self.inner.handle_input(ctx, event);
         } else if event.pressed().is_some() {
-            ctx.say(format!(
-                "Play is paused while you read. Press Enter to continue, or {} to repeat.",
-                ctx.control_name(ParlorAction::Repeat)
-            ));
+            let line = if ctx.uses_touch() {
+                "Play is paused while you read. Double tap to continue, or tap to repeat."
+                    .to_string()
+            } else {
+                format!(
+                    "Play is paused while you read. Press Enter to continue, or {} to repeat.",
+                    ctx.control_name(ParlorAction::Repeat)
+                )
+            };
+            ctx.say(line);
         }
     }
 

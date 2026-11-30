@@ -3,6 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, TouchMode};
 use hearken::{Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Period, Rng, ScoreResult, StatusKey};
@@ -272,10 +273,11 @@ impl Floor {
     pub fn keys(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         format!(
-            "{} speaks the status, {} repeats the last monster, {} names the next one, and Escape pauses.",
+            "{} speaks the status, {} repeats the last monster, {} names the next one, and {}",
             sentence_start(&k(ParlorAction::Status)),
             k(ParlorAction::Repeat),
-            k(ParlorAction::Hint)
+            k(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape pauses.", "a two-finger flick down pauses.")
         )
     }
 
@@ -547,12 +549,12 @@ impl Floor {
         }
     }
 
-    fn dance(&mut self, ctx: &mut Ctx<Parlor>, step: Monster) {
+    fn dance(&mut self, ctx: &mut Ctx<Parlor>, step: Monster, late_ms: i64) {
         if !self.run.started() {
             self.preview(ctx, step);
             return;
         }
-        let evs = self.run.press(step);
+        let evs = self.run.press_late(step, late_ms);
         for ev in evs {
             self.on_dance(ctx, ev);
         }
@@ -784,6 +786,17 @@ pub fn after_challenge(period: Period, summary: String, pages: Vec<String>) -> R
     )
 }
 
+/// How long after the player made it a step reaches the game: a single or
+/// double tap is only known once no further tap follows it.
+pub fn lateness_ms(event: &InputEvent) -> i64 {
+    match event.as_gesture() {
+        Some(Gesture::Tap { taps, .. }) if taps < 3 => {
+            (hearken::Tuning::default().double_tap_seconds * 1000.0).round() as i64
+        }
+        _ => 0,
+    }
+}
+
 impl State<Parlor> for Floor {
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
@@ -791,6 +804,10 @@ impl State<Parlor> for Floor {
 
     fn name(&self) -> &'static str {
         PLAY_NAME
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -804,7 +821,13 @@ impl State<Parlor> for Floor {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            let line = ctx
+                .keys_or_touch(
+                    "F1 lists the controls.",
+                    "A two-finger flick up lists the controls.",
+                )
+                .to_string();
+            ctx.say_queued(line);
         }
     }
 
@@ -868,7 +891,7 @@ impl State<Parlor> for Floor {
             Some(ParlorAction::Hint) => self.hint(ctx),
             Some(a) => {
                 if let Some(step) = Monster::for_action(a) {
-                    self.dance(ctx, step);
+                    self.dance(ctx, step, lateness_ms(event));
                 }
             }
             None => {}
@@ -885,6 +908,11 @@ impl State<Parlor> for Floor {
             return;
         }
         self.play_due(ctx, dt);
+        self.run.dance.input_lag_ms = if ctx.uses_touch() {
+            lateness_ms(&InputEvent::gesture(Gesture::DOUBLE_TAP))
+        } else {
+            0
+        };
         let evs = self.run.update(dt);
         for ev in evs {
             self.on_run(ctx, ev);

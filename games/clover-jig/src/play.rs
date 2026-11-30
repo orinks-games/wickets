@@ -3,7 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
-use hearken::{Ctx, InputEvent, Key, Sound, State, Vec3};
+use hearken::{Ctx, Gesture, Haptic, InputEvent, Key, Sound, State, TouchMode, Tuning, Vec3};
 use parlor_core::challenges::today;
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Period, Rng, ScoreResult, StatusKey};
@@ -279,11 +279,12 @@ impl Floor {
             _ => moves.join(""),
         };
         format!(
-            "Dance each step on its beat. {}. {} speaks the status, {} repeats the last call, {} names the next step, and Escape pauses.",
+            "Dance each step on its beat. {}. {} speaks the status, {} repeats the last call, {} names the next step, and {}.",
             sentence_start(&moves),
             sentence_start(&k(ParlorAction::Status)),
             k(ParlorAction::Repeat),
-            k(ParlorAction::Hint)
+            k(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape pauses", "a two-finger flick down pauses")
         )
     }
 
@@ -475,6 +476,7 @@ impl Floor {
                 sound::play_step(ctx, step, 1.0);
                 match judgment {
                     Judgment::SpotOn => {
+                        ctx.haptic(Haptic::Success);
                         sound::play(ctx, sound::SPOT_ON);
                     }
                     Judgment::Close => {
@@ -582,12 +584,12 @@ impl Floor {
         }
     }
 
-    fn dance(&mut self, ctx: &mut Ctx<Parlor>, step: Step) {
+    fn dance(&mut self, ctx: &mut Ctx<Parlor>, step: Step, late_ms: i64) {
         if !self.run.started() {
             self.preview(ctx, step);
             return;
         }
-        let evs = self.run.press(step);
+        let evs = self.run.press_late(step, late_ms);
         for ev in evs {
             self.on_dance(ctx, ev);
         }
@@ -874,6 +876,10 @@ impl State<Parlor> for Floor {
         PLAY_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         ctx.audio.set_listener(Vec3::ZERO, 0.0);
         sound::place_bed(ctx, self.mode.place());
@@ -885,7 +891,11 @@ impl State<Parlor> for Floor {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            let line = ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "Two-finger flick up lists the controls.",
+            );
+            ctx.say_queued(line);
         }
     }
 
@@ -947,7 +957,8 @@ impl State<Parlor> for Floor {
             Some(ParlorAction::Hint) => self.hint(ctx),
             Some(a) => {
                 if let Some(step) = Step::for_action(a) {
-                    self.dance(ctx, step);
+                    let late = (reported_late(event) * 1000.0).round() as i64;
+                    self.dance(ctx, step, late);
                 }
             }
             None => {}
@@ -964,6 +975,13 @@ impl State<Parlor> for Floor {
             return;
         }
         self.play_due(ctx, dt);
+        // On a touch screen a step stays open until a late double tap can
+        // arrive.
+        self.run.dance.grace_ms = if ctx.uses_touch() {
+            (Tuning::default().double_tap_seconds * 1000.0).round() as i64
+        } else {
+            0
+        };
         let evs = self.run.update(dt);
         for ev in evs {
             self.on_run(ctx, ev);
@@ -1036,3 +1054,13 @@ impl State<Parlor> for Floor {
 }
 
 mod visuals_floor;
+
+/// How long after the player's last tap a double tap is reported: the
+/// recognizer waits to see whether a third tap follows.
+pub fn reported_late(event: &InputEvent) -> f64 {
+    if event.as_gesture() == Some(Gesture::DOUBLE_TAP) {
+        Tuning::default().double_tap_seconds
+    } else {
+        0.0
+    }
+}

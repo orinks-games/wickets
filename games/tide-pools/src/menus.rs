@@ -2,6 +2,7 @@
 
 use hearken::menu::{menu_enter, Menu, MenuCore, MenuItem};
 use hearken::text::sentence_start;
+use hearken::touch::TouchMode;
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self, labels, ChallengeGame};
 use parlor_core::{Challenge, Parlor, ParlorAction, Period, Rng};
@@ -320,15 +321,21 @@ impl AquariumScreen {
 
     fn controls(ctx: &Ctx<Parlor>) -> String {
         format!(
-            "{} and {} walk along the tanks, {} plays a creature again, {} tours the whole tank, {} sums up your collection, {} names a species you are still missing, and Escape goes back.",
+            "{} and {} walk along the tanks, {} plays a creature again, {} tours the whole tank, {} sums up your collection, {} names a species you are still missing. {}",
             sentence_start(&ctx.control_name(ParlorAction::Left)),
             ctx.control_name(ParlorAction::Right),
             ctx.control_name(ParlorAction::Primary),
             ctx.control_name(ParlorAction::Secondary),
             ctx.control_name(ParlorAction::Status),
             ctx.control_name(ParlorAction::Hint),
+            back(ctx),
         )
     }
+}
+
+/// How to leave the aquarium.
+fn back(ctx: &Ctx<Parlor>) -> &'static str {
+    ctx.keys_or_touch("Escape goes back.", "A two-finger flick down goes back.")
 }
 
 impl Default for AquariumScreen {
@@ -340,6 +347,10 @@ impl Default for AquariumScreen {
 impl State<Parlor> for AquariumScreen {
     fn name(&self) -> &'static str {
         "tide_pools_aquarium"
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -481,7 +492,7 @@ impl State<Parlor> for AquariumScreen {
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {
         if self.tank.kinds() == 0 {
-            return "Your aquarium is empty. Gather creatures at the beach and they come home with you. Escape goes back.".to_string();
+            return format!("Your aquarium is empty. Gather creatures at the beach and they come home with you. {}", back(ctx));
         }
         format!(
             "Your aquarium: everything you have gathered lives here, each kind in its own spot from left to right, and they call now and then. {}",

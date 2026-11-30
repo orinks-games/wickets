@@ -6,7 +6,7 @@ use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
 use crate::rules::{Hamlet, Place, Plot};
-use crate::screen::HamletScreen;
+use crate::screen::{HamletScreen, TALK};
 use crate::ID;
 
 /// The practice hamlet.
@@ -48,8 +48,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
     );
     let sow = hamlet.step(
         format!(
-            "{} steps into the fields, one row of plots at a time. Walk onto a dug plot and press {main} to sow a seed.",
-            sentence_start(&up)
+            "{} steps into the fields, one row of plots at a time. Walk onto a dug plot and {} to sow a seed.",
+            sentence_start(&up),
+            ctx.keys_or_touch(&format!("press {main}"), &main),
         ),
         |s: &HamletScreen, _| {
             let h = s.h.borrow();
@@ -74,8 +75,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
     );
     let talk = hamlet.step(
         format!(
-            "{name} lives here too. {} checks what needs attention and how much food is in the larder; press it again for the day and stores, and a third time for everyone's mood and work. Find {name} along the lane and press Enter to say hello.",
-            sentence_start(&status)
+            "{name} lives here too. {} checks what needs attention and how much food is in the larder; {} again for the day and stores, and a third time for everyone's mood and work. Find {name} along the lane and {} to say hello.",
+            sentence_start(&status),
+            ctx.keys_or_touch("press it", "tap"),
+            ctx.keys_or_touch("press Enter", &TALK.spoken()),
         ),
         |s: &HamletScreen, _| {
             let h = s.h.borrow();

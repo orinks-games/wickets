@@ -114,6 +114,19 @@ Open Settings from the title or the pause menu to find Little Rapids options rig
 
 Open Sound check from the title to preview every floating item, obstacle, and cue on the water. Select any entry to play it as it arrives at your boat.
 
+## Controls on a touch screen
+
+Gestures work anywhere on the screen.
+
+- Swipe left or right and hold: paddle across the stream that way until you lift your finger.
+- Flick left or right: take one hard stroke that way, for a quick dodge.
+- Double tap: launch the boat right away before the stream begins.
+- Tap: check your combo, multiplier, and any nearby bank. Tap again right away for your score, progress down the stream, best score, and current.
+- Two-finger flick right: check where the current is and what is coming up next.
+- Two-finger flick left: repeat the last spoken line.
+- Two-finger flick down: pause the run for Resume, Settings, Help, Back to the title, or Back to the lobby.
+- Two-finger flick up: check what the gestures do on the current screen.
+
 ## Controls
 
 These are the default keys. If you change them in Settings, the game's instructions follow your bindings.

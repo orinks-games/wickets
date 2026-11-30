@@ -3,13 +3,14 @@
 
 use hearken::menu::{Label, Menu, MenuCore, MenuItem};
 use hearken::text::sentence_start;
+use hearken::touch::TouchMode;
 use hearken::{Bus, Ctx, InputEvent, Key, State};
 use parlor_core::menus::labels;
 use parlor_core::{Parlor, ParlorAction, Records};
 
 use crate::controls::{
-    aim_for, aim_line, held_pos, is_enter, kind_for, wheel_line, wheel_step, Pick, Wheel,
-    KEYS_LINE, SHOW_PICKS,
+    aim_for, aim_line, finish_prompt, held_pos, is_finish, is_take_back, kind_for, launch_line,
+    take_back_line, touch_finish_line, wheel_line, wheel_step, Pick, Wheel, KEYS_LINE, SHOW_PICKS,
 };
 use crate::progress::{self, Progress};
 use crate::replay::Replay;
@@ -122,20 +123,24 @@ impl Freestyle {
 
     fn prompt(&self, ctx: &Ctx<Parlor>) -> String {
         format!(
-            "Freestyle show. {KEYS_LINE} {} Press Enter when your show is finished. Backspace takes back the last firework. {} {} now: {}",
+            "Freestyle show. {} {} {} when your show is finished. {} {} {} now: {}",
+            launch_line(ctx),
             aim_line(ctx),
+            finish_prompt(ctx),
+            take_back_line(ctx),
             wheel_line(ctx, true),
             sentence_start(&ctx.control_name(ParlorAction::Primary)),
-            self.wheel.current().spoken()
+            self.wheel.current().said(ctx)
         )
     }
 
     fn fire(&mut self, ctx: &mut Ctx<Parlor>, kind: Kind) {
-        let pos = held_pos(ctx);
+        let pos = self.wheel.take_aim(held_pos(ctx));
         match self.composer.launch(kind, pos) {
             Some(l) => sound::launch(ctx, l),
             None => ctx.say(format!(
-                "Your show is full at {FREESTYLE_CAP} fireworks. Press Enter to finish it."
+                "Your show is full at {FREESTYLE_CAP} fireworks. {} to finish it.",
+                finish_prompt(ctx)
             )),
         }
     }
@@ -180,8 +185,10 @@ impl State<Parlor> for Freestyle {
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         sound::night(ctx);
         ctx.say(format!(
-            "Freestyle show. Compose your own show. {KEYS_LINE} {} Enter finishes.",
-            aim_line(ctx)
+            "Freestyle show. Compose your own show. {} {} {} to finish.",
+            launch_line(ctx),
+            aim_line(ctx),
+            finish_prompt(ctx)
         ));
     }
 
@@ -191,6 +198,10 @@ impl State<Parlor> for Freestyle {
             "Freestyle show, {} launched.",
             self.composer.launches.len()
         ));
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
@@ -218,18 +229,21 @@ impl State<Parlor> for Freestyle {
         if let Some(step) = wheel_step(ctx, event) {
             let pick = self.wheel.step(step);
             ctx.audio.play(sound::SELECT, Bus::UI);
-            ctx.say(pick.spoken());
+            ctx.say(pick.said(ctx));
             return;
         }
         if let Some(pos) = aim_for(ctx, event) {
+            if event.as_gesture().is_some() {
+                self.wheel.aim(pos);
+            }
             sound::aim(ctx, pos);
             return;
         }
-        if is_enter(event) {
+        if is_finish(event) {
             self.finish(ctx);
             return;
         }
-        if event.pressed() == Some(Key::Backspace) {
+        if is_take_back(event) {
             self.take_back(ctx);
             return;
         }
@@ -272,13 +286,19 @@ impl State<Parlor> for Freestyle {
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {
         format!(
-            "Freestyle: no score and no clock to beat. Your show's time starts at your first launch. {KEYS_LINE} {} Backspace takes back the last firework, Enter finishes the show. {} {} does what you chose. {} repeats the instructions, {} counts your fireworks, {} gives an idea. Escape pauses.",
+            "Freestyle: no score and no clock to beat. Your show's time starts at your first launch. {} {} {} {} {} does what you chose. {} repeats the instructions, {} counts your fireworks, {} gives an idea. {}",
+            launch_line(ctx),
             aim_line(ctx),
+            ctx.keys_or_touch(
+                "Backspace takes back the last firework, Enter finishes the show.",
+                &touch_finish_line(),
+            ),
             wheel_line(ctx, true),
             sentence_start(&ctx.control_name(ParlorAction::Primary)),
             sentence_start(&ctx.control_name(ParlorAction::Repeat)),
             ctx.control_name(ParlorAction::Status),
-            ctx.control_name(ParlorAction::Hint)
+            ctx.control_name(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape pauses.", "Flick down with two fingers to pause.")
         )
     }
 

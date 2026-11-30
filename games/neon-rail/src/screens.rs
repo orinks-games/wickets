@@ -5,7 +5,7 @@ use std::collections::HashMap;
 
 use hearken::menu::{menu_input, Menu, MenuCore, MenuItem};
 use hearken::text::sentence_start;
-use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
+use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, TouchMode, Vec3};
 use parlor_core::menus::{self as shared, labels, Back, Leave};
 use parlor_core::score::{DANGER, HURRY};
 use parlor_core::{
@@ -51,6 +51,21 @@ fn pause(ctx: &mut Ctx<Parlor>, launch: &Launch) {
     shared::pause(ctx, HELP, leave);
 }
 
+/// "press it", or the status gesture on a touch screen, for a second
+/// status press.
+fn again_words(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        ctx.control_name(ParlorAction::Status)
+    } else {
+        "press it".to_string()
+    }
+}
+
+/// How to pause, for the launch pages.
+fn pause_words(ctx: &Ctx<Parlor>) -> &'static str {
+    ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses.")
+}
+
 /// The player's controls by name.
 pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
     Keys {
@@ -60,6 +75,8 @@ pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
         fire: ctx.control_name(ParlorAction::Secondary),
         slowdown: ctx.control_name(ParlorAction::Down),
         priority: ctx.control_name(ParlorAction::Up),
+        boost_prompt: ctx.control_prompt(ParlorAction::Primary),
+        touch: ctx.uses_touch(),
     }
 }
 
@@ -86,10 +103,14 @@ pub fn controls_pages(ctx: &Ctx<Parlor>) -> Vec<String> {
             sentence_start(&k.priority)
         ),
         format!(
-            "{} speaks the corridor summary. {} repeats the last call-out. {} says what is coming next and what to do about it. Escape opens the pause menu. F1 gives help for the current screen.",
+            "{} speaks the corridor summary. {} repeats the last call-out. {} says what is coming next and what to do about it. {}",
             sentence_start(&status),
             sentence_start(&repeat),
-            sentence_start(&hint)
+            sentence_start(&hint),
+            ctx.keys_or_touch(
+                "Escape opens the pause menu. F1 gives help for the current screen.",
+                "A two-finger flick down opens the pause menu. A two-finger flick up gives help for the current screen.",
+            )
         ),
     ]
 }
@@ -135,14 +156,16 @@ pub fn launch(ctx: &mut Ctx<Parlor>, launch: Launch, replace: bool) {
     match launch.mode {
         m if m.is_challenge() => {
             pages.push(format!(
-                "Center lane. {} and {} shift lanes. {} boosts. {} fires the rail gun. {} triggers a slowdown pulse. {} uses priority override. {} speaks lane, hull and stress; press it again for your tools, and again for the sector and the challenge's rule. Escape pauses.",
+                "Center lane. {} and {} shift lanes. {} boosts. {} fires the rail gun. {} triggers a slowdown pulse. {} uses priority override. {} speaks lane, hull and stress; {} again for your tools, and again for the sector and the challenge's rule. {}",
                 sentence_start(&k.left),
                 k.right,
                 sentence_start(&k.boost),
                 sentence_start(&k.fire),
                 sentence_start(&k.slowdown),
                 sentence_start(&k.priority),
-                sentence_start(&ctx.control_name(ParlorAction::Status))
+                sentence_start(&ctx.control_name(ParlorAction::Status)),
+                again_words(ctx),
+                pause_words(ctx)
             ));
         }
         Mode::Tutorial => pages.push(
@@ -170,7 +193,13 @@ pub fn launch(ctx: &mut Ctx<Parlor>, launch: Launch, replace: bool) {
             // The keys are taught by the tutorial and the guided run; a
             // pilot who has finished a run only needs to know where they are.
             if profile.runs_completed > 0 {
-                pages.push("Rogue courier route open. F1 lists the controls.".to_string());
+                pages.push(
+                    ctx.keys_or_touch(
+                        "Rogue courier route open. F1 lists the controls.",
+                        "Rogue courier route open. Flick up with two fingers for the controls.",
+                    )
+                    .to_string(),
+                );
             } else {
             pages.push(format!(
                 "Rogue courier route open. Center lane. {} and {} shift lanes. {} boosts through blockades.",
@@ -179,11 +208,13 @@ pub fn launch(ctx: &mut Ctx<Parlor>, launch: Launch, replace: bool) {
                 sentence_start(&k.boost)
             ));
             pages.push(format!(
-                "{} fires the rail gun. {} triggers a slowdown pulse. {} uses priority override. {} speaks lane, hull and stress; press it again for your tools. Escape pauses.",
+                "{} fires the rail gun. {} triggers a slowdown pulse. {} uses priority override. {} speaks lane, hull and stress; {} again for your tools. {}",
                 sentence_start(&k.fire),
                 sentence_start(&k.slowdown),
                 sentence_start(&k.priority),
-                sentence_start(&ctx.control_name(ParlorAction::Status))
+                sentence_start(&ctx.control_name(ParlorAction::Status)),
+                again_words(ctx),
+                pause_words(ctx)
             ));
             }
         }
@@ -214,7 +245,7 @@ fn tutorial_text(step: u8, k: &Keys) -> String {
         4 => "Repair pickup on the left. Be in its lane when it arrives to restore hull.".to_string(),
         5 => format!("Drone in the left lane. {} fires the rail gun at a drone or unstable vehicle as it closes in. It locks only in the last second of the approach. Fire too early and the game says No lock.", sentence_start(&k.fire)),
         6 => format!("Heavy blocker on the left. {} boosts. Boosting into a heavy blocker forces it open, and then boost needs time to recharge.", sentence_start(&k.boost)),
-        7 => format!("Full blockade next. It fills all three lanes, so you cannot dodge it. {} boosts: press it just before it hits.", sentence_start(&k.boost)),
+        7 => format!("Full blockade next. It fills all three lanes, so you cannot dodge it. {} boosts: {} just before it hits.", sentence_start(&k.boost), if k.touch { k.boost.as_str() } else { "press it" }),
         8 => format!("Priority traffic on the right. Priority vehicles raise stress if delayed. {} activates priority override when you need to protect the route.", sentence_start(&k.priority)),
         9 => "Salvage in the center lane. Salvage adds to your score now, and your score becomes credits at the debrief. Every debrief pays, even after a failed run.".to_string(),
         _ => format!("Unstable vehicle on the left. Dodge it or boost through it. If stress spikes, {} triggers a slowdown pulse for a recovery window.", k.slowdown),
@@ -631,6 +662,10 @@ impl State<Parlor> for RunScreen {
 
     fn name(&self) -> &'static str {
         "neon_rail_run"
+    }
+
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {

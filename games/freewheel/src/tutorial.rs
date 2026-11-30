@@ -25,7 +25,6 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 
 /// The tutorial on `rides`, one a lesson, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, rides: Vec<Live<Ride>>) -> Lesson {
-    let s = ctx.control_name(ParlorAction::Status);
     let h = ctx.control_name(ParlorAction::Hint);
     let mut lesson = Lesson::new(
         ID,
@@ -43,7 +42,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rides: Vec<Live<Ride>>) -> Lesson {
         lesson = lesson.step(step);
     }
     lesson.outro(format!(
-        "You are ready for Downtown, where cars roll up from behind and junctions call out your turns. Press {} anytime for the nearest danger, your speed and your lane, or {h} for advice on the next hazard. You can revisit these rides anytime under Practice lessons.",
-        sentence_start(&s)
+        "You are ready for Downtown, where cars roll up from behind and junctions call out your turns. {} anytime for the nearest danger, your speed and your lane, or {h} for advice on the next hazard. You can revisit these rides anytime under Practice lessons.",
+        ctx.control_prompt(ParlorAction::Status)
     ))
 }

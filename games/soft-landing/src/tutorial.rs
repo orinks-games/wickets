@@ -14,7 +14,7 @@ use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::play::{Descent, Mode};
+use crate::play::{engine_hold, Descent, Mode};
 use crate::rules::{advice, speed_words, Advice, Band, Outcome, SURVEY};
 use crate::ID;
 
@@ -61,6 +61,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
         k(ParlorAction::Status),
         k(ParlorAction::Hint),
     );
+    let hold = engine_hold(ctx);
     let moon = SURVEY[0];
     let safe = speed_words(moon.safe);
 
@@ -80,7 +81,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
 
     let engine = pad.step(
         format!(
-            "Lesson 2 of 4, the engine. Hold {p} to fire the thrusters and slow down, then let go as soon as you reach Safe speed."
+            "Lesson 2 of 4, the engine. {} to fire the thrusters and slow down, then let go as soon as you reach Safe speed.",
+            sentence_start(&hold)
         ),
         |d: &Descent, _| {
             let f = &d.flight;
@@ -112,10 +114,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
         });
 
     let mut coach = Coach::default();
-    let burn_now = format!("Burn now. Hold {p} until Safe speed.");
-    let ease = format!("Let go. If the game says Too fast, hold {p} until Safe speed.");
-    let late = format!("Hold {p} as soon as the game says Burn now.");
-    let tap = format!("Each time the game says Too fast, hold {p} until Safe speed.");
+    let burn_now = format!("Burn now. {} until Safe speed.", sentence_start(&hold));
+    let ease = format!("Let go. If the game says Too fast, {hold} until Safe speed.");
+    let late = format!("{} as soon as the game says Burn now.", sentence_start(&hold));
+    let tap = format!("Each time the game says Too fast, {hold} until Safe speed.");
     let land = pad.step(
         "Lesson 4 of 4, the landing. Fall freely until you get the Burn now call.",
         move |d: &Descent, ctx| {
