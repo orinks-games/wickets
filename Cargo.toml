@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = ["crates/*", "extras/*", "games/*"]
+exclude = ["target"]
 
 [workspace.package]
 version = "1.9.1"
@@ -26,6 +27,13 @@ hearken-l10n-tools = { git = "https://github.com/orinks-games/hearken", rev = "d
 hearken-replay = { git = "https://github.com/orinks-games/hearken", rev = "dbcd9b1816ba233fff96bd03390f44c0ec7da4c8" }
 parlor-core = { path = "crates/parlor-core" }
 wickets-rules = { path = "crates/wickets-rules" }
+
+# Local test build only, never to be pushed: f9ff834 (combine-prompt fix)
+# merged with dbcd9b1 (band, lobby and chat).
+[patch."https://github.com/orinks-games/hearken"]
+hearken = { path = "target/hearken-next/crates/hearken" }
+hearken-l10n-tools = { path = "target/hearken-next/crates/hearken-l10n-tools" }
+hearken-replay = { path = "target/hearken-next/crates/hearken-replay" }
 
 [profile.release]
 opt-level = 3
