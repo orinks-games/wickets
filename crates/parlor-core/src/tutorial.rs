@@ -94,6 +94,9 @@ pub struct Step {
     teaches_keys: Vec<Key>,
     /// The game named what this step teaches, so the lesson limits keys.
     declares: bool,
+    /// A live step done by pressing a control: the flag it sets, and the
+    /// control. The game answers the press, and the lesson goes on after it.
+    press: Option<(ParlorAction, Rc<Cell<bool>>)>,
 }
 
 impl Step {
@@ -119,6 +122,7 @@ impl Step {
             teaches: Vec::new(),
             teaches_keys: Vec::new(),
             declares: false,
+            press: None,
         }
     }
 
@@ -281,7 +285,16 @@ impl Step {
     fn asks(&self, ctx: &Ctx<Parlor>) -> String {
         match &self.now {
             Some(now) => now(ctx),
-            None => self.prompt.clone(),
+            None => self.said(ctx),
+        }
+    }
+
+    /// The prompt as said: a step done by a press asks a touch player to
+    /// try the gesture, not to press it.
+    fn said(&self, ctx: &Ctx<Parlor>) -> String {
+        match self.press {
+            Some(_) if ctx.uses_touch() => self.prompt.replace("Press it now.", "Try it now."),
+            _ => self.prompt.clone(),
         }
     }
 
@@ -290,7 +303,7 @@ impl Step {
     fn heading(&self, at: usize, of: usize, ctx: &Ctx<Parlor>) -> Vec<String> {
         match self.now {
             Some(_) => vec![self.asks(ctx)],
-            None => vec![format!("Step {} of {of}", at + 1), self.prompt.clone()],
+            None => vec![format!("Step {} of {of}", at + 1), self.said(ctx)],
         }
     }
 }
@@ -448,6 +461,17 @@ impl<S: State<Parlor> + 'static> Live<S> {
         step
     }
 
+    /// A step done once the player presses `action`: the game answers the
+    /// press as it always does, such as a status read, and the lesson goes
+    /// on after the game's words. The step teaches `action`.
+    pub fn step_press(&self, prompt: impl Into<String>, action: ParlorAction) -> Step {
+        let pressed = Rc::new(Cell::new(false));
+        let seen = Rc::clone(&pressed);
+        let mut step = self.step(prompt, move |_, _| seen.get().then(String::new));
+        step.press = Some((action, pressed));
+        step.teaches(&[action])
+    }
+
     /// A step whose check may change the screen, such as starting the
     /// round again after the player got it wrong, so the step repeats
     /// until it is done right. Otherwise as [`Live::step`].
@@ -477,6 +501,9 @@ pub struct Lesson {
     outro: String,
     at: usize,
     begun: bool,
+    /// The opening line is still playing: the live game waits for it, so
+    /// nothing the game says cuts it off. A key ends the wait.
+    opening: bool,
     done: Option<Done>,
     cleanup: Option<Done>,
     /// Every step is done and the closing line said: Enter goes on.
@@ -497,6 +524,7 @@ impl Lesson {
             outro: String::new(),
             at: 0,
             begun: false,
+            opening: false,
             done: None,
             cleanup: None,
             closed: None,
@@ -593,7 +621,7 @@ impl Lesson {
             Reply::Say(line) => ctx.say(line),
             Reply::Nudge => {
                 let step = &self.steps[self.at];
-                let line = step.nudge.clone().unwrap_or_else(|| step.prompt.clone());
+                let line = step.nudge.clone().unwrap_or_else(|| step.said(ctx));
                 ctx.say(line);
             }
             Reply::Done(line) => self.advance(ctx, line),
@@ -602,6 +630,9 @@ impl Lesson {
 
     fn advance(&mut self, ctx: &mut Ctx<Parlor>, line: String) {
         let was = self.steps[self.at].live.as_ref().map(|(l, _)| Rc::clone(l));
+        // A step done by a press lets the game finish answering it.
+        // So does the opening line, which nothing cuts off.
+        let after_press = self.steps[self.at].press.is_some() || self.opening;
         self.at += 1;
         while let Some(skip) = self.steps.get_mut(self.at).and_then(|s| s.skip.as_mut()) {
             if !skip(ctx) {
@@ -626,22 +657,22 @@ impl Lesson {
         };
         if self.at < self.steps.len() {
             ctx.audio.play(PAGE_SOUND, Bus::UI);
-            let line = format!("{said}{}", self.steps[self.at].prompt);
-            if self.steps[self.at].queued {
+            let line = format!("{said}{}", self.steps[self.at].said(ctx));
+            if self.steps[self.at].queued || after_press {
                 ctx.say_queued(line);
             } else {
                 ctx.say(line);
             }
             self.start_step(ctx);
         } else {
-            self.finish(ctx, said);
+            self.finish(ctx, said, after_press);
         }
     }
 
     /// The last step is done: the closing line is said, and the lesson
     /// stays open until the player presses Enter, so it never ends on them
     /// mid-line.
-    fn finish(&mut self, ctx: &mut Ctx<Parlor>, said: String) {
+    fn finish(&mut self, ctx: &mut Ctx<Parlor>, said: String, queued: bool) {
         mark_tutorial_done(ctx, self.id);
         ctx.play_ui(UiSound::Notify);
         let go_on = ctx.keys_or_touch("Enter to continue.", "Double tap to continue.");
@@ -651,7 +682,11 @@ impl Lesson {
             format!("{} ", end_sentence(&self.outro))
         };
         let closing = format!("Tutorial done. {outro}{go_on}");
-        ctx.say(format!("{said}{closing}"));
+        if queued {
+            ctx.say_queued(format!("{said}{closing}"));
+        } else {
+            ctx.say(format!("{said}{closing}"));
+        }
         // Repeat says the closing line again, without the last step's words.
         self.closed = Some(closing);
     }
@@ -744,12 +779,16 @@ impl State<Parlor> for Lesson {
         };
         match self.steps.first() {
             Some(step) => {
-                ctx.say(format!("{intro} {}", step.prompt));
+                let opening = format!("{intro} {}", step.said(ctx));
+                // The game starts first, so a line it says as it starts
+                // is cut off by the opening, never the other way round.
                 self.start_step(ctx);
+                ctx.say(opening);
+                self.opening = true;
             }
             None => {
                 ctx.say(intro);
-                self.finish(ctx, String::new());
+                self.finish(ctx, String::new(), false);
             }
         }
     }
@@ -777,7 +816,7 @@ impl State<Parlor> for Lesson {
                 self.check_live(ctx);
             }
             None => {
-                ctx.say(step.prompt.clone());
+                ctx.say(step.said(ctx));
                 self.start_step(ctx);
             }
         }
@@ -794,6 +833,9 @@ impl State<Parlor> for Lesson {
     }
 
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
+        if !event.is_repeat() && (event.pressed().is_some() || event.as_gesture().is_some()) {
+            self.opening = false;
+        }
         if let Some(closing) = self.closed.clone() {
             if event.is_repeat() {
                 return;
@@ -828,6 +870,17 @@ impl State<Parlor> for Lesson {
             }
             let live = Rc::clone(live);
             live.input(ctx, event);
+            if let Some((action, pressed)) = &self.steps[self.at].press {
+                let down = matches!(
+                    event,
+                    InputEvent::KeyDown { .. }
+                        | InputEvent::ControllerButtonDown { .. }
+                        | InputEvent::Gesture { .. }
+                ) && !event.is_repeat();
+                if down && ctx.action_for(event) == Some(*action) {
+                    pressed.set(true);
+                }
+            }
             self.check_live(ctx);
             return;
         }
@@ -848,7 +901,7 @@ impl State<Parlor> for Lesson {
         if let Some(action) = ctx.action_for(event) {
             let reply = (self.steps[self.at].on_action)(ctx, action);
             if matches!(reply, Reply::Nudge) && action == ParlorAction::Repeat {
-                ctx.say(self.steps[self.at].prompt.clone());
+                ctx.say(self.steps[self.at].said(ctx));
                 self.start_step(ctx);
                 return;
             }
@@ -872,6 +925,18 @@ impl State<Parlor> for Lesson {
     }
 
     fn update(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) {
+        if self.opening {
+            if ctx.speech_busy() {
+                // The game's clock stands still, but it still sees the
+                // frame, and a step already done ends.
+                if let Some((live, _)) = self.steps.get(self.at).and_then(|s| s.live.as_ref()) {
+                    Rc::clone(live).update(ctx, 0.0);
+                    self.check_live(ctx);
+                }
+                return;
+            }
+            self.opening = false;
+        }
         let Some(step) = self.steps.get_mut(self.at) else {
             return;
         };

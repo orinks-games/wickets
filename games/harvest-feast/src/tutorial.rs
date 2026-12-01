@@ -51,10 +51,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         k(ParlorAction::Right),
         k(ParlorAction::Primary),
     );
-    let (pp, hh) = (
-        press(ctx, ParlorAction::Primary),
-        sentence_start(&press(ctx, ParlorAction::Hint)),
-    );
+    let pp = press(ctx, ParlorAction::Primary);
 
     let begin = kitchen
         .step(
@@ -64,7 +61,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         .teaches(&[ParlorAction::Primary]);
 
     let start_text = format!(
-        "The recipe calls out each dish as you cook, with a page and two bells, then a soft double knock from its station. Move to its station with {l} and {r}: a tick means you reached a station, and a bump means the end of the row. Then {pp} to get it going. Starting before its call is a fumble, with a low double knock. Wait for the recipe to call the cranberries, then {pp} to start them."
+        "{} and {r} move between stations. Wait for the recipe to call the cranberries, go to their station, and {pp} to start them.",
+        sentence_start(&l)
     );
     let start_hold = hold_for(&kitchen, &start_text);
     let start = kitchen
@@ -77,7 +75,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     let tend_text = format!(
-        "When the sauce bubbles up, {pp} to stir right away for a perfect score. Three rising bells mean perfect, two rising notes mean good, and two falling notes mean late. A low double knock means it was not ready yet: wait for the bubbling. Stir it twice, then take it off the heat."
+        "When the sauce bubbles up, {pp} to stir. Three rising bells mean perfect. Stir it twice, then {pp} once more to take it off the heat."
     );
     let tend_hold = hold_for(&kitchen, &tend_text);
     let tend = kitchen
@@ -96,12 +94,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
     Lesson::new(
         ID,
         "Harvest Feast",
-        "It is Thanksgiving, and you are running a kitchen with up to five cooking stations in an arc in front of you. Start with a single saucepan to get the hang of it",
+        "It is Thanksgiving, and you are running the kitchen",
     )
     .step(begin)
     .step(start)
     .step(tend)
-    .outro(format!(
-        "Later courses bring in more stations, and you move between them with {l} and {r}. {hh} anytime to find out what needs you most. Choose Play to start course 1."
-    ))
 }

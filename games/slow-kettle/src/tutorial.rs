@@ -49,7 +49,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b = Rc::clone(&brew);
     let shelf = Step::new(
         format!(
-            "{} and {d} move along your tea shelf, with a soft wooden tick for each tea. Find Sencha, then press {p} to measure it into the pot. A tea tin opening means it went in.",
+            "{} and {d} move along your tea shelf. Find Sencha, then press {p} to put it in the pot.",
             sentence_start(&u)
         ),
         move |ctx, a| {
@@ -84,7 +84,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b2 = Rc::clone(&brew);
     let kettle = Step::new(
         format!(
-            "{} puts the kettle on to heat, with a click. The kettle sings as it heats: a low rumble as it starts to warm, then a rushing hiss from about {}, and a gentle whistle at the boil. Sencha wants water around {}, well before the whistle, so press {p} again to pour when it gets there. {} checks the current temperature.",
+            "{} puts the kettle on. It rumbles as it warms, then hisses from about {}. Sencha wants water around {}, before the whistle: press {p} again to pour then. {} checks the temperature.",
             sentence_start(&p),
             parlor_core::units::degrees(80.0),
             parlor_core::units::degrees(sencha.heat as f64),
@@ -162,7 +162,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let p_lift = p.clone();
     let steep = Step::new(
         format!(
-            "Sencha likes a 6-second steep. The clock ticks once for each second of steeping. {} checks the steam to tell how strong it is getting, and {p} lifts the leaves out when it is ready, with a drip and a swish.",
+            "The clock ticks once a second while it steeps. Sencha wants 6 ticks. {} checks the steam, and {p} lifts the leaves out.",
             sentence_start(&t)
         ),
         move |ctx, a| {
@@ -237,7 +237,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 
     let hint = Step::press(
         format!(
-            "{} gives you a free hint whenever you want one, like which teas on your shelf fit a guest's taste. Try it now.",
+            "{} gives a hint, like which teas suit a guest. Press it now.",
             sentence_start(&h)
         ),
         ParlorAction::Hint,
@@ -251,14 +251,11 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     Lesson::new(
         ID,
         "Slow Kettle",
-        "You run a small tea house at your own pace, where every cup is welcome. Brew a cup of Sencha to get the feel of the counter",
+        "You run a small tea house at your own pace, where every cup is welcome",
     )
     .step(shelf)
     .step(kettle)
     .step(steep)
     .step(hint)
-    .outro(format!(
-        "In the tea house, a small brass bell means a guest came in, and they say what they want. Three warm rising notes mean a perfect cup, two a lovely cup, and one soft note a kind cup. During a steep, the clock ticks each second and calls out every 5 seconds, so {t} checks the steam until you buy the sand timer. Play opens the doors for an afternoon, and Practice brewing lets you try any tea on your shelf."
-    ))
     .on_exit(move |ctx| b.borrow_mut().song.stop(ctx))
 }

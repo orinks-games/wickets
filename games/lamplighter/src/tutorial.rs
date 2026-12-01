@@ -46,16 +46,11 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hall: Live<Round>) -> Lesson {
         k(ParlorAction::Left),
         k(ParlorAction::Right),
     );
-    let (p, s, r, h) = (
-        k(ParlorAction::Primary),
-        k(ParlorAction::Status),
-        k(ParlorAction::Repeat),
-        k(ParlorAction::Hint),
-    );
+    let (s, h) = (k(ParlorAction::Status), k(ParlorAction::Hint));
 
     let walk = hall.step(
         format!(
-            "You are standing at the lobby end of the Long Hall, with a wall on either side. {} walks toward the far wall and {down} walks back, one footstep on the boards at a time. An unlit lamp is a thin whistle of draught across empty glass, louder as you come near. There is one ahead of you, so walk down the hall until it is right beside you.",
+            "{} walks down the hall and {down} walks back. An unlit lamp is a thin whistle, louder as you come near. Walk until it is right beside you.",
             sentence_start(&up)
         ),
         |r: &Round, _| beside_out(r).then(|| "You are right beside an unlit lamp.".to_string()),
@@ -63,20 +58,28 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hall: Live<Round>) -> Lesson {
     .teaches(&[ParlorAction::Up, ParlorAction::Down]);
     let light = hall.step(
         format!(
-            "{} reaches to the left wall and {right} reaches to the right. Reach toward the whistling wall to light the lamp. A match strike flaring into a glass ting means it is lit. One dull knock means a bare wall: reach to the other side.",
+            "{} reaches to the left wall and {right} to the right. Reach toward the whistle to light the lamp.",
             sentence_start(&left)
         ),
         |r: &Round, _| (r.hall.lit >= 1).then(String::new),
     )
     .teaches(&[ParlorAction::Left, ParlorAction::Right]);
-    let rest = hall.step(
+    let rest = hall
+        .step(
+            format!(
+                "Now light the rest of the hall. {} points to the nearest unlit lamp.",
+                sentence_start(&h)
+            ),
+            |r: &Round, _| (r.hall.out() == 0).then(String::new),
+        )
+        .teaches(&[ParlorAction::Hint]);
+    let status = hall.step_press(
         format!(
-            "Now light the rest of the hall. A lit lamp flutters like a candle flame as you pass, and a soft felt knock means that lamp is lit already. {} points to the nearest unlit lamp, and {r} tells you what is at your current step.",
-            sentence_start(&h)
+            "{} checks how many lamps are left and your step. Press it now.",
+            sentence_start(&s)
         ),
-        |r: &Round, _| (r.hall.out() == 0).then(String::new),
-    )
-    .teaches(&[ParlorAction::Hint, ParlorAction::Repeat]);
+        ParlorAction::Status,
+    );
 
     Lesson::new(
         ID,
@@ -85,9 +88,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hall: Live<Round>) -> Lesson {
     )
     .step(walk)
     .step(light)
+    .step(status)
     .step(rest)
-    .outro(format!(
-        "In the evening round, your taper burns while you work, and {p} lights it to start. Light every lamp before it burns down and every second left becomes a bonus point. If the taper runs out, Mabel lights you a fresh one so you can always finish. {} checks how many lamps are left, your step and your taper time.",
-        sentence_start(&s)
-    ))
 }

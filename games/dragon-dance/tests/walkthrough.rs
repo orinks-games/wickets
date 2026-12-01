@@ -66,11 +66,11 @@ fn the_tutorial_teaches_on_the_practice_street() {
     h.frame(0.0);
     assert!(spoke(
         &h,
-        "The Left arrow and the Right arrow move your head one lane at a time."
+        "The Left arrow and the Right arrow move the dragon's head one lane at a time."
     ));
     let dt = 1.0 / 60.0;
     for _ in 0..(60 * 200) {
-        if h.app.top_name() != "lesson" || spoke(&h, "Tutorial done.") {
+        if h.app.top_name() != "lesson" || spoke(&h, "coming down the street") {
             break;
         }
         let (lane, pearl, clock, gong) = street.with(|s| {
@@ -96,7 +96,9 @@ fn the_tutorial_teaches_on_the_practice_street() {
     }
     assert!(spoke(&h, "beats in a row."));
     assert!(spoke(&h, "A rear on the gong."));
-    assert!(spoke(&h, "Tutorial done."));
+    press_action(&mut h, ParlorAction::Up);
+    h.frame(dt);
+    assert!(spoke(&h, "Tutorial done."), "{:?}", h.spoken());
     // The lesson waits on its closing line for Enter.
     h.press(Key::Return);
     assert_eq!(h.app.top_name(), TITLE_NAME);
@@ -110,8 +112,9 @@ fn a_tutorial_that_never_rears_starts_the_street_over_instead_of_scoring() {
     let lesson = tutorial::lesson_on(&mut h.app.ctx, street.clone());
     h.app.ctx.push(lesson);
     let beats = street.with(|s| s.dance.street.beats());
-    // Long enough for the whole street and more, never pressing a key.
-    let seconds = (beats as f64 + 40.0) * street.with(|s| s.dance.street.beat_len());
+    // Long enough for the opening line, the whole street and more, never
+    // pressing a key.
+    let seconds = 60.0 + (beats as f64 + 40.0) * street.with(|s| s.dance.street.beat_len());
     for _ in 0..(seconds as usize * 10) {
         h.frame(0.1);
     }

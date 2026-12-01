@@ -403,16 +403,21 @@ fn the_tutorial_says_shake_it_now_with_a_gift_on_the_belt() {
 }
 
 #[test]
-fn space_while_the_tutorial_says_the_wishes_starts_the_belt_after_them() {
+fn space_while_the_tutorial_says_the_wishes_starts_the_belt_at_once() {
     let (mut h, belt) = tutorial();
-    // The wishes are still being said: the press is kept, not dropped.
+    // The wishes are still being said: the belt starts, and nothing is
+    // said over them.
+    h.clear();
     h.press(Key::Space);
     h.frame(0.01);
-    assert!(!belt.with(|s| s.playing()));
+    assert!(belt.with(|s| s.playing()));
+    assert!(h.spoken().is_empty(), "{:?}", h.spoken());
+    // No gift lands until they have been said.
+    for _ in 0..500 {
+        h.frame(0.01);
+    }
     assert!(belt.with(|s| s.clock.held()));
-    quiet(&mut h);
-    h.frame(0.01);
-    assert!(belt.with(|s| s.playing()), "the belt starts once they end");
+    assert!(belt.with(|s| s.shift().gift.is_none()));
 }
 
 #[test]

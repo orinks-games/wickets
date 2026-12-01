@@ -8,7 +8,7 @@ use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::rules::Mode;
+use crate::rules::{Mode, Phase};
 use crate::run::{Launch, RunScreen};
 use crate::ID;
 
@@ -46,12 +46,23 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
     // Place the boat off-centre so the player must steer to catch the first
     // petal and enter the current.
     let offset = water.clone();
+    let launch = water
+        .step(
+            format!("{} launches your boat. Launch it now.", sentence_start(&go)),
+            |s: &RunScreen, _| (!matches!(s.run.phase, Phase::LeadIn(_))).then(String::new),
+        )
+        .start(move |_| offset.with_mut(|s| s.run.x = -2.2))
+        .teaches(&[ParlorAction::Primary]);
+    let mut from = None;
+    let steer = water
+        .step(
+            format!("{paddle} Lapping water means a bank is close on that side. Paddle to one side now."),
+            move |s: &RunScreen, _| ((s.run.x - *from.get_or_insert(s.run.x)).abs() >= 1.0).then(String::new),
+        )
+        .teaches(&[ParlorAction::Left, ParlorAction::Right]);
     let catch = water
         .step(
-            format!(
-                "{} launches your boat. {paddle} Lapping water means a bank is close on that side. A petal is a soft bell that rises in pitch as it floats up to you. Steer until it is straight ahead as it reaches you.",
-                sentence_start(&go)
-            ),
+            "A petal is a soft bell that rises as it floats up to you. Steer until it is straight ahead, and catch it.",
             {
                 let mut missed = 0;
                 move |s: &RunScreen, ctx: &mut Ctx<Parlor>| {
@@ -65,15 +76,13 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
                     None
                 }
             },
-        )
-        .start(move |_| offset.with_mut(|s| s.run.x = -2.2))
-        .teaches(&[ParlorAction::Primary, ParlorAction::Left, ParlorAction::Right]);
+        );
     let flow_base = Rc::new(Cell::new(0u32));
     let flow_set = Rc::clone(&flow_base);
     let flow_water = water.clone();
     let current = water
         .step(
-            "Ahead of you is the current, the fastest water in the stream. A rising swish means you slipped into it, and its hiss stays ahead of you while you ride it. Steer into it and ride along for a few beats to score points on every beat.",
+            "The current is the fast water, a hiss ahead of you. Steer into it and ride it for a few beats.",
             move |s: &RunScreen, _| {
                 (s.run.flow_beats >= flow_base.get() + 6)
                     .then(|| "Riding the current.".to_string())
@@ -85,23 +94,34 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
     let clean_water = water.clone();
     let clean = water
         .step(
-            "Catching something right at the middle of your boat is a clean catch and scores double. A bright ring on top of the note means clean. Line one up dead center.",
+            "A catch at the middle of your boat scores double, with a bright ring. Catch one dead center.",
             move |s: &RunScreen, _| (s.run.clean > clean_base.get()).then(|| "Clean.".to_string()),
         )
         .start(move |_| clean_water.with(|s| clean_set.set(s.run.clean)));
+    let status = water.step_press(
+        format!(
+            "{} checks how many you caught. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
+    let ahead = water.step_press(
+        format!("{h} tells you where the current is and what is coming next. Press it now."),
+        ParlorAction::Hint,
+    );
     let quiet = water.clone();
     Lesson::new(
         ID,
         "Little Rapids",
-        "Sail a paper boat down a winding stream, catching petals and scraps on the beat. Practice here in slow water where nothing can go wrong",
+        "Sail a paper boat down a winding stream",
     )
+    .step(launch)
+    .step(steer)
     .step(catch)
     .step(current)
     .step(clean)
-    .outro(format!(
-        "On a real stream, steer clear of stones, with their low gurgle, and the banks, because a bump resets your combo. A bump is a wooden knock and a splash. {} checks your combo and multiplier, and pressing it again right away gives your score and progress. {h} tells you where the current is and what is coming next.",
-        sentence_start(&s)
-    ))
+    .step(status)
+    .step(ahead)
     .on_exit(move |ctx| {
         quiet.with_mut(|s| s.silence(ctx));
         // The tutorial taught the petal, so a stream need not stop for it.

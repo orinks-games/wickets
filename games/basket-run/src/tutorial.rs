@@ -40,7 +40,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, lanes: Live<RunScreen>) -> Lesson {
     let catch = lanes
         .step(
             format!(
-                "{} and {r} move you one lane at a time. Rustling grass is a step, and a bump is the fence at the edge. An egg falls with a soft whistle in its own lane, lower and louder as it nears the ground. Step into its lane and stay there until it lands.",
+                "{} and {r} move you one lane at a time. An egg is falling with a soft whistle. Step into its lane and stay there until it lands.",
                 sentence_start(&l)
             ),
             {
@@ -61,40 +61,40 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, lanes: Live<RunScreen>) -> Lesson {
 
     let bank_prompt = if ctx.uses_touch() {
         format!(
-            "Caught eggs only count once you bank them. The cart sits in an edge lane, and {} rings its bell so you can find it. A wood block means you stepped into the cart's lane. Then {bank} to bank your basket.",
+            "Now bank your eggs at the cart. {} rings its bell so you can find it. Step into its lane, then {bank}.",
             cart.to_lowercase()
         )
     } else {
         format!(
-            "Caught eggs only count once you bank them. The cart sits in an edge lane, and {} rings its bell so you can find it. A wood block means you stepped into the cart's lane. Then press {bank} to bank your basket.",
+            "Now bank your eggs at the cart. {} rings its bell so you can find it. Step into its lane, then press {bank}.",
             sentence_start(&cart)
         )
     };
     let banked = lanes
         .step(bank_prompt, |s: &RunScreen, _| {
-            (s.run.banked_total >= 1).then(|| {
-                "Banked as points: eggs rolling into the cart and a bright chime. Two hollow knocks mean nothing to bank, or the cart is not in your lane.".to_string()
-            })
+            (s.run.banked_total >= 1).then(|| "Banked.".to_string())
         })
         .teaches(&[ParlorAction::Secondary, ParlorAction::Primary]);
+
+    let status = lanes.step_press(
+        format!(
+            "{} gives your lane and what lands next. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
+    let hint = lanes.step_press(
+        format!("{} gives a hint. Press it now.", sentence_start(&h)),
+        ParlorAction::Hint,
+    );
 
     Lesson::new(
         ID,
         "Basket Run",
-        "It is Easter morning, and eggs are tumbling down from the trees over the meadow. Catch them in your basket and carry them back to the cart. You will try it out in the practice lanes first, where nothing costs a basket.",
+        "It is Easter morning, and eggs are tumbling down from the trees over the meadow",
     )
     .step(catch)
     .step(banked)
-    .outro(if ctx.uses_touch() {
-        format!(
-            "In a real run, mud clods fall with a low, gloopy wobble and bees dive with a buzz: step out of their lane. Golden eggs sparkle with little bells and are worth five regular eggs. Three wooden knocks mean your basket is full, and you need to bank before the bell ends the round. {} for your lane and what lands next, and again for the clock. {} whenever you want a hint.",
-            ctx.control_prompt(ParlorAction::Status),
-            ctx.control_prompt(ParlorAction::Hint)
-        )
-    } else {
-        format!(
-            "In a real run, mud clods fall with a low, gloopy wobble and bees dive with a buzz: step out of their lane. Golden eggs sparkle with little bells and are worth five regular eggs. Three wooden knocks mean your basket is full, and you need to bank before the bell ends the round. Press {} for your lane and what lands next, press it again for the clock, and press {h} whenever you want a hint.",
-            sentence_start(&s)
-        )
-    })
+    .step(status)
+    .step(hint)
 }

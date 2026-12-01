@@ -556,7 +556,7 @@ impl Ride {
             first.push(format!("{}.", sentence_start(&ahead)));
         }
         if r.flat {
-            first.push("Flat tyre.".to_string());
+            first.push("Flat tire.".to_string());
         }
         let speed = if r.down() {
             format!("Down, up in {}", secs_words(r.down_for))
@@ -817,7 +817,7 @@ impl Ride {
         }
         if r.flat && !self.danger_soon() {
             return format!(
-                "Flat tyre. {} to stop, then wait {} to swap the tube.",
+                "Flat tire. {} to stop, then wait {} to swap the tube.",
                 hold_prompt(ctx, ParlorAction::Down),
                 secs_words(TUBE_SWAP_S)
             );
@@ -1044,11 +1044,11 @@ impl Ride {
                 let training = matches!(self.mode, Mode::Training(_));
                 let line = if !training && first_time("flat") {
                     format!(
-                        "Flat tyre. Stop and wait {} to swap the tube.",
+                        "Flat tire. Stop and wait {} to swap the tube.",
                         secs_words(TUBE_SWAP_S)
                     )
                 } else {
-                    "Pothole. Flat tyre.".to_string()
+                    "Pothole. Flat tire.".to_string()
                 };
                 self.tell(ctx, line);
             }

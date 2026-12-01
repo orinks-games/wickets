@@ -158,15 +158,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>, done: Rc<Cell<bool>>) -
     let lesson = Lesson::new(
         ID,
         "Liberty Lights",
-        "You are the director of the Fourth of July fireworks show. Each level plays a pattern, and you launch it back on beat. Try it out on a single boom",
+        "You are the director of the Fourth of July fireworks show",
     )
     .step(listen)
     .step(launch);
-    others
-        .into_iter()
-        .fold(lesson, Lesson::step)
-        .step(finish)
-        .outro(
-            "Starting at level 11, fireworks also launch on the left or right. Score 60 percent or higher to clear a level, and visit the Practice room anytime to try every firework without scoring.",
-        )
+    others.into_iter().fold(lesson, Lesson::step).step(finish)
 }

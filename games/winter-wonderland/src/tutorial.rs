@@ -35,10 +35,9 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `belt` and `desk`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, d, p, rep, s, h) = (
+    let (l, r, p, rep, s, h) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
-        k(ParlorAction::Down),
         k(ParlorAction::Primary),
         k(ParlorAction::Repeat),
         k(ParlorAction::Status),
@@ -50,7 +49,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     // opening line and this prompt.
     let wishes = belt.with(|s| s.wishes(ctx));
     let brief_prompt = format!(
-        "First up is Gift Sort. Here is who is waiting and how each wish sounds inside a box. {wishes} Press {} to start the belt. A soft thump means a gift has landed.",
+        "First up is Gift Sort. Here is who is waiting, and how each wish sounds inside a box. {wishes} Press {} to start the belt.",
         sentence_start(&p)
     );
     let held = belt.clone();
@@ -86,7 +85,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
 
     const MATCHED: &str = "Now match that gift to a wish.";
     let sort_prompt = format!(
-        "{} sends the gift to the person on your left, and {r} sends it to the person on your right. A whoosh and a bright bell chime mean it reached the right person. A low buzz means a wrong guess, which costs clock time: shake it again and try someone else. A short high beep means the gift is near the edge. {} repeats the wishes. Sort {GIFTS} gifts to move on.",
+        "{} sends the gift to the person on your left, and {r} to the person on your right. A bright bell chime means it reached the right person. {} repeats the wishes. Sort {GIFTS} gifts.",
         sentence_start(&l),
         sentence_start(&rep)
     );
@@ -95,27 +94,30 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     let held = belt.clone();
     let sort = belt
         .step(sort_prompt, |s: &SortRun, _| {
-            (s.shift().sorted >= GIFTS).then(|| {
-                format!("{GIFTS} gifts sorted. A gift left too long rides off the edge of the belt, and if it falls it breaks.")
-            })
+            (s.shift().sorted >= GIFTS).then(|| format!("{GIFTS} gifts sorted."))
         })
-        .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Repeat])
+        .teaches(&[
+            ParlorAction::Left,
+            ParlorAction::Right,
+            ParlorAction::Repeat,
+        ])
         .start(move |_| held.with_mut(|s| s.lesson_prompt()));
 
-    let open = desk.step(
-        format!(
-            "Next is the Wish Desk, where there is no clock. Children write in for one gift each, and the boxes wait on a shelf in front of you. {} opens the first letter.",
-            sentence_start(&p)
-        ),
-        |s: &DeskRun, _| {
-            s.playing()
-                .then(|| format!("The first letter is open. {}", s.letter_text()))
-        },
-    )
-    .teaches(&[ParlorAction::Primary]);
+    let open = desk
+        .step(
+            format!(
+                "Next is the Wish Desk. {} opens the first letter.",
+                sentence_start(&p)
+            ),
+            |s: &DeskRun, _| {
+                s.playing()
+                    .then(|| format!("The first letter is open. {}", s.letter_text()))
+            },
+        )
+        .teaches(&[ParlorAction::Primary]);
     let find = desk.step(
         format!(
-            "{} and {r} walk along the shelf, and {} shakes the box in front of you. Each step taps the box there, and a dull bump means the end of the shelf. A dry rustle means only straw. Find the box that matches the wish, or press {} to read the letter again.",
+            "{} and {r} walk along the shelf, and {} shakes the box in front of you. Find the box that matches the wish, or press {} to read the letter again.",
             sentence_start(&l),
             sentence_start(&p),
             sentence_start(&rep)
@@ -128,20 +130,31 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
         },
     )
     .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Repeat]);
-    let wrap = desk.step(
-        crate::touch::words(ctx, format!(
-            "Hold {p} to wrap it. Paper rustles as you hold. Keep holding until the ribbon pulls tight and the stamp comes down. Let go early and nothing is wrapped."
-        )),
-        |s: &DeskRun, _| {
-            (s.stack().answered() >= 1).then(|| "Wrapped and stamped. Paper pulled off and a low sigh means a wrong box. It goes back on the shelf and costs points, never time.".to_string())
-        },
-    )
-    .teaches(&[ParlorAction::Primary]);
+    let wrap = desk
+        .step(
+            crate::touch::words(
+                ctx,
+                format!("Hold {p} to wrap it, until the stamp comes down."),
+            ),
+            |s: &DeskRun, _| {
+                (s.stack().answered() >= 1).then(|| "Wrapped and stamped.".to_string())
+            },
+        )
+        .teaches(&[ParlorAction::Primary]);
+
+    let status = desk.step_press(
+        format!("{} reports your status. Press it now.", sentence_start(&s)),
+        ParlorAction::Status,
+    );
+    let hint = desk.step_press(
+        format!("{} gives a hint. Press it now.", sentence_start(&h)),
+        ParlorAction::Hint,
+    );
 
     Lesson::new(
         ID,
         "Winter Wonderland",
-        "Winter Wonderland pairs Gift Sort on the workshop belt with the Wish Desk, and story mode plays both in order. Try out each part in turn",
+        "It is the busy season at the toy workshop",
     )
     .step(brief)
     .step(shake)
@@ -149,9 +162,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     .step(open)
     .step(find)
     .step(wrap)
-    .outro(format!(
-        "From shift 3, {d} drops unwanted gifts in the return sack. {} reports your status, reading the gift and clock first in Gift Sort and the shift, gifts sorted, and score on a second press. {} gives a hint. Midnight Countdown, the New Year's Eve rhythm game, teaches itself on its first night.",
-        sentence_start(&s),
-        sentence_start(&h)
-    ))
+    .step(status)
+    .step(hint)
 }

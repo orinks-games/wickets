@@ -170,7 +170,10 @@ fn bank(h: &mut Headless<Parlor>, exp: Expedition, pace: Pace) -> String {
     until_the_dive_ends(h);
     assert_eq!(h.app.top_name(), "sonar_dive_surface", "{:?}", h.spoken());
     let arrival = h.spoken().join(" ");
-    assert!(arrival.contains("Surfaced."), "boat arrival silent: {arrival}");
+    assert!(
+        arrival.contains("Surfaced."),
+        "boat arrival silent: {arrival}"
+    );
     assert!(arrival.contains("Dive 2"), "boat row missing: {arrival}");
     h.press(Key::End);
     h.clear();
@@ -194,7 +197,11 @@ fn normal_is_the_default_and_pace_follows_call_outs_and_units() {
     h.frame(0.0);
     assert_eq!(s.borrow().clock.pace(), Pace::Normal);
     let rows = <sonar_dive::SonarDive as parlor_core::menus::TitleGame>::settings(&h.app.ctx);
-    assert_eq!(rows.len(), 4, "call-outs, units, then pace, then wait for speech");
+    assert_eq!(
+        rows.len(),
+        4,
+        "call-outs, units, then pace, then wait for speech"
+    );
 }
 
 #[test]

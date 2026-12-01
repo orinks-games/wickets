@@ -452,7 +452,7 @@ impl Guide {
         let k = &self.keys;
         match topic {
             Topic::Foundation => format!(
-                "Each foundation takes one suit, from ace to king. {} picks up a card. {} again places it. A soft tap means placed. A muffled thud means it cannot go there, and you keep holding it.",
+                "Each foundation takes one suit, from ace to king. {} picks up a card, and {} again places it.",
                 sentence_start(&k.pick),
                 sentence_start(&k.pick)
             ),
@@ -682,7 +682,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, screen: Live<PlayScreen>) -> Lesson {
     let deal = screen
         .step(
             format!(
-                "The row has 7 piles, the stock, then 4 foundations. {} and {r} move between them, and a chime means you crossed to the stock or the foundations. Each suit has its own sound: hearts a warm low bell, diamonds a bright high bell, clubs a soft wooden knock, spades a deep wooden knock.",
+                "{} and {r} move along the row: 7 piles, the stock, then 4 foundations. Each suit has its own sound.",
                 sentence_start(&l)
             ),
             move |s: &PlayScreen, ctx| {
@@ -706,8 +706,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, screen: Live<PlayScreen>) -> Lesson {
     Lesson::new(
         ID,
         "Fireside Patience",
-        "A game of patience by the fire: put all 52 cards on the four foundations by suit, ace to king. There is no clock, and any move can be taken back. Learn by playing a whole deal",
+        "A game of patience by the fire. Learn by playing a whole deal",
     )
     .step(deal)
-    .outro("Play deals a new game.")
 }

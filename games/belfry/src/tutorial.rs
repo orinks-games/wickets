@@ -7,7 +7,7 @@ use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Parlor, ParlorAction, Reply, Step};
 
-use crate::rules::{bell_words, row_words, Answer, Cue, Peal, Ringer, Rules, PLAIN};
+use crate::rules::{bell_words, row_words, Answer, Cue, Peal, Ringer, Rules};
 use crate::sound;
 use crate::ID;
 
@@ -114,7 +114,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let pl = Rc::clone(&peal);
     let bells = Step::new(
         format!(
-            "{} steps to the next bell down the scale, and {d} steps back up. Bell 1 is the treble, the highest bell. Step through the bells until you reach bell 6, the tenor.",
+            "{} steps to the next bell down the scale, and {d} steps back up. Step down to bell 6, the tenor.",
             sentence_start(&u)
         ),
         move |ctx, a| {
@@ -136,7 +136,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let pl = Rc::clone(&peal);
     let places = Step::new(
         format!(
-            "{} and {r} move between the places in your guess, called a row. This practice row has 2 places. Move over to place 2.",
+            "{} and {r} move between the places in your row. Move to place 2.",
             sentence_start(&l)
         ),
         move |ctx, a| {
@@ -161,7 +161,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let rg_tick = Rc::clone(&ringer);
     let first_ring = Step::new(
         format!(
-            "{} pulls the rope and rings your row. After the bells, a firm knock on the beam means a right bell in its right spot: in place. A soft tap means a right bell in the wrong spot: misplaced. Then the apprentice says both counts. Ring your row now.",
+            "{} rings your row. After the bells, a firm knock means a right bell in its right place, and a soft tap means a right bell in the wrong place. Ring your row now.",
             sentence_start(&p)
         ),
         move |ctx, a| {
@@ -187,7 +187,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let p_name = p.clone();
     let solve = Step::new(
         format!(
-            "Now solve the peal. Change bells, move between places, and ring your row until both bells are in place. {} says your row, and {rep} reads back every row you have rung so far. When every bell rings out three times, the peal is found.",
+            "Now find the peal. Change bells and ring your row until both bells are in place. {} says your row, and {rep} reads back the rows you have rung.",
             sentence_start(&k(ParlorAction::Status))
         ),
         move |ctx, a| {
@@ -230,18 +230,12 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     Lesson::new(
         ID,
         "Belfry",
-        "The old bell ringer left a secret sequence of bells, called a peal. Your job is to work out which bells belong in it and put them in order. Ring a guess, and the apprentice answers with clues. Start with a quick 2-bell practice peal.",
+        "The old bell ringer left a secret sequence of bells, called a peal.",
     )
     .step(bells)
     .step(places)
     .step(first_ring)
     .step(solve)
-    .outro(format!(
-        "Plain is a good mode to try first. You have {rows} rows to find {places} bells chosen from {bells}, and no bell repeats. In Village, the same bell can appear more than once. Open Help any time to read about hints and scoring.",
-        rows = PLAIN.rows,
-        places = PLAIN.places,
-        bells = PLAIN.bells
-    ))
 }
 
 /// The answer to a row in the last step: the peal found ends the lesson.

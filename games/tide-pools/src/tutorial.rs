@@ -28,35 +28,35 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
         k(ParlorAction::Down),
     );
 
-    let lean = pools.step(
-        format!(
-            "{} leans closer to the water, and {d} steps back. Standing back surveys this pool and its neighbors, while leaning in focuses on just this pool so you can reach in. Lean in close now.",
-            sentence_start(&u)
-        ),
-        |s: &OutingScreen, _| {
-            (s.outing.lean == Lean::In).then(String::new)
-        },
-    )
-    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
+    let lean = pools
+        .step(
+            format!(
+                "{} leans in close to the water, and {d} steps back. Lean in close now.",
+                sentence_start(&u)
+            ),
+            |s: &OutingScreen, _| (s.outing.lean == Lean::In).then(String::new),
+        )
+        .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
-    let gather = pools.step(
-        format!(
-            "An anemone lives in this pool. Its call is {}. {} right after it calls to gather it. A scoop of water and a rising chime mean you gathered it. Water dripping from your fingers means nothing came up: wait for its call and try again.",
+    let gather = pools
+        .step(
+            format!(
+            "An anemone lives in this pool. Its call is {}. {} right after it calls to gather it.",
             Species::Anemone.sound_words(),
             ctx.control_prompt(ParlorAction::Primary)
         ),
-        |s: &OutingScreen, _| {
-            s.outing
-                .gathered
-                .contains(&Species::Anemone)
-                .then(|| "You gathered the anemone. If you reach in when nothing has called, your hands come up empty.".to_string())
-        },
-    )
-    .teaches(&[ParlorAction::Primary]);
+            |s: &OutingScreen, _| {
+                s.outing
+                    .gathered
+                    .contains(&Species::Anemone)
+                    .then(String::new)
+            },
+        )
+        .teaches(&[ParlorAction::Primary]);
 
     let shy = pools.step(
         format!(
-            "{} and {r} walk from pool to pool. The pool to your right holds a shy shore crab that hides when you lean in, with a quick falling swish and a plop. Keep still until two soft rising notes say it crept back out. Then gather it when you hear its call, {}.",
+            "{} and {r} walk from pool to pool. A shy crab lives in the pool to your right. It hides when you lean in: keep still until two soft rising notes say it is back. Then gather it at its call, {}.",
             sentence_start(&l),
             Species::Crab.sound_words()
         ),
@@ -64,7 +64,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
             s.outing
                 .gathered
                 .contains(&Species::Crab)
-                .then(|| "You gathered the crab.".to_string())
+                .then(String::new)
         },
     )
     .teaches(&[ParlorAction::Left, ParlorAction::Right]);
@@ -72,16 +72,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
     Lesson::new(
         ID,
         "Tide Pools",
-        "The tide is out and rock pools stretch along the shore in front of you. Practice leaning in and gathering creatures here with no tide to rush you",
+        "The tide is out and rock pools stretch along the shore in front of you",
     )
     .step(lean)
     .step(gather)
     .step(shy)
-    .outro(format!(
-        "On a real trip, you gather until the tide comes back in, and everything you find comes home to your aquarium. These practice creatures stay in their pools. {}",
-        ctx.keys_or_touch(
-            "Press F1 anytime for the rest of the controls.",
-            "Flick up with two fingers anytime for the rest of the controls.",
-        )
-    ))
 }

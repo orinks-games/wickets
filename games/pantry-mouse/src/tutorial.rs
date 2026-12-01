@@ -4,6 +4,7 @@
 use std::cell::Cell;
 use std::rc::Rc;
 
+use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
@@ -27,18 +28,18 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `pantry`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, u, d, h) = (
+    let (l, r, u, d, h, s) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
         k(ParlorAction::Up),
         k(ParlorAction::Down),
         k(ParlorAction::Hint),
+        k(ParlorAction::Status),
     );
     let prompt = |a| ctx.control_prompt(a);
-    let (sniff, freeze_now, check) = (
+    let (sniff, freeze_now) = (
         prompt(ParlorAction::Primary),
         prompt(ParlorAction::Secondary),
-        prompt(ParlorAction::Status),
     );
     // How long the cat wanders off the scent while the freeze step is read.
     const LESSON_GRACE_MS: u32 = 8000;
@@ -47,28 +48,50 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
     let freezes = Rc::new(Cell::new(0));
     let at_start = Rc::clone(&freezes);
 
-    let crumbs = pantry.step(
+    let mut start = None;
+    let walk = pantry
+        .step(
+            format!(
+                "Move one step at a time with {l}, {r}, {u}, and {d}. A dull thud is a wall. Take a step now."
+            ),
+            move |p: &Play, _| {
+                let from = *start.get_or_insert(p.run.mouse);
+                (p.run.mouse != from).then(String::new)
+            },
+        )
+        .teaches(&[
+            ParlorAction::Left,
+            ParlorAction::Right,
+            ParlorAction::Up,
+            ParlorAction::Down,
+        ]);
+    let sniffing = pantry.step_press(
         format!(
-            "Move one cell at a time with {l}, {r}, {u}, and {d}. A soft tap on the boards is a step, and a dull thud is a wall. {sniff} to sniff out the nearest crumbs: each tiny bright tick is a crumb, from its direction, nearest first. {h} points toward a safe crumb. A quick crunch means you ate one. Go eat {CRUMBS} crumbs."
+            "{sniff} to sniff for crumbs: each tiny bright tick is a crumb, from its direction. Sniff now."
         ),
-        |p: &Play, _| {
-            (p.run.eaten >= CRUMBS).then(|| {
-                format!("{CRUMBS} crumbs eaten, worth {CRUMB_POINTS} points each. Clear every crumb to finish a pantry.")
-            })
-        },
-    )
-    .teaches(&[
-        ParlorAction::Left,
-        ParlorAction::Right,
-        ParlorAction::Up,
-        ParlorAction::Down,
         ParlorAction::Primary,
+    );
+    let hint = pantry.step_press(
+        format!(
+            "{} points toward a safe crumb. Press it now.",
+            sentence_start(&h)
+        ),
         ParlorAction::Hint,
-    ]);
+    );
+    // Only crumbs eaten once the step begins count.
+    let mut from = None;
+    let crumbs = pantry.step(
+        format!("A quick crunch means you ate a crumb. Go eat {CRUMBS} crumbs."),
+        move |p: &Play, _| {
+            let base = *from.get_or_insert(p.run.eaten);
+            (p.run.eaten >= base + CRUMBS)
+                .then(|| format!("{CRUMBS} crumbs eaten, worth {CRUMB_POINTS} points each."))
+        },
+    );
 
     let freeze = pantry.step(
         format!(
-            "Track the cat as it prowls nearby. The ginger cat has a bell on its collar, and the tabby pads softly. A short rising meow from the cat's side means it is within 2 steps. In a real run, a pounce and a squeak means you were caught, and it costs a whisker. {freeze_now} to freeze in place for 3 seconds so the nearest cat loses your scent. An indrawn breath means you froze, and a soft breath out means you can move again. Try freezing now."
+            "A cat is near. A short rising meow means it is within 2 steps. {freeze_now} to freeze, and the cat loses your scent. Freeze now."
         ),
         move |p: &Play, _| {
             // The game keeps quiet on this step, so the line is said once.
@@ -95,14 +118,23 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
         })
     });
 
+    let status = pantry.step_press(
+        format!(
+            "{} tells you where every cat is. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
+
     Lesson::new(
         ID,
         "Pantry Mouse",
-        "You are a mouse sneaking through a farmhouse pantry at night, hunting for crumbs while keeping out of the cats' reach. Try the practice pantry first, where getting caught costs nothing",
+        "You are a mouse sneaking through a farmhouse pantry at night",
     )
+    .step(walk)
+    .step(sniffing)
+    .step(hint)
     .step(crumbs)
     .step(freeze)
-    .outro(format!(
-        "The ginger cat chases straight after you, while the tabby wanders until you get close. {check} whenever you want to check where every cat is."
-    ))
+    .step(status)
 }

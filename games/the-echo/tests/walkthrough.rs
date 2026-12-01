@@ -251,7 +251,7 @@ fn the_tutorial_tunes_two_pipes() {
             second = h
                 .spoken()
                 .iter()
-                .position(|l| l.contains("The next pipe is higher,"));
+                .position(|l| l.contains("Tune the next pipe the same way."));
             assert!(second.is_some(), "{:?}", h.spoken());
         }
     }
@@ -297,13 +297,17 @@ fn keys_after_a_pipe_is_set_never_hold_the_next_step_back() {
     }
     h.press(Key::Space);
     h.frame(DT);
-    assert!(!spoke(&h, "The next pipe is higher,"), "{:?}", h.spoken());
+    assert!(
+        !spoke(&h, "Tune the next pipe the same way."),
+        "{:?}",
+        h.spoken()
+    );
     h.press(Key::F1);
     h.frame(DT);
     assert!(
         h.spoken()
             .last()
-            .is_some_and(|l| l.contains("The next pipe is higher,")),
+            .is_some_and(|l| l.contains("Tune the next pipe the same way.")),
         "{:?}",
         h.spoken()
     );

@@ -8,16 +8,6 @@ use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 use crate::play::{Floor, Mode};
 use crate::ID;
 
-/// "press H" or "flick right with two fingers", mid-sentence.
-fn press(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
-    let prompt = ctx.control_prompt(action);
-    let mut chars = prompt.chars();
-    match chars.next() {
-        Some(first) => first.to_lowercase().chain(chars).collect(),
-        None => prompt,
-    }
-}
-
 /// Brings up the zombie, the skeleton and the mummy, in that order, first.
 pub const SEED: u64 = 12;
 /// Steps the lesson asks for while the song waits.
@@ -64,7 +54,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
 
     let dance = room.step(
         format!(
-            "Each monster steps up with its own sound one beat before its move. A low groan is the zombie: {d} dances its drag. A rattle of dry bones is the skeleton: {u} dances its rattle. A dusty moan is the mummy: {p} dances its unwrap. In the practice room, the music pauses for each move and names its key. A thud and a clatter of bones is a stumble: the wrong move, or none. Try dancing {STEPS} moves.",
+            "Each monster calls one beat before its move. A low groan is the zombie: {d}. A rattle of bones is the skeleton: {u}. A dusty moan is the mummy: {p}. For now, the music waits for each move and names its key. Dance {STEPS} moves.",
         ),
         {
             let mut missed = 0;
@@ -85,7 +75,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
 
     let mut before = None;
     let in_time = room.step(
-        "Now try one in time: hit the next move right on its beat before the music pauses for it. A small spooky chime means spot on. A soft dull tick means close: a little early or late.",
+        "Now dance one in time: hit the next move right on its beat. A small spooky chime means spot on.",
         move |f: &Floor, _| {
             let t = f.run.dance.tally();
             let on_beat = t.hits() - t.waited;
@@ -103,13 +93,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     Lesson::new(
         ID,
         "Graveyard Shuffle",
-        "Doctor Volt's monster has sparked a midnight dance craze, and you are leading the graveyard floor. You will warm up in the practice room first, where the music pauses for every move.",
+        "Doctor Volt's monster has sparked a midnight dance craze, and you are leading the graveyard floor.",
     )
     .step(start)
     .step(dance)
     .step(in_time)
-    .outro(format!(
-        "In a real night, the music never stops. Before any song starts, {} to preview every monster and its move. Choose Play on the title when you are ready for the first night.",
-        press(ctx, ParlorAction::Hint)
-    ))
 }

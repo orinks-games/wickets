@@ -284,7 +284,13 @@ fn the_tutorial_catches_and_banks_an_egg() {
         step(&mut h, DT);
     }
     assert!(spoke(&h, "Caught."), "{:?}", h.spoken());
-    assert!(spoke(&h, "Banked as points"), "{:?}", h.spoken());
+    assert!(spoke(&h, "Banked."), "{:?}", h.spoken());
+    // Then the status and hint steps, a press each.
+    h.press(Key::S);
+    step(&mut h, DT);
+    h.press(Key::H);
+    step(&mut h, DT);
+    assert!(spoke(&h, "Tutorial done."), "{:?}", h.spoken());
     // The lesson waits on its closing line for Enter.
     h.press(Key::Return);
     assert_eq!(h.app.top_name(), "basket_run");
