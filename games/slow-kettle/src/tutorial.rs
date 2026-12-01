@@ -95,8 +95,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             let heating = b.song.playing();
             match a {
                 ParlorAction::Status => Reply::say(format!(
-                    "{}, {}.",
-                    format!("{} degrees", b.service.kettle.degrees()),
+                    "{} degrees, {}.",
+                    b.service.kettle.degrees(),
                     b.service.kettle.stage().words()
                 )),
                 ParlorAction::Primary if !heating => {
