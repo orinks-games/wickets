@@ -1214,12 +1214,59 @@ msgstr ""
 msgid "{meaning} Applies from the next run."
 msgstr ""
 
+#: crates/parlor-core/src/pace.rs
+msgid "Wait for speech: on"
+msgstr ""
+
+#: crates/parlor-core/src/pace.rs
+msgid "Wait for speech: off"
+msgstr ""
+
+#: crates/parlor-core/src/pace.rs
+msgid ""
+"On, timed play waits while speech plays. Off, it keeps going. A change "
+"applies from the next run. Scores share the same boards. Tutorials always "
+"wait."
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/pace.rs
+msgid "Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/pace.rs
+msgid "The clock waits while speech plays."
+msgstr ""
+
+#. placeholders: {wait_label}
+#: crates/parlor-core/src/pace.rs
+msgid ""
+"{wait_label}. The clock waits while speech plays. Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/pace.rs
+msgid "The clock keeps going through speech."
+msgstr ""
+
+#. placeholders: {wait_label}
+#: crates/parlor-core/src/pace.rs
+msgid ""
+"{wait_label}. The clock keeps going through speech. Applies from the next "
+"run."
+msgstr ""
+
 #: crates/parlor-core/src/pace.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "running"
 msgstr ""
 
 #: crates/parlor-core/src/pace.rs hearken/crates/hearken-app/src/lobby.rs
 msgid "held"
+msgstr ""
+
+#: crates/parlor-core/src/pace.rs
+msgid "unheld"
 msgstr ""
 
 #: crates/parlor-core/src/pace.rs
@@ -4750,6 +4797,34 @@ msgstr ""
 
 #: games/basket-run/help.md
 msgid "This works the same at every pace and in every mode."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the meadow keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "Wait for speech sits next to Pace in Settings and is on by default."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "Turn it off and the meadow keeps going while a line plays."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "A change applies from your next run."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "Tutorials always wait."
+msgstr ""
+
+#: games/basket-run/help.md
+msgid "Scores go on the same boards either way."
 msgstr ""
 
 #: games/basket-run/help.md
@@ -28019,6 +28094,22 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the street keeps going while a line plays. A change applies from "
+"your next ride. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/freewheel/help.md
+msgid "Turn it off and the street keeps going while a line plays."
+msgstr ""
+
+#: games/freewheel/help.md
+msgid "A change applies from your next ride."
+msgstr ""
+
+#: games/freewheel/help.md
+msgid ""
 "Pace in Settings controls how fast the street runs: relaxed, normal or "
 "quick. Normal is the default and sits a little slower than quick. Quick is "
 "full speed, and relaxed runs at half speed, scaling your bike, traffic, "
@@ -34321,6 +34412,22 @@ msgstr ""
 
 #: games/harvest-feast/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the kitchen keeps going while a line plays. A change applies from "
+"your next meal. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/harvest-feast/help.md
+msgid "Turn it off and the kitchen keeps going while a line plays."
+msgstr ""
+
+#: games/harvest-feast/help.md
+msgid "A change applies from your next meal."
+msgstr ""
+
+#: games/harvest-feast/help.md
+msgid ""
 "Pace in Settings controls how fast the kitchen runs: relaxed, normal or "
 "quick. Normal is the default and sits just a little slower than quick. "
 "Quick is full speed, while relaxed runs at half speed and counts each "
@@ -38617,6 +38724,18 @@ msgstr ""
 msgid ""
 "Time spent during speech still counts toward your floor time and comes off "
 "your time bonus."
+msgstr ""
+
+#: games/haunted-hallways/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the house keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/haunted-hallways/help.md
+msgid "Turn it off and the house keeps going while a line plays."
 msgstr ""
 
 #: games/haunted-hallways/help.md
@@ -61866,6 +61985,17 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the rail keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "Turn it off and the rail keeps going while a line plays."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
 "Pace in Settings lets you choose how fast the rail runs: relaxed, normal, "
 "or quick. Normal is the default and sits just below quick. Quick is the "
 "fastest, while relaxed runs at half speed."
@@ -68446,6 +68576,17 @@ msgstr ""
 msgid ""
 "Pressing an arrow during speech moves you right away, and holding an arrow "
 "steps on as soon as speech finishes."
+msgstr ""
+
+#: games/pantry-mouse/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the cats keep going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+#: games/pantry-mouse/help.md
+msgid "Turn it off and the cats keep going while a line plays."
 msgstr ""
 
 #: games/pantry-mouse/help.md
@@ -76568,6 +76709,23 @@ msgstr ""
 
 #: games/safecracker/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the clock and the guard keep going while a line plays. A change "
+"applies from your next safe. Tutorials always wait. Scores go on the same "
+"boards either way."
+msgstr ""
+
+#: games/safecracker/help.md
+msgid ""
+"Turn it off and the clock and the guard keep going while a line plays."
+msgstr ""
+
+#: games/safecracker/help.md
+msgid "A change applies from your next safe."
+msgstr ""
+
+#: games/safecracker/help.md
+msgid ""
 "Pace in Settings controls how fast the safe runs: relaxed, normal, or "
 "quick. Normal is the default and sits slightly slower than quick. Quick is "
 "the fastest, while relaxed runs at half speed. Your safe timer, the time "
@@ -79464,6 +79622,18 @@ msgstr ""
 msgid ""
 "Asking for the same line over and over stops pausing the window after a "
 "while."
+msgstr ""
+
+#: games/signal-box/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the answer window keeps going while a line plays. A change applies "
+"from your next run. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+#: games/signal-box/help.md
+msgid "Turn it off and the answer window keeps going while a line plays."
 msgstr ""
 
 #: games/signal-box/help.md
@@ -87606,6 +87776,22 @@ msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the lander keeps going while a line plays. A change applies from "
+"your next flight. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+#: games/soft-landing/help.md
+msgid "Turn it off and the lander keeps going while a line plays."
+msgstr ""
+
+#: games/soft-landing/help.md
+msgid "A change applies from your next flight."
+msgstr ""
+
+#: games/soft-landing/help.md
+msgid ""
 "Pace in Settings controls how fast the descent runs: relaxed, normal, or "
 "quick. Normal is the default and sits slightly slower than quick. Quick is "
 "the fastest, while relaxed runs at half speed. Your fall, engine thrust, "
@@ -89759,6 +89945,21 @@ msgstr ""
 
 #: games/sonar-dive/help.md
 msgid "Asking for a line over and over stops pausing after a while."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the sea keeps going while a line plays. A change applies from your "
+"next dive. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid "Turn it off and the sea keeps going while a line plays."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid "A change applies from your next dive."
 msgstr ""
 
 #: games/sonar-dive/help.md
@@ -96691,6 +96892,22 @@ msgstr ""
 
 #: games/tide-pools/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the shore keeps going while a line plays. A change applies from "
+"your next trip. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/tide-pools/help.md
+msgid "Turn it off and the shore keeps going while a line plays."
+msgstr ""
+
+#: games/tide-pools/help.md
+msgid "A change applies from your next trip."
+msgstr ""
+
+#: games/tide-pools/help.md
+msgid ""
 "Pace in Settings adjusts how fast the shore runs between relaxed, normal, "
 "and quick. Normal is the default and sits slightly slower than quick, while "
 "relaxed runs at half speed. Creature timing, gather windows, and the tide "
@@ -99830,6 +100047,17 @@ msgstr ""
 
 #: games/tightrope/help.md
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the wire keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid "Turn it off and the wire keeps going while a line plays."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid ""
 "Pace in Settings controls how fast the wire runs: relaxed, normal, or "
 "quick. Normal is the default and sits a little slower than quick. Quick is "
 "the fastest, and relaxed runs at half speed. Your balance, wind, pigeons, "
@@ -101962,6 +102190,18 @@ msgstr ""
 msgid ""
 "This works at every pace and in every Gift Sort run, though time spent "
 "listening still comes off your remaining time for the clock bonus."
+msgstr ""
+
+#: games/winter-wonderland/help.md
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and Gift Sort keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+#: games/winter-wonderland/help.md
+msgid "Turn it off and Gift Sort keeps going while a line plays."
 msgstr ""
 
 #: games/winter-wonderland/help.md

@@ -60,6 +60,8 @@ Moon select flies any moon you have already unlocked.
 
 The lander pauses in place while a call-out or spoken line finishes. If you are holding the engine and burning fuel, the lander keeps flying through speech. Asking for the same line over and over stops pausing the descent after a while. This works the same way at every pace and in every mode.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the lander keeps going while a line plays. A change applies from your next flight. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings controls how fast the descent runs: relaxed, normal, or quick. Normal is the default and sits slightly slower than quick. Quick is the fastest, while relaxed runs at half speed. Your fall, engine thrust, fuel burn, and flight timer all follow your chosen pace.
 
 Changing pace takes effect on your next flight. Challenges and the practice pad keep the pace they started on until you leave them.

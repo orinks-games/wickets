@@ -79,6 +79,8 @@ Round 4 starts sending eggs in pairs, one right behind the other in a nearby lan
 
 Play holds still while a spoken line finishes, so the clock, drops, and patterns never eat into your warning time. You can still step or bank while speech is playing and it happens right away. The wait before "Go" always keeps real time at every pace. If you ask for a line repeatedly, it stops holding after a while. This works the same at every pace and in every mode.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the meadow keeps going while a line plays. A change applies from your next run. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings controls how fast the meadow runs: relaxed, normal, or quick. Normal is the default and sits just below quick. Quick is the fastest, while relaxed runs at half speed, slowing down drops, patterns, the clock, and warnings together.
 
 Changing pace takes effect on your next run, while any run already underway keeps the pace it started with.
