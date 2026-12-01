@@ -498,6 +498,13 @@ impl<S: State<Parlor> + 'static> Live<S> {
 /// as long as Hearken's own speech hold lasts (`hearken::SpeechHold`).
 pub const START_WAIT_S: f64 = 20.0;
 
+/// How long a drill's own sound waits to learn whether the voice says when
+/// it stops speaking (`Ctx::speech_reports`), in seconds. A voice that can
+/// answers within a tenth of a second. One that can't (JAWS, NVDA before
+/// 2026.3) would leave the wait to Hearken's estimate of the line, which
+/// is too long at a fast speech rate, so the sound plays then instead.
+pub const REPORT_WAIT_S: f64 = 0.3;
+
 /// A game's interactive tutorial. See the module docs.
 pub struct Lesson {
     id: &'static str,
@@ -979,9 +986,12 @@ impl State<Parlor> for Lesson {
     fn update(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) {
         if self.start_due {
             // A drill's sound comes once its line has played out, and its
-            // timing starts with the sound.
+            // timing starts with the sound. Only a voice that says when it
+            // stops is waited for: with one that can't, the sound plays
+            // under the line, as it did before.
             self.waited_s += dt;
-            if ctx.speech_busy() && self.waited_s < START_WAIT_S {
+            let follows_voice = self.waited_s < REPORT_WAIT_S || ctx.speech_reports();
+            if ctx.speech_busy() && follows_voice && self.waited_s < START_WAIT_S {
                 return;
             }
             self.play_start(ctx);
@@ -1301,8 +1311,20 @@ mod tests {
         (lesson, played)
     }
 
-    /// Runs frames until the voice is quiet.
+    /// Opens `lesson` with a voice that says whether it is speaking, and
+    /// is speaking now.
+    fn open_reporting(lesson: Lesson) -> Headless<Parlor> {
+        let mut h = Headless::new(Default::default(), Base);
+        h.speech.borrow_mut().set_voice_speaking(Some(true));
+        h.app.ctx.push(lesson);
+        h.frame(0.0);
+        h
+    }
+
+    /// The reporting voice finishes its line: runs frames until it reads
+    /// quiet, then has it speaking again for the next line.
     fn hear_out(h: &mut Headless<Parlor>) {
+        h.speech.borrow_mut().set_voice_speaking(Some(false));
         for _ in 0..600 {
             if !h.app.ctx.speech_busy() {
                 break;
@@ -1310,14 +1332,17 @@ mod tests {
             h.frame(0.1);
         }
         h.frame(0.1);
+        h.speech.borrow_mut().set_voice_speaking(Some(true));
     }
 
     #[test]
     fn a_drills_sound_plays_after_its_line() {
         let (lesson, played) = sounded();
-        let mut h = open(lesson);
+        let mut h = open_reporting(lesson);
         assert!(h.app.ctx.speech_busy(), "the opening is being said");
-        h.frame(0.1);
+        for _ in 0..20 {
+            h.frame(0.1);
+        }
         assert_eq!(played.get(), 0, "not under the line");
         hear_out(&mut h);
         assert_eq!(played.get(), 1, "once the line is over");
@@ -1325,15 +1350,33 @@ mod tests {
         assert_eq!(played.get(), 1, "and only once");
         // The next step's sound waits for its line too.
         press_action(&mut h, ParlorAction::Left);
+        for _ in 0..20 {
+            h.frame(0.1);
+        }
         assert_eq!(played.get(), 1);
         hear_out(&mut h);
         assert_eq!(played.get(), 2);
     }
 
     #[test]
-    fn a_key_before_the_line_is_over_plays_the_drills_sound_at_once() {
+    fn a_drills_sound_plays_under_its_line_when_the_voice_cannot_say() {
+        // The voice never says whether it is speaking (JAWS, older NVDA):
+        // waiting would follow an estimate, so the sound plays at once.
         let (lesson, played) = sounded();
         let mut h = open(lesson);
+        h.frame(0.1);
+        assert_eq!(played.get(), 0, "while the voice may yet answer");
+        for _ in 0..3 {
+            h.frame(0.1);
+        }
+        assert!(h.app.ctx.speech_busy(), "the line is still going");
+        assert_eq!(played.get(), 1, "but the sound has played");
+    }
+
+    #[test]
+    fn a_key_before_the_line_is_over_plays_the_drills_sound_at_once() {
+        let (lesson, played) = sounded();
+        let mut h = open_reporting(lesson);
         // Not what the step asks for: the sound, then the step's nudge.
         press_action(&mut h, ParlorAction::Up);
         assert_eq!(played.get(), 1);
@@ -1341,6 +1384,9 @@ mod tests {
         assert_eq!(played.get(), 1, "not a second time");
         // Repeat says the step again, and its sound comes after the line.
         press_action(&mut h, ParlorAction::Repeat);
+        for _ in 0..20 {
+            h.frame(0.1);
+        }
         assert_eq!(played.get(), 1);
         hear_out(&mut h);
         assert_eq!(played.get(), 2);
@@ -1349,13 +1395,16 @@ mod tests {
     #[test]
     fn a_drills_sound_does_not_wait_for_a_voice_that_never_stops() {
         let (lesson, played) = sounded();
-        let mut h = open(lesson);
-        for _ in 0..((START_WAIT_S / 0.5) as usize + 2) {
-            // A voice that is always speaking.
-            h.app.ctx.say("Still talking.");
+        // A voice that always says it is speaking.
+        let mut h = open_reporting(lesson);
+        for _ in 0..((START_WAIT_S / 0.5) as usize - 2) {
             h.frame(0.5);
         }
-        assert_eq!(played.get(), 1);
+        assert_eq!(played.get(), 0, "it waits while the voice speaks");
+        for _ in 0..4 {
+            h.frame(0.5);
+        }
+        assert_eq!(played.get(), 1, "but no longer than the cap");
     }
 
     #[test]
