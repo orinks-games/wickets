@@ -3,8 +3,8 @@
 //! uses for the routes the player picks.
 
 use crate::rules::{
-    Kind, Lane, Route, Run, Twist, APPROACH, BOOST_COOLDOWN, CROSS_STEP, HUNTER_MIN_APPROACH,
-    PICKUP_APPROACH,
+    Kind, Lane, Route, Run, Twist, APPROACH, BEND_CLEAR, BOOST_COOLDOWN, CROSS_STEP,
+    HUNTER_MIN_APPROACH, PICKUP_APPROACH,
 };
 
 use Kind::*;
@@ -308,6 +308,30 @@ fn briefing(route: Route, pick: u32) -> &'static str {
     lines[pick as usize % lines.len()]
 }
 
+/// Lays the sector's bends: none in the first sector, then one, two or
+/// three as the run goes deeper, each four to six seconds long, with
+/// straight track between them.
+fn bends(run: &mut Run, level: usize, start: f64, end: f64) {
+    if level == 0 {
+        return;
+    }
+    let count = (1 + level / 3).min(3);
+    let room = end - start - 12.0;
+    if room < 8.0 {
+        return;
+    }
+    let slot = room / count as f64;
+    for i in 0..count {
+        let length = 4.0 + 2.0 * run.rng().unit();
+        if slot < length + 3.0 {
+            break;
+        }
+        let at = start + 6.0 + slot * i as f64 + (slot - length - 3.0) * run.rng().unit();
+        let dir = if run.rng().below(2) == 0 { -1 } else { 1 };
+        run.push_bend(at, at + length, dir);
+    }
+}
+
 /// Builds sector `index` along `route` from `start`, adding its events to
 /// the run. Gives the sector's end, name and briefing. A sector that ends
 /// with the Interceptor's `chase` gets its chase after this end.
@@ -359,6 +383,7 @@ pub fn generate(
         Vec::new()
     };
     blockades.reverse();
+    bends(run, level, start, end);
     loop {
         let mut roll = run.rng().unit() * total;
         let mut kind = table[0].0;
@@ -416,6 +441,16 @@ pub fn generate(
         let mut resolve = spawn + approach;
         if resolve - lead < last_resolve + 0.95 {
             spawn += last_resolve + 0.95 - (resolve - lead);
+            resolve = spawn + approach;
+        }
+        // Nothing lands near a bend's middle, where the skimmer slides.
+        if let Some(middle) = run
+            .bends
+            .iter()
+            .map(|b| b.middle())
+            .find(|&m| m + BEND_CLEAR > resolve - lead && m - BEND_CLEAR < resolve + pair)
+        {
+            spawn += middle + BEND_CLEAR - (resolve - lead);
             resolve = spawn + approach;
         }
         if resolve + pair > end - 0.6 {

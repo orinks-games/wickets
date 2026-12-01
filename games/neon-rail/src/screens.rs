@@ -304,6 +304,8 @@ pub struct RunScreen {
     engine: EngineSound,
     /// The Interceptor's engine, behind or ahead, and which.
     chase_sound: Option<(Sound, &'static str)>,
+    /// The outside rail singing through a bend.
+    bend_sound: Option<Sound>,
 }
 
 /// The skimmer's engine sound, following [`Engine`].
@@ -415,6 +417,7 @@ impl RunScreen {
                 .met
                 .iter()
                 .any(|m| m == crate::rules::INTERCEPTOR_MET);
+            run.bend_unmet = !profile.met.iter().any(|m| m == crate::rules::BEND_MET);
         }
         profile.runs_started += 1;
         profile.save(ctx);
@@ -435,6 +438,7 @@ impl RunScreen {
             director: None,
             engine: EngineSound::default(),
             chase_sound: None,
+            bend_sound: None,
         }
     }
 
@@ -462,6 +466,7 @@ impl RunScreen {
             director: None,
             engine: EngineSound::default(),
             chase_sound: None,
+            bend_sound: None,
         }
     }
 
@@ -477,6 +482,9 @@ impl RunScreen {
         self.score.stop(ctx);
         self.engine.stop(ctx);
         if let Some((sound, _)) = self.chase_sound.take() {
+            ctx.audio.stop(sound, 60);
+        }
+        if let Some(sound) = self.bend_sound.take() {
             ctx.audio.stop(sound, 60);
         }
     }
@@ -592,6 +600,28 @@ impl RunScreen {
                         steps.push(crate::rules::meet_chase_text(&k));
                     }
                 }
+                Note::Bend(dir) => {
+                    if let Some(sound) = self.bend_sound.take() {
+                        ctx.audio.stop(sound, 300);
+                    }
+                    if let Some(dir) = dir {
+                        // On the outside of the bend, beside the outside lane.
+                        let x = -(dir as f32) * 1.5 * LANE_SPACING;
+                        let pos = Some(Vec3::new(x, 1.0, 0.0));
+                        self.bend_sound =
+                            Some(ctx.audio.start_loop(cues::BEND_RAIL, pos, Bus::EFFECTS));
+                    }
+                }
+                Note::MeetBend => {
+                    let mut profile = Profile::load(ctx);
+                    if !profile.met.iter().any(|m| m == crate::rules::BEND_MET) {
+                        profile.met.push(crate::rules::BEND_MET.to_string());
+                        profile.save(ctx);
+                    }
+                    if driving {
+                        steps.push(crate::rules::meet_bend_text(&k));
+                    }
+                }
                 Note::Tutorial(_) if !driving => {}
                 Note::Tutorial(step) => {
                     // The step first, then any story page of the moment.
@@ -676,8 +706,12 @@ impl RunScreen {
                 continue;
             }
             let left = ((e.resolve - run.t) / e.approach()).clamp(0.0, 1.0) as f32;
+            // In a bend, far arrivals sound from its inside.
+            let swing = run.bend_swing(left as f64) * LANE_SPACING;
             match lane_pos(e.lane, APPROACH_DISTANCE * left) {
-                Some(pos) => ctx.audio.set_position(sound, Some(pos)),
+                Some(pos) => ctx
+                    .audio
+                    .set_position(sound, Some(Vec3::new(pos.x + swing, pos.y, pos.z))),
                 None => ctx.audio.set_volume(sound, 0.35 + 0.65 * (1.0 - left)),
             }
         }

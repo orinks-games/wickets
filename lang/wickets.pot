@@ -61877,6 +61877,48 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
+"Bends: from the second sector of a built route, the rail bends left or "
+"right. A tone from the bend's side and a call-out warn of each one. Halfway "
+"round, your skimmer slides one lane to the outside, and in the outside lane "
+"already you scrape the wall and lose a little hull. Move to the inside "
+"first, or boost at the bend's middle to hold your lane. While the rail "
+"bends, arrivals far ahead sound from the inside, then swing into their "
+"lanes. The challenge corridor and the guided run stay straight."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Bends: from the second sector of a built route, the rail bends left or "
+"right."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "A tone from the bend's side and a call-out warn of each one."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Halfway round, your skimmer slides one lane to the outside, and in the "
+"outside lane already you scrape the wall and lose a little hull."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Move to the inside first, or boost at the bend's middle to hold your lane."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"While the rail bends, arrivals far ahead sound from the inside, then swing "
+"into their lanes."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "The challenge corridor and the guided run stay straight."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -63251,6 +63293,15 @@ msgid ""
 "the controls a page at a time. F2 stops speech."
 msgstr ""
 
+#. placeholders: {side}
+#: games/neon-rail/src/bends.rs
+msgid "Bend {side}."
+msgstr ""
+
+#: games/neon-rail/src/bends.rs
+msgid "Wall scrape."
+msgstr ""
+
 #: games/neon-rail/src/challenge.rs
 msgid "Blackout Convoy"
 msgstr ""
@@ -63583,6 +63634,43 @@ msgstr ""
 
 #: games/neon-rail/src/cues.rs
 msgid "The sector ended and the Interceptor broke off."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Bend ahead"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"The rail bends this way soon. Move to the inside lane, or boost at the "
+"bend's middle."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Outside rail"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"You are in a bend. The rail sings on the outside, the side you slide toward."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Bend slide"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Halfway round the bend, your skimmer slid one lane outward."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Wall scrape"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"You were in the outside lane at the bend's middle and scraped the wall. "
+"Hull lost."
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
@@ -65278,6 +65366,55 @@ msgstr ""
 msgid "Interceptor"
 msgstr ""
 
+#: games/neon-rail/src/rules.rs
+msgid "Bend"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "A bend."
+msgstr ""
+
+#. placeholders: {boost}
+#: games/neon-rail/src/rules.rs
+msgid ""
+"A bend. A tone and a call-out warn of it from its side. Halfway round, your "
+"skimmer slides one lane to the outside. In the outside lane already, you "
+"scrape the wall and lose hull. Move to the inside before the bend, or boost "
+"with {boost} at its middle to hold your lane. While it bends, arrivals far "
+"ahead sound from the inside, then swing into their lanes."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "A tone and a call-out warn of it from its side."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Halfway round, your skimmer slides one lane to the outside."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "In the outside lane already, you scrape the wall and lose hull."
+msgstr ""
+
+#. placeholders: {boost}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid ""
+"Move to the inside before the bend, or boost with {boost} at its middle to "
+"hold your lane."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid ""
+"While it bends, arrivals far ahead sound from the inside, then swing into "
+"their lanes."
+msgstr ""
+
 #. one sentence of a longer line
 #: games/neon-rail/src/rules.rs
 msgid "It sits behind you in a lane, and you hear its muffled engine there."
@@ -66118,6 +66255,11 @@ msgid ""
 "{MAX_STRESS}, {text}."
 msgstr ""
 
+#. placeholders: {side}, {first}
+#: games/neon-rail/src/rules.rs
+msgid "Bend {side}. {first}"
+msgstr ""
+
 #: games/neon-rail/src/rules.rs
 msgid "Boost offline."
 msgstr ""
@@ -66199,6 +66341,25 @@ msgstr ""
 #. placeholders: {score}, {multiplier}
 #: games/neon-rail/src/rules.rs
 msgid "Score {score}, multiplier {multiplier}."
+msgstr ""
+
+#. placeholders: {side}, {out}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Bend {side}: you slide {out} at its middle."
+msgstr ""
+
+#. placeholders: {side}, {out}, {sentence_start}
+#: games/neon-rail/src/rules.rs
+msgid ""
+"Bend {side}: you slide {out} at its middle. {sentence_start} holds your "
+"lane."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "{sentence_start} holds your lane."
 msgstr ""
 
 #. placeholders: {fire}

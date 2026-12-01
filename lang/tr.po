@@ -51234,6 +51234,41 @@ msgid "If the sector ends first, it breaks off."
 msgstr ""
 
 msgid ""
+"Bends: from the second sector of a built route, the rail bends left or "
+"right. A tone from the bend's side and a call-out warn of each one. Halfway "
+"round, your skimmer slides one lane to the outside, and in the outside lane "
+"already you scrape the wall and lose a little hull. Move to the inside "
+"first, or boost at the bend's middle to hold your lane. While the rail "
+"bends, arrivals far ahead sound from the inside, then swing into their "
+"lanes. The challenge corridor and the guided run stay straight."
+msgstr ""
+
+msgid ""
+"Bends: from the second sector of a built route, the rail bends left or "
+"right."
+msgstr ""
+
+msgid "A tone from the bend's side and a call-out warn of each one."
+msgstr ""
+
+msgid ""
+"Halfway round, your skimmer slides one lane to the outside, and in the "
+"outside lane already you scrape the wall and lose a little hull."
+msgstr ""
+
+msgid ""
+"Move to the inside first, or boost at the bend's middle to hold your lane."
+msgstr ""
+
+msgid ""
+"While the rail bends, arrivals far ahead sound from the inside, then swing "
+"into their lanes."
+msgstr ""
+
+msgid "The challenge corridor and the guided run stay straight."
+msgstr ""
+
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -52377,6 +52412,13 @@ msgstr ""
 "F1: o anki ekranın yardımı. Tur sırasında rayı durdurur ve kontrolleri "
 "sayfa sayfa okur. F2 konuşmayı durdurur."
 
+#. placeholders: {side}
+msgid "Bend {side}."
+msgstr ""
+
+msgid "Wall scrape."
+msgstr ""
+
 msgid "Blackout Convoy"
 msgstr ""
 
@@ -52668,6 +52710,35 @@ msgid "Interceptor gone"
 msgstr ""
 
 msgid "The sector ended and the Interceptor broke off."
+msgstr ""
+
+msgid "Bend ahead"
+msgstr ""
+
+msgid ""
+"The rail bends this way soon. Move to the inside lane, or boost at the "
+"bend's middle."
+msgstr ""
+
+msgid "Outside rail"
+msgstr ""
+
+msgid ""
+"You are in a bend. The rail sings on the outside, the side you slide toward."
+msgstr ""
+
+msgid "Bend slide"
+msgstr ""
+
+msgid "Halfway round the bend, your skimmer slid one lane outward."
+msgstr ""
+
+msgid "Wall scrape"
+msgstr ""
+
+msgid ""
+"You were in the outside lane at the bend's middle and scraped the wall. "
+"Hull lost."
 msgstr ""
 
 msgid ""
@@ -54120,6 +54191,47 @@ msgstr ""
 msgid "Interceptor"
 msgstr ""
 
+msgid "Bend"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A bend."
+msgstr ""
+
+#. placeholders: {boost}
+msgid ""
+"A bend. A tone and a call-out warn of it from its side. Halfway round, your "
+"skimmer slides one lane to the outside. In the outside lane already, you "
+"scrape the wall and lose hull. Move to the inside before the bend, or boost "
+"with {boost} at its middle to hold your lane. While it bends, arrivals far "
+"ahead sound from the inside, then swing into their lanes."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A tone and a call-out warn of it from its side."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Halfway round, your skimmer slides one lane to the outside."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "In the outside lane already, you scrape the wall and lose hull."
+msgstr ""
+
+#. placeholders: {boost}
+#. one sentence of a longer line
+msgid ""
+"Move to the inside before the bend, or boost with {boost} at its middle to "
+"hold your lane."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"While it bends, arrivals far ahead sound from the inside, then swing into "
+"their lanes."
+msgstr ""
+
 #. one sentence of a longer line
 msgid "It sits behind you in a lane, and you hear its muffled engine there."
 msgstr ""
@@ -54792,6 +54904,10 @@ msgid ""
 "{MAX_STRESS}, {text}."
 msgstr ""
 
+#. placeholders: {side}, {first}
+msgid "Bend {side}. {first}"
+msgstr ""
+
 msgid "Boost offline."
 msgstr "İtki devre dışı."
 
@@ -54856,6 +54972,22 @@ msgstr "Sektörün sonuna {seconds}."
 #. placeholders: {score}, {multiplier}
 msgid "Score {score}, multiplier {multiplier}."
 msgstr "Puan {score}, çarpan {multiplier}."
+
+#. placeholders: {side}, {out}
+#. one sentence of a longer line
+msgid "Bend {side}: you slide {out} at its middle."
+msgstr ""
+
+#. placeholders: {side}, {out}, {sentence_start}
+msgid ""
+"Bend {side}: you slide {out} at its middle. {sentence_start} holds your "
+"lane."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} holds your lane."
+msgstr ""
 
 #. placeholders: {fire}
 #. one sentence of a longer line

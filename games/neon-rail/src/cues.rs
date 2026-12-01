@@ -45,6 +45,12 @@ pub const INTERCEPTOR_RAM: &str = "neon-rail/interceptor/ram";
 pub const INTERCEPTOR_HIT: &str = "neon-rail/interceptor/hit";
 pub const INTERCEPTOR_DOWN: &str = "neon-rail/interceptor/down";
 pub const INTERCEPTOR_GONE: &str = "neon-rail/interceptor/gone";
+/// A bend ahead: a tone from its side.
+pub const BEND_TONE: &str = "neon-rail/bend/tone";
+/// The outside rail singing for as long as a bend lasts.
+pub const BEND_RAIL: &str = "neon-rail/bend/rail";
+pub const BEND_SLIDE: &str = "neon-rail/bend/slide";
+pub const BEND_SCRAPE: &str = "neon-rail/bend/scrape";
 pub const SHIFT: &str = "neon-rail/skimmer/shift";
 pub const EDGE: &str = "neon-rail/skimmer/edge";
 pub const BOOST: &str = "neon-rail/skimmer/boost";
@@ -146,6 +152,10 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("Interceptor hit", "Your shot hit the Interceptor. It drops back behind you.", INTERCEPTOR_HIT, Play::Once),
     e("Interceptor down", "The Interceptor is destroyed.", INTERCEPTOR_DOWN, Play::Once),
     e("Interceptor gone", "The sector ended and the Interceptor broke off.", INTERCEPTOR_GONE, Play::Once),
+    e("Bend ahead", "The rail bends this way soon. Move to the inside lane, or boost at the bend's middle.", BEND_TONE, Play::Once),
+    e("Outside rail", "You are in a bend. The rail sings on the outside, the side you slide toward.", BEND_RAIL, Play::Loop),
+    e("Bend slide", "Halfway round the bend, your skimmer slid one lane outward.", BEND_SLIDE, Play::Once),
+    e("Wall scrape", "You were in the outside lane at the bend's middle and scraped the wall. Hull lost.", BEND_SCRAPE, Play::Once),
     e("Full blockade", "A barrier across all three lanes. Boost on the bright chime to breach it.", BLOCKADE, Play::Loop),
     e("Boost chime", "Boost now: a blockade arrives in under a second.", BOOST_CHIME, Play::Once),
     e("Repair pickup", "Restores hull when you are in its lane as it arrives.", REPAIR, Play::Approach),

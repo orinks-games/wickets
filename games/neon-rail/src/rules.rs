@@ -13,8 +13,11 @@ use parlor_core::{Period, Rng};
 use crate::cues;
 use crate::script;
 
+#[path = "bends.rs"]
+mod bends;
 #[path = "chase.rs"]
 mod chase;
+pub use bends::{Bend, BendState, BEND_CLEAR, BEND_WARN, SCRAPE_DAMAGE};
 pub use chase::{Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, LOCK_S, RAM_S, SHADOW_S};
 
 /// How long a boost lasts, in seconds.
@@ -298,7 +301,7 @@ pub fn all_met() -> Vec<String> {
     NEW_KINDS
         .iter()
         .map(|k| k.name().to_string())
-        .chain([INTERCEPTOR_MET.to_string()])
+        .chain([INTERCEPTOR_MET.to_string(), BEND_MET.to_string()])
         .collect()
 }
 
@@ -319,6 +322,17 @@ pub fn meet_text(kind: Kind, keys: &Keys) -> String {
 
 /// The Interceptor's key in the profile's list of things met.
 pub const INTERCEPTOR_MET: &str = "Interceptor";
+
+/// The bend's key in the profile's list of things met.
+pub const BEND_MET: &str = "Bend";
+
+/// The page for a pilot's first bend.
+pub fn meet_bend_text(keys: &Keys) -> String {
+    format!(
+        "A bend. A tone and a call-out warn of it from its side. Halfway round, your skimmer slides one lane to the outside. In the outside lane already, you scrape the wall and lose hull. Move to the inside before the bend, or boost with {} at its middle to hold your lane. While it bends, arrivals far ahead sound from the inside, then swing into their lanes.",
+        keys.boost
+    )
+}
 
 /// The page for a pilot's first chase.
 pub fn meet_chase_text(keys: &Keys) -> String {
@@ -881,6 +895,11 @@ pub enum Note {
     /// The pilot meets the Interceptor for the first time: a page says
     /// how to play it.
     MeetChase,
+    /// The rail starts bending this way (-1 left, 1 right), or runs
+    /// straight again (`None`).
+    Bend(Option<i32>),
+    /// The pilot's first bend: a page says how to play it.
+    MeetBend,
 }
 
 /// What the run counts for the debrief and lifetime unlocks.
@@ -981,6 +1000,10 @@ pub struct Run {
     /// Whether the pilot has never met the Interceptor: the first chase
     /// gets a page.
     pub chase_unmet: bool,
+    /// The rail's bends, in order.
+    pub bends: Vec<Bend>,
+    /// Whether the pilot has never met a bend: the first gets a page.
+    pub bend_unmet: bool,
     notes: Vec<Note>,
 }
 
@@ -1042,6 +1065,8 @@ impl Run {
             unmet: Vec::new(),
             chase: None,
             chase_unmet: false,
+            bends: Vec::new(),
+            bend_unmet: false,
             notes: Vec::new(),
         }
     }
@@ -1316,6 +1341,7 @@ impl Run {
         self.update_distance();
         self.update_events();
         self.update_chase();
+        self.update_bends();
         self.update_pressure();
         self.warn_stress();
         self.tutorial_prompts();
@@ -2333,6 +2359,9 @@ impl Run {
         if let Some(c) = self.live_chase() {
             first = format!("{} {first}", c.status());
         }
+        if let Some(b) = self.bend_now() {
+            first = format!("Bend {}. {first}", b.side());
+        }
         let mut kit = Vec::new();
         kit.push(if self.twist == Some(Twist::NoBoost) {
             "Boost offline.".to_string()
@@ -2471,6 +2500,18 @@ impl Run {
     /// The next arrival and what to do about it, naming the player's
     /// controls as given.
     pub fn hint(&self, keys: &Keys) -> String {
+        let bend = self
+            .bends
+            .iter()
+            .find(|b| matches!(b.state, BendState::Warned | BendState::In));
+        if let Some(b) = bend {
+            let out = if b.dir < 0 { "right" } else { "left" };
+            return format!(
+                "Bend {}: you slide {out} at its middle. {} holds your lane.",
+                b.side(),
+                sentence_start(&keys.boost)
+            );
+        }
         if let Some(c) = self.live_chase() {
             return match c.state {
                 Chase::Ahead => format!("{} Fire now with {}.", c.status(), keys.fire),
