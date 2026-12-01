@@ -1,10 +1,13 @@
 //! The tutorial: one boom, heard and launched back on a real show.
 
+use std::cell::Cell;
+use std::rc::Rc;
+
 use hearken::text::sentence_start;
-use hearken::Ctx;
+use hearken::{Ctx, Key};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::controls::{finish_prompt, is_finish, Pick};
+use crate::controls::{is_finish, Pick};
 use crate::rules::{timing_word, Kind, Launch, Phase, Pos};
 use crate::show::{Mode, Show};
 use crate::ID;
@@ -15,45 +18,58 @@ const BOOM_MS: i32 = 1000;
 /// A one-boom show, as level 1 plays it. Enter, and finishing from the
 /// wheel, are kept back: the lesson ends before a show is scored.
 pub fn sky() -> Live<Show> {
+    sky_with(Rc::new(Cell::new(false)))
+}
+
+/// The lesson's show, setting `done` when Enter is pressed once every
+/// firework has been launched.
+pub fn sky_with(done: Rc<Cell<bool>>) -> Live<Show> {
     let show = vec![Launch::new(Kind::Boom, Pos::Center, BOOM_MS)];
     let mut sky = Show::with_show(Mode::Level { level: 1, total: 0 }, show);
     sky.lesson = true;
-    Live::new(sky).guard(|show: &Show, ctx, event| {
+    Live::new(sky).guard(move |show: &Show, ctx, event| {
+        if is_finish(event) && launched_every_kind(show) {
+            done.set(true);
+            return Some(String::new());
+        }
         let finishing = is_finish(event)
             || (ctx.action_for(event) == Some(ParlorAction::Primary)
                 && show.round.phase == Phase::Playing
                 && show.wheel.current() != Pick::Fire(Kind::Boom));
         finishing.then(|| {
-            let p = ctx.control_name(ParlorAction::Primary);
-            if ctx.uses_touch() {
-                format!("Launch the boom first, with {p}.")
+            if show.round.launches.is_empty() {
+                let p = ctx.control_name(ParlorAction::Primary);
+                if ctx.uses_touch() {
+                    format!("Launch the boom first, with {p}.")
+                } else {
+                    format!("Launch the boom first, with 1 or {p}.")
+                }
             } else {
-                format!("Launch the boom first, with 1 or {p}.")
+                "Launch each firework first.".to_string()
             }
         })
     })
 }
 
-/// The tutorial, naming the player's own controls.
-pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
-    lesson_on(ctx, sky())
+/// Whether the player has launched all four kinds this turn.
+fn launched_every_kind(show: &Show) -> bool {
+    Kind::ALL
+        .iter()
+        .all(|k| show.round.launches.iter().any(|l| l.kind == *k))
 }
 
-/// The tutorial on `sky`, which a test can watch.
-pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>) -> Lesson {
+/// The tutorial, naming the player's own controls.
+pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
+    let done = Rc::new(Cell::new(false));
+    lesson_on(ctx, sky_with(Rc::clone(&done)), done)
+}
+
+/// The tutorial on `sky`, which a test can watch. `done` is the flag the
+/// sky's guard sets when Enter ends the turn.
+pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>, done: Rc<Cell<bool>>) -> Lesson {
     let p = ctx.control_name(ParlorAction::Primary);
     let t = ctx.control_name(ParlorAction::Secondary);
     let touch = ctx.uses_touch();
-    let kinds: Vec<String> = Kind::ALL
-        .iter()
-        .map(|k| {
-            if touch {
-                format!("{}: {}.", sentence_start(k.name()), k.describe())
-            } else {
-                format!("{}, {}: {}.", k.digit(), k.name(), k.describe())
-            }
-        })
-        .collect();
     let launch_prompt = if touch {
         format!(
             "{} for your own count-in, then after the go cue {p} again to launch a boom at the same moment. {} replays the show if you want another try.",
@@ -66,52 +82,85 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>) -> Lesson {
             sentence_start(&t)
         )
     };
-    let fireworks = if touch {
-        format!(
-            "There are four fireworks. {} and {} choose one.",
-            sentence_start(&ctx.control_name(ParlorAction::Up)),
-            ctx.control_name(ParlorAction::Down)
-        )
-    } else {
-        "There are four fireworks on keys 1 to 4.".to_string()
-    };
-    let done = if touch {
-        finish_prompt(ctx).to_lowercase()
-    } else {
-        "press Enter".to_string()
-    };
 
     let listen = sky.step(
         format!(
-            "{} plays the show, starting with three count-in beats and a go cue that marks time zero. Pay attention to when the boom goes up.",
-            sentence_start(&p)
+            "{} plays the show, starting with three count-in beats and a go cue that marks time zero. The boom is {}. Pay attention to when it goes up.",
+            sentence_start(&p),
+            Kind::Boom.describe()
         ),
         |show: &Show, _| {
             (show.round.phase == Phase::YourTurn)
                 .then(|| "The show is over, and now it is your turn.".to_string())
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary]);
 
-    let launch = sky.step(
-        launch_prompt,
-        |show: &Show, _| {
-            let l = show.round.launches.first()?;
-            let word = timing_word(l.ms - BOOM_MS);
-            Some(format!(
-                "Boom launched, {word} timing. Each firework scores for the right kind, the right spot and accurate timing."
-            ))
-        },
-    );
+    let tab = t.clone();
+    let count_in = if touch {
+        sentence_start(&p)
+    } else {
+        format!("Press {p}")
+    };
+    let launch = sky
+        .step_mut(launch_prompt, {
+            move |show: &mut Show, ctx: &mut Ctx<Parlor>| {
+                let l = *show.round.launches.first()?;
+                let word = timing_word(l.ms - BOOM_MS);
+                if matches!(word, "poor" | "very poor" | "missed") {
+                    // Back to the start of the turn, for a fresh count-in.
+                    show.round.launches.clear();
+                    show.round.phase = Phase::YourTurn;
+                    ctx.say_queued(format!(
+                        "{} timing. Launch it at the same moment the boom went up after the go cue. {count_in} for a new count-in, or {tab} replays the show.",
+                        sentence_start(word),
+                    ));
+                    return None;
+                }
+                Some(format!(
+                    "Boom launched, {word} timing. Each firework scores for the right kind, the right spot and accurate timing."
+                ))
+            }
+        })
+        // Left and Right aim a launch at its spot.
+        .teaches(&[ParlorAction::Secondary, ParlorAction::Left, ParlorAction::Right])
+        .teaches_keys(&[Key::Num1, Key::Kp1]);
 
-    Lesson::new(
+    // One step for each of the other fireworks.
+    let others: Vec<_> = Kind::ALL[1..]
+        .iter()
+        .map(|&k| {
+            let keys = match k {
+                Kind::Crackle => [Key::Num2, Key::Kp2],
+                Kind::Whistle => [Key::Num3, Key::Kp3],
+                _ => [Key::Num4, Key::Kp4],
+            };
+            sky.step(
+                format!("Press {} for a {}: {}.", k.digit(), k.name(), k.describe()),
+                move |show: &Show, _| {
+                    show.round
+                        .launches
+                        .iter()
+                        .any(|l| l.kind == k)
+                        .then(String::new)
+                },
+            )
+            .teaches_keys(&keys)
+        })
+        .collect();
+    let finish = sky
+        .step(
+            "Press Enter when you are done launching.",
+            move |_: &Show, _| done.get().then(String::new),
+        )
+        .teaches_keys(&[Key::Return, Key::KpEnter]);
+
+    let lesson = Lesson::new(
         ID,
         "Liberty Lights",
-        "You are the director of the Fourth of July fireworks show. Each level plays a pattern, and you launch it back on beat. Try it out on a single boom",
+        "You are the director of the Fourth of July fireworks show",
     )
     .step(listen)
-    .step(launch)
-    .outro(format!(
-        "{fireworks} {} Starting at level 11, fireworks also launch on the left or right. Score 60 percent or higher to clear a level, {done} when you are done launching, and visit the Practice room anytime to try every firework without scoring.",
-        kinds.join(" ")
-    ))
+    .step(launch);
+    others.into_iter().fold(lesson, Lesson::step).step(finish)
 }

@@ -57,7 +57,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let mut been_left = false;
     let lanes = Step::new(
         format!(
-            "The rail has three lanes, and you start in the center. {} shifts left, and {r} shifts right. Try shifting left, then all the way to the right.",
+            "You are in the center of three lanes. {} shifts left, and {r} shifts right. Shift left, then all the way to the right.",
             sentence_start(&l)
         ),
         move |ctx, a| {
@@ -71,7 +71,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(line)
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     let tools = Step::each(
         format!(
@@ -120,7 +121,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let ln = Rc::clone(&lane);
     let ln2 = Rc::clone(&lane);
     let flow = Step::new(
-        "A flow vehicle is approaching on your left. Flow traffic is friendly, so you want to meet it in its lane. Shift left into its lane.",
+        "That pulse on your left is friendly traffic. Shift left into its lane to meet it.",
         move |ctx, a| {
             let Some(line) = shift(ctx, &ln, a) else {
                 return Reply::Nudge;
@@ -142,10 +143,10 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let ln2 = Rc::clone(&lane);
     let fast = Step::new(
         format!(
-            "A fast passer is coming on your right. You get a short warning before it tears past, so jump into its lane or hit the slowdown pulse with {slow}. Try either one now."
+            "That sound on your right is a fast passer. Shift into its lane, or press {slow} for a slowdown pulse."
         ),
         move |ctx, a| {
-            const CLEARED: &str = "Cleared. Meet a fast passer in its lane or use a slowdown pulse.";
+            const CLEARED: &str = "Cleared.";
             if a == ParlorAction::Down {
                 ctx.audio.play(cues::SLOWDOWN, Bus::EFFECTS);
                 ctx.rumble(hearken::rumble::Effect::bump(0.3));
@@ -173,7 +174,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let hit = Rc::new(Cell::new(0));
     let hit2 = Rc::clone(&hit);
     let debris = Step::new(
-        "Debris is coming straight ahead in your lane. Shift into another lane to steer clear.",
+        "That sound ahead in your lane is debris. Shift into another lane.",
         move |ctx, a| {
             let Some(line) = shift(ctx, &ln, a) else {
                 return Reply::Nudge;
@@ -194,7 +195,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 
     let blockade = Step::new(
         format!(
-            "Last up is a full blockade. It stretches across all three lanes, so there is no way around it. During a run, boost just before impact. Hit boost now with {boost}."
+            "A blockade is ahead, across all three lanes. Press {boost} to boost through it now."
         ),
         |ctx, a| match a {
             ParlorAction::Primary => {
@@ -219,7 +220,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     Lesson::new(
         ID,
         "Neon Rail",
-        "You are piloting a stolen combat skimmer through the dead transit lines of Black Sky City. Try out the controls here before the rail starts moving",
+        "You are piloting a stolen combat skimmer through the dead transit lines of Black Sky City",
     )
     .step(lanes)
     .step(tools)
@@ -227,5 +228,4 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     .step(fast)
     .step(debris)
     .step(blockade)
-    .outro("Miss too much traffic and network stress climbs, and at 100 the network collapses. Practice run takes you through a guided route that pauses to explain each new kind of traffic, and your first Play run starts there too.")
 }

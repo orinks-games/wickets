@@ -124,7 +124,7 @@ help.md:
 - Define every game word on first use in its section: `That is a strike.`
 - Explain goals, rules, timing, scoring and keyboard/controller controls. Name a gameplay cue when needed to explain the action or timing, but do not describe its timbre or reproduce sound-generation prose.
 - Sound Check is a list of necessary gameplay sounds that the player can select and play. Keep atmosphere, music samples and decorative sounds out of that list. Labels and playback are enough; do not add spoken descriptions or teaching features just to replace text removed from Help.
-- Keep interactive tutorials focused on a current task, its input and useful feedback. Preserve the guidance a player needs to practise; do not turn tutorials into sound catalogues.
+- Keep interactive tutorials focused on a current task, its input and useful feedback. Each step says what each sound in it means and how to act on it, a wrong try says what to change and the step repeats, only taught keys work, and the tutorial waits for Enter at the end. Do not turn tutorials into sound catalogues: describe only the sounds the step uses.
 - End with `## Controls`. Short paragraphs; no tables, no nested lists, no bold for meaning.
 
 ## 5. Results and failure messages

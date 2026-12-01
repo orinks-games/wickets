@@ -41,29 +41,37 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, wire: Live<RunScreen>) -> Lesson {
 
     let steps = wire.step(
         format!(
-            "The tone tracks your balance, and centered is safe. {} and {r} each shift your weight once per {}, always opposite your lean. {} takes a step once you are balanced. Try taking 3 steps.",
+            "The tone follows your balance. {} and {r} shift your weight against your lean, once per {}. A steady chime means you are balanced. Then {} takes a step. Take 3 steps.",
             sentence_start(&l),
-            ctx.keys_or_touch("press, so tap and release rather than holding", "flick"),
+            ctx.keys_or_touch("press", "flick"),
             sentence_start(&p)
         ),
         |s: &RunScreen, _| (s.run().pos >= 3).then(|| "3 steps out.".to_string()),
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Primary]);
 
     let across = wire.step(
         format!(
-            "Keep walking all the way to the garage roof. A gust and then a pigeon will come along, and each is explained as it arrives. Falls cost nothing here. {} reports your lean, and {h} gives advice.",
+            "Keep walking to the garage roof. Its chime is straight ahead. {} reports your lean, and {h} gives advice.",
             sentence_start(&s)
         ),
         // The arrival is already said: nothing to add before the outro.
         |s: &RunScreen, _| matches!(s.run().phase, Phase::Crossed { .. }).then(String::new),
-    );
+    )
+    // The gust and the pigeon teach crouch, stand and shoo as they come.
+    .teaches(&[
+        ParlorAction::Status,
+        ParlorAction::Hint,
+        ParlorAction::Down,
+        ParlorAction::Up,
+        ParlorAction::Secondary,
+    ]);
 
     Lesson::new(
         ID,
         "Tightrope",
-        "You are stepping out onto a wire strung between rooftops, high above the city. Start out on a low practice wire over the garden",
+        "You are stepping out onto a low wire strung over the garden",
     )
     .step(steps)
     .step(across)
-    .outro("Long wires sway the hardest near mid-span. You can walk this practice wire again any time from the title menu.")
 }

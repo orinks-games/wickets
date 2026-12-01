@@ -26,7 +26,11 @@ fn the_descent_takes_play_gestures() {
 fn touch_and_hold_fires_the_engine_until_let_go() {
     let mut h = pad();
     h.gesture(Gesture::DOUBLE_TAP);
-    assert!(h.spoken().iter().any(|l| l == "Descent begun."), "{:?}", h.spoken());
+    assert!(
+        h.spoken().iter().any(|l| l == "Descent begun."),
+        "{:?}",
+        h.spoken()
+    );
     h.frame(0.5);
     assert!(!engine_on(&h));
     h.gesture(Gesture::TOUCH_AND_HOLD);
@@ -43,7 +47,11 @@ fn touch_and_hold_fires_the_engine_until_let_go() {
 fn touch_and_hold_starts_the_descent_and_waits_for_a_new_hold() {
     let mut h = pad();
     h.gesture(Gesture::TOUCH_AND_HOLD);
-    assert!(h.spoken().iter().any(|l| l == "Descent begun."), "{:?}", h.spoken());
+    assert!(
+        h.spoken().iter().any(|l| l == "Descent begun."),
+        "{:?}",
+        h.spoken()
+    );
     h.frame(0.2);
     assert!(!engine_on(&h));
 }
@@ -65,6 +73,9 @@ fn touch_help_names_gestures() {
     for key in ["Space", "Escape", "Hold double tap", " key"] {
         assert!(!help.contains(key), "{key} in {help}");
     }
-    assert!(help.contains("Touch and hold to fire the main engine"), "{help}");
+    assert!(
+        help.contains("Touch and hold to fire the main engine"),
+        "{help}"
+    );
     assert!(help.contains("Double tap starts the descent."), "{help}");
 }

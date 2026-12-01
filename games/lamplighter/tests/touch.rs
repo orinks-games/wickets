@@ -124,10 +124,7 @@ fn the_tutorial_names_gestures_on_a_touch_screen() {
     h.frame(0.0);
     let said = h.spoken().join(" ");
     no_keys(&said);
-    assert!(
-        said.contains("Flick up walks toward the far wall"),
-        "{said}"
-    );
+    assert!(said.contains("Flick up walks down the hall"), "{said}");
 }
 
 #[test]

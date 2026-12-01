@@ -1,11 +1,14 @@
 //! The tutorial: a petal caught, a ride on the current and a clean catch,
 //! in slow practice water where nothing can go wrong.
 
+use std::cell::Cell;
+use std::rc::Rc;
+
 use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::rules::Mode;
+use crate::rules::{Mode, Phase};
 use crate::run::{Launch, RunScreen};
 use crate::ID;
 
@@ -15,7 +18,10 @@ pub fn water() -> Live<RunScreen> {
         mode: Mode::Practice,
         seed: Some(7),
     };
-    Live::new(RunScreen::new(launch, None))
+    let mut screen = RunScreen::new(launch, None);
+    // The boat waits for the start key the lesson teaches.
+    screen.run.wait_for_start = true;
+    Live::new(screen)
 }
 
 pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
@@ -37,34 +43,85 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
     } else {
         format!("Hold {l} or {r} to paddle across the stream.")
     };
-    let catch = water.step(
+    // Place the boat off-centre so the player must steer to catch the first
+    // petal and enter the current.
+    let offset = water.clone();
+    let launch = water
+        .step(
+            format!("{} launches your boat. Launch it now.", sentence_start(&go)),
+            |s: &RunScreen, _| (!matches!(s.run.phase, Phase::LeadIn(_))).then(String::new),
+        )
+        .start(move |_| offset.with_mut(|s| s.run.x = -2.2))
+        .teaches(&[ParlorAction::Primary]);
+    let mut from = None;
+    let steer = water
+        .step(
+            format!("{paddle} Lapping water means a bank is close on that side. Paddle to one side now."),
+            move |s: &RunScreen, _| ((s.run.x - *from.get_or_insert(s.run.x)).abs() >= 1.0).then(String::new),
+        )
+        .teaches(&[ParlorAction::Left, ParlorAction::Right]);
+    let catch = water
+        .step(
+            "A petal is a soft bell that rises as it floats up to you. Steer until it is straight ahead, and catch it.",
+            {
+                let mut missed = 0;
+                move |s: &RunScreen, ctx: &mut Ctx<Parlor>| {
+                    if s.run.caught >= 1 {
+                        return Some("Caught.".to_string());
+                    }
+                    if s.run.offered > missed {
+                        missed = s.run.offered;
+                        ctx.say_queued("Missed. Steer until the next petal's bell is straight ahead as it reaches you.");
+                    }
+                    None
+                }
+            },
+        );
+    let flow_base = Rc::new(Cell::new(0u32));
+    let flow_set = Rc::clone(&flow_base);
+    let flow_water = water.clone();
+    let current = water
+        .step(
+            "The current is the fast water, a hiss ahead of you. Steer into it and ride it for a few beats.",
+            move |s: &RunScreen, _| {
+                (s.run.flow_beats >= flow_base.get() + 6)
+                    .then(|| "Riding the current.".to_string())
+            },
+        )
+        .start(move |_| flow_water.with(|s| flow_set.set(s.run.flow_beats)));
+    let clean_base = Rc::new(Cell::new(0u32));
+    let clean_set = Rc::clone(&clean_base);
+    let clean_water = water.clone();
+    let clean = water
+        .step(
+            "A catch at the middle of your boat scores double, with a bright ring. Catch one dead center.",
+            move |s: &RunScreen, _| (s.run.clean > clean_base.get()).then(|| "Clean.".to_string()),
+        )
+        .start(move |_| clean_water.with(|s| clean_set.set(s.run.clean)));
+    let status = water.step_press(
         format!(
-            "{} launches your boat. {paddle} A petal is floating toward you, so steer until it is straight ahead as it reaches you.",
-            sentence_start(&go)
+            "{} checks how many you caught. Press it now.",
+            sentence_start(&s)
         ),
-        |s: &RunScreen, _| (s.run.caught >= 1).then(|| "Caught.".to_string()),
+        ParlorAction::Status,
     );
-    let current = water.step(
-        "Ahead of you is the current, the fastest water in the stream. Steer into it and ride along for a few beats to score points on every beat.",
-        |s: &RunScreen, _| (s.run.flow_beats >= 6).then(|| "Riding the current.".to_string()),
-    );
-    let clean = water.step(
-        "Catching something right at the middle of your boat is a clean catch and scores double. Line one up dead centre.",
-        |s: &RunScreen, _| (s.run.clean >= 1).then(|| "Clean.".to_string()),
+    let ahead = water.step_press(
+        format!("{h} tells you where the current is and what is coming next. Press it now."),
+        ParlorAction::Hint,
     );
     let quiet = water.clone();
     Lesson::new(
         ID,
         "Little Rapids",
-        "Sail a paper boat down a winding stream, catching petals and scraps on the beat. Practice here in slow water where nothing can go wrong",
+        "Sail a paper boat down a winding stream",
     )
+    .step(launch)
+    .step(steer)
     .step(catch)
     .step(current)
     .step(clean)
-    .outro(format!(
-        "On a real stream, steer clear of stones and the banks, because a bump resets your combo. {} checks your combo and multiplier, and pressing it again right away gives your score and progress. {h} tells you where the current is and what is coming next.",
-        sentence_start(&s)
-    ))
+    .step(status)
+    .step(ahead)
     .on_exit(move |ctx| {
         quiet.with_mut(|s| s.silence(ctx));
         // The tutorial taught the petal, so a stream need not stop for it.

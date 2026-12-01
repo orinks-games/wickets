@@ -67,7 +67,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let dl = Rc::clone(&dial);
     let clicks = Step::new(
         format!(
-            "The dial runs from 0 to 99. {} turns it one number down, and {r} turns it one number up. Turn up to 5.",
+            "{} turns the dial one number down, and {r} one number up. Each number is one click. Turn up to 5.",
             sentence_start(&l)
         ),
         move |ctx, a| {
@@ -82,7 +82,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(n.to_string())
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     let dl = Rc::clone(&dial);
     let read = Step::press(
@@ -97,7 +98,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let dl = Rc::clone(&dial);
     let spins = Step::new(
         format!(
-            "{} spins the dial ten numbers up, and {d} spins it ten down. Whenever you pass the wheel's secret number, the tumbler drops into place. Spin up until it drops.",
+            "{} spins the dial ten numbers up, and {d} ten down. Spin up until you hear a deep, solid clunk.",
             sentence_start(&u)
         ),
         move |ctx, a| {
@@ -119,11 +120,12 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(format!("{}. Not there yet.", dl.get()))
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
     let dl = Rc::clone(&dial);
     let back = Step::new(
-        format!("Now step back one number at a time with {l} until the tumbler drops again."),
+        format!("Now step back one number at a time with {l} until the clunk comes again."),
         move |ctx, a| {
             let n = match a {
                 ParlorAction::Left => turn(ctx, &dl, -1),
@@ -150,7 +152,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let dl = Rc::clone(&dial);
     let set = Step::new(
         format!(
-            "{} locks the wheel on the number under the mark. Set it now.",
+            "{} locks the wheel on this number. Set it now.",
             sentence_start(&p)
         ),
         move |ctx, a| match a {
@@ -165,7 +167,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 sound::play(ctx, sound::SPRING);
                 ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 Reply::say(format!(
-                    "The wheel sprang back: {} is not the number. In a real safe that is a strike, and three strikes jam it. Find the tumbler at {SECRET} first.",
+                    "That spring means the wheel sprang back: {} is not the number. Find the tumbler at {SECRET} first.",
                     dl.get()
                 ))
             }
@@ -173,17 +175,17 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             ParlorAction::Right => Reply::say(turn(ctx, &dl, 1).to_string()),
             _ => Reply::Nudge,
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary]);
 
     Lesson::new(
         ID,
         "Safecracker",
-        "You are about to crack a practice safe with one wheel and no clock, so you can get a feel for the dial and how the tumbler drops",
+        "A small safe with one wheel sits in front of you",
     )
     .step(clicks)
     .step(read)
     .step(spins)
     .step(back)
     .step(set)
-    .outro(format!("In a real safe, turning the dial does not read every number out loud, so press {t} whenever you want to check where you are. Real safes have two to five wheels, and later ones bring in false gates and a night guard. Play starts you on the office lockbox, and Practice dial gives you endless single wheels to warm up on."))
 }

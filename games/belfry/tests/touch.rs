@@ -56,8 +56,19 @@ fn the_tower_takes_play_gestures() {
         State::touch_mode(&Tower::with_seed(Mode::Village, 42)),
         hearken::touch::TouchMode::Play
     );
-    assert!(spoke(&h, "Double tap rings the row, triple tap plays it back. Tap gives the status"), "{:?}", h.spoken());
-    assert!(spoke(&h, "two-finger flick down pauses"), "{:?}", h.spoken());
+    assert!(
+        spoke(
+            &h,
+            "Double tap rings the row, triple tap plays it back. Tap gives the status"
+        ),
+        "{:?}",
+        h.spoken()
+    );
+    assert!(
+        spoke(&h, "two-finger flick down pauses"),
+        "{:?}",
+        h.spoken()
+    );
 }
 
 #[test]
@@ -108,7 +119,10 @@ fn a_two_finger_flick_down_pauses() {
 fn help_names_gestures_on_a_touch_screen() {
     let h = tower();
     let help = State::help(&Tower::with_seed(Mode::Village, 42), &h.app.ctx);
-    assert!(help.contains("Double tap rings the row, triple tap plays it back. Tap gives the status"), "{help}");
+    assert!(
+        help.contains("Double tap rings the row, triple tap plays it back. Tap gives the status"),
+        "{help}"
+    );
     no_key_names(&help);
 }
 
@@ -116,7 +130,10 @@ fn help_names_gestures_on_a_touch_screen() {
 fn help_md_has_a_touch_version_of_each_topic_that_names_keys() {
     let all = parlor_core::help::topics(belfry::HELP);
     let touch = parlor_core::help::topics_for(&all, true);
-    assert_eq!(touch.len(), parlor_core::help::topics_for(&all, false).len());
+    assert_eq!(
+        touch.len(),
+        parlor_core::help::topics_for(&all, false).len()
+    );
     for topic in &touch {
         for page in &topic.pages {
             no_key_names(page);
@@ -139,4 +156,3 @@ fn the_tutorial_names_gestures() {
     h.gesture(Gesture::FLICK_UP);
     assert!(spoke(&h, "Bell 2"), "{:?}", h.spoken());
 }
-
