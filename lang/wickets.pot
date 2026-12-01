@@ -89396,11 +89396,6 @@ msgstr ""
 msgid "If the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
-#. one sentence of a longer line
-#: games/soft-landing/src/tutorial.rs
-msgid "Let go."
-msgstr ""
-
 #. placeholders: {hold}
 #: games/soft-landing/src/tutorial.rs
 msgid "Let go. If the game says Too fast, {hold} until Safe speed."
@@ -89416,6 +89411,11 @@ msgstr ""
 msgid "Each time the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
+#. placeholders: {hold}
+#: games/soft-landing/src/tutorial.rs
+msgid "If the game says Too fast, {hold} again until Safe speed."
+msgstr ""
+
 #: games/soft-landing/src/tutorial.rs
 msgid ""
 "Lesson 4 of 4, the landing. Fall freely until you get the Burn now call."
@@ -89424,6 +89424,10 @@ msgstr ""
 #. placeholders: {speed_words}
 #: games/soft-landing/src/tutorial.rs
 msgid "Down safely at {speed_words}."
+msgstr ""
+
+#: games/soft-landing/src/tutorial.rs
+msgid "Let go."
 msgstr ""
 
 #: games/soft-landing/src/tutorial.rs

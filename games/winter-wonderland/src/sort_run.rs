@@ -70,9 +70,6 @@ pub struct SortRun {
     /// spoken. In the lesson it also keeps the belt from starting until
     /// the step's prompt has been said.
     pub clock: RunClock,
-    /// In the lesson, the start key was pressed while the wishes were
-    /// still being said: the belt starts once they have been.
-    start_waiting: bool,
     /// Game time held for speech while this shift's belt ran: it comes
     /// off the time left for the clock bonus, so a hold never raises it.
     shift_held: f64,
@@ -120,7 +117,6 @@ impl SortRun {
             score: Score::new(),
             lesson: false,
             clock: RunClock::default(),
-            start_waiting: false,
             shift_held: 0.0,
         }
     }
@@ -449,7 +445,6 @@ impl SortRun {
         self.level += 1;
         self.shift = Self::make_shift(&self.mode, self.level, Rng::seeded(self.rng.next_u64()));
         self.phase = Phase::Briefing;
-        self.start_waiting = false;
         self.shift_held = 0.0;
         self.told_low = false;
         let (bonus, score) = (self.bonus, self.score());
@@ -773,13 +768,6 @@ impl State<Parlor> for SortRun {
                 let layers = self.status(ctx);
                 self.status_key.speak(ctx, layers);
             }
-            (Phase::Briefing, ParlorAction::Primary) if self.lesson && self.clock.held() => {
-                // The lesson is still saying the wishes: a soft knock, and
-                // nothing said over them. The press is kept, and the belt
-                // starts once they have been said.
-                cue(ctx, sound::EMPTY);
-                self.start_waiting = true;
-            }
             (Phase::Briefing, ParlorAction::Primary) => self.start_belt(ctx),
             (Phase::Briefing, ParlorAction::Repeat | ParlorAction::Secondary) => {
                 let b = self.briefing(ctx);
@@ -817,11 +805,6 @@ impl State<Parlor> for SortRun {
         let held = self.clock.take_held_time();
         if self.phase == Phase::Playing {
             self.shift_held += held;
-        }
-        if self.phase == Phase::Briefing && self.start_waiting && !self.clock.held() {
-            self.start_waiting = false;
-            self.start_belt(ctx);
-            return;
         }
         if self.phase != Phase::Playing {
             return;
