@@ -135,6 +135,34 @@ pub const FLICK_TURN: f64 = 30.0 / TURN_RATE as f64;
 /// Seconds a swipe and hold's repeat keeps the sub turning.
 const HOLD_TURN: f64 = 0.25;
 
+/// Seconds a quarter turn takes: three clock hours.
+pub const QUARTER_TURN: f64 = 90.0 / TURN_RATE as f64;
+
+/// The way a quarter turn goes, when `event` asks for one: Ctrl with a
+/// turn key, or on a controller the right bumper with a turn button. A
+/// key or button the player bound to something else with Ctrl or the
+/// bumper keeps that job.
+fn quarter_turn(ctx: &Ctx<Parlor>, event: &InputEvent) -> Option<i32> {
+    let action = match event {
+        InputEvent::KeyDown {
+            mods,
+            repeat: false,
+            ..
+        } if mods.ctrl => ctx.action_for(event),
+        InputEvent::ControllerButtonDown { button, .. }
+            if ctx.controller.modifier() && ctx.action_for(event).is_none() =>
+        {
+            ctx.bindings.pad_action_for(*button, false)
+        }
+        _ => None,
+    };
+    match action {
+        Some(ParlorAction::Left) => Some(-1),
+        Some(ParlorAction::Right) => Some(1),
+        _ => None,
+    }
+}
+
 /// The keys a dive uses, by their current names.
 pub struct Keys {
     pub ping: String,
@@ -172,9 +200,14 @@ impl Keys {
                 )
             } else {
                 format!(
-                    "{} and {} turn while held.",
+                    "{} and {} turn while held. {}",
                     sentence_start(&ctx.control_name(ParlorAction::Left)),
-                    ctx.control_name(ParlorAction::Right)
+                    ctx.control_name(ParlorAction::Right),
+                    if ctx.controller.device() == hearken::InputDevice::Controller {
+                        "The right bumper with a turn button makes a quarter turn."
+                    } else {
+                        "Ctrl with a turn key makes a quarter turn."
+                    }
                 )
             },
             pause: ctx
@@ -231,8 +264,12 @@ pub struct DiveScreen {
     readout: bool,
     last: String,
     was_turning: bool,
-    /// A turn by gesture: its direction and the seconds it has left.
+    /// A turn by gesture or a quarter turn: its direction and the seconds
+    /// it has left.
     touch_turn: (i32, f64),
+    /// The turn keys are still down from a quarter turn: they turn no
+    /// further until let go.
+    quarter_held: bool,
     /// Seconds until the heading is spoken after the last turn, so a run
     /// of taps says it once.
     heading_in: Option<f64>,
@@ -273,6 +310,7 @@ impl DiveScreen {
             last: String::new(),
             was_turning: false,
             touch_turn: (0, 0.0),
+            quarter_held: false,
             heading_in: None,
             tick_sector: 0,
             mine_taught: false,
@@ -807,6 +845,18 @@ impl State<Parlor> for DiveScreen {
         if event.is_repeat() || self.exp.is_none() {
             return;
         }
+        if let Some(dir) = quarter_turn(ctx, event) {
+            // A second press the same way adds another quarter.
+            let left = if self.touch_turn.0 == dir {
+                self.touch_turn.1.max(0.0)
+            } else {
+                0.0
+            };
+            self.touch_turn = (dir, left + QUARTER_TURN);
+            self.quarter_held = true;
+            ctx.audio.play(cues::TURN_TICK, Bus::EFFECTS);
+            return;
+        }
         if event.pressed() == Some(Key::Escape) {
             pause(ctx, &self.challenge);
             return;
@@ -887,13 +937,16 @@ impl State<Parlor> for DiveScreen {
     fn update(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) {
         let left = ctx.action_held(ParlorAction::Left);
         let right = ctx.action_held(ParlorAction::Right);
-        let touch = if self.touch_turn.1 > 0.0 {
-            self.touch_turn.1 -= dt;
-            self.touch_turn.0
-        } else {
+        // A timed turn, and how long it still has.
+        let timed = self.touch_turn.1.max(0.0);
+        let touch = if timed > 0.0 { self.touch_turn.0 } else { 0 };
+        self.quarter_held &= left || right;
+        let held = if self.quarter_held {
             0
+        } else {
+            right as i32 - left as i32
         };
-        let turn = (right as i32 - left as i32 + touch).signum();
+        let turn = (held + touch).signum();
         let Some(exp) = self.exp.as_mut() else {
             return;
         };
@@ -903,7 +956,17 @@ impl State<Parlor> for DiveScreen {
             self.clock.bypass();
         }
         let game_dt = self.clock.game_dt(ctx, dt);
-        let events = exp.dive.update(game_dt, turn);
+        // A timed turn counts down in the sea's time, so it turns as far
+        // at any pace.
+        self.touch_turn.1 = timed - game_dt;
+        let events = if touch != 0 && held == 0 && timed < game_dt {
+            // The turn ends inside this frame, and stops where it should.
+            let mut events = exp.dive.update(timed, turn);
+            events.extend(exp.dive.update(game_dt - timed, 0));
+            events
+        } else {
+            exp.dive.update(game_dt, turn)
+        };
         let mood = mood(exp);
         self.score.follow(ctx, mood, dt);
         let heading = exp.dive.heading;
