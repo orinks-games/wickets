@@ -152,6 +152,8 @@ Press H for a hint that points toward what you need. A hint costs five seconds o
 
 The haunt clock and the ghosts pause while a room introduction or another line is being spoken, though asking for the same line over and over stops pausing after a while. This works at every pace and in every mode. Time spent during speech still counts toward your floor time and comes off your time bonus.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the house keeps going while a line plays. A change applies from your next run. Tutorials always wait. Scores go on the same boards either way.
+
 You can set Pace in Settings to relaxed, normal or quick. Normal is the default and a bit steadier than quick, quick is the fastest, and relaxed runs at half speed. The haunt clock, ghosts and every danger follow your chosen pace.
 
 Changing pace takes effect on your next run, so an active climb, challenge or Halloween night finishes at the pace it started on.
