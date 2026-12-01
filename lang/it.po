@@ -15503,9 +15503,6 @@ msgid ""
 "face straight ahead again."
 msgstr ""
 
-msgid "The bow faces straight ahead again."
-msgstr "L'arco mira di nuovo dritto davanti."
-
 #. one sentence of a longer line
 msgid "Fire one arrow."
 msgstr ""
@@ -31312,8 +31309,9 @@ msgstr "Sul fuoco."
 msgid "On the heat. {grade_of}"
 msgstr "Sul fuoco. {grade_of}"
 
+#. placeholders: {pp}
 #. one sentence of a longer line
-msgid "Stir it twice, then take it off the heat."
+msgid "Stir it twice, then {pp} once more to take it off the heat."
 msgstr ""
 
 #. one sentence of a longer line
@@ -31328,7 +31326,7 @@ msgstr ""
 #. placeholders: {pp}
 msgid ""
 "When the sauce bubbles up, {pp} to stir. Three rising bells mean perfect. "
-"Stir it twice, then take it off the heat."
+"Stir it twice, then {pp} once more to take it off the heat."
 msgstr ""
 
 #. placeholders: {quality}
@@ -36311,9 +36309,6 @@ msgid ""
 "{sentence_start2}, then {ps} again straight away."
 msgstr ""
 
-msgid "The second press gives the room and its puzzle."
-msgstr ""
-
 #. placeholders: {first_find}
 #. one sentence of a longer line
 msgid "This room wants the {first_find}."
@@ -36393,9 +36388,6 @@ msgstr ""
 #. placeholders: {sentence_start}, {sentence_start2}
 msgid ""
 "{sentence_start} points you toward what you need. {sentence_start2} now."
-msgstr ""
-
-msgid "Each hint costs a little time."
 msgstr ""
 
 msgid ""
@@ -57067,11 +57059,6 @@ msgid ""
 "{slow} for a slowdown pulse."
 msgstr ""
 
-msgid "Cleared. Meet a fast passer in its lane or use a slowdown pulse."
-msgstr ""
-"Liberato. Incontra un veicolo veloce nella sua corsia o usa un impulso "
-"rallentante."
-
 msgid "That sound ahead in your lane is debris. Shift into another lane."
 msgstr ""
 
@@ -60390,13 +60377,15 @@ msgstr ""
 msgid "You banked, so wait for the 1."
 msgstr ""
 
-#. placeholders: {u}
-msgid "You banked, so wait for the 1. {u} gives the odds of rolling one."
+#. placeholders: {sentence_start}
+msgid ""
+"You banked, so wait for the 1. {sentence_start} gives the odds of rolling "
+"one."
 msgstr ""
 
-#. placeholders: {u}
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{u} gives the odds of rolling one."
+msgid "{sentence_start} gives the odds of rolling one."
 msgstr ""
 
 #. placeholders: {kept}
@@ -63666,15 +63655,15 @@ msgstr ""
 msgid "Step onto one."
 msgstr ""
 
-#. placeholders: {u}, {d}, {l}, {r}
+#. placeholders: {sentence_start}, {d}, {l}, {r}
 #. one sentence of a longer line
-msgid "{u}, {d}, {l}, and {r} step between planters."
+msgid "{sentence_start}, {d}, {l}, and {r} step between planters."
 msgstr ""
 
-#. placeholders: {u}, {d}, {l}, {r}
+#. placeholders: {sentence_start}, {d}, {l}, {r}
 msgid ""
-"{u}, {d}, {l}, and {r} step between planters. A hollow knock means an empty "
-"planter. Step onto one."
+"{sentence_start}, {d}, {l}, and {r} step between planters. A hollow knock "
+"means an empty planter. Step onto one."
 msgstr ""
 
 #. placeholders: {press_w}, {pick}
@@ -75115,6 +75104,10 @@ msgstr ""
 msgid "Each time the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
+#. placeholders: {hold}
+msgid "If the game says Too fast, {hold} again until Safe speed."
+msgstr ""
+
 #. one sentence of a longer line
 msgid "Fall until the game says Burn now."
 msgstr ""
@@ -83608,9 +83601,6 @@ msgstr ""
 msgid "{control_prompt} right after it calls to gather it."
 msgstr ""
 
-msgid "You gathered the anemone."
-msgstr ""
-
 #. one sentence of a longer line
 msgid "A shy crab lives in the pool to your right."
 msgstr ""
@@ -83636,9 +83626,6 @@ msgid ""
 "{sentence_start} and {r} walk from pool to pool. A shy crab lives in the "
 "pool to your right. It hides when you lean in: keep still until two soft "
 "rising notes say it is back. Then gather it at its call, {sound_words}."
-msgstr ""
-
-msgid "You gathered the crab."
 msgstr ""
 
 msgid ""
@@ -85528,7 +85515,7 @@ msgstr ""
 #. placeholders: {sentence_start}, {r}, {keys_or_touch}, {sentence_start2}
 msgid ""
 "The tone follows your balance. {sentence_start} and {r} shift your weight "
-"once per {keys_or_touch}, against your lean. A steady chime means you are "
+"against your lean, once per {keys_or_touch}. A steady chime means you are "
 "balanced. Then {sentence_start2} takes a step. Take 3 steps."
 msgstr ""
 
@@ -85540,11 +85527,8 @@ msgstr ""
 #. placeholders: {sentence_start}, {r}, {keys_or_touch}
 #. one sentence of a longer line
 msgid ""
-"{sentence_start} and {r} shift your weight once per {keys_or_touch}, "
-"against your lean."
-msgstr ""
-
-msgid "press, so tap and release rather than holding"
+"{sentence_start} and {r} shift your weight against your lean, once per "
+"{keys_or_touch}."
 msgstr ""
 
 msgid "3 steps out."
@@ -87775,13 +87759,13 @@ msgstr "Mazzo {level} finito. Punteggio {score}"
 msgid "{from}'s wish would sound like {sound} in its box."
 msgstr "In una scatola, il desiderio di {from} suonerebbe come {sound}."
 
-#. placeholders: {left_keys}, {number}
-msgid "Walk {left_keys} to box {number}."
-msgstr "Cammina con {left_keys} fino alla scatola {number}."
+#. placeholders: {number}
+msgid "Walk left to box {number}."
+msgstr ""
 
-#. placeholders: {right_keys}, {number}
-msgid "Walk {right_keys} to box {number}."
-msgstr "Cammina con {right_keys} fino alla scatola {number}."
+#. placeholders: {number}
+msgid "Walk right to box {number}."
+msgstr ""
 
 msgid "It is the box in front of you."
 msgstr "È la scatola davanti a te."
@@ -93601,6 +93585,20 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "The bow faces straight ahead again."
+#~ msgstr "L'arco mira di nuovo dritto davanti."
+
+#~ msgid "Cleared. Meet a fast passer in its lane or use a slowdown pulse."
+#~ msgstr ""
+#~ "Liberato. Incontra un veicolo veloce nella sua corsia o usa un impulso "
+#~ "rallentante."
+
+#~ msgid "Walk {left_keys} to box {number}."
+#~ msgstr "Cammina con {left_keys} fino alla scatola {number}."
+
+#~ msgid "Walk {right_keys} to box {number}."
+#~ msgstr "Cammina con {right_keys} fino alla scatola {number}."
 
 #~ msgid "This row has 2 places."
 #~ msgstr "Questa fila ha 2 posti."

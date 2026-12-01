@@ -134,7 +134,6 @@ fn the_tutorial_walks_the_practice_house() {
     said(&h, "Good.");
     h.press(Key::S);
     h.press(Key::S);
-    said(&h, "The second press gives the room and its puzzle.");
     // The lesson names the thing, and so does the second S.
     said(&h, "This room wants the ticking clock");
     said(&h, "Puzzle: find the ticking clock.");
@@ -168,7 +167,6 @@ fn the_tutorial_walks_the_practice_house() {
     solve(&mut h, &house);
     said(&h, "Solved.");
     h.press(Key::H);
-    said(&h, "Each hint costs a little time.");
     out(&mut h, &house);
 
     // The dining hall: around the rotten board to the spirit, and an

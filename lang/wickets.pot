@@ -18699,10 +18699,6 @@ msgid ""
 "face straight ahead again."
 msgstr ""
 
-#: games/cupids-quiver/src/tutorial.rs
-msgid "The bow faces straight ahead again."
-msgstr ""
-
 #. one sentence of a longer line
 #: games/cupids-quiver/src/tutorial.rs
 msgid "Fire one arrow."
@@ -29999,7 +29995,7 @@ msgstr ""
 msgid "Clean hop."
 msgstr ""
 
-#: games/freewheel/src/ride.rs
+#: games/freewheel/src/ride.rs games/neon-rail/src/tutorial.rs
 msgid "Cleared."
 msgstr ""
 
@@ -37677,9 +37673,10 @@ msgstr ""
 msgid "On the heat. {grade_of}"
 msgstr ""
 
+#. placeholders: {pp}
 #. one sentence of a longer line
 #: games/harvest-feast/src/tutorial.rs
-msgid "Stir it twice, then take it off the heat."
+msgid "Stir it twice, then {pp} once more to take it off the heat."
 msgstr ""
 
 #. one sentence of a longer line
@@ -37697,7 +37694,7 @@ msgstr ""
 #: games/harvest-feast/src/tutorial.rs
 msgid ""
 "When the sauce bubbles up, {pp} to stir. Three rising bells mean perfect. "
-"Stir it twice, then take it off the heat."
+"Stir it twice, then {pp} once more to take it off the heat."
 msgstr ""
 
 #. placeholders: {quality}
@@ -43614,10 +43611,6 @@ msgid ""
 "{sentence_start2}, then {ps} again straight away."
 msgstr ""
 
-#: games/haunted-hallways/src/tutorial.rs
-msgid "The second press gives the room and its puzzle."
-msgstr ""
-
 #. placeholders: {first_find}
 #. one sentence of a longer line
 #: games/haunted-hallways/src/tutorial.rs
@@ -43715,10 +43708,6 @@ msgstr ""
 #: games/haunted-hallways/src/tutorial.rs
 msgid ""
 "{sentence_start} points you toward what you need. {sentence_start2} now."
-msgstr ""
-
-#: games/haunted-hallways/src/tutorial.rs
-msgid "Each hint costs a little time."
 msgstr ""
 
 #: games/haunted-hallways/src/tutorial.rs
@@ -52383,7 +52372,7 @@ msgstr ""
 msgid "Already watered today."
 msgstr ""
 
-#: games/larkfield/src/rules.rs games/larkfield/src/tutorial.rs games/rooftop-garden/src/rules.rs
+#: games/larkfield/src/rules.rs games/rooftop-garden/src/rules.rs
 msgid "Watered."
 msgstr ""
 
@@ -67858,10 +67847,6 @@ msgid ""
 msgstr ""
 
 #: games/neon-rail/src/tutorial.rs
-msgid "Cleared. Meet a fast passer in its lane or use a slowdown pulse."
-msgstr ""
-
-#: games/neon-rail/src/tutorial.rs
 msgid "That sound ahead in your lane is debris. Shift into another lane."
 msgstr ""
 
@@ -71788,15 +71773,17 @@ msgstr ""
 msgid "You banked, so wait for the 1."
 msgstr ""
 
-#. placeholders: {u}
+#. placeholders: {sentence_start}
 #: games/riverboat-dice/src/tutorial.rs
-msgid "You banked, so wait for the 1. {u} gives the odds of rolling one."
+msgid ""
+"You banked, so wait for the 1. {sentence_start} gives the odds of rolling "
+"one."
 msgstr ""
 
-#. placeholders: {u}
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/riverboat-dice/src/tutorial.rs
-msgid "{u} gives the odds of rolling one."
+msgid "{sentence_start} gives the odds of rolling one."
 msgstr ""
 
 #. placeholders: {kept}
@@ -75773,17 +75760,17 @@ msgstr ""
 msgid "Step onto one."
 msgstr ""
 
-#. placeholders: {u}, {d}, {l}, {r}
+#. placeholders: {sentence_start}, {d}, {l}, {r}
 #. one sentence of a longer line
 #: games/rooftop-garden/src/tutorial.rs
-msgid "{u}, {d}, {l}, and {r} step between planters."
+msgid "{sentence_start}, {d}, {l}, and {r} step between planters."
 msgstr ""
 
-#. placeholders: {u}, {d}, {l}, {r}
+#. placeholders: {sentence_start}, {d}, {l}, {r}
 #: games/rooftop-garden/src/tutorial.rs
 msgid ""
-"{u}, {d}, {l}, and {r} step between planters. A hollow knock means an empty "
-"planter. Step onto one."
+"{sentence_start}, {d}, {l}, and {r} step between planters. A hollow knock "
+"means an empty planter. Step onto one."
 msgstr ""
 
 #. placeholders: {press_w}, {pick}
@@ -89215,6 +89202,11 @@ msgstr ""
 msgid "Each time the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
+#. placeholders: {hold}
+#: games/soft-landing/src/tutorial.rs
+msgid "If the game says Too fast, {hold} again until Safe speed."
+msgstr ""
+
 #. one sentence of a longer line
 #: games/soft-landing/src/tutorial.rs
 msgid "Fall until the game says Burn now."
@@ -99308,10 +99300,6 @@ msgstr ""
 msgid "{control_prompt} right after it calls to gather it."
 msgstr ""
 
-#: games/tide-pools/src/tutorial.rs
-msgid "You gathered the anemone."
-msgstr ""
-
 #. one sentence of a longer line
 #: games/tide-pools/src/tutorial.rs
 msgid "A shy crab lives in the pool to your right."
@@ -99342,10 +99330,6 @@ msgid ""
 "{sentence_start} and {r} walk from pool to pool. A shy crab lives in the "
 "pool to your right. It hides when you lean in: keep still until two soft "
 "rising notes say it is back. Then gather it at its call, {sound_words}."
-msgstr ""
-
-#: games/tide-pools/src/tutorial.rs
-msgid "You gathered the crab."
 msgstr ""
 
 #: games/tide-pools/src/tutorial.rs
@@ -101364,7 +101348,7 @@ msgstr ""
 msgid "flick"
 msgstr ""
 
-#: games/tightrope/src/screens.rs
+#: games/tightrope/src/screens.rs games/tightrope/src/tutorial.rs
 msgid "press"
 msgstr ""
 
@@ -101594,7 +101578,7 @@ msgstr ""
 #: games/tightrope/src/tutorial.rs
 msgid ""
 "The tone follows your balance. {sentence_start} and {r} shift your weight "
-"once per {keys_or_touch}, against your lean. A steady chime means you are "
+"against your lean, once per {keys_or_touch}. A steady chime means you are "
 "balanced. Then {sentence_start2} takes a step. Take 3 steps."
 msgstr ""
 
@@ -101608,12 +101592,8 @@ msgstr ""
 #. one sentence of a longer line
 #: games/tightrope/src/tutorial.rs
 msgid ""
-"{sentence_start} and {r} shift your weight once per {keys_or_touch}, "
-"against your lean."
-msgstr ""
-
-#: games/tightrope/src/tutorial.rs
-msgid "press, so tap and release rather than holding"
+"{sentence_start} and {r} shift your weight against your lean, once per "
+"{keys_or_touch}."
 msgstr ""
 
 #: games/tightrope/src/tutorial.rs
@@ -104246,14 +104226,14 @@ msgstr ""
 msgid "{from}'s wish would sound like {sound} in its box."
 msgstr ""
 
-#. placeholders: {left_keys}, {number}
+#. placeholders: {number}
 #: games/winter-wonderland/src/desk_run.rs
-msgid "Walk {left_keys} to box {number}."
+msgid "Walk left to box {number}."
 msgstr ""
 
-#. placeholders: {right_keys}, {number}
+#. placeholders: {number}
 #: games/winter-wonderland/src/desk_run.rs
-msgid "Walk {right_keys} to box {number}."
+msgid "Walk right to box {number}."
 msgstr ""
 
 #: games/winter-wonderland/src/desk_run.rs

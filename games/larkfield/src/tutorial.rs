@@ -74,7 +74,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
             h.plots
                 .iter()
                 .any(|p| matches!(p, Plot::Sown { watered: true, .. }))
-                .then(|| "Watered.".to_string())
+                .then(String::new)
         },
     );
     let talk = hamlet

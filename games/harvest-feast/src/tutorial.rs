@@ -75,7 +75,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     let tend_text = format!(
-        "When the sauce bubbles up, {pp} to stir. Three rising bells mean perfect. Stir it twice, then take it off the heat."
+        "When the sauce bubbles up, {pp} to stir. Three rising bells mean perfect. Stir it twice, then {pp} once more to take it off the heat."
     );
     let tend_hold = hold_for(&kitchen, &tend_text);
     let tend = kitchen

@@ -41,9 +41,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, wire: Live<RunScreen>) -> Lesson {
 
     let steps = wire.step(
         format!(
-            "The tone follows your balance. {} and {r} shift your weight once per {}, against your lean. A steady chime means you are balanced. Then {} takes a step. Take 3 steps.",
+            "The tone follows your balance. {} and {r} shift your weight against your lean, once per {}. A steady chime means you are balanced. Then {} takes a step. Take 3 steps.",
             sentence_start(&l),
-            ctx.keys_or_touch("press, so tap and release rather than holding", "flick"),
+            ctx.keys_or_touch("press", "flick"),
             sentence_start(&p)
         ),
         |s: &RunScreen, _| (s.run().pos >= 3).then(|| "3 steps out.".to_string()),

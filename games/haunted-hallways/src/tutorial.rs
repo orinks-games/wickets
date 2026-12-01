@@ -226,10 +226,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
                 sentence_start(&s),
                 sentence_start(&ps)
             ),
-            |h: &Haunt, _| {
-                h.heard_more
-                    .then(|| "The second press gives the room and its puzzle.".to_string())
-            },
+            |h: &Haunt, _| h.heard_more.then(String::new),
         )
         .teaches(&[ParlorAction::Status]);
 
@@ -305,7 +302,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
                 sentence_start(&h),
                 sentence_start(&ph)
             ),
-            |h: &Haunt, _| (h.run.hints >= 1).then(|| "Each hint costs a little time.".to_string()),
+            |h: &Haunt, _| (h.run.hints >= 1).then(String::new),
         )
         .teaches(&[ParlorAction::Hint]);
 

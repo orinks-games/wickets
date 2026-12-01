@@ -141,7 +141,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             "That sound on your right is a fast passer. Shift into its lane, or press {slow} for a slowdown pulse."
         ),
         move |ctx, a| {
-            const CLEARED: &str = "Cleared. Meet a fast passer in its lane or use a slowdown pulse.";
+            const CLEARED: &str = "Cleared.";
             if a == ParlorAction::Down {
                 ctx.audio.play(cues::SLOWDOWN, Bus::EFFECTS);
                 ctx.audio.play(cues::CLEAN, Bus::EFFECTS);

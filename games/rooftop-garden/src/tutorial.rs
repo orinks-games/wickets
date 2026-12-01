@@ -51,7 +51,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
 
     let walk = plot.step(
         format!(
-            "{u}, {d}, {l}, and {r} step between planters. A hollow knock means an empty planter. Step onto one."
+            "{}, {d}, {l}, and {r} step between planters. A hollow knock means an empty planter. Step onto one.",
+            sentence_start(&u)
         ),
         // The game has just said "…: empty soil.", so the step adds nothing.
         |s: &RunScreen, _| s.garden().plant_here().is_none().then(String::new),

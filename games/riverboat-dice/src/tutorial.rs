@@ -165,7 +165,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     .start(move |_ctx| first.set(false))
     .teaches(&[ParlorAction::Secondary]);
 
-    let one_prompt = format!("You banked, so wait for the 1. {u} gives the odds of rolling one.");
+    let one_prompt = format!(
+        "You banked, so wait for the 1. {} gives the odds of rolling one.",
+        sentence_start(&u)
+    );
     let wait = speech_secs(&one_prompt);
     let held = table.clone();
     let mut heard = Heard::default();

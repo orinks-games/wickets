@@ -49,7 +49,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
                 s.outing
                     .gathered
                     .contains(&Species::Anemone)
-                    .then(|| "You gathered the anemone.".to_string())
+                    .then(String::new)
             },
         )
         .teaches(&[ParlorAction::Primary]);
@@ -64,7 +64,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
             s.outing
                 .gathered
                 .contains(&Species::Crab)
-                .then(|| "You gathered the crab.".to_string())
+                .then(String::new)
         },
     )
     .teaches(&[ParlorAction::Left, ParlorAction::Right]);

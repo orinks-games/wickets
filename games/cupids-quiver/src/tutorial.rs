@@ -44,7 +44,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             if f.run.aim != 0.0 {
                 turned = true;
             }
-            (turned && f.run.aim == 0.0).then(|| "The bow faces straight ahead again.".to_string())
+            (turned && f.run.aim == 0.0).then(String::new)
         })
         .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Up]);
 
