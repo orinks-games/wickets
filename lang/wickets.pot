@@ -1851,6 +1851,11 @@ msgstr ""
 msgid "{label} on {screen}"
 msgstr ""
 
+#. placeholders: {label}, {screen}
+#: crates/parlor-core/src/testkit.rs
+msgid "{label} on the controller on {screen}"
+msgstr ""
+
 #. placeholders: {said}
 #. one sentence of a longer line
 #: crates/parlor-core/src/tutorial.rs
@@ -36630,7 +36635,7 @@ msgstr ""
 msgid "a slow, thick simmer"
 msgstr ""
 
-#: games/harvest-feast/src/rules.rs
+#: games/harvest-feast/src/rules.rs hearken/crates/hearken-app/src/screens/pad_keys.rs
 msgid "nothing"
 msgstr ""
 
@@ -106713,6 +106718,30 @@ msgid "right stick right"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/bindings/names.rs
+msgid "left stick up"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings/names.rs
+msgid "left stick down"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings/names.rs
+msgid "left stick left"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings/names.rs
+msgid "left stick right"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings/names.rs
+msgid "the left trigger"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings/names.rs
+msgid "the right trigger"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings/names.rs
 msgid "unknown"
 msgstr ""
 
@@ -107042,6 +107071,22 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/online.rs
 msgid "interval"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/pad_keys.rs
+msgid "A chooses"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/pad_keys.rs
+msgid "B goes back"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/pad_keys.rs
+msgid "the D-pad moves"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/pad_keys.rs
+msgid "a modifier key cannot be used"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/reports.rs
@@ -107374,6 +107419,92 @@ msgstr ""
 msgid ""
 "Sign in on {site}, open its page for connecting a game, and enter the code. "
 "Enter repeats the code, Escape stops connecting."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Controller keys"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid ""
+"Up and Down pick a controller button, Left and Right choose the key it "
+"presses, Escape goes back."
+msgstr ""
+
+#. placeholders: {spoken}, {input_value}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Press the key for {spoken}. Escape keeps {input_value}."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid ""
+"Press a controller button. Hold the right bumper for the second layer. B "
+"stops."
+msgstr ""
+
+#. placeholders: {sentence_start}, {input_value}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "{sentence_start}. Press another, or keep {input_value} with Escape."
+msgstr ""
+
+#. placeholders: {input_name}, {key_spoken_name}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "{input_name} is now {key_spoken_name}."
+msgstr ""
+
+#. placeholders: {spoken}, {label}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "{spoken} is used for {label}"
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "{sentence_start}. Press another, or B to stop."
+msgstr ""
+
+#. placeholders: {input_name}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "{input_name} added. Left and Right choose its key."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Nothing added."
+msgstr ""
+
+#. placeholders: {input_value}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Kept {input_value}."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Every controller key is back to its default."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid ""
+"Left and Right choose the key this presses. Enter, then press a key on the "
+"keyboard."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Add a controller button"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Enter, then press a free controller button to give it a key."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Reset every controller key"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Puts every controller key back where it started."
+msgstr ""
+
+#. placeholders: {input_value}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "Press a key on the keyboard, or B to keep {input_value}."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/pause.rs
@@ -108272,6 +108403,10 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs
 msgid "Move any control to another controller button."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Put keyboard keys on free controller buttons, sticks and triggers."
 msgstr ""
 
 #. placeholders: {else}

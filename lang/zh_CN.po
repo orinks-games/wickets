@@ -1433,6 +1433,10 @@ msgstr ""
 msgid "{label} on {screen}"
 msgstr ""
 
+#. placeholders: {label}, {screen}
+msgid "{label} on the controller on {screen}"
+msgstr ""
+
 #. placeholders: {said}
 #. one sentence of a longer line
 msgid "{said}Tutorial done."
@@ -85802,6 +85806,24 @@ msgstr "右摇杆向左"
 msgid "right stick right"
 msgstr "右摇杆向右"
 
+msgid "left stick up"
+msgstr ""
+
+msgid "left stick down"
+msgstr ""
+
+msgid "left stick left"
+msgstr ""
+
+msgid "left stick right"
+msgstr ""
+
+msgid "the left trigger"
+msgstr ""
+
+msgid "the right trigger"
+msgstr ""
+
 msgid "unknown"
 msgstr "unknown"
 
@@ -86058,6 +86080,18 @@ msgstr ""
 
 msgid "interval"
 msgstr "interval"
+
+msgid "A chooses"
+msgstr ""
+
+msgid "B goes back"
+msgstr ""
+
+msgid "the D-pad moves"
+msgstr ""
+
+msgid "a modifier key cannot be used"
+msgstr ""
 
 msgid "this game takes no reports"
 msgstr "这个游戏不接受报告"
@@ -86323,6 +86357,74 @@ msgid ""
 "Sign in on {site}, open its page for connecting a game, and enter the code. "
 "Enter repeats the code, Escape stops connecting."
 msgstr "在{site}登录，打开连接游戏的页面，输入代码。Enter重复代码，Escape停止连接。"
+
+msgid "Controller keys"
+msgstr ""
+
+msgid ""
+"Up and Down pick a controller button, Left and Right choose the key it "
+"presses, Escape goes back."
+msgstr ""
+
+#. placeholders: {spoken}, {input_value}
+msgid "Press the key for {spoken}. Escape keeps {input_value}."
+msgstr ""
+
+msgid ""
+"Press a controller button. Hold the right bumper for the second layer. B "
+"stops."
+msgstr ""
+
+#. placeholders: {sentence_start}, {input_value}
+msgid "{sentence_start}. Press another, or keep {input_value} with Escape."
+msgstr ""
+
+#. placeholders: {input_name}, {key_spoken_name}
+msgid "{input_name} is now {key_spoken_name}."
+msgstr ""
+
+#. placeholders: {spoken}, {label}
+msgid "{spoken} is used for {label}"
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start}. Press another, or B to stop."
+msgstr ""
+
+#. placeholders: {input_name}
+msgid "{input_name} added. Left and Right choose its key."
+msgstr ""
+
+msgid "Nothing added."
+msgstr ""
+
+#. placeholders: {input_value}
+msgid "Kept {input_value}."
+msgstr ""
+
+msgid "Every controller key is back to its default."
+msgstr ""
+
+msgid ""
+"Left and Right choose the key this presses. Enter, then press a key on the "
+"keyboard."
+msgstr ""
+
+msgid "Add a controller button"
+msgstr ""
+
+msgid "Enter, then press a free controller button to give it a key."
+msgstr ""
+
+msgid "Reset every controller key"
+msgstr ""
+
+msgid "Puts every controller key back where it started."
+msgstr ""
+
+#. placeholders: {input_value}
+msgid "Press a key on the keyboard, or B to keep {input_value}."
+msgstr ""
 
 msgid "Up and Down move, Enter chooses, Escape goes back to the game."
 msgstr "Up和Down移动，Enter选择，Escape回到游戏。"
@@ -87029,6 +87131,9 @@ msgstr "把任何操作改到另一个按键上。"
 
 msgid "Move any control to another controller button."
 msgstr "把任何操作改到另一个手柄按钮上。"
+
+msgid "Put keyboard keys on free controller buttons, sticks and triggers."
+msgstr ""
 
 #. placeholders: {else}
 msgid "Controller: {else}"
