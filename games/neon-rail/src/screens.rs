@@ -37,6 +37,18 @@ fn lane_pos(lane: Lane, y: f32) -> Option<Vec3> {
     lane.index().map(|l| Vec3::new(lane_x(l), y, 0.0))
 }
 
+/// Where crossing traffic is heard at time `t`: coming in on its side
+/// until its sweep starts, then gliding across the three lanes.
+fn crossing_pos(e: &crate::rules::Event, t: f64) -> Vec3 {
+    let start = e.sweep_start();
+    let lead = (start - e.spawn).max(0.01);
+    let near = (1.0 - ((start - t) / lead).clamp(0.0, 1.0)) as f32;
+    let across = ((t - start) / (2.0 * crate::rules::CROSS_STEP)).clamp(0.0, 1.0) as f32;
+    let (from, to) = if e.from_left { (0, 2) } else { (2, 0) };
+    let x = lane_x(from) + (lane_x(to) - lane_x(from)) * across;
+    Vec3::new(x, APPROACH_DISTANCE * (1.0 - near), 0.0)
+}
+
 /// The title's `State::name`, which runs return to.
 pub const TITLE_NAME: &str = "neon_rail";
 
@@ -318,6 +330,12 @@ impl RunScreen {
         }
         run.callouts = !profile.quiet_callouts;
         run.earned = profile.earned_upgrades();
+        if launch.mode != Mode::Tutorial {
+            run.unmet = crate::rules::NEW_KINDS
+                .into_iter()
+                .filter(|k| !profile.met.iter().any(|m| m == k.name()))
+                .collect();
+        }
         profile.runs_started += 1;
         profile.save(ctx);
         RunScreen {
@@ -461,6 +479,16 @@ impl RunScreen {
                         }
                     }
                 }
+                Note::Meet(kind) => {
+                    let mut profile = Profile::load(ctx);
+                    if !profile.met.iter().any(|m| m == kind.name()) {
+                        profile.met.push(kind.name().to_string());
+                        profile.save(ctx);
+                    }
+                    if driving {
+                        steps.push(crate::rules::meet_text(kind, &k));
+                    }
+                }
                 Note::Tutorial(_) if !driving => {}
                 Note::Tutorial(step) => {
                     // The step first, then any story page of the moment.
@@ -491,6 +519,10 @@ impl RunScreen {
             let Some(&sound) = self.sounds.get(&e.id) else {
                 continue;
             };
+            if e.kind == Kind::Crossing {
+                ctx.audio.set_position(sound, Some(crossing_pos(e, run.t)));
+                continue;
+            }
             let left = ((e.resolve - run.t) / e.approach()).clamp(0.0, 1.0) as f32;
             match lane_pos(e.lane, APPROACH_DISTANCE * left) {
                 Some(pos) => ctx.audio.set_position(sound, Some(pos)),

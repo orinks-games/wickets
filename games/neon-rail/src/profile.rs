@@ -62,6 +62,9 @@ pub struct Profile {
     pub recovered: Vec<String>,
     /// Cold starts flown to extraction.
     pub cold_clears: u32,
+    /// New kinds of traffic the pilot has met, by name: each one's page
+    /// shows once.
+    pub met: Vec<String>,
     /// The furthest sector reached in a cold start.
     pub best_cold_sector: u32,
 }

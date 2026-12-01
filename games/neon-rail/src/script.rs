@@ -2,7 +2,10 @@
 //! guided route, note for note, and the sector builder a Black Sky Run
 //! uses for the routes the player picks.
 
-use crate::rules::{Kind, Lane, Route, Run, Twist, APPROACH, BOOST_COOLDOWN, PICKUP_APPROACH};
+use crate::rules::{
+    Kind, Lane, Route, Run, Twist, APPROACH, BOOST_COOLDOWN, CROSS_STEP, HUNTER_MIN_APPROACH,
+    PICKUP_APPROACH,
+};
 
 use Kind::*;
 use Lane::{All, Center, Left, Right};
@@ -154,6 +157,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Ambush => &[
             (Drone, 4.0),
+            (Crossing, 0.6),
             (Unstable, 3.0),
             (Debris, 2.0),
             (HeavyBlocker, 1.5),
@@ -164,6 +168,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Storm => &[
             (FastPasser, 3.0),
+            (Crossing, 1.2),
             (Flow, 2.0),
             (Priority, 2.0),
             (Debris, 2.0),
@@ -181,6 +186,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Convoy => &[
             (Priority, 3.0),
+            (Crossing, 0.8),
             (Flow, 2.0),
             (Debris, 1.5),
             (Drone, 1.5),
@@ -193,6 +199,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Extraction => &[
             (Flow, 1.5),
+            (Crossing, 1.2),
             (FastPasser, 2.0),
             (HeavyBlocker, 1.5),
             (Priority, 2.0),
@@ -205,6 +212,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Standard | Route::Scripted => &[
             (Flow, 3.0),
+            (Crossing, 1.0),
             (FastPasser, 2.0),
             (Debris, 2.0),
             (Drone, 2.0),
@@ -235,7 +243,9 @@ fn pacing(route: Route) -> (f64, f64) {
 /// The original's warning time for each kind.
 fn base_approach(kind: Kind) -> f64 {
     match kind {
-        Debris | Drone => APPROACH,
+        Debris | Drone | Hunter => APPROACH,
+        // Until it passes the first lane; its sweep comes on top.
+        Crossing => 1.9,
         Blockade => 1.9,
         Repair | Salvage => PICKUP_APPROACH,
         Flow => 1.6,
@@ -331,19 +341,48 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
         if kind == Blockade && no_boost {
             kind = HeavyBlocker;
         }
-        let approach = (base_approach(kind) * warn).max(shortest);
+        // Crossing traffic comes from the third sector on.
+        if kind == Crossing && level < 2 {
+            kind = Flow;
+        }
+        // From the third sector, and anywhere on an ambush, some drones
+        // are hunters.
+        if kind == Drone && (level >= 2 || route == Route::Ambush) {
+            let share = if route == Route::Ambush { 0.5 } else { 0.35 };
+            if run.rng().unit() < share {
+                kind = Hunter;
+            }
+        }
+        let mut approach = (base_approach(kind) * warn).max(shortest);
+        // What must stay clear before the arrival: for crossing traffic,
+        // its whole sweep.
+        let mut lead = 0.0;
+        match kind {
+            Hunter => approach = approach.max(HUNTER_MIN_APPROACH),
+            Crossing => {
+                lead = 2.0 * CROSS_STEP;
+                approach += lead;
+            }
+            _ => {}
+        }
         let mut resolve = spawn + approach;
-        if resolve < last_resolve + 0.95 {
-            spawn += last_resolve + 0.95 - resolve;
+        if resolve - lead < last_resolve + 0.95 {
+            spawn += last_resolve + 0.95 - (resolve - lead);
             resolve = spawn + approach;
         }
         if resolve > end - 0.6 {
             break;
         }
-        let lane = if kind == Blockade {
-            All
-        } else {
-            Lane::from_index(run.rng().below(3) as usize)
+        let lane = match kind {
+            Blockade => All,
+            Crossing => {
+                if run.rng().below(2) == 0 {
+                    Left
+                } else {
+                    Right
+                }
+            }
+            _ => Lane::from_index(run.rng().below(3) as usize),
         };
         let step = level as i32;
         let value = match kind {
@@ -356,7 +395,13 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
         if kind == Blockade {
             last_blockade = spawn;
         }
-        run.push_event(spawn, kind, lane, value, approach);
+        if kind == Hunter {
+            // One hunter in four sidesteps an early shot.
+            let dodger = run.rng().below(4) == 0;
+            run.push_hunter(spawn, lane, approach, dodger);
+        } else {
+            run.push_event(spawn, kind, lane, value, approach);
+        }
         last_resolve = resolve;
         spawn += gap * (0.8 + 0.45 * run.rng().unit());
     }

@@ -51243,6 +51243,58 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Hunter drone: from the third sector, and on ambush corridors, some drones "
+"hunt. A hunter follows your lane, with a chirp from each lane it moves to. "
+"Just before it arrives it sounds a lock tone and stops. Shift out after the "
+"tone, ram it with boost, or shoot it. A shot after the lock tone always "
+"hits. Some hunters dodge a shot fired before the tone, moving one lane over "
+"with a thruster burst, and keep hunting. Hard lock stops the dodge."
+msgstr ""
+
+msgid ""
+"Hunter drone: from the third sector, and on ambush corridors, some drones "
+"hunt."
+msgstr ""
+
+msgid "A hunter follows your lane, with a chirp from each lane it moves to."
+msgstr ""
+
+msgid "Shift out after the tone, ram it with boost, or shoot it."
+msgstr ""
+
+msgid "A shot after the lock tone always hits."
+msgstr ""
+
+msgid ""
+"Some hunters dodge a shot fired before the tone, moving one lane over with "
+"a thruster burst, and keep hunting."
+msgstr ""
+
+msgid "Hard lock stops the dodge."
+msgstr ""
+
+msgid ""
+"Crossing traffic: from the third sector, traffic sweeps across all three "
+"lanes, one after another, gliding from its side. It only hits you in the "
+"lane it is passing, so be out of each lane as it passes, or step in behind "
+"it once it has passed yours. A slowdown pulse lets it clear the rail. Boost "
+"does not help."
+msgstr ""
+
+msgid ""
+"Crossing traffic: from the third sector, traffic sweeps across all three "
+"lanes, one after another, gliding from its side."
+msgstr ""
+
+msgid ""
+"It only hits you in the lane it is passing, so be out of each lane as it "
+"passes, or step in behind it once it has passed yours."
+msgstr ""
+
+msgid "A slowdown pulse lets it clear the rail."
+msgstr ""
+
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -51921,13 +51973,13 @@ msgid ""
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
 "unlock four extra upgrades for every run's pool. Reach sector 4 for Hard "
-"lock, which extends your rail gun lock window. Reach sector 7 for Scrap "
-"mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold "
-"start for the Dead man's switch, which saves you from one hull breach per "
-"run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 "
-"clean plays instead of 4. Pilot progress lists them all. Tap during an "
-"intermission to check your skimmer, or flick right with two fingers for "
-"advice."
+"lock, which extends your rail gun lock window and stops hunter drones "
+"dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and "
+"salvage mends 2 hull. Finish a cold start for the Dead man's switch, which "
+"saves you from one hull breach per run at 20 hull. Finish three for Hot "
+"chain, raising your multiplier every 3 clean plays instead of 4. Pilot "
+"progress lists them all. Tap during an intermission to check your skimmer, "
+"or flick right with two fingers for advice."
 msgstr ""
 
 msgid ""
@@ -51940,7 +51992,8 @@ msgid "Cold starts unlock four extra upgrades for every run's pool."
 msgstr ""
 
 msgid ""
-"Reach sector 4 for Hard lock, which extends your rail gun lock window."
+"Reach sector 4 for Hard lock, which extends your rail gun lock window and "
+"stops hunter drones dodging."
 msgstr ""
 
 msgid ""
@@ -51974,12 +52027,13 @@ msgid ""
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
 "unlock four extra upgrades for every run's pool. Reach sector 4 for Hard "
-"lock, which extends your rail gun lock window. Reach sector 7 for Scrap "
-"mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold "
-"start for the Dead man's switch, which saves you from one hull breach per "
-"run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 "
-"clean plays instead of 4. Pilot progress lists them all. Press S during an "
-"intermission to check your skimmer, or H for advice."
+"lock, which extends your rail gun lock window and stops hunter drones "
+"dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and "
+"salvage mends 2 hull. Finish a cold start for the Dead man's switch, which "
+"saves you from one hull breach per run at 20 hull. Finish three for Hot "
+"chain, raising your multiplier every 3 clean plays instead of 4. Pilot "
+"progress lists them all. Press S during an intermission to check your "
+"skimmer, or H for advice."
 msgstr ""
 
 msgid ""
@@ -52564,6 +52618,44 @@ msgstr ""
 
 msgid "Drone"
 msgstr "Дрон"
+
+msgid ""
+"A drone that follows your lane, then locks on just before it arrives. Shift "
+"out after its lock tone, boost through it, or fire the rail gun."
+msgstr ""
+
+msgid "Hunter drone"
+msgstr ""
+
+msgid "A hunter drone moved one lane, toward you."
+msgstr ""
+
+msgid "Hunter shift"
+msgstr ""
+
+msgid ""
+"A hunter drone locked on and stops following. Shift out now, or fire: a "
+"shot after the lock tone always hits."
+msgstr ""
+
+msgid "Lock tone"
+msgstr ""
+
+msgid ""
+"A hunter drone dodged your shot and moved one lane over. It keeps hunting."
+msgstr ""
+
+msgid "Hunter sidestep"
+msgstr ""
+
+msgid "Crossing traffic"
+msgstr ""
+
+msgid ""
+"Traffic sweeping across all three lanes, one after another. Be out of each "
+"lane as it passes, or step in behind it. A slowdown pulse lets it clear the "
+"rail."
+msgstr ""
 
 msgid ""
 "A barrier across all three lanes. Boost on the bright chime to breach it."
@@ -53850,6 +53942,12 @@ msgstr "обломки"
 msgid "drone"
 msgstr "дрон"
 
+msgid "hunter drone"
+msgstr ""
+
+msgid "crossing traffic"
+msgstr ""
+
 msgid "full blockade"
 msgstr "полная блокада"
 
@@ -53881,6 +53979,14 @@ msgstr "Обломки {l}."
 #. placeholders: {l}
 msgid "Drone {l}."
 msgstr "Дрон {l}."
+
+#. placeholders: {l}
+msgid "Hunter {l}."
+msgstr ""
+
+#. placeholders: {l}
+msgid "Crossing from {l}."
+msgstr ""
 
 msgid "Full blockade. Boost just before it hits."
 msgstr "Полная блокада. Рывок прямо перед ударом."
@@ -53939,6 +54045,72 @@ msgstr "Неисправная машина {l}."
 #. placeholders: {l}
 msgid "Unstable vehicle {l}. Clear the lane."
 msgstr "Неисправная машина {l}. Освободите полосу."
+
+#. one sentence of a longer line
+msgid "A shot after the tone always hits."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Hunter drone."
+msgstr ""
+
+#. placeholders: {fire}
+msgid ""
+"Hunter drone. It follows your lane: a chirp from each lane it moves to. "
+"Just before it arrives it sounds a lock tone and stops. Shift out after the "
+"tone, boost through it, or fire with {fire}. A shot after the tone always "
+"hits. Some hunters dodge a shot fired before it."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It follows your lane: a chirp from each lane it moves to."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Just before it arrives it sounds a lock tone and stops."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out after the tone, boost through it, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Some hunters dodge a shot fired before it."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Be out of each lane as it passes, or step in behind it once it has passed "
+"yours."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Boost does not help."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Crossing traffic."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid ""
+"Crossing traffic. It sweeps across all three lanes, one after another, and "
+"you hear it glide across. Be out of each lane as it passes, or step in "
+"behind it once it has passed yours. {sentence_start} lets it clear the "
+"rail. Boost does not help."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"It sweeps across all three lanes, one after another, and you hear it glide "
+"across."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} lets it clear the rail."
+msgstr ""
 
 msgid "Run abandoned."
 msgstr "Партия брошена."
@@ -54182,8 +54354,8 @@ msgstr "Уклоны от опасностей платят вдвое."
 msgid "Every stress gain is a quarter smaller."
 msgstr "Каждый прирост нагрузки на четверть меньше."
 
-msgid "The rail gun locks half a second sooner."
-msgstr "Рельсотрон наводится на полсекунды раньше."
+msgid "The rail gun locks half a second sooner, and hunters cannot dodge."
+msgstr ""
 
 msgid "Repairs also ease 10 stress. Salvage also restores 2 hull."
 msgstr ""
@@ -54250,6 +54422,9 @@ msgstr " С ретранслятора добыт фрагмент развед�
 msgid " 2 intel fragments recovered from the relay."
 msgstr " С ретранслятора добыто 2 фрагмента разведданных."
 
+msgid "Crossing traffic hit."
+msgstr ""
+
 #. placeholders: {name}
 #. one sentence of a longer line
 msgid "Evacuation train {name}."
@@ -54278,6 +54453,12 @@ msgstr "Таран рывком."
 
 msgid "Drone hit."
 msgstr "Дрон сбит."
+
+msgid "Hunter hit."
+msgstr ""
+
+msgid "Crossing eased past."
+msgstr ""
 
 msgid "Blockade breached."
 msgstr "Блокада пробита."
@@ -54494,6 +54675,9 @@ msgstr "Нет цели. Стреляйте, когда она приблизи�
 msgid "No lock."
 msgstr "Нет цели."
 
+msgid "Hunter dodged."
+msgstr ""
+
 #. placeholders: {name}
 msgid "Threat cleared {name}."
 msgstr "Угроза устранена {name}."
@@ -54639,6 +54823,14 @@ msgstr "Коридор чист."
 msgid "Evacuation train"
 msgstr "Эвакуационный поезд"
 
+#. placeholders: {else}
+msgid "from the {else}"
+msgstr ""
+
+#. placeholders: {name}
+msgid "passing the {name} lane"
+msgstr ""
+
 msgid "across all lanes"
 msgstr "поперёк всех полос"
 
@@ -54676,6 +54868,39 @@ msgid "Shift out, or fire the rail gun with {fire} inside its last second."
 msgstr ""
 "Уйдите в сторону или стреляйте из рельсотрона клавишей {fire} в последнюю "
 "секунду."
+
+#. one sentence of a longer line
+msgid "Locked on."
+msgstr ""
+
+#. placeholders: {fire}
+msgid "Locked on. Shift out now, or fire with {fire}."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out now, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It follows your lane."
+msgstr ""
+
+#. placeholders: {fire}
+msgid ""
+"It follows your lane. Shift out after its lock tone, or fire with {fire} "
+"once it locks."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out after its lock tone, or fire with {fire} once it locks."
+msgstr ""
+
+#. placeholders: {slowdown}
+msgid ""
+"Step in behind it once it passes your lane, or pulse with {slowdown}."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "You cannot dodge it."
@@ -92706,6 +92931,9 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "The rail gun locks half a second sooner."
+#~ msgstr "Рельсотрон наводится на полсекунды раньше."
 
 #~ msgid "{p} rings the row, {t} plays it back."
 #~ msgstr "{p} звонит рядом, {t} проигрывает его."

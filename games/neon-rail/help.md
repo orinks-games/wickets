@@ -32,6 +32,8 @@ Shift out of a hazard's lane before it arrives, or punch through it with boost.
 
 - Debris: dodge around it, or boost straight through for a boost smash bonus.
 - Drone: shoot it down with the rail gun, dodge it, or ram it with boost.
+- Hunter drone: from the third sector, and on ambush corridors, some drones hunt. A hunter follows your lane, with a chirp from each lane it moves to. Just before it arrives it sounds a lock tone and stops. Shift out after the tone, ram it with boost, or shoot it. A shot after the lock tone always hits. Some hunters dodge a shot fired before the tone, moving one lane over with a thruster burst, and keep hunting. Hard lock stops the dodge.
+- Crossing traffic: from the third sector, traffic sweeps across all three lanes, one after another, gliding from its side. It only hits you in the lane it is passing, so be out of each lane as it passes, or step in behind it once it has passed yours. A slowdown pulse lets it clear the rail. Boost does not help.
 - Heavy blocker: dodge past it, or boost into it to force it open for big points.
 - Unstable vehicle: shoot it, dodge it, or boost through. Even when you dodge clear, its turbulence adds a little stress.
 - Full blockade: spans all three lanes, so there is no way around it. Hit boost on the blockade cue, just under a second before impact.
@@ -135,7 +137,7 @@ Between sectors you pick your next route. The three options always include which
 - Data relay: lighter traffic, plus it recovers an intel fragment.
 - Storm rail: fast traffic with short warnings, paying nearly double the bonus. Unlock it in the workshop from rank 3.
 
-Upgrades stay fitted for the rest of the run: shield plating, boost coils, heavy rounds for the rail gun, a hull patch, extra pulse or override cells, a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts unlock four extra upgrades for every run's pool. Reach sector 4 for Hard lock, which extends your rail gun lock window. Reach sector 7 for Scrap mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold start for the Dead man's switch, which saves you from one hull breach per run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 clean plays instead of 4. Pilot progress lists them all. Tap during an intermission to check your skimmer, or flick right with two fingers for advice.
+Upgrades stay fitted for the rest of the run: shield plating, boost coils, heavy rounds for the rail gun, a hull patch, extra pulse or override cells, a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts unlock four extra upgrades for every run's pool. Reach sector 4 for Hard lock, which extends your rail gun lock window and stops hunter drones dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold start for the Dead man's switch, which saves you from one hull breach per run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 clean plays instead of 4. Pilot progress lists them all. Tap during an intermission to check your skimmer, or flick right with two fingers for advice.
 
 ## Routes and upgrades
 
@@ -147,7 +149,7 @@ Between sectors you pick your next route. The three options always include which
 - Data relay: lighter traffic, plus it recovers an intel fragment.
 - Storm rail: fast traffic with short warnings, paying nearly double the bonus. Unlock it in the workshop from rank 3.
 
-Upgrades stay fitted for the rest of the run: shield plating, boost coils, heavy rounds for the rail gun, a hull patch, extra pulse or override cells, a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts unlock four extra upgrades for every run's pool. Reach sector 4 for Hard lock, which extends your rail gun lock window. Reach sector 7 for Scrap mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold start for the Dead man's switch, which saves you from one hull breach per run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 clean plays instead of 4. Pilot progress lists them all. Press S during an intermission to check your skimmer, or H for advice.
+Upgrades stay fitted for the rest of the run: shield plating, boost coils, heavy rounds for the rail gun, a hull patch, extra pulse or override cells, a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts unlock four extra upgrades for every run's pool. Reach sector 4 for Hard lock, which extends your rail gun lock window and stops hunter drones dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold start for the Dead man's switch, which saves you from one hull breach per run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 clean plays instead of 4. Pilot progress lists them all. Press S during an intermission to check your skimmer, or H for advice.
 
 ## Progress, the workshop and the archive
 

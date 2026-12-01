@@ -61771,6 +61771,69 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
+"Hunter drone: from the third sector, and on ambush corridors, some drones "
+"hunt. A hunter follows your lane, with a chirp from each lane it moves to. "
+"Just before it arrives it sounds a lock tone and stops. Shift out after the "
+"tone, ram it with boost, or shoot it. A shot after the lock tone always "
+"hits. Some hunters dodge a shot fired before the tone, moving one lane over "
+"with a thruster burst, and keep hunting. Hard lock stops the dodge."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Hunter drone: from the third sector, and on ambush corridors, some drones "
+"hunt."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "A hunter follows your lane, with a chirp from each lane it moves to."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "Shift out after the tone, ram it with boost, or shoot it."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "A shot after the lock tone always hits."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Some hunters dodge a shot fired before the tone, moving one lane over with "
+"a thruster burst, and keep hunting."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "Hard lock stops the dodge."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Crossing traffic: from the third sector, traffic sweeps across all three "
+"lanes, one after another, gliding from its side. It only hits you in the "
+"lane it is passing, so be out of each lane as it passes, or step in behind "
+"it once it has passed yours. A slowdown pulse lets it clear the rail. Boost "
+"does not help."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Crossing traffic: from the third sector, traffic sweeps across all three "
+"lanes, one after another, gliding from its side."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"It only hits you in the lane it is passing, so be out of each lane as it "
+"passes, or step in behind it once it has passed yours."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "A slowdown pulse lets it clear the rail."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -62591,13 +62654,13 @@ msgid ""
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
 "unlock four extra upgrades for every run's pool. Reach sector 4 for Hard "
-"lock, which extends your rail gun lock window. Reach sector 7 for Scrap "
-"mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold "
-"start for the Dead man's switch, which saves you from one hull breach per "
-"run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 "
-"clean plays instead of 4. Pilot progress lists them all. Tap during an "
-"intermission to check your skimmer, or flick right with two fingers for "
-"advice."
+"lock, which extends your rail gun lock window and stops hunter drones "
+"dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and "
+"salvage mends 2 hull. Finish a cold start for the Dead man's switch, which "
+"saves you from one hull breach per run at 20 hull. Finish three for Hot "
+"chain, raising your multiplier every 3 clean plays instead of 4. Pilot "
+"progress lists them all. Tap during an intermission to check your skimmer, "
+"or flick right with two fingers for advice."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -62613,7 +62676,8 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
-"Reach sector 4 for Hard lock, which extends your rail gun lock window."
+"Reach sector 4 for Hard lock, which extends your rail gun lock window and "
+"stops hunter drones dodging."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -62654,12 +62718,13 @@ msgid ""
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
 "unlock four extra upgrades for every run's pool. Reach sector 4 for Hard "
-"lock, which extends your rail gun lock window. Reach sector 7 for Scrap "
-"mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold "
-"start for the Dead man's switch, which saves you from one hull breach per "
-"run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 "
-"clean plays instead of 4. Pilot progress lists them all. Press S during an "
-"intermission to check your skimmer, or H for advice."
+"lock, which extends your rail gun lock window and stops hunter drones "
+"dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and "
+"salvage mends 2 hull. Finish a cold start for the Dead man's switch, which "
+"saves you from one hull breach per run at 20 hull. Finish three for Hot "
+"chain, raising your multiplier every 3 clean plays instead of 4. Pilot "
+"progress lists them all. Press S during an intermission to check your "
+"skimmer, or H for advice."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -63325,6 +63390,54 @@ msgstr ""
 
 #: games/neon-rail/src/cues.rs
 msgid "Drone"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"A drone that follows your lane, then locks on just before it arrives. Shift "
+"out after its lock tone, boost through it, or fire the rail gun."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Hunter drone"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "A hunter drone moved one lane, toward you."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Hunter shift"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"A hunter drone locked on and stops following. Shift out now, or fire: a "
+"shot after the lock tone always hits."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Lock tone"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"A hunter drone dodged your shot and moved one lane over. It keeps hunting."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Hunter sidestep"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Crossing traffic"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"Traffic sweeping across all three lanes, one after another. Be out of each "
+"lane as it passes, or step in behind it. A slowdown pulse lets it clear the "
+"rail."
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
@@ -64798,6 +64911,14 @@ msgid "drone"
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
+msgid "hunter drone"
+msgstr ""
+
+#: games/neon-rail/src/rules.rs
+msgid "crossing traffic"
+msgstr ""
+
+#: games/neon-rail/src/rules.rs
 msgid "full blockade"
 msgstr ""
 
@@ -64837,6 +64958,16 @@ msgstr ""
 #. placeholders: {l}
 #: games/neon-rail/src/rules.rs
 msgid "Drone {l}."
+msgstr ""
+
+#. placeholders: {l}
+#: games/neon-rail/src/rules.rs
+msgid "Hunter {l}."
+msgstr ""
+
+#. placeholders: {l}
+#: games/neon-rail/src/rules.rs
+msgid "Crossing from {l}."
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
@@ -64909,6 +65040,85 @@ msgstr ""
 #. placeholders: {l}
 #: games/neon-rail/src/rules.rs
 msgid "Unstable vehicle {l}. Clear the lane."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "A shot after the tone always hits."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Hunter drone."
+msgstr ""
+
+#. placeholders: {fire}
+#: games/neon-rail/src/rules.rs
+msgid ""
+"Hunter drone. It follows your lane: a chirp from each lane it moves to. "
+"Just before it arrives it sounds a lock tone and stops. Shift out after the "
+"tone, boost through it, or fire with {fire}. A shot after the tone always "
+"hits. Some hunters dodge a shot fired before it."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "It follows your lane: a chirp from each lane it moves to."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs games/neon-rail/help.md
+msgid "Just before it arrives it sounds a lock tone and stops."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Shift out after the tone, boost through it, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Some hunters dodge a shot fired before it."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid ""
+"Be out of each lane as it passes, or step in behind it once it has passed "
+"yours."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs games/neon-rail/help.md
+msgid "Boost does not help."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Crossing traffic."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/neon-rail/src/rules.rs
+msgid ""
+"Crossing traffic. It sweeps across all three lanes, one after another, and "
+"you hear it glide across. Be out of each lane as it passes, or step in "
+"behind it once it has passed yours. {sentence_start} lets it clear the "
+"rail. Boost does not help."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid ""
+"It sweeps across all three lanes, one after another, and you hear it glide "
+"across."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "{sentence_start} lets it clear the rail."
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
@@ -65199,7 +65409,7 @@ msgid "Every stress gain is a quarter smaller."
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
-msgid "The rail gun locks half a second sooner."
+msgid "The rail gun locks half a second sooner, and hunters cannot dodge."
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
@@ -65285,6 +65495,10 @@ msgstr ""
 msgid " 2 intel fragments recovered from the relay."
 msgstr ""
 
+#: games/neon-rail/src/rules.rs
+msgid "Crossing traffic hit."
+msgstr ""
+
 #. placeholders: {name}
 #. one sentence of a longer line
 #: games/neon-rail/src/rules.rs
@@ -65320,6 +65534,14 @@ msgstr ""
 
 #: games/neon-rail/src/rules.rs
 msgid "Drone hit."
+msgstr ""
+
+#: games/neon-rail/src/rules.rs
+msgid "Hunter hit."
+msgstr ""
+
+#: games/neon-rail/src/rules.rs
+msgid "Crossing eased past."
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
@@ -65598,6 +65820,10 @@ msgstr ""
 msgid "No lock."
 msgstr ""
 
+#: games/neon-rail/src/rules.rs
+msgid "Hunter dodged."
+msgstr ""
+
 #. placeholders: {name}
 #: games/neon-rail/src/rules.rs
 msgid "Threat cleared {name}."
@@ -65778,6 +66004,16 @@ msgstr ""
 msgid "Evacuation train"
 msgstr ""
 
+#. placeholders: {else}
+#: games/neon-rail/src/rules.rs
+msgid "from the {else}"
+msgstr ""
+
+#. placeholders: {name}
+#: games/neon-rail/src/rules.rs
+msgid "passing the {name} lane"
+msgstr ""
+
 #: games/neon-rail/src/rules.rs
 msgid "across all lanes"
 msgstr ""
@@ -65821,6 +66057,46 @@ msgstr ""
 #. placeholders: {fire}
 #: games/neon-rail/src/rules.rs
 msgid "Shift out, or fire the rail gun with {fire} inside its last second."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Locked on."
+msgstr ""
+
+#. placeholders: {fire}
+#: games/neon-rail/src/rules.rs
+msgid "Locked on. Shift out now, or fire with {fire}."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Shift out now, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "It follows your lane."
+msgstr ""
+
+#. placeholders: {fire}
+#: games/neon-rail/src/rules.rs
+msgid ""
+"It follows your lane. Shift out after its lock tone, or fire with {fire} "
+"once it locks."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Shift out after its lock tone, or fire with {fire} once it locks."
+msgstr ""
+
+#. placeholders: {slowdown}
+#: games/neon-rail/src/rules.rs
+msgid ""
+"Step in behind it once it passes your lane, or pulse with {slowdown}."
 msgstr ""
 
 #. one sentence of a longer line

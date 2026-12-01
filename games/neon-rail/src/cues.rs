@@ -10,6 +10,8 @@ pub const PRIORITY: &str = "neon-rail/traffic/priority";
 pub const UNSTABLE: &str = "neon-rail/traffic/unstable";
 pub const DEBRIS: &str = "neon-rail/hazard/debris";
 pub const DRONE: &str = "neon-rail/hazard/drone";
+pub const HUNTER: &str = "neon-rail/hazard/hunter";
+pub const CROSSING: &str = "neon-rail/traffic/crossing";
 pub const BLOCKADE: &str = "neon-rail/hazard/blockade";
 pub const REPAIR: &str = "neon-rail/pickup/repair";
 pub const SALVAGE: &str = "neon-rail/pickup/salvage";
@@ -24,6 +26,12 @@ pub const STRESS_WARNING: &str = "neon-rail/alert/stress_warning";
 pub const OVERLOAD: &str = "neon-rail/alert/overload_danger";
 pub const RECOVERY: &str = "neon-rail/alert/recovery";
 pub const BOOST_CHIME: &str = "neon-rail/alert/boost_chime";
+/// A hunter drone hops into a new lane, heard from that lane.
+pub const HUNTER_HOP: &str = "neon-rail/alert/hunter_hop";
+/// A hunter drone has locked on and stops following.
+pub const HUNTER_LOCK: &str = "neon-rail/alert/hunter_lock";
+/// A hunter drone sidestepped a shot.
+pub const HUNTER_DODGE: &str = "neon-rail/alert/hunter_dodge";
 
 // The skimmer and its tools.
 pub const SKIMMER: &str = "neon-rail/skimmer/hum";
@@ -82,6 +90,9 @@ pub enum Play {
     Loop,
     /// A loop, heard coming toward you down the center lane.
     Approach,
+    /// A loop, heard coming from the left, then sweeping across all three
+    /// lanes.
+    Sweep,
     Music,
 }
 
@@ -113,6 +124,11 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("Unstable vehicle", "A damaged vehicle. Stay out of its lane, boost through it, or shoot it with the rail gun. Even dodged, it spreads a little stress.", UNSTABLE, Play::Approach),
     e("Debris", "Incoming debris. Shift away before impact, or boost through it.", DEBRIS, Play::Approach),
     e("Drone", "A hostile drone. Shift away, boost through it, or fire the rail gun.", DRONE, Play::Approach),
+    e("Hunter drone", "A drone that follows your lane, then locks on just before it arrives. Shift out after its lock tone, boost through it, or fire the rail gun.", HUNTER, Play::Approach),
+    e("Hunter shift", "A hunter drone moved one lane, toward you.", HUNTER_HOP, Play::Once),
+    e("Lock tone", "A hunter drone locked on and stops following. Shift out now, or fire: a shot after the lock tone always hits.", HUNTER_LOCK, Play::Once),
+    e("Hunter sidestep", "A hunter drone dodged your shot and moved one lane over. It keeps hunting.", HUNTER_DODGE, Play::Once),
+    e("Crossing traffic", "Traffic sweeping across all three lanes, one after another. Be out of each lane as it passes, or step in behind it. A slowdown pulse lets it clear the rail.", CROSSING, Play::Sweep),
     e("Full blockade", "A barrier across all three lanes. Boost on the bright chime to breach it.", BLOCKADE, Play::Loop),
     e("Boost chime", "Boost now: a blockade arrives in under a second.", BOOST_CHIME, Play::Once),
     e("Repair pickup", "Restores hull when you are in its lane as it arrives.", REPAIR, Play::Approach),
