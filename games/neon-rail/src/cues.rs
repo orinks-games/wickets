@@ -36,6 +36,15 @@ pub const HUNTER_DODGE: &str = "neon-rail/alert/hunter_dodge";
 // The skimmer and its tools.
 pub const SKIMMER: &str = "neon-rail/skimmer/hum";
 pub const RATTLE: &str = "neon-rail/skimmer/rattle";
+/// The Interceptor's engine behind you: low and muffled, in its lane.
+pub const INTERCEPTOR_BEHIND: &str = "neon-rail/interceptor/behind";
+/// Its engine once it is ahead: clear and bright.
+pub const INTERCEPTOR_AHEAD: &str = "neon-rail/interceptor/ahead";
+pub const INTERCEPTOR_LOCK: &str = "neon-rail/interceptor/lock";
+pub const INTERCEPTOR_RAM: &str = "neon-rail/interceptor/ram";
+pub const INTERCEPTOR_HIT: &str = "neon-rail/interceptor/hit";
+pub const INTERCEPTOR_DOWN: &str = "neon-rail/interceptor/down";
+pub const INTERCEPTOR_GONE: &str = "neon-rail/interceptor/gone";
 pub const SHIFT: &str = "neon-rail/skimmer/shift";
 pub const EDGE: &str = "neon-rail/skimmer/edge";
 pub const BOOST: &str = "neon-rail/skimmer/boost";
@@ -130,6 +139,13 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("Lock tone", "A hunter drone locked on and stops following. Shift out now, or fire: a shot after the lock tone always hits.", HUNTER_LOCK, Play::Once),
     e("Hunter sidestep", "A hunter drone dodged your shot and moved one lane over. It keeps hunting.", HUNTER_DODGE, Play::Once),
     e("Crossing traffic", "Traffic sweeping across all three lanes, one after another. Be out of each lane as it passes, or step in behind it. A slowdown pulse lets it clear the rail.", CROSSING, Play::Sweep),
+    e("Interceptor behind", "Security's chase craft, behind you in a lane. It follows your shifts a beat late.", INTERCEPTOR_BEHIND, Play::Loop),
+    e("Interceptor lock", "The Interceptor locks on your lane. Shift out before the beeps end.", INTERCEPTOR_LOCK, Play::Once),
+    e("Interceptor surge", "The Interceptor surges to ram you. Shift out of its lane and it shoots past.", INTERCEPTOR_RAM, Play::Once),
+    e("Interceptor ahead", "The Interceptor is ahead of you. Fire now: the rail gun always locks on it.", INTERCEPTOR_AHEAD, Play::Loop),
+    e("Interceptor hit", "Your shot hit the Interceptor. It drops back behind you.", INTERCEPTOR_HIT, Play::Once),
+    e("Interceptor down", "The Interceptor is destroyed.", INTERCEPTOR_DOWN, Play::Once),
+    e("Interceptor gone", "The sector ended and the Interceptor broke off.", INTERCEPTOR_GONE, Play::Once),
     e("Full blockade", "A barrier across all three lanes. Boost on the bright chime to breach it.", BLOCKADE, Play::Loop),
     e("Boost chime", "Boost now: a blockade arrives in under a second.", BOOST_CHIME, Play::Once),
     e("Repair pickup", "Restores hull when you are in its lane as it arrives.", REPAIR, Play::Approach),

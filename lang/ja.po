@@ -49690,6 +49690,42 @@ msgid "A slowdown pulse lets it clear the rail."
 msgstr ""
 
 msgid ""
+"The Interceptor: Security's chase craft ends every Security intercept "
+"sector, a cold start's last sector, and every fifth sector of the endless "
+"rail. It sits behind you in a lane, its engine muffled, and follows your "
+"shifts a beat late. When it locks your lane, rising beeps play: shift out "
+"before they end. When its engine surges, shift out of its lane and it "
+"shoots past you. Once it is ahead, its engine turns clear and the rail gun "
+"always locks on it. Two hits bring it down. A slowdown pulse forces it "
+"ahead at any time. If the sector ends first, it breaks off."
+msgstr ""
+
+msgid ""
+"The Interceptor: Security's chase craft ends every Security intercept "
+"sector, a cold start's last sector, and every fifth sector of the endless "
+"rail."
+msgstr ""
+
+msgid ""
+"It sits behind you in a lane, its engine muffled, and follows your shifts a "
+"beat late."
+msgstr ""
+
+msgid ""
+"Once it is ahead, its engine turns clear and the rail gun always locks on "
+"it."
+msgstr ""
+
+msgid "Two hits bring it down."
+msgstr ""
+
+msgid "A slowdown pulse forces it ahead at any time."
+msgstr ""
+
+msgid "If the sector ends first, it breaks off."
+msgstr ""
+
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -50362,6 +50398,22 @@ msgid "Unlock it in the workshop from rank 3."
 msgstr ""
 
 msgid ""
+"Security intercept: no flow traffic and no pickups, hunter drones in pairs, "
+"heavy blockers two abreast, and the Interceptor at the end, paying two and "
+"a half times the bonus. It opens with Security's last log, and every cold "
+"start offers it."
+msgstr ""
+
+msgid ""
+"Security intercept: no flow traffic and no pickups, hunter drones in pairs, "
+"heavy blockers two abreast, and the Interceptor at the end, paying two and "
+"a half times the bonus."
+msgstr ""
+
+msgid "It opens with Security's last log, and every cold start offers it."
+msgstr ""
+
+msgid ""
 "Upgrades stay fitted for the rest of the run: shield plating, boost coils, "
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
@@ -50530,13 +50582,14 @@ msgid ""
 "reach extraction, while later ones open one per run as you gather intel "
 "fragments. Each side strand unlocks one log per run from a specific style "
 "of play: the unions from salvage stretches, the hunters from standard "
-"rushes, security from ambush corridors, the weather service from the storm "
-"rail, the signal from data relays, the Black box from lost runs, the deep "
-"rail from endless rail depth, the hangar from your own record, and Origin "
-"from extractions after finishing the data core. The Blackout Convoy event "
-"log opens once you complete a monthly Black Sky event. Logs found mid-run "
-"pause the rail while they play; the rest appear at the debrief and in the "
-"archive on the title menu, where every strand explains how it unlocks."
+"rushes, security from ambush corridors, the intercept from Security "
+"intercept and the Interceptor, the weather service from the storm rail, the "
+"signal from data relays, the Black box from lost runs, the deep rail from "
+"endless rail depth, the hangar from your own record, and Origin from "
+"extractions after finishing the data core. The Blackout Convoy event log "
+"opens once you complete a monthly Black Sky event. Logs found mid-run pause "
+"the rail while they play; the rest appear at the debrief and in the archive "
+"on the title menu, where every strand explains how it unlocks."
 msgstr ""
 
 msgid "The story archive is grouped into strands."
@@ -50551,10 +50604,11 @@ msgstr ""
 msgid ""
 "Each side strand unlocks one log per run from a specific style of play: the "
 "unions from salvage stretches, the hunters from standard rushes, security "
-"from ambush corridors, the weather service from the storm rail, the signal "
-"from data relays, the Black box from lost runs, the deep rail from endless "
-"rail depth, the hangar from your own record, and Origin from extractions "
-"after finishing the data core."
+"from ambush corridors, the intercept from Security intercept and the "
+"Interceptor, the weather service from the storm rail, the signal from data "
+"relays, the Black box from lost runs, the deep rail from endless rail "
+"depth, the hangar from your own record, and Origin from extractions after "
+"finishing the data core."
 msgstr ""
 
 msgid ""
@@ -50916,6 +50970,22 @@ msgstr ""
 msgid "Opening the Neon Rail challenge."
 msgstr "Neon Railのチャレンジを開きます。"
 
+msgid "behind"
+msgstr ""
+
+#. placeholders: {place}, {name}
+msgid "Interceptor {place}, {name}."
+msgstr ""
+
+msgid "Interceptor hit."
+msgstr ""
+
+msgid "Rammed."
+msgstr ""
+
+msgid "Interceptor down."
+msgstr ""
+
 msgid "Lane shift"
 msgstr "レーン移動"
 
@@ -51016,6 +51086,52 @@ msgid ""
 "Traffic sweeping across all three lanes, one after another. Be out of each "
 "lane as it passes, or step in behind it. A slowdown pulse lets it clear the "
 "rail."
+msgstr ""
+
+msgid "Interceptor behind"
+msgstr ""
+
+msgid ""
+"Security's chase craft, behind you in a lane. It follows your shifts a beat "
+"late."
+msgstr ""
+
+msgid "Interceptor lock"
+msgstr ""
+
+msgid "The Interceptor locks on your lane. Shift out before the beeps end."
+msgstr ""
+
+msgid "Interceptor surge"
+msgstr ""
+
+msgid ""
+"The Interceptor surges to ram you. Shift out of its lane and it shoots past."
+msgstr ""
+
+msgid "Interceptor ahead"
+msgstr ""
+
+msgid ""
+"The Interceptor is ahead of you. Fire now: the rail gun always locks on it."
+msgstr ""
+
+msgid "Interceptor hit"
+msgstr ""
+
+msgid "Your shot hit the Interceptor. It drops back behind you."
+msgstr ""
+
+msgid "Interceptor down"
+msgstr ""
+
+msgid "The Interceptor is destroyed."
+msgstr ""
+
+msgid "Interceptor gone"
+msgstr ""
+
+msgid "The sector ended and the Interceptor broke off."
 msgstr ""
 
 msgid ""
@@ -52384,6 +52500,50 @@ msgstr ""
 msgid "{sentence_start} lets it clear the rail."
 msgstr ""
 
+msgid "Interceptor"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It sits behind you in a lane, and you hear its muffled engine there."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It takes 2 hits."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Once it is ahead, its engine turns clear: fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The Interceptor."
+msgstr ""
+
+#. placeholders: {fire}, {sentence_start}
+msgid ""
+"The Interceptor. It sits behind you in a lane, and you hear its muffled "
+"engine there. When it locks your lane, rising beeps play: shift out before "
+"they end. When its engine surges, shift out of its lane and it shoots past "
+"you. Once it is ahead, its engine turns clear: fire with {fire}. It takes 2 "
+"hits. {sentence_start} forces it ahead at any time."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"When it locks your lane, rising beeps play: shift out before they end."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"When its engine surges, shift out of its lane and it shoots past you."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} forces it ahead at any time."
+msgstr ""
+
 msgid "Run abandoned."
 msgstr "プレイを中止しました。"
 
@@ -52417,6 +52577,9 @@ msgstr "脱出のスプリント"
 msgid "Evacuation convoy"
 msgstr "避難車列"
 
+msgid "Security intercept"
+msgstr ""
+
 msgid "scripted"
 msgstr ""
 
@@ -52436,6 +52599,9 @@ msgid "extraction"
 msgstr ""
 
 msgid "convoy"
+msgstr ""
+
+msgid "intercept"
 msgstr ""
 
 msgid "The fixed corridor."
@@ -52474,6 +52640,11 @@ msgid ""
 "Evacuation trains run as priority traffic among hunters and debris. Sector "
 "bonus one and a quarter times."
 msgstr "ハンターと残骸の間を、避難列車が優先車両として走ります。セクターボーナスは一倍と四分の一。"
+
+msgid ""
+"No flow and no pickups. Hunters in pairs, then the Interceptor. Sector "
+"bonus two and a half times."
+msgstr ""
 
 msgid ""
 "Lighter traffic, mostly flow and priority. Recovers a radio fragment."
@@ -53051,6 +53222,43 @@ msgstr "セクターの終わりまで{seconds}。"
 #. placeholders: {score}, {multiplier}
 msgid "Score {score}, multiplier {multiplier}."
 msgstr "スコア{score}、倍率{multiplier}。"
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Fire now with {fire}."
+msgstr ""
+
+#. placeholders: {status}, {fire}
+msgid "{status} Fire now with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Shift out of its lane."
+msgstr ""
+
+#. placeholders: {status}
+msgid "{status} Shift out of its lane."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Shift out when it locks or surges."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} forces it ahead."
+msgstr ""
+
+#. placeholders: {status}
+#. one sentence of a longer line
+msgid "{status} Shift out when it locks or surges."
+msgstr ""
+
+#. placeholders: {status}, {sentence_start}
+msgid ""
+"{status} Shift out when it locks or surges. {sentence_start} forces it "
+"ahead."
+msgstr ""
 
 msgid "Corridor clear for now."
 msgstr "今のところ回廊は空いています。"
@@ -53975,6 +54183,13 @@ msgid ""
 "The partition gates are open for ninety seconds. Get the trains through."
 msgstr "区画ゲートが九十秒間開いています。列車を通しましょう。"
 
+msgid "Security has cleared the rail for you. Hunters in pairs."
+msgstr ""
+
+msgid ""
+"Operator Nine's own sector. The traffic is gone, and the drones are not."
+msgstr ""
+
 msgid "The corridor."
 msgstr "回廊。"
 
@@ -53986,6 +54201,9 @@ msgstr "セクター{index}。"
 #. placeholders: {index}, {name}
 msgid "Sector {index}. {name}"
 msgstr "セクター{index}。{name}"
+
+msgid " The Interceptor waits at the end."
+msgstr ""
 
 msgid "Stolen Skimmer"
 msgstr "盗まれたスキマー"
@@ -54162,6 +54380,9 @@ msgid ""
 "Clear the storm rail once. Needs Storm charts, except in a cold start."
 msgstr "嵐のレールを一回クリアする。コールドスタート以外ではストームチャートが必要。"
 
+msgid "Clear Security intercept once. It opens with Security's last report."
+msgstr ""
+
 #. placeholders: {name}
 msgid "Clear the {name} once."
 msgstr "{name}を一回クリアする。"
@@ -54205,6 +54426,13 @@ msgstr "データコアのログ12個をすべて回収し、もう一度脱出�
 #. placeholders: {n}
 msgid "Recover all 12 data core logs, then reach extraction {n} more times."
 msgstr "データコアのログ12個をすべて回収し、さらに{n}回脱出する。"
+
+msgid "Shoot down the Interceptor."
+msgstr ""
+
+#. placeholders: {n}
+msgid "Shoot down the Interceptor {n} times."
+msgstr ""
 
 msgid ""
 "Story. You are a rogue courier-pilot in a stolen combat skimmer. Black Sky "
@@ -54536,6 +54764,79 @@ msgid ""
 "was filed before sortie 42, and no answer has been received."
 msgstr ""
 "再発行された命令の署名を、この部署が毎月処理する避難の時刻表と照合した。すべて一致した。出撃42の前に確認の要請を出したが、返答はまだない。"
+
+msgid "Intercept"
+msgstr ""
+
+msgid ""
+"Operator Nine's reports from Security intercept, where the desk flies its "
+"own craft."
+msgstr ""
+
+msgid "Rail Cleared"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 43: The eastern artery was emptied of traffic for "
+"this sortie, at this desk's request. No hauler and no commuter was within 2 "
+"kilometres of the core. The Interceptor was flown from this desk, not from "
+"the rack."
+msgstr ""
+
+msgid ""
+"The request for confirmation filed before sortie 42 has still not been "
+"answered. Until it is, no round from this desk lands near a carriage of "
+"people. The rail was cleared so that nothing on it could be called a "
+"mistake."
+msgstr ""
+
+msgid "Craft Lost"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 44: The Interceptor was lost to the skimmer's rail "
+"gun at the end of the cleared artery. For 2 seconds before the round, its "
+"camera held the skimmer's cockpit. 1 pilot, no transit code, hands steady "
+"on the stick."
+msgstr ""
+
+msgid ""
+"A replacement craft was on the rack within the hour, signed out to this "
+"desk before this desk asked for one. The signature on the order is the one "
+"from the evacuation schedule. Whoever signs both expects this desk to keep "
+"flying."
+msgstr ""
+
+msgid "This Desk's Code"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 47: The evacuation schedules this desk clears each "
+"month were pulled for the last 2 years. Every one carries this desk's code "
+"beside the signature. This desk has never cleared a schedule it was shown."
+msgstr ""
+
+msgid ""
+"So the record says Operator Nine approved every train that left the eastern "
+"districts, and every pardon that came with it. If the core is destroyed, "
+"that record is the only one left. Sortie 48 is scheduled for tonight."
+msgstr ""
+
+msgid "Sortie 50"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 50: The artery is cleared as usual, and the "
+"Interceptor stays on its rack. This report goes out on the hunt channel "
+"instead of the desk line, unsigned. Sable will know whose it is."
+msgstr ""
+
+msgid ""
+"This desk's code is now on a schedule for a train out of the eastern "
+"districts, departing at the next stand down. No other operator has been "
+"named for this desk. The core keeps the only copy of the truth, so do not "
+"let them take it."
+msgstr ""
 
 msgid "Weather service"
 msgstr "気象局"

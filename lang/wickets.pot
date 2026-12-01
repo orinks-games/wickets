@@ -24212,7 +24212,7 @@ msgstr ""
 msgid "right here"
 msgstr ""
 
-#: games/firefly-meadow/src/rules.rs
+#: games/firefly-meadow/src/rules.rs games/neon-rail/src/chase.rs
 msgid "ahead"
 msgstr ""
 
@@ -61834,6 +61834,49 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
+"The Interceptor: Security's chase craft ends every Security intercept "
+"sector, a cold start's last sector, and every fifth sector of the endless "
+"rail. It sits behind you in a lane, its engine muffled, and follows your "
+"shifts a beat late. When it locks your lane, rising beeps play: shift out "
+"before they end. When its engine surges, shift out of its lane and it "
+"shoots past you. Once it is ahead, its engine turns clear and the rail gun "
+"always locks on it. Two hits bring it down. A slowdown pulse forces it "
+"ahead at any time. If the sector ends first, it breaks off."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"The Interceptor: Security's chase craft ends every Security intercept "
+"sector, a cold start's last sector, and every fifth sector of the endless "
+"rail."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"It sits behind you in a lane, its engine muffled, and follows your shifts a "
+"beat late."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Once it is ahead, its engine turns clear and the rail gun always locks on "
+"it."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "Two hits bring it down."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "A slowdown pulse forces it ahead at any time."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "If the sector ends first, it breaks off."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -62650,6 +62693,25 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
+"Security intercept: no flow traffic and no pickups, hunter drones in pairs, "
+"heavy blockers two abreast, and the Interceptor at the end, paying two and "
+"a half times the bonus. It opens with Security's last log, and every cold "
+"start offers it."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Security intercept: no flow traffic and no pickups, hunter drones in pairs, "
+"heavy blockers two abreast, and the Interceptor at the end, paying two and "
+"a half times the bonus."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "It opens with Security's last log, and every cold start offers it."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
 "Upgrades stay fitted for the rest of the run: shield plating, boost coils, "
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
@@ -62847,13 +62909,14 @@ msgid ""
 "reach extraction, while later ones open one per run as you gather intel "
 "fragments. Each side strand unlocks one log per run from a specific style "
 "of play: the unions from salvage stretches, the hunters from standard "
-"rushes, security from ambush corridors, the weather service from the storm "
-"rail, the signal from data relays, the Black box from lost runs, the deep "
-"rail from endless rail depth, the hangar from your own record, and Origin "
-"from extractions after finishing the data core. The Blackout Convoy event "
-"log opens once you complete a monthly Black Sky event. Logs found mid-run "
-"pause the rail while they play; the rest appear at the debrief and in the "
-"archive on the title menu, where every strand explains how it unlocks."
+"rushes, security from ambush corridors, the intercept from Security "
+"intercept and the Interceptor, the weather service from the storm rail, the "
+"signal from data relays, the Black box from lost runs, the deep rail from "
+"endless rail depth, the hangar from your own record, and Origin from "
+"extractions after finishing the data core. The Blackout Convoy event log "
+"opens once you complete a monthly Black Sky event. Logs found mid-run pause "
+"the rail while they play; the rest appear at the debrief and in the archive "
+"on the title menu, where every strand explains how it unlocks."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -62871,10 +62934,11 @@ msgstr ""
 msgid ""
 "Each side strand unlocks one log per run from a specific style of play: the "
 "unions from salvage stretches, the hunters from standard rushes, security "
-"from ambush corridors, the weather service from the storm rail, the signal "
-"from data relays, the Black box from lost runs, the deep rail from endless "
-"rail depth, the hangar from your own record, and Origin from extractions "
-"after finishing the data core."
+"from ambush corridors, the intercept from Security intercept and the "
+"Interceptor, the weather service from the storm rail, the signal from data "
+"relays, the Black box from lost runs, the deep rail from endless rail "
+"depth, the hangar from your own record, and Origin from extractions after "
+"finishing the data core."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -63310,6 +63374,27 @@ msgstr ""
 msgid "Opening the Neon Rail challenge."
 msgstr ""
 
+#: games/neon-rail/src/chase.rs
+msgid "behind"
+msgstr ""
+
+#. placeholders: {place}, {name}
+#: games/neon-rail/src/chase.rs
+msgid "Interceptor {place}, {name}."
+msgstr ""
+
+#: games/neon-rail/src/chase.rs
+msgid "Interceptor hit."
+msgstr ""
+
+#: games/neon-rail/src/chase.rs
+msgid "Rammed."
+msgstr ""
+
+#: games/neon-rail/src/chase.rs
+msgid "Interceptor down."
+msgstr ""
+
 #: games/neon-rail/src/cues.rs
 msgid "Lane shift"
 msgstr ""
@@ -63438,6 +63523,66 @@ msgid ""
 "Traffic sweeping across all three lanes, one after another. Be out of each "
 "lane as it passes, or step in behind it. A slowdown pulse lets it clear the "
 "rail."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Interceptor behind"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"Security's chase craft, behind you in a lane. It follows your shifts a beat "
+"late."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Interceptor lock"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "The Interceptor locks on your lane. Shift out before the beeps end."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Interceptor surge"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"The Interceptor surges to ram you. Shift out of its lane and it shoots past."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Interceptor ahead"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid ""
+"The Interceptor is ahead of you. Fire now: the rail gun always locks on it."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Interceptor hit"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Your shot hit the Interceptor. It drops back behind you."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Interceptor down"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "The Interceptor is destroyed."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Interceptor gone"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "The sector ended and the Interceptor broke off."
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
@@ -65130,6 +65275,59 @@ msgid "{sentence_start} lets it clear the rail."
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
+msgid "Interceptor"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "It sits behind you in a lane, and you hear its muffled engine there."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "It takes 2 hits."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Once it is ahead, its engine turns clear: fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "The Interceptor."
+msgstr ""
+
+#. placeholders: {fire}, {sentence_start}
+#: games/neon-rail/src/rules.rs
+msgid ""
+"The Interceptor. It sits behind you in a lane, and you hear its muffled "
+"engine there. When it locks your lane, rising beeps play: shift out before "
+"they end. When its engine surges, shift out of its lane and it shoots past "
+"you. Once it is ahead, its engine turns clear: fire with {fire}. It takes 2 "
+"hits. {sentence_start} forces it ahead at any time."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs games/neon-rail/help.md
+msgid ""
+"When it locks your lane, rising beeps play: shift out before they end."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs games/neon-rail/help.md
+msgid ""
+"When its engine surges, shift out of its lane and it shoots past you."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "{sentence_start} forces it ahead at any time."
+msgstr ""
+
+#: games/neon-rail/src/rules.rs
 msgid "Run abandoned."
 msgstr ""
 
@@ -65174,6 +65372,10 @@ msgid "Evacuation convoy"
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
+msgid "Security intercept"
+msgstr ""
+
+#: games/neon-rail/src/rules.rs
 msgid "scripted"
 msgstr ""
 
@@ -65199,6 +65401,10 @@ msgstr ""
 
 #: games/neon-rail/src/rules.rs
 msgid "convoy"
+msgstr ""
+
+#: games/neon-rail/src/rules.rs games/neon-rail/src/strands.rs
+msgid "intercept"
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
@@ -65245,6 +65451,12 @@ msgstr ""
 msgid ""
 "Evacuation trains run as priority traffic among hunters and debris. Sector "
 "bonus one and a quarter times."
+msgstr ""
+
+#: games/neon-rail/src/rules.rs
+msgid ""
+"No flow and no pickups. Hunters in pairs, then the Interceptor. Sector "
+"bonus two and a half times."
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
@@ -65987,6 +66199,51 @@ msgstr ""
 #. placeholders: {score}, {multiplier}
 #: games/neon-rail/src/rules.rs
 msgid "Score {score}, multiplier {multiplier}."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Fire now with {fire}."
+msgstr ""
+
+#. placeholders: {status}, {fire}
+#: games/neon-rail/src/rules.rs
+msgid "{status} Fire now with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Shift out of its lane."
+msgstr ""
+
+#. placeholders: {status}
+#: games/neon-rail/src/rules.rs
+msgid "{status} Shift out of its lane."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Shift out when it locks or surges."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "{sentence_start} forces it ahead."
+msgstr ""
+
+#. placeholders: {status}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "{status} Shift out when it locks or surges."
+msgstr ""
+
+#. placeholders: {status}, {sentence_start}
+#: games/neon-rail/src/rules.rs
+msgid ""
+"{status} Shift out when it locks or surges. {sentence_start} forces it "
+"ahead."
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
@@ -67096,6 +67353,15 @@ msgid ""
 msgstr ""
 
 #: games/neon-rail/src/script.rs
+msgid "Security has cleared the rail for you. Hunters in pairs."
+msgstr ""
+
+#: games/neon-rail/src/script.rs
+msgid ""
+"Operator Nine's own sector. The traffic is gone, and the drones are not."
+msgstr ""
+
+#: games/neon-rail/src/script.rs
 msgid "The corridor."
 msgstr ""
 
@@ -67108,6 +67374,10 @@ msgstr ""
 #. placeholders: {index}, {name}
 #: games/neon-rail/src/script.rs
 msgid "Sector {index}. {name}"
+msgstr ""
+
+#: games/neon-rail/src/script.rs
+msgid " The Interceptor waits at the end."
 msgstr ""
 
 #: games/neon-rail/src/story.rs
@@ -67322,6 +67592,10 @@ msgid ""
 "Clear the storm rail once. Needs Storm charts, except in a cold start."
 msgstr ""
 
+#: games/neon-rail/src/story.rs
+msgid "Clear Security intercept once. It opens with Security's last report."
+msgstr ""
+
 #. placeholders: {name}
 #: games/neon-rail/src/story.rs
 msgid "Clear the {name} once."
@@ -67375,6 +67649,15 @@ msgstr ""
 #. placeholders: {n}
 #: games/neon-rail/src/story.rs
 msgid "Recover all 12 data core logs, then reach extraction {n} more times."
+msgstr ""
+
+#: games/neon-rail/src/story.rs
+msgid "Shoot down the Interceptor."
+msgstr ""
+
+#. placeholders: {n}
+#: games/neon-rail/src/story.rs
+msgid "Shoot down the Interceptor {n} times."
 msgstr ""
 
 #: games/neon-rail/src/story.rs
@@ -67741,6 +68024,93 @@ msgid ""
 "Signatures on the reissued order were checked against the evacuation "
 "schedule this desk clears each month. All match. A request for confirmation "
 "was filed before sortie 42, and no answer has been received."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid "Intercept"
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"Operator Nine's reports from Security intercept, where the desk flies its "
+"own craft."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid "Rail Cleared"
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"Operator Nine, sortie 43: The eastern artery was emptied of traffic for "
+"this sortie, at this desk's request. No hauler and no commuter was within 2 "
+"kilometres of the core. The Interceptor was flown from this desk, not from "
+"the rack."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"The request for confirmation filed before sortie 42 has still not been "
+"answered. Until it is, no round from this desk lands near a carriage of "
+"people. The rail was cleared so that nothing on it could be called a "
+"mistake."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid "Craft Lost"
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"Operator Nine, sortie 44: The Interceptor was lost to the skimmer's rail "
+"gun at the end of the cleared artery. For 2 seconds before the round, its "
+"camera held the skimmer's cockpit. 1 pilot, no transit code, hands steady "
+"on the stick."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"A replacement craft was on the rack within the hour, signed out to this "
+"desk before this desk asked for one. The signature on the order is the one "
+"from the evacuation schedule. Whoever signs both expects this desk to keep "
+"flying."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid "This Desk's Code"
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"Operator Nine, sortie 47: The evacuation schedules this desk clears each "
+"month were pulled for the last 2 years. Every one carries this desk's code "
+"beside the signature. This desk has never cleared a schedule it was shown."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"So the record says Operator Nine approved every train that left the eastern "
+"districts, and every pardon that came with it. If the core is destroyed, "
+"that record is the only one left. Sortie 48 is scheduled for tonight."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid "Sortie 50"
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"Operator Nine, sortie 50: The artery is cleared as usual, and the "
+"Interceptor stays on its rack. This report goes out on the hunt channel "
+"instead of the desk line, unsigned. Sable will know whose it is."
+msgstr ""
+
+#: games/neon-rail/src/strands.rs
+msgid ""
+"This desk's code is now on a schedule for a train out of the eastern "
+"districts, departing at the next stand down. No other operator has been "
+"named for this desk. The core keeps the only copy of the truth, so do not "
+"let them take it."
 msgstr ""
 
 #: games/neon-rail/src/strands.rs

@@ -102,6 +102,45 @@ pub const STRANDS: &[Strand] = &[
         ],
     },
     Strand {
+        id: "intercept",
+        name: "Intercept",
+        blurb: "Operator Nine's reports from Security intercept, where the desk flies its own craft.",
+        logs: &[
+            StrandLog {
+                title: "Rail Cleared",
+                pages: &[
+                    "Operator Nine, sortie 43: The eastern artery was emptied of traffic for this sortie, at this desk's request. No hauler and no commuter was within 2 kilometres of the core. The Interceptor was flown from this desk, not from the rack.",
+                    "The request for confirmation filed before sortie 42 has still not been answered. Until it is, no round from this desk lands near a carriage of people. The rail was cleared so that nothing on it could be called a mistake.",
+                ],
+                unlock: Unlock::RouteClears(Route::Intercept, 1),
+            },
+            StrandLog {
+                title: "Craft Lost",
+                pages: &[
+                    "Operator Nine, sortie 44: The Interceptor was lost to the skimmer's rail gun at the end of the cleared artery. For 2 seconds before the round, its camera held the skimmer's cockpit. 1 pilot, no transit code, hands steady on the stick.",
+                    "A replacement craft was on the rack within the hour, signed out to this desk before this desk asked for one. The signature on the order is the one from the evacuation schedule. Whoever signs both expects this desk to keep flying.",
+                ],
+                unlock: Unlock::Interceptors(1),
+            },
+            StrandLog {
+                title: "This Desk's Code",
+                pages: &[
+                    "Operator Nine, sortie 47: The evacuation schedules this desk clears each month were pulled for the last 2 years. Every one carries this desk's code beside the signature. This desk has never cleared a schedule it was shown.",
+                    "So the record says Operator Nine approved every train that left the eastern districts, and every pardon that came with it. If the core is destroyed, that record is the only one left. Sortie 48 is scheduled for tonight.",
+                ],
+                unlock: Unlock::RouteClears(Route::Intercept, 3),
+            },
+            StrandLog {
+                title: "Sortie 50",
+                pages: &[
+                    "Operator Nine, sortie 50: The artery is cleared as usual, and the Interceptor stays on its rack. This report goes out on the hunt channel instead of the desk line, unsigned. Sable will know whose it is.",
+                    "This desk's code is now on a schedule for a train out of the eastern districts, departing at the next stand down. No other operator has been named for this desk. The core keeps the only copy of the truth, so do not let them take it.",
+                ],
+                unlock: Unlock::RouteClears(Route::Intercept, 6),
+            },
+        ],
+    },
+    Strand {
         id: "storm",
         name: "Weather service",
         blurb: "Bulletins still going out from the dark eastern districts, over the storm rail.",

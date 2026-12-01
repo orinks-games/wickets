@@ -197,6 +197,17 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
             (Repair, 0.6),
             (Blockade, 0.5),
         ],
+        // Traffic is diverted: nothing that eases stress but clean play.
+        // Its blockades are placed, not drawn.
+        Route::Intercept => &[
+            (Drone, 3.5),
+            (HeavyBlocker, 2.0),
+            (Debris, 2.0),
+            (Unstable, 1.5),
+            (FastPasser, 1.5),
+            (Crossing, 1.0),
+            (Priority, 0.8),
+        ],
         Route::Extraction => &[
             (Flow, 1.5),
             (Crossing, 1.2),
@@ -236,6 +247,7 @@ fn pacing(route: Route) -> (f64, f64) {
         Route::Ambush => (0.95, 0.95),
         Route::Extraction => (0.85, 0.9),
         Route::Convoy => (1.05, 1.0),
+        Route::Intercept => (1.0, 0.95),
         Route::Standard | Route::Scripted => (1.0, 1.0),
     }
 }
@@ -287,14 +299,25 @@ fn briefing(route: Route, pick: u32) -> &'static str {
             "Hunters shadow the convoy through the dark districts. Every train you clear is a carriage of people out.",
             "The partition gates are open for ninety seconds. Get the trains through.",
         ],
+        Route::Intercept => &[
+            "Security has cleared the rail for you. Hunters in pairs.",
+            "Operator Nine's own sector. The traffic is gone, and the drones are not.",
+        ],
         Route::Scripted => &["The corridor."],
     };
     lines[pick as usize % lines.len()]
 }
 
 /// Builds sector `index` along `route` from `start`, adding its events to
-/// the run. Gives the sector's end, name and briefing.
-pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, String, String) {
+/// the run. Gives the sector's end, name and briefing. A sector that ends
+/// with the Interceptor's `chase` gets its chase after this end.
+pub fn generate(
+    run: &mut Run,
+    index: usize,
+    start: f64,
+    route: Route,
+    chase: bool,
+) -> (f64, String, String) {
     // Difficulty climbs with every sector. Past the sixth or so (the
     // endless rail) it keeps climbing, more slowly, toward a floor a
     // practised ear can still read.
@@ -325,6 +348,17 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
     let mut spawn = start + 3.0;
     let mut last_resolve = start;
     let mut last_blockade = f64::NEG_INFINITY;
+    let intercept = route == Route::Intercept;
+    // Security intercept's blockades: two, or three on a long sector.
+    let mut blockades: Vec<f64> = if intercept && !no_boost {
+        let n = if length > 40.0 { 3 } else { 2 };
+        (1..=n)
+            .map(|i| start + length * i as f64 / (n + 1) as f64)
+            .collect()
+    } else {
+        Vec::new()
+    };
+    blockades.reverse();
     loop {
         let mut roll = run.rng().unit() * total;
         let mut kind = table[0].0;
@@ -335,24 +369,38 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
             }
             roll -= w;
         }
+        if blockades.last().is_some_and(|&at| spawn >= at) {
+            blockades.pop();
+            kind = Blockade;
+        }
         if kind == Blockade && spawn - last_blockade < BOOST_COOLDOWN + 2.0 {
-            kind = Flow;
+            kind = if intercept { Debris } else { Flow };
         }
         if kind == Blockade && no_boost {
             kind = HeavyBlocker;
         }
         // Crossing traffic comes from the third sector on.
         if kind == Crossing && level < 2 {
-            kind = Flow;
+            kind = if intercept { Debris } else { Flow };
         }
         // From the third sector, and anywhere on an ambush, some drones
-        // are hunters.
-        if kind == Drone && (level >= 2 || route == Route::Ambush) {
-            let share = if route == Route::Ambush { 0.5 } else { 0.35 };
+        // are hunters. On Security intercept, all of them.
+        if kind == Drone && (level >= 2 || route == Route::Ambush || intercept) {
+            let share = match route {
+                Route::Intercept => 1.0,
+                Route::Ambush => 0.5,
+                _ => 0.35,
+            };
             if run.rng().unit() < share {
                 kind = Hunter;
             }
         }
+        // Hunters come in pairs, and heavy blockers two abreast, on
+        // Security intercept: the second arrives this much later.
+        let pair = match kind {
+            Hunter if intercept => 1.0,
+            _ => 0.0,
+        };
         let mut approach = (base_approach(kind) * warn).max(shortest);
         // What must stay clear before the arrival: for crossing traffic,
         // its whole sweep.
@@ -370,7 +418,7 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
             spawn += last_resolve + 0.95 - (resolve - lead);
             resolve = spawn + approach;
         }
-        if resolve > end - 0.6 {
+        if resolve + pair > end - 0.6 {
             break;
         }
         let lane = match kind {
@@ -396,13 +444,28 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
             last_blockade = spawn;
         }
         if kind == Hunter {
-            // One hunter in four sidesteps an early shot.
-            let dodger = run.rng().below(4) == 0;
+            // One hunter in four sidesteps an early shot; on Security
+            // intercept, one in two.
+            let odds = if intercept { 2 } else { 4 };
+            let dodger = run.rng().below(odds) == 0;
             run.push_hunter(spawn, lane, approach, dodger);
+            if pair > 0.0 {
+                let other = Lane::from_index(
+                    (lane.index().unwrap_or(1) + 1 + run.rng().below(2) as usize) % 3,
+                );
+                let dodger = run.rng().below(odds) == 0;
+                run.push_hunter(spawn + pair, other, approach, dodger);
+            }
+        } else if kind == HeavyBlocker && intercept {
+            // Two abreast, with `lane` the one left open.
+            let open = lane.index().unwrap_or(1);
+            for l in (0..3).filter(|&l| l != open) {
+                run.push_event(spawn, kind, Lane::from_index(l), value, approach);
+            }
         } else {
             run.push_event(spawn, kind, lane, value, approach);
         }
-        last_resolve = resolve;
+        last_resolve = resolve + pair;
         spawn += gap * (0.8 + 0.45 * run.rng().unit());
     }
     if route == Route::Extraction
@@ -415,5 +478,9 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
 
     let pick = run.rng().below(8);
     let name = format!("Sector {}. {}", index + 1, route.name());
-    (end, name, briefing(route, pick).to_string())
+    let mut text = briefing(route, pick).to_string();
+    if chase {
+        text.push_str(" The Interceptor waits at the end.");
+    }
+    (end, name, text)
 }

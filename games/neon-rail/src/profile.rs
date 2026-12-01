@@ -67,6 +67,8 @@ pub struct Profile {
     pub met: Vec<String>,
     /// The furthest sector reached in a cold start.
     pub best_cold_sector: u32,
+    /// Interceptors shot down, lifetime.
+    pub interceptors: u32,
 }
 
 /// A permanent part from the workshop.
@@ -422,11 +424,22 @@ impl Profile {
         s
     }
 
+    /// Whether Security intercept is open: Security's last sortie report
+    /// is recovered. A cold start offers it anyway.
+    pub fn intercept_open(&self) -> bool {
+        let Some(security) = STRANDS.iter().find(|s| s.id == "security") else {
+            return false;
+        };
+        let last = strand_key(security.id, security.logs.len().saturating_sub(1));
+        self.recovered.contains(&last)
+    }
+
     /// The routes the pilot may be offered.
     pub fn routes(&self) -> Vec<Route> {
         Route::CHOOSABLE
             .into_iter()
             .filter(|r| *r != Route::Storm || self.owns("storm"))
+            .filter(|r| *r != Route::Intercept || self.intercept_open())
             .collect()
     }
 
@@ -748,6 +761,7 @@ pub fn debrief_at(p: &mut Profile, run: &Run, story_before: usize, pace: Pace) -
 
     let had_ace = p.ace_gunner();
     p.kills += run.stats.kills as u64;
+    p.interceptors += run.stats.interceptors;
     if !had_ace && p.ace_gunner() {
         unlocks.push("Ace gunner licence earned: the rail gun cools faster.".to_string());
     }

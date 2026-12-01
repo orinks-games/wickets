@@ -16,7 +16,7 @@ use parlor_core::{
 use crate::cues;
 use crate::profile::{debrief_at, Debrief, Profile};
 use crate::rules::{
-    Engine, Keys, Kind, Lane, Loadout, Mode, Note, Phase, Pressure, Route, Run, Upgrade,
+    Chase, Engine, Keys, Kind, Lane, Loadout, Mode, Note, Phase, Pressure, Route, Run, Upgrade,
 };
 use crate::story::{launch_text, LOGS};
 use crate::{HELP, ID};
@@ -31,6 +31,12 @@ pub const APPROACH_DISTANCE: f32 = 6.0;
 pub fn lane_x(lane: usize) -> f32 {
     (lane as f32 - 1.0) * LANE_SPACING
 }
+
+/// How far behind the skimmer the Interceptor shadows it. Hearken muffles
+/// a sound behind the listener, so it reads as behind as well as by side.
+pub const BEHIND_DISTANCE: f32 = -3.0;
+/// How far ahead it runs once it has shot past.
+pub const AHEAD_DISTANCE: f32 = 4.0;
 
 /// Where a sound in `lane` is, `y` metres ahead.
 fn lane_pos(lane: Lane, y: f32) -> Option<Vec3> {
@@ -296,6 +302,8 @@ pub struct RunScreen {
     /// The skimmer's engine: its hum, pitched for its state, and the
     /// rattle a strained hull adds.
     engine: EngineSound,
+    /// The Interceptor's engine, behind or ahead, and which.
+    chase_sound: Option<(Sound, &'static str)>,
 }
 
 /// The skimmer's engine sound, following [`Engine`].
@@ -403,6 +411,10 @@ impl RunScreen {
                 .into_iter()
                 .filter(|k| !profile.met.iter().any(|m| m == k.name()))
                 .collect();
+            run.chase_unmet = !profile
+                .met
+                .iter()
+                .any(|m| m == crate::rules::INTERCEPTOR_MET);
         }
         profile.runs_started += 1;
         profile.save(ctx);
@@ -422,6 +434,7 @@ impl RunScreen {
             fire_waiting: false,
             director: None,
             engine: EngineSound::default(),
+            chase_sound: None,
         }
     }
 
@@ -448,6 +461,7 @@ impl RunScreen {
             fire_waiting: false,
             director: None,
             engine: EngineSound::default(),
+            chase_sound: None,
         }
     }
 
@@ -462,6 +476,9 @@ impl RunScreen {
         }
         self.score.stop(ctx);
         self.engine.stop(ctx);
+        if let Some((sound, _)) = self.chase_sound.take() {
+            ctx.audio.stop(sound, 60);
+        }
     }
 
     /// The score's levels for tests: each stem's key and volume.
@@ -562,6 +579,19 @@ impl RunScreen {
                         steps.push(crate::rules::meet_text(kind, &k));
                     }
                 }
+                Note::Chase(state, lane) => {
+                    Self::chase_note(&mut self.chase_sound, ctx, state, lane)
+                }
+                Note::MeetChase => {
+                    let mut profile = Profile::load(ctx);
+                    if !profile.met.iter().any(|m| m == crate::rules::INTERCEPTOR_MET) {
+                        profile.met.push(crate::rules::INTERCEPTOR_MET.to_string());
+                        profile.save(ctx);
+                    }
+                    if driving {
+                        steps.push(crate::rules::meet_chase_text(&k));
+                    }
+                }
                 Note::Tutorial(_) if !driving => {}
                 Note::Tutorial(step) => {
                     // The step first, then any story page of the moment.
@@ -581,6 +611,55 @@ impl RunScreen {
             }
             ctx.audio.pause_all();
             ctx.push(Pages::new(pages).open_at(at));
+        }
+    }
+
+    /// The Interceptor's sounds for its new `state` in `lane`: its engine
+    /// behind or ahead, and a cue for each move.
+    fn chase_note(
+        playing: &mut Option<(Sound, &'static str)>,
+        ctx: &mut Ctx<Parlor>,
+        state: Chase,
+        lane: Lane,
+    ) {
+        let (engine, y) = match state {
+            Chase::Ahead => (Some(cues::INTERCEPTOR_AHEAD), AHEAD_DISTANCE),
+            Chase::Destroyed | Chase::BrokeOff => (None, BEHIND_DISTANCE),
+            _ => (Some(cues::INTERCEPTOR_BEHIND), BEHIND_DISTANCE),
+        };
+        let pos = lane_pos(lane, y);
+        match (engine, *playing) {
+            (Some(key), Some((sound, playing))) if key == playing => {
+                ctx.audio.set_position(sound, pos);
+            }
+            (engine, old) => {
+                if let Some((sound, _)) = old {
+                    ctx.audio.stop(sound, 150);
+                }
+                *playing = engine.map(|key| {
+                    let sound = ctx.audio.start_loop(key, pos, Bus::EFFECTS);
+                    (sound, key)
+                });
+            }
+        }
+        let cue = match state {
+            Chase::Locking => Some(cues::INTERCEPTOR_LOCK),
+            Chase::Ramming => Some(cues::INTERCEPTOR_RAM),
+            Chase::Destroyed => Some(cues::INTERCEPTOR_DOWN),
+            Chase::BrokeOff => Some(cues::INTERCEPTOR_GONE),
+            _ => None,
+        };
+        if let Some(key) = cue {
+            // The lock beeps in your lane; the rest from the craft.
+            let at = if state == Chase::Locking {
+                lane_pos(lane, 0.5)
+            } else {
+                pos
+            };
+            match at {
+                Some(at) => ctx.audio.play_at(key, at, Bus::EFFECTS),
+                None => ctx.audio.play(key, Bus::EFFECTS),
+            };
         }
     }
 

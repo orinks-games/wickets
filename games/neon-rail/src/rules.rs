@@ -13,6 +13,10 @@ use parlor_core::{Period, Rng};
 use crate::cues;
 use crate::script;
 
+#[path = "chase.rs"]
+mod chase;
+pub use chase::{Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, LOCK_S, RAM_S, SHADOW_S};
+
 /// How long a boost lasts, in seconds.
 pub const BOOST_DURATION: f64 = 0.9;
 /// How long a boost takes to recharge.
@@ -291,7 +295,11 @@ pub const NEW_KINDS: [Kind; 2] = [Kind::Hunter, Kind::Crossing];
 
 /// Every new kind, as met: for a save that has seen them all.
 pub fn all_met() -> Vec<String> {
-    NEW_KINDS.iter().map(|k| k.name().to_string()).collect()
+    NEW_KINDS
+        .iter()
+        .map(|k| k.name().to_string())
+        .chain([INTERCEPTOR_MET.to_string()])
+        .collect()
 }
 
 /// The page for a pilot's first meeting with `kind`, naming the controls.
@@ -307,6 +315,18 @@ pub fn meet_text(kind: Kind, keys: &Keys) -> String {
         ),
         k => sentence(k.name()),
     }
+}
+
+/// The Interceptor's key in the profile's list of things met.
+pub const INTERCEPTOR_MET: &str = "Interceptor";
+
+/// The page for a pilot's first chase.
+pub fn meet_chase_text(keys: &Keys) -> String {
+    format!(
+        "The Interceptor. It sits behind you in a lane, and you hear its muffled engine there. When it locks your lane, rising beeps play: shift out before they end. When its engine surges, shift out of its lane and it shoots past you. Once it is ahead, its engine turns clear: fire with {}. It takes 2 hits. {} forces it ahead at any time.",
+        keys.fire,
+        sentence_start(&keys.slowdown)
+    )
 }
 
 /// The reason a run the pilot left ends with: it is not a loss.
@@ -331,6 +351,9 @@ pub enum Route {
     Extraction,
     /// The monthly Black Sky event's escort route: evacuation trains.
     Convoy,
+    /// Security's route, once its last sortie report is read: diverted
+    /// traffic, hunters in pairs, and the Interceptor at the end.
+    Intercept,
 }
 
 impl Route {
@@ -345,6 +368,7 @@ impl Route {
             Route::Relay => "Data relay",
             Route::Extraction => "Extraction sprint",
             Route::Convoy => "Evacuation convoy",
+            Route::Intercept => "Security intercept",
         }
     }
 
@@ -360,6 +384,7 @@ impl Route {
             Route::Relay => "relay",
             Route::Extraction => "extraction",
             Route::Convoy => "convoy",
+            Route::Intercept => "intercept",
         }
     }
 
@@ -384,6 +409,9 @@ impl Route {
             Route::Extraction => "The final corridor. Everything at once, then a last blockade.",
             Route::Convoy => {
                 "Evacuation trains run as priority traffic among hunters and debris. Sector bonus one and a quarter times."
+            }
+            Route::Intercept => {
+                "No flow and no pickups. Hunters in pairs, then the Interceptor. Sector bonus two and a half times."
             }
         }
     }
@@ -416,17 +444,19 @@ impl Route {
             Route::Storm => 1.75,
             Route::Extraction => 2.0,
             Route::Convoy => 1.25,
+            Route::Intercept => 2.5,
             _ => 1.0,
         }
     }
 
     /// The routes a player can be offered between sectors.
-    pub const CHOOSABLE: [Route; 5] = [
+    pub const CHOOSABLE: [Route; 6] = [
         Route::Standard,
         Route::Salvage,
         Route::Ambush,
         Route::Relay,
         Route::Storm,
+        Route::Intercept,
     ];
 }
 
@@ -438,6 +468,9 @@ pub struct Sector {
     pub name: String,
     pub briefing: String,
     pub route: Route,
+    /// When the Interceptor's chase begins, for a sector that ends with
+    /// one (see [`Run::chase_due`]).
+    pub chase: Option<f64>,
 }
 
 /// Which kind of run this is.
@@ -843,6 +876,11 @@ pub enum Note {
     /// The pilot meets a new kind of traffic for the first time: a page
     /// says how to play it.
     Meet(Kind),
+    /// The Interceptor is in a new state, in this lane.
+    Chase(Chase, Lane),
+    /// The pilot meets the Interceptor for the first time: a page says
+    /// how to play it.
+    MeetChase,
 }
 
 /// What the run counts for the debrief and lifetime unlocks.
@@ -857,6 +895,8 @@ pub struct Stats {
     pub priority_cleared: u32,
     pub intel_found: u32,
     pub best_multiplier: i32,
+    /// Interceptors shot down.
+    pub interceptors: u32,
 }
 
 /// One run in progress.
@@ -936,6 +976,11 @@ pub struct Run {
     pub cargo: bool,
     /// New kinds the pilot has never met: the first of each gets a page.
     pub unmet: Vec<Kind>,
+    /// The Interceptor: on the rail during its chase, then how it ended.
+    chase: Option<Interceptor>,
+    /// Whether the pilot has never met the Interceptor: the first chase
+    /// gets a page.
+    pub chase_unmet: bool,
     notes: Vec<Note>,
 }
 
@@ -995,6 +1040,8 @@ impl Run {
             fast_named: false,
             cargo: false,
             unmet: Vec::new(),
+            chase: None,
+            chase_unmet: false,
             notes: Vec::new(),
         }
     }
@@ -1092,6 +1139,7 @@ impl Run {
             name: name.to_string(),
             briefing: briefing.to_string(),
             route: Route::Scripted,
+            chase: None,
         });
     }
 
@@ -1149,13 +1197,21 @@ impl Run {
     /// Builds the next sector along `route`, starting at `start`.
     pub fn add_sector_at(&mut self, route: Route, start: f64) {
         let index = self.sectors.len();
-        let (end, name, briefing) = script::generate(self, index, start, route);
+        let chase = self.chase_due(index, route);
+        let (mut end, name, briefing) = script::generate(self, index, start, route, chase);
+        let chase = chase.then(|| {
+            // The traffic ends where the chase begins.
+            let at = end;
+            end += CHASE_S;
+            at
+        });
         self.sectors.push(Sector {
             start,
             end,
             name,
             briefing,
             route,
+            chase,
         });
     }
 
@@ -1259,6 +1315,7 @@ impl Run {
         }
         self.update_distance();
         self.update_events();
+        self.update_chase();
         self.update_pressure();
         self.warn_stress();
         self.tutorial_prompts();
@@ -1307,6 +1364,7 @@ impl Run {
             && self.t >= self.sectors[self.sectors_cleared].end
         {
             let route = self.sectors[self.sectors_cleared].route;
+            self.end_chase(self.sectors_cleared);
             let base = (100 + self.sectors_cleared as i64 * 25) * self.multiplier as i64;
             self.score += (base as f64 * route.bonus_factor()).round() as i64;
             self.reduce_stress(8);
@@ -1964,6 +2022,12 @@ impl Run {
             return;
         }
         self.last_weapon = self.t;
+        if self.chase_target() {
+            // Ahead of you, the Interceptor always locks.
+            self.cue(cues::RAILGUN);
+            self.shoot_chase();
+            return;
+        }
         let Some(i) = self.weapon_target() else {
             self.cue(cues::NO_LOCK);
             if self.target_out_of_range() {
@@ -2099,6 +2163,7 @@ impl Run {
         self.slowdown_end = self.t + SLOWDOWN_DURATION;
         self.reduce_stress(10);
         self.cue(cues::SLOWDOWN);
+        self.pulse_chase();
         self.say(format!(
             "Slowdown pulse active. Slowdown charges {}.",
             self.slowdown_charges
@@ -2257,7 +2322,7 @@ impl Run {
     /// numbers that end a run. Second: what is ready to use. Third: where
     /// the run stands.
     pub fn status_layers(&self) -> Vec<String> {
-        let first = format!(
+        let mut first = format!(
             "{} lane. Hull {} of {}. Stress {} of {MAX_STRESS}, {}.",
             sentence(Lane::from_index(self.lane).name()),
             self.hull,
@@ -2265,6 +2330,9 @@ impl Run {
             self.stress,
             self.pressure.text().to_lowercase()
         );
+        if let Some(c) = self.live_chase() {
+            first = format!("{} {first}", c.status());
+        }
         let mut kit = Vec::new();
         kit.push(if self.twist == Some(Twist::NoBoost) {
             "Boost offline.".to_string()
@@ -2349,8 +2417,20 @@ impl Run {
         }
     }
 
-    /// Whether a hunter drone is on you: tracking or locked, in your lane.
+    /// The Interceptor, while it is on the rail.
+    pub fn live_chase(&self) -> Option<&Interceptor> {
+        self.chase.as_ref().filter(|c| c.state.is_live())
+    }
+
+    /// Whether something is on you: the Interceptor behind you, or a
+    /// hunter drone tracking or locked in your lane.
     pub fn chased(&self) -> bool {
+        if self
+            .live_chase()
+            .is_some_and(|c| c.state != Chase::Ahead && c.lane == self.lane)
+        {
+            return true;
+        }
         self.events.iter().any(|e| {
             e.kind == Kind::Hunter && e.announced && !e.resolved && e.lane.index() == Some(self.lane)
         })
@@ -2391,6 +2471,19 @@ impl Run {
     /// The next arrival and what to do about it, naming the player's
     /// controls as given.
     pub fn hint(&self, keys: &Keys) -> String {
+        if let Some(c) = self.live_chase() {
+            return match c.state {
+                Chase::Ahead => format!("{} Fire now with {}.", c.status(), keys.fire),
+                Chase::Locking | Chase::Ramming => {
+                    format!("{} Shift out of its lane.", c.status())
+                }
+                _ => format!(
+                    "{} Shift out when it locks or surges. {} forces it ahead.",
+                    c.status(),
+                    sentence_start(&keys.slowdown)
+                ),
+            };
+        }
         let next = self
             .events
             .iter()
