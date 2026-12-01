@@ -107095,7 +107095,7 @@ msgid "{sentence_start} reports your status. Press it now."
 msgstr ""
 
 #: games/winter-wonderland/src/tutorial.rs
-msgid "It is the busy season at Santa's workshop"
+msgid "It is the busy season at the toy workshop"
 msgstr ""
 
 #. placeholders: {name}

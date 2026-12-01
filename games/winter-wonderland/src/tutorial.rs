@@ -149,7 +149,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     Lesson::new(
         ID,
         "Winter Wonderland",
-        "It is the busy season at Santa's workshop",
+        "It is the busy season at the toy workshop",
     )
     .step(brief)
     .step(shake)

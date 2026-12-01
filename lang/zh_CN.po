@@ -86112,7 +86112,7 @@ msgstr ""
 msgid "{sentence_start} reports your status. Press it now."
 msgstr ""
 
-msgid "It is the busy season at Santa's workshop"
+msgid "It is the busy season at the toy workshop"
 msgstr ""
 
 #. placeholders: {name}
