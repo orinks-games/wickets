@@ -51,6 +51,8 @@ struct Coach {
     /// The player held the engine after the Burn now call.
     burned: bool,
     ease: bool,
+    /// Let go has been called on this burn: said again on the next.
+    let_go: bool,
     crash: bool,
 }
 
@@ -153,9 +155,16 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
             if !coach.burn && !f.engine && matches!(advice(f), Advice::Burn { .. }) {
                 coach.burn = true;
                 ctx.say(burn_now.clone());
-            } else if coach.burn && !coach.ease && f.engine && f.speed() <= f.moon.safe * EASED {
-                coach.ease = true;
-                ctx.say(ease.clone());
+            } else if coach.burn && !coach.let_go && f.engine && f.speed() <= f.moon.safe * EASED {
+                // Held well past Safe speed: without this a player still
+                // holding climbs away from the pad.
+                coach.let_go = true;
+                if coach.ease {
+                    ctx.say("Let go.");
+                } else {
+                    coach.ease = true;
+                    ctx.say(ease.clone());
+                }
             } else if coach.burned && !coach.ease && !f.engine {
                 // Let go at Safe speed, before the Let go call: the lander
                 // speeds up again, so say what to do when it does.
@@ -164,6 +173,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
             }
             if coach.burn && f.engine {
                 coach.burned = true;
+            }
+            if !f.engine {
+                coach.let_go = false;
             }
             None
         },
