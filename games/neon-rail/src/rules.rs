@@ -13,6 +13,13 @@ use parlor_core::{Period, Rng};
 use crate::cues;
 use crate::script;
 
+#[path = "bends.rs"]
+mod bends;
+#[path = "chase.rs"]
+mod chase;
+pub use bends::{Bend, BendState, BEND_CLEAR, BEND_WARN, SCRAPE_DAMAGE};
+pub use chase::{Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, KILL_END_S, LOCK_S, RAM_S, SHADOW_S};
+
 /// How long a boost lasts, in seconds.
 pub const BOOST_DURATION: f64 = 0.9;
 /// How long a boost takes to recharge.
@@ -40,6 +47,18 @@ pub const PICKUP_APPROACH: f64 = 2.2;
 pub const MAX_STRESS: i32 = 100;
 /// How long before a blockade arrives its boost chime sounds.
 pub const BOOST_CHIME_LEAD: f64 = 0.8;
+/// A hunter drone sounds its lock tone and stops following this long
+/// before it arrives.
+pub const HUNTER_LOCK: f64 = 0.5;
+/// How long a hunter waits before following a lane shift.
+pub const HUNTER_REACT: f64 = 0.3;
+/// The least time between a hunter's hops.
+pub const HUNTER_HOP: f64 = 0.35;
+/// The least warning a hunter gets: time to hear it, then dodge after the
+/// lock tone.
+pub const HUNTER_MIN_APPROACH: f64 = 1.4;
+/// Crossing traffic takes this long to pass from one lane to the next.
+pub const CROSS_STEP: f64 = 0.55;
 /// The challenge corridor's length.
 pub const CHALLENGE_LENGTH: f64 = 120.0;
 /// The guided run's length.
@@ -98,6 +117,8 @@ impl Lane {
 pub enum Kind {
     Debris,
     Drone,
+    /// A drone that follows your lane, then locks on half a second out.
+    Hunter,
     Blockade,
     Repair,
     Salvage,
@@ -106,6 +127,8 @@ pub enum Kind {
     HeavyBlocker,
     Priority,
     Unstable,
+    /// Traffic that sweeps across all three lanes, one after another.
+    Crossing,
 }
 
 /// What the player should do with a kind, for hints and the sound check.
@@ -120,14 +143,16 @@ pub enum Handling {
 }
 
 impl Kind {
-    pub const ALL: [Kind; 10] = [
+    pub const ALL: [Kind; 12] = [
         Kind::Flow,
         Kind::FastPasser,
         Kind::HeavyBlocker,
         Kind::Priority,
         Kind::Unstable,
+        Kind::Crossing,
         Kind::Debris,
         Kind::Drone,
+        Kind::Hunter,
         Kind::Blockade,
         Kind::Repair,
         Kind::Salvage,
@@ -137,6 +162,8 @@ impl Kind {
         match self {
             Kind::Debris => "debris",
             Kind::Drone => "drone",
+            Kind::Hunter => "hunter drone",
+            Kind::Crossing => "crossing traffic",
             Kind::Blockade => "full blockade",
             Kind::Repair => "repair pickup",
             Kind::Salvage => "salvage",
@@ -153,6 +180,8 @@ impl Kind {
         match self {
             Kind::Debris => cues::DEBRIS,
             Kind::Drone => cues::DRONE,
+            Kind::Hunter => cues::HUNTER,
+            Kind::Crossing => cues::CROSSING,
             Kind::Blockade => cues::BLOCKADE,
             Kind::Repair => cues::REPAIR,
             Kind::Salvage => cues::SALVAGE,
@@ -170,13 +199,18 @@ impl Kind {
                 Handling::Join
             }
             Kind::Blockade => Handling::Boost,
-            Kind::Debris | Kind::Drone | Kind::HeavyBlocker | Kind::Unstable => Handling::Avoid,
+            Kind::Debris
+            | Kind::Drone
+            | Kind::Hunter
+            | Kind::HeavyBlocker
+            | Kind::Unstable
+            | Kind::Crossing => Handling::Avoid,
         }
     }
 
     /// Whether the rail gun can lock onto it.
     pub fn is_target(self, heavy_rounds: bool) -> bool {
-        matches!(self, Kind::Drone | Kind::Unstable) || (heavy_rounds && self == Kind::HeavyBlocker)
+        matches!(self, Kind::Drone | Kind::Hunter | Kind::Unstable) || (heavy_rounds && self == Kind::HeavyBlocker)
     }
 
     /// The spoken call-out as it is announced (the original's text).
@@ -185,6 +219,8 @@ impl Kind {
         match self {
             Kind::Debris => format!("Debris {l}."),
             Kind::Drone => format!("Drone {l}."),
+            Kind::Hunter => format!("Hunter {l}."),
+            Kind::Crossing => format!("Crossing from {l}."),
             Kind::Blockade => "Full blockade. Boost just before it hits.".to_string(),
             Kind::Repair => format!("Repair pickup {l}."),
             Kind::Salvage => format!("Salvage {l}."),
@@ -206,17 +242,105 @@ pub struct Event {
     pub spawn: f64,
     pub resolve: f64,
     pub kind: Kind,
+    /// Where it is now: hunters and crossing traffic move.
     pub lane: Lane,
+    /// The lane it was drawn in.
+    pub origin: Lane,
     pub value: i32,
     pub announced: bool,
     pub resolved: bool,
     chimed: bool,
+    /// A hunter that sidesteps the first shot fired while it is still
+    /// tracking. Set when the rail is drawn.
+    pub dodger: bool,
+    /// A hunter has sounded its lock tone and stopped following.
+    pub locked: bool,
+    /// When a hunter may next hop a lane.
+    next_hop: f64,
+    /// Crossing traffic: how many lanes it has passed, 0 to 3.
+    pub passed: u8,
+    /// Crossing traffic: it sweeps from the left lane to the right.
+    pub from_left: bool,
+    /// Crossing traffic: it hit the skimmer, or a slowdown pulse eased it.
+    hit: bool,
+    eased: bool,
 }
 
 impl Event {
     pub fn approach(&self) -> f64 {
         self.resolve - self.spawn
     }
+
+    /// Crossing traffic: when it passes the first lane of its sweep.
+    pub fn sweep_start(&self) -> f64 {
+        self.resolve - 2.0 * CROSS_STEP
+    }
+}
+
+/// What the skimmer's engine is doing. Its sound follows it, and so does
+/// the music.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Engine {
+    /// Normal flight.
+    Cruise,
+    /// Boost is on.
+    Boosting,
+    /// A slowdown pulse is on.
+    Braking,
+    /// A hunter drone is in your lane.
+    Chased,
+    /// Hull under a third.
+    Strained,
+}
+
+/// Kinds that get a page the first time a pilot meets them.
+pub const NEW_KINDS: [Kind; 2] = [Kind::Hunter, Kind::Crossing];
+
+/// Every new kind, as met: for a save that has seen them all.
+pub fn all_met() -> Vec<String> {
+    NEW_KINDS
+        .iter()
+        .map(|k| k.name().to_string())
+        .chain([INTERCEPTOR_MET.to_string(), BEND_MET.to_string()])
+        .collect()
+}
+
+/// The page for a pilot's first meeting with `kind`, naming the controls.
+pub fn meet_text(kind: Kind, keys: &Keys) -> String {
+    match kind {
+        Kind::Hunter => format!(
+            "Hunter drone. It follows your lane: a chirp from each lane it moves to. Just before it arrives it sounds a lock tone and stops. Shift out after the tone, boost through it, or fire with {}. A shot after the tone always hits. Some hunters dodge a shot fired before it.",
+            keys.fire
+        ),
+        Kind::Crossing => format!(
+            "Crossing traffic. It sweeps across all three lanes, one after another, and you hear it glide across. Be out of each lane as it passes, or step in behind it once it has passed yours. {} lets it clear the rail. Boost does not help.",
+            sentence_start(&keys.slowdown)
+        ),
+        k => sentence(k.name()),
+    }
+}
+
+/// The Interceptor's key in the profile's list of things met.
+pub const INTERCEPTOR_MET: &str = "Interceptor";
+
+/// The bend's key in the profile's list of things met.
+pub const BEND_MET: &str = "Bend";
+
+/// The page for a pilot's first bend.
+pub fn meet_bend_text(keys: &Keys) -> String {
+    format!(
+        "A bend. A tone and a call-out warn of it from its side. Halfway round, your skimmer slides one lane to the outside. In the outside lane already, you scrape the wall, which counts as a hit. Move to the inside before the bend, or boost with {} at its middle to hold your lane. While it bends, arrivals far ahead sound from the inside, then swing into their lanes.",
+        keys.boost
+    )
+}
+
+/// The page for a pilot's first chase.
+pub fn meet_chase_text(keys: &Keys) -> String {
+    format!(
+        "The Interceptor. It sits behind you in a lane, and you hear its muffled engine there. When it locks your lane, rising beeps play: shift out before they end. When its engine surges, shift out of its lane and it shoots past you. Once it is ahead, its engine turns clear: fire with {}. It takes 2 hits. {} forces it ahead at any time.",
+        keys.fire,
+        sentence_start(&keys.slowdown)
+    )
 }
 
 /// The reason a run the pilot left ends with: it is not a loss.
@@ -241,6 +365,9 @@ pub enum Route {
     Extraction,
     /// The monthly Black Sky event's escort route: evacuation trains.
     Convoy,
+    /// Security's route, once its last sortie report is read: diverted
+    /// traffic, hunters in pairs, and the Interceptor at the end.
+    Intercept,
 }
 
 impl Route {
@@ -255,6 +382,7 @@ impl Route {
             Route::Relay => "Data relay",
             Route::Extraction => "Extraction sprint",
             Route::Convoy => "Evacuation convoy",
+            Route::Intercept => "Security intercept",
         }
     }
 
@@ -270,6 +398,7 @@ impl Route {
             Route::Relay => "relay",
             Route::Extraction => "extraction",
             Route::Convoy => "convoy",
+            Route::Intercept => "intercept",
         }
     }
 
@@ -294,6 +423,9 @@ impl Route {
             Route::Extraction => "The final corridor. Everything at once, then a last blockade.",
             Route::Convoy => {
                 "Evacuation trains run as priority traffic among hunters and debris. Sector bonus one and a quarter times."
+            }
+            Route::Intercept => {
+                "No flow and no pickups. Hunters in pairs, then the Interceptor. Sector bonus two and a half times."
             }
         }
     }
@@ -326,17 +458,19 @@ impl Route {
             Route::Storm => 1.75,
             Route::Extraction => 2.0,
             Route::Convoy => 1.25,
+            Route::Intercept => 2.5,
             _ => 1.0,
         }
     }
 
     /// The routes a player can be offered between sectors.
-    pub const CHOOSABLE: [Route; 5] = [
+    pub const CHOOSABLE: [Route; 6] = [
         Route::Standard,
         Route::Salvage,
         Route::Ambush,
         Route::Relay,
         Route::Storm,
+        Route::Intercept,
     ];
 }
 
@@ -348,6 +482,9 @@ pub struct Sector {
     pub name: String,
     pub briefing: String,
     pub route: Route,
+    /// When the Interceptor's chase begins, for a sector that ends with
+    /// one (see [`Run::chase_due`]).
+    pub chase: Option<f64>,
 }
 
 /// Which kind of run this is.
@@ -696,7 +833,7 @@ impl Upgrade {
             Upgrade::NearMiss => "Dodging hazards pays double.",
             Upgrade::Damper => "Every stress gain is a quarter smaller.",
             Upgrade::Magnet => "Pickups one lane away are pulled in.",
-            Upgrade::HardLock => "The rail gun locks half a second sooner.",
+            Upgrade::HardLock => "The rail gun locks half a second sooner, and hunters cannot dodge.",
             Upgrade::ScrapMesh => "Repairs also ease 10 stress. Salvage also restores 2 hull.",
             Upgrade::DeadMan => "Once this run, a hull breach leaves you at 20 hull.",
             Upgrade::HotChain => "The multiplier climbs every 3 clean plays, not 4.",
@@ -750,6 +887,19 @@ pub enum Note {
     Story(usize, &'static str),
     /// The guided run reached this tutorial step.
     Tutorial(u8),
+    /// The pilot meets a new kind of traffic for the first time: a page
+    /// says how to play it.
+    Meet(Kind),
+    /// The Interceptor is in a new state, in this lane.
+    Chase(Chase, Lane),
+    /// The pilot meets the Interceptor for the first time: a page says
+    /// how to play it.
+    MeetChase,
+    /// The rail starts bending this way (-1 left, 1 right), or runs
+    /// straight again (`None`).
+    Bend(Option<i32>),
+    /// The pilot's first bend: a page says how to play it.
+    MeetBend,
 }
 
 /// What the run counts for the debrief and lifetime unlocks.
@@ -764,6 +914,8 @@ pub struct Stats {
     pub priority_cleared: u32,
     pub intel_found: u32,
     pub best_multiplier: i32,
+    /// Interceptors shot down.
+    pub interceptors: u32,
 }
 
 /// One run in progress.
@@ -841,6 +993,17 @@ pub struct Run {
     fast_named: bool,
     /// A Friday night run's rule: salvage comes as cargo crates, worth double.
     pub cargo: bool,
+    /// New kinds the pilot has never met: the first of each gets a page.
+    pub unmet: Vec<Kind>,
+    /// The Interceptor: on the rail during its chase, then how it ended.
+    chase: Option<Interceptor>,
+    /// Whether the pilot has never met the Interceptor: the first chase
+    /// gets a page.
+    pub chase_unmet: bool,
+    /// The rail's bends, in order.
+    pub bends: Vec<Bend>,
+    /// Whether the pilot has never met a bend: the first gets a page.
+    pub bend_unmet: bool,
     notes: Vec<Note>,
 }
 
@@ -899,6 +1062,11 @@ impl Run {
             ghost_named: false,
             fast_named: false,
             cargo: false,
+            unmet: Vec::new(),
+            chase: None,
+            chase_unmet: false,
+            bends: Vec::new(),
+            bend_unmet: false,
             notes: Vec::new(),
         }
     }
@@ -996,13 +1164,15 @@ impl Run {
             name: name.to_string(),
             briefing: briefing.to_string(),
             route: Route::Scripted,
+            chase: None,
         });
     }
 
     pub fn push_event(&mut self, spawn: f64, kind: Kind, lane: Lane, value: i32, approach: f64) {
         let resolve = spawn + approach;
         // The jammer hears hunters coming: announced sooner, arriving on time.
-        let early = (self.loadout.jammer && matches!(kind, Kind::Drone | Kind::Unstable))
+        let early = (self.loadout.jammer
+            && matches!(kind, Kind::Drone | Kind::Hunter | Kind::Unstable))
             || (self.loadout.sensors && matches!(kind, Kind::Repair | Kind::Salvage));
         let spawn = if early {
             (spawn - JAMMER_LEAD).max(self.t)
@@ -1015,12 +1185,28 @@ impl Run {
             resolve,
             kind,
             lane,
+            origin: lane,
             value,
             announced: false,
             resolved: false,
             chimed: false,
+            dodger: false,
+            locked: false,
+            next_hop: spawn + HUNTER_REACT,
+            passed: 0,
+            from_left: lane == Lane::Left,
+            hit: false,
+            eased: false,
         });
         self.next_id += 1;
+    }
+
+    /// A hunter drone, sidestepping the first early shot when `dodger`.
+    pub fn push_hunter(&mut self, spawn: f64, lane: Lane, approach: f64, dodger: bool) {
+        self.push_event(spawn, Kind::Hunter, lane, 0, approach);
+        if let Some(e) = self.events.last_mut() {
+            e.dodger = dodger;
+        }
     }
 
     pub(crate) fn rng(&mut self) -> &mut Rng {
@@ -1036,13 +1222,21 @@ impl Run {
     /// Builds the next sector along `route`, starting at `start`.
     pub fn add_sector_at(&mut self, route: Route, start: f64) {
         let index = self.sectors.len();
-        let (end, name, briefing) = script::generate(self, index, start, route);
+        let chase = self.chase_due(index, route);
+        let (mut end, name, briefing) = script::generate(self, index, start, route, chase);
+        let chase = chase.then(|| {
+            // The traffic ends where the chase begins.
+            let at = end;
+            end += CHASE_S;
+            at
+        });
         self.sectors.push(Sector {
             start,
             end,
             name,
             briefing,
             route,
+            chase,
         });
     }
 
@@ -1146,6 +1340,8 @@ impl Run {
         }
         self.update_distance();
         self.update_events();
+        self.update_chase();
+        self.update_bends();
         self.update_pressure();
         self.warn_stress();
         self.tutorial_prompts();
@@ -1194,6 +1390,7 @@ impl Run {
             && self.t >= self.sectors[self.sectors_cleared].end
         {
             let route = self.sectors[self.sectors_cleared].route;
+            self.end_chase(self.sectors_cleared);
             let base = (100 + self.sectors_cleared as i64 * 25) * self.multiplier as i64;
             self.score += (base as f64 * route.bonus_factor()).round() as i64;
             self.reduce_stress(8);
@@ -1264,8 +1461,72 @@ impl Run {
                 self.events[i].chimed = true;
                 self.cue(cues::BOOST_CHIME);
             }
+            let e = &self.events[i];
+            if e.announced && !e.resolved {
+                match e.kind {
+                    Kind::Hunter => self.track_hunter(i),
+                    Kind::Crossing => self.sweep_crossing(i),
+                    _ => {}
+                }
+            }
             if !self.events[i].resolved && self.t >= self.events[i].resolve {
                 self.resolve(i);
+            }
+        }
+    }
+
+    /// A hunter follows the skimmer's lane one hop at a time, a beat after
+    /// each shift, until it locks on.
+    fn track_hunter(&mut self, i: usize) {
+        let e = &self.events[i];
+        if e.locked {
+            return;
+        }
+        if self.t >= e.resolve - HUNTER_LOCK {
+            self.events[i].locked = true;
+            let lane = self.events[i].lane;
+            self.notes.push(Note::LaneCue(cues::HUNTER_LOCK, lane));
+            return;
+        }
+        let Some(at) = e.lane.index() else {
+            return;
+        };
+        if at == self.lane {
+            self.events[i].next_hop = self.t + HUNTER_REACT;
+        } else if self.t >= e.next_hop {
+            let to = if self.lane > at { at + 1 } else { at - 1 };
+            let lane = Lane::from_index(to);
+            self.events[i].lane = lane;
+            self.events[i].next_hop = self.t + HUNTER_HOP;
+            self.notes.push(Note::LaneCue(cues::HUNTER_HOP, lane));
+        }
+    }
+
+    /// Crossing traffic passes each lane in turn. It hits the skimmer if it
+    /// is in the lane being passed; a slowdown pulse running as it passes a
+    /// lane lets it clear the rest of the rail.
+    fn sweep_crossing(&mut self, i: usize) {
+        while self.events[i].passed < 3 {
+            let e = &self.events[i];
+            let at = e.sweep_start() + CROSS_STEP * e.passed as f64;
+            if self.t < at {
+                break;
+            }
+            let index = if e.from_left {
+                e.passed as usize
+            } else {
+                2 - e.passed as usize
+            };
+            let lane = Lane::from_index(index);
+            self.events[i].lane = lane;
+            self.events[i].passed += 1;
+            if self.slowdown_active() {
+                self.events[i].eased = true;
+            }
+            let e = &self.events[i];
+            if index == self.lane && !e.eased && !e.hit {
+                self.events[i].hit = true;
+                self.damage(12, "Crossing traffic hit.", 10, true, lane);
             }
         }
     }
@@ -1273,6 +1534,10 @@ impl Run {
     fn announce(&mut self, i: usize) {
         let (id, kind, lane) = (self.events[i].id, self.events[i].kind, self.events[i].lane);
         self.notes.push(Note::Spawn(id));
+        if let Some(at) = self.unmet.iter().position(|k| *k == kind) {
+            self.unmet.remove(at);
+            self.notes.push(Note::Meet(kind));
+        }
         match kind {
             // In the arrival's lane, so the warning says where it is.
             Kind::Priority => self.notes.push(Note::LaneCue(cues::PRIORITY_NOTICE, lane)),
@@ -1341,6 +1606,28 @@ impl Run {
                     }
                 } else {
                     self.dodged(dodge, "", e.lane);
+                }
+            }
+            Kind::Hunter => {
+                if in_lane {
+                    if boosted {
+                        self.smash(60, "Boost ram.", e.lane);
+                    } else {
+                        self.damage(12, "Hunter hit.", 9, true, e.lane);
+                    }
+                } else {
+                    let points = if self.loadout.near_miss { 40 } else { 20 };
+                    self.dodged(points, "", e.lane);
+                }
+            }
+            Kind::Crossing => {
+                if e.hit {
+                    // Already counted as it passed the skimmer.
+                } else if e.eased {
+                    self.dodged(25, "Crossing eased past.", e.lane);
+                } else {
+                    let points = if self.loadout.near_miss { 50 } else { 25 };
+                    self.dodged(points, "", e.lane);
                 }
             }
             Kind::Blockade => {
@@ -1761,6 +2048,12 @@ impl Run {
             return;
         }
         self.last_weapon = self.t;
+        if self.chase_target() {
+            // Ahead of you, the Interceptor always locks.
+            self.cue(cues::RAILGUN);
+            self.shoot_chase();
+            return;
+        }
         let Some(i) = self.weapon_target() else {
             self.cue(cues::NO_LOCK);
             if self.target_out_of_range() {
@@ -1771,6 +2064,31 @@ impl Run {
             return;
         };
         self.cue(cues::RAILGUN);
+        if self.sidesteps(i) {
+            // The shot is spent: it sidesteps one lane, away from you, and
+            // keeps hunting. It dodges only once.
+            let at = self.events[i].lane.index().unwrap_or(1);
+            let to = match at {
+                1 if self.lane == 0 => 2,
+                1 if self.lane == 2 => 0,
+                1 => {
+                    if self.events[i].id.is_multiple_of(2) {
+                        0
+                    } else {
+                        2
+                    }
+                }
+                _ => 1,
+            };
+            let lane = Lane::from_index(to);
+            let e = &mut self.events[i];
+            e.lane = lane;
+            e.dodger = false;
+            e.next_hop = self.t + HUNTER_REACT;
+            self.notes.push(Note::LaneCue(cues::HUNTER_DODGE, lane));
+            self.say("Hunter dodged.");
+            return;
+        }
         self.events[i].resolved = true;
         let (id, lane) = (self.events[i].id, self.events[i].lane);
         self.notes.push(Note::Despawn(id));
@@ -1799,6 +2117,13 @@ impl Run {
             }
         }
         best.map(|(i, _)| i)
+    }
+
+    /// Whether a shot at event `i` misses because it is a hunter that
+    /// sidesteps: a dodger still tracking, unless Hard lock is fitted.
+    fn sidesteps(&self, i: usize) -> bool {
+        let e = &self.events[i];
+        e.kind == Kind::Hunter && e.dodger && !e.locked && !self.loadout.hard_lock
     }
 
     /// The lock window, in seconds: longer with Hard lock.
@@ -1864,6 +2189,7 @@ impl Run {
         self.slowdown_end = self.t + SLOWDOWN_DURATION;
         self.reduce_stress(10);
         self.cue(cues::SLOWDOWN);
+        self.pulse_chase();
         self.say(format!(
             "Slowdown pulse active. Slowdown charges {}.",
             self.slowdown_charges
@@ -2022,7 +2348,7 @@ impl Run {
     /// numbers that end a run. Second: what is ready to use. Third: where
     /// the run stands.
     pub fn status_layers(&self) -> Vec<String> {
-        let first = format!(
+        let mut first = format!(
             "{} lane. Hull {} of {}. Stress {} of {MAX_STRESS}, {}.",
             sentence(Lane::from_index(self.lane).name()),
             self.hull,
@@ -2030,6 +2356,12 @@ impl Run {
             self.stress,
             self.pressure.text().to_lowercase()
         );
+        if let Some(c) = self.live_chase() {
+            first = format!("{} {first}", c.status());
+        }
+        if let Some(b) = self.bend_now() {
+            first = format!("Bend {}. {first}", b.side());
+        }
         let mut kit = Vec::new();
         kit.push(if self.twist == Some(Twist::NoBoost) {
             "Boost offline.".to_string()
@@ -2098,6 +2430,73 @@ impl Run {
         ]
     }
 
+    /// The engine's state now: a boost or a pulse first, then a hunter on
+    /// you, then a strained hull.
+    pub fn engine(&self) -> Engine {
+        if self.boost_active() {
+            Engine::Boosting
+        } else if self.slowdown_active() {
+            Engine::Braking
+        } else if self.chased() {
+            Engine::Chased
+        } else if self.strained() {
+            Engine::Strained
+        } else {
+            Engine::Cruise
+        }
+    }
+
+    /// Whether the hull is under a third: the engine rattles.
+    pub fn strained(&self) -> bool {
+        self.hull * 3 < self.loadout.max_hull
+    }
+
+    /// The Interceptor, while it is on the rail.
+    pub fn live_chase(&self) -> Option<&Interceptor> {
+        self.chase.as_ref().filter(|c| c.state.is_live())
+    }
+
+    /// Whether something is on you: the Interceptor behind you, or a
+    /// hunter drone tracking or locked in your lane.
+    pub fn chased(&self) -> bool {
+        if self
+            .live_chase()
+            .is_some_and(|c| c.state != Chase::Ahead && c.lane == self.lane)
+        {
+            return true;
+        }
+        self.events.iter().any(|e| {
+            e.kind == Kind::Hunter && e.announced && !e.resolved && e.lane.index() == Some(self.lane)
+        })
+    }
+
+    /// How hard the run is going, 0 to 1: the multiplier, how far along
+    /// the run is, and how busy the rail is. The music adds parts with it,
+    /// so a hit that resets the multiplier drops some out.
+    pub fn energy(&self) -> f32 {
+        let along = match self.total_sectors() {
+            Some(total) => self.sectors_cleared as f32 / total.max(1) as f32,
+            None => (self.sectors_cleared as f32 / 10.0).min(1.0),
+        };
+        let busy = self
+            .events
+            .iter()
+            .filter(|e| e.announced && !e.resolved)
+            .count()
+            .min(3) as f32;
+        let multiplier = (self.multiplier - 1).clamp(0, 4) as f32;
+        (0.15 + 0.12 * multiplier + 0.2 * along.min(1.0) + 0.06 * busy).clamp(0.0, 1.0)
+    }
+
+    /// How threatened the skimmer is, 0 to 1: stress, a damaged hull, and
+    /// a hunter on you. The music darkens with it.
+    pub fn tension(&self) -> f32 {
+        let stress = (self.stress as f32 / MAX_STRESS as f32).clamp(0.0, 1.0);
+        let hull = 1.0 - (self.hull as f32 / self.loadout.max_hull.max(1) as f32).clamp(0.0, 1.0);
+        let chased = if self.chased() { 0.25 } else { 0.0 };
+        (0.6 * stress + 0.5 * hull + chased).clamp(0.0, 1.0)
+    }
+
     /// Every layer of the status key at once, for the screen and tests.
     pub fn status(&self) -> String {
         parlor_core::status::sentences(self.status_layers())
@@ -2106,6 +2505,31 @@ impl Run {
     /// The next arrival and what to do about it, naming the player's
     /// controls as given.
     pub fn hint(&self, keys: &Keys) -> String {
+        let bend = self
+            .bends
+            .iter()
+            .find(|b| matches!(b.state, BendState::Warned | BendState::In));
+        if let Some(b) = bend {
+            let out = if b.dir < 0 { "right" } else { "left" };
+            return format!(
+                "Bend {}: you slide {out} at its middle. {} holds your lane.",
+                b.side(),
+                sentence_start(&keys.boost)
+            );
+        }
+        if let Some(c) = self.live_chase() {
+            return match c.state {
+                Chase::Ahead => format!("{} Fire now with {}.", c.status(), keys.fire),
+                Chase::Locking | Chase::Ramming => {
+                    format!("{} Shift out of its lane.", c.status())
+                }
+                _ => format!(
+                    "{} Shift out when it locks or surges. {} forces it ahead.",
+                    c.status(),
+                    sentence_start(&keys.slowdown)
+                ),
+            };
+        }
         let next = self
             .events
             .iter()
@@ -2132,6 +2556,11 @@ impl Run {
             sentence(self.kind_name(e.kind))
         };
         let lane = match e.lane {
+            _ if e.kind == Kind::Crossing && e.passed == 0 => format!(
+                "from the {}",
+                if e.from_left { "left" } else { "right" }
+            ),
+            _ if e.kind == Kind::Crossing => format!("passing the {} lane", e.lane.name()),
             Lane::All => "across all lanes".to_string(),
             l if here => format!("in your lane, {}", l.name()),
             l => format!("in the {} lane", l.name()),
@@ -2159,6 +2588,18 @@ impl Run {
             (Kind::Drone, true) | (Kind::Unstable, true) if !boost_ok => format!(
                 "Shift out, or fire the rail gun with {} inside its last second.",
                 keys.fire
+            ),
+            (Kind::Hunter, _) if e.locked => format!(
+                "Locked on. Shift out now, or fire with {}.",
+                keys.fire
+            ),
+            (Kind::Hunter, _) => format!(
+                "It follows your lane. Shift out after its lock tone, or fire with {} once it locks.",
+                keys.fire
+            ),
+            (Kind::Crossing, _) => format!(
+                "Step in behind it once it passes your lane, or pulse with {}.",
+                keys.slowdown
             ),
             (Kind::Blockade, _) => format!(
                 "You cannot dodge it. {} just before it hits.",

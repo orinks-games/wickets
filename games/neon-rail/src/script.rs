@@ -2,7 +2,10 @@
 //! guided route, note for note, and the sector builder a Black Sky Run
 //! uses for the routes the player picks.
 
-use crate::rules::{Kind, Lane, Route, Run, Twist, APPROACH, BOOST_COOLDOWN, PICKUP_APPROACH};
+use crate::rules::{
+    Kind, Lane, Route, Run, Twist, APPROACH, BEND_CLEAR, BOOST_COOLDOWN, CROSS_STEP,
+    HUNTER_MIN_APPROACH, PICKUP_APPROACH,
+};
 
 use Kind::*;
 use Lane::{All, Center, Left, Right};
@@ -154,6 +157,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Ambush => &[
             (Drone, 4.0),
+            (Crossing, 0.6),
             (Unstable, 3.0),
             (Debris, 2.0),
             (HeavyBlocker, 1.5),
@@ -164,6 +168,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Storm => &[
             (FastPasser, 3.0),
+            (Crossing, 1.2),
             (Flow, 2.0),
             (Priority, 2.0),
             (Debris, 2.0),
@@ -181,6 +186,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Convoy => &[
             (Priority, 3.0),
+            (Crossing, 0.8),
             (Flow, 2.0),
             (Debris, 1.5),
             (Drone, 1.5),
@@ -191,8 +197,20 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
             (Repair, 0.6),
             (Blockade, 0.5),
         ],
+        // Traffic is diverted: nothing that eases stress but clean play.
+        // Its blockades are placed, not drawn.
+        Route::Intercept => &[
+            (Drone, 3.5),
+            (HeavyBlocker, 2.0),
+            (Debris, 2.0),
+            (Unstable, 1.5),
+            (FastPasser, 1.5),
+            (Crossing, 1.0),
+            (Priority, 0.8),
+        ],
         Route::Extraction => &[
             (Flow, 1.5),
+            (Crossing, 1.2),
             (FastPasser, 2.0),
             (HeavyBlocker, 1.5),
             (Priority, 2.0),
@@ -205,6 +223,7 @@ fn weights(route: Route) -> &'static [(Kind, f64)] {
         ],
         Route::Standard | Route::Scripted => &[
             (Flow, 3.0),
+            (Crossing, 1.0),
             (FastPasser, 2.0),
             (Debris, 2.0),
             (Drone, 2.0),
@@ -228,6 +247,7 @@ fn pacing(route: Route) -> (f64, f64) {
         Route::Ambush => (0.95, 0.95),
         Route::Extraction => (0.85, 0.9),
         Route::Convoy => (1.05, 1.0),
+        Route::Intercept => (1.0, 0.95),
         Route::Standard | Route::Scripted => (1.0, 1.0),
     }
 }
@@ -235,7 +255,9 @@ fn pacing(route: Route) -> (f64, f64) {
 /// The original's warning time for each kind.
 fn base_approach(kind: Kind) -> f64 {
     match kind {
-        Debris | Drone => APPROACH,
+        Debris | Drone | Hunter => APPROACH,
+        // Until it passes the first lane; its sweep comes on top.
+        Crossing => 1.9,
         Blockade => 1.9,
         Repair | Salvage => PICKUP_APPROACH,
         Flow => 1.6,
@@ -277,14 +299,49 @@ fn briefing(route: Route, pick: u32) -> &'static str {
             "Hunters shadow the convoy through the dark districts. Every train you clear is a carriage of people out.",
             "The partition gates are open for ninety seconds. Get the trains through.",
         ],
+        Route::Intercept => &[
+            "Security has cleared the rail for you. Hunters in pairs.",
+            "Operator Nine's own sector. The traffic is gone, and the drones are not.",
+        ],
         Route::Scripted => &["The corridor."],
     };
     lines[pick as usize % lines.len()]
 }
 
+/// Lays the sector's bends: none in the first sector, then one, two or
+/// three as the run goes deeper, each four to six seconds long, with
+/// straight track between them.
+fn bends(run: &mut Run, level: usize, start: f64, end: f64) {
+    if level == 0 {
+        return;
+    }
+    let count = (1 + level / 3).min(3);
+    let room = end - start - 12.0;
+    if room < 8.0 {
+        return;
+    }
+    let slot = room / count as f64;
+    for i in 0..count {
+        let length = 4.0 + 2.0 * run.rng().unit();
+        if slot < length + 3.0 {
+            break;
+        }
+        let at = start + 6.0 + slot * i as f64 + (slot - length - 3.0) * run.rng().unit();
+        let dir = if run.rng().below(2) == 0 { -1 } else { 1 };
+        run.push_bend(at, at + length, dir);
+    }
+}
+
 /// Builds sector `index` along `route` from `start`, adding its events to
-/// the run. Gives the sector's end, name and briefing.
-pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, String, String) {
+/// the run. Gives the sector's end, name and briefing. A sector that ends
+/// with the Interceptor's `chase` gets its chase after this end.
+pub fn generate(
+    run: &mut Run,
+    index: usize,
+    start: f64,
+    route: Route,
+    chase: bool,
+) -> (f64, String, String) {
     // Difficulty climbs with every sector. Past the sixth or so (the
     // endless rail) it keeps climbing, more slowly, toward a floor a
     // practised ear can still read.
@@ -315,6 +372,18 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
     let mut spawn = start + 3.0;
     let mut last_resolve = start;
     let mut last_blockade = f64::NEG_INFINITY;
+    let intercept = route == Route::Intercept;
+    // Security intercept's blockades: two, or three on a long sector.
+    let mut blockades: Vec<f64> = if intercept && !no_boost {
+        let n = if length > 40.0 { 3 } else { 2 };
+        (1..=n)
+            .map(|i| start + length * i as f64 / (n + 1) as f64)
+            .collect()
+    } else {
+        Vec::new()
+    };
+    blockades.reverse();
+    bends(run, level, start, end);
     loop {
         let mut roll = run.rng().unit() * total;
         let mut kind = table[0].0;
@@ -325,25 +394,78 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
             }
             roll -= w;
         }
+        if blockades.last().is_some_and(|&at| spawn >= at) {
+            blockades.pop();
+            kind = Blockade;
+        }
         if kind == Blockade && spawn - last_blockade < BOOST_COOLDOWN + 2.0 {
-            kind = Flow;
+            kind = if intercept { Debris } else { Flow };
         }
         if kind == Blockade && no_boost {
             kind = HeavyBlocker;
         }
-        let approach = (base_approach(kind) * warn).max(shortest);
+        // Crossing traffic comes from the third sector on.
+        if kind == Crossing && level < 2 {
+            kind = if intercept { Debris } else { Flow };
+        }
+        // From the third sector, and anywhere on an ambush, some drones
+        // are hunters. On Security intercept, all of them.
+        if kind == Drone && (level >= 2 || route == Route::Ambush || intercept) {
+            let share = match route {
+                Route::Intercept => 1.0,
+                Route::Ambush => 0.5,
+                _ => 0.35,
+            };
+            if run.rng().unit() < share {
+                kind = Hunter;
+            }
+        }
+        // Hunters come in pairs, and heavy blockers two abreast, on
+        // Security intercept: the second arrives this much later.
+        let pair = match kind {
+            Hunter if intercept => 1.0,
+            _ => 0.0,
+        };
+        let mut approach = (base_approach(kind) * warn).max(shortest);
+        // What must stay clear before the arrival: for crossing traffic,
+        // its whole sweep.
+        let mut lead = 0.0;
+        match kind {
+            Hunter => approach = approach.max(HUNTER_MIN_APPROACH),
+            Crossing => {
+                lead = 2.0 * CROSS_STEP;
+                approach += lead;
+            }
+            _ => {}
+        }
         let mut resolve = spawn + approach;
-        if resolve < last_resolve + 0.95 {
-            spawn += last_resolve + 0.95 - resolve;
+        if resolve - lead < last_resolve + 0.95 {
+            spawn += last_resolve + 0.95 - (resolve - lead);
             resolve = spawn + approach;
         }
-        if resolve > end - 0.6 {
+        // Nothing lands near a bend's middle, where the skimmer slides.
+        if let Some(middle) = run
+            .bends
+            .iter()
+            .map(|b| b.middle())
+            .find(|&m| m + BEND_CLEAR > resolve - lead && m - BEND_CLEAR < resolve + pair)
+        {
+            spawn += middle + BEND_CLEAR - (resolve - lead);
+            resolve = spawn + approach;
+        }
+        if resolve + pair > end - 0.6 {
             break;
         }
-        let lane = if kind == Blockade {
-            All
-        } else {
-            Lane::from_index(run.rng().below(3) as usize)
+        let lane = match kind {
+            Blockade => All,
+            Crossing => {
+                if run.rng().below(2) == 0 {
+                    Left
+                } else {
+                    Right
+                }
+            }
+            _ => Lane::from_index(run.rng().below(3) as usize),
         };
         let step = level as i32;
         let value = match kind {
@@ -356,8 +478,29 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
         if kind == Blockade {
             last_blockade = spawn;
         }
-        run.push_event(spawn, kind, lane, value, approach);
-        last_resolve = resolve;
+        if kind == Hunter {
+            // One hunter in four sidesteps an early shot; on Security
+            // intercept, one in two.
+            let odds = if intercept { 2 } else { 4 };
+            let dodger = run.rng().below(odds) == 0;
+            run.push_hunter(spawn, lane, approach, dodger);
+            if pair > 0.0 {
+                let other = Lane::from_index(
+                    (lane.index().unwrap_or(1) + 1 + run.rng().below(2) as usize) % 3,
+                );
+                let dodger = run.rng().below(odds) == 0;
+                run.push_hunter(spawn + pair, other, approach, dodger);
+            }
+        } else if kind == HeavyBlocker && intercept {
+            // Two abreast, with `lane` the one left open.
+            let open = lane.index().unwrap_or(1);
+            for l in (0..3).filter(|&l| l != open) {
+                run.push_event(spawn, kind, Lane::from_index(l), value, approach);
+            }
+        } else {
+            run.push_event(spawn, kind, lane, value, approach);
+        }
+        last_resolve = resolve + pair;
         spawn += gap * (0.8 + 0.45 * run.rng().unit());
     }
     if route == Route::Extraction
@@ -370,5 +513,9 @@ pub fn generate(run: &mut Run, index: usize, start: f64, route: Route) -> (f64, 
 
     let pick = run.rng().below(8);
     let name = format!("Sector {}. {}", index + 1, route.name());
-    (end, name, briefing(route, pick).to_string())
+    let mut text = briefing(route, pick).to_string();
+    if chase {
+        text.push_str(" The Interceptor waits at the end.");
+    }
+    (end, name, text)
 }

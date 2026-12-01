@@ -16,7 +16,7 @@ use parlor_core::{
 use crate::cues;
 use crate::profile::{debrief_at, Debrief, Profile};
 use crate::rules::{
-    Keys, Kind, Lane, Loadout, Mode, Note, Phase, Pressure, Route, Run, Upgrade, MAX_STRESS,
+    Chase, Engine, Keys, Kind, Lane, Loadout, Mode, Note, Phase, Pressure, Route, Run, Upgrade,
 };
 use crate::story::{launch_text, LOGS};
 use crate::{HELP, ID};
@@ -32,9 +32,27 @@ pub fn lane_x(lane: usize) -> f32 {
     (lane as f32 - 1.0) * LANE_SPACING
 }
 
+/// How far behind the skimmer the Interceptor shadows it. Hearken muffles
+/// a sound behind the listener, so it reads as behind as well as by side.
+pub const BEHIND_DISTANCE: f32 = -3.0;
+/// How far ahead it runs once it has shot past.
+pub const AHEAD_DISTANCE: f32 = 4.0;
+
 /// Where a sound in `lane` is, `y` metres ahead.
 fn lane_pos(lane: Lane, y: f32) -> Option<Vec3> {
     lane.index().map(|l| Vec3::new(lane_x(l), y, 0.0))
+}
+
+/// Where crossing traffic is heard at time `t`: coming in on its side
+/// until its sweep starts, then gliding across the three lanes.
+fn crossing_pos(e: &crate::rules::Event, t: f64) -> Vec3 {
+    let start = e.sweep_start();
+    let lead = (start - e.spawn).max(0.01);
+    let near = (1.0 - ((start - t) / lead).clamp(0.0, 1.0)) as f32;
+    let across = ((t - start) / (2.0 * crate::rules::CROSS_STEP)).clamp(0.0, 1.0) as f32;
+    let (from, to) = if e.from_left { (0, 2) } else { (2, 0) };
+    let x = lane_x(from) + (lane_x(to) - lane_x(from)) * across;
+    Vec3::new(x, APPROACH_DISTANCE * (1.0 - near), 0.0)
 }
 
 /// The title's `State::name`, which runs return to.
@@ -279,6 +297,76 @@ pub struct RunScreen {
     /// The rail gun was fired while the rail was held and still cooling:
     /// it fires once the cooldown ends, so the hold never drops a press.
     fire_waiting: bool,
+    /// When the run's song turns to a new key and lead.
+    director: Option<crate::music::Director>,
+    /// The skimmer's engine: its hum, pitched for its state, and the
+    /// rattle a strained hull adds.
+    engine: EngineSound,
+    /// The Interceptor's engine, behind or ahead, and which.
+    chase_sound: Option<(Sound, &'static str)>,
+    /// The outside rail singing through a bend.
+    bend_sound: Option<Sound>,
+}
+
+/// The skimmer's engine sound, following [`Engine`].
+#[derive(Default)]
+struct EngineSound {
+    hum: Option<Sound>,
+    rattle: Option<Sound>,
+    state: Option<Engine>,
+}
+
+impl EngineSound {
+    /// The hum's pitch in each state; cruise climbs a little each sector.
+    fn pitch(state: Engine, sector: usize) -> f32 {
+        match state {
+            Engine::Cruise | Engine::Chased => 1.0 + 0.025 * sector.min(8) as f32,
+            Engine::Boosting => 1.3,
+            Engine::Braking => 0.75,
+            Engine::Strained => 0.92,
+        }
+    }
+
+    fn start(&mut self, ctx: &mut Ctx<Parlor>) {
+        if self.hum.is_none() {
+            self.hum = Some(ctx.audio.start_loop(cues::SKIMMER, None, Bus::AMBIENCE));
+        }
+    }
+
+    /// Follows the run's engine: a new state glides the hum's pitch and
+    /// brings the rattle in or out. The new state, when it changed.
+    fn follow(&mut self, ctx: &mut Ctx<Parlor>, run: &Run) -> Option<Engine> {
+        // The rattle follows the hull alone: a chase, a boost or a pulse
+        // never hides it.
+        match (run.strained(), self.rattle) {
+            (true, None) => {
+                self.rattle = Some(ctx.audio.start_loop(cues::RATTLE, None, Bus::AMBIENCE));
+            }
+            (false, Some(r)) => {
+                ctx.audio.stop(r, 400);
+                self.rattle = None;
+            }
+            _ => {}
+        }
+        let state = run.engine();
+        if self.state == Some(state) {
+            return None;
+        }
+        let glide = if state == Engine::Boosting { 120 } else { 400 };
+        if let Some(hum) = self.hum {
+            ctx.audio
+                .set_pitch_over(hum, Self::pitch(state, song_sector(run)), glide);
+        }
+        self.state = Some(state);
+        Some(state)
+    }
+
+    fn stop(&mut self, ctx: &mut Ctx<Parlor>) {
+        for sound in [self.hum.take(), self.rattle.take()].into_iter().flatten() {
+            ctx.audio.stop(sound, 300);
+        }
+        self.state = None;
+    }
 }
 
 /// Whether a press of the rail gun waits for its cooldown instead of being
@@ -322,6 +410,17 @@ impl RunScreen {
         run.song_dated = dated;
         run.callouts = !profile.quiet_callouts;
         run.earned = profile.earned_upgrades();
+        if launch.mode != Mode::Tutorial {
+            run.unmet = crate::rules::NEW_KINDS
+                .into_iter()
+                .filter(|k| !profile.met.iter().any(|m| m == k.name()))
+                .collect();
+            run.chase_unmet = !profile
+                .met
+                .iter()
+                .any(|m| m == crate::rules::INTERCEPTOR_MET);
+            run.bend_unmet = !profile.met.iter().any(|m| m == crate::rules::BEND_MET);
+        }
         profile.runs_started += 1;
         profile.save(ctx);
         let clock = RunClock::start(ctx, ID);
@@ -345,6 +444,10 @@ impl RunScreen {
             // tutorial always waits for speech.
             clock,
             fire_waiting: false,
+            director: None,
+            engine: EngineSound::default(),
+            chase_sound: None,
+            bend_sound: None,
         }
     }
 
@@ -369,6 +472,10 @@ impl RunScreen {
             tutorial_log: Vec::new(),
             clock: RunClock::new(pace).waiting(waits),
             fire_waiting: false,
+            director: None,
+            engine: EngineSound::default(),
+            chase_sound: None,
+            bend_sound: None,
         }
     }
 
@@ -382,6 +489,13 @@ impl RunScreen {
             ctx.audio.stop(sound, 60);
         }
         self.score.stop(ctx);
+        self.engine.stop(ctx);
+        if let Some((sound, _)) = self.chase_sound.take() {
+            ctx.audio.stop(sound, 60);
+        }
+        if let Some(sound) = self.bend_sound.take() {
+            ctx.audio.stop(sound, 60);
+        }
     }
 
     /// The score's levels for tests: each stem's key and volume.
@@ -486,6 +600,51 @@ impl RunScreen {
                         }
                     }
                 }
+                Note::Meet(kind) => {
+                    let mut profile = Profile::load(ctx);
+                    if !profile.met.iter().any(|m| m == kind.name()) {
+                        profile.met.push(kind.name().to_string());
+                        profile.save(ctx);
+                    }
+                    if driving {
+                        steps.push(crate::rules::meet_text(kind, &k));
+                    }
+                }
+                Note::Chase(state, lane) => {
+                    Self::chase_note(&mut self.chase_sound, ctx, state, lane)
+                }
+                Note::MeetChase => {
+                    let mut profile = Profile::load(ctx);
+                    if !profile.met.iter().any(|m| m == crate::rules::INTERCEPTOR_MET) {
+                        profile.met.push(crate::rules::INTERCEPTOR_MET.to_string());
+                        profile.save(ctx);
+                    }
+                    if driving {
+                        steps.push(crate::rules::meet_chase_text(&k));
+                    }
+                }
+                Note::Bend(dir) => {
+                    if let Some(sound) = self.bend_sound.take() {
+                        ctx.audio.stop(sound, 300);
+                    }
+                    if let Some(dir) = dir {
+                        // On the outside of the bend, beside the outside lane.
+                        let x = -(dir as f32) * 1.5 * LANE_SPACING;
+                        let pos = Some(Vec3::new(x, 1.0, 0.0));
+                        self.bend_sound =
+                            Some(ctx.audio.start_loop(cues::BEND_RAIL, pos, Bus::EFFECTS));
+                    }
+                }
+                Note::MeetBend => {
+                    let mut profile = Profile::load(ctx);
+                    if !profile.met.iter().any(|m| m == crate::rules::BEND_MET) {
+                        profile.met.push(crate::rules::BEND_MET.to_string());
+                        profile.save(ctx);
+                    }
+                    if driving {
+                        steps.push(crate::rules::meet_bend_text(&k));
+                    }
+                }
                 Note::Tutorial(_) if !driving => {}
                 Note::Tutorial(step) => {
                     // The step first, then any story page of the moment.
@@ -508,6 +667,55 @@ impl RunScreen {
         }
     }
 
+    /// The Interceptor's sounds for its new `state` in `lane`: its engine
+    /// behind or ahead, and a cue for each move.
+    fn chase_note(
+        playing: &mut Option<(Sound, &'static str)>,
+        ctx: &mut Ctx<Parlor>,
+        state: Chase,
+        lane: Lane,
+    ) {
+        let (engine, y) = match state {
+            Chase::Ahead => (Some(cues::INTERCEPTOR_AHEAD), AHEAD_DISTANCE),
+            Chase::Destroyed | Chase::BrokeOff => (None, BEHIND_DISTANCE),
+            _ => (Some(cues::INTERCEPTOR_BEHIND), BEHIND_DISTANCE),
+        };
+        let pos = lane_pos(lane, y);
+        match (engine, *playing) {
+            (Some(key), Some((sound, playing))) if key == playing => {
+                ctx.audio.set_position(sound, pos);
+            }
+            (engine, old) => {
+                if let Some((sound, _)) = old {
+                    ctx.audio.stop(sound, 150);
+                }
+                *playing = engine.map(|key| {
+                    let sound = ctx.audio.start_loop(key, pos, Bus::EFFECTS);
+                    (sound, key)
+                });
+            }
+        }
+        let cue = match state {
+            Chase::Locking => Some(cues::INTERCEPTOR_LOCK),
+            Chase::Ramming => Some(cues::INTERCEPTOR_RAM),
+            Chase::Destroyed => Some(cues::INTERCEPTOR_DOWN),
+            Chase::BrokeOff => Some(cues::INTERCEPTOR_GONE),
+            _ => None,
+        };
+        if let Some(key) = cue {
+            // The lock beeps in your lane; the rest from the craft.
+            let at = if state == Chase::Locking {
+                lane_pos(lane, 0.5)
+            } else {
+                pos
+            };
+            match at {
+                Some(at) => ctx.audio.play_at(key, at, Bus::EFFECTS),
+                None => ctx.audio.play(key, Bus::EFFECTS),
+            };
+        }
+    }
+
     fn move_sounds(&mut self, ctx: &mut Ctx<Parlor>) {
         let Some(run) = &self.run else {
             return;
@@ -516,9 +724,17 @@ impl RunScreen {
             let Some(&sound) = self.sounds.get(&e.id) else {
                 continue;
             };
+            if e.kind == Kind::Crossing {
+                ctx.audio.set_position(sound, Some(crossing_pos(e, run.t)));
+                continue;
+            }
             let left = ((e.resolve - run.t) / e.approach()).clamp(0.0, 1.0) as f32;
+            // In a bend, far arrivals sound from its inside.
+            let swing = run.bend_swing(left as f64) * LANE_SPACING;
             match lane_pos(e.lane, APPROACH_DISTANCE * left) {
-                Some(pos) => ctx.audio.set_position(sound, Some(pos)),
+                Some(pos) => ctx
+                    .audio
+                    .set_position(sound, Some(Vec3::new(pos.x + swing, pos.y, pos.z))),
                 None => ctx.audio.set_volume(sound, 0.35 + 0.65 * (1.0 - left)),
             }
         }
@@ -705,7 +921,7 @@ impl State<Parlor> for RunScreen {
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
-        ctx.audio.set_bed(Some(cues::SKIMMER));
+        self.engine.start(ctx);
         self.place_listener(ctx);
         let Some(run) = &self.run else {
             return;
@@ -716,6 +932,7 @@ impl State<Parlor> for RunScreen {
             &cues::SCORE
         };
         self.score.start_song(ctx, stems, mood(run), song_plan(run));
+        self.director = Some(crate::music::Director::new(run));
         let lane = crate::rules::sentence(Lane::from_index(run.lane).name());
         if self.fresh {
             if run.mode == Mode::Tutorial {
@@ -746,7 +963,6 @@ impl State<Parlor> for RunScreen {
 
     fn exit(&mut self, ctx: &mut Ctx<Parlor>) {
         self.stop_sounds(ctx);
-        ctx.audio.set_bed(None);
     }
 
     fn resume(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -858,7 +1074,16 @@ impl State<Parlor> for RunScreen {
         if phase == Phase::Driving {
             let mood = mood(run);
             self.score.follow(ctx, mood, dt);
-            self.score.set_speed(song_speed(run));
+            // A slowdown pulse brakes the band with the skimmer.
+            let braking = if run.slowdown_active() { 0.85 } else { 1.0 };
+            self.score.set_speed(song_speed(run) * braking);
+            if self.engine.follow(ctx, run) == Some(Engine::Boosting) {
+                self.score.fill(ctx);
+            }
+            let turn = self.director.as_mut().and_then(|d| d.update(run, dt));
+            if let Some(turn) = turn {
+                self.score.turn(ctx, turn);
+            }
         }
         self.play_notes(ctx);
         self.move_sounds(ctx);
@@ -918,13 +1143,13 @@ impl State<Parlor> for RunScreen {
 }
 
 /// The music a run plays for its mood.
-/// What the score hears: stress and how far along the route you are build
-/// it; high pressure drives it, and a hull under a third darkens it.
+/// What the score hears: the run's energy (the multiplier, how far along
+/// the route you are, and how busy the rail is) adds parts, so playing
+/// well builds the band and a hit thins it. High pressure drives it, and
+/// tension (stress, a damaged hull, a hunter on you) darkens it. The song
+/// itself turns with both (see [`crate::music`]).
 pub fn mood(run: &Run) -> Mood {
-    let stress = (run.stress as f32 / MAX_STRESS as f32).clamp(0.0, 1.0);
-    let sectors = run.sectors.len().max(1) as f32;
-    let along = (run.sectors_cleared as f32 / sectors).min(1.0);
-    let mut intensity = 0.2 + 0.45 * stress + 0.35 * along;
+    let mut intensity = 0.1 + 0.9 * run.energy();
     if run.mode == Mode::ColdStart {
         // A cold start's band starts with the bass alone and gains a part
         // for each sector survived.
@@ -932,7 +1157,10 @@ pub fn mood(run: &Run) -> Mood {
     }
     Mood::new(intensity)
         .with_flag(HURRY, run.pressure == Pressure::High)
-        .with_flag(DANGER, run.hull * 3 < run.loadout.max_hull)
+        .with_flag(
+            DANGER,
+            run.tension() >= 0.6 || run.strained(),
+        )
 }
 
 /// Where a run's song seed comes from: the challenge's own seed for a
@@ -972,7 +1200,7 @@ pub fn song_plan(run: &Run) -> Option<parlor_core::band::SongPlan> {
     };
     let sector = song_sector(run);
     // Each sector opens a new section: past the intro, round the form.
-    Some(SongPlan::new(style, seed).section(sector + usize::from(sector > 0)).speed(song_speed(run)))
+    Some(SongPlan::new(style, seed).section(sector + usize::from(sector > 0)).speed(song_speed(run)).live())
 }
 
 /// The sector the song is on. Between sectors `current_sector` still names

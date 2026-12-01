@@ -143,6 +143,8 @@ pub enum Unlock {
     Rank(u32),
     /// Black Sky Runs flown to extraction after the data core was complete.
     OriginRuns(u32),
+    /// Interceptors shot down, lifetime.
+    Interceptors(u32),
 }
 
 impl Unlock {
@@ -155,6 +157,7 @@ impl Unlock {
             Unlock::Kills(n) => p.kills >= n,
             Unlock::Rank(n) => p.rank() >= n,
             Unlock::OriginRuns(n) => p.origin_runs >= n,
+            Unlock::Interceptors(n) => p.interceptors >= n,
         }
     }
 
@@ -166,9 +169,13 @@ impl Unlock {
             Unlock::RouteClears(Route::Storm, 1) => {
                 "Clear the storm rail once. Needs Storm charts, except in a cold start.".to_string()
             }
+            Unlock::RouteClears(Route::Intercept, 1) => {
+                "Clear Security intercept once. It opens with Security's last report.".to_string()
+            }
             Unlock::RouteClears(route, 1) => {
                 format!("Clear the {} once.", route.name().to_lowercase())
             }
+            Unlock::RouteClears(Route::Intercept, n) => format!("Clear Security intercept {n} times."),
             Unlock::RouteClears(route, n) => {
                 format!("Clear the {} {n} times.", route.name().to_lowercase())
             }
@@ -186,6 +193,8 @@ impl Unlock {
             Unlock::OriginRuns(n) => {
                 format!("Recover all 12 data core logs, then reach extraction {n} more times.")
             }
+            Unlock::Interceptors(1) => "Shoot down the Interceptor.".to_string(),
+            Unlock::Interceptors(n) => format!("Shoot down the Interceptor {n} times."),
         }
     }
 }

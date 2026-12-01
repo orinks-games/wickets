@@ -23,6 +23,7 @@ enum Preview {
         sound: Sound,
         left: f64,
         approach: bool,
+        sweep: bool,
     },
     Music {
         left: f64,
@@ -72,6 +73,7 @@ impl SoundCheck {
                     sound,
                     left: LOOP_PREVIEW,
                     approach: false,
+                    sweep: false,
                 };
             }
             Play::Approach => {
@@ -81,6 +83,17 @@ impl SoundCheck {
                     sound,
                     left: APPROACH_PREVIEW,
                     approach: true,
+                    sweep: false,
+                };
+            }
+            Play::Sweep => {
+                let pos = Vec3::new(lane_x(0), APPROACH_DISTANCE, 0.0);
+                let sound = ctx.audio.start_loop(entry.key, Some(pos), Bus::EFFECTS);
+                self.preview = Preview::Sound {
+                    sound,
+                    left: APPROACH_PREVIEW,
+                    approach: false,
+                    sweep: true,
                 };
             }
             Play::Music => {
@@ -158,8 +171,19 @@ impl Menu for SoundCheck {
                 sound,
                 left,
                 approach,
+                sweep,
             } => {
                 *left -= dt;
+                if *sweep {
+                    // Two thirds of the time coming in from the left, then
+                    // across the lanes.
+                    let gone = 1.0 - (*left / APPROACH_PREVIEW).max(0.0) as f32;
+                    let near = (gone * 1.5).min(1.0);
+                    let across = ((gone - 2.0 / 3.0) * 3.0).clamp(0.0, 1.0);
+                    let x = lane_x(0) + (lane_x(2) - lane_x(0)) * across;
+                    let y = APPROACH_DISTANCE * (1.0 - near);
+                    ctx.audio.set_position(*sound, Some(Vec3::new(x, y, 0.0)));
+                }
                 if *approach {
                     let y = APPROACH_DISTANCE * (*left / APPROACH_PREVIEW).max(0.0) as f32;
                     ctx.audio.set_position(*sound, Some(Vec3::new(0.0, y, 0.0)));

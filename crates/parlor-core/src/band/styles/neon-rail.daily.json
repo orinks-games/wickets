@@ -128,6 +128,42 @@
    "chance": 0.6
   },
   {
+   "role": "lift",
+   "play": {
+    "kind": "comp"
+   },
+   "instruments": [
+    "brass",
+    "clav",
+    "organ"
+   ],
+   "pan": 0.4,
+   "volume": 0.2,
+   "range": [
+    52,
+    74
+   ],
+   "chance": 0.8
+  },
+  {
+   "role": "lift",
+   "play": {
+    "kind": "arp"
+   },
+   "instruments": [
+    "chip",
+    "synth_pluck",
+    "vibraphone"
+   ],
+   "pan": -0.5,
+   "volume": 0.14,
+   "range": [
+    64,
+    86
+   ],
+   "chance": 0.7
+  },
+  {
    "role": "hurry",
    "play": {
     "kind": "rush"

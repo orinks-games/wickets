@@ -31,3 +31,35 @@ fn the_corridor_quickens_each_sector_and_other_runs_keep_their_speed() {
     assert_eq!(song_speed(&other), 1.0);
     assert!(song_plan(&Run::tutorial(Loadout::default(), 0)).is_none());
 }
+
+#[test]
+fn every_run_but_the_tutorial_writes_its_song_live() {
+    let run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    assert!(song_plan(&run).unwrap().live);
+    assert!(song_plan(&Run::challenge(Loadout::default(), 0)).unwrap().live);
+}
+
+#[test]
+fn the_song_turns_only_when_the_mood_holds() {
+    use neon_rail::music::{Director, GAP_S, HOLD_S};
+    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    let mut director = Director::new(&run);
+    let calm = director.shown();
+    // Past the gap since the song started.
+    assert!(director.update(&run, GAP_S + 1.0).is_none(), "nothing changed");
+    // A blip of stress, gone before it holds: no turn.
+    run.stress = neon_rail::rules::MAX_STRESS;
+    assert!(director.update(&run, HOLD_S / 2.0).is_none());
+    run.stress = 0;
+    assert!(director.update(&run, 0.1).is_none());
+    // Stress that holds turns the song darker.
+    run.stress = neon_rail::rules::MAX_STRESS;
+    assert!(director.update(&run, 0.1).is_none());
+    let turn = director.update(&run, HOLD_S).expect("a held mood turns the song");
+    assert!(turn.tension >= 0.5, "{turn:?}");
+    assert_ne!(director.shown(), calm);
+    // Easing at once does not turn it back inside the gap.
+    run.stress = 0;
+    assert!(director.update(&run, HOLD_S + 1.0).is_none());
+    assert!(director.update(&run, GAP_S).is_some(), "after the gap it does");
+}

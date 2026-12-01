@@ -53,6 +53,7 @@ fn headless() -> Headless<Parlor> {
     let mut h = Headless::new(Default::default(), Base);
     h.app.ctx.game.today = Some(TODAY);
     Profile {
+        met: neon_rail::rules::all_met(),
         tutorial_complete: true,
         runs_completed: 1,
         ..Profile::default()
