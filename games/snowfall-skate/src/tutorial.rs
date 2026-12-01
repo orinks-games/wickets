@@ -133,7 +133,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
         .step(spin)
         .step(status)
         .step(hint)
-        .outro("Choose Play when you are ready.")
         .on_exit(move |ctx| {
             quiet.with_mut(|s| s.silence(ctx));
         })

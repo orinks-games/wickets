@@ -100,7 +100,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
         .start(move |_| clean_water.with(|s| clean_set.set(s.run.clean)));
     let status = water.step_press(
         format!(
-            "{} checks your combo and multiplier. Press it now.",
+            "{} checks how many you caught. Press it now.",
             sentence_start(&s)
         ),
         ParlorAction::Status,

@@ -24661,8 +24661,8 @@ msgstr "Hoy no hay coches."
 msgid "Starting in {secs_words}."
 msgstr "Empieza en {secs_words}."
 
-msgid "Flat tyre."
-msgstr "Rueda pinchada."
+msgid "Flat tire."
+msgstr ""
 
 #. placeholders: {secs_words}
 msgid "Down, up in {secs_words}"
@@ -24937,7 +24937,7 @@ msgstr "Estás en el suelo. Te levantas en {secs_words}."
 
 #. placeholders: {hold_prompt}, {secs_words}
 msgid ""
-"Flat tyre. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
+"Flat tire. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
 msgstr ""
 
 #. placeholders: {hold_prompt}, {secs_words}
@@ -25119,16 +25119,16 @@ msgid "flat"
 msgstr ""
 
 #. placeholders: {secs_words}
-msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
-msgstr "Rueda pinchada. Para y espera {secs_words} para cambiar la cámara."
+msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
+msgstr ""
 
 #. placeholders: {secs_words}
 #. one sentence of a longer line
 msgid "Stop and wait {secs_words} to swap the tube."
 msgstr "Para y espera {secs_words} para cambiar la cámara."
 
-msgid "Pothole. Flat tyre."
-msgstr "Bache. Rueda pinchada."
+msgid "Pothole. Flat tire."
+msgstr ""
 
 msgid "bump"
 msgstr ""
@@ -26087,12 +26087,11 @@ msgid "Endless ride in {name}"
 msgstr "Paseo sin fin en {name}"
 
 #. the name or the meaning of a longer line
-msgid "Road bike tyres"
-msgstr "Ruedas de la bici de carretera"
-
-msgid "Road bike tyres: a thin hiss that rises with your speed."
+msgid "Road bike tires"
 msgstr ""
-"Ruedas de la bici de carretera: un siseo fino que sube con tu velocidad."
+
+msgid "Road bike tires: a thin hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a thin hiss that rises with your speed."
@@ -26127,11 +26126,11 @@ msgid "a fine, soft purr while you pedal."
 msgstr "un ronroneo fino y suave mientras pedaleas."
 
 #. the name or the meaning of a longer line
-msgid "BMX tyres"
-msgstr "Ruedas de la BMX"
+msgid "BMX tires"
+msgstr ""
 
-msgid "BMX tyres: a chunky buzz that rises with your speed."
-msgstr "Ruedas de la BMX: un zumbido grueso que sube con tu velocidad."
+msgid "BMX tires: a chunky buzz that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a chunky buzz that rises with your speed."
@@ -26162,12 +26161,11 @@ msgid "a chunky rattle while you pedal."
 msgstr "un traqueteo grueso mientras pedaleas."
 
 #. the name or the meaning of a longer line
-msgid "Mountain bike tyres"
-msgstr "Ruedas de la bici de montaña"
-
-msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
+msgid "Mountain bike tires"
 msgstr ""
-"Ruedas de la bici de montaña: un zumbido de tacos que sube con tu velocidad."
+
+msgid "Mountain bike tires: a knobbly hum that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a knobbly hum that rises with your speed."
@@ -26201,12 +26199,11 @@ msgid "a gritty purr while you pedal."
 msgstr "un ronroneo áspero mientras pedaleas."
 
 #. the name or the meaning of a longer line
-msgid "E-bike tyres"
-msgstr "Ruedas de la bici eléctrica"
-
-msgid "E-bike tyres: a soft hiss that rises with your speed."
+msgid "E-bike tires"
 msgstr ""
-"Ruedas de la bici eléctrica: un siseo suave que sube con tu velocidad."
+
+msgid "E-bike tires: a soft hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a soft hiss that rises with your speed."
@@ -26243,13 +26240,11 @@ msgstr ""
 "kilómetros por hora."
 
 #. the name or the meaning of a longer line
-msgid "Moped tyres"
-msgstr "Ruedas del ciclomotor"
-
-msgid "Moped tyres: a low road roar that rises with your speed."
+msgid "Moped tires"
 msgstr ""
-"Ruedas del ciclomotor: un rugido grave de carretera que sube con tu "
-"velocidad."
+
+msgid "Moped tires: a low road roar that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a low road roar that rises with your speed."
@@ -26368,24 +26363,21 @@ msgstr "un crujido pesado que te quita velocidad."
 msgid "Pothole jolt"
 msgstr "Sacudida de bache"
 
-msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
+msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
 msgstr ""
-"Sacudida de bache: un golpe hondo cuando una rueda ancha cae en un bache."
 
 #. the name or the meaning of a longer line
-msgid "a deep thud as a wide tyre drops through a pothole."
-msgstr "un golpe hondo cuando una rueda ancha cae en un bache."
+msgid "a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "Flat tyre"
-msgstr "Rueda pinchada"
+msgid "Flat tire"
+msgstr ""
 
 msgid ""
-"Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+"Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
 msgstr ""
-"Rueda pinchada: un estallido y un siseo. Para y quédate quieto 3 segundos "
-"para cambiar la cámara."
 
 #. the name or the meaning of a longer line
 msgid ""
@@ -26398,12 +26390,12 @@ msgstr ""
 msgid "Tube swapped"
 msgstr "Cámara cambiada"
 
-msgid "Tube swapped: a pump and a click. The tyre is fixed."
-msgstr "Cámara cambiada: un bombeo y un clic. La rueda está arreglada."
+msgid "Tube swapped: a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a pump and a click. The tyre is fixed."
-msgstr "un bombeo y un clic. La rueda está arreglada."
+msgid "a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Curb strike"
@@ -26444,12 +26436,12 @@ msgstr "un clic en los pedales. Sigue."
 msgid "Running wide"
 msgstr "Abrirse"
 
-msgid "Running wide: a long tyre skid at a turn taken too fast."
-msgstr "Abrirse: un derrape largo en un giro tomado demasiado rápido."
+msgid "Running wide: a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a long tyre skid at a turn taken too fast."
-msgstr "un derrape largo en un giro tomado demasiado rápido."
+msgid "a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Edge rumble"
@@ -49995,11 +49987,11 @@ msgstr "Limpia."
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} checks your combo and multiplier."
+msgid "{sentence_start} checks how many you caught."
 msgstr ""
 
 #. placeholders: {sentence_start}
-msgid "{sentence_start} checks your combo and multiplier. Press it now."
+msgid "{sentence_start} checks how many you caught. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -73941,9 +73933,6 @@ msgstr ""
 msgid "Glide across a frozen pond at night"
 msgstr ""
 
-msgid "Choose Play when you are ready."
-msgstr ""
-
 msgid ""
 "You are piloting a small survey lander down to a landing pad on a distant "
 "moon. Gravity pulls you toward the surface, and holding the main engine "
@@ -94333,6 +94322,79 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Flat tyre."
+#~ msgstr "Rueda pinchada."
+
+#~ msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
+#~ msgstr "Rueda pinchada. Para y espera {secs_words} para cambiar la cámara."
+
+#~ msgid "Pothole. Flat tyre."
+#~ msgstr "Bache. Rueda pinchada."
+
+#~ msgid "Road bike tyres"
+#~ msgstr "Ruedas de la bici de carretera"
+
+#~ msgid "Road bike tyres: a thin hiss that rises with your speed."
+#~ msgstr ""
+#~ "Ruedas de la bici de carretera: un siseo fino que sube con tu velocidad."
+
+#~ msgid "BMX tyres"
+#~ msgstr "Ruedas de la BMX"
+
+#~ msgid "BMX tyres: a chunky buzz that rises with your speed."
+#~ msgstr "Ruedas de la BMX: un zumbido grueso que sube con tu velocidad."
+
+#~ msgid "Mountain bike tyres"
+#~ msgstr "Ruedas de la bici de montaña"
+
+#~ msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
+#~ msgstr ""
+#~ "Ruedas de la bici de montaña: un zumbido de tacos que sube con tu velocidad."
+
+#~ msgid "E-bike tyres"
+#~ msgstr "Ruedas de la bici eléctrica"
+
+#~ msgid "E-bike tyres: a soft hiss that rises with your speed."
+#~ msgstr ""
+#~ "Ruedas de la bici eléctrica: un siseo suave que sube con tu velocidad."
+
+#~ msgid "Moped tyres"
+#~ msgstr "Ruedas del ciclomotor"
+
+#~ msgid "Moped tyres: a low road roar that rises with your speed."
+#~ msgstr ""
+#~ "Ruedas del ciclomotor: un rugido grave de carretera que sube con tu "
+#~ "velocidad."
+
+#~ msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
+#~ msgstr ""
+#~ "Sacudida de bache: un golpe hondo cuando una rueda ancha cae en un bache."
+
+#~ msgid "a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "un golpe hondo cuando una rueda ancha cae en un bache."
+
+#~ msgid "Flat tyre"
+#~ msgstr "Rueda pinchada"
+
+#~ msgid ""
+#~ "Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+#~ "tube."
+#~ msgstr ""
+#~ "Rueda pinchada: un estallido y un siseo. Para y quédate quieto 3 segundos "
+#~ "para cambiar la cámara."
+
+#~ msgid "Tube swapped: a pump and a click. The tyre is fixed."
+#~ msgstr "Cámara cambiada: un bombeo y un clic. La rueda está arreglada."
+
+#~ msgid "a pump and a click. The tyre is fixed."
+#~ msgstr "un bombeo y un clic. La rueda está arreglada."
+
+#~ msgid "Running wide: a long tyre skid at a turn taken too fast."
+#~ msgstr "Abrirse: un derrape largo en un giro tomado demasiado rápido."
+
+#~ msgid "a long tyre skid at a turn taken too fast."
+#~ msgstr "un derrape largo en un giro tomado demasiado rápido."
 
 #~ msgid "In a game, your second ball goes at the pins left."
 #~ msgstr "En una partida, tu segundo tiro va a los bolos que quedan."

@@ -78,10 +78,13 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
         ),
         ParlorAction::Hint,
     );
+    // Only crumbs eaten once the step begins count.
+    let mut from = None;
     let crumbs = pantry.step(
         format!("A quick crunch means you ate a crumb. Go eat {CRUMBS} crumbs."),
-        |p: &Play, _| {
-            (p.run.eaten >= CRUMBS)
+        move |p: &Play, _| {
+            let base = *from.get_or_insert(p.run.eaten);
+            (p.run.eaten >= base + CRUMBS)
                 .then(|| format!("{CRUMBS} crumbs eaten, worth {CRUMB_POINTS} points each."))
         },
     );

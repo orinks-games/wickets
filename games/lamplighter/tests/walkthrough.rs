@@ -356,6 +356,11 @@ fn the_tutorial_walks_and_lights_a_short_hall() {
         if h.app.top_name() != "lesson" {
             break;
         }
+        // The status step, after the first lamp: one press.
+        if spoke(&h, "checks how many lamps are left") && !spoke(&h, "Now light the rest") {
+            h.press(Key::S);
+            h.frame(DT);
+        }
         let next = hall.with(|r| r.hall.nearest_out());
         let Some((ahead, side)) = next else { break };
         let key = if ahead > 0 { Key::Up } else { Key::Down };
@@ -370,9 +375,6 @@ fn the_tutorial_walks_and_lights_a_short_hall() {
         h.frame(DT);
     }
     assert!(spoke(&h, "Every lamp is burning."), "{:?}", h.spoken());
-    // The status step: one press.
-    h.press(Key::S);
-    h.frame(DT);
     wait(&mut h, END_PAUSE + 1.0);
     assert!(spoke(&h, "Tutorial done."), "{:?}", h.spoken());
     for _ in 0..5 {

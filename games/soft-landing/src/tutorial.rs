@@ -189,7 +189,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
     .step(fall)
     .step(engine)
     .step(hint)
-    .step(land)
     .step(status)
     .step(call)
+    .step(land)
 }

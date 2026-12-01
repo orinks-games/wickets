@@ -91,6 +91,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hall: Live<Round>) -> Lesson {
     )
     .step(walk)
     .step(light)
-    .step(rest)
     .step(status)
+    .step(rest)
 }

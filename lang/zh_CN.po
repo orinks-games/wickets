@@ -23747,8 +23747,8 @@ msgstr "今天没有汽车。"
 msgid "Starting in {secs_words}."
 msgstr "{secs_words}后开始。"
 
-msgid "Flat tyre."
-msgstr "爆胎了。"
+msgid "Flat tire."
+msgstr ""
 
 #. placeholders: {secs_words}
 msgid "Down, up in {secs_words}"
@@ -24020,7 +24020,7 @@ msgstr "你倒地了。{secs_words}后起来。"
 
 #. placeholders: {hold_prompt}, {secs_words}
 msgid ""
-"Flat tyre. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
+"Flat tire. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
 msgstr ""
 
 #. placeholders: {hold_prompt}, {secs_words}
@@ -24201,16 +24201,16 @@ msgid "flat"
 msgstr ""
 
 #. placeholders: {secs_words}
-msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
-msgstr "爆胎了。停下等{secs_words}换内胎。"
+msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
+msgstr ""
 
 #. placeholders: {secs_words}
 #. one sentence of a longer line
 msgid "Stop and wait {secs_words} to swap the tube."
 msgstr "停下等{secs_words}换内胎。"
 
-msgid "Pothole. Flat tyre."
-msgstr "坑洞。爆胎了。"
+msgid "Pothole. Flat tire."
+msgstr ""
 
 msgid "bump"
 msgstr ""
@@ -25149,11 +25149,11 @@ msgid "Endless ride in {name}"
 msgstr "在{name}无尽骑行"
 
 #. the name or the meaning of a longer line
-msgid "Road bike tyres"
-msgstr "公路车轮胎"
+msgid "Road bike tires"
+msgstr ""
 
-msgid "Road bike tyres: a thin hiss that rises with your speed."
-msgstr "公路车轮胎：细细的嘶嘶声，随速度升高。"
+msgid "Road bike tires: a thin hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a thin hiss that rises with your speed."
@@ -25184,11 +25184,11 @@ msgid "a fine, soft purr while you pedal."
 msgstr "蹬车时细软的呼噜声。"
 
 #. the name or the meaning of a longer line
-msgid "BMX tyres"
-msgstr "BMX轮胎"
+msgid "BMX tires"
+msgstr ""
 
-msgid "BMX tyres: a chunky buzz that rises with your speed."
-msgstr "BMX轮胎：粗重的嗡嗡声，随速度升高。"
+msgid "BMX tires: a chunky buzz that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a chunky buzz that rises with your speed."
@@ -25217,11 +25217,11 @@ msgid "a chunky rattle while you pedal."
 msgstr "蹬车时粗重的咔啦声。"
 
 #. the name or the meaning of a longer line
-msgid "Mountain bike tyres"
-msgstr "山地车轮胎"
+msgid "Mountain bike tires"
+msgstr ""
 
-msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
-msgstr "山地车轮胎：疙疙瘩瘩的嗡鸣，随速度升高。"
+msgid "Mountain bike tires: a knobbly hum that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a knobbly hum that rises with your speed."
@@ -25252,11 +25252,11 @@ msgid "a gritty purr while you pedal."
 msgstr "蹬车时粗砺的呼噜声。"
 
 #. the name or the meaning of a longer line
-msgid "E-bike tyres"
-msgstr "电动车轮胎"
+msgid "E-bike tires"
+msgstr ""
 
-msgid "E-bike tyres: a soft hiss that rises with your speed."
-msgstr "电动车轮胎：轻柔的嘶嘶声，随速度升高。"
+msgid "E-bike tires: a soft hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a soft hiss that rises with your speed."
@@ -25288,11 +25288,11 @@ msgid ""
 msgstr "蹬车时尖细的电流声。超过25公里每小时就会消失。"
 
 #. the name or the meaning of a longer line
-msgid "Moped tyres"
-msgstr "轻便摩托轮胎"
+msgid "Moped tires"
+msgstr ""
 
-msgid "Moped tyres: a low road roar that rises with your speed."
-msgstr "轻便摩托轮胎：低沉的路面轰鸣，随速度升高。"
+msgid "Moped tires: a low road roar that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a low road roar that rises with your speed."
@@ -25408,21 +25408,21 @@ msgstr "沉重的嘎吱声，会让你掉速。"
 msgid "Pothole jolt"
 msgstr "坑洞颠簸"
 
-msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
-msgstr "坑洞颠簸：宽轮胎掉进坑洞时低沉的砰声。"
+msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a deep thud as a wide tyre drops through a pothole."
-msgstr "宽轮胎掉进坑洞时低沉的砰声。"
+msgid "a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "Flat tyre"
-msgstr "爆胎"
+msgid "Flat tire"
+msgstr ""
 
 msgid ""
-"Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+"Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
-msgstr "爆胎：砰的一声再加嘶嘶漏气声。停下原地站3秒换内胎。"
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid ""
@@ -25433,12 +25433,12 @@ msgstr "砰的一声再加嘶嘶漏气声。停下原地站3秒换内胎。"
 msgid "Tube swapped"
 msgstr "内胎换好"
 
-msgid "Tube swapped: a pump and a click. The tyre is fixed."
-msgstr "内胎换好：打气声和咔哒一声。轮胎修好了。"
+msgid "Tube swapped: a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a pump and a click. The tyre is fixed."
-msgstr "打气声和咔哒一声。轮胎修好了。"
+msgid "a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Curb strike"
@@ -25477,12 +25477,12 @@ msgstr "脚踩进踏板的咔哒声。继续骑。"
 msgid "Running wide"
 msgstr "转得太大"
 
-msgid "Running wide: a long tyre skid at a turn taken too fast."
-msgstr "转得太大：转弯太快时长长的轮胎打滑声。"
+msgid "Running wide: a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a long tyre skid at a turn taken too fast."
-msgstr "转弯太快时长长的轮胎打滑声。"
+msgid "a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Edge rumble"
@@ -48020,11 +48020,11 @@ msgstr "完美。"
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} checks your combo and multiplier."
+msgid "{sentence_start} checks how many you caught."
 msgstr ""
 
 #. placeholders: {sentence_start}
-msgid "{sentence_start} checks your combo and multiplier. Press it now."
+msgid "{sentence_start} checks how many you caught. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -70565,9 +70565,6 @@ msgstr ""
 msgid "Glide across a frozen pond at night"
 msgstr ""
 
-msgid "Choose Play when you are ready."
-msgstr ""
-
 msgid ""
 "You are piloting a small survey lander down to a landing pad on a distant "
 "moon. Gravity pulls you toward the surface, and holding the main engine "
@@ -90054,6 +90051,71 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Flat tyre."
+#~ msgstr "爆胎了。"
+
+#~ msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
+#~ msgstr "爆胎了。停下等{secs_words}换内胎。"
+
+#~ msgid "Pothole. Flat tyre."
+#~ msgstr "坑洞。爆胎了。"
+
+#~ msgid "Road bike tyres"
+#~ msgstr "公路车轮胎"
+
+#~ msgid "Road bike tyres: a thin hiss that rises with your speed."
+#~ msgstr "公路车轮胎：细细的嘶嘶声，随速度升高。"
+
+#~ msgid "BMX tyres"
+#~ msgstr "BMX轮胎"
+
+#~ msgid "BMX tyres: a chunky buzz that rises with your speed."
+#~ msgstr "BMX轮胎：粗重的嗡嗡声，随速度升高。"
+
+#~ msgid "Mountain bike tyres"
+#~ msgstr "山地车轮胎"
+
+#~ msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
+#~ msgstr "山地车轮胎：疙疙瘩瘩的嗡鸣，随速度升高。"
+
+#~ msgid "E-bike tyres"
+#~ msgstr "电动车轮胎"
+
+#~ msgid "E-bike tyres: a soft hiss that rises with your speed."
+#~ msgstr "电动车轮胎：轻柔的嘶嘶声，随速度升高。"
+
+#~ msgid "Moped tyres"
+#~ msgstr "轻便摩托轮胎"
+
+#~ msgid "Moped tyres: a low road roar that rises with your speed."
+#~ msgstr "轻便摩托轮胎：低沉的路面轰鸣，随速度升高。"
+
+#~ msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "坑洞颠簸：宽轮胎掉进坑洞时低沉的砰声。"
+
+#~ msgid "a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "宽轮胎掉进坑洞时低沉的砰声。"
+
+#~ msgid "Flat tyre"
+#~ msgstr "爆胎"
+
+#~ msgid ""
+#~ "Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+#~ "tube."
+#~ msgstr "爆胎：砰的一声再加嘶嘶漏气声。停下原地站3秒换内胎。"
+
+#~ msgid "Tube swapped: a pump and a click. The tyre is fixed."
+#~ msgstr "内胎换好：打气声和咔哒一声。轮胎修好了。"
+
+#~ msgid "a pump and a click. The tyre is fixed."
+#~ msgstr "打气声和咔哒一声。轮胎修好了。"
+
+#~ msgid "Running wide: a long tyre skid at a turn taken too fast."
+#~ msgstr "转得太大：转弯太快时长长的轮胎打滑声。"
+
+#~ msgid "a long tyre skid at a turn taken too fast."
+#~ msgstr "转弯太快时长长的轮胎打滑声。"
 
 #~ msgid "In a game, your second ball goes at the pins left."
 #~ msgstr "比赛中，你的第二球会打剩下的瓶。"

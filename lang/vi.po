@@ -24336,8 +24336,8 @@ msgstr "Hôm nay không có ô tô."
 msgid "Starting in {secs_words}."
 msgstr "Bắt đầu sau {secs_words}."
 
-msgid "Flat tyre."
-msgstr "Thủng lốp."
+msgid "Flat tire."
+msgstr ""
 
 #. placeholders: {secs_words}
 msgid "Down, up in {secs_words}"
@@ -24611,7 +24611,7 @@ msgstr "Bạn bị ngã. Dậy sau {secs_words}."
 
 #. placeholders: {hold_prompt}, {secs_words}
 msgid ""
-"Flat tyre. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
+"Flat tire. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
 msgstr ""
 
 #. placeholders: {hold_prompt}, {secs_words}
@@ -24793,16 +24793,16 @@ msgid "flat"
 msgstr ""
 
 #. placeholders: {secs_words}
-msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
-msgstr "Thủng lốp. Dừng lại và chờ {secs_words} để thay săm."
+msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
+msgstr ""
 
 #. placeholders: {secs_words}
 #. one sentence of a longer line
 msgid "Stop and wait {secs_words} to swap the tube."
 msgstr "Dừng lại và chờ {secs_words} để thay săm."
 
-msgid "Pothole. Flat tyre."
-msgstr "Ổ gà. Thủng lốp."
+msgid "Pothole. Flat tire."
+msgstr ""
 
 msgid "bump"
 msgstr ""
@@ -25749,11 +25749,11 @@ msgid "Endless ride in {name}"
 msgstr "Chuyến bất tận ở {name}"
 
 #. the name or the meaning of a longer line
-msgid "Road bike tyres"
-msgstr "Lốp xe đạp đua"
+msgid "Road bike tires"
+msgstr ""
 
-msgid "Road bike tyres: a thin hiss that rises with your speed."
-msgstr "Lốp xe đạp đua: tiếng xì mỏng tăng theo tốc độ."
+msgid "Road bike tires: a thin hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a thin hiss that rises with your speed."
@@ -25786,11 +25786,11 @@ msgid "a fine, soft purr while you pedal."
 msgstr "tiếng rì rì nhỏ, êm khi đạp."
 
 #. the name or the meaning of a longer line
-msgid "BMX tyres"
-msgstr "Lốp BMX"
+msgid "BMX tires"
+msgstr ""
 
-msgid "BMX tyres: a chunky buzz that rises with your speed."
-msgstr "Lốp BMX: tiếng ù dày tăng theo tốc độ."
+msgid "BMX tires: a chunky buzz that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a chunky buzz that rises with your speed."
@@ -25819,11 +25819,11 @@ msgid "a chunky rattle while you pedal."
 msgstr "tiếng lọc xọc dày khi đạp."
 
 #. the name or the meaning of a longer line
-msgid "Mountain bike tyres"
-msgstr "Lốp xe đạp địa hình"
+msgid "Mountain bike tires"
+msgstr ""
 
-msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
-msgstr "Lốp xe đạp địa hình: tiếng ù gai góc tăng theo tốc độ."
+msgid "Mountain bike tires: a knobbly hum that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a knobbly hum that rises with your speed."
@@ -25856,11 +25856,11 @@ msgid "a gritty purr while you pedal."
 msgstr "tiếng rì rì sạn khi đạp."
 
 #. the name or the meaning of a longer line
-msgid "E-bike tyres"
-msgstr "Lốp xe đạp điện"
+msgid "E-bike tires"
+msgstr ""
 
-msgid "E-bike tyres: a soft hiss that rises with your speed."
-msgstr "Lốp xe đạp điện: tiếng xì nhẹ tăng theo tốc độ."
+msgid "E-bike tires: a soft hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a soft hiss that rises with your speed."
@@ -25894,11 +25894,11 @@ msgid ""
 msgstr "tiếng rít điện cao khi đạp. Tắt dần trên 25 ki-lô-mét một giờ."
 
 #. the name or the meaning of a longer line
-msgid "Moped tyres"
-msgstr "Lốp xe gắn máy"
+msgid "Moped tires"
+msgstr ""
 
-msgid "Moped tyres: a low road roar that rises with your speed."
-msgstr "Lốp xe gắn máy: tiếng ầm thấp trên đường tăng theo tốc độ."
+msgid "Moped tires: a low road roar that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a low road roar that rises with your speed."
@@ -26014,22 +26014,21 @@ msgstr "tiếng rắc nặng làm bạn mất tốc độ."
 msgid "Pothole jolt"
 msgstr "Xóc ổ gà"
 
-msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
-msgstr "Xóc ổ gà: tiếng thịch trầm khi lốp to sụt qua ổ gà."
+msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a deep thud as a wide tyre drops through a pothole."
-msgstr "tiếng thịch trầm khi lốp to sụt qua ổ gà."
+msgid "a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "Flat tyre"
-msgstr "Thủng lốp"
+msgid "Flat tire"
+msgstr ""
 
 msgid ""
-"Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+"Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
 msgstr ""
-"Thủng lốp: tiếng bụp và tiếng xì. Dừng lại và đứng yên 3 giây để thay săm."
 
 #. the name or the meaning of a longer line
 msgid ""
@@ -26040,12 +26039,12 @@ msgstr "tiếng bụp và tiếng xì. Dừng lại và đứng yên 3 giây đ�
 msgid "Tube swapped"
 msgstr "Đã thay săm"
 
-msgid "Tube swapped: a pump and a click. The tyre is fixed."
-msgstr "Đã thay săm: tiếng bơm và tiếng tách. Lốp đã sửa xong."
+msgid "Tube swapped: a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a pump and a click. The tyre is fixed."
-msgstr "tiếng bơm và tiếng tách. Lốp đã sửa xong."
+msgid "a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Curb strike"
@@ -26084,12 +26083,12 @@ msgstr "tiếng tách vào bàn đạp. Đạp tiếp."
 msgid "Running wide"
 msgstr "Văng rộng"
 
-msgid "Running wide: a long tyre skid at a turn taken too fast."
-msgstr "Văng rộng: tiếng lốp trượt dài khi rẽ quá nhanh."
+msgid "Running wide: a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a long tyre skid at a turn taken too fast."
-msgstr "tiếng lốp trượt dài khi rẽ quá nhanh."
+msgid "a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Edge rumble"
@@ -49366,11 +49365,11 @@ msgstr "Gọn."
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} checks your combo and multiplier."
+msgid "{sentence_start} checks how many you caught."
 msgstr ""
 
 #. placeholders: {sentence_start}
-msgid "{sentence_start} checks your combo and multiplier. Press it now."
+msgid "{sentence_start} checks how many you caught. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -72973,9 +72972,6 @@ msgstr ""
 msgid "Glide across a frozen pond at night"
 msgstr ""
 
-msgid "Choose Play when you are ready."
-msgstr ""
-
 msgid ""
 "You are piloting a small survey lander down to a landing pad on a distant "
 "moon. Gravity pulls you toward the surface, and holding the main engine "
@@ -93164,6 +93160,72 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Flat tyre."
+#~ msgstr "Thủng lốp."
+
+#~ msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
+#~ msgstr "Thủng lốp. Dừng lại và chờ {secs_words} để thay săm."
+
+#~ msgid "Pothole. Flat tyre."
+#~ msgstr "Ổ gà. Thủng lốp."
+
+#~ msgid "Road bike tyres"
+#~ msgstr "Lốp xe đạp đua"
+
+#~ msgid "Road bike tyres: a thin hiss that rises with your speed."
+#~ msgstr "Lốp xe đạp đua: tiếng xì mỏng tăng theo tốc độ."
+
+#~ msgid "BMX tyres"
+#~ msgstr "Lốp BMX"
+
+#~ msgid "BMX tyres: a chunky buzz that rises with your speed."
+#~ msgstr "Lốp BMX: tiếng ù dày tăng theo tốc độ."
+
+#~ msgid "Mountain bike tyres"
+#~ msgstr "Lốp xe đạp địa hình"
+
+#~ msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
+#~ msgstr "Lốp xe đạp địa hình: tiếng ù gai góc tăng theo tốc độ."
+
+#~ msgid "E-bike tyres"
+#~ msgstr "Lốp xe đạp điện"
+
+#~ msgid "E-bike tyres: a soft hiss that rises with your speed."
+#~ msgstr "Lốp xe đạp điện: tiếng xì nhẹ tăng theo tốc độ."
+
+#~ msgid "Moped tyres"
+#~ msgstr "Lốp xe gắn máy"
+
+#~ msgid "Moped tyres: a low road roar that rises with your speed."
+#~ msgstr "Lốp xe gắn máy: tiếng ầm thấp trên đường tăng theo tốc độ."
+
+#~ msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "Xóc ổ gà: tiếng thịch trầm khi lốp to sụt qua ổ gà."
+
+#~ msgid "a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "tiếng thịch trầm khi lốp to sụt qua ổ gà."
+
+#~ msgid "Flat tyre"
+#~ msgstr "Thủng lốp"
+
+#~ msgid ""
+#~ "Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+#~ "tube."
+#~ msgstr ""
+#~ "Thủng lốp: tiếng bụp và tiếng xì. Dừng lại và đứng yên 3 giây để thay săm."
+
+#~ msgid "Tube swapped: a pump and a click. The tyre is fixed."
+#~ msgstr "Đã thay săm: tiếng bơm và tiếng tách. Lốp đã sửa xong."
+
+#~ msgid "a pump and a click. The tyre is fixed."
+#~ msgstr "tiếng bơm và tiếng tách. Lốp đã sửa xong."
+
+#~ msgid "Running wide: a long tyre skid at a turn taken too fast."
+#~ msgstr "Văng rộng: tiếng lốp trượt dài khi rẽ quá nhanh."
+
+#~ msgid "a long tyre skid at a turn taken too fast."
+#~ msgstr "tiếng lốp trượt dài khi rẽ quá nhanh."
 
 #~ msgid "In a game, your second ball goes at the pins left."
 #~ msgstr "Trong một trận, quả thứ hai của bạn nhắm vào các ky còn lại."

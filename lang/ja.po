@@ -23777,8 +23777,8 @@ msgstr "今日は車がいません。"
 msgid "Starting in {secs_words}."
 msgstr "{secs_words}後にスタート。"
 
-msgid "Flat tyre."
-msgstr "パンク。"
+msgid "Flat tire."
+msgstr ""
 
 #. placeholders: {secs_words}
 msgid "Down, up in {secs_words}"
@@ -24050,7 +24050,7 @@ msgstr "転倒しました。{secs_words}後に起き上がります。"
 
 #. placeholders: {hold_prompt}, {secs_words}
 msgid ""
-"Flat tyre. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
+"Flat tire. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
 msgstr ""
 
 #. placeholders: {hold_prompt}, {secs_words}
@@ -24231,16 +24231,16 @@ msgid "flat"
 msgstr ""
 
 #. placeholders: {secs_words}
-msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
-msgstr "パンク。止まって{secs_words}待ち、チューブを替えましょう。"
+msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
+msgstr ""
 
 #. placeholders: {secs_words}
 #. one sentence of a longer line
 msgid "Stop and wait {secs_words} to swap the tube."
 msgstr "止まって{secs_words}待ち、チューブを替えましょう。"
 
-msgid "Pothole. Flat tyre."
-msgstr "穴。パンク。"
+msgid "Pothole. Flat tire."
+msgstr ""
 
 msgid "bump"
 msgstr ""
@@ -25183,11 +25183,11 @@ msgid "Endless ride in {name}"
 msgstr "{name}でエンドレスライド"
 
 #. the name or the meaning of a longer line
-msgid "Road bike tyres"
-msgstr "ロードバイクのタイヤ"
+msgid "Road bike tires"
+msgstr ""
 
-msgid "Road bike tyres: a thin hiss that rises with your speed."
-msgstr "ロードバイクのタイヤ：速度とともに高くなる細いシュー音。"
+msgid "Road bike tires: a thin hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a thin hiss that rises with your speed."
@@ -25218,11 +25218,11 @@ msgid "a fine, soft purr while you pedal."
 msgstr "ペダルをこぐ間の細くやわらかな回転音。"
 
 #. the name or the meaning of a longer line
-msgid "BMX tyres"
-msgstr "BMXのタイヤ"
+msgid "BMX tires"
+msgstr ""
 
-msgid "BMX tyres: a chunky buzz that rises with your speed."
-msgstr "BMXのタイヤ：速度とともに高くなる太いブーン音。"
+msgid "BMX tires: a chunky buzz that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a chunky buzz that rises with your speed."
@@ -25251,11 +25251,11 @@ msgid "a chunky rattle while you pedal."
 msgstr "ペダルをこぐ間の太いガラガラ音。"
 
 #. the name or the meaning of a longer line
-msgid "Mountain bike tyres"
-msgstr "マウンテンバイクのタイヤ"
+msgid "Mountain bike tires"
+msgstr ""
 
-msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
-msgstr "マウンテンバイクのタイヤ：速度とともに高くなるゴツゴツしたうなり。"
+msgid "Mountain bike tires: a knobbly hum that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a knobbly hum that rises with your speed."
@@ -25286,11 +25286,11 @@ msgid "a gritty purr while you pedal."
 msgstr "ペダルをこぐ間のざらついた回転音。"
 
 #. the name or the meaning of a longer line
-msgid "E-bike tyres"
-msgstr "電動自転車のタイヤ"
+msgid "E-bike tires"
+msgstr ""
 
-msgid "E-bike tyres: a soft hiss that rises with your speed."
-msgstr "電動自転車のタイヤ：速度とともに高くなるやわらかなシュー音。"
+msgid "E-bike tires: a soft hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a soft hiss that rises with your speed."
@@ -25322,11 +25322,11 @@ msgid ""
 msgstr "ペダルをこぐ間の高い電気のうなり。時速25キロを超えると消えます。"
 
 #. the name or the meaning of a longer line
-msgid "Moped tyres"
-msgstr "原付のタイヤ"
+msgid "Moped tires"
+msgstr ""
 
-msgid "Moped tyres: a low road roar that rises with your speed."
-msgstr "原付のタイヤ：速度とともに高くなる低いロードノイズ。"
+msgid "Moped tires: a low road roar that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a low road roar that rises with your speed."
@@ -25442,21 +25442,21 @@ msgstr "重いガシャッという音で、速度が落ちます。"
 msgid "Pothole jolt"
 msgstr "穴の衝撃"
 
-msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
-msgstr "穴の衝撃：太いタイヤが穴に落ちるときの深いドスン。"
+msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a deep thud as a wide tyre drops through a pothole."
-msgstr "太いタイヤが穴に落ちるときの深いドスン。"
+msgid "a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "Flat tyre"
-msgstr "パンク"
+msgid "Flat tire"
+msgstr ""
 
 msgid ""
-"Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+"Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
-msgstr "パンク：ポンという音とシューッという音。止まって3秒じっとしてチューブを替えましょう。"
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid ""
@@ -25467,12 +25467,12 @@ msgstr "ポンという音とシューッという音。止まって3秒じっ�
 msgid "Tube swapped"
 msgstr "チューブ交換"
 
-msgid "Tube swapped: a pump and a click. The tyre is fixed."
-msgstr "チューブ交換：空気入れとカチッという音。タイヤが直りました。"
+msgid "Tube swapped: a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a pump and a click. The tyre is fixed."
-msgstr "空気入れとカチッという音。タイヤが直りました。"
+msgid "a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Curb strike"
@@ -25511,12 +25511,12 @@ msgstr "ペダルにはまるカチッという音。さあ、走りましょう
 msgid "Running wide"
 msgstr "大回り"
 
-msgid "Running wide: a long tyre skid at a turn taken too fast."
-msgstr "大回り：速すぎて曲がったときの長いタイヤのスリップ音。"
+msgid "Running wide: a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a long tyre skid at a turn taken too fast."
-msgstr "速すぎて曲がったときの長いタイヤのスリップ音。"
+msgid "a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Edge rumble"
@@ -48121,11 +48121,11 @@ msgstr "クリーン。"
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} checks your combo and multiplier."
+msgid "{sentence_start} checks how many you caught."
 msgstr ""
 
 #. placeholders: {sentence_start}
-msgid "{sentence_start} checks your combo and multiplier. Press it now."
+msgid "{sentence_start} checks how many you caught. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -70809,9 +70809,6 @@ msgstr ""
 msgid "Glide across a frozen pond at night"
 msgstr ""
 
-msgid "Choose Play when you are ready."
-msgstr ""
-
 msgid ""
 "You are piloting a small survey lander down to a landing pad on a distant "
 "moon. Gravity pulls you toward the surface, and holding the main engine "
@@ -90360,6 +90357,71 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Flat tyre."
+#~ msgstr "パンク。"
+
+#~ msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
+#~ msgstr "パンク。止まって{secs_words}待ち、チューブを替えましょう。"
+
+#~ msgid "Pothole. Flat tyre."
+#~ msgstr "穴。パンク。"
+
+#~ msgid "Road bike tyres"
+#~ msgstr "ロードバイクのタイヤ"
+
+#~ msgid "Road bike tyres: a thin hiss that rises with your speed."
+#~ msgstr "ロードバイクのタイヤ：速度とともに高くなる細いシュー音。"
+
+#~ msgid "BMX tyres"
+#~ msgstr "BMXのタイヤ"
+
+#~ msgid "BMX tyres: a chunky buzz that rises with your speed."
+#~ msgstr "BMXのタイヤ：速度とともに高くなる太いブーン音。"
+
+#~ msgid "Mountain bike tyres"
+#~ msgstr "マウンテンバイクのタイヤ"
+
+#~ msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
+#~ msgstr "マウンテンバイクのタイヤ：速度とともに高くなるゴツゴツしたうなり。"
+
+#~ msgid "E-bike tyres"
+#~ msgstr "電動自転車のタイヤ"
+
+#~ msgid "E-bike tyres: a soft hiss that rises with your speed."
+#~ msgstr "電動自転車のタイヤ：速度とともに高くなるやわらかなシュー音。"
+
+#~ msgid "Moped tyres"
+#~ msgstr "原付のタイヤ"
+
+#~ msgid "Moped tyres: a low road roar that rises with your speed."
+#~ msgstr "原付のタイヤ：速度とともに高くなる低いロードノイズ。"
+
+#~ msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "穴の衝撃：太いタイヤが穴に落ちるときの深いドスン。"
+
+#~ msgid "a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "太いタイヤが穴に落ちるときの深いドスン。"
+
+#~ msgid "Flat tyre"
+#~ msgstr "パンク"
+
+#~ msgid ""
+#~ "Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+#~ "tube."
+#~ msgstr "パンク：ポンという音とシューッという音。止まって3秒じっとしてチューブを替えましょう。"
+
+#~ msgid "Tube swapped: a pump and a click. The tyre is fixed."
+#~ msgstr "チューブ交換：空気入れとカチッという音。タイヤが直りました。"
+
+#~ msgid "a pump and a click. The tyre is fixed."
+#~ msgstr "空気入れとカチッという音。タイヤが直りました。"
+
+#~ msgid "Running wide: a long tyre skid at a turn taken too fast."
+#~ msgstr "大回り：速すぎて曲がったときの長いタイヤのスリップ音。"
+
+#~ msgid "a long tyre skid at a turn taken too fast."
+#~ msgstr "速すぎて曲がったときの長いタイヤのスリップ音。"
 
 #~ msgid "In a game, your second ball goes at the pins left."
 #~ msgstr "ゲームでは、二投目は残ったピンを狙います。"

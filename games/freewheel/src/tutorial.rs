@@ -48,22 +48,25 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rides: Vec<Live<Ride>>) -> Lesson {
                 r.passed.then(|| "Passed.".to_string())
             })
             .teaches(keys);
+        if n == LESSONS {
+            // The status and hint keys, before the last ride gets going.
+            let status = live.step_press(
+                format!(
+                    "{} gives the nearest danger, your speed and your lane. Press it now.",
+                    sentence_start(&s)
+                ),
+                ParlorAction::Status,
+            );
+            let hint = live.step_press(
+                format!(
+                    "{} gives advice on the next hazard. Press it now.",
+                    sentence_start(&h)
+                ),
+                ParlorAction::Hint,
+            );
+            lesson = lesson.step(status).step(hint);
+        }
         lesson = lesson.step(step);
     }
-    let last = rides.last().expect("the training rides");
-    let status = last.step_press(
-        format!(
-            "{} gives the nearest danger, your speed and your lane. Press it now.",
-            sentence_start(&s)
-        ),
-        ParlorAction::Status,
-    );
-    let hint = last.step_press(
-        format!(
-            "{} gives advice on the next hazard. Press it now.",
-            sentence_start(&h)
-        ),
-        ParlorAction::Hint,
-    );
-    lesson.step(status).step(hint)
+    lesson
 }

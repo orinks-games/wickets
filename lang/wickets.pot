@@ -29660,7 +29660,7 @@ msgid "Starting in {secs_words}."
 msgstr ""
 
 #: games/freewheel/src/ride.rs
-msgid "Flat tyre."
+msgid "Flat tire."
 msgstr ""
 
 #. placeholders: {secs_words}
@@ -29999,7 +29999,7 @@ msgstr ""
 #. placeholders: {hold_prompt}, {secs_words}
 #: games/freewheel/src/ride.rs
 msgid ""
-"Flat tyre. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
+"Flat tire. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
 msgstr ""
 
 #. placeholders: {hold_prompt}, {secs_words}
@@ -30227,7 +30227,7 @@ msgstr ""
 
 #. placeholders: {secs_words}
 #: games/freewheel/src/ride.rs
-msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
+msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
 msgstr ""
 
 #. placeholders: {secs_words}
@@ -30237,7 +30237,7 @@ msgid "Stop and wait {secs_words} to swap the tube."
 msgstr ""
 
 #: games/freewheel/src/ride.rs
-msgid "Pothole. Flat tyre."
+msgid "Pothole. Flat tire."
 msgstr ""
 
 #: games/freewheel/src/ride.rs games/haunted-hallways/src/haunt.rs
@@ -31411,11 +31411,11 @@ msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "Road bike tyres"
+msgid "Road bike tires"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
-msgid "Road bike tyres: a thin hiss that rises with your speed."
+msgid "Road bike tires: a thin hiss that rises with your speed."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -31455,11 +31455,11 @@ msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "BMX tyres"
+msgid "BMX tires"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
-msgid "BMX tyres: a chunky buzz that rises with your speed."
+msgid "BMX tires: a chunky buzz that rises with your speed."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -31497,11 +31497,11 @@ msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "Mountain bike tyres"
+msgid "Mountain bike tires"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
-msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
+msgid "Mountain bike tires: a knobbly hum that rises with your speed."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -31541,11 +31541,11 @@ msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "E-bike tyres"
+msgid "E-bike tires"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
-msgid "E-bike tyres: a soft hiss that rises with your speed."
+msgid "E-bike tires: a soft hiss that rises with your speed."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -31586,11 +31586,11 @@ msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "Moped tyres"
+msgid "Moped tires"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
-msgid "Moped tyres: a low road roar that rises with your speed."
+msgid "Moped tires: a low road roar that rises with your speed."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -31739,22 +31739,22 @@ msgid "Pothole jolt"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
-msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
+msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
 msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "a deep thud as a wide tyre drops through a pothole."
+msgid "a deep thud as a wide tire drops through a pothole."
 msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "Flat tyre"
+msgid "Flat tire"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
 msgid ""
-"Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+"Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
 msgstr ""
 
@@ -31770,12 +31770,12 @@ msgid "Tube swapped"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
-msgid "Tube swapped: a pump and a click. The tyre is fixed."
+msgid "Tube swapped: a pump and a click. The tire is fixed."
 msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "a pump and a click. The tyre is fixed."
+msgid "a pump and a click. The tire is fixed."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -31826,12 +31826,12 @@ msgid "Running wide"
 msgstr ""
 
 #: games/freewheel/src/sound.rs
-msgid "Running wide: a long tyre skid at a turn taken too fast."
+msgid "Running wide: a long tire skid at a turn taken too fast."
 msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
-msgid "a long tyre skid at a turn taken too fast."
+msgid "a long tire skid at a turn taken too fast."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -59927,12 +59927,12 @@ msgstr ""
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/little-rapids/src/tutorial.rs
-msgid "{sentence_start} checks your combo and multiplier."
+msgid "{sentence_start} checks how many you caught."
 msgstr ""
 
 #. placeholders: {sentence_start}
 #: games/little-rapids/src/tutorial.rs
-msgid "{sentence_start} checks your combo and multiplier. Press it now."
+msgid "{sentence_start} checks how many you caught. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -87810,10 +87810,6 @@ msgstr ""
 
 #: games/snowfall-skate/src/tutorial.rs
 msgid "Glide across a frozen pond at night"
-msgstr ""
-
-#: games/snowfall-skate/src/tutorial.rs
-msgid "Choose Play when you are ready."
 msgstr ""
 
 #: games/soft-landing/help.md

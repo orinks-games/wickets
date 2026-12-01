@@ -24467,8 +24467,8 @@ msgstr "Сегодня без машин."
 msgid "Starting in {secs_words}."
 msgstr "Старт через {secs_words}."
 
-msgid "Flat tyre."
-msgstr "Прокол."
+msgid "Flat tire."
+msgstr ""
 
 #. placeholders: {secs_words}
 msgid "Down, up in {secs_words}"
@@ -24745,7 +24745,7 @@ msgstr "Вы упали. Подъём через {secs_words}."
 
 #. placeholders: {hold_prompt}, {secs_words}
 msgid ""
-"Flat tyre. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
+"Flat tire. {hold_prompt} to stop, then wait {secs_words} to swap the tube."
 msgstr ""
 
 #. placeholders: {hold_prompt}, {secs_words}
@@ -24928,17 +24928,16 @@ msgid "flat"
 msgstr ""
 
 #. placeholders: {secs_words}
-msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
+msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
 msgstr ""
-"Прокол. Остановитесь и подождите {secs_words}, чтобы сменить камеру."
 
 #. placeholders: {secs_words}
 #. one sentence of a longer line
 msgid "Stop and wait {secs_words} to swap the tube."
 msgstr "Остановитесь и подождите {secs_words}, чтобы сменить камеру."
 
-msgid "Pothole. Flat tyre."
-msgstr "Яма. Прокол."
+msgid "Pothole. Flat tire."
+msgstr ""
 
 msgid "bump"
 msgstr ""
@@ -25903,12 +25902,11 @@ msgid "Endless ride in {name}"
 msgstr "Бесконечная поездка в районе {name}"
 
 #. the name or the meaning of a longer line
-msgid "Road bike tyres"
-msgstr "Шины шоссейного велосипеда"
-
-msgid "Road bike tyres: a thin hiss that rises with your speed."
+msgid "Road bike tires"
 msgstr ""
-"Шины шоссейного велосипеда: тонкое шипение, которое растёт со скоростью."
+
+msgid "Road bike tires: a thin hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a thin hiss that rises with your speed."
@@ -25944,11 +25942,11 @@ msgid "a fine, soft purr while you pedal."
 msgstr "тонкое мягкое урчание, пока вы крутите педали."
 
 #. the name or the meaning of a longer line
-msgid "BMX tyres"
-msgstr "Шины BMX"
+msgid "BMX tires"
+msgstr ""
 
-msgid "BMX tyres: a chunky buzz that rises with your speed."
-msgstr "Шины BMX: плотное жужжание, которое растёт со скоростью."
+msgid "BMX tires: a chunky buzz that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a chunky buzz that rises with your speed."
@@ -25978,11 +25976,11 @@ msgid "a chunky rattle while you pedal."
 msgstr "плотное дребезжание, пока вы крутите педали."
 
 #. the name or the meaning of a longer line
-msgid "Mountain bike tyres"
-msgstr "Шины горного велосипеда"
+msgid "Mountain bike tires"
+msgstr ""
 
-msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
-msgstr "Шины горного велосипеда: шипастый гул, который растёт со скоростью."
+msgid "Mountain bike tires: a knobbly hum that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a knobbly hum that rises with your speed."
@@ -26017,12 +26015,11 @@ msgid "a gritty purr while you pedal."
 msgstr "зернистое урчание, пока вы крутите педали."
 
 #. the name or the meaning of a longer line
-msgid "E-bike tyres"
-msgstr "Шины электровелосипеда"
-
-msgid "E-bike tyres: a soft hiss that rises with your speed."
+msgid "E-bike tires"
 msgstr ""
-"Шины электровелосипеда: мягкое шипение, которое растёт со скоростью."
+
+msgid "E-bike tires: a soft hiss that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a soft hiss that rises with your speed."
@@ -26059,11 +26056,11 @@ msgstr ""
 "километров в час."
 
 #. the name or the meaning of a longer line
-msgid "Moped tyres"
-msgstr "Шины мопеда"
+msgid "Moped tires"
+msgstr ""
 
-msgid "Moped tyres: a low road roar that rises with your speed."
-msgstr "Шины мопеда: низкий рёв дороги, который растёт со скоростью."
+msgid "Moped tires: a low road roar that rises with your speed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "a low road roar that rises with your speed."
@@ -26180,23 +26177,21 @@ msgstr "тяжёлый хруст, который стоит вам скорос
 msgid "Pothole jolt"
 msgstr "Удар ямы"
 
-msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
-msgstr "Удар ямы: глубокий стук, когда широкая шина проваливается в яму."
+msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a deep thud as a wide tyre drops through a pothole."
-msgstr "глубокий стук, когда широкая шина проваливается в яму."
+msgid "a deep thud as a wide tire drops through a pothole."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "Flat tyre"
-msgstr "Прокол"
+msgid "Flat tire"
+msgstr ""
 
 msgid ""
-"Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+"Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
 msgstr ""
-"Прокол: хлопок и шипение. Остановитесь и постойте 3 секунды, чтобы сменить "
-"камеру."
 
 #. the name or the meaning of a longer line
 msgid ""
@@ -26208,12 +26203,12 @@ msgstr ""
 msgid "Tube swapped"
 msgstr "Камера заменена"
 
-msgid "Tube swapped: a pump and a click. The tyre is fixed."
-msgstr "Камера заменена: насос и щелчок. Шина в порядке."
+msgid "Tube swapped: a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a pump and a click. The tyre is fixed."
-msgstr "насос и щелчок. Шина в порядке."
+msgid "a pump and a click. The tire is fixed."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Curb strike"
@@ -26253,12 +26248,12 @@ msgstr "щелчок педалей. Езжайте дальше."
 msgid "Running wide"
 msgstr "Занос"
 
-msgid "Running wide: a long tyre skid at a turn taken too fast."
-msgstr "Занос: долгий визг шин на повороте, взятом слишком быстро."
+msgid "Running wide: a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
-msgid "a long tyre skid at a turn taken too fast."
-msgstr "долгий визг шин на повороте, взятом слишком быстро."
+msgid "a long tire skid at a turn taken too fast."
+msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Edge rumble"
@@ -49670,11 +49665,11 @@ msgstr "Чисто."
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} checks your combo and multiplier."
+msgid "{sentence_start} checks how many you caught."
 msgstr ""
 
 #. placeholders: {sentence_start}
-msgid "{sentence_start} checks your combo and multiplier. Press it now."
+msgid "{sentence_start} checks how many you caught. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -73372,9 +73367,6 @@ msgstr ""
 msgid "Glide across a frozen pond at night"
 msgstr ""
 
-msgid "Choose Play when you are ready."
-msgstr ""
-
 msgid ""
 "You are piloting a small survey lander down to a landing pad on a distant "
 "moon. Gravity pulls you toward the surface, and holding the main engine "
@@ -93664,6 +93656,76 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Flat tyre."
+#~ msgstr "Прокол."
+
+#~ msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
+#~ msgstr ""
+#~ "Прокол. Остановитесь и подождите {secs_words}, чтобы сменить камеру."
+
+#~ msgid "Pothole. Flat tyre."
+#~ msgstr "Яма. Прокол."
+
+#~ msgid "Road bike tyres"
+#~ msgstr "Шины шоссейного велосипеда"
+
+#~ msgid "Road bike tyres: a thin hiss that rises with your speed."
+#~ msgstr ""
+#~ "Шины шоссейного велосипеда: тонкое шипение, которое растёт со скоростью."
+
+#~ msgid "BMX tyres"
+#~ msgstr "Шины BMX"
+
+#~ msgid "BMX tyres: a chunky buzz that rises with your speed."
+#~ msgstr "Шины BMX: плотное жужжание, которое растёт со скоростью."
+
+#~ msgid "Mountain bike tyres"
+#~ msgstr "Шины горного велосипеда"
+
+#~ msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
+#~ msgstr "Шины горного велосипеда: шипастый гул, который растёт со скоростью."
+
+#~ msgid "E-bike tyres"
+#~ msgstr "Шины электровелосипеда"
+
+#~ msgid "E-bike tyres: a soft hiss that rises with your speed."
+#~ msgstr ""
+#~ "Шины электровелосипеда: мягкое шипение, которое растёт со скоростью."
+
+#~ msgid "Moped tyres"
+#~ msgstr "Шины мопеда"
+
+#~ msgid "Moped tyres: a low road roar that rises with your speed."
+#~ msgstr "Шины мопеда: низкий рёв дороги, который растёт со скоростью."
+
+#~ msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "Удар ямы: глубокий стук, когда широкая шина проваливается в яму."
+
+#~ msgid "a deep thud as a wide tyre drops through a pothole."
+#~ msgstr "глубокий стук, когда широкая шина проваливается в яму."
+
+#~ msgid "Flat tyre"
+#~ msgstr "Прокол"
+
+#~ msgid ""
+#~ "Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
+#~ "tube."
+#~ msgstr ""
+#~ "Прокол: хлопок и шипение. Остановитесь и постойте 3 секунды, чтобы сменить "
+#~ "камеру."
+
+#~ msgid "Tube swapped: a pump and a click. The tyre is fixed."
+#~ msgstr "Камера заменена: насос и щелчок. Шина в порядке."
+
+#~ msgid "a pump and a click. The tyre is fixed."
+#~ msgstr "насос и щелчок. Шина в порядке."
+
+#~ msgid "Running wide: a long tyre skid at a turn taken too fast."
+#~ msgstr "Занос: долгий визг шин на повороте, взятом слишком быстро."
+
+#~ msgid "a long tyre skid at a turn taken too fast."
+#~ msgstr "долгий визг шин на повороте, взятом слишком быстро."
 
 #~ msgid "In a game, your second ball goes at the pins left."
 #~ msgstr "В игре второй шар идёт в оставшиеся кегли."
