@@ -180,6 +180,9 @@ fn with_wait_for_speech_off_the_drops_fall_through_speech() {
     let s = open_at(&mut h, Mode::Meadow, Pace::Quick);
     h.press(Key::Space);
     quiet(&mut h);
+    // A frame of no time: the meadow hears that "Go." has ended.
+    tick(&mut h, &s, 0.0);
+    assert_eq!(s.borrow().run.phase, Phase::Playing);
     assert!(!s.borrow().run_clock.waits());
     let before = time_left(&s);
     h.app.ctx.say("A line still being spoken.");

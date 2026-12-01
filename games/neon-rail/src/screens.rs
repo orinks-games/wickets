@@ -324,6 +324,12 @@ impl RunScreen {
         run.earned = profile.earned_upgrades();
         profile.runs_started += 1;
         profile.save(ctx);
+        let clock = RunClock::start(ctx, ID);
+        let clock = if launch.mode == Mode::Tutorial {
+            clock.waiting(true)
+        } else {
+            clock
+        };
         RunScreen {
             run: Some(run),
             launch,
@@ -335,8 +341,9 @@ impl RunScreen {
             status_key: Default::default(),
             tutorial_log: Vec::new(),
             // The pace is fixed for the run: a change in Settings applies
-            // from the next one.
-            clock: RunClock::start(ctx, ID),
+            // from the next one. The guided run is a tutorial, and a
+            // tutorial always waits for speech.
+            clock,
             fire_waiting: false,
         }
     }
