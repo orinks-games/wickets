@@ -940,10 +940,48 @@ msgstr "{label}. {meaning} Vale a partir da próxima partida."
 msgid "{meaning} Applies from the next run."
 msgstr "{meaning} Vale a partir da próxima partida."
 
+msgid "Wait for speech: on"
+msgstr ""
+
+msgid "Wait for speech: off"
+msgstr ""
+
+msgid ""
+"On, timed play waits while speech plays. Off, it keeps going. A change "
+"applies from the next run. Scores share the same boards. Tutorials always "
+"wait."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The clock waits while speech plays."
+msgstr ""
+
+#. placeholders: {wait_label}
+msgid ""
+"{wait_label}. The clock waits while speech plays. Applies from the next run."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The clock keeps going through speech."
+msgstr ""
+
+#. placeholders: {wait_label}
+msgid ""
+"{wait_label}. The clock keeps going through speech. Applies from the next "
+"run."
+msgstr ""
+
 msgid "running"
 msgstr "ligado"
 
 msgid "held"
+msgstr ""
+
+msgid "unheld"
 msgstr ""
 
 msgid "bypassed"
@@ -3799,6 +3837,28 @@ msgid "If you ask for a line repeatedly, it stops holding after a while."
 msgstr ""
 
 msgid "This works the same at every pace and in every mode."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the meadow keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Wait for speech sits next to Pace in Settings and is on by default."
+msgstr ""
+
+msgid "Turn it off and the meadow keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next run."
+msgstr "A mudança vale a partir da próxima partida."
+
+msgid "Tutorials always wait."
+msgstr ""
+
+msgid "Scores go on the same boards either way."
 msgstr ""
 
 msgid ""
@@ -23246,6 +23306,19 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the street keeps going while a line plays. A change applies from "
+"your next ride. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the street keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next ride."
+msgstr "A mudança vale a partir da próxima corrida."
+
+msgid ""
 "Pace in Settings controls how fast the street runs: relaxed, normal or "
 "quick. Normal is the default and sits a little slower than quick. Quick is "
 "full speed, and relaxed runs at half speed, scaling your bike, traffic, "
@@ -28546,6 +28619,19 @@ msgid "This works at every pace and in every meal."
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the kitchen keeps going while a line plays. A change applies from "
+"your next meal. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the kitchen keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next meal."
+msgstr "A mudança vale a partir da próxima refeição."
+
+msgid ""
 "Pace in Settings controls how fast the kitchen runs: relaxed, normal or "
 "quick. Normal is the default and sits just a little slower than quick. "
 "Quick is full speed, while relaxed runs at half speed and counts each "
@@ -32069,6 +32155,16 @@ msgstr ""
 msgid ""
 "Time spent during speech still counts toward your floor time and comes off "
 "your time bonus."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the house keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the house keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -51489,6 +51585,15 @@ msgid "This works the same way at every pace and in every mode."
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the rail keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the rail keeps going while a line plays."
+msgstr ""
+
+msgid ""
 "Pace in Settings lets you choose how fast the rail runs: relaxed, normal, "
 "or quick. Normal is the default and sits just below quick. Quick is the "
 "fastest, while relaxed runs at half speed."
@@ -57415,6 +57520,15 @@ msgstr ""
 msgid ""
 "Pressing an arrow during speech moves you right away, and holding an arrow "
 "steps on as soon as speech finishes."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the cats keep going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the cats keep going while a line plays."
 msgstr ""
 
 msgid ""
@@ -64184,6 +64298,20 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the clock and the guard keep going while a line plays. A change "
+"applies from your next safe. Tutorials always wait. Scores go on the same "
+"boards either way."
+msgstr ""
+
+msgid ""
+"Turn it off and the clock and the guard keep going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next safe."
+msgstr "Uma mudança vale a partir do próximo cofre."
+
+msgid ""
 "Pace in Settings controls how fast the safe runs: relaxed, normal, or "
 "quick. Normal is the default and sits slightly slower than quick. Quick is "
 "the fastest, while relaxed runs at half speed. Your safe timer, the time "
@@ -66672,6 +66800,16 @@ msgstr ""
 msgid ""
 "Asking for the same line over and over stops pausing the window after a "
 "while."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the answer window keeps going while a line plays. A change applies "
+"from your next run. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+msgid "Turn it off and the answer window keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -73544,6 +73682,19 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the lander keeps going while a line plays. A change applies from "
+"your next flight. Tutorials always wait. Scores go on the same boards "
+"either way."
+msgstr ""
+
+msgid "Turn it off and the lander keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next flight."
+msgstr "Uma mudança vale a partir do próximo voo."
+
+msgid ""
 "Pace in Settings controls how fast the descent runs: relaxed, normal, or "
 "quick. Normal is the default and sits slightly slower than quick. Quick is "
 "the fastest, while relaxed runs at half speed. Your fall, engine thrust, "
@@ -74890,10 +75041,6 @@ msgstr ""
 msgid "If the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
-#. one sentence of a longer line
-msgid "Let go."
-msgstr "Solte."
-
 #. placeholders: {hold}
 msgid "Let go. If the game says Too fast, {hold} until Safe speed."
 msgstr ""
@@ -74906,6 +75053,10 @@ msgstr ""
 msgid "Each time the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
+#. placeholders: {hold}
+msgid "If the game says Too fast, {hold} again until Safe speed."
+msgstr ""
+
 msgid ""
 "Lesson 4 of 4, the landing. Fall freely until you get the Burn now call."
 msgstr ""
@@ -74913,6 +75064,9 @@ msgstr ""
 #. placeholders: {speed_words}
 msgid "Down safely at {speed_words}."
 msgstr "Pouso seguro a {speed_words}."
+
+msgid "Let go."
+msgstr "Solte."
 
 msgid "landed"
 msgstr ""
@@ -75341,6 +75495,18 @@ msgid ""
 msgstr ""
 
 msgid "Asking for a line over and over stops pausing after a while."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the sea keeps going while a line plays. A change applies from your "
+"next dive. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the sea keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next dive."
 msgstr ""
 
 msgid ""
@@ -81171,6 +81337,19 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the shore keeps going while a line plays. A change applies from "
+"your next trip. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and the shore keeps going while a line plays."
+msgstr ""
+
+msgid "A change applies from your next trip."
+msgstr "Uma mudança vale a partir do próximo passeio."
+
+msgid ""
 "Pace in Settings adjusts how fast the shore runs between relaxed, normal, "
 "and quick. Normal is the default and sits slightly slower than quick, while "
 "relaxed runs at half speed. Creature timing, gather windows, and the tide "
@@ -83801,6 +83980,15 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and the wire keeps going while a line plays. A change applies from your "
+"next run. Tutorials always wait. Scores go on the same boards either way."
+msgstr ""
+
+msgid "Turn it off and the wire keeps going while a line plays."
+msgstr ""
+
+msgid ""
 "Pace in Settings controls how fast the wire runs: relaxed, normal, or "
 "quick. Normal is the default and sits a little slower than quick. Quick is "
 "the fastest, and relaxed runs at half speed. Your balance, wind, pigeons, "
@@ -85587,6 +85775,16 @@ msgstr ""
 msgid ""
 "This works at every pace and in every Gift Sort run, though time spent "
 "listening still comes off your remaining time for the clock bonus."
+msgstr ""
+
+msgid ""
+"Wait for speech sits next to Pace in Settings and is on by default. Turn it "
+"off and Gift Sort keeps going while a line plays. A change applies from "
+"your next run. Tutorials always wait. Scores go on the same boards either "
+"way."
+msgstr ""
+
+msgid "Turn it off and Gift Sort keeps going while a line plays."
 msgstr ""
 
 msgid ""
@@ -95616,9 +95814,6 @@ msgstr "Theo"
 #~ "A mudança vale a partir da próxima partida. Uma partida ou um desafio "
 #~ "mantém o ritmo em que começou até acabar."
 
-#~ msgid "A change applies from your next run."
-#~ msgstr "A mudança vale a partir da próxima partida."
-
 #~ msgid "A run or a challenge keeps the pace it started at until it ends."
 #~ msgstr "Uma partida ou um desafio mantém o ritmo em que começou até acabar."
 
@@ -102144,9 +102339,6 @@ msgstr "Theo"
 #~ "Sua bicicleta, o trânsito, o aviso de cada perigo e o relógio seguem o "
 #~ "ritmo."
 
-#~ msgid "A change applies from your next ride."
-#~ msgstr "A mudança vale a partir da próxima corrida."
-
 #~ msgid ""
 #~ "Relaxed best times, ride points, distances and drops are saved separately, "
 #~ "including challenges and special rides. Normal and quick share their "
@@ -103464,9 +103656,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "A mudança vale a partir da próxima refeição. O Repeteco e os desafios "
 #~ "mantêm o ritmo em que começaram até a partida acabar."
-
-#~ msgid "A change applies from your next meal."
-#~ msgstr "A mudança vale a partir da próxima refeição."
 
 #~ msgid ""
 #~ "Second helpings and a challenge keep the pace they started at until the run "
@@ -115349,9 +115538,6 @@ msgstr "Theo"
 #~ "Uma mudança vale a partir do próximo cofre. Um serviço de desafio mantém o "
 #~ "ritmo em que começou até acabar."
 
-#~ msgid "A change applies from your next safe."
-#~ msgstr "Uma mudança vale a partir do próximo cofre."
-
 #~ msgid "A challenge job keeps the pace it started at until it ends."
 #~ msgstr "Um serviço de desafio mantém o ritmo em que começou até acabar."
 
@@ -118244,9 +118430,6 @@ msgstr "Theo"
 #~ "Uma mudança vale a partir do próximo voo. Um desafio e a plataforma de "
 #~ "treino mantêm o ritmo em que começaram até você sair deles."
 
-#~ msgid "A change applies from your next flight."
-#~ msgstr "Uma mudança vale a partir do próximo voo."
-
 #~ msgid ""
 #~ "A challenge and the practice pad keep the pace they started at until you "
 #~ "leave them."
@@ -121095,9 +121278,6 @@ msgstr "Theo"
 
 #~ msgid "The creatures, the time to reach in and the tide follow the pace."
 #~ msgstr "As criaturas, o tempo para enfiar a mão e a maré seguem o ritmo."
-
-#~ msgid "A change applies from your next trip."
-#~ msgstr "Uma mudança vale a partir do próximo passeio."
 
 #~ msgid ""
 #~ "Relaxed scores are saved separately, including challenges and calendar "

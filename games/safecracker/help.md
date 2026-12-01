@@ -88,6 +88,8 @@ Every wheel you set earns 100 points, and cracking a safe quickly adds a time bo
 
 The clock and the guard pause while a spoken line finishes, so speech never costs you a turn. Asking for the same line over and over stops pausing the clock after a while. This works the same way at every pace and in every mode. Time spent during speech still counts toward your total time on the safe and comes off your time attack bonus.
 
+Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the clock and the guard keep going while a line plays. A change applies from your next safe. Tutorials always wait. Scores go on the same boards either way.
+
 Pace in Settings controls how fast the safe runs: relaxed, normal, or quick. Normal is the default and sits slightly slower than quick. Quick is the fastest, while relaxed runs at half speed. Your safe timer, the time attack clock, the guard, and the building noises all follow your chosen pace.
 
 Changing pace takes effect on your next safe. A challenge job keeps the pace it started on until it finishes.
