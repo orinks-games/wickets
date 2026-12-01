@@ -107421,6 +107421,11 @@ msgid ""
 "Enter repeats the code, Escape stops connecting."
 msgstr ""
 
+#. placeholders: {input_name}, {action}
+#: hearken/crates/hearken-app/src/screens/pad_keys.rs
+msgid "{input_name} is used for {action}."
+msgstr ""
+
 #: hearken/crates/hearken-app/src/screens/pad_keys.rs
 msgid "Controller keys"
 msgstr ""

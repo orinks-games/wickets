@@ -89398,6 +89398,10 @@ msgstr ""
 "Đăng nhập trên {site}, mở trang kết nối trò chơi, rồi nhập mã. Enter nhắc "
 "lại mã, Escape ngừng kết nối."
 
+#. placeholders: {input_name}, {action}
+msgid "{input_name} is used for {action}."
+msgstr ""
+
 msgid "Controller keys"
 msgstr ""
 

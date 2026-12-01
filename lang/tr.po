@@ -89644,6 +89644,10 @@ msgstr ""
 "{site} sitesinde oturum açın, oyun bağlama sayfasını açın ve kodu girin. "
 "Enter kodu yineler, Escape bağlanmayı durdurur."
 
+#. placeholders: {input_name}, {action}
+msgid "{input_name} is used for {action}."
+msgstr ""
+
 msgid "Controller keys"
 msgstr ""
 

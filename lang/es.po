@@ -90550,6 +90550,10 @@ msgstr ""
 "Inicia sesión en {site}, abre su página para conectar un juego e introduce "
 "el código. Enter repite el código, Escape deja de conectar."
 
+#. placeholders: {input_name}, {action}
+msgid "{input_name} is used for {action}."
+msgstr ""
+
 msgid "Controller keys"
 msgstr ""
 
