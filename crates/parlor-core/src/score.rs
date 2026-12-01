@@ -16,8 +16,9 @@
 //! A game with a band style can play a song written for the run instead
 //! ([`Score::start_song`]): Hearken's band plays it note by note with the
 //! same six layers following the same mood, so nothing else about the
-//! game changes. A tutorial, and one fresh run in ten, play the written
-//! stems (see [`crate::band::SongPlan`]).
+//! game changes. A game screen inside a tutorial, and one fresh run in
+//! ten, play the written stems (see [`crate::band::SongPlan`]). A tutorial
+//! can have a song of its own ([`crate::band::SongPlan::for_lesson`]).
 //!
 //! The score also keeps the run's song (see [`crate::songs`]): the first
 //! [`Score::start`] of a run begins the take and [`Score::stop`] ends it,
@@ -219,10 +220,12 @@ impl Score {
 
     /// Starts the run's music: the song `plan` writes, played by the band,
     /// or the written `stems` when there is no plan, a tutorial is open, or
-    /// the plan draws the written score. Already playing, it starts over.
+    /// the plan draws the written score. A tutorial's own song
+    /// ([`SongPlan::for_lesson`]) plays while it is open. Already playing,
+    /// it starts over.
     pub fn start_song(&mut self, ctx: &mut Ctx<Parlor>, stems: &[Stem], mood: Mood, plan: Option<SongPlan>) {
         let song = plan
-            .filter(|p| !p.plays_written_score() && !crate::songs::in_lesson(ctx))
+            .filter(|p| !p.plays_written_score() && (p.lesson || !crate::songs::in_lesson(ctx)))
             .and_then(|p| Some((p, p.song()?)));
         let Some((plan, song)) = song else {
             self.start_stems(ctx, stems, mood);
@@ -424,6 +427,24 @@ mod tests {
         let entries = crate::songs::entries(&mut h.app.ctx, "tightrope");
         assert_eq!(entries.len(), 1);
         assert!((entries[0].length_s - 20.0).abs() < 0.1, "{}", entries[0].length_s);
+    }
+
+    #[test]
+    fn a_tutorial_plays_its_own_song_and_a_runs_song_gives_way() {
+        use crate::band::{Seed, SongPlan};
+        let mut h = Headless::new(Default::default(), Base);
+        let stems = score_stems!("tightrope");
+        let plan = SongPlan::new("tightrope", Seed::dated("tightrope/tutorial"));
+        crate::songs::lesson_opened(&mut h.app.ctx);
+        let mut score = Score::new();
+        score.start_song(&mut h.app.ctx, &stems, Mood::new(0.2), Some(plan));
+        assert_eq!(score.describe(), None, "a run's song: the written score");
+        score.start_song(&mut h.app.ctx, &stems, Mood::new(0.2), Some(plan.for_lesson()));
+        assert!(score.describe().is_some(), "the tutorial's own song");
+        // Nothing a tutorial plays is kept.
+        assert_eq!(h.app.ctx.take_state(), TakeState::Idle);
+        score.stop(&mut h.app.ctx);
+        assert!(!score.is_playing());
     }
 
     #[test]

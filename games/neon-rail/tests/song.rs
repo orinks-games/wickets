@@ -63,3 +63,74 @@ fn the_song_turns_only_when_the_mood_holds() {
     assert!(director.update(&run, HOLD_S + 1.0).is_none());
     assert!(director.update(&run, GAP_S).is_some(), "after the gap it does");
 }
+
+struct Under;
+
+impl hearken::State<parlor_core::Parlor> for Under {
+    fn name(&self) -> &'static str {
+        "under"
+    }
+    fn help(&self, _: &hearken::Ctx<parlor_core::Parlor>) -> String {
+        String::new()
+    }
+}
+
+/// The keys of the sounds live on the music bus.
+fn music(h: &hearken::Headless<parlor_core::Parlor>) -> Vec<String> {
+    let live = h.app.ctx.audio.live().into_iter();
+    live.filter(|l| l.bus == hearken::Bus::MUSIC).map(|l| l.key).collect()
+}
+
+#[test]
+fn the_tutorial_plays_its_own_song_in_place_of_the_title_music() {
+    use neon_rail::cues::MUSIC_TITLE;
+    let mut h = hearken::Headless::new(Default::default(), Under);
+    h.app.ctx.audio.play_music(Some(MUSIC_TITLE), true);
+    let lesson = neon_rail::tutorial::lesson(&mut h.app.ctx);
+    h.app.ctx.push(lesson);
+    for _ in 0..80 {
+        h.frame(0.05);
+    }
+    let playing = music(&h);
+    assert!(!playing.iter().any(|k| k == MUSIC_TITLE), "{playing:?}");
+    assert!(playing.iter().any(|k| k.starts_with("band/")), "{playing:?}");
+    // Leaving the tutorial stops its song.
+    h.press(hearken::Key::Escape);
+    for _ in 0..80 {
+        h.frame(0.05);
+    }
+    assert_eq!(h.app.top_name(), "under");
+    let playing = music(&h);
+    assert!(!playing.iter().any(|k| k.starts_with("band/")), "{playing:?}");
+}
+
+#[test]
+fn each_tutorial_step_has_its_mood_and_the_song_turns_to_it() {
+    use neon_rail::music::{LessonMood, LessonMusic, GAP_S, HOLD_S, LESSON_MOODS};
+    let mut h = hearken::Headless::new(Default::default(), Under);
+    let steps = neon_rail::tutorial::lesson(&mut h.app.ctx).len();
+    assert_eq!(LESSON_MOODS.len(), steps + 1, "a mood a step, and one for the close");
+    // The traffic steps tighten up to the blockade, and the close eases.
+    let tension: Vec<u8> = LESSON_MOODS.iter().map(|m| m.bands.tension).collect();
+    assert!(tension[..steps].windows(2).all(|w| w[0] <= w[1]), "{tension:?}");
+    assert_eq!(tension[steps], 0);
+
+    // A tutorial is open, as it is whenever this music plays.
+    parlor_core::songs::lesson_opened(&mut h.app.ctx);
+    let mut music = LessonMusic::new();
+    music.frame(&mut h.app.ctx, 0, 0.0);
+    assert!(music.score().describe().is_some(), "the band plays");
+    assert_eq!(music.shown(), LessonMood::at(0).bands);
+    // The blockade: its layer comes in at once, and the song turns once
+    // the mood has held past the gap.
+    let last = steps - 1;
+    music.frame(&mut h.app.ctx, last, 2.0);
+    let danger = music.score().levels().last().map(|(_, level)| *level);
+    assert_eq!(danger, Some(1.0));
+    assert_eq!(music.shown(), LessonMood::at(0).bands, "not before the gap");
+    music.frame(&mut h.app.ctx, last, GAP_S);
+    music.frame(&mut h.app.ctx, last, HOLD_S);
+    assert_eq!(music.shown(), LessonMood::at(last).bands);
+    music.stop(&mut h.app.ctx);
+    assert!(!music.score().is_playing());
+}

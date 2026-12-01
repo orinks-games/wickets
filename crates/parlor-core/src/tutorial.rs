@@ -381,9 +381,14 @@ impl<S: State<Parlor> + 'static> Live<S> {
     }
 }
 
+/// What [`Lesson::every_frame`] runs: the step the player is on, and the
+/// frame's time.
+type OnFrame = Box<dyn FnMut(&mut Ctx<Parlor>, usize, f64)>;
+
 /// A game's interactive tutorial. See the module docs.
 pub struct Lesson {
     id: &'static str,
+    frame: Option<OnFrame>,
     name: String,
     lead: Option<String>,
     intro: String,
@@ -402,6 +407,7 @@ impl Lesson {
     pub fn new(id: &'static str, name: &str, intro: impl Into<String>) -> Lesson {
         Lesson {
             id,
+            frame: None,
             name: name.to_string(),
             lead: None,
             intro: intro.into(),
@@ -416,6 +422,15 @@ impl Lesson {
 
     pub fn step(mut self, step: Step) -> Lesson {
         self.steps.push(step);
+        self
+    }
+
+    /// Runs every frame the lesson is open, from its opening line to its
+    /// last, with the step the player is on ([`Lesson::len`] once every
+    /// step is done) and the frame's time: for what lasts longer than a
+    /// step, such as the lesson's own music. [`Lesson::on_exit`] stops it.
+    pub fn every_frame(mut self, f: impl FnMut(&mut Ctx<Parlor>, usize, f64) + 'static) -> Lesson {
+        self.frame = Some(Box::new(f));
         self
     }
 
@@ -714,6 +729,9 @@ impl State<Parlor> for Lesson {
     }
 
     fn update(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) {
+        if let Some(frame) = self.frame.as_mut() {
+            frame(ctx, self.at, dt);
+        }
         let Some(step) = self.steps.get_mut(self.at) else {
             return;
         };
@@ -977,6 +995,18 @@ mod tests {
         h.press(Key::Escape);
         assert_eq!(h.app.top_name(), "base");
         assert!(!tutorial_done(&mut h.app.ctx, "dummy"));
+    }
+
+    #[test]
+    fn every_frame_runs_with_the_step_the_player_is_on() {
+        let seen = Rc::new(std::cell::RefCell::new(Vec::new()));
+        let s = Rc::clone(&seen);
+        let mut h = open(lesson().every_frame(move |_ctx, at, _dt| s.borrow_mut().push(at)));
+        assert_eq!(seen.borrow().last(), Some(&0), "it runs from the opening line");
+        press_action(&mut h, ParlorAction::Left);
+        press_action(&mut h, ParlorAction::Left);
+        h.frame(0.1);
+        assert_eq!(seen.borrow().last(), Some(&1));
     }
 
     #[test]

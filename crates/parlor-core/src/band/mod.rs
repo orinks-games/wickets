@@ -98,6 +98,9 @@ pub struct SongPlan {
     /// Writes live: new chords and a new tune every section, and turns
     /// with play ([`crate::Score::turn`]).
     pub live: bool,
+    /// A tutorial's own song: it plays while the tutorial is open, where a
+    /// run's song gives way to the written score.
+    pub lesson: bool,
 }
 
 impl SongPlan {
@@ -108,7 +111,15 @@ impl SongPlan {
             section: 0,
             speed: 1.0,
             live: false,
+            lesson: false,
         }
+    }
+
+    /// A tutorial's own song (see [`SongPlan::lesson`]). Give it a dated
+    /// seed, so the tutorial plays the same song every time.
+    pub fn for_lesson(mut self) -> SongPlan {
+        self.lesson = true;
+        self
     }
 
     pub fn section(mut self, section: usize) -> SongPlan {
