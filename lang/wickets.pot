@@ -90069,6 +90069,23 @@ msgstr ""
 
 #: games/sonar-dive/help.md
 msgid ""
+"Ctrl with the Left or Right arrow: make a quarter turn, which is three "
+"hours of the clock. On a controller, hold the right bumper and press Left "
+"or Right."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid ""
+"Ctrl with the Left or Right arrow: make a quarter turn, which is three "
+"hours of the clock."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid "On a controller, hold the right bumper and press Left or Right."
+msgstr ""
+
+#: games/sonar-dive/help.md
+msgid ""
 "Up and Down arrows: move the engine telegraph one step between slow astern, "
 "all stop, slow ahead, half ahead, and full ahead."
 msgstr ""
@@ -90789,8 +90806,22 @@ msgid ""
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
+#. one sentence of a longer line
 #: games/sonar-dive/src/screens.rs
 msgid "{sentence_start} and {control_name} turn while held."
+msgstr ""
+
+#. placeholders: {sentence_start}, {control_name}, {else}
+#: games/sonar-dive/src/screens.rs
+msgid "{sentence_start} and {control_name} turn while held. {else}"
+msgstr ""
+
+#: games/sonar-dive/src/screens.rs
+msgid "The right bumper with a turn button makes a quarter turn."
+msgstr ""
+
+#: games/sonar-dive/src/screens.rs
+msgid "Ctrl with a turn key makes a quarter turn."
 msgstr ""
 
 #. placeholders: {sentence_start3}
@@ -91668,6 +91699,12 @@ msgstr ""
 
 #: games/sonar-dive/src/tutorial.rs
 msgid "The chest is ahead of you."
+msgstr ""
+
+#: games/sonar-dive/src/tutorial.rs
+msgid ""
+"Ping to find a wreck: it echoes back with a hollow metal clang. Swim to it, "
+"slow to all stop, and hold still while the grab arm works."
 msgstr ""
 
 #: games/sonar-dive/src/tutorial.rs

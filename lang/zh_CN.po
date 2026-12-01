@@ -72352,6 +72352,20 @@ msgid "Left and Right arrows: turn while held."
 msgstr "Left和Right键：按住时转向。"
 
 msgid ""
+"Ctrl with the Left or Right arrow: make a quarter turn, which is three "
+"hours of the clock. On a controller, hold the right bumper and press Left "
+"or Right."
+msgstr ""
+
+msgid ""
+"Ctrl with the Left or Right arrow: make a quarter turn, which is three "
+"hours of the clock."
+msgstr ""
+
+msgid "On a controller, hold the right bumper and press Left or Right."
+msgstr ""
+
+msgid ""
 "Up and Down arrows: move the engine telegraph one step between slow astern, "
 "all stop, slow ahead, half ahead, and full ahead."
 msgstr ""
@@ -72914,7 +72928,18 @@ msgid ""
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
+#. one sentence of a longer line
 msgid "{sentence_start} and {control_name} turn while held."
+msgstr ""
+
+#. placeholders: {sentence_start}, {control_name}, {else}
+msgid "{sentence_start} and {control_name} turn while held. {else}"
+msgstr ""
+
+msgid "The right bumper with a turn button makes a quarter turn."
+msgstr ""
+
+msgid "Ctrl with a turn key makes a quarter turn."
 msgstr ""
 
 #. placeholders: {sentence_start3}
@@ -73624,6 +73649,11 @@ msgstr ""
 
 msgid "The chest is ahead of you."
 msgstr "宝箱在你前方。"
+
+msgid ""
+"Ping to find a wreck: it echoes back with a hollow metal clang. Swim to it, "
+"slow to all stop, and hold still while the grab arm works."
+msgstr ""
 
 msgid ""
 "A mine is south of you. It echoes with a harsh buzzing ring, and ticks "
