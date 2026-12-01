@@ -1214,11 +1214,11 @@ msgstr ""
 msgid "{meaning} Applies from the next run."
 msgstr ""
 
-#: crates/parlor-core/src/pace.rs hearken/crates/hearken-report/src/session.rs
+#: crates/parlor-core/src/pace.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "running"
 msgstr ""
 
-#: crates/parlor-core/src/pace.rs
+#: crates/parlor-core/src/pace.rs hearken/crates/hearken-app/src/lobby.rs
 msgid "held"
 msgstr ""
 
@@ -1515,7 +1515,7 @@ msgstr ""
 msgid "relaxing"
 msgstr ""
 
-#: crates/parlor-core/src/public.rs
+#: crates/parlor-core/src/public.rs hearken/crates/hearken-rooms/src/lobby.rs
 msgid "table"
 msgstr ""
 
@@ -3686,11 +3686,11 @@ msgstr ""
 msgid "Return to the lobby."
 msgstr ""
 
-#: crates/wickets/src/lobby.rs games/midnight-lanes/src/progress.rs hearken/crates/hearken-update/src/manifest.rs
+#: crates/wickets/src/lobby.rs games/midnight-lanes/src/progress.rs hearken/crates/hearken-app/src/lobby.rs
 msgid "game"
 msgstr ""
 
-#: crates/wickets/src/lobby.rs
+#: crates/wickets/src/lobby.rs hearken/crates/hearken-app/src/lobby.rs
 msgid "games"
 msgstr ""
 
@@ -8820,7 +8820,7 @@ msgstr ""
 msgid "knock"
 msgstr ""
 
-#: games/belfry/src/tower.rs games/larkfield/src/tutorial.rs
+#: games/belfry/src/tower.rs games/larkfield/src/tutorial.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "tap"
 msgstr ""
 
@@ -20966,7 +20966,7 @@ msgstr ""
 msgid "red envelope"
 msgstr ""
 
-#: games/dragon-dance/src/rules.rs games/lamplighter/src/rules.rs
+#: games/dragon-dance/src/rules.rs games/lamplighter/src/rules.rs hearken/crates/hearken-rooms/src/lobby.rs
 msgid "here"
 msgstr ""
 
@@ -23151,7 +23151,7 @@ msgstr ""
 msgid "{n} more flashes"
 msgstr ""
 
-#: games/firefly-meadow/src/evening.rs
+#: games/firefly-meadow/src/evening.rs hearken/crates/hearken-rooms/src/lobby.rs
 msgid "answered"
 msgstr ""
 
@@ -29988,7 +29988,7 @@ msgstr ""
 msgid "Pothole. Flat tyre."
 msgstr ""
 
-#: games/freewheel/src/ride.rs games/haunted-hallways/src/haunt.rs
+#: games/freewheel/src/ride.rs games/haunted-hallways/src/haunt.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "bump"
 msgstr ""
 
@@ -45292,7 +45292,7 @@ msgstr ""
 msgid "ending"
 msgstr ""
 
-#: games/lamplighter/src/play.rs hearken/crates/hearken-app/src/screens/update.rs
+#: games/lamplighter/src/play.rs hearken/crates/hearken-app/src/lobby.rs
 msgid "done"
 msgstr ""
 
@@ -47750,7 +47750,7 @@ msgstr ""
 msgid "drifting backward"
 msgstr ""
 
-#: games/lantern-lake/src/rules.rs
+#: games/lantern-lake/src/rules.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "still"
 msgstr ""
 
@@ -82333,7 +82333,7 @@ msgstr ""
 msgid "pleasant"
 msgstr ""
 
-#: games/slow-kettle/src/guests.rs games/tide-pools/src/menus.rs
+#: games/slow-kettle/src/guests.rs games/tide-pools/src/menus.rs hearken/crates/hearken-rooms/src/client.rs
 msgid "kind"
 msgstr ""
 
@@ -86284,7 +86284,7 @@ msgstr ""
 msgid "{sentence_start} and {key} lean."
 msgstr ""
 
-#: games/snowfall-skate/src/play.rs
+#: games/snowfall-skate/src/play.rs hearken/crates/hearken-rooms/src/client.rs
 msgid "away"
 msgstr ""
 
@@ -103471,7 +103471,7 @@ msgstr ""
 msgid "The last call: {call}."
 msgstr ""
 
-#: games/winter-wonderland/src/count_run.rs hearken/crates/hearken-app/src/soundtrack.rs
+#: games/winter-wonderland/src/count_run.rs hearken/crates/hearken-app/src/lobby.rs
 msgid "waiting"
 msgstr ""
 
@@ -103479,7 +103479,7 @@ msgstr ""
 msgid "call"
 msgstr ""
 
-#: games/winter-wonderland/src/count_run.rs
+#: games/winter-wonderland/src/count_run.rs hearken/crates/hearken-rooms/src/client.rs
 msgid "answer"
 msgstr ""
 
@@ -104546,7 +104546,7 @@ msgstr ""
 msgid "squeak"
 msgstr ""
 
-#: games/winter-wonderland/src/gifts.rs
+#: games/winter-wonderland/src/gifts.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "thump"
 msgstr ""
 
@@ -106335,6 +106335,11 @@ msgstr ""
 msgid "push {name} over {over}"
 msgstr ""
 
+#. placeholders: {name}, {over}
+#: hearken/crates/hearken-app/src/app.rs
+msgid "push {name} quietly over {over}"
+msgstr ""
+
 #. placeholders: {top_name}
 #: hearken/crates/hearken-app/src/app.rs
 msgid "pop {top_name}"
@@ -106805,6 +106810,36 @@ msgstr ""
 msgid "controller"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "blip"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "sweep left"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "sweep right"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "celebrate"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 #: hearken/crates/hearken-app/src/ctx.rs
 msgid ""
@@ -106867,6 +106902,132 @@ msgstr ""
 msgid ""
 "The built-in voice speaks English only. For another language, use a screen "
 "reader."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "Play online"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "all"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "friends and my games"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "said"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "kept"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "invites"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "friends"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "notices"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "notice"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "waits"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "wait"
+msgstr ""
+
+#. placeholders: {plural}, {verb}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "{plural} {verb} on you."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "player"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "players"
+msgstr ""
+
+#. placeholders: {clean}, {label}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "{clean} sat down. {label}."
+msgstr ""
+
+#. placeholders: {label}, {clean}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "Your move. {label}, {clean}."
+msgstr ""
+
+#. placeholders: {label}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "Your move. {label}."
+msgstr ""
+
+#. placeholders: {clean}, {label}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "{clean} invites you. {label}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "{name} said yes. {game}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "{name} said no. {game}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "No answer from {name}. {game}."
+msgstr ""
+
+#. placeholders: {clean}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "{clean} is here."
+msgstr ""
+
+#. placeholders: {label}, {clean}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "Open table. {label}, {clean}."
+msgstr ""
+
+#. placeholders: {label}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "Open table. {label}."
+msgstr ""
+
+#. placeholders: {id}, {name}, {name2}, {name3}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "[notice] {id} {name}: {name2} -> {name3}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "Other players can see you are here. Settings, Online changes it."
+msgstr ""
+
+#. placeholders: {id}, {name}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "[notice] {id} {name}: new -> waiting"
+msgstr ""
+
+#. placeholders: {id}, {name}, {name2}, {line}
+#: hearken/crates/hearken-app/src/lobby.rs
+msgid "notice {id} {name} {name2}: {line}"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/logging.rs
@@ -107191,6 +107352,287 @@ msgstr ""
 msgid "Press Enter to hear this topic."
 msgstr ""
 
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invite sent to {name}."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invite declined."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invite taken back."
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "{name} added to friends."
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "{name} removed from friends."
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "{name} heard again."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Connect an account or play as a guest"
+msgstr ""
+
+#. placeholders: {article}, {site}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Connect {article} {site} account to play online"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"Online play needs an account, so other players know who they are playing."
+msgstr ""
+
+#. placeholders: {what}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "{what}, none"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Who's here"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"Everyone online now, friends first, and where they are. Enter on a player "
+"invites them or adds a friend."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invites"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invites to answer, and yours waiting on others."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Friends"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "The players you added, here or away. Add friends from Who's here."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Notices"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "What happened online since you looked: Enter opens one."
+msgstr ""
+
+#. placeholders: {label}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "{label} online"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"Create a game with a code, join with a code, play with anyone, and your "
+"games."
+msgstr ""
+
+#. placeholders: {site}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Asking {site}."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Nobody else is here."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "No friends yet. Add them from Who's here."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ", friend"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"Everyone online now, friends first. Enter on a player invites them, adds a "
+"friend, or mutes them."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"The players you added, here or away. Enter on a friend invites them or "
+"removes them. An invite to a friend who is away waits for them."
+msgstr ""
+
+#. placeholders: {site}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Still asking {site}."
+msgstr ""
+
+#. placeholders: {label}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invite to {label}"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"{name} hears the invite wherever they are. If they say yes, the game starts."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Remove friend"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Add friend"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"Friends are listed first, and you hear when they come in. They are not "
+"asked."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Unmute"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Their chat lines and invites reach you again."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Mute"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Stops their chat lines and invites reaching you. They are not told."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Unblock"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "You and they can reach each other again."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Block"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"Neither of you hears or sees the other, and you are never seated together. "
+"They are not told."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invite this player, add them as a friend, or mute them."
+msgstr ""
+
+#. placeholders: {clean_text}, {kind_label}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "{clean_text} invites you. {kind_label}."
+msgstr ""
+
+#. placeholders: {clean_text}, {kind_label}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "You invited {clean_text}. {kind_label}, waiting."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "No invites."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid ""
+"Enter on an invite to you accepts or declines it. Enter on one of yours "
+"takes it back. An invite nobody answers ends after 3 days."
+msgstr ""
+
+#. placeholders: {clean_text}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invite to {clean_text}"
+msgstr ""
+
+#. placeholders: {clean_text}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Invite from {clean_text}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Take back"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Accept"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "The game starts, and you go to the table."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Decline"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Enter chooses. Escape goes back."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "No notices."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Enter on a notice goes there, or puts it off."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Notice"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "That notice is over."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Declines the invite."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Clears the notice."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Go there"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Later"
+msgstr ""
+
+#. placeholders: {G}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Keeps it in {G}, under Notices."
+msgstr ""
+
+#. placeholders: {G}
+#: hearken/crates/hearken-app/src/screens/lobby.rs
+msgid "Go there opens it. Later keeps it in {G}. No clears it."
+msgstr ""
+
 #: hearken/crates/hearken-app/src/screens/online.rs
 msgid "connected"
 msgstr ""
@@ -107321,11 +107763,6 @@ msgstr ""
 
 #. placeholders: {site}
 #: hearken/crates/hearken-app/src/screens/online.rs
-msgid "Still asking {site}."
-msgstr ""
-
-#. placeholders: {site}
-#: hearken/crates/hearken-app/src/screens/online.rs
 msgid "Disconnected from {site}."
 msgstr ""
 
@@ -107405,10 +107842,6 @@ msgid "Players"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/players.rs
-msgid "players"
-msgstr ""
-
-#: hearken/crates/hearken-app/src/screens/players.rs
 msgid "No other players yet."
 msgstr ""
 
@@ -107426,21 +107859,9 @@ msgstr ""
 msgid "Still asking."
 msgstr ""
 
-#: hearken/crates/hearken-app/src/screens/players.rs
-msgid "player"
-msgstr ""
-
-#: hearken/crates/hearken-app/src/screens/players.rs
-msgid "Unmute"
-msgstr ""
-
 #. placeholders: {name}
 #: hearken/crates/hearken-app/src/screens/players.rs
 msgid "Hear what {name} says again."
-msgstr ""
-
-#: hearken/crates/hearken-app/src/screens/players.rs
-msgid "Mute"
 msgstr ""
 
 #. placeholders: {name}
@@ -107448,17 +107869,9 @@ msgstr ""
 msgid "Stop hearing what {name} says, in every game. They are not told."
 msgstr ""
 
-#: hearken/crates/hearken-app/src/screens/players.rs
-msgid "Unblock"
-msgstr ""
-
 #. placeholders: {name}
 #: hearken/crates/hearken-app/src/screens/players.rs
 msgid "Let {name} and you reach each other again."
-msgstr ""
-
-#: hearken/crates/hearken-app/src/screens/players.rs
-msgid "Block"
 msgstr ""
 
 #. placeholders: {name}
@@ -107485,11 +107898,6 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/players.rs
 msgid "Send what this player said here to the people who run the server."
-msgstr ""
-
-#. placeholders: {name}
-#: hearken/crates/hearken-app/src/screens/players.rs
-msgid "{name} heard again."
 msgstr ""
 
 #. placeholders: {name}
@@ -107768,11 +108176,6 @@ msgstr ""
 msgid "{line}. {count} new"
 msgstr ""
 
-#. placeholders: {label}
-#: hearken/crates/hearken-app/src/screens/rooms.rs
-msgid "{label} online"
-msgstr ""
-
 #: hearken/crates/hearken-app/src/screens/rooms.rs
 msgid "Creating a game"
 msgstr ""
@@ -107787,16 +108190,6 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/rooms.rs
 msgid "Play online: connect an account or play as a guest"
-msgstr ""
-
-#. placeholders: {article}, {site}
-#: hearken/crates/hearken-app/src/screens/rooms.rs
-msgid "Connect {article} {site} account to play online"
-msgstr ""
-
-#: hearken/crates/hearken-app/src/screens/rooms.rs
-msgid ""
-"Online play needs an account, so other players know who they are playing."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/rooms.rs
@@ -107853,11 +108246,6 @@ msgstr ""
 msgid ""
 "The games you are in: whose move it is, and what has happened since you "
 "looked."
-msgstr ""
-
-#. placeholders: {site}
-#: hearken/crates/hearken-app/src/screens/rooms.rs
-msgid "Asking {site}."
 msgstr ""
 
 #. placeholders: {label}
@@ -108286,6 +108674,19 @@ msgid ""
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Rumble: {else}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
 msgid "haptics"
 msgstr ""
 
@@ -108361,6 +108762,31 @@ msgid ""
 "How other players' lines reach you in a game: spoken as they come, a sound "
 "for each, or nothing. Reading the chat back works either way. Enter, Left "
 "or Right changes it."
+msgstr ""
+
+#. placeholders: {spoken}
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Online notices: {spoken}"
+msgstr ""
+
+#. placeholders: {G}
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid ""
+"Which online news reaches you in a game: all of it, only your games and "
+"friends, or none. {G} lists everything either way. Enter, Left or Right "
+"changes it."
+msgstr ""
+
+#. placeholders: {spoken}
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Show me as here: {spoken}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid ""
+"Who sees you in Who's here: everyone, only the players you added as "
+"friends, or nobody. Invites still reach you. Enter, Left or Right changes "
+"it."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs
@@ -109554,6 +109980,34 @@ msgid "note"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/client.rs
+msgid "state"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "unknown-invite"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "No such invite."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "friend"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "place"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "show"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "heard"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client.rs
 msgid "rooms"
 msgstr ""
 
@@ -109596,6 +110050,18 @@ msgstr ""
 #. placeholders: {in_flight}
 #: hearken/crates/hearken-rooms/src/client.rs
 msgid ", {in_flight} in flight"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid ""
+"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
+"{invites} invites, {waiting} waiting, {open} open"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}
+#: hearken/crates/hearken-rooms/src/client.rs
+msgid "lobby: {name} {as_deref}, no pulse answered yet"
 msgstr ""
 
 #. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
@@ -109735,6 +110201,72 @@ msgstr ""
 msgid "phase"
 msgstr ""
 
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "everyone"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "nobody"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "friends only"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "sent"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "accepted"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "declined"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "withdrawn"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "lapsed"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "{name}, away"
+msgstr ""
+
+#. placeholders: {name}, {clean_text}
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "{name}, in {clean_text}"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "arrived"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "sat-down"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "your-move"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "invited"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "friend-here"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/lobby.rs
+msgid "open-table"
+msgstr ""
+
 #: hearken/crates/hearken-rooms/src/protocol.rs
 msgid "waiting for players"
 msgstr ""
@@ -109749,10 +110281,6 @@ msgstr ""
 
 #: hearken/crates/hearken-rooms/src/protocol.rs
 msgid "muted"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/protocol.rs
-msgid "heard"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/protocol.rs
@@ -110533,10 +111061,6 @@ msgstr ""
 #. placeholders: {why}
 #: hearken/crates/hearken-update/src/source.rs
 msgid "the update source answered oddly: {why}"
-msgstr ""
-
-#: hearken/crates/hearken-update/src/source.rs
-msgid "Accept"
 msgstr ""
 
 #: hearken/crates/hearken-update/src/source.rs

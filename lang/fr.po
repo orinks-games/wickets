@@ -90095,6 +90095,10 @@ msgstr ""
 msgid "push {name} over {over}"
 msgstr ""
 
+#. placeholders: {name}, {over}
+msgid "push {name} quietly over {over}"
+msgstr ""
+
 #. placeholders: {top_name}
 msgid "pop {top_name}"
 msgstr ""
@@ -90455,6 +90459,29 @@ msgstr ""
 msgid "controller"
 msgstr "manette"
 
+msgid "blip"
+msgstr ""
+
+msgid "sweep left"
+msgstr ""
+
+msgid "sweep right"
+msgstr ""
+
+msgid "celebrate"
+msgstr ""
+
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
@@ -90512,6 +90539,104 @@ msgid ""
 msgstr ""
 "La voix intégrée ne parle qu'anglais. Pour une autre langue, utilise un "
 "lecteur d'écran."
+
+msgid "Play online"
+msgstr ""
+
+msgid "all"
+msgstr ""
+
+msgid "friends and my games"
+msgstr ""
+
+msgid "said"
+msgstr ""
+
+msgid "kept"
+msgstr ""
+
+msgid "invites"
+msgstr ""
+
+msgid "friends"
+msgstr ""
+
+msgid "notices"
+msgstr ""
+
+msgid "notice"
+msgstr ""
+
+msgid "waits"
+msgstr ""
+
+msgid "wait"
+msgstr ""
+
+#. placeholders: {plural}, {verb}
+msgid "{plural} {verb} on you."
+msgstr ""
+
+msgid "player"
+msgstr ""
+
+msgid "players"
+msgstr ""
+
+#. placeholders: {clean}, {label}
+msgid "{clean} sat down. {label}."
+msgstr ""
+
+#. placeholders: {label}, {clean}
+msgid "Your move. {label}, {clean}."
+msgstr ""
+
+#. placeholders: {label}
+msgid "Your move. {label}."
+msgstr ""
+
+#. placeholders: {clean}, {label}
+msgid "{clean} invites you. {label}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+msgid "{name} said yes. {game}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+msgid "{name} said no. {game}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+msgid "No answer from {name}. {game}."
+msgstr ""
+
+#. placeholders: {clean}
+msgid "{clean} is here."
+msgstr ""
+
+#. placeholders: {label}, {clean}
+msgid "Open table. {label}, {clean}."
+msgstr ""
+
+#. placeholders: {label}
+msgid "Open table. {label}."
+msgstr ""
+
+#. placeholders: {id}, {name}, {name2}, {name3}
+msgid "[notice] {id} {name}: {name2} -> {name3}"
+msgstr ""
+
+msgid "Other players can see you are here. Settings, Online changes it."
+msgstr ""
+
+#. placeholders: {id}, {name}
+msgid "[notice] {id} {name}: new -> waiting"
+msgstr ""
+
+#. placeholders: {id}, {name}, {name2}, {line}
+msgid "notice {id} {name} {name2}: {line}"
+msgstr ""
 
 msgid "info"
 msgstr ""
@@ -90780,6 +90905,227 @@ msgstr ""
 msgid "Press Enter to hear this topic."
 msgstr "Appuie sur Enter pour écouter cette rubrique."
 
+#. placeholders: {name}
+msgid "Invite sent to {name}."
+msgstr ""
+
+msgid "Invite declined."
+msgstr ""
+
+msgid "Invite taken back."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} added to friends."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} removed from friends."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} heard again."
+msgstr ""
+
+msgid "Connect an account or play as a guest"
+msgstr ""
+
+#. placeholders: {article}, {site}
+msgid "Connect {article} {site} account to play online"
+msgstr ""
+
+msgid ""
+"Online play needs an account, so other players know who they are playing."
+msgstr ""
+"Le jeu en ligne demande un compte, pour que les autres joueurs sachent avec "
+"qui ils jouent."
+
+#. placeholders: {what}
+msgid "{what}, none"
+msgstr ""
+
+msgid "Who's here"
+msgstr ""
+
+msgid ""
+"Everyone online now, friends first, and where they are. Enter on a player "
+"invites them or adds a friend."
+msgstr ""
+
+msgid "Invites"
+msgstr ""
+
+msgid "Invites to answer, and yours waiting on others."
+msgstr ""
+
+msgid "Friends"
+msgstr ""
+
+msgid "The players you added, here or away. Add friends from Who's here."
+msgstr ""
+
+msgid "Notices"
+msgstr ""
+
+msgid "What happened online since you looked: Enter opens one."
+msgstr ""
+
+#. placeholders: {label}
+msgid "{label} online"
+msgstr "{label} en ligne"
+
+msgid ""
+"Create a game with a code, join with a code, play with anyone, and your "
+"games."
+msgstr ""
+
+#. placeholders: {site}
+msgid "Asking {site}."
+msgstr "Demande à {site}."
+
+msgid "Nobody else is here."
+msgstr ""
+
+msgid "No friends yet. Add them from Who's here."
+msgstr ""
+
+msgid ", friend"
+msgstr ""
+
+msgid ""
+"Everyone online now, friends first. Enter on a player invites them, adds a "
+"friend, or mutes them."
+msgstr ""
+
+msgid ""
+"The players you added, here or away. Enter on a friend invites them or "
+"removes them. An invite to a friend who is away waits for them."
+msgstr ""
+
+#. placeholders: {site}
+msgid "Still asking {site}."
+msgstr "Toujours en attente de {site}."
+
+#. placeholders: {label}
+msgid "Invite to {label}"
+msgstr ""
+
+#. placeholders: {name}
+msgid ""
+"{name} hears the invite wherever they are. If they say yes, the game starts."
+msgstr ""
+
+msgid "Remove friend"
+msgstr ""
+
+msgid "Add friend"
+msgstr ""
+
+msgid ""
+"Friends are listed first, and you hear when they come in. They are not "
+"asked."
+msgstr ""
+
+msgid "Unmute"
+msgstr ""
+
+msgid "Their chat lines and invites reach you again."
+msgstr ""
+
+msgid "Mute"
+msgstr ""
+
+msgid "Stops their chat lines and invites reaching you. They are not told."
+msgstr ""
+
+msgid "Unblock"
+msgstr ""
+
+msgid "You and they can reach each other again."
+msgstr ""
+
+msgid "Block"
+msgstr ""
+
+msgid ""
+"Neither of you hears or sees the other, and you are never seated together. "
+"They are not told."
+msgstr ""
+
+msgid "Invite this player, add them as a friend, or mute them."
+msgstr ""
+
+#. placeholders: {clean_text}, {kind_label}
+msgid "{clean_text} invites you. {kind_label}."
+msgstr ""
+
+#. placeholders: {clean_text}, {kind_label}
+msgid "You invited {clean_text}. {kind_label}, waiting."
+msgstr ""
+
+msgid "No invites."
+msgstr ""
+
+msgid ""
+"Enter on an invite to you accepts or declines it. Enter on one of yours "
+"takes it back. An invite nobody answers ends after 3 days."
+msgstr ""
+
+#. placeholders: {clean_text}
+msgid "Invite to {clean_text}"
+msgstr ""
+
+#. placeholders: {clean_text}
+msgid "Invite from {clean_text}"
+msgstr ""
+
+msgid "Take back"
+msgstr ""
+
+msgid "Accept"
+msgstr "Accept"
+
+msgid "The game starts, and you go to the table."
+msgstr ""
+
+msgid "Decline"
+msgstr ""
+
+msgid "Enter chooses. Escape goes back."
+msgstr ""
+
+msgid "No notices."
+msgstr ""
+
+msgid "Enter on a notice goes there, or puts it off."
+msgstr ""
+
+msgid "Notice"
+msgstr ""
+
+msgid "That notice is over."
+msgstr ""
+
+msgid "Declines the invite."
+msgstr ""
+
+msgid "Clears the notice."
+msgstr ""
+
+msgid "Go there"
+msgstr ""
+
+msgid "Later"
+msgstr ""
+
+#. placeholders: {G}
+msgid "Keeps it in {G}, under Notices."
+msgstr ""
+
+#. placeholders: {G}
+msgid "Go there opens it. Later keeps it in {G}. No clears it."
+msgstr ""
+
 msgid "connected"
 msgstr ""
 
@@ -90888,10 +91234,6 @@ msgid "Stopped playing online on this computer."
 msgstr "Jeu en ligne arrêté sur cet ordinateur."
 
 #. placeholders: {site}
-msgid "Still asking {site}."
-msgstr "Toujours en attente de {site}."
-
-#. placeholders: {site}
 msgid "Disconnected from {site}."
 msgstr "Déconnecté de {site}."
 
@@ -90962,9 +91304,6 @@ msgstr "Fermer le jeu."
 msgid "Players"
 msgstr ""
 
-msgid "players"
-msgstr ""
-
 msgid "No other players yet."
 msgstr ""
 
@@ -90979,31 +91318,16 @@ msgstr ""
 msgid "Still asking."
 msgstr ""
 
-msgid "player"
-msgstr ""
-
-msgid "Unmute"
-msgstr ""
-
 #. placeholders: {name}
 msgid "Hear what {name} says again."
-msgstr ""
-
-msgid "Mute"
 msgstr ""
 
 #. placeholders: {name}
 msgid "Stop hearing what {name} says, in every game. They are not told."
 msgstr ""
 
-msgid "Unblock"
-msgstr ""
-
 #. placeholders: {name}
 msgid "Let {name} and you reach each other again."
-msgstr ""
-
-msgid "Block"
 msgstr ""
 
 #. placeholders: {name}
@@ -91025,10 +91349,6 @@ msgid "Reported {name}."
 msgstr ""
 
 msgid "Send what this player said here to the people who run the server."
-msgstr ""
-
-#. placeholders: {name}
-msgid "{name} heard again."
 msgstr ""
 
 #. placeholders: {name}
@@ -91271,10 +91591,6 @@ msgstr "{label} avec {names} : {standing}"
 msgid "{line}. {count} new"
 msgstr "{line}. {count} nouveaux"
 
-#. placeholders: {label}
-msgid "{label} online"
-msgstr "{label} en ligne"
-
 msgid "Creating a game"
 msgstr "Création d'une partie"
 
@@ -91286,16 +91602,6 @@ msgstr "Connexion à la partie"
 
 msgid "Play online: connect an account or play as a guest"
 msgstr "Jouer en ligne : connecte un compte ou joue en invité"
-
-#. placeholders: {article}, {site}
-msgid "Connect {article} {site} account to play online"
-msgstr ""
-
-msgid ""
-"Online play needs an account, so other players know who they are playing."
-msgstr ""
-"Le jeu en ligne demande un compte, pour que les autres joueurs sachent avec "
-"qui ils jouent."
 
 msgid "Create a game"
 msgstr "Créer une partie"
@@ -91348,10 +91654,6 @@ msgid ""
 msgstr ""
 "Les parties où tu joues : à qui le tour, et ce qui s'est passé depuis ta "
 "dernière visite."
-
-#. placeholders: {site}
-msgid "Asking {site}."
-msgstr "Demande à {site}."
 
 #. placeholders: {label}
 msgid "{label} game"
@@ -91713,6 +92015,16 @@ msgid ""
 "it."
 msgstr "Si le jeu écoute une manette. Enter, Left ou Right le change."
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "haptics"
 msgstr ""
 
@@ -91776,6 +92088,27 @@ msgid ""
 "How other players' lines reach you in a game: spoken as they come, a sound "
 "for each, or nothing. Reading the chat back works either way. Enter, Left "
 "or Right changes it."
+msgstr ""
+
+#. placeholders: {spoken}
+msgid "Online notices: {spoken}"
+msgstr ""
+
+#. placeholders: {G}
+msgid ""
+"Which online news reaches you in a game: all of it, only your games and "
+"friends, or none. {G} lists everything either way. Enter, Left or Right "
+"changes it."
+msgstr ""
+
+#. placeholders: {spoken}
+msgid "Show me as here: {spoken}"
+msgstr ""
+
+msgid ""
+"Who sees you in Who's here: everyone, only the players you added as "
+"friends, or nobody. Invites still reach you. Enter, Left or Right changes "
+"it."
 msgstr ""
 
 msgid "updates"
@@ -92763,6 +93096,27 @@ msgstr ""
 msgid "note"
 msgstr ""
 
+msgid "state"
+msgstr ""
+
+msgid "unknown-invite"
+msgstr ""
+
+msgid "No such invite."
+msgstr ""
+
+msgid "friend"
+msgstr ""
+
+msgid "place"
+msgstr "endroit"
+
+msgid "show"
+msgstr ""
+
+msgid "heard"
+msgstr ""
+
 msgid "rooms"
 msgstr ""
 
@@ -92795,6 +93149,16 @@ msgstr ""
 
 #. placeholders: {in_flight}
 msgid ", {in_flight} in flight"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
+msgid ""
+"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
+"{invites} invites, {waiting} waiting, {open} open"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}
+msgid "lobby: {name} {as_deref}, no pulse answered yet"
 msgstr ""
 
 #. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
@@ -92901,6 +93265,56 @@ msgstr ""
 msgid "phase"
 msgstr ""
 
+msgid "everyone"
+msgstr ""
+
+msgid "nobody"
+msgstr ""
+
+msgid "friends only"
+msgstr ""
+
+msgid "sent"
+msgstr ""
+
+msgid "accepted"
+msgstr ""
+
+msgid "declined"
+msgstr ""
+
+msgid "withdrawn"
+msgstr ""
+
+msgid "lapsed"
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}, away"
+msgstr ""
+
+#. placeholders: {name}, {clean_text}
+msgid "{name}, in {clean_text}"
+msgstr ""
+
+msgid "arrived"
+msgstr ""
+
+msgid "sat-down"
+msgstr ""
+
+msgid "your-move"
+msgstr ""
+
+msgid "invited"
+msgstr ""
+
+msgid "friend-here"
+msgstr ""
+
+msgid "open-table"
+msgstr ""
+
 msgid "waiting for players"
 msgstr "en attente de joueurs"
 
@@ -92911,9 +93325,6 @@ msgid "abandoned"
 msgstr "abandonnée"
 
 msgid "muted"
-msgstr ""
-
-msgid "heard"
 msgstr ""
 
 msgid "Someone"
@@ -93561,9 +93972,6 @@ msgstr "la source des mises à jour est introuvable"
 #. placeholders: {why}
 msgid "the update source answered oddly: {why}"
 msgstr "la source des mises à jour a répondu bizarrement : {why}"
-
-msgid "Accept"
-msgstr "Accept"
 
 msgid "the release list is not JSON"
 msgstr "la liste des versions n'est pas du JSON"
@@ -127461,9 +127869,6 @@ msgstr "Theo"
 
 #~ msgid " and found {found} {else}"
 #~ msgstr " et trouvé {found} {else}"
-
-#~ msgid "place"
-#~ msgstr "endroit"
 
 #~ msgid "places"
 #~ msgstr "endroits"
