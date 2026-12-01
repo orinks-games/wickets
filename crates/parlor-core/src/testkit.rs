@@ -156,6 +156,24 @@ pub fn press_action(h: &mut Headless<Parlor>, action: ParlorAction) {
     });
 }
 
+/// Presses `action`'s controller button (the second layer with the right
+/// bumper held), lets one frame run and lets go. Connect a pad first.
+pub fn press_pad_action(h: &mut Headless<Parlor>, action: ParlorAction) {
+    use hearken::ControllerButton;
+    let Some(chord) = h.app.ctx.bindings.pad_chords(action).first().copied() else {
+        return;
+    };
+    if chord.modified {
+        h.send(InputEvent::button(ControllerButton::RightShoulder));
+    }
+    h.send(InputEvent::button(chord.button));
+    h.frame(AFTER_PRESS);
+    h.send(InputEvent::button_up(chord.button));
+    if chord.modified {
+        h.send(InputEvent::button_up(ControllerButton::RightShoulder));
+    }
+}
+
 /// Whether the screen answered since the last `h.clear()`: a spoken line on
 /// either speech channel, or a sound.
 pub fn answered(h: &Headless<Parlor>) -> bool {
@@ -170,6 +188,10 @@ pub fn answered(h: &Headless<Parlor>) -> bool {
 /// Each press really reaches the game, so put the game where every key is
 /// safe: a Primary that ends the round still counts, as long as it is
 /// heard. The speech and sound captures are cleared before each press.
+///
+/// Each action is pressed on the keyboard, then on a controller, so a
+/// screen that drops a pad button no key stands for (X, Y, the bumpers,
+/// the stick clicks) fails here too.
 pub fn every_action_answers(h: &mut Headless<Parlor>) {
     let mut silent = Vec::new();
     for &action in ParlorAction::all() {
@@ -180,6 +202,23 @@ pub fn every_action_answers(h: &mut Headless<Parlor>) {
             silent.push(format!("{} on {screen}", action.label()));
         }
     }
+    // A silent pad press counts only when the key, pressed right after,
+    // answers: a game may rightly say nothing to a second press in a row
+    // (a gun still cooling), and the key shows whether that is all it was.
+    h.connect_pad();
+    for &action in ParlorAction::all() {
+        h.clear();
+        let screen = h.app.top_name();
+        press_pad_action(h, action);
+        if !answered(h) {
+            press_action(h, action);
+            if answered(h) {
+                silent.push(format!("{} on the controller on {screen}", action.label()));
+            }
+        }
+    }
+    // Prompts after this name keys again, as the tests that follow expect.
+    h.app.ctx.controller.note_keyboard();
     h.clear();
     assert!(
         silent.is_empty(),

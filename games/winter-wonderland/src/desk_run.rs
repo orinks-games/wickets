@@ -731,6 +731,9 @@ impl State<Parlor> for DeskRun {
             }
             return;
         };
+        if !event.is_press() {
+            return;
+        }
         match (self.phase, action) {
             (_, ParlorAction::Status) => {
                 let layers = self.status();

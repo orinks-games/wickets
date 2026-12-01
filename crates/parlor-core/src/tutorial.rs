@@ -337,9 +337,13 @@ trait LiveScreen {
     fn lines(&self, ctx: &Ctx<Parlor>) -> Vec<String>;
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene;
     fn touch_mode(&self) -> TouchMode;
+    fn pad_keys(&self) -> &'static [hearken::PadKey];
 }
 
 impl<S: State<Parlor>> LiveScreen for LiveCell<S> {
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        self.screen.borrow().pad_keys()
+    }
     fn begin(&self, ctx: &mut Ctx<Parlor>) {
         if !self.entered.replace(true) {
             // The step's prompt sets the scene, so the screen's own opening
@@ -755,6 +759,15 @@ impl State<Parlor> for Lesson {
 
     fn name(&self) -> &'static str {
         "lesson"
+    }
+
+    /// A live step's controller keys are its screen's, so a step that asks
+    /// for a game key can be done on the pad.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        match self.steps.get(self.at).and_then(|s| s.live.as_ref()) {
+            Some((live, _)) => live.pad_keys(),
+            None => &[],
+        }
     }
 
     /// A drill reads the shared controls' gestures; a live step reads
@@ -1335,6 +1348,30 @@ mod tests {
         fn help(&self, _ctx: &Ctx<Parlor>) -> String {
             String::new()
         }
+        fn pad_keys(&self) -> &'static [hearken::PadKey] {
+            const KEYS: &[hearken::PadKey] = &[(
+                hearken::PadChord::plain(hearken::ControllerButton::RightTrigger),
+                Key::Space,
+            )];
+            KEYS
+        }
+    }
+
+    #[test]
+    fn a_live_step_takes_its_screens_controller_keys() {
+        let field = Live::new(Field {
+            shots: 0,
+            entered: Rc::new(Cell::new(0)),
+        });
+        let mut h = open(
+            Lesson::new("dummy", "Dummy", "Hi")
+                .step(field.step("Shoot once.", |f, _| (f.shots >= 1).then(|| "One".into()))),
+        );
+        h.connect_pad();
+        h.clear();
+        h.send(InputEvent::axis(hearken::ControllerAxis::TriggerRight, 32767));
+        h.send(InputEvent::axis(hearken::ControllerAxis::TriggerRight, 0));
+        assert_eq!(h.spoken(), ["Shot.", "One. Tutorial done."]);
     }
 
     #[test]

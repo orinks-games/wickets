@@ -1115,6 +1115,16 @@ pub fn after_job(period: Period, summary: String, pages: Vec<String>) -> Results
 }
 
 impl State<Parlor> for PlayScreen {
+    /// Undo on the left trigger, Home and End on the right stick.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[
+            (PadChord::plain(ControllerButton::LeftTrigger), hearken::Key::Backspace),
+            (PadChord::plain(ControllerButton::RightStickLeft), hearken::Key::Home),
+            (PadChord::plain(ControllerButton::RightStickRight), hearken::Key::End),
+        ];
+        KEYS
+    }
     fn touch_mode(&self) -> TouchMode {
         TouchMode::Play
     }

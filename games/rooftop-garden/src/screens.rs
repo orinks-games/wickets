@@ -955,6 +955,18 @@ fn toggle(
 }
 
 impl State<Parlor> for RunScreen {
+    /// P, C, L, N and Delete on the triggers, the right stick and the left stick click.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[
+            (PadChord::plain(ControllerButton::RightTrigger), hearken::Key::P),
+            (PadChord::plain(ControllerButton::LeftTrigger), hearken::Key::C),
+            (PadChord::plain(ControllerButton::RightStickUp), hearken::Key::L),
+            (PadChord::plain(ControllerButton::RightStickDown), hearken::Key::N),
+            (PadChord::plain(ControllerButton::LeftStick), hearken::Key::Delete),
+        ];
+        KEYS
+    }
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }

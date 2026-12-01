@@ -247,6 +247,37 @@ impl Default for Range {
 }
 
 impl State<Parlor> for Range {
+    /// The fireworks 1 to 4 on the right stick, clockwise from up, take back on the left trigger and finish on the right.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[
+            (
+                PadChord::plain(ControllerButton::RightStickUp),
+                hearken::Key::Num1,
+            ),
+            (
+                PadChord::plain(ControllerButton::RightStickRight),
+                hearken::Key::Num2,
+            ),
+            (
+                PadChord::plain(ControllerButton::RightStickDown),
+                hearken::Key::Num3,
+            ),
+            (
+                PadChord::plain(ControllerButton::RightStickLeft),
+                hearken::Key::Num4,
+            ),
+            (
+                PadChord::plain(ControllerButton::LeftTrigger),
+                hearken::Key::Backspace,
+            ),
+            (
+                PadChord::plain(ControllerButton::RightTrigger),
+                hearken::Key::Return,
+            ),
+        ];
+        KEYS
+    }
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
