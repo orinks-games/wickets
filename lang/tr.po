@@ -52745,6 +52745,12 @@ msgstr "Kalkan"
 msgid "Shield plating absorbed a hit."
 msgstr "Kalkan kaplaması bir isabeti emdi."
 
+msgid "Strained engine"
+msgstr ""
+
+msgid "Your hull is under a third. The engine rattles until you repair it."
+msgstr ""
+
 msgid "Four clean plays in a row raised the score multiplier."
 msgstr "Art arda dört temiz hamle puan çarpanını artırdı."
 
@@ -89552,6 +89558,29 @@ msgstr ""
 msgid "controller"
 msgstr "oyun kumandası"
 
+msgid "blip"
+msgstr ""
+
+msgid "sweep left"
+msgstr ""
+
+msgid "sweep right"
+msgstr ""
+
+msgid "celebrate"
+msgstr ""
+
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
@@ -90790,6 +90819,16 @@ msgid ""
 msgstr ""
 "Oyunun bir oyun kumandasını dinleyip dinlemeyeceği. Enter, Left ya da Right "
 "değiştirir."
+
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
 
 msgid "haptics"
 msgstr ""

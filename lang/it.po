@@ -53200,6 +53200,12 @@ msgstr "Scudo"
 msgid "Shield plating absorbed a hit."
 msgstr "La corazza scudo ha assorbito un colpo."
 
+msgid "Strained engine"
+msgstr ""
+
+msgid "Your hull is under a third. The engine rattles until you repair it."
+msgstr ""
+
 msgid "Four clean plays in a row raised the score multiplier."
 msgstr "Quattro giocate pulite di fila hanno alzato il moltiplicatore."
 
@@ -90493,6 +90499,29 @@ msgstr ""
 msgid "controller"
 msgstr "controller"
 
+msgid "blip"
+msgstr ""
+
+msgid "sweep left"
+msgstr ""
+
+msgid "sweep right"
+msgstr ""
+
+msgid "celebrate"
+msgstr ""
+
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
@@ -91755,6 +91784,16 @@ msgid ""
 "Whether the game listens to a game controller. Enter, Left or Right changes "
 "it."
 msgstr "Se il gioco usa un controller. Enter, Left o Right lo cambiano."
+
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
 
 msgid "haptics"
 msgstr ""

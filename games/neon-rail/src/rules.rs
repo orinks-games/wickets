@@ -270,6 +270,22 @@ impl Event {
     }
 }
 
+/// What the skimmer's engine is doing. Its sound follows it, and so does
+/// the music.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Engine {
+    /// Normal flight.
+    Cruise,
+    /// Boost is on.
+    Boosting,
+    /// A slowdown pulse is on.
+    Braking,
+    /// A hunter drone is in your lane.
+    Chased,
+    /// Hull under a third.
+    Strained,
+}
+
 /// Kinds that get a page the first time a pilot meets them.
 pub const NEW_KINDS: [Kind; 2] = [Kind::Hunter, Kind::Crossing];
 
@@ -2315,6 +2331,56 @@ impl Run {
             parlor_core::status::sentences(kit),
             parlor_core::status::sentences(run),
         ]
+    }
+
+    /// The engine's state now: a boost or a pulse first, then a hunter on
+    /// you, then a strained hull.
+    pub fn engine(&self) -> Engine {
+        if self.boost_active() {
+            Engine::Boosting
+        } else if self.slowdown_active() {
+            Engine::Braking
+        } else if self.chased() {
+            Engine::Chased
+        } else if self.hull * 3 < self.loadout.max_hull {
+            Engine::Strained
+        } else {
+            Engine::Cruise
+        }
+    }
+
+    /// Whether a hunter drone is on you: tracking or locked, in your lane.
+    pub fn chased(&self) -> bool {
+        self.events.iter().any(|e| {
+            e.kind == Kind::Hunter && e.announced && !e.resolved && e.lane.index() == Some(self.lane)
+        })
+    }
+
+    /// How hard the run is going, 0 to 1: the multiplier, how far along
+    /// the run is, and how busy the rail is. The music adds parts with it,
+    /// so a hit that resets the multiplier drops some out.
+    pub fn energy(&self) -> f32 {
+        let along = match self.total_sectors() {
+            Some(total) => self.sectors_cleared as f32 / total.max(1) as f32,
+            None => (self.sectors_cleared as f32 / 10.0).min(1.0),
+        };
+        let busy = self
+            .events
+            .iter()
+            .filter(|e| e.announced && !e.resolved)
+            .count()
+            .min(3) as f32;
+        let multiplier = (self.multiplier - 1).clamp(0, 4) as f32;
+        (0.15 + 0.12 * multiplier + 0.2 * along.min(1.0) + 0.06 * busy).clamp(0.0, 1.0)
+    }
+
+    /// How threatened the skimmer is, 0 to 1: stress, a damaged hull, and
+    /// a hunter on you. The music darkens with it.
+    pub fn tension(&self) -> f32 {
+        let stress = (self.stress as f32 / MAX_STRESS as f32).clamp(0.0, 1.0);
+        let hull = 1.0 - (self.hull as f32 / self.loadout.max_hull.max(1) as f32).clamp(0.0, 1.0);
+        let chased = if self.chased() { 0.25 } else { 0.0 };
+        (0.6 * stress + 0.5 * hull + chased).clamp(0.0, 1.0)
     }
 
     /// Every layer of the status key at once, for the screen and tests.

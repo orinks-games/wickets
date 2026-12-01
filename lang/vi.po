@@ -52521,6 +52521,12 @@ msgstr "Khiên"
 msgid "Shield plating absorbed a hit."
 msgstr "Lớp giáp khiên đã đỡ một cú va."
 
+msgid "Strained engine"
+msgstr ""
+
+msgid "Your hull is under a third. The engine rattles until you repair it."
+msgstr ""
+
 msgid "Four clean plays in a row raised the score multiplier."
 msgstr "Bốn lần chơi sạch liên tiếp đã tăng hệ số nhân điểm."
 
@@ -89309,6 +89315,29 @@ msgstr ""
 msgid "controller"
 msgstr ""
 
+msgid "blip"
+msgstr ""
+
+msgid "sweep left"
+msgstr ""
+
+msgid "sweep right"
+msgstr ""
+
+msgid "celebrate"
+msgstr ""
+
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
@@ -90538,6 +90567,16 @@ msgid ""
 msgstr ""
 "Trò chơi có nhận tay cầm chơi game hay không. Enter, Left hoặc Right thay "
 "đổi mục này."
+
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
 
 msgid "haptics"
 msgstr ""

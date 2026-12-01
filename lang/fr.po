@@ -53468,6 +53468,12 @@ msgstr "Bouclier"
 msgid "Shield plating absorbed a hit."
 msgstr "Le blindage de bouclier a absorbé un choc."
 
+msgid "Strained engine"
+msgstr ""
+
+msgid "Your hull is under a third. The engine rattles until you repair it."
+msgstr ""
+
 msgid "Four clean plays in a row raised the score multiplier."
 msgstr "Quatre actions propres d'affilée ont augmenté le multiplicateur."
 
@@ -90875,6 +90881,29 @@ msgstr ""
 msgid "controller"
 msgstr "manette"
 
+msgid "blip"
+msgstr ""
+
+msgid "sweep left"
+msgstr ""
+
+msgid "sweep right"
+msgstr ""
+
+msgid "celebrate"
+msgstr ""
+
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
@@ -92132,6 +92161,16 @@ msgid ""
 "Whether the game listens to a game controller. Enter, Left or Right changes "
 "it."
 msgstr "Si le jeu écoute une manette. Enter, Left ou Right le change."
+
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
 
 msgid "haptics"
 msgstr ""

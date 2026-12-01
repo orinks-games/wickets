@@ -51193,6 +51193,12 @@ msgstr "シールド"
 msgid "Shield plating absorbed a hit."
 msgstr "シールド装甲が一撃を吸収しました。"
 
+msgid "Strained engine"
+msgstr ""
+
+msgid "Your hull is under a third. The engine rattles until you repair it."
+msgstr ""
+
 msgid "Four clean plays in a row raised the score multiplier."
 msgstr "きれいなプレイが四回続き、スコアの倍率が上がりました。"
 
@@ -86594,6 +86600,29 @@ msgstr ""
 msgid "controller"
 msgstr "コントローラー"
 
+msgid "blip"
+msgstr ""
+
+msgid "sweep left"
+msgstr ""
+
+msgid "sweep right"
+msgstr ""
+
+msgid "celebrate"
+msgstr ""
+
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
@@ -87761,6 +87790,16 @@ msgid ""
 "Whether the game listens to a game controller. Enter, Left or Right changes "
 "it."
 msgstr "ゲームがコントローラーを使うかどうか。Enter、Left、Rightで切り替えます。"
+
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
 
 msgid "haptics"
 msgstr ""

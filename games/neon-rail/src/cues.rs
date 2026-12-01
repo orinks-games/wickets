@@ -35,6 +35,7 @@ pub const HUNTER_DODGE: &str = "neon-rail/alert/hunter_dodge";
 
 // The skimmer and its tools.
 pub const SKIMMER: &str = "neon-rail/skimmer/hum";
+pub const RATTLE: &str = "neon-rail/skimmer/rattle";
 pub const SHIFT: &str = "neon-rail/skimmer/shift";
 pub const EDGE: &str = "neon-rail/skimmer/edge";
 pub const BOOST: &str = "neon-rail/skimmer/boost";
@@ -155,6 +156,7 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("Priority override", "Priority traffic is held for you for a few seconds, whatever lane you are in.", OVERRIDE, Play::Once),
     e("Not ready", "A tool is recharging or out of charges.", DENIED, Play::Once),
     e("Shield", "Shield plating absorbed a hit.", SHIELD, Play::Once),
+    e("Strained engine", "Your hull is under a third. The engine rattles until you repair it.", RATTLE, Play::Loop),
     e("Multiplier up", "Four clean plays in a row raised the score multiplier.", MULTIPLIER, Play::Once),
     e("Sector start", "A new sector begins.", SECTOR_START, Play::Once),
     e("Sector clear", "Sector clear bonus: stress eases and the multiplier rises.", SECTOR_CLEAR, Play::Once),

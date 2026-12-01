@@ -51079,6 +51079,12 @@ msgstr "护盾"
 msgid "Shield plating absorbed a hit."
 msgstr "护盾装甲挡住了一次撞击。"
 
+msgid "Strained engine"
+msgstr ""
+
+msgid "Your hull is under a third. The engine rattles until you repair it."
+msgstr ""
+
 msgid "Four clean plays in a row raised the score multiplier."
 msgstr "连续四次干净操作提高了得分倍数。"
 
@@ -86295,6 +86301,29 @@ msgstr ""
 msgid "controller"
 msgstr "手柄"
 
+msgid "blip"
+msgstr ""
+
+msgid "sweep left"
+msgstr ""
+
+msgid "sweep right"
+msgstr ""
+
+msgid "celebrate"
+msgstr ""
+
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
@@ -87458,6 +87487,16 @@ msgid ""
 "Whether the game listens to a game controller. Enter, Left or Right changes "
 "it."
 msgstr "游戏是否响应游戏手柄。Enter、Left或Right更改。"
+
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
 
 msgid "haptics"
 msgstr ""

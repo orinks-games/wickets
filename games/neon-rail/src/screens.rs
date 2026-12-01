@@ -16,7 +16,7 @@ use parlor_core::{
 use crate::cues;
 use crate::profile::{debrief_at, Debrief, Profile};
 use crate::rules::{
-    Keys, Kind, Lane, Loadout, Mode, Note, Phase, Pressure, Route, Run, Upgrade, MAX_STRESS,
+    Engine, Keys, Kind, Lane, Loadout, Mode, Note, Phase, Pressure, Route, Run, Upgrade,
 };
 use crate::story::{launch_text, LOGS};
 use crate::{HELP, ID};
@@ -291,6 +291,70 @@ pub struct RunScreen {
     /// The rail gun was fired while the rail was held and still cooling:
     /// it fires once the cooldown ends, so the hold never drops a press.
     fire_waiting: bool,
+    /// When the run's song turns to a new key and lead.
+    director: Option<crate::music::Director>,
+    /// The skimmer's engine: its hum, pitched for its state, and the
+    /// rattle a strained hull adds.
+    engine: EngineSound,
+}
+
+/// The skimmer's engine sound, following [`Engine`].
+#[derive(Default)]
+struct EngineSound {
+    hum: Option<Sound>,
+    rattle: Option<Sound>,
+    state: Option<Engine>,
+}
+
+impl EngineSound {
+    /// The hum's pitch in each state; cruise climbs a little each sector.
+    fn pitch(state: Engine, sector: usize) -> f32 {
+        match state {
+            Engine::Cruise | Engine::Chased => 1.0 + 0.025 * sector.min(8) as f32,
+            Engine::Boosting => 1.3,
+            Engine::Braking => 0.75,
+            Engine::Strained => 0.92,
+        }
+    }
+
+    fn start(&mut self, ctx: &mut Ctx<Parlor>) {
+        if self.hum.is_none() {
+            self.hum = Some(ctx.audio.start_loop(cues::SKIMMER, None, Bus::AMBIENCE));
+        }
+    }
+
+    /// Follows the run's engine: a new state glides the hum's pitch and
+    /// brings the rattle in or out. The new state, when it changed.
+    fn follow(&mut self, ctx: &mut Ctx<Parlor>, run: &Run) -> Option<Engine> {
+        let state = run.engine();
+        if self.state == Some(state) {
+            return None;
+        }
+        let glide = if state == Engine::Boosting { 120 } else { 400 };
+        if let Some(hum) = self.hum {
+            ctx.audio
+                .set_pitch_over(hum, Self::pitch(state, song_sector(run)), glide);
+        }
+        match (state == Engine::Strained, self.rattle) {
+            (true, None) => {
+                self.rattle = Some(ctx.audio.start_loop(cues::RATTLE, None, Bus::AMBIENCE));
+            }
+            (false, Some(r)) => {
+                ctx.audio.stop(r, 400);
+                self.rattle = None;
+            }
+            _ => {}
+        }
+        self.state = Some(state);
+        Some(state)
+    }
+
+    fn stop(&mut self, ctx: &mut Ctx<Parlor>) {
+        for sound in [self.hum.take(), self.rattle.take()].into_iter().flatten() {
+            ctx.audio.stop(sound, 300);
+        }
+        self.state = None;
+    }
 }
 
 /// Whether a press of the rail gun waits for its cooldown instead of being
@@ -356,6 +420,8 @@ impl RunScreen {
             // from the next one.
             clock: RunClock::start(ctx, ID),
             fire_waiting: false,
+            director: None,
+            engine: EngineSound::default(),
         }
     }
 
@@ -380,6 +446,8 @@ impl RunScreen {
             tutorial_log: Vec::new(),
             clock: RunClock::new(pace).waiting(waits),
             fire_waiting: false,
+            director: None,
+            engine: EngineSound::default(),
         }
     }
 
@@ -393,6 +461,7 @@ impl RunScreen {
             ctx.audio.stop(sound, 60);
         }
         self.score.stop(ctx);
+        self.engine.stop(ctx);
     }
 
     /// The score's levels for tests: each stem's key and volume.
@@ -712,7 +781,7 @@ impl State<Parlor> for RunScreen {
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
-        ctx.audio.set_bed(Some(cues::SKIMMER));
+        self.engine.start(ctx);
         self.place_listener(ctx);
         let Some(run) = &self.run else {
             return;
@@ -723,6 +792,7 @@ impl State<Parlor> for RunScreen {
             &cues::SCORE
         };
         self.score.start_song(ctx, stems, mood(run), song_plan(run));
+        self.director = Some(crate::music::Director::new(run));
         let lane = crate::rules::sentence(Lane::from_index(run.lane).name());
         if self.fresh {
             if run.mode == Mode::Tutorial {
@@ -753,7 +823,6 @@ impl State<Parlor> for RunScreen {
 
     fn exit(&mut self, ctx: &mut Ctx<Parlor>) {
         self.stop_sounds(ctx);
-        ctx.audio.set_bed(None);
     }
 
     fn resume(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -865,7 +934,16 @@ impl State<Parlor> for RunScreen {
         if phase == Phase::Driving {
             let mood = mood(run);
             self.score.follow(ctx, mood, dt);
-            self.score.set_speed(song_speed(run));
+            // A slowdown pulse brakes the band with the skimmer.
+            let braking = if run.slowdown_active() { 0.85 } else { 1.0 };
+            self.score.set_speed(song_speed(run) * braking);
+            if self.engine.follow(ctx, run) == Some(Engine::Boosting) {
+                self.score.fill(ctx);
+            }
+            let turn = self.director.as_mut().and_then(|d| d.update(run, dt));
+            if let Some(turn) = turn {
+                self.score.turn(ctx, turn);
+            }
         }
         self.play_notes(ctx);
         self.move_sounds(ctx);
@@ -925,13 +1003,13 @@ impl State<Parlor> for RunScreen {
 }
 
 /// The music a run plays for its mood.
-/// What the score hears: stress and how far along the route you are build
-/// it; high pressure drives it, and a hull under a third darkens it.
+/// What the score hears: the run's energy (the multiplier, how far along
+/// the route you are, and how busy the rail is) adds parts, so playing
+/// well builds the band and a hit thins it. High pressure drives it, and
+/// tension (stress, a damaged hull, a hunter on you) darkens it. The song
+/// itself turns with both (see [`crate::music`]).
 pub fn mood(run: &Run) -> Mood {
-    let stress = (run.stress as f32 / MAX_STRESS as f32).clamp(0.0, 1.0);
-    let sectors = run.sectors.len().max(1) as f32;
-    let along = (run.sectors_cleared as f32 / sectors).min(1.0);
-    let mut intensity = 0.2 + 0.45 * stress + 0.35 * along;
+    let mut intensity = 0.1 + 0.9 * run.energy();
     if run.mode == Mode::ColdStart {
         // A cold start's band starts with the bass alone and gains a part
         // for each sector survived.
@@ -939,7 +1017,10 @@ pub fn mood(run: &Run) -> Mood {
     }
     Mood::new(intensity)
         .with_flag(HURRY, run.pressure == Pressure::High)
-        .with_flag(DANGER, run.hull * 3 < run.loadout.max_hull)
+        .with_flag(
+            DANGER,
+            run.tension() >= 0.6 || run.engine() == Engine::Strained,
+        )
 }
 
 /// Where a run's song seed comes from: the challenge's own seed for a
@@ -979,7 +1060,7 @@ pub fn song_plan(run: &Run) -> Option<parlor_core::band::SongPlan> {
     };
     let sector = song_sector(run);
     // Each sector opens a new section: past the intro, round the form.
-    Some(SongPlan::new(style, seed).section(sector + usize::from(sector > 0)).speed(song_speed(run)))
+    Some(SongPlan::new(style, seed).section(sector + usize::from(sector > 0)).speed(song_speed(run)).live())
 }
 
 /// The sector the song is on. Between sectors `current_sector` still names

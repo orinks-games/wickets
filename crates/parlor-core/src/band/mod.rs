@@ -9,7 +9,7 @@
 
 use std::sync::OnceLock;
 
-pub use hearken::band::{Band, BandState, Bank, Feel, Song, Style};
+pub use hearken::band::{Band, BandState, Bank, Feel, Song, Style, Turn};
 
 /// Every style sheet, as written.
 const STYLES: &[&str] = &[
@@ -95,6 +95,9 @@ pub struct SongPlan {
     /// carries on its song from the next one.
     pub section: usize,
     pub speed: f32,
+    /// Writes live: new chords and a new tune every section, and turns
+    /// with play ([`crate::Score::turn`]).
+    pub live: bool,
 }
 
 impl SongPlan {
@@ -104,11 +107,18 @@ impl SongPlan {
             seed,
             section: 0,
             speed: 1.0,
+            live: false,
         }
     }
 
     pub fn section(mut self, section: usize) -> SongPlan {
         self.section = section;
+        self
+    }
+
+    /// A song that writes live (see [`SongPlan::live`]).
+    pub fn live(mut self) -> SongPlan {
+        self.live = true;
         self
     }
 
@@ -127,7 +137,8 @@ impl SongPlan {
     /// The song this plan writes, or `None` when its style is unknown.
     pub fn song(&self) -> Option<Song> {
         let style = style(self.style)?;
-        Some(Song::compose(style, bank(), self.seed.value()))
+        let song = Song::compose(style, bank(), self.seed.value());
+        Some(if self.live { song.live() } else { song })
     }
 }
 

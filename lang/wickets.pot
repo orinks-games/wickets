@@ -1257,7 +1257,7 @@ msgid ""
 "run."
 msgstr ""
 
-#: crates/parlor-core/src/pace.rs hearken/crates/hearken-report/src/session.rs
+#: crates/parlor-core/src/pace.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "running"
 msgstr ""
 
@@ -8895,7 +8895,7 @@ msgstr ""
 msgid "knock"
 msgstr ""
 
-#: games/belfry/src/tower.rs games/larkfield/src/tutorial.rs
+#: games/belfry/src/tower.rs games/larkfield/src/tutorial.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "tap"
 msgstr ""
 
@@ -30079,7 +30079,7 @@ msgstr ""
 msgid "Pothole. Flat tyre."
 msgstr ""
 
-#: games/freewheel/src/ride.rs games/haunted-hallways/src/haunt.rs
+#: games/freewheel/src/ride.rs games/haunted-hallways/src/haunt.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "bump"
 msgstr ""
 
@@ -47869,7 +47869,7 @@ msgstr ""
 msgid "drifting backward"
 msgstr ""
 
-#: games/lantern-lake/src/rules.rs
+#: games/lantern-lake/src/rules.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "still"
 msgstr ""
 
@@ -63664,6 +63664,14 @@ msgstr ""
 
 #: games/neon-rail/src/cues.rs
 msgid "Shield plating absorbed a hit."
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Strained engine"
+msgstr ""
+
+#: games/neon-rail/src/cues.rs
+msgid "Your hull is under a third. The engine rattles until you repair it."
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
@@ -105062,7 +105070,7 @@ msgstr ""
 msgid "squeak"
 msgstr ""
 
-#: games/winter-wonderland/src/gifts.rs
+#: games/winter-wonderland/src/gifts.rs hearken/crates/hearken-app/src/controller/rumble.rs
 msgid "thump"
 msgstr ""
 
@@ -107321,6 +107329,36 @@ msgstr ""
 msgid "controller"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "blip"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "sweep left"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "sweep right"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "celebrate"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+#: hearken/crates/hearken-app/src/controller/rumble.rs
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 #: hearken/crates/hearken-app/src/ctx.rs
 msgid ""
@@ -108799,6 +108837,19 @@ msgstr ""
 msgid ""
 "Whether the game listens to a game controller. Enter, Left or Right changes "
 "it."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Rumble: {else}"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs

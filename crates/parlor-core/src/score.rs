@@ -25,7 +25,7 @@
 //! start while the score plays (a new round) starts the stems over inside
 //! the same song.
 
-use crate::band::{Band, Feel, SongPlan};
+use crate::band::{Band, Feel, SongPlan, Turn};
 use crate::Parlor;
 use hearken::band::Role;
 use hearken::{Bus, Ctx, Sound};
@@ -171,6 +171,8 @@ pub struct Score {
     mood: Mood,
     /// The game whose song the score is keeping, from its stems' keys.
     game: Option<&'static str>,
+    /// How many times the band's song has turned this run.
+    turns: u64,
 }
 
 /// A band at work, behind a `Debug` of its own.
@@ -238,6 +240,28 @@ impl Score {
         band.set_speed(plan.speed);
         band.start_at(&mut ctx.audio, feel(mood), plan.section);
         self.band = Some(Playing(Box::new(band)));
+    }
+
+    /// Turns the band's song toward `turn` at the next bar line: a new key,
+    /// scale, tempo and lead, with a fill into it (see
+    /// [`hearken::band::Band::turn`]). False for the written stems, which
+    /// cannot turn.
+    pub fn turn(&mut self, ctx: &mut Ctx<Parlor>, turn: Turn) -> bool {
+        let Some(band) = &mut self.band else {
+            return false;
+        };
+        self.turns += 1;
+        let song = band.0.song().turned(crate::band::bank(), turn, self.turns);
+        band.0.turn(&ctx.audio, song);
+        true
+    }
+
+    /// A drum fill over the end of the bar playing: a lift for a moment
+    /// such as a boost. Nothing for the written stems.
+    pub fn fill(&mut self, ctx: &mut Ctx<Parlor>) {
+        if let Some(band) = &mut self.band {
+            band.0.fill(&ctx.audio);
+        }
     }
 
     /// Sets the band's own speed on top of its song's tempo, from the next
