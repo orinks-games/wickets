@@ -4,7 +4,11 @@
 use std::path::{Path, PathBuf};
 
 fn main() {
-    move_old_name();
+    // A phone's copy never had the old name, and keeps its files in the
+    // app's own folder.
+    if !hearken::platform::MOBILE {
+        move_old_name();
+    }
     // Check the computer's clock against a time server, so dated events
     // and challenges follow the real date. Never blocks start-up.
     hearken::clock::sync_in_background();

@@ -160,13 +160,16 @@ impl Pages {
         let hint = !self.hinted && !knows_enter(ctx);
         self.hinted = true;
         let line = if last && self.briefing {
-            format!("{page} Enter to start.")
+            let start = ctx.keys_or_touch("Enter to start.", "Double tap to start.");
+            format!("{page} {start}")
         } else if !hint {
             page.clone()
         } else if !last {
-            format!("{page} Enter for more.")
+            let more = ctx.keys_or_touch("Enter for more.", "Double tap for more.");
+            format!("{page} {more}")
         } else {
-            format!("{page} Enter to continue.")
+            let on = ctx.keys_or_touch("Enter to continue.", "Double tap to continue.");
+            format!("{page} {on}")
         };
         if queued {
             ctx.say_queued(line);
@@ -215,11 +218,11 @@ impl State<Parlor> for Pages {
         if event.is_repeat() {
             return;
         }
-        let action = ctx.action_for(event);
-        if action == Some(ParlorAction::Repeat) {
+        if crate::actions::rereads(ctx, event) {
             self.speak(ctx);
             return;
         }
+        let action = ctx.action_for(event);
         // Up and Down browse, the way a player reads any list. At either
         // end they say the page again rather than leave it.
         let key = event.pressed();
@@ -270,10 +273,10 @@ impl State<Parlor> for Pages {
         let repeat = ctx.control_name(ParlorAction::Repeat);
         // One page has no pages to page through.
         if self.pages.len() == 1 {
-            return format!("Enter goes on, and {repeat} repeats this page. {escape}.");
+            return format!("Press Enter to continue, or {repeat} to repeat this page. {escape}.");
         }
         format!(
-            "Page {} of {}. Enter goes on. Up and Down go back and forward a page, and {repeat} repeats this one. {escape}.",
+            "Page {} of {}. Press Enter to continue, Up and Down to step through pages, or {repeat} to repeat this page. {escape}.",
             self.at + 1,
             self.pages.len(),
         )
@@ -357,7 +360,7 @@ mod tests {
         h.clear();
         h.press(Key::F1);
         let said = h.spoken().join(" ");
-        assert!(said.starts_with("Enter goes on, and "), "{said}");
+        assert!(said.starts_with("Press Enter to continue, or "), "{said}");
         assert!(!said.contains("Page 1 of 1"), "{said}");
         assert!(!said.contains("Up and Down"), "{said}");
         let (mut h, _) = open(|r| Pages::briefing(["One.", "Two."]).then(flag(r)));
@@ -458,6 +461,32 @@ mod tests {
         let (mut h, ran) = open(|r| Pages::new(["One.", "Two."]).then(flag(r)));
         h.press(Key::Escape);
         assert!(ran.get());
+        assert_eq!(h.app.top_name(), "base");
+    }
+
+    #[test]
+    fn gestures_turn_the_pages() {
+        use hearken::touch::Gesture;
+        let (mut h, ran) = open(|r| Pages::briefing(["One.", "Two."]).then(flag(r)));
+        h.clear();
+        h.gesture(Gesture::FLICK_RIGHT);
+        assert_eq!(h.spoken(), ["Two. Double tap to start."]);
+        h.clear();
+        h.gesture(Gesture::FLICK_LEFT);
+        assert_eq!(h.spoken(), ["One."]);
+        h.clear();
+        h.gesture(Gesture::TAP);
+        assert_eq!(h.spoken(), ["One."]);
+        h.gesture(Gesture::DOUBLE_TAP);
+        assert!(ran.get());
+    }
+
+    #[test]
+    fn a_two_finger_flick_down_leaves_a_briefing() {
+        use hearken::touch::Gesture;
+        let (mut h, ran) = open(|r| Pages::briefing(["One.", "Two."]).then(flag(r)));
+        h.gesture(Gesture::TWO_FINGER_FLICK_DOWN);
+        assert!(!ran.get());
         assert_eq!(h.app.top_name(), "base");
     }
 }

@@ -3,7 +3,7 @@ resolver = "2"
 members = ["crates/*", "extras/*", "games/*"]
 
 [workspace.package]
-version = "1.9.0"
+version = "1.9.1"
 edition = "2021"
 rust-version = "1.95"
 repository = "https://github.com/orinks-games/echo-parlor"
@@ -21,9 +21,9 @@ log = "0.4"
 # against a local checkout, add to .cargo/config.toml (or ~/.cargo/config.toml):
 #   [patch."https://github.com/orinks-games/hearken"]
 #   hearken = { path = "../hearken/crates/hearken" }
-hearken = { git = "https://github.com/orinks-games/hearken", rev = "ac1b7c55cfcbc7a9d15bd86ef9047a936c94762b", features = ["visuals", "online", "report"] }
-hearken-l10n-tools = { git = "https://github.com/orinks-games/hearken", rev = "ac1b7c55cfcbc7a9d15bd86ef9047a936c94762b" }
-hearken-replay = { git = "https://github.com/orinks-games/hearken", rev = "ac1b7c55cfcbc7a9d15bd86ef9047a936c94762b" }
+hearken = { git = "https://github.com/orinks-games/hearken", rev = "a686033092c2884c42c7dda4986938440209c259", features = ["visuals", "online", "report"] }
+hearken-l10n-tools = { git = "https://github.com/orinks-games/hearken", rev = "a686033092c2884c42c7dda4986938440209c259" }
+hearken-replay = { git = "https://github.com/orinks-games/hearken", rev = "a686033092c2884c42c7dda4986938440209c259" }
 parlor-core = { path = "crates/parlor-core" }
 wickets-rules = { path = "crates/wickets-rules" }
 

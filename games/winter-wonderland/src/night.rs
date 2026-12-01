@@ -227,6 +227,9 @@ pub struct Night {
     origin: f64,
     phrase_errors: u32,
     low_warned: bool,
+    /// Seconds a press can reach the game after the player made it: a
+    /// note is not missed until a press that late could no longer come.
+    pub late_press: f64,
     rng: Rng,
 }
 
@@ -258,6 +261,7 @@ impl Night {
             origin: 0.0,
             phrase_errors: 0,
             low_warned: false,
+            late_press: 0.0,
             rng,
         }
     }
@@ -468,7 +472,7 @@ impl Night {
             self.calls.remove(0);
             out.push(NightEvent::Call(note.inst));
         }
-        let late = self.window(self.spec.good);
+        let late = self.window(self.spec.good + self.late_press);
         let now = self.beat;
         let overdue: Vec<usize> = self
             .expects
@@ -555,13 +559,33 @@ impl Night {
 
     /// The player plays `inst`.
     pub fn press(&mut self, inst: Inst) -> Vec<NightEvent> {
+        self.press_late(inst, 0.0)
+    }
+
+    /// `press` for a press that reaches the game `lag` seconds after the
+    /// player made it, judged on the beat it was made.
+    pub fn press_late(&mut self, inst: Inst, lag: f64) -> Vec<NightEvent> {
         let mut out = Vec::new();
         if self.stage != Stage::Playing {
             return out;
         }
         let good = self.window(self.spec.good);
         let perfect = self.window(self.spec.perfect);
-        let now = self.beat;
+        let now = self.beat - lag / self.spec.beat_seconds();
+        // A note this press came too late for is missed first, so the
+        // press is scored after it.
+        for i in 0..self.expects.len() {
+            let note = self.expects[i].note;
+            if !self.expects[i].judged && now > note.beat + good {
+                self.expects[i].judged = true;
+                self.misses += 1;
+                self.fault();
+                out.push(NightEvent::Miss(note.inst));
+            }
+        }
+        if !out.is_empty() && self.check_energy(&mut out) {
+            return out;
+        }
         let nearest = self
             .expects
             .iter()

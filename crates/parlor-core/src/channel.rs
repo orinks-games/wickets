@@ -90,7 +90,18 @@ pub fn copy_stage() -> Stage {
     if let Some(stage) = PINNED.with(Cell::get) {
         return stage;
     }
-    hearken::update::Running::baked().map_or(Stage::Dev, |r| Stage::of_channel(&r.channel))
+    hearken::update::Running::baked()
+        .map(|r| Stage::of_channel(&r.channel))
+        .or_else(|| store_channel().map(Stage::of_channel))
+        .unwrap_or(Stage::Dev)
+}
+
+/// The channel a copy with no updater of its own was built for, as an
+/// iPhone build is: the App Store updates it, so it carries no update
+/// identity to read the channel from. The build names the channel in
+/// `WICKETS_CHANNEL` (see docs/ios-testflight.md).
+fn store_channel() -> Option<&'static str> {
+    option_env!("WICKETS_CHANNEL").filter(|channel| !channel.is_empty())
 }
 
 /// Whether this copy shows work at `stage`.

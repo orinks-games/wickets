@@ -1,13 +1,15 @@
 //! A round in the sky: hear the show, then launch it back.
 
 use hearken::text::sentence_start;
+use hearken::touch::TouchMode;
 use hearken::{Bus, Ctx, InputEvent, Key, State};
 use parlor_core::menus::{self, Leave};
 use parlor_core::{Mood, Parlor, ParlorAction, Score};
 
 use crate::controls::{
-    aim_for, aim_line, held_pos, is_enter, keys_line, kind_for, on_pad, wheel_line, wheel_step,
-    Pick, Wheel, KEYS_LINE, SHOW_PICKS,
+    aim_for, aim_line, finish_prompt, held_pos, is_finish, is_take_back, keys_line, kind_for,
+    launch_line, on_pad, take_back_line, touch_finish_line, touch_lag_ms, wheel_line, wheel_step,
+    Pick, Wheel, SHOW_PICKS,
 };
 use crate::festival::{Run, Twist};
 use crate::independence::{self, NightRun};
@@ -102,6 +104,8 @@ pub struct Show {
     help_key: parlor_core::StatusKey,
     /// The phase F1 was last pressed in: a new phase starts F1 over.
     help_phase: Option<Phase>,
+    /// How late the input being handled arrived, in milliseconds.
+    lag_ms: i32,
 }
 
 impl Show {
@@ -129,6 +133,7 @@ impl Show {
             lesson: false,
             help_key: Default::default(),
             help_phase: None,
+            lag_ms: 0,
         }
     }
 
@@ -226,7 +231,8 @@ impl Show {
             );
         }
         format!(
-            "Press Enter when finished, or choose Finish with {}.",
+            "{} when finished, or choose Finish with {}.",
+            finish_prompt(ctx),
             ctx.control_name(ParlorAction::Up)
         )
     }
@@ -283,10 +289,20 @@ impl Show {
                 } else {
                     String::new()
                 };
+                let ends = ctx.keys_or_touch(
+                    "Enter finishes. Backspace takes back the last firework.",
+                    "",
+                );
+                let ends = if ends.is_empty() {
+                    touch_finish_line()
+                } else {
+                    ends.to_string()
+                };
                 format!(
-                    "Play phase. {KEYS_LINE}{aim} Enter finishes. Backspace takes back the last firework. {} {p} now: {}",
+                    "Play phase. {}{aim} {ends} {} {p} now: {}",
+                    launch_line(ctx),
                     wheel_line(ctx, true),
-                    self.wheel.current().spoken()
+                    self.wheel.current().said(ctx)
                 )
             }
         }
@@ -347,7 +363,7 @@ impl Show {
                 format!(
                     "Launched {} of {n}, {clock}. {} selected.",
                     self.round.launches.len(),
-                    self.wheel.current().spoken().trim_end_matches('.')
+                    self.wheel.current().said(ctx).trim_end_matches('.')
                 )
             }
         };
@@ -422,10 +438,10 @@ impl Show {
 
     /// Launches `kind` now, or says why not.
     fn fire(&mut self, ctx: &mut Ctx<Parlor>, kind: Kind) {
-        let pos = held_pos(ctx);
+        let pos = self.wheel.take_aim(held_pos(ctx));
         match self.round.phase {
             Phase::Playing => {
-                if let Some(l) = self.round.launch(kind, pos) {
+                if let Some(l) = self.round.launch_late(kind, pos, self.lag_ms) {
                     sound::launch(ctx, l);
                 }
             }
@@ -548,6 +564,10 @@ impl State<Parlor> for Show {
         ctx.say(format!("{}. {prompt}", self.mode.title()));
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
         if event.is_repeat() {
             return;
@@ -561,6 +581,7 @@ impl State<Parlor> for Show {
             menus::pause(ctx, HELP, leave);
             return;
         }
+        self.lag_ms = touch_lag_ms(event);
         if let Some(kind) = kind_for(event) {
             self.wheel.select(kind);
             self.fire(ctx, kind);
@@ -576,18 +597,21 @@ impl State<Parlor> for Show {
         if let Some(step) = wheel_step(ctx, event) {
             let pick = self.wheel.step(step);
             ctx.audio.play(sound::SELECT, Bus::UI);
-            ctx.say(pick.spoken());
+            ctx.say(pick.said(ctx));
             return;
         }
         if let Some(pos) = aim_for(ctx, event) {
+            if event.as_gesture().is_some() {
+                self.wheel.aim(pos);
+            }
             sound::aim(ctx, pos);
             return;
         }
-        if is_enter(event) {
+        if is_finish(event) {
             self.finish(ctx);
             return;
         }
-        if event.pressed() == Some(Key::Backspace) {
+        if is_take_back(event) {
             self.take_back(ctx);
             return;
         }
@@ -678,9 +702,15 @@ impl State<Parlor> for Show {
             )
         };
         format!(
-            "{}: {size} to match.{rule} {p} plays the show after a count of three, then, on your turn, starts your own count-in; the go is time zero. {KEYS_LINE}{aim} Backspace takes back the last firework, Enter finishes and scores. {} {extras} Escape pauses.",
+            "{}: {size} to match.{rule} {p} plays the show after a count of three, then, on your turn, starts your own count-in; the go is time zero. {}{aim} {} {} {extras} {}",
             self.mode.title(),
+            launch_line(ctx),
+            ctx.keys_or_touch(
+                "Backspace takes back the last firework, Enter finishes and scores.",
+                &touch_finish_line(),
+            ),
             wheel_line(ctx, true),
+            ctx.keys_or_touch("Escape pauses.", "Flick down with two fingers to pause."),
         )
     }
 
@@ -720,8 +750,9 @@ impl State<Parlor> for Show {
                     String::new()
                 };
                 format!(
-                    "{}{aim} Backspace takes back the last firework. {}",
+                    "{}{aim} {} {}",
                     keys_line(ctx),
+                    take_back_line(ctx),
                     self.finish_line(ctx)
                 )
             }
@@ -729,7 +760,11 @@ impl State<Parlor> for Show {
         if self.help_phase.replace(self.round.phase) != Some(self.round.phase) {
             self.help_key.reset();
         }
-        let short = format!("{now} F1 again for every key.");
+        let again = ctx.keys_or_touch(
+            "F1 again for every key.",
+            "Flick up with two fingers again for every gesture.",
+        );
+        let short = format!("{now} {again}");
         let full = self.help(ctx);
         self.help_key.speak(ctx, vec![short, full]);
     }

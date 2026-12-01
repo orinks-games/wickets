@@ -6,4 +6,5 @@ mod challenges;
 mod common;
 mod festival_days;
 mod rules;
+mod touch;
 mod walkthrough;

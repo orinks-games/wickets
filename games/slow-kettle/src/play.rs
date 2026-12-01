@@ -4,6 +4,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::TouchMode;
 use hearken::{Ctx, InputEvent, Key, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{challenges, Challenge, Date, Pages, Parlor, ParlorAction, Period, Records, Rng};
@@ -177,8 +178,12 @@ impl Counter {
         let s = ctx.control_name(ParlorAction::Status);
         let rep = ctx.control_name(ParlorAction::Repeat);
         let h = ctx.control_name(ParlorAction::Hint);
+        let rest = ctx.keys_or_touch(
+            "F1 helps, Escape pauses.",
+            "A two-finger flick up helps, a two-finger flick down pauses.",
+        );
         format!(
-            "{} and {d} move along the shelf, {l} and {r} choose a cup. {p} chooses, heats, pours and lifts the leaves. {t} says more about what is in front of you. {s} gives the status, twice for more, {rep} repeats, {h} gives a hint. F1 helps, Escape pauses.",
+            "{} and {d} move along the shelf, {l} and {r} choose a cup. {p} chooses, heats, pours and lifts the leaves. {t} says more about what is in front of you. {s} gives the status, twice for more, {rep} repeats, {h} gives a hint. {rest}",
             sentence_start(&u)
         )
     }
@@ -936,6 +941,10 @@ impl State<Parlor> for Counter {
         COUNTER_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         sound::house(ctx, self.bed(), self.tune);
         let intro = self.intro();
@@ -991,7 +1000,9 @@ impl State<Parlor> for Counter {
         }
         if !matches!(
             event,
-            InputEvent::KeyDown { .. } | InputEvent::ControllerButtonDown { .. }
+            InputEvent::KeyDown { .. }
+                | InputEvent::ControllerButtonDown { .. }
+                | InputEvent::Gesture { .. }
         ) {
             return;
         }

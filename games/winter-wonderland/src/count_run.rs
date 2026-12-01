@@ -143,9 +143,9 @@ impl CountRun {
         )
     }
 
-    fn play(&mut self, ctx: &mut Ctx<Parlor>, inst: Inst) {
+    fn play(&mut self, ctx: &mut Ctx<Parlor>, inst: Inst, lag: f64) {
         ctx.audio.play(sound::inst(inst), Bus::MUSIC);
-        let events = self.night.press(inst);
+        let events = self.night.press_late(inst, lag);
         self.after(ctx, events);
     }
 
@@ -322,6 +322,10 @@ impl CountRun {
 }
 
 impl State<Parlor> for CountRun {
+    fn touch_mode(&self) -> hearken::touch::TouchMode {
+        hearken::touch::TouchMode::Play
+    }
+
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
@@ -423,9 +427,9 @@ impl State<Parlor> for CountRun {
                 }
             },
             Stage::Playing => match action {
-                ParlorAction::Primary => self.play(ctx, Inst::Bell),
-                ParlorAction::Down => self.play(ctx, Inst::Drum),
-                ParlorAction::Up => self.play(ctx, Inst::Horn),
+                ParlorAction::Primary => self.play(ctx, Inst::Bell, crate::touch::lag(event)),
+                ParlorAction::Down => self.play(ctx, Inst::Drum, 0.0),
+                ParlorAction::Up => self.play(ctx, Inst::Horn, 0.0),
                 ParlorAction::Status => {
                     let s = self.status();
                     ctx.say(s);
@@ -451,6 +455,11 @@ impl State<Parlor> for CountRun {
             self.celebrate(ctx, dt);
             return;
         }
+        self.night.late_press = if ctx.uses_touch() {
+            hearken::touch::Tuning::default().double_tap_seconds
+        } else {
+            0.0
+        };
         let events = self.night.update(dt);
         self.after(ctx, events);
     }
@@ -484,7 +493,7 @@ impl State<Parlor> for CountRun {
             return "Midnight, and the town is celebrating. Press any key to skip to the results.".to_string();
         }
         match self.night.stage {
-            Stage::Waiting(_) => format!(
+            Stage::Waiting(_) => crate::touch::words(ctx, format!(
                 "Midnight Countdown, between parts. {} starts the music. {} repeats what was just said, {} speaks the time and energy, {} lists your instruments. Try the drum with {} and the horn with {}. Escape pauses.",
                 sentence_start(&n(ParlorAction::Primary)),
                 sentence_start(&n(ParlorAction::Repeat)),
@@ -492,15 +501,15 @@ impl State<Parlor> for CountRun {
                 n(ParlorAction::Hint),
                 n(ParlorAction::Down),
                 n(ParlorAction::Up)
-            ),
-            _ => format!(
+            )),
+            _ => crate::touch::words(ctx, format!(
                 "Midnight Countdown. After the band's call, answer it in the next bar on the same beats. {} plays the bell, {} the drum, {} the horn. {} says the last call in words, {} speaks the time, energy and combo. Escape pauses.",
                 sentence_start(&n(ParlorAction::Primary)),
                 n(ParlorAction::Down),
                 n(ParlorAction::Up),
                 sentence_start(&n(ParlorAction::Repeat)),
                 sentence_start(&n(ParlorAction::Status))
-            ),
+            )),
         }
     }
 

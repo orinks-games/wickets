@@ -9,4 +9,5 @@ mod dangers;
 mod deep;
 mod pacing;
 mod rules;
+mod touch;
 mod walkthrough;

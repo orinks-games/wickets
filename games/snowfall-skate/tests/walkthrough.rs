@@ -304,3 +304,31 @@ fn practice_start_keeps_the_game_but_sound_check_does_not() {
     assert!(saved.kept());
     assert!(saved.stars.is_empty());
 }
+
+#[test]
+fn the_drift_step_waits_for_a_drift_heard_after_it_starts() {
+    let mut h = start_with(data());
+    let pond = snowfall_skate::tutorial::pond(&mut h.app.ctx);
+    let lesson = snowfall_skate::tutorial::lesson_on(&mut h.app.ctx, pond.clone());
+    h.app.ctx.push(lesson);
+    h.frame(0.0);
+    tap(&mut h, Key::Space);
+    // One drift is already on its way when the drift step begins.
+    pond.with_mut(|s| {
+        s.skate.tally.taken = 1;
+        s.skate.tally.drifts_heard = 1;
+    });
+    h.frame(DT);
+    pond.with_mut(|s| s.skate.line = 3);
+    h.frame(DT);
+    assert!(spoke(&h, "Lean around the next drift"), "{:?}", h.spoken());
+    h.clear();
+    // Skating clear of that one does not finish the step.
+    pond.with_mut(|s| s.skate.tally.last_drift_cleared = 1);
+    h.frame(DT);
+    assert!(!spoke(&h, "Clear of the drift."), "{:?}", h.spoken());
+    // The next drift does.
+    pond.with_mut(|s| s.skate.tally.last_drift_cleared = 2);
+    h.frame(DT);
+    assert!(spoke(&h, "Clear of the drift."), "{:?}", h.spoken());
+}

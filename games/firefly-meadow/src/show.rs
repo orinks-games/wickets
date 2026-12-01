@@ -218,16 +218,23 @@ impl Show {
 
     /// A press of the main action.
     pub fn press(&mut self) -> Press {
+        self.press_late(0.0)
+    }
+
+    /// A press that reached the game `late` seconds after the player made
+    /// it, judged when it was made.
+    pub fn press_late(&mut self, late: f64) -> Press {
+        let time = self.time - late;
         if self.over {
             return Press::Over;
         }
-        if self.time < LEAD_IN - WINDOW {
+        if time < LEAD_IN - WINDOW {
             return Press::NotYet;
         }
-        let b = ((self.time - LEAD_IN) / BEAT).round().max(0.0) as u64;
+        let b = ((time - LEAD_IN) / BEAT).round().max(0.0) as u64;
         let on = b < ROUNDS * ROUND_BEATS
             && Self::is_flash(b)
-            && (self.time - Self::beat_time(b)).abs() <= WINDOW;
+            && (time - Self::beat_time(b)).abs() <= WINDOW;
         if !on {
             self.off_beat += 1;
             return Press::OffBeat;
