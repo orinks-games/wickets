@@ -155,7 +155,7 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("Bend ahead", "The rail bends soon, toward the side this tone comes from. Move to the inside lane, or boost at the bend's middle.", BEND_TONE, Play::Once),
     e("Outside rail", "You are in a bend. The rail sings on the outside, the side you slide toward.", BEND_RAIL, Play::Loop),
     e("Bend slide", "Halfway round the bend, your skimmer slid one lane outward.", BEND_SLIDE, Play::Once),
-    e("Wall scrape", "You were in the outside lane at the bend's middle and scraped the wall. Hull lost.", BEND_SCRAPE, Play::Once),
+    e("Wall scrape", "You were in the outside lane at the bend's middle and scraped the wall. It counts as a hit.", BEND_SCRAPE, Play::Once),
     e("Full blockade", "A barrier across all three lanes. Boost on the bright chime to breach it.", BLOCKADE, Play::Loop),
     e("Boost chime", "Boost now: a blockade arrives in under a second.", BOOST_CHIME, Play::Once),
     e("Repair pickup", "Restores hull when you are in its lane as it arrives.", REPAIR, Play::Approach),

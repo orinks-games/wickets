@@ -166,7 +166,14 @@ impl Run {
         };
         match c.state {
             Chase::Shadowing => {
-                if self.t >= c.until {
+                let end = self.sectors[index].end;
+                let ram = c.moves % 2 == 1;
+                let takes = if ram { RAM_S } else { LOCK_S };
+                if self.t >= c.until && end - self.t < takes {
+                    // Too late in the sector for its move to land: it
+                    // shadows you until it breaks off.
+                    self.chase.as_mut().expect("chase").until = end;
+                } else if self.t >= c.until {
                     let ram = c.moves % 2 == 1;
                     let c = self.chase.as_mut().expect("chase");
                     c.moves += 1;

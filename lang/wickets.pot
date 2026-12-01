@@ -63673,8 +63673,8 @@ msgstr ""
 
 #: games/neon-rail/src/cues.rs
 msgid ""
-"You were in the outside lane at the bend's middle and scraped the wall. "
-"Hull lost."
+"You were in the outside lane at the bend's middle and scraped the wall. It "
+"counts as a hit."
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
@@ -65384,9 +65384,9 @@ msgstr ""
 msgid ""
 "A bend. A tone and a call-out warn of it from its side. Halfway round, your "
 "skimmer slides one lane to the outside. In the outside lane already, you "
-"scrape the wall and lose hull. Move to the inside before the bend, or boost "
-"with {boost} at its middle to hold your lane. While it bends, arrivals far "
-"ahead sound from the inside, then swing into their lanes."
+"scrape the wall, which counts as a hit. Move to the inside before the bend, "
+"or boost with {boost} at its middle to hold your lane. While it bends, "
+"arrivals far ahead sound from the inside, then swing into their lanes."
 msgstr ""
 
 #. one sentence of a longer line
@@ -65401,7 +65401,8 @@ msgstr ""
 
 #. one sentence of a longer line
 #: games/neon-rail/src/rules.rs
-msgid "In the outside lane already, you scrape the wall and lose hull."
+msgid ""
+"In the outside lane already, you scrape the wall, which counts as a hit."
 msgstr ""
 
 #. placeholders: {boost}

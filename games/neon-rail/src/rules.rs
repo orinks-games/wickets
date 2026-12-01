@@ -329,7 +329,7 @@ pub const BEND_MET: &str = "Bend";
 /// The page for a pilot's first bend.
 pub fn meet_bend_text(keys: &Keys) -> String {
     format!(
-        "A bend. A tone and a call-out warn of it from its side. Halfway round, your skimmer slides one lane to the outside. In the outside lane already, you scrape the wall and lose hull. Move to the inside before the bend, or boost with {} at its middle to hold your lane. While it bends, arrivals far ahead sound from the inside, then swing into their lanes.",
+        "A bend. A tone and a call-out warn of it from its side. Halfway round, your skimmer slides one lane to the outside. In the outside lane already, you scrape the wall, which counts as a hit. Move to the inside before the bend, or boost with {} at its middle to hold your lane. While it bends, arrivals far ahead sound from the inside, then swing into their lanes.",
         keys.boost
     )
 }
