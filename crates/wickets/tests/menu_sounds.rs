@@ -58,7 +58,9 @@ fn a_game_without_its_own_sounds_keeps_the_shared_ones() {
         .ui_sounds
         .set(UiSound::Move, Some("elsewhere/move"));
     // The test build has no sound files, so nothing of the game's is there.
-    menu_sounds::enter_game(&mut h.app.ctx, "liberty-lights", "Liberty Lights", |_| Vec::new());
+    menu_sounds::enter_game(&mut h.app.ctx, "liberty-lights", "Liberty Lights", |_| {
+        Vec::new()
+    });
     assert!(shared_earcons(&h));
     let open = h.app.ctx.game.open.expect("the game is open");
     assert_eq!(open.id, "liberty-lights");

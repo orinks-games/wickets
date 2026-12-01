@@ -50,7 +50,10 @@ fn the_list_holds_events_then_the_challenges() {
     select(&mut h, "Happening today");
     assert_eq!(h.app.top_name(), "today");
     let rows = rows(&h);
-    assert_eq!(rows[0], "Cupid's Quiver, today: Valentine's night", "{rows:?}");
+    assert_eq!(
+        rows[0], "Cupid's Quiver, today: Valentine's night",
+        "{rows:?}"
+    );
     assert!(rows[1].starts_with("Slow Kettle, "), "{rows:?}");
     assert!(rows[2].starts_with("Daily challenges, 0 of "), "{rows:?}");
     assert!(rows[3].starts_with("Weekly challenges, "), "{rows:?}");
@@ -270,7 +273,10 @@ fn a_single_game_left_out_leaves_happening_today() {
     h.app.ctx.push(TodayList::new());
     h.frame(0.0);
     let today = rows(&h);
-    assert_eq!(today[0], "Cupid's Quiver, today: Valentine's night", "{today:?}");
+    assert_eq!(
+        today[0], "Cupid's Quiver, today: Valentine's night",
+        "{today:?}"
+    );
     assert!(today[1].starts_with("Daily challenges, "), "{today:?}");
 }
 

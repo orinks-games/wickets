@@ -33,7 +33,9 @@ fn the_tutorial_names_gestures() {
     let lesson = tutorial::lesson_on(&mut h.app.ctx, pond);
     let prompts = lesson.prompts().join(" ");
     assert!(
-        prompts.starts_with("Double tap pushes off onto the ice. Push off now. Swipe and hold left or right"),
+        prompts.starts_with(
+            "Double tap pushes off onto the ice. Push off now. Swipe and hold left or right"
+        ),
         "{prompts}"
     );
     assert!(
