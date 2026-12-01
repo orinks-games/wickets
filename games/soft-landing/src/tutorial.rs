@@ -48,6 +48,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 #[derive(Default)]
 struct Coach {
     burn: bool,
+    /// The player held the engine after the Burn now call.
+    burned: bool,
     ease: bool,
     crash: bool,
 }
@@ -123,6 +125,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
         sentence_start(&hold)
     );
     let tap = format!("Each time the game says Too fast, {hold} until Safe speed.");
+    let again = format!("If the game says Too fast, {hold} again until Safe speed.");
     let land = pad.step(
         format!("Lesson 4 of 4, the landing. To land safely, touch down slower than {safe}. Fall until the game says Burn now."),
         move |d: &Descent, ctx| {
@@ -135,7 +138,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
                     if !coach.crash {
                         coach.crash = true;
                         // Said after the crash: what to change next time.
-                        let tip = if coach.ease { &tap } else { &late };
+                        let tip = if coach.burned { &tap } else { &late };
                         ctx.say_queued(tip.clone());
                     }
                     return None;
@@ -153,6 +156,14 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
             } else if coach.burn && !coach.ease && f.engine && f.speed() <= f.moon.safe * EASED {
                 coach.ease = true;
                 ctx.say(ease.clone());
+            } else if coach.burned && !coach.ease && !f.engine {
+                // Let go at Safe speed, before the Let go call: the lander
+                // speeds up again, so say what to do when it does.
+                coach.ease = true;
+                ctx.say_queued(again.clone());
+            }
+            if coach.burn && f.engine {
+                coach.burned = true;
             }
             None
         },
