@@ -52,7 +52,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
     let walk = pantry
         .step(
             format!(
-                "Move one cell at a time with {l}, {r}, {u}, and {d}. A soft tap on the boards is a step, and a dull thud is a wall. Take a step now."
+                "Move one step at a time with {l}, {r}, {u}, and {d}. A dull thud is a wall. Take a step now."
             ),
             move |p: &Play, _| {
                 let from = *start.get_or_insert(p.run.mouse);
@@ -67,7 +67,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
         ]);
     let sniffing = pantry.step_press(
         format!(
-            "{sniff} to sniff out the nearest crumbs: each tiny bright tick is a crumb, from its direction, nearest first. Sniff now."
+            "{sniff} to sniff for crumbs: each tiny bright tick is a crumb, from its direction. Sniff now."
         ),
         ParlorAction::Primary,
     );
@@ -91,7 +91,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
 
     let freeze = pantry.step(
         format!(
-            "Track the cat as it prowls nearby. The ginger cat has a bell on its collar, and the tabby pads softly. A short rising meow from the cat's side means it is within 2 steps. A pounce and a squeak means a cat caught you. {freeze_now} to freeze in place for 3 seconds so the nearest cat loses your scent. An indrawn breath means you froze, and a soft breath out means you can move again. Try freezing now."
+            "A cat is near. A short rising meow means it is within 2 steps. {freeze_now} to freeze, and the cat loses your scent. Freeze now."
         ),
         move |p: &Play, _| {
             // The game keeps quiet on this step, so the line is said once.

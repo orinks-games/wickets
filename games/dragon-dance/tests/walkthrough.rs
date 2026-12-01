@@ -66,7 +66,7 @@ fn the_tutorial_teaches_on_the_practice_street() {
     h.frame(0.0);
     assert!(spoke(
         &h,
-        "The Left arrow and the Right arrow move your head one lane at a time."
+        "The Left arrow and the Right arrow move the dragon's head one lane at a time."
     ));
     let dt = 1.0 / 60.0;
     for _ in 0..(60 * 200) {

@@ -67,7 +67,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let dl = Rc::clone(&dial);
     let clicks = Step::new(
         format!(
-            "The dial runs from 0 to 99. {} turns it one number down, and {r} turns it one number up. Each number is one click. Every tenth number is a firmer double click, and 0 is a deep notch. Turn up to 5.",
+            "{} turns the dial one number down, and {r} one number up. Each number is one click. Turn up to 5.",
             sentence_start(&l)
         ),
         move |ctx, a| {
@@ -98,7 +98,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let dl = Rc::clone(&dial);
     let spins = Step::new(
         format!(
-            "{} spins the dial ten numbers up, and {d} spins it ten down, with a quick ratchet. Whenever you pass the wheel's secret number, the tumbler drops into place with a deep, solid clunk. Spin up until it drops.",
+            "{} spins the dial ten numbers up, and {d} ten down. Spin up until you hear a deep, solid clunk.",
             sentence_start(&u)
         ),
         move |ctx, a| {
@@ -152,7 +152,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let dl = Rc::clone(&dial);
     let set = Step::new(
         format!(
-            "{} locks the wheel on the number under the mark. A latch and a rising chime mean the wheel is set. Set it now.",
+            "{} locks the wheel on this number. Set it now.",
             sentence_start(&p)
         ),
         move |ctx, a| match a {

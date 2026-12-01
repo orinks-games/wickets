@@ -62,7 +62,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
         .teaches(&[ParlorAction::Left, ParlorAction::Right]);
     let catch = water
         .step(
-            "A petal is a soft bell that rises in pitch as it floats up to you. Steer until it is straight ahead as it reaches you. Catch a petal.",
+            "A petal is a soft bell that rises as it floats up to you. Steer until it is straight ahead, and catch it.",
             {
                 let mut missed = 0;
                 move |s: &RunScreen, ctx: &mut Ctx<Parlor>| {
@@ -82,7 +82,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
     let flow_water = water.clone();
     let current = water
         .step(
-            "Ahead of you is the current, the fastest water in the stream. A rising swish means you slipped into it, and its hiss stays ahead of you while you ride it. Steer into it and ride along for a few beats to score points on every beat.",
+            "The current is the fast water, a hiss ahead of you. Steer into it and ride it for a few beats.",
             move |s: &RunScreen, _| {
                 (s.run.flow_beats >= flow_base.get() + 6)
                     .then(|| "Riding the current.".to_string())
@@ -94,7 +94,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
     let clean_water = water.clone();
     let clean = water
         .step(
-            "Catching something right at the middle of your boat is a clean catch and scores double. A bright ring on top of the note means clean. Line one up dead center.",
+            "A catch at the middle of your boat scores double, with a bright ring. Catch one dead center.",
             move |s: &RunScreen, _| (s.run.clean > clean_base.get()).then(|| "Clean.".to_string()),
         )
         .start(move |_| clean_water.with(|s| clean_set.set(s.run.clean)));

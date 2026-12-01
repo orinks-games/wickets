@@ -102,10 +102,7 @@ fn the_tutorial_teaches_in_the_practice_room() {
     }
     assert!(spoke(&h, "Here comes the tune."));
     assert!(spoke(&h, "4 steps danced."));
-    assert!(spoke(
-        &h,
-        "Now the tune keeps moving like a real dance, after three count-in beats."
-    ));
+    assert!(spoke(&h, "Now the music keeps going."));
     assert!(spoke(&h, "Spot on: 3 points."));
     assert!(!spoke(&h, "Missed."), "no call is lost under the line");
     assert!(

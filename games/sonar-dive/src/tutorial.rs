@@ -57,7 +57,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
 
     let ping = sea.step(
         format!(
-            "{} sends out a sonar ping. Everything in range echoes back from its true direction, and farther targets echo later and quieter. A treasure chest echoes with a bright double chime. Try a ping now.",
+            "{} sends a sonar ping. A treasure chest echoes back with a bright double chime, from where it lies. Ping now.",
             sentence_start(&p)
         ),
         |s: &DiveScreen, _| {
@@ -70,7 +70,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
 
     let turn = sea.step(
         format!(
-            "{} A soft click sounds for every 30 degrees you turn, and when you let go, your heading is spoken. Turn until the chest is straight ahead, and ping to check: its chime comes from in front of you.",
+            "{} Turn until the chest is straight ahead, and ping to check: its chime comes from in front of you.",
             if ctx.uses_touch() {
                 Keys::of(ctx).turn
             } else {
@@ -92,7 +92,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
 
     let mut since = None;
     let mine = sea.step(
-        "Mines warn you when you get close: a tick that comes faster the closer you are. Hitting one costs a hull point, with an explosion. A mine echoes with a harsh buzzing ring. There is one sitting south of you. Ping to locate it.",
+        "A mine is south of you. It echoes with a harsh buzzing ring, and ticks faster as you get close. Ping to find it.",
         move |s: &DiveScreen, _| {
             let d = dive(s)?;
             // A mine already bumped into is gone and can never answer.
@@ -109,7 +109,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
 
     let bell = sea.step(
         format!(
-            "The boat's bell rings two high notes every few seconds from the boat. Your treasure is safe once you surface there, and {s} reports where the bell is. Head back to the bell."
+            "Your boat's bell rings two high notes. Head back to the bell. {s} tells you where it is."
         ),
         |s: &DiveScreen, _| {
             dive(s)
@@ -122,18 +122,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Status]);
 
-    let swim = sea.step(
-        format!(
-            "{} and {d} step the engine telegraph between slow astern, all stop, slow, half, and full ahead, one step at a time. The engine rises in pitch as you go faster, and going faster burns more air. Throttle up and swim into the chest. A coin and a sparkle mean you took it.",
+    let swim = sea
+        .step(
+            format!(
+            "{} and {d} change your speed, one step at a time. Speed up and swim into the chest.",
             sentence_start(&u)
         ),
-        |s: &DiveScreen, _| {
-            dive(s)
-                .is_some_and(|d| d.carried > 0)
-                .then(|| "Chest taken.".to_string())
-        },
-    )
-    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
+            |s: &DiveScreen, _| {
+                dive(s)
+                    .is_some_and(|d| d.carried > 0)
+                    .then(|| "Chest taken.".to_string())
+            },
+        )
+        .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
     let nearest = sea.step_press(
         format!(

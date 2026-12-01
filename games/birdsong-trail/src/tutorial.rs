@@ -46,7 +46,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, glade: Live<WalkScreen>) -> Lesson {
 
     let approach = glade.step(
         format!(
-            "{} steps forward and {d} steps back, while {l} and {r} turn you. A soft rustle is a turn, and a rustle with a soft thud means brambles or water stop the step. Every bird sings from its true spot around you. Walk toward the chickadee until it sings to you.",
+            "{} steps forward and {d} steps back, and {l} and {r} turn you. Every bird sings from where it is. Walk toward the chickadee until it sings to you.",
             sentence_start(&u),
         ),
         |s: &WalkScreen, _| {
@@ -62,7 +62,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, glade: Live<WalkScreen>) -> Lesson {
     ]);
 
     let answer_prompt = format!(
-        "Once the chickadee finishes, whistle its song back note for note. {} is low, {p} is middle, and {u} is high. A warm rising chime means your answer matched. Two soft, low notes mean it did not, and the bird sings again for another try. {} makes the bird sing again.",
+        "When the chickadee finishes, whistle its song back, note for note. {} is low, {p} is middle, and {u} is high. {} makes the bird sing again.",
         sentence_start(&d),
         sentence_start(&rep)
     );

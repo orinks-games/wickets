@@ -61,7 +61,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         .teaches(&[ParlorAction::Primary]);
 
     let start_text = format!(
-        "The recipe calls out each dish as you cook, with a page and two bells, then a soft double knock from its station. Move to its station with {l} and {r}: a tick means you reached a station, and a bump means the end of the row. Then {pp} to get it going. Starting before its call is a fumble, with a low double knock. Wait for the recipe to call the cranberries, then {pp} to start them."
+        "{} and {r} move between stations. Wait for the recipe to call the cranberries, go to their station, and {pp} to start them.",
+        sentence_start(&l)
     );
     let start_hold = hold_for(&kitchen, &start_text);
     let start = kitchen
@@ -74,7 +75,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     let tend_text = format!(
-        "When the sauce bubbles up, {pp} to stir right away for a perfect score. Three rising bells mean perfect, two rising notes mean good, and two falling notes mean late. A low double knock means it was not ready yet: wait for the bubbling. Stir it twice, then take it off the heat."
+        "When the sauce bubbles up, {pp} to stir. Three rising bells mean perfect. Stir it twice, then take it off the heat."
     );
     let tend_hold = hold_for(&kitchen, &tend_text);
     let tend = kitchen

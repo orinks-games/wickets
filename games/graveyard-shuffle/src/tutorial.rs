@@ -54,7 +54,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
 
     let dance = room.step(
         format!(
-            "Each monster steps up with its own sound one beat before its move. A low groan is the zombie: {d} dances its drag. A rattle of dry bones is the skeleton: {u} dances its rattle. A dusty moan is the mummy: {p} dances its unwrap. Here, the music pauses for each move and names its key. A thud and a clatter of bones is a stumble: the wrong move, or none. Try dancing {STEPS} moves.",
+            "Each monster calls one beat before its move. A low groan is the zombie: {d}. A rattle of bones is the skeleton: {u}. A dusty moan is the mummy: {p}. For now, the music waits for each move and names its key. Dance {STEPS} moves.",
         ),
         {
             let mut missed = 0;
@@ -75,7 +75,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
 
     let mut before = None;
     let in_time = room.step(
-        "Now try one in time: hit the next move right on its beat before the music pauses for it. A small spooky chime means spot on. A soft dull tick means close: a little early or late.",
+        "Now dance one in time: hit the next move right on its beat. A small spooky chime means spot on.",
         move |f: &Floor, _| {
             let t = f.run.dance.tally();
             let on_beat = t.hits() - t.waited;

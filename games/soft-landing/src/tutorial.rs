@@ -67,7 +67,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
 
     let fall = pad.step(
         format!(
-            "Lesson 1 of 4, the fall. You are hovering {} above the pad. {} starts the descent, then let go and fall freely. The tone rises as you fall faster. A soft ping from the pad below quickens as you get closer.",
+            "Lesson 1 of 4, the fall. You are hovering {} above the pad. {} starts the descent. Then let go and fall. The tone rises as you fall faster.",
             parlor_core::units::length(moon.height),
             sentence_start(&p)
         ),
@@ -82,7 +82,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
 
     let engine = pad.step(
         format!(
-            "Lesson 2 of 4, the engine. {} to fire the thrusters and slow down, then let go as soon as you reach Safe speed. A low roar means the engine is on.",
+            "Lesson 2 of 4, the engine. {} to fire the engine and slow down. Let go when the game says Safe speed.",
             sentence_start(&hold)
         ),
         |d: &Descent, _| {
@@ -124,7 +124,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
     );
     let tap = format!("Each time the game says Too fast, {hold} until Safe speed.");
     let land = pad.step(
-        format!("Lesson 4 of 4, the landing. To land safely, touch down slower than {safe}. Fall freely until you get the Burn now call. A radio click comes before each call. A thud and a creak means you landed safely. A heavy crunch means you came down too fast, and you start again from the top."),
+        format!("Lesson 4 of 4, the landing. To land safely, touch down slower than {safe}. Fall until the game says Burn now."),
         move |d: &Descent, ctx| {
             let f = &d.flight;
             match f.outcome {

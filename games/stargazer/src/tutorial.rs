@@ -40,7 +40,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
 
     let sweep = hill.step(
         format!(
-            "{} and {r} sweep your listening point around the sky 5 degrees at a time, and {u} and {d} raise and lower it. Each step of the point clicks, a little higher in pitch the higher the point is. Stars chime from their side of the sky, louder for a brighter star, and a higher chime is above your point, a lower one below it. {} tells you the next star and how many steps away it is. Move until your point rests on a star.",
+            "{} and {r} move your listening point around the sky, and {u} and {d} raise and lower it. Stars chime from where they are: a higher chime is above you. {} tells you how far the next star is. Move onto a star.",
             sentence_start(&l),
             sentence_start(&h)
         ),
@@ -78,7 +78,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
 
     let guide = hill.step(
         format!(
-            "{} toggles the guide tone, which leads you straight toward the next star. It pulses from the next star's direction, faster as you near it. Try turning it on now.",
+            "{} turns on a guide tone that pulses from the next star, faster as you near it. Turn it on now.",
             sentence_start(&t)
         ),
         // The game has just said "Guide tone on, toward …", so the step
@@ -89,7 +89,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
 
     let trace = hill.step(
         format!(
-            "Every constellation has its stars in order, and the one you need is called next. Land on it and press {p} to trace it. Each traced star plays a note, and the notes climb as the trace goes on. If that star is not next, a not yet sound plays instead. Try tracing one star now."
+            "Land on the star that is called next and press {p} to trace it. Trace one star now."
         ),
         |s: &NightScreen, _| {
             (s.night.traced.values().sum::<usize>() >= 1).then(|| {

@@ -55,7 +55,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let mut been_left = false;
     let lanes = Step::new(
         format!(
-            "The rail has three lanes, and you start in the center. {} shifts left, and {r} shifts right. A magnetic snap means you changed lanes, and the edge sound means you are in an outside lane and cannot shift further. Try shifting left, then all the way to the right.",
+            "You are in the center of three lanes. {} shifts left, and {r} shifts right. Shift left, then all the way to the right.",
             sentence_start(&l)
         ),
         move |ctx, a| {
@@ -117,7 +117,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let ln = Rc::clone(&lane);
     let ln2 = Rc::clone(&lane);
     let flow = Step::new(
-        "That pulse coming on your left is a flow vehicle, and it grows as it gets closer. Flow traffic is friendly, so you want to meet it in its lane. Shift left into its lane.",
+        "That pulse on your left is friendly traffic. Shift left into its lane to meet it.",
         move |ctx, a| {
             let Some(line) = shift(ctx, &ln, a) else {
                 return Reply::Nudge;
@@ -138,7 +138,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let ln2 = Rc::clone(&lane);
     let fast = Step::new(
         format!(
-            "That sound on your right is a fast passer. You get a short warning before it tears past, so jump into its lane or hit the slowdown pulse with {slow}. Try either one now."
+            "That sound on your right is a fast passer. Shift into its lane, or press {slow} for a slowdown pulse."
         ),
         move |ctx, a| {
             const CLEARED: &str = "Cleared. Meet a fast passer in its lane or use a slowdown pulse.";
@@ -166,7 +166,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let hit = Rc::new(Cell::new(0));
     let hit2 = Rc::clone(&hit);
     let debris = Step::new(
-        "That sound straight ahead in your lane is debris. Shift into another lane to steer clear.",
+        "That sound ahead in your lane is debris. Shift into another lane.",
         move |ctx, a| {
             let Some(line) = shift(ctx, &ln, a) else {
                 return Reply::Nudge;
@@ -186,7 +186,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 
     let blockade = Step::new(
         format!(
-            "Last up is a full blockade, the barrier sound across all three lanes, so there is no way around it. During a run, boost on the bright chime, just before impact. Hit boost now with {boost}."
+            "A blockade is ahead, across all three lanes. Press {boost} to boost through it now."
         ),
         |ctx, a| match a {
             ParlorAction::Primary => {

@@ -68,7 +68,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     let names = if touch { "gesture" } else { "key" };
     let dance = room.step(
         format!(
-            "The caller names each step one beat ahead. {} dances left, {r} dances right, and {p} hops. Here, the music pauses at each step and names the {names} for you. A scuff and a thud is a stumble: the wrong step, or none. Try dancing {STEPS} steps.",
+            "The caller names each step. {} dances left, {r} dances right, and {p} hops. For now, the music waits for each step and names the {names}. Dance {STEPS} steps.",
             sentence_start(&l)
         ),
         {
@@ -93,7 +93,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     // Steps judged before this one began do not count toward it.
     let before = Rc::new(Cell::new(Tally::default()));
     let (live_room, at_start) = (room.clone(), Rc::clone(&before));
-    let live_prompt = "Now the tune keeps moving like a real dance, after three count-in beats. Hit each step right on the beat after the call. A small bright chime with your step means spot on, for 3 points. A soft dull tick means close: a little early or late. Dance until you get one spot on.";
+    let live_prompt = "Now the music keeps going. Dance each step right on the beat after its call. A small bright chime means spot on. Get one spot on.";
     // The tune waits while this is said, then counts in, so its first
     // call is not lost under the words.
     let page = format!("{STEPS} steps danced. {live_prompt}");

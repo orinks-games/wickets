@@ -8,7 +8,7 @@ use hearken::text::sentence_start;
 use hearken::{Ctx, InputEvent};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::rules::{Dice, Night, Roll, ONE_ROLLS, SALOON};
+use crate::rules::{Dice, Night, Roll, SALOON};
 use crate::table::TableScreen;
 use crate::ID;
 
@@ -137,7 +137,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     let mut heard = Heard::default();
     let roll = table.step(
         format!(
-            "{p} to call a roll. The cup rattles as the dealer shakes two dice, they tumble onto the felt, and he calls the faces and their sum and puts that sum on the table. Go ahead and call a roll."
+            "{p} to call a roll. The dealer rolls two dice and puts their sum on the table. Call a roll now."
         ),
         move |s: &TableScreen, ctx| {
             let rolled = !s.table.night.history.is_empty();
@@ -149,7 +149,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     let mut heard = Heard::default();
     let bank = table.step(
         format!(
-            "A 1 on either die ends the landing with a dull wooden thud, and everyone still seated loses what the table holds. A chair scrape is a player standing to bank, from their seat. {p} to stay in for another roll and grow the pot, or {then_t} to bank what the table holds and stand until the next landing. On your first night, {then_t} twice to confirm your first bank. Roll once more, then bank."
+            "A 1 on either die loses what the table holds for everyone still seated. {p} to roll again and grow the pot, or {then_t} to bank it and stand. For your first bank, {then_t} twice. Roll once more, then bank."
         ),
         move |s: &TableScreen, ctx| {
             let banked = s.table.night.you().banked.is_some();
@@ -165,9 +165,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     .start(move |_ctx| first.set(false))
     .teaches(&[ParlorAction::Secondary]);
 
-    let one_prompt = format!(
-        "{ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds anytime. You already banked, so wait for the 1."
-    );
+    let one_prompt = format!("You banked, so wait for the 1. {u} gives the odds of rolling one.");
     let wait = speech_secs(&one_prompt);
     let held = table.clone();
     let mut heard = Heard::default();

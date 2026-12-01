@@ -38,7 +38,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
 
     let paddle = pond.step(
         format!(
-            "{} paddles straight ahead toward the first lantern. {}, and use {d} to slow the canoe down. Each lantern rings its bell from where it floats, faster as you get near. Water rushes past the hull louder the faster you go.",
+            "{} paddles straight ahead. {}, and use {d} to slow down. Paddle to the first lantern's bell.",
             sentence_start(&u),
             ctx.keys_or_touch("Hold it to keep moving", "Swipe up and hold to keep moving"),
         ),
@@ -51,7 +51,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
 
     let turn = pond.step(
         format!(
-            "{} and {r} turn the canoe: {}. The second lantern sits off to your right, so turn until it is straight ahead and paddle over to gather it.",
+            "{} and {r} turn the canoe: {}. The next lantern is to your right. Turn until it is straight ahead, and paddle to it.",
             sentence_start(&l),
             ctx.keys_or_touch(
                 "tap to turn a little, or hold to keep turning",
