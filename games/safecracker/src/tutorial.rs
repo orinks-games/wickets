@@ -166,7 +166,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             ParlorAction::Primary => {
                 sound::play(ctx, sound::SPRING);
                 Reply::say(format!(
-                    "That spring means the wheel sprang back: {} is not the number. In a real safe that is a strike, and three strikes jam it. Find the tumbler at {SECRET} first.",
+                    "That spring means the wheel sprang back: {} is not the number. Find the tumbler at {SECRET} first.",
                     dl.get()
                 ))
             }
@@ -180,12 +180,11 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     Lesson::new(
         ID,
         "Safecracker",
-        "You are about to crack a practice safe with one wheel and no clock, so you can get a feel for the dial and how the tumbler drops",
+        "A small safe with one wheel sits in front of you",
     )
     .step(clicks)
     .step(read)
     .step(spins)
     .step(back)
     .step(set)
-    .outro(format!("In a real safe, turning the dial does not read every number out loud, so press {t} whenever you want to check where you are. Real safes have two to five wheels, and later ones bring in false gates and a night guard. A false gate is a hollow, rattling tick at a wrong number: ignore it. When the guard's footsteps stop and his keys jingle, keep still until he walks away. Play starts you on the office lockbox, and Practice dial gives you endless single wheels to warm up on."))
 }

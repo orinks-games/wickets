@@ -92,20 +92,24 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hamlet: Live<HamletScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Status])
     .teaches_keys(&[Key::Return, Key::KpEnter]);
+    let ask = hamlet.step_press(
+        format!(
+            "{} suggests what to do next. Press it now.",
+            sentence_start(&hint)
+        ),
+        ParlorAction::Hint,
+    );
     let quiet = hamlet.clone();
     Lesson::new(
         ID,
         "Larkfield",
-        "Larkfield starts as a quiet river hamlet, and you are its first farmer. Settlers arrive to build a life here, each with a dream to finish. Try the basics in a practice hamlet that is not saved",
+        "Larkfield starts as a quiet river hamlet, and you are its first farmer",
     )
     .step(walk)
     .step(sow)
     .step(water)
     .step(talk)
-    .outro(format!(
-        "Settlers pick their own work based on what they are best at, and each one plays their own instrument while they work. Everyone gathers for supper from the larder at dusk. Crackling and a rung bell mean a fire: follow the sound and throw water on it. A sharp yelp at the hen house is a fox: chase it off. {} suggests what to do next whenever you are not sure.",
-        sentence_start(&hint)
-    ))
+    .step(ask)
     .on_exit(move |ctx| {
         quiet.with_mut(|s| s.silence(ctx));
     })

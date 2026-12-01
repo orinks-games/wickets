@@ -353,7 +353,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
     Lesson::new(
         ID,
         "Nevermore Manor",
-        "The doors of Nevermore Manor have locked behind you. Each floor is a chain of rooms, and solving each room's puzzle unlocks the exit. Try the basics in this safe practice house",
+        "The doors of Nevermore Manor have locked behind you",
     )
     .step(walk)
     .step(status)
@@ -368,8 +368,4 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, house: Live<Haunt>) -> Lesson {
     .step(offering)
     .step(door3)
     .step(shadow)
-    .outro(format!(
-        "Deeper floors bring new dangers, and the house introduces each one the first time you meet it. {} anytime you need a reminder, and choose Play when you are ready to start your descent.",
-        ctx.keys_or_touch("Press F1", "Flick up with two fingers")
-    ))
 }

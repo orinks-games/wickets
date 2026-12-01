@@ -8,7 +8,7 @@ use hearken::text::sentence_start;
 use hearken::{Ctx, InputEvent};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::rules::{Dice, Night, Roll, LANDINGS, ONE_ROLLS, SALOON};
+use crate::rules::{Dice, Night, Roll, ONE_ROLLS, SALOON};
 use crate::table::TableScreen;
 use crate::ID;
 
@@ -129,12 +129,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     let table = table.guard(move |s, ctx, event| guard(s, ctx, event, open.get()));
     let u = ctx.control_name(ParlorAction::Up);
     let k = |a| ctx.control_prompt(a);
-    let (l, p, t, h) = (
-        k(ParlorAction::Left),
-        k(ParlorAction::Primary),
-        k(ParlorAction::Secondary),
-        lower_start(&k(ParlorAction::Hint)),
-    );
+    let (p, t) = (k(ParlorAction::Primary), k(ParlorAction::Secondary));
     let then_t = lower_start(&t);
 
     // Each step ends once the dealer has said his piece and it has been
@@ -195,14 +190,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     Lesson::new(
         ID,
         "Riverboat Dice",
-        format!(
-            "Pull up a chair at a paddle steamer dice table with three fellow passengers. Whoever banks the most over {LANDINGS} landings wins. Try one landing here to get the feel of it"
-        ),
+        "Pull up a chair at a paddle steamer dice table with three fellow passengers",
     )
     .step(roll)
     .step(bank)
     .step(one)
-    .outro(format!(
-        "{l} to check each passenger and their total, or {h} to ask what a careful player would do. Play starts a full night."
-    ))
 }

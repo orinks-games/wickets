@@ -7,7 +7,7 @@ use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Parlor, ParlorAction, Reply, Step};
 
-use crate::rules::{bell_words, row_words, Answer, Cue, Peal, Ringer, Rules, PLAIN};
+use crate::rules::{bell_words, row_words, Answer, Cue, Peal, Ringer, Rules};
 use crate::sound;
 use crate::ID;
 
@@ -134,7 +134,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let pl = Rc::clone(&peal);
     let places = Step::new(
         format!(
-            "{} and {r} move between the places in your guess, called a row. This practice row has 2 places. Move over to place 2.",
+            "{} and {r} move between the places in your guess, called a row. This row has 2 places. Move over to place 2.",
             sentence_start(&l)
         ),
         move |ctx, a| {
@@ -185,7 +185,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let p_name = p.clone();
     let solve = Step::new(
         format!(
-            "Now solve the peal. Change bells, move between places, and ring your row until both bells are in place. {} says your row, and {rep} reads back every row you have rung so far. When every bell rings out three times, the peal is found.",
+            "Now solve the peal: work out which bells belong in it, in order. Change bells, move between places, and ring your row until both bells are in place. {} says your row, and {rep} reads back every row you have rung so far. When every bell rings out three times, the peal is found.",
             sentence_start(&k(ParlorAction::Status))
         ),
         move |ctx, a| {
@@ -228,18 +228,12 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     Lesson::new(
         ID,
         "Belfry",
-        "The old bell ringer left a secret sequence of bells, called a peal. Your job is to work out which bells belong in it and put them in order. Ring a guess, and the apprentice answers with clues. Start with a quick 2-bell practice peal.",
+        "The old bell ringer left a secret sequence of bells, called a peal.",
     )
     .step(bells)
     .step(places)
     .step(first_ring)
     .step(solve)
-    .outro(format!(
-        "Plain is a good mode to try first. You have {rows} rows to find {places} bells chosen from {bells}, and no bell repeats. In Village, the same bell can appear more than once. Open Help any time to read about hints and scoring.",
-        rows = PLAIN.rows,
-        places = PLAIN.places,
-        bells = PLAIN.bells
-    ))
 }
 
 /// The answer to a row in the last step: the peal found ends the lesson.

@@ -72,16 +72,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pools: Live<OutingScreen>) -> Lesson {
     Lesson::new(
         ID,
         "Tide Pools",
-        "The tide is out and rock pools stretch along the shore in front of you. Practice leaning in and gathering creatures here with no tide to rush you",
+        "The tide is out and rock pools stretch along the shore in front of you",
     )
     .step(lean)
     .step(gather)
     .step(shy)
-    .outro(format!(
-        "On a real trip, you gather until the tide comes back in, and everything you find comes home to your aquarium. These practice creatures stay in their pools. {}",
-        ctx.keys_or_touch(
-            "Press F1 anytime for the rest of the controls.",
-            "Flick up with two fingers anytime for the rest of the controls.",
-        )
-    ))
 }

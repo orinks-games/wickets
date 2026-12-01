@@ -58,10 +58,7 @@ fn a_first_visit_starts_on_the_tutorial() {
         ]
     );
     h.press(Key::Return);
-    assert!(spoke(
-        &h,
-        "You are on the floor at the village ceili, where the caller shouts each move a beat ahead of the music."
-    ));
+    assert!(spoke(&h, "You are on the floor at the village ceili."));
     assert_eq!(h.app.top_name(), "lesson");
 }
 
@@ -112,7 +109,7 @@ fn the_tutorial_teaches_in_the_practice_room() {
     assert!(spoke(&h, "Spot on: 3 points."));
     assert!(!spoke(&h, "Missed."), "no call is lost under the line");
     assert!(
-        spoke(&h, "Tutorial done. Before any dance starts, press H to preview every step with its call. Choose Play on the title when you are ready for the first set."),
+        spoke(&h, "Tutorial done. Enter to continue."),
         "{:?}",
         &h.spoken()[h.spoken().len().saturating_sub(8)..]
     );

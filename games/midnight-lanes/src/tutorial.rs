@@ -57,7 +57,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b = Rc::clone(&ball);
     let stand = Step::new(
         format!(
-            "You are starting on board 20, straight in line with the head pin. Rolling dead centre often leaves a split, so angling in from off centre gives you a much better shot at a strike. Use {l} and {r} to step left to board {POCKET_STAND}. Each soft shoe step sounds from where you stand."
+            "You are starting on board 20, straight in line with the head pin. Rolling dead center often leaves a split, so angling in from off center gives you a much better shot at a strike. Use {l} and {r} to step left to board {POCKET_STAND}. Each soft shoe step sounds from where you stand."
         ),
         move |ctx, a| {
             let mut ball = b.borrow_mut();
@@ -190,17 +190,12 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         },
     );
 
-    Lesson::new(
-        ID,
-        NAME,
-        "Lane nine is all yours for ten frames of bowling, two balls a frame. Start by picking your stance and aim",
-    )
-    .step(stand)
-    .step(aim)
-    .step(swing)
-    .step(status)
-    .step(hint)
-    .outro("Knock down all ten pins on the first ball for a strike, or across both balls for a spare. Choose Play for a full game, and check Help anytime for scoring details.")
+    Lesson::new(ID, NAME, "Lane nine is all yours tonight")
+        .step(stand)
+        .step(aim)
+        .step(swing)
+        .step(status)
+        .step(hint)
 }
 
 /// The ball rolls, and the pins fall by the game's own pin model.
@@ -236,7 +231,7 @@ fn bowl(ctx: &mut Ctx<Parlor>, ball: &mut Ball, line: Line, release: &str) -> Re
         Reply::done(format!("{release} Strike, all ten pins."))
     } else {
         Reply::done(format!(
-            "{release} {} down. In a game, your second ball goes at the pins left.",
+            "{release} {} down.",
             sentence_start(&pins_words(down))
         ))
     }

@@ -51,10 +51,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         k(ParlorAction::Right),
         k(ParlorAction::Primary),
     );
-    let (pp, hh) = (
-        press(ctx, ParlorAction::Primary),
-        sentence_start(&press(ctx, ParlorAction::Hint)),
-    );
+    let pp = press(ctx, ParlorAction::Primary);
 
     let begin = kitchen
         .step(
@@ -96,12 +93,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
     Lesson::new(
         ID,
         "Harvest Feast",
-        "It is Thanksgiving, and you are running a kitchen with up to five cooking stations in an arc in front of you. Start with a single saucepan to get the hang of it",
+        "It is Thanksgiving, and you are running the kitchen",
     )
     .step(begin)
     .step(start)
     .step(tend)
-    .outro(format!(
-        "Later courses bring in more stations, and you move between them with {l} and {r}. {hh} anytime to find out what needs you most. Choose Play to start course 1."
-    ))
 }

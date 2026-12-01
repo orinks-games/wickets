@@ -70,9 +70,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, wire: Live<RunScreen>) -> Lesson {
     Lesson::new(
         ID,
         "Tightrope",
-        "You are stepping out onto a wire strung between rooftops, high above the city. Start out on a low practice wire over the garden",
+        "You are stepping out onto a low wire strung over the garden",
     )
     .step(steps)
     .step(across)
-    .outro("Long wires sway the hardest near mid-span. You can walk this practice wire again any time from the title menu.")
 }

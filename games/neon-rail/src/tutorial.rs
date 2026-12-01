@@ -209,7 +209,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     Lesson::new(
         ID,
         "Neon Rail",
-        "You are piloting a stolen combat skimmer through the dead transit lines of Black Sky City. Try out the controls here before the rail starts moving",
+        "You are piloting a stolen combat skimmer through the dead transit lines of Black Sky City",
     )
     .step(lanes)
     .step(tools)
@@ -217,5 +217,4 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     .step(fast)
     .step(debris)
     .step(blockade)
-    .outro("Miss too much traffic and network stress climbs, and at 100 the network collapses. Practice run takes you through a guided route that pauses to explain each new kind of traffic, and your first Play run starts there too.")
 }

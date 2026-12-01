@@ -99,17 +99,21 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Primary]);
 
+    let status = hill.step_press(
+        format!(
+            "{} reports where your point is. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
+
     Lesson::new(
         ID,
         "Stargazer",
-        "You are lying back on a dark hilltop under the night sky with no clock to worry about. Try out the basics under tonight's sky",
+        "You are lying back on a dark hilltop under the night sky",
     )
     .step(sweep)
     .step(guide)
     .step(trace)
-    .outro(format!(
-        "The sky follows the real calendar, and more constellations rise as your journal grows. {} reports where your point is, and {}",
-        sentence_start(&s),
-        ctx.keys_or_touch("pressing Enter twice heads home.", "touching and holding twice heads home.")
-    ))
+    .step(status)
 }

@@ -1926,6 +1926,14 @@ msgstr ""
 msgid "{label} on {screen}"
 msgstr ""
 
+#: crates/parlor-core/src/tutorial.rs games/midnight-lanes/src/tutorial.rs
+msgid "Press it now."
+msgstr ""
+
+#: crates/parlor-core/src/tutorial.rs
+msgid "Try it now."
+msgstr ""
+
 #. placeholders: {at}, {of}
 #: crates/parlor-core/src/tutorial.rs
 msgid "Step {at} of {of}"
@@ -7571,74 +7579,32 @@ msgid ""
 "knocks mean nothing to bank, or the cart is not in your lane."
 msgstr ""
 
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/basket-run/src/tutorial.rs
+msgid "{sentence_start} gives your lane and what lands next."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/basket-run/src/tutorial.rs
+msgid "{sentence_start} gives your lane and what lands next. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/basket-run/src/tutorial.rs
+msgid "{sentence_start} gives a hint."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/basket-run/src/tutorial.rs games/winter-wonderland/src/tutorial.rs
+msgid "{sentence_start} gives a hint. Press it now."
+msgstr ""
+
 #: games/basket-run/src/tutorial.rs
 msgid ""
 "It is Easter morning, and eggs are tumbling down from the trees over the "
-"meadow. Catch them in your basket and carry them back to the cart. You will "
-"try it out in the practice lanes first, where nothing costs a basket."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/basket-run/src/tutorial.rs
-msgid ""
-"Golden eggs sparkle with little bells and are worth five regular eggs."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/basket-run/src/tutorial.rs
-msgid ""
-"In a real run, mud clods fall with a low, gloopy wobble and bees dive with "
-"a buzz: step out of their lane."
-msgstr ""
-
-#. placeholders: {control_prompt}, {control_prompt2}
-#: games/basket-run/src/tutorial.rs
-msgid ""
-"In a real run, mud clods fall with a low, gloopy wobble and bees dive with "
-"a buzz: step out of their lane. Golden eggs sparkle with little bells and "
-"are worth five regular eggs. Three wooden knocks mean your basket is full, "
-"and you need to bank before the bell ends the round. {control_prompt} for "
-"your lane and what lands next, and again for the clock. {control_prompt2} "
-"whenever you want a hint."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/basket-run/src/tutorial.rs
-msgid ""
-"Three wooden knocks mean your basket is full, and you need to bank before "
-"the bell ends the round."
-msgstr ""
-
-#. placeholders: {control_prompt2}
-#. one sentence of a longer line
-#: games/basket-run/src/tutorial.rs
-msgid "{control_prompt2} whenever you want a hint."
-msgstr ""
-
-#. placeholders: {control_prompt}
-#. one sentence of a longer line
-#: games/basket-run/src/tutorial.rs
-msgid ""
-"{control_prompt} for your lane and what lands next, and again for the clock."
-msgstr ""
-
-#. placeholders: {sentence_start}, {h}
-#: games/basket-run/src/tutorial.rs
-msgid ""
-"In a real run, mud clods fall with a low, gloopy wobble and bees dive with "
-"a buzz: step out of their lane. Golden eggs sparkle with little bells and "
-"are worth five regular eggs. Three wooden knocks mean your basket is full, "
-"and you need to bank before the bell ends the round. Press {sentence_start} "
-"for your lane and what lands next, press it again for the clock, and press "
-"{h} whenever you want a hint."
-msgstr ""
-
-#. placeholders: {sentence_start}, {h}
-#. one sentence of a longer line
-#: games/basket-run/src/tutorial.rs
-msgid ""
-"Press {sentence_start} for your lane and what lands next, press it again "
-"for the clock, and press {h} whenever you want a hint."
+"meadow"
 msgstr ""
 
 #: games/belfry/help.md
@@ -9525,7 +9491,7 @@ msgstr ""
 
 #. one sentence of a longer line
 #: games/belfry/src/tutorial.rs
-msgid "This practice row has 2 places."
+msgid "This row has 2 places."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}
@@ -9540,7 +9506,7 @@ msgstr ""
 #: games/belfry/src/tutorial.rs
 msgid ""
 "{sentence_start} and {r} move between the places in your guess, called a "
-"row. This practice row has 2 places. Move over to place 2."
+"row. This row has 2 places. Move over to place 2."
 msgstr ""
 
 #. one sentence of a longer line
@@ -9589,16 +9555,16 @@ msgstr ""
 
 #. one sentence of a longer line
 #: games/belfry/src/tutorial.rs
-msgid "Now solve the peal."
+msgid "Now solve the peal: work out which bells belong in it, in order."
 msgstr ""
 
 #. placeholders: {sentence_start}, {rep}
 #: games/belfry/src/tutorial.rs
 msgid ""
-"Now solve the peal. Change bells, move between places, and ring your row "
-"until both bells are in place. {sentence_start} says your row, and {rep} "
-"reads back every row you have rung so far. When every bell rings out three "
-"times, the peal is found."
+"Now solve the peal: work out which bells belong in it, in order. Change "
+"bells, move between places, and ring your row until both bells are in "
+"place. {sentence_start} says your row, and {rep} reads back every row you "
+"have rung so far. When every bell rings out three times, the peal is found."
 msgstr ""
 
 #. one sentence of a longer line
@@ -9615,43 +9581,7 @@ msgid ""
 msgstr ""
 
 #: games/belfry/src/tutorial.rs
-msgid ""
-"The old bell ringer left a secret sequence of bells, called a peal. Your "
-"job is to work out which bells belong in it and put them in order. Ring a "
-"guess, and the apprentice answers with clues. Start with a quick 2-bell "
-"practice peal."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/belfry/src/tutorial.rs
-msgid "In Village, the same bell can appear more than once."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/belfry/src/tutorial.rs
-msgid "Open Help any time to read about hints and scoring."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/belfry/src/tutorial.rs
-msgid "Plain is a good mode to try first."
-msgstr ""
-
-#. placeholders: {rows}, {places}, {bells}
-#: games/belfry/src/tutorial.rs
-msgid ""
-"Plain is a good mode to try first. You have {rows} rows to find {places} "
-"bells chosen from {bells}, and no bell repeats. In Village, the same bell "
-"can appear more than once. Open Help any time to read about hints and "
-"scoring."
-msgstr ""
-
-#. placeholders: {rows}, {places}, {bells}
-#. one sentence of a longer line
-#: games/belfry/src/tutorial.rs
-msgid ""
-"You have {rows} rows to find {places} bells chosen from {bells}, and no "
-"bell repeats."
+msgid "The old bell ringer left a secret sequence of bells, called a peal."
 msgstr ""
 
 #. placeholders: {n}
@@ -13457,14 +13387,6 @@ msgstr ""
 msgid "Stay a moment: the chickadee is waiting for you."
 msgstr ""
 
-#: games/birdsong-trail/src/tutorial.rs games/firefly-meadow/src/evening.rs
-msgid "Press"
-msgstr ""
-
-#: games/birdsong-trail/src/tutorial.rs games/tightrope/src/screens.rs
-msgid "press"
-msgstr ""
-
 #. one sentence of a longer line
 #: games/birdsong-trail/src/tutorial.rs
 msgid ""
@@ -13543,40 +13465,7 @@ msgid "On a trail, every bird you befriend goes in your field guide."
 msgstr ""
 
 #: games/birdsong-trail/src/tutorial.rs
-msgid ""
-"Walk a trail at dawn and answer birds' songs to befriend them and fill your "
-"field guide. There is no clock, and you cannot fail. Try it out in the "
-"practice glade."
-msgstr ""
-
-#. placeholders: {p}, {h}
-#. one sentence of a longer line
-#: games/birdsong-trail/src/tutorial.rs
-msgid ""
-"Out on a trail, {p} names the nearest birds around you, and {h} points you "
-"toward the nearest new bird."
-msgstr ""
-
-#. placeholders: {p}, {h}, {home}
-#: games/birdsong-trail/src/tutorial.rs
-msgid ""
-"Out on a trail, {p} names the nearest birds around you, and {h} points you "
-"toward the nearest new bird. Walk to the landmark at the end of the trail "
-"to finish, or {home} twice to head home. The birds change with the real "
-"seasons."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/birdsong-trail/src/tutorial.rs
-msgid "The birds change with the real seasons."
-msgstr ""
-
-#. placeholders: {home}
-#. one sentence of a longer line
-#: games/birdsong-trail/src/tutorial.rs
-msgid ""
-"Walk to the landmark at the end of the trail to finish, or {home} twice to "
-"head home."
+msgid "Walk a trail at dawn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {key}, {key2}
@@ -16306,9 +16195,7 @@ msgstr ""
 #. placeholders: {names}
 #. one sentence of a longer line
 #: games/clover-jig/src/tutorial.rs
-msgid ""
-"In the practice room, the music pauses at each step and names the {names} "
-"for you."
+msgid "Here, the music pauses at each step and names the {names} for you."
 msgstr ""
 
 #. one sentence of a longer line
@@ -16320,9 +16207,9 @@ msgstr ""
 #: games/clover-jig/src/tutorial.rs
 msgid ""
 "The caller names each step one beat ahead. {sentence_start} dances left, "
-"{r} dances right, and {p} hops. In the practice room, the music pauses at "
-"each step and names the {names} for you. A scuff and a thud is a stumble: "
-"the wrong step, or none. Try dancing {STEPS} steps."
+"{r} dances right, and {p} hops. Here, the music pauses at each step and "
+"names the {names} for you. A scuff and a thud is a stumble: the wrong step, "
+"or none. Try dancing {STEPS} steps."
 msgstr ""
 
 #. placeholders: {STEPS}
@@ -16372,44 +16259,7 @@ msgid "Not spot on yet. Dance each step right on the beat after the call."
 msgstr ""
 
 #: games/clover-jig/src/tutorial.rs
-msgid ""
-"You are on the floor at the village ceili, where the caller shouts each "
-"move a beat ahead of the music. You will start in the practice room, where "
-"the tune pauses for every step."
-msgstr ""
-
-#. placeholders: {control_prompt}
-#. one sentence of a longer line
-#: games/clover-jig/src/tutorial.rs
-msgid ""
-"Before any dance starts, {control_prompt} to preview every step with its "
-"call."
-msgstr ""
-
-#. placeholders: {control_prompt}
-#: games/clover-jig/src/tutorial.rs
-msgid ""
-"Before any dance starts, {control_prompt} to preview every step with its "
-"call. Choose Play on the title when you are ready for the first set."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/clover-jig/src/tutorial.rs
-msgid "Choose Play on the title when you are ready for the first set."
-msgstr ""
-
-#. placeholders: {h}
-#. one sentence of a longer line
-#: games/clover-jig/src/tutorial.rs
-msgid ""
-"Before any dance starts, press {h} to preview every step with its call."
-msgstr ""
-
-#. placeholders: {h}
-#: games/clover-jig/src/tutorial.rs
-msgid ""
-"Before any dance starts, press {h} to preview every step with its call. "
-"Choose Play on the title when you are ready for the first set."
+msgid "You are on the floor at the village ceili."
 msgstr ""
 
 #: games/cupids-quiver/help.md
@@ -19058,40 +18908,21 @@ msgid ""
 "A far tap on the roof tiles is a miss. Turn toward the hum and try again."
 msgstr ""
 
-#: games/cupids-quiver/src/tutorial.rs
-msgid ""
-"You are standing on a rooftop at dusk with a bow in hand, while paper "
-"hearts drift across the evening sky. You will start on the practice field, "
-"with endless arrows."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/cupids-quiver/src/tutorial.rs
-msgid ""
-"Choose Play on the title to climb six rooftops, and check Help for the full "
-"scoring rules."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/cupids-quiver/src/tutorial.rs
-msgid ""
-"Hearts arrive in pairs of the same color, so hit both in a row for a "
-"sweetheart pair bonus."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#: games/cupids-quiver/src/tutorial.rs
-msgid ""
-"Hearts arrive in pairs of the same color, so hit both in a row for a "
-"sweetheart pair bonus. {sentence_start} lists everything in the sky. Choose "
-"Play on the title to climb six rooftops, and check Help for the full "
-"scoring rules."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/cupids-quiver/src/tutorial.rs
 msgid "{sentence_start} lists everything in the sky."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/cupids-quiver/src/tutorial.rs
+msgid "{sentence_start} lists everything in the sky. Press it now."
+msgstr ""
+
+#: games/cupids-quiver/src/tutorial.rs
+msgid ""
+"You are standing on a rooftop at dusk with a bow in hand, while paper "
+"hearts drift across the evening sky."
 msgstr ""
 
 #: games/cupids-quiver/src/valentine.rs
@@ -22195,45 +22026,21 @@ msgid ""
 "roll, then rear up as the gong strikes."
 msgstr ""
 
-#: games/dragon-dance/src/tutorial.rs
-msgid ""
-"You are at the head of a long paper dragon in a street parade, and the rest "
-"of the dragon follows wherever you lead. You will warm up on the practice "
-"street first."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/dragon-dance/src/tutorial.rs
-msgid ""
-"A red envelope rustles with little bells as it comes down its lane: step "
-"into that lane to catch it and grow longer."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#: games/dragon-dance/src/tutorial.rs
-msgid ""
-"A red envelope rustles with little bells as it comes down its lane: step "
-"into that lane to catch it and grow longer. Firecrackers fizz and crackle "
-"in their lane: keep your head out of it. {sentence_start} lists what is "
-"coming down the street. Choose Play on the title when you are ready for the "
-"first street."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/dragon-dance/src/tutorial.rs
-msgid "Choose Play on the title when you are ready for the first street."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/dragon-dance/src/tutorial.rs
-msgid ""
-"Firecrackers fizz and crackle in their lane: keep your head out of it."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/dragon-dance/src/tutorial.rs
 msgid "{sentence_start} lists what is coming down the street."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/dragon-dance/src/tutorial.rs
+msgid "{sentence_start} lists what is coming down the street. Press it now."
+msgstr ""
+
+#: games/dragon-dance/src/tutorial.rs
+msgid ""
+"You are at the head of a long paper dragon in a street parade, and the rest "
+"of the dragon follows wherever you lead."
 msgstr ""
 
 #: games/firefly-meadow/help.md
@@ -23244,6 +23051,10 @@ msgstr ""
 
 #: games/firefly-meadow/src/evening.rs games/larkfield/src/rules.rs games/larkfield/src/screen.rs games/rooftop-garden/src/rules.rs hearken/crates/hearken-app/src/bindings/names.rs
 msgid "Enter"
+msgstr ""
+
+#: games/firefly-meadow/src/evening.rs
+msgid "Press"
 msgstr ""
 
 #. one sentence of a longer line
@@ -25236,44 +25047,7 @@ msgid ""
 msgstr ""
 
 #: games/firefly-meadow/src/tutorial.rs
-msgid ""
-"Wander a meadow at dusk and catch blinking fireflies in your jar. Nothing "
-"here can go wrong. Try it out on the practice patch."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/firefly-meadow/src/tutorial.rs
-msgid ""
-"A light tick means one flash answered, and a falling sigh means the blink "
-"ended before you answered them all."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/firefly-meadow/src/tutorial.rs
-msgid "Pick Play to walk the home meadow."
-msgstr ""
-
-#. placeholders: {press}
-#. one sentence of a longer line
-#: games/firefly-meadow/src/tutorial.rs
-msgid ""
-"Some species flash two or three times in a row, so {press} once for every "
-"flash."
-msgstr ""
-
-#. placeholders: {press}
-#: games/firefly-meadow/src/tutorial.rs
-msgid ""
-"Some species flash two or three times in a row, so {press} once for every "
-"flash. A light tick means one flash answered, and a falling sigh means the "
-"blink ended before you answered them all. Your jar holds 6 fireflies, and "
-"named chords are saved in your journal. Pick Play to walk the home meadow."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/firefly-meadow/src/tutorial.rs
-msgid ""
-"Your jar holds 6 fireflies, and named chords are saved in your journal."
+msgid "Wander a meadow at dusk."
 msgstr ""
 
 #: games/fireside-patience/help.md
@@ -27651,14 +27425,7 @@ msgid ""
 msgstr ""
 
 #: games/fireside-patience/src/tutorial.rs
-msgid ""
-"A game of patience by the fire: put all 52 cards on the four foundations by "
-"suit, ace to king. There is no clock, and any move can be taken back. Learn "
-"by playing a whole deal"
-msgstr ""
-
-#: games/fireside-patience/src/tutorial.rs
-msgid "Play deals a new game."
+msgid "A game of patience by the fire. Learn by playing a whole deal"
 msgstr ""
 
 #: games/freewheel/help.md
@@ -33014,44 +32781,35 @@ msgid ""
 msgstr ""
 
 #: games/freewheel/src/tutorial.rs
-msgid ""
-"You are a new bike courier hitting the streets of Courier City. Parked cars "
-"line your right, with the bike lane beside them and the traffic lane beyond "
-"that. Start on a quiet training street and build up your skills one ride at "
-"a time"
+msgid "You are a new bike courier hitting the streets of Courier City"
 msgstr ""
 
 #: games/freewheel/src/tutorial.rs
 msgid "Passed."
 msgstr ""
 
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/freewheel/src/tutorial.rs
-msgid ""
-"You are ready for Downtown, where cars roll up from behind and junctions "
-"call out your turns."
+msgid "{sentence_start} gives the nearest danger, your speed and your lane."
 msgstr ""
 
-#. placeholders: {control_prompt}, {h}
+#. placeholders: {sentence_start}
 #: games/freewheel/src/tutorial.rs
 msgid ""
-"You are ready for Downtown, where cars roll up from behind and junctions "
-"call out your turns. {control_prompt} anytime for the nearest danger, your "
-"speed and your lane, or {h} for advice on the next hazard. You can revisit "
-"these rides anytime under Practice lessons."
+"{sentence_start} gives the nearest danger, your speed and your lane. Press "
+"it now."
 msgstr ""
 
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/freewheel/src/tutorial.rs
-msgid "You can revisit these rides anytime under Practice lessons."
+msgid "{sentence_start} gives advice on the next hazard."
 msgstr ""
 
-#. placeholders: {control_prompt}, {h}
-#. one sentence of a longer line
+#. placeholders: {sentence_start}
 #: games/freewheel/src/tutorial.rs
-msgid ""
-"{control_prompt} anytime for the nearest danger, your speed and your lane, "
-"or {h} for advice on the next hazard."
+msgid "{sentence_start} gives advice on the next hazard. Press it now."
 msgstr ""
 
 #: games/graveyard-shuffle/help.md
@@ -34585,15 +34343,14 @@ msgid ""
 "Each monster steps up with its own sound one beat before its move. A low "
 "groan is the zombie: {d} dances its drag. A rattle of dry bones is the "
 "skeleton: {u} dances its rattle. A dusty moan is the mummy: {p} dances its "
-"unwrap. In the practice room, the music pauses for each move and names its "
-"key. A thud and a clatter of bones is a stumble: the wrong move, or none. "
-"Try dancing {STEPS} moves."
+"unwrap. Here, the music pauses for each move and names its key. A thud and "
+"a clatter of bones is a stumble: the wrong move, or none. Try dancing "
+"{STEPS} moves."
 msgstr ""
 
 #. one sentence of a longer line
 #: games/graveyard-shuffle/src/tutorial.rs
-msgid ""
-"In the practice room, the music pauses for each move and names its key."
+msgid "Here, the music pauses for each move and names its key."
 msgstr ""
 
 #. placeholders: {STEPS}
@@ -34628,33 +34385,7 @@ msgstr ""
 #: games/graveyard-shuffle/src/tutorial.rs
 msgid ""
 "Doctor Volt's monster has sparked a midnight dance craze, and you are "
-"leading the graveyard floor. You will warm up in the practice room first, "
-"where the music pauses for every move."
-msgstr ""
-
-#. placeholders: {press}
-#. one sentence of a longer line
-#: games/graveyard-shuffle/src/tutorial.rs
-msgid ""
-"Before any song starts, {press} to preview every monster and its move."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/graveyard-shuffle/src/tutorial.rs
-msgid "Choose Play on the title when you are ready for the first night."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/graveyard-shuffle/src/tutorial.rs
-msgid "In a real night, the music never stops."
-msgstr ""
-
-#. placeholders: {press}
-#: games/graveyard-shuffle/src/tutorial.rs
-msgid ""
-"In a real night, the music never stops. Before any song starts, {press} to "
-"preview every monster and its move. Choose Play on the title when you are "
-"ready for the first night."
+"leading the graveyard floor."
 msgstr ""
 
 #: games/harvest-feast/help.md
@@ -38284,37 +38015,7 @@ msgid "{grade_of} Cranberry sauce, done, quality {quality}."
 msgstr ""
 
 #: games/harvest-feast/src/tutorial.rs
-msgid ""
-"It is Thanksgiving, and you are running a kitchen with up to five cooking "
-"stations in an arc in front of you. Start with a single saucepan to get the "
-"hang of it"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/harvest-feast/src/tutorial.rs
-msgid "Choose Play to start course 1."
-msgstr ""
-
-#. placeholders: {l}, {r}
-#. one sentence of a longer line
-#: games/harvest-feast/src/tutorial.rs
-msgid ""
-"Later courses bring in more stations, and you move between them with {l} "
-"and {r}."
-msgstr ""
-
-#. placeholders: {l}, {r}, {hh}
-#: games/harvest-feast/src/tutorial.rs
-msgid ""
-"Later courses bring in more stations, and you move between them with {l} "
-"and {r}. {hh} anytime to find out what needs you most. Choose Play to start "
-"course 1."
-msgstr ""
-
-#. placeholders: {hh}
-#. one sentence of a longer line
-#: games/harvest-feast/src/tutorial.rs
-msgid "{hh} anytime to find out what needs you most."
+msgid "It is Thanksgiving, and you are running the kitchen"
 msgstr ""
 
 #: games/haunted-hallways/help.md
@@ -44460,41 +44161,7 @@ msgid "The shadow never follows you out of its room."
 msgstr ""
 
 #: games/haunted-hallways/src/tutorial.rs
-msgid ""
-"The doors of Nevermore Manor have locked behind you. Each floor is a chain "
-"of rooms, and solving each room's puzzle unlocks the exit. Try the basics "
-"in this safe practice house"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/haunted-hallways/src/tutorial.rs
-msgid ""
-"Deeper floors bring new dangers, and the house introduces each one the "
-"first time you meet it."
-msgstr ""
-
-#. placeholders: {keys_or_touch}
-#: games/haunted-hallways/src/tutorial.rs
-msgid ""
-"Deeper floors bring new dangers, and the house introduces each one the "
-"first time you meet it. {keys_or_touch} anytime you need a reminder, and "
-"choose Play when you are ready to start your descent."
-msgstr ""
-
-#. placeholders: {keys_or_touch}
-#. one sentence of a longer line
-#: games/haunted-hallways/src/tutorial.rs
-msgid ""
-"{keys_or_touch} anytime you need a reminder, and choose Play when you are "
-"ready to start your descent."
-msgstr ""
-
-#: games/haunted-hallways/src/tutorial.rs
-msgid "Flick up with two fingers"
-msgstr ""
-
-#: games/haunted-hallways/src/tutorial.rs
-msgid "Press F1"
+msgid "The doors of Nevermore Manor have locked behind you"
 msgstr ""
 
 #: games/haunted-hallways/src/unlocks.rs games/freewheel/help.md
@@ -46659,50 +46326,22 @@ msgid ""
 "is at your current step."
 msgstr ""
 
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/lamplighter/src/tutorial.rs
+msgid "{sentence_start} checks how many lamps are left and your step."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/lamplighter/src/tutorial.rs
+msgid ""
+"{sentence_start} checks how many lamps are left and your step. Press it now."
+msgstr ""
+
 #: games/lamplighter/src/tutorial.rs
 msgid ""
 "The lamps along the Long Hall have gone dark, and Mabel has handed you her "
 "old taper to light them back up"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/lamplighter/src/tutorial.rs
-msgid ""
-"If the taper runs out, Mabel lights you a fresh one so you can always "
-"finish."
-msgstr ""
-
-#. placeholders: {p}
-#. one sentence of a longer line
-#: games/lamplighter/src/tutorial.rs
-msgid ""
-"In the evening round, your taper burns while you work, and {p} lights it to "
-"start."
-msgstr ""
-
-#. placeholders: {p}, {sentence_start}
-#: games/lamplighter/src/tutorial.rs
-msgid ""
-"In the evening round, your taper burns while you work, and {p} lights it to "
-"start. Light every lamp before it burns down and every second left becomes "
-"a bonus point. If the taper runs out, Mabel lights you a fresh one so you "
-"can always finish. {sentence_start} checks how many lamps are left, your "
-"step and your taper time."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/lamplighter/src/tutorial.rs
-msgid ""
-"Light every lamp before it burns down and every second left becomes a bonus "
-"point."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-#: games/lamplighter/src/tutorial.rs
-msgid ""
-"{sentence_start} checks how many lamps are left, your step and your taper "
-"time."
 msgstr ""
 
 #: games/lantern-lake/help.md
@@ -49075,33 +48714,7 @@ msgid "flick to turn a little, or swipe and hold to keep turning"
 msgstr ""
 
 #: games/lantern-lake/src/tutorial.rs
-msgid ""
-"You are out in a canoe on a night lake, gathering drifting lanterns to "
-"build the night's song. There is no timer here, and you can start on the "
-"practice pond to get the feel of paddling"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/lantern-lake/src/tutorial.rs
-msgid ""
-"Frogs and other creatures stay in the same spots all night to serve as your "
-"landmarks, and reeds brushing the canoe mean you have reached the shore."
-msgstr ""
-
-#. placeholders: {keys_or_touch}
-#: games/lantern-lake/src/tutorial.rs
-msgid ""
-"Frogs and other creatures stay in the same spots all night to serve as your "
-"landmarks, and reeds brushing the canoe mean you have reached the shore. "
-"{keys_or_touch}"
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "Press F1 anytime to review your controls."
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "Flick up with two fingers anytime to review your controls."
+msgid "You are out in a canoe on a night lake"
 msgstr ""
 
 #: games/larkfield/help.md
@@ -54703,51 +54316,20 @@ msgid ""
 "A quick chat cheers a settler up, and they will tell you what they want."
 msgstr ""
 
-#: games/larkfield/src/tutorial.rs
-msgid ""
-"Larkfield starts as a quiet river hamlet, and you are its first farmer. "
-"Settlers arrive to build a life here, each with a dream to finish. Try the "
-"basics in a practice hamlet that is not saved"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/larkfield/src/tutorial.rs
-msgid "A sharp yelp at the hen house is a fox: chase it off."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/larkfield/src/tutorial.rs
-msgid ""
-"Crackling and a rung bell mean a fire: follow the sound and throw water on "
-"it."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/larkfield/src/tutorial.rs
-msgid "Everyone gathers for supper from the larder at dusk."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/larkfield/src/tutorial.rs
-msgid ""
-"Settlers pick their own work based on what they are best at, and each one "
-"plays their own instrument while they work."
+msgid "{sentence_start} suggests what to do next."
 msgstr ""
 
 #. placeholders: {sentence_start}
 #: games/larkfield/src/tutorial.rs
-msgid ""
-"Settlers pick their own work based on what they are best at, and each one "
-"plays their own instrument while they work. Everyone gathers for supper "
-"from the larder at dusk. Crackling and a rung bell mean a fire: follow the "
-"sound and throw water on it. A sharp yelp at the hen house is a fox: chase "
-"it off. {sentence_start} suggests what to do next whenever you are not sure."
+msgid "{sentence_start} suggests what to do next. Press it now."
 msgstr ""
 
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
 #: games/larkfield/src/tutorial.rs
-msgid "{sentence_start} suggests what to do next whenever you are not sure."
+msgid ""
+"Larkfield starts as a quiet river hamlet, and you are its first farmer"
 msgstr ""
 
 #: games/liberty-lights/help.md
@@ -55620,7 +55202,7 @@ msgstr ""
 msgid "Opening the Liberty Lights challenge."
 msgstr ""
 
-#: games/liberty-lights/src/controls.rs games/rooftop-garden/src/tutorial.rs hearken/crates/hearken-app/src/touch.rs
+#: games/liberty-lights/src/controls.rs hearken/crates/hearken-app/src/touch.rs
 msgid "Press Enter"
 msgstr ""
 
@@ -57827,16 +57409,7 @@ msgid "Press Enter when you are done launching."
 msgstr ""
 
 #: games/liberty-lights/src/tutorial.rs
-msgid ""
-"You are the director of the Fourth of July fireworks show. Each level plays "
-"a pattern, and you launch it back on beat. Try it out on a single boom"
-msgstr ""
-
-#: games/liberty-lights/src/tutorial.rs
-msgid ""
-"Starting at level 11, fireworks also launch on the left or right. Score 60 "
-"percent or higher to clear a level, and visit the Practice room anytime to "
-"try every firework without scoring."
+msgid "You are the director of the Fourth of July fireworks show"
 msgstr ""
 
 #: games/little-rapids/help.md
@@ -60279,18 +59852,7 @@ msgstr ""
 
 #. one sentence of a longer line
 #: games/little-rapids/src/tutorial.rs
-msgid "A petal is a soft bell that rises in pitch as it floats up to you."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/little-rapids/src/tutorial.rs
-msgid "Steer until it is straight ahead as it reaches you."
-msgstr ""
-
-#. placeholders: {paddle}
-#. one sentence of a longer line
-#: games/little-rapids/src/tutorial.rs
-msgid "{paddle} Lapping water means a bank is close on that side."
+msgid "Launch it now."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -60299,12 +59861,38 @@ msgstr ""
 msgid "{sentence_start} launches your boat."
 msgstr ""
 
-#. placeholders: {sentence_start}, {paddle}
+#. placeholders: {sentence_start}
+#: games/little-rapids/src/tutorial.rs
+msgid "{sentence_start} launches your boat. Launch it now."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/little-rapids/src/tutorial.rs
+msgid "Lapping water means a bank is close on that side."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/little-rapids/src/tutorial.rs
+msgid "Paddle to one side now."
+msgstr ""
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+#: games/little-rapids/src/tutorial.rs
+msgid "{paddle} Lapping water means a bank is close on that side."
+msgstr ""
+
+#. placeholders: {paddle}
 #: games/little-rapids/src/tutorial.rs
 msgid ""
-"{sentence_start} launches your boat. {paddle} Lapping water means a bank is "
-"close on that side. A petal is a soft bell that rises in pitch as it floats "
-"up to you. Steer until it is straight ahead as it reaches you."
+"{paddle} Lapping water means a bank is close on that side. Paddle to one "
+"side now."
+msgstr ""
+
+#: games/little-rapids/src/tutorial.rs
+msgid ""
+"A petal is a soft bell that rises in pitch as it floats up to you. Steer "
+"until it is straight ahead as it reaches you. Catch a petal."
 msgstr ""
 
 #: games/little-rapids/src/tutorial.rs
@@ -60336,32 +59924,15 @@ msgstr ""
 msgid "Clean."
 msgstr ""
 
-#: games/little-rapids/src/tutorial.rs
-msgid ""
-"Sail a paper boat down a winding stream, catching petals and scraps on the "
-"beat. Practice here in slow water where nothing can go wrong"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/little-rapids/src/tutorial.rs
-msgid "A bump is a wooden knock and a splash."
+msgid "{sentence_start} checks your combo and multiplier."
 msgstr ""
 
-#. one sentence of a longer line
+#. placeholders: {sentence_start}
 #: games/little-rapids/src/tutorial.rs
-msgid ""
-"On a real stream, steer clear of stones, with their low gurgle, and the "
-"banks, because a bump resets your combo."
-msgstr ""
-
-#. placeholders: {sentence_start}, {h}
-#: games/little-rapids/src/tutorial.rs
-msgid ""
-"On a real stream, steer clear of stones, with their low gurgle, and the "
-"banks, because a bump resets your combo. A bump is a wooden knock and a "
-"splash. {sentence_start} checks your combo and multiplier, and pressing it "
-"again right away gives your score and progress. {h} tells you where the "
-"current is and what is coming next."
+msgid "{sentence_start} checks your combo and multiplier. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -60370,12 +59941,14 @@ msgstr ""
 msgid "{h} tells you where the current is and what is coming next."
 msgstr ""
 
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
+#. placeholders: {h}
 #: games/little-rapids/src/tutorial.rs
 msgid ""
-"{sentence_start} checks your combo and multiplier, and pressing it again "
-"right away gives your score and progress."
+"{h} tells you where the current is and what is coming next. Press it now."
+msgstr ""
+
+#: games/little-rapids/src/tutorial.rs
+msgid "Sail a paper boat down a winding stream"
 msgstr ""
 
 #: games/midnight-lanes/help.md
@@ -62020,10 +61593,6 @@ msgstr ""
 msgid "Return to the Midnight Lanes title."
 msgstr ""
 
-#: games/midnight-lanes/src/tutorial.rs
-msgid "Press it now."
-msgstr ""
-
 #. one sentence of a longer line
 #: games/midnight-lanes/src/tutorial.rs
 msgid "Each soft shoe step sounds from where you stand."
@@ -62032,7 +61601,7 @@ msgstr ""
 #. one sentence of a longer line
 #: games/midnight-lanes/src/tutorial.rs
 msgid ""
-"Rolling dead centre often leaves a split, so angling in from off centre "
+"Rolling dead center often leaves a split, so angling in from off center "
 "gives you a much better shot at a strike."
 msgstr ""
 
@@ -62051,7 +61620,7 @@ msgstr ""
 #: games/midnight-lanes/src/tutorial.rs
 msgid ""
 "You are starting on board 20, straight in line with the head pin. Rolling "
-"dead centre often leaves a split, so angling in from off centre gives you a "
+"dead center often leaves a split, so angling in from off center gives you a "
 "much better shot at a strike. Use {l} and {r} to step left to board "
 "{POCKET_STAND}. Each soft shoe step sounds from where you stand."
 msgstr ""
@@ -62200,16 +61769,7 @@ msgid "New rack: board {stand}, {aim_words}."
 msgstr ""
 
 #: games/midnight-lanes/src/tutorial.rs
-msgid ""
-"Lane nine is all yours for ten frames of bowling, two balls a frame. Start "
-"by picking your stance and aim"
-msgstr ""
-
-#: games/midnight-lanes/src/tutorial.rs
-msgid ""
-"Knock down all ten pins on the first ball for a strike, or across both "
-"balls for a spare. Choose Play for a full game, and check Help anytime for "
-"scoring details."
+msgid "Lane nine is all yours tonight"
 msgstr ""
 
 #. one sentence of a longer line
@@ -62244,24 +61804,6 @@ msgstr ""
 #. placeholders: {release}
 #: games/midnight-lanes/src/tutorial.rs
 msgid "{release} Strike, all ten pins."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/midnight-lanes/src/tutorial.rs
-msgid "In a game, your second ball goes at the pins left."
-msgstr ""
-
-#. placeholders: {release}, {sentence_start}
-#. one sentence of a longer line
-#: games/midnight-lanes/src/tutorial.rs
-msgid "{release} {sentence_start} down."
-msgstr ""
-
-#. placeholders: {release}, {sentence_start}
-#: games/midnight-lanes/src/tutorial.rs
-msgid ""
-"{release} {sentence_start} down. In a game, your second ball goes at the "
-"pins left."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -68827,14 +68369,7 @@ msgstr ""
 #: games/neon-rail/src/tutorial.rs
 msgid ""
 "You are piloting a stolen combat skimmer through the dead transit lines of "
-"Black Sky City. Try out the controls here before the rail starts moving"
-msgstr ""
-
-#: games/neon-rail/src/tutorial.rs
-msgid ""
-"Miss too much traffic and network stress climbs, and at 100 the network "
-"collapses. Practice run takes you through a guided route that pauses to "
-"explain each new kind of traffic, and your first Play run starts there too."
+"Black Sky City"
 msgstr ""
 
 #: games/pantry-mouse/help.md
@@ -70644,18 +70179,7 @@ msgstr ""
 
 #. one sentence of a longer line
 #: games/pantry-mouse/src/tutorial.rs
-msgid "A quick crunch means you ate one."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/pantry-mouse/src/tutorial.rs
 msgid "A soft tap on the boards is a step, and a dull thud is a wall."
-msgstr ""
-
-#. placeholders: {CRUMBS}
-#. one sentence of a longer line
-#: games/pantry-mouse/src/tutorial.rs
-msgid "Go eat {CRUMBS} crumbs."
 msgstr ""
 
 #. placeholders: {l}, {r}, {u}, {d}
@@ -70664,20 +70188,21 @@ msgstr ""
 msgid "Move one cell at a time with {l}, {r}, {u}, and {d}."
 msgstr ""
 
-#. placeholders: {l}, {r}, {u}, {d}, {sniff}, {h}, {CRUMBS}
+#. placeholders: {l}, {r}, {u}, {d}
 #: games/pantry-mouse/src/tutorial.rs
 msgid ""
 "Move one cell at a time with {l}, {r}, {u}, and {d}. A soft tap on the "
-"boards is a step, and a dull thud is a wall. {sniff} to sniff out the "
-"nearest crumbs: each tiny bright tick is a crumb, from its direction, "
-"nearest first. {h} points toward a safe crumb. A quick crunch means you ate "
-"one. Go eat {CRUMBS} crumbs."
+"boards is a step, and a dull thud is a wall. Take a step now."
 msgstr ""
 
-#. placeholders: {h}
 #. one sentence of a longer line
 #: games/pantry-mouse/src/tutorial.rs
-msgid "{h} points toward a safe crumb."
+msgid "Take a step now."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/pantry-mouse/src/tutorial.rs
+msgid "Sniff now."
 msgstr ""
 
 #. placeholders: {sniff}
@@ -70688,22 +70213,48 @@ msgid ""
 "from its direction, nearest first."
 msgstr ""
 
+#. placeholders: {sniff}
+#: games/pantry-mouse/src/tutorial.rs
+msgid ""
+"{sniff} to sniff out the nearest crumbs: each tiny bright tick is a crumb, "
+"from its direction, nearest first. Sniff now."
+msgstr ""
+
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/pantry-mouse/src/tutorial.rs
-msgid "Clear every crumb to finish a pantry."
+msgid "{sentence_start} points toward a safe crumb."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/pantry-mouse/src/tutorial.rs
+msgid "{sentence_start} points toward a safe crumb. Press it now."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/pantry-mouse/src/tutorial.rs
+msgid "A quick crunch means you ate a crumb."
+msgstr ""
+
+#. placeholders: {CRUMBS}
+#: games/pantry-mouse/src/tutorial.rs
+msgid "A quick crunch means you ate a crumb. Go eat {CRUMBS} crumbs."
+msgstr ""
+
+#. placeholders: {CRUMBS}
+#. one sentence of a longer line
+#: games/pantry-mouse/src/tutorial.rs
+msgid "Go eat {CRUMBS} crumbs."
 msgstr ""
 
 #. placeholders: {CRUMBS}, {CRUMB_POINTS}
-#. one sentence of a longer line
 #: games/pantry-mouse/src/tutorial.rs
 msgid "{CRUMBS} crumbs eaten, worth {CRUMB_POINTS} points each."
 msgstr ""
 
-#. placeholders: {CRUMBS}, {CRUMB_POINTS}
+#. one sentence of a longer line
 #: games/pantry-mouse/src/tutorial.rs
-msgid ""
-"{CRUMBS} crumbs eaten, worth {CRUMB_POINTS} points each. Clear every crumb "
-"to finish a pantry."
+msgid "A pounce and a squeak means a cat caught you."
 msgstr ""
 
 #. one sentence of a longer line
@@ -70716,13 +70267,6 @@ msgstr ""
 msgid ""
 "An indrawn breath means you froze, and a soft breath out means you can move "
 "again."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/pantry-mouse/src/tutorial.rs
-msgid ""
-"In a real run, a pounce and a squeak means you were caught, and it costs a "
-"whisker."
 msgstr ""
 
 #. one sentence of a longer line
@@ -70740,10 +70284,10 @@ msgstr ""
 msgid ""
 "Track the cat as it prowls nearby. The ginger cat has a bell on its collar, "
 "and the tabby pads softly. A short rising meow from the cat's side means it "
-"is within 2 steps. In a real run, a pounce and a squeak means you were "
-"caught, and it costs a whisker. {freeze_now} to freeze in place for 3 "
-"seconds so the nearest cat loses your scent. An indrawn breath means you "
-"froze, and a soft breath out means you can move again. Try freezing now."
+"is within 2 steps. A pounce and a squeak means a cat caught you. "
+"{freeze_now} to freeze in place for 3 seconds so the nearest cat loses your "
+"scent. An indrawn breath means you froze, and a soft breath out means you "
+"can move again. Try freezing now."
 msgstr ""
 
 #. one sentence of a longer line
@@ -70759,31 +70303,19 @@ msgid ""
 "scent."
 msgstr ""
 
-#: games/pantry-mouse/src/tutorial.rs
-msgid ""
-"You are a mouse sneaking through a farmhouse pantry at night, hunting for "
-"crumbs while keeping out of the cats' reach. Try the practice pantry first, "
-"where getting caught costs nothing"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/pantry-mouse/src/tutorial.rs
-msgid ""
-"The ginger cat chases straight after you, while the tabby wanders until you "
-"get close."
+msgid "{sentence_start} tells you where every cat is."
 msgstr ""
 
-#. placeholders: {check}
+#. placeholders: {sentence_start}
 #: games/pantry-mouse/src/tutorial.rs
-msgid ""
-"The ginger cat chases straight after you, while the tabby wanders until you "
-"get close. {check} whenever you want to check where every cat is."
+msgid "{sentence_start} tells you where every cat is. Press it now."
 msgstr ""
 
-#. placeholders: {check}
-#. one sentence of a longer line
 #: games/pantry-mouse/src/tutorial.rs
-msgid "{check} whenever you want to check where every cat is."
+msgid "You are a mouse sneaking through a farmhouse pantry at night"
 msgstr ""
 
 #: games/riverboat-dice/help.md
@@ -72775,49 +72307,9 @@ msgstr ""
 msgid "Your banked {kept} is safe."
 msgstr ""
 
-#. one sentence of a longer line
 #: games/riverboat-dice/src/tutorial.rs
 msgid ""
-"Pull up a chair at a paddle steamer dice table with three fellow passengers."
-msgstr ""
-
-#. placeholders: {LANDINGS}
-#: games/riverboat-dice/src/tutorial.rs
-msgid ""
-"Pull up a chair at a paddle steamer dice table with three fellow "
-"passengers. Whoever banks the most over {LANDINGS} landings wins. Try one "
-"landing here to get the feel of it"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/riverboat-dice/src/tutorial.rs
-msgid "Try one landing here to get the feel of it"
-msgstr ""
-
-#. placeholders: {LANDINGS}
-#. one sentence of a longer line
-#: games/riverboat-dice/src/tutorial.rs
-msgid "Whoever banks the most over {LANDINGS} landings wins."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/riverboat-dice/src/tutorial.rs
-msgid "Play starts a full night."
-msgstr ""
-
-#. placeholders: {l}, {h}
-#. one sentence of a longer line
-#: games/riverboat-dice/src/tutorial.rs
-msgid ""
-"{l} to check each passenger and their total, or {h} to ask what a careful "
-"player would do."
-msgstr ""
-
-#. placeholders: {l}, {h}
-#: games/riverboat-dice/src/tutorial.rs
-msgid ""
-"{l} to check each passenger and their total, or {h} to ask what a careful "
-"player would do. Play starts a full night."
+"Pull up a chair at a paddle steamer dice table with three fellow passengers"
 msgstr ""
 
 #: games/rooftop-garden/help.md
@@ -76774,10 +76266,6 @@ msgstr ""
 msgid "pick a seed with {u} and {d}, and press Enter to plant it"
 msgstr ""
 
-#: games/rooftop-garden/src/tutorial.rs
-msgid "Touch and hold"
-msgstr ""
-
 #. one sentence of a longer line
 #: games/rooftop-garden/src/tutorial.rs
 msgid ""
@@ -76867,40 +76355,30 @@ msgid ""
 "{press_t} to pick them off."
 msgstr ""
 
-#: games/rooftop-garden/src/tutorial.rs
-msgid ""
-"Turn a city rooftop into a garden whose plants play music together. Learn "
-"how to plant seeds, water soil, and pick off pests in this practice garden"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/rooftop-garden/src/tutorial.rs
-msgid ""
-"Harvesting beside a different blooming or ripe plant can cross them into "
-"new seeds."
+msgid "{sentence_start} checks what needs you."
 msgstr ""
 
-#. placeholders: {press_t}
+#. placeholders: {sentence_start}
+#: games/rooftop-garden/src/tutorial.rs
+msgid "{sentence_start} checks what needs you. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/rooftop-garden/src/tutorial.rs
-msgid "When a plant ripens, it sparkles: {press_t} to harvest it."
+msgid "{sentence_start} points to the nearest job."
 msgstr ""
 
-#. placeholders: {press_t}, {bench}, {s}, {h}
+#. placeholders: {sentence_start}
 #: games/rooftop-garden/src/tutorial.rs
-msgid ""
-"When a plant ripens, it sparkles: {press_t} to harvest it. Harvesting "
-"beside a different blooming or ripe plant can cross them into new seeds. "
-"{bench} to sit on the bench and pass time faster, {s} to check what needs "
-"you, or {h} to point to the nearest job."
+msgid "{sentence_start} points to the nearest job. Press it now."
 msgstr ""
 
-#. placeholders: {bench}, {s}, {h}
-#. one sentence of a longer line
 #: games/rooftop-garden/src/tutorial.rs
-msgid ""
-"{bench} to sit on the bench and pass time faster, {s} to check what needs "
-"you, or {h} to point to the nearest job."
+msgid "Turn a city rooftop into a garden whose plants play music together"
 msgstr ""
 
 #: games/safecracker/help.md
@@ -80211,11 +79689,6 @@ msgstr ""
 msgid "Find the tumbler at {SECRET} first."
 msgstr ""
 
-#. one sentence of a longer line
-#: games/safecracker/src/tutorial.rs
-msgid "In a real safe that is a strike, and three strikes jam it."
-msgstr ""
-
 #. placeholders: {get}
 #. one sentence of a longer line
 #: games/safecracker/src/tutorial.rs
@@ -80225,62 +79698,12 @@ msgstr ""
 #. placeholders: {get}, {SECRET}
 #: games/safecracker/src/tutorial.rs
 msgid ""
-"That spring means the wheel sprang back: {get} is not the number. In a real "
-"safe that is a strike, and three strikes jam it. Find the tumbler at "
-"{SECRET} first."
+"That spring means the wheel sprang back: {get} is not the number. Find the "
+"tumbler at {SECRET} first."
 msgstr ""
 
 #: games/safecracker/src/tutorial.rs
-msgid ""
-"You are about to crack a practice safe with one wheel and no clock, so you "
-"can get a feel for the dial and how the tumbler drops"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/safecracker/src/tutorial.rs
-msgid ""
-"A false gate is a hollow, rattling tick at a wrong number: ignore it."
-msgstr ""
-
-#. placeholders: {t}
-#. one sentence of a longer line
-#: games/safecracker/src/tutorial.rs
-msgid ""
-"In a real safe, turning the dial does not read every number out loud, so "
-"press {t} whenever you want to check where you are."
-msgstr ""
-
-#. placeholders: {t}
-#: games/safecracker/src/tutorial.rs
-msgid ""
-"In a real safe, turning the dial does not read every number out loud, so "
-"press {t} whenever you want to check where you are. Real safes have two to "
-"five wheels, and later ones bring in false gates and a night guard. A false "
-"gate is a hollow, rattling tick at a wrong number: ignore it. When the "
-"guard's footsteps stop and his keys jingle, keep still until he walks away. "
-"Play starts you on the office lockbox, and Practice dial gives you endless "
-"single wheels to warm up on."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/safecracker/src/tutorial.rs
-msgid ""
-"Play starts you on the office lockbox, and Practice dial gives you endless "
-"single wheels to warm up on."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/safecracker/src/tutorial.rs
-msgid ""
-"Real safes have two to five wheels, and later ones bring in false gates and "
-"a night guard."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/safecracker/src/tutorial.rs
-msgid ""
-"When the guard's footsteps stop and his keys jingle, keep still until he "
-"walks away."
+msgid "A small safe with one wheel sits in front of you"
 msgstr ""
 
 #: games/signal-box/help.md
@@ -81782,25 +81205,24 @@ msgstr ""
 msgid "Match each dispatcher call with its {key}."
 msgstr ""
 
+#. placeholders: {TRAINS}
 #. one sentence of a longer line
 #: games/signal-box/src/tutorial.rs
-msgid "Now you are in the practice room, where there is no clock."
+msgid "Send {TRAINS} trains through."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/signal-box/src/tutorial.rs
+msgid "There is no clock yet."
 msgstr ""
 
 #. placeholders: {sentence_start}, {key}, {sentence_start2}, {TRAINS}
 #: games/signal-box/src/tutorial.rs
 msgid ""
-"Now you are in the practice room, where there is no clock. {sentence_start} "
-"opens the line. Match each dispatcher call with its {key}. A rush from left "
-"to right means your answer was right and the train is through. "
-"{sentence_start2} repeats the call whenever you need it. Send {TRAINS} "
-"trains through."
-msgstr ""
-
-#. placeholders: {TRAINS}
-#. one sentence of a longer line
-#: games/signal-box/src/tutorial.rs
-msgid "Send {TRAINS} trains through."
+"There is no clock yet. {sentence_start} opens the line. Match each "
+"dispatcher call with its {key}. A rush from left to right means your answer "
+"was right and the train is through. {sentence_start2} repeats the call "
+"whenever you need it. Send {TRAINS} trains through."
 msgstr ""
 
 #. placeholders: {sentence_start2}
@@ -81835,16 +81257,16 @@ msgstr ""
 
 #. one sentence of a longer line
 #: games/signal-box/src/tutorial.rs
-msgid "Now on the clock, like a real shift."
+msgid "Now the clock runs."
 msgstr ""
 
 #. placeholders: {sentence_start}, {TIMED_TRAINS}
 #: games/signal-box/src/tutorial.rs
 msgid ""
-"Now on the clock, like a real shift. A dry, quiet tick keeps the tempo, and "
-"it quickens as the time to answer shrinks. Answer each call before its time "
-"runs out. A long squeal and a crash means a wrong or late answer derailed "
-"the train, and the shift starts over. {sentence_start} opens the line. Send "
+"Now the clock runs. A dry, quiet tick keeps the tempo, and it quickens as "
+"the time to answer shrinks. Answer each call before its time runs out. A "
+"long squeal and a crash means a wrong or late answer derailed the train, "
+"and the shift starts over. {sentence_start} opens the line. Send "
 "{TIMED_TRAINS} trains through."
 msgstr ""
 
@@ -81859,37 +81281,19 @@ msgstr ""
 msgid "{TIMED_TRAINS} trains through."
 msgstr ""
 
-#: games/signal-box/src/tutorial.rs
-msgid ""
-"You are working the night shift in a country junction signal box, throwing "
-"levers and ringing back before each train reaches the points"
-msgstr ""
-
-#. placeholders: {window_words}
-#. one sentence of a longer line
-#: games/signal-box/src/tutorial.rs
-msgid ""
-"On a real shift, each call has a time window, starting at {window_words} "
-"and shrinking as more trains pass."
-msgstr ""
-
-#. placeholders: {window_words}, {sentence_start}
-#: games/signal-box/src/tutorial.rs
-msgid ""
-"On a real shift, each call has a time window, starting at {window_words} "
-"and shrinking as more trains pass. One wrong or late move derails the train "
-"and ends the shift. {sentence_start} reads your shift status and score."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/signal-box/src/tutorial.rs
-msgid "One wrong or late move derails the train and ends the shift."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/signal-box/src/tutorial.rs
 msgid "{sentence_start} reads your shift status and score."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/signal-box/src/tutorial.rs
+msgid "{sentence_start} reads your shift status and score. Press it now."
+msgstr ""
+
+#: games/signal-box/src/tutorial.rs
+msgid "You are working the night shift in a country junction signal box"
 msgstr ""
 
 #: games/slow-kettle/help.md
@@ -86014,11 +85418,6 @@ msgstr ""
 msgid "The leaves steeped so long they came out on their own. Very strong."
 msgstr ""
 
-#. one sentence of a longer line
-#: games/slow-kettle/src/tutorial.rs
-msgid "Try it now."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/slow-kettle/src/tutorial.rs
@@ -86036,48 +85435,7 @@ msgstr ""
 
 #: games/slow-kettle/src/tutorial.rs
 msgid ""
-"You run a small tea house at your own pace, where every cup is welcome. "
-"Brew a cup of Sencha to get the feel of the counter"
-msgstr ""
-
-#. placeholders: {t}
-#. one sentence of a longer line
-#: games/slow-kettle/src/tutorial.rs
-msgid ""
-"During a steep, the clock ticks each second and calls out every 5 seconds, "
-"so {t} checks the steam until you buy the sand timer."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/slow-kettle/src/tutorial.rs
-msgid ""
-"In the tea house, a small brass bell means a guest came in, and they say "
-"what they want."
-msgstr ""
-
-#. placeholders: {t}
-#: games/slow-kettle/src/tutorial.rs
-msgid ""
-"In the tea house, a small brass bell means a guest came in, and they say "
-"what they want. Three warm rising notes mean a perfect cup, two a lovely "
-"cup, and one soft note a kind cup. During a steep, the clock ticks each "
-"second and calls out every 5 seconds, so {t} checks the steam until you buy "
-"the sand timer. Play opens the doors for an afternoon, and Practice brewing "
-"lets you try any tea on your shelf."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/slow-kettle/src/tutorial.rs
-msgid ""
-"Play opens the doors for an afternoon, and Practice brewing lets you try "
-"any tea on your shelf."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/slow-kettle/src/tutorial.rs
-msgid ""
-"Three warm rising notes mean a perfect cup, two a lovely cup, and one soft "
-"note a kind cup."
+"You run a small tea house at your own pace, where every cup is welcome"
 msgstr ""
 
 #: games/snowfall-skate/help.md
@@ -88303,22 +87661,7 @@ msgstr ""
 
 #. one sentence of a longer line
 #: games/snowfall-skate/src/tutorial.rs
-msgid ""
-"A bright chime means you took it, and a low falling note behind you means "
-"you missed it."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/snowfall-skate/src/tutorial.rs
-msgid "Line up in its lane as it reaches you to take it."
-msgstr ""
-
-#. placeholders: {lean}
-#. one sentence of a longer line
-#: games/snowfall-skate/src/tutorial.rs
-msgid ""
-"{lean} A lantern lights ahead of you with a soft bell in its lane, and a "
-"crackling flame comes toward you."
+msgid "Push off now."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -88327,13 +87670,27 @@ msgstr ""
 msgid "{sentence_start} pushes off onto the ice."
 msgstr ""
 
-#. placeholders: {sentence_start}, {lean}
+#. placeholders: {sentence_start}
+#: games/snowfall-skate/src/tutorial.rs
+msgid "{sentence_start} pushes off onto the ice. Push off now."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/snowfall-skate/src/tutorial.rs
+msgid "Lean into another lane now."
+msgstr ""
+
+#. placeholders: {lean}
+#: games/snowfall-skate/src/tutorial.rs
+msgid "{lean} Lean into another lane now."
+msgstr ""
+
 #: games/snowfall-skate/src/tutorial.rs
 msgid ""
-"{sentence_start} pushes off onto the ice. {lean} A lantern lights ahead of "
-"you with a soft bell in its lane, and a crackling flame comes toward you. "
-"Line up in its lane as it reaches you to take it. A bright chime means you "
-"took it, and a low falling note behind you means you missed it."
+"A lantern lights ahead of you with a soft bell in its lane, and a crackling "
+"flame comes toward you. Line up in its lane as it reaches you to take it. A "
+"bright chime means you took it, and a low falling note behind you means you "
+"missed it. Take a lantern."
 msgstr ""
 
 #: games/snowfall-skate/src/tutorial.rs
@@ -88425,35 +87782,19 @@ msgstr ""
 msgid "Landed."
 msgstr ""
 
-#: games/snowfall-skate/src/tutorial.rs
-msgid ""
-"Glide across a frozen pond at night, catching lanterns as they light ahead "
-"of you. Practice here with no snow and no score"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/snowfall-skate/src/tutorial.rs
 msgid ""
-"On a real pond, snow settles as you skate and ends the night once it covers "
-"the ice, while each lantern sweeps part of the ice clear."
+"{sentence_start} checks nearby hazards, the next lantern, and your spot on "
+"the ice."
 msgstr ""
 
-#. placeholders: {sentence_start}, {h}
+#. placeholders: {sentence_start}
 #: games/snowfall-skate/src/tutorial.rs
 msgid ""
-"On a real pond, snow settles as you skate and ends the night once it covers "
-"the ice, while each lantern sweeps part of the ice clear. Watch for thin "
-"ice on later ponds too: ice creaking and ticking comes toward you, so lean "
-"out of its way. {sentence_start} checks nearby hazards, the next lantern, "
-"and your spot on the ice, and pressing it again gives your score, line, and "
-"snow depth. {h} tells you which way to lean."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/snowfall-skate/src/tutorial.rs
-msgid ""
-"Watch for thin ice on later ponds too: ice creaking and ticking comes "
-"toward you, so lean out of its way."
+"{sentence_start} checks nearby hazards, the next lantern, and your spot on "
+"the ice. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -88462,12 +87803,17 @@ msgstr ""
 msgid "{h} tells you which way to lean."
 msgstr ""
 
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
+#. placeholders: {h}
 #: games/snowfall-skate/src/tutorial.rs
-msgid ""
-"{sentence_start} checks nearby hazards, the next lantern, and your spot on "
-"the ice, and pressing it again gives your score, line, and snow depth."
+msgid "{h} tells you which way to lean. Press it now."
+msgstr ""
+
+#: games/snowfall-skate/src/tutorial.rs
+msgid "Glide across a frozen pond at night"
+msgstr ""
+
+#: games/snowfall-skate/src/tutorial.rs
+msgid "Choose Play when you are ready."
 msgstr ""
 
 #: games/soft-landing/help.md
@@ -90499,12 +89845,46 @@ msgstr ""
 msgid "Each time the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
+#. one sentence of a longer line
 #: games/soft-landing/src/tutorial.rs
 msgid ""
-"Lesson 4 of 4, the landing. Fall freely until you get the Burn now call. A "
-"radio click comes before each call. A thud and a creak means you landed "
-"safely. A heavy crunch means you came down too fast, and you start again "
-"from the top."
+"A heavy crunch means you came down too fast, and you start again from the "
+"top."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/soft-landing/src/tutorial.rs
+msgid "A radio click comes before each call."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/soft-landing/src/tutorial.rs
+msgid "A thud and a creak means you landed safely."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/soft-landing/src/tutorial.rs
+msgid "Fall freely until you get the Burn now call."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/soft-landing/src/tutorial.rs
+msgid "Lesson 4 of 4, the landing."
+msgstr ""
+
+#. placeholders: {safe}
+#: games/soft-landing/src/tutorial.rs
+msgid ""
+"Lesson 4 of 4, the landing. To land safely, touch down slower than {safe}. "
+"Fall freely until you get the Burn now call. A radio click comes before "
+"each call. A thud and a creak means you landed safely. A heavy crunch means "
+"you came down too fast, and you start again from the top."
+msgstr ""
+
+#. placeholders: {safe}
+#. one sentence of a longer line
+#: games/soft-landing/src/tutorial.rs
+msgid "To land safely, touch down slower than {safe}."
 msgstr ""
 
 #. placeholders: {speed_words}
@@ -90516,47 +89896,30 @@ msgstr ""
 msgid "landed"
 msgstr ""
 
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/soft-landing/src/tutorial.rs
-msgid ""
-"These four quick lessons on the practice pad give you endless fuel to get "
-"the feel of the lander"
+msgid "{sentence_start} reports your height, speed, and fuel."
 msgstr ""
 
-#. placeholders: {safe}
+#. placeholders: {sentence_start}
+#: games/soft-landing/src/tutorial.rs
+msgid "{sentence_start} reports your height, speed, and fuel. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/soft-landing/src/tutorial.rs
-msgid "To land safely, touch down slower than {safe}."
+msgid "{sentence_start} requests an immediate call-out."
 msgstr ""
 
-#. placeholders: {safe}
+#. placeholders: {sentence_start}
 #: games/soft-landing/src/tutorial.rs
-msgid ""
-"To land safely, touch down slower than {safe}. These four quick lessons on "
-"the practice pad give you endless fuel to get the feel of the lander"
+msgid "{sentence_start} requests an immediate call-out. Press it now."
 msgstr ""
 
-#. one sentence of a longer line
 #: games/soft-landing/src/tutorial.rs
-msgid ""
-"On a real moon your fuel tank is tight, so fall freely first and save your "
-"burn for the approach."
-msgstr ""
-
-#. placeholders: {sentence_start}, {sentence_start2}
-#: games/soft-landing/src/tutorial.rs
-msgid ""
-"On a real moon your fuel tank is tight, so fall freely first and save your "
-"burn for the approach. {sentence_start} reports your height, speed, and "
-"fuel, and {sentence_start2} requests an immediate call-out."
-msgstr ""
-
-#. placeholders: {sentence_start}, {sentence_start2}
-#. one sentence of a longer line
-#: games/soft-landing/src/tutorial.rs
-msgid ""
-"{sentence_start} reports your height, speed, and fuel, and "
-"{sentence_start2} requests an immediate call-out."
+msgid "You are at the controls of a small lander above the landing pad"
 msgstr ""
 
 #: games/sonar-dive/help.md
@@ -93066,56 +92429,19 @@ msgstr ""
 msgid "Chest taken."
 msgstr ""
 
-#: games/sonar-dive/src/tutorial.rs
-msgid ""
-"You are at the helm of a small salvage submarine. This practice dive puts a "
-"single chest nearby so you can get a feel for the sonar and controls"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/sonar-dive/src/tutorial.rs
-msgid ""
-"A short stony knock is a rock, a rushing hiss is a current, and a soft low "
-"hum is a friendly whale that shares air."
+msgid "{sentence_start} points you to the nearest treasure."
 msgstr ""
 
-#. one sentence of a longer line
+#. placeholders: {sentence_start}
 #: games/sonar-dive/src/tutorial.rs
-msgid ""
-"A wreck echoes with a hollow metal clang: stop beside it and hold still "
-"while the grab arm clanks."
+msgid "{sentence_start} points you to the nearest treasure. Press it now."
 msgstr ""
 
-#. one sentence of a longer line
 #: games/sonar-dive/src/tutorial.rs
-msgid ""
-"On a real dive, make sure you surface before your air runs out: warnings "
-"sound at half, at a quarter, and again near the end."
-msgstr ""
-
-#. placeholders: {sentence_start}, {b}
-#: games/sonar-dive/src/tutorial.rs
-msgid ""
-"On a real dive, make sure you surface before your air runs out: warnings "
-"sound at half, at a quarter, and again near the end. A wreck echoes with a "
-"hollow metal clang: stop beside it and hold still while the grab arm "
-"clanks. A short stony knock is a rock, a rushing hiss is a current, and a "
-"soft low hum is a friendly whale that shares air. {sentence_start} points "
-"you to the nearest treasure, and {b} drops a marker buoy that beeps from "
-"where you left it. Practice dive gives you endless air."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/sonar-dive/src/tutorial.rs
-msgid "Practice dive gives you endless air."
-msgstr ""
-
-#. placeholders: {sentence_start}, {b}
-#. one sentence of a longer line
-#: games/sonar-dive/src/tutorial.rs
-msgid ""
-"{sentence_start} points you to the nearest treasure, and {b} drops a marker "
-"buoy that beeps from where you left it."
+msgid "You are at the helm of a small salvage submarine"
 msgstr ""
 
 #: games/stargazer/help.md
@@ -96486,39 +95812,19 @@ msgid ""
 "Trace every star of a pattern in order, and it goes into your star journal."
 msgstr ""
 
-#: games/stargazer/src/tutorial.rs
-msgid ""
-"You are lying back on a dark hilltop under the night sky with no clock to "
-"worry about. Try out the basics under tonight's sky"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/stargazer/src/tutorial.rs
-msgid ""
-"The sky follows the real calendar, and more constellations rise as your "
-"journal grows."
+msgid "{sentence_start} reports where your point is."
 msgstr ""
 
-#. placeholders: {sentence_start}, {keys_or_touch}
+#. placeholders: {sentence_start}
 #: games/stargazer/src/tutorial.rs
-msgid ""
-"The sky follows the real calendar, and more constellations rise as your "
-"journal grows. {sentence_start} reports where your point is, and "
-"{keys_or_touch}"
-msgstr ""
-
-#. placeholders: {sentence_start}, {keys_or_touch}
-#. one sentence of a longer line
-#: games/stargazer/src/tutorial.rs
-msgid "{sentence_start} reports where your point is, and {keys_or_touch}"
+msgid "{sentence_start} reports where your point is. Press it now."
 msgstr ""
 
 #: games/stargazer/src/tutorial.rs
-msgid "pressing Enter twice heads home."
-msgstr ""
-
-#: games/stargazer/src/tutorial.rs
-msgid "touching and holding twice heads home."
+msgid "You are lying back on a dark hilltop under the night sky"
 msgstr ""
 
 #: games/the-echo/help.md
@@ -97556,15 +96862,6 @@ msgstr ""
 msgid "Return to the title of The Echo."
 msgstr ""
 
-#: games/the-echo/src/tutorial.rs
-msgid "setting a pipe too early"
-msgstr ""
-
-#. placeholders: {control_name}
-#: games/the-echo/src/tutorial.rs
-msgid "pressing {control_name} too early"
-msgstr ""
-
 #. one sentence of a longer line
 #: games/the-echo/src/tutorial.rs
 msgid "A clear bell means it is in tune."
@@ -97647,33 +96944,7 @@ msgid ""
 msgstr ""
 
 #: games/the-echo/src/tutorial.rs
-msgid ""
-"Theo's notes lie open on the cellar bench: tune the Echo's pipes from low "
-"to high until every wobble settles still"
-msgstr ""
-
-#. placeholders: {right}
-#. one sentence of a longer line
-#: games/the-echo/src/tutorial.rs
-msgid ""
-"A full rank runs through several pipes from low to high, and {right} steps "
-"up the rank by hand."
-msgstr ""
-
-#. placeholders: {right}, {early}
-#: games/the-echo/src/tutorial.rs
-msgid ""
-"A full rank runs through several pipes from low to high, and {right} steps "
-"up the rank by hand. In a scored rank, using a hint or {early} costs a few "
-"points, though every tuned pipe still scores at least 2."
-msgstr ""
-
-#. placeholders: {early}
-#. one sentence of a longer line
-#: games/the-echo/src/tutorial.rs
-msgid ""
-"In a scored rank, using a hint or {early} costs a few points, though every "
-"tuned pipe still scores at least 2."
+msgid "Theo's notes lie open on the cellar bench"
 msgstr ""
 
 #: games/tide-pools/help.md
@@ -100857,36 +100128,7 @@ msgstr ""
 
 #: games/tide-pools/src/tutorial.rs
 msgid ""
-"The tide is out and rock pools stretch along the shore in front of you. "
-"Practice leaning in and gathering creatures here with no tide to rush you"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/tide-pools/src/tutorial.rs
-msgid ""
-"On a real trip, you gather until the tide comes back in, and everything you "
-"find comes home to your aquarium."
-msgstr ""
-
-#. placeholders: {keys_or_touch}
-#: games/tide-pools/src/tutorial.rs
-msgid ""
-"On a real trip, you gather until the tide comes back in, and everything you "
-"find comes home to your aquarium. These practice creatures stay in their "
-"pools. {keys_or_touch}"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/tide-pools/src/tutorial.rs
-msgid "These practice creatures stay in their pools."
-msgstr ""
-
-#: games/tide-pools/src/tutorial.rs
-msgid "Press F1 anytime for the rest of the controls."
-msgstr ""
-
-#: games/tide-pools/src/tutorial.rs
-msgid "Flick up with two fingers anytime for the rest of the controls."
+"The tide is out and rock pools stretch along the shore in front of you"
 msgstr ""
 
 #: games/tightrope/help.md
@@ -102901,6 +102143,10 @@ msgid "flick"
 msgstr ""
 
 #: games/tightrope/src/screens.rs
+msgid "press"
+msgstr ""
+
+#: games/tightrope/src/screens.rs
 msgid "Holding adds no further shift; release between presses."
 msgstr ""
 
@@ -103197,15 +102443,7 @@ msgid "{sentence_start} reports your lean, and {h} gives advice."
 msgstr ""
 
 #: games/tightrope/src/tutorial.rs
-msgid ""
-"You are stepping out onto a wire strung between rooftops, high above the "
-"city. Start out on a low practice wire over the garden"
-msgstr ""
-
-#: games/tightrope/src/tutorial.rs
-msgid ""
-"Long wires sway the hardest near mid-span. You can walk this practice wire "
-"again any time from the title menu."
+msgid "You are stepping out onto a low wire strung over the garden"
 msgstr ""
 
 #: games/winter-wonderland/help.md
@@ -107845,41 +107083,19 @@ msgid ""
 "goes back on the shelf and costs points, never time."
 msgstr ""
 
-#: games/winter-wonderland/src/tutorial.rs
-msgid ""
-"Winter Wonderland pairs Gift Sort on the workshop belt with the Wish Desk, "
-"and story mode plays both in order. Try out each part in turn"
-msgstr ""
-
-#. placeholders: {d}
-#. one sentence of a longer line
-#: games/winter-wonderland/src/tutorial.rs
-msgid "From shift 3, {d} drops unwanted gifts in the return sack."
-msgstr ""
-
-#. placeholders: {d}, {sentence_start}, {sentence_start2}
-#: games/winter-wonderland/src/tutorial.rs
-msgid ""
-"From shift 3, {d} drops unwanted gifts in the return sack. {sentence_start} "
-"reports your status, reading the gift and clock first in Gift Sort and the "
-"shift, gifts sorted, and score on a second press. {sentence_start2} gives a "
-"hint. Midnight Countdown, the New Year's Eve rhythm game, teaches itself on "
-"its first night."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/winter-wonderland/src/tutorial.rs
-msgid ""
-"Midnight Countdown, the New Year's Eve rhythm game, teaches itself on its "
-"first night."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 #: games/winter-wonderland/src/tutorial.rs
-msgid ""
-"{sentence_start} reports your status, reading the gift and clock first in "
-"Gift Sort and the shift, gifts sorted, and score on a second press."
+msgid "{sentence_start} reports your status."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/winter-wonderland/src/tutorial.rs
+msgid "{sentence_start} reports your status. Press it now."
+msgstr ""
+
+#: games/winter-wonderland/src/tutorial.rs
+msgid "It is the busy season at Santa's workshop"
 msgstr ""
 
 #. placeholders: {name}

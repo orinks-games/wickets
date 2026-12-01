@@ -45,13 +45,12 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `sea`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, u, d, p, b, s, h) = (
+    let (l, r, u, d, p, s, h) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
         k(ParlorAction::Up),
         k(ParlorAction::Down),
         k(ParlorAction::Primary),
-        k(ParlorAction::Secondary),
         k(ParlorAction::Status),
         k(ParlorAction::Hint),
     );
@@ -136,18 +135,23 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
+    let nearest = sea.step_press(
+        format!(
+            "{} points you to the nearest treasure. Press it now.",
+            sentence_start(&h)
+        ),
+        ParlorAction::Hint,
+    );
+
     Lesson::new(
         ID,
         "Sonar Dive",
-        "You are at the helm of a small salvage submarine. This practice dive puts a single chest nearby so you can get a feel for the sonar and controls",
+        "You are at the helm of a small salvage submarine",
     )
+    .step(nearest)
     .step(ping)
     .step(turn)
     .step(swim)
     .step(mine)
     .step(bell)
-    .outro(format!(
-        "On a real dive, make sure you surface before your air runs out: warnings sound at half, at a quarter, and again near the end. A wreck echoes with a hollow metal clang: stop beside it and hold still while the grab arm clanks. A short stony knock is a rock, a rushing hiss is a current, and a soft low hum is a friendly whale that shares air. {} points you to the nearest treasure, and {b} drops a marker buoy that beeps from where you left it. Practice dive gives you endless air.",
-        sentence_start(&h)
-    ))
 }

@@ -8,16 +8,6 @@ use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 use crate::play::{Floor, Mode};
 use crate::ID;
 
-/// "press H" or "flick right with two fingers", mid-sentence.
-fn press(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
-    let prompt = ctx.control_prompt(action);
-    let mut chars = prompt.chars();
-    match chars.next() {
-        Some(first) => first.to_lowercase().chain(chars).collect(),
-        None => prompt,
-    }
-}
-
 /// Brings up the zombie, the skeleton and the mummy, in that order, first.
 pub const SEED: u64 = 12;
 /// Steps the lesson asks for while the song waits.
@@ -64,7 +54,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
 
     let dance = room.step(
         format!(
-            "Each monster steps up with its own sound one beat before its move. A low groan is the zombie: {d} dances its drag. A rattle of dry bones is the skeleton: {u} dances its rattle. A dusty moan is the mummy: {p} dances its unwrap. In the practice room, the music pauses for each move and names its key. A thud and a clatter of bones is a stumble: the wrong move, or none. Try dancing {STEPS} moves.",
+            "Each monster steps up with its own sound one beat before its move. A low groan is the zombie: {d} dances its drag. A rattle of dry bones is the skeleton: {u} dances its rattle. A dusty moan is the mummy: {p} dances its unwrap. Here, the music pauses for each move and names its key. A thud and a clatter of bones is a stumble: the wrong move, or none. Try dancing {STEPS} moves.",
         ),
         {
             let mut missed = 0;
@@ -103,13 +93,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     Lesson::new(
         ID,
         "Graveyard Shuffle",
-        "Doctor Volt's monster has sparked a midnight dance craze, and you are leading the graveyard floor. You will warm up in the practice room first, where the music pauses for every move.",
+        "Doctor Volt's monster has sparked a midnight dance craze, and you are leading the graveyard floor.",
     )
     .step(start)
     .step(dance)
     .step(in_time)
-    .outro(format!(
-        "In a real night, the music never stops. Before any song starts, {} to preview every monster and its move. Choose Play on the title when you are ready for the first night.",
-        press(ctx, ParlorAction::Hint)
-    ))
 }

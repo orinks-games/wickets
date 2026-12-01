@@ -64,20 +64,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
-    Lesson::new(
-        ID,
-        "Lantern Lake",
-        "You are out in a canoe on a night lake, gathering drifting lanterns to build the night's song. There is no timer here, and you can start on the practice pond to get the feel of paddling",
-    )
-    .step(paddle)
-    .step(turn)
-    .outro(
-        format!(
-            "Frogs and other creatures stay in the same spots all night to serve as your landmarks, and reeds brushing the canoe mean you have reached the shore. {}",
-            ctx.keys_or_touch(
-                "Press F1 anytime to review your controls.",
-                "Flick up with two fingers anytime to review your controls.",
-            )
-        ),
-    )
+    Lesson::new(ID, "Lantern Lake", "You are out in a canoe on a night lake")
+        .step(paddle)
+        .step(turn)
 }

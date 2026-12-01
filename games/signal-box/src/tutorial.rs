@@ -6,7 +6,7 @@ use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction, Step};
 
 use crate::play::{Mode, Signal};
-use crate::rules::{window_words, Call, START_WINDOW};
+use crate::rules::Call;
 use crate::sound;
 use crate::ID;
 
@@ -73,7 +73,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>, timed: Live<Signal>)
 
     let trains = room.step(
         format!(
-            "Now you are in the practice room, where there is no clock. {} opens the line. Match each dispatcher call with its {key}. A rush from left to right means your answer was right and the train is through. {} repeats the call whenever you need it. Send {TRAINS} trains through.",
+            "There is no clock yet. {} opens the line. Match each dispatcher call with its {key}. A rush from left to right means your answer was right and the train is through. {} repeats the call whenever you need it. Send {TRAINS} trains through.",
             sentence_start(&p),
             sentence_start(&rep)
         ),
@@ -83,9 +83,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>, timed: Live<Signal>)
     )
     .teaches(&[ParlorAction::Primary, ParlorAction::Repeat]);
 
-    let timed = timed.step(
+    let clocked = timed.step(
         format!(
-            "Now on the clock, like a real shift. A dry, quiet tick keeps the tempo, and it quickens as the time to answer shrinks. Answer each call before its time runs out. A long squeal and a crash means a wrong or late answer derailed the train, and the shift starts over. {} opens the line. Send {TIMED_TRAINS} trains through.",
+            "Now the clock runs. A dry, quiet tick keeps the tempo, and it quickens as the time to answer shrinks. Answer each call before its time runs out. A long squeal and a crash means a wrong or late answer derailed the train, and the shift starts over. {} opens the line. Send {TIMED_TRAINS} trains through.",
             sentence_start(&p)
         ),
         |sig: &Signal, _| {
@@ -93,17 +93,21 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>, timed: Live<Signal>)
         },
     );
 
+    let status = timed.step_press(
+        format!(
+            "{} reads your shift status and score. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
+
     Lesson::new(
         ID,
         "Signal Box",
-        "You are working the night shift in a country junction signal box, throwing levers and ringing back before each train reaches the points",
+        "You are working the night shift in a country junction signal box",
     )
     .step(calls)
     .step(trains)
-    .step(timed)
-    .outro(format!(
-        "On a real shift, each call has a time window, starting at {} and shrinking as more trains pass. One wrong or late move derails the train and ends the shift. {} reads your shift status and score.",
-        window_words(START_WINDOW),
-        sentence_start(&s)
-    ))
+    .step(clocked)
+    .step(status)
 }

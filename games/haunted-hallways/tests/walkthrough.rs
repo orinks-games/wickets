@@ -75,7 +75,7 @@ fn the_tutorial_walks_the_practice_house() {
     assert_eq!(h.app.top_name(), "lesson");
     assert!(spoke(
         &h,
-        "The doors of Nevermore Manor have locked behind you. Each floor is a chain of rooms, and solving each room's puzzle unlocks the exit."
+        "The doors of Nevermore Manor have locked behind you."
     ));
     assert!(spoke(&h, "The Up arrow walks north"), "{:?}", h.spoken());
     h.press(Key::Escape);
@@ -206,7 +206,6 @@ fn the_tutorial_walks_the_practice_house() {
     assert!(!spoke(&h, "follows your footsteps"), "{:?}", h.spoken());
     assert!(!spoke(&h, "hound"), "{:?}", h.spoken());
     said(&h, "Tutorial done.");
-    said(&h, "Deeper floors bring new dangers");
     // The lesson waits on its closing line for Enter.
     h.press(Key::Return);
     assert_eq!(h.app.top_name(), "haunted_hallways");

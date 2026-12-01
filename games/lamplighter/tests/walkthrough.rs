@@ -370,7 +370,11 @@ fn the_tutorial_walks_and_lights_a_short_hall() {
         h.frame(DT);
     }
     assert!(spoke(&h, "Every lamp is burning."), "{:?}", h.spoken());
+    // The status step: one press.
+    h.press(Key::S);
+    h.frame(DT);
     wait(&mut h, END_PAUSE + 1.0);
+    assert!(spoke(&h, "Tutorial done."), "{:?}", h.spoken());
     for _ in 0..5 {
         if h.app.top_name() == "base" {
             break;

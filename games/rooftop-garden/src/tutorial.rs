@@ -1,6 +1,7 @@
 //! The tutorial: a small practice garden, planted, watered and tended. It is
 //! never saved over your own.
 
+use hearken::text::sentence_start;
 use hearken::{Ctx, Key};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction, Rng};
 
@@ -47,7 +48,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
     } else {
         format!("pick a seed with {u} and {d}, and press Enter to plant it")
     };
-    let bench = ctx.keys_or_touch("Press Enter", "Touch and hold");
 
     let walk = plot.step(
         format!(
@@ -104,18 +104,32 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Secondary]);
 
+    let status = plot.step_press(
+        format!(
+            "{} checks what needs you. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
+    let hint = plot.step_press(
+        format!(
+            "{} points to the nearest job. Press it now.",
+            sentence_start(&h)
+        ),
+        ParlorAction::Hint,
+    );
+
     Lesson::new(
         ID,
         "Rooftop Garden",
-        "Turn a city rooftop into a garden whose plants play music together. Learn how to plant seeds, water soil, and pick off pests in this practice garden",
+        "Turn a city rooftop into a garden whose plants play music together",
     )
     .step(walk)
     .step(sow)
     .step(water)
     .step(tend)
-    .outro(format!(
-        "When a plant ripens, it sparkles: {press_t} to harvest it. Harvesting beside a different blooming or ripe plant can cross them into new seeds. {bench} to sit on the bench and pass time faster, {s} to check what needs you, or {h} to point to the nearest job."
-    ))
+    .step(status)
+    .step(hint)
 }
 
 /// A sentence-start prompt for the middle of a sentence: "press Tab", "triple tap".

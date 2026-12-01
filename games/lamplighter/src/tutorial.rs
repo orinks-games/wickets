@@ -46,8 +46,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hall: Live<Round>) -> Lesson {
         k(ParlorAction::Left),
         k(ParlorAction::Right),
     );
-    let (p, s, r, h) = (
-        k(ParlorAction::Primary),
+    let (s, r, h) = (
         k(ParlorAction::Status),
         k(ParlorAction::Repeat),
         k(ParlorAction::Hint),
@@ -77,6 +76,13 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hall: Live<Round>) -> Lesson {
         |r: &Round, _| (r.hall.out() == 0).then(String::new),
     )
     .teaches(&[ParlorAction::Hint, ParlorAction::Repeat]);
+    let status = hall.step_press(
+        format!(
+            "{} checks how many lamps are left and your step. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
 
     Lesson::new(
         ID,
@@ -86,8 +92,5 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hall: Live<Round>) -> Lesson {
     .step(walk)
     .step(light)
     .step(rest)
-    .outro(format!(
-        "In the evening round, your taper burns while you work, and {p} lights it to start. Light every lamp before it burns down and every second left becomes a bonus point. If the taper runs out, Mabel lights you a fresh one so you can always finish. {} checks how many lamps are left, your step and your taper time.",
-        sentence_start(&s)
-    ))
+    .step(status)
 }

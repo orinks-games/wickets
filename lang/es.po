@@ -1511,6 +1511,12 @@ msgstr "jugar"
 msgid "{label} on {screen}"
 msgstr ""
 
+msgid "Press it now."
+msgstr "Púlsalo ahora."
+
+msgid "Try it now."
+msgstr ""
+
 #. placeholders: {at}, {of}
 msgid "Step {at} of {of}"
 msgstr ""
@@ -6152,65 +6158,27 @@ msgid ""
 "knocks mean nothing to bank, or the cart is not in your lane."
 msgstr ""
 
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} gives your lane and what lands next."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} gives your lane and what lands next. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} gives a hint."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} gives a hint. Press it now."
+msgstr ""
+
 msgid ""
 "It is Easter morning, and eggs are tumbling down from the trees over the "
-"meadow. Catch them in your basket and carry them back to the cart. You will "
-"try it out in the practice lanes first, where nothing costs a basket."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Golden eggs sparkle with little bells and are worth five regular eggs."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"In a real run, mud clods fall with a low, gloopy wobble and bees dive with "
-"a buzz: step out of their lane."
-msgstr ""
-
-#. placeholders: {control_prompt}, {control_prompt2}
-msgid ""
-"In a real run, mud clods fall with a low, gloopy wobble and bees dive with "
-"a buzz: step out of their lane. Golden eggs sparkle with little bells and "
-"are worth five regular eggs. Three wooden knocks mean your basket is full, "
-"and you need to bank before the bell ends the round. {control_prompt} for "
-"your lane and what lands next, and again for the clock. {control_prompt2} "
-"whenever you want a hint."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Three wooden knocks mean your basket is full, and you need to bank before "
-"the bell ends the round."
-msgstr ""
-
-#. placeholders: {control_prompt2}
-#. one sentence of a longer line
-msgid "{control_prompt2} whenever you want a hint."
-msgstr ""
-
-#. placeholders: {control_prompt}
-#. one sentence of a longer line
-msgid ""
-"{control_prompt} for your lane and what lands next, and again for the clock."
-msgstr ""
-
-#. placeholders: {sentence_start}, {h}
-msgid ""
-"In a real run, mud clods fall with a low, gloopy wobble and bees dive with "
-"a buzz: step out of their lane. Golden eggs sparkle with little bells and "
-"are worth five regular eggs. Three wooden knocks mean your basket is full, "
-"and you need to bank before the bell ends the round. Press {sentence_start} "
-"for your lane and what lands next, press it again for the clock, and press "
-"{h} whenever you want a hint."
-msgstr ""
-
-#. placeholders: {sentence_start}, {h}
-#. one sentence of a longer line
-msgid ""
-"Press {sentence_start} for your lane and what lands next, press it again "
-"for the clock, and press {h} whenever you want a hint."
+"meadow"
 msgstr ""
 
 msgid ""
@@ -7829,8 +7797,8 @@ msgid "Move over to place 2."
 msgstr ""
 
 #. one sentence of a longer line
-msgid "This practice row has 2 places."
-msgstr ""
+msgid "This row has 2 places."
+msgstr "Esta fila tiene 2 posiciones."
 
 #. placeholders: {sentence_start}, {r}
 #. one sentence of a longer line
@@ -7844,7 +7812,7 @@ msgstr ""
 #. placeholders: {sentence_start}, {r}
 msgid ""
 "{sentence_start} and {r} move between the places in your guess, called a "
-"row. This practice row has 2 places. Move over to place 2."
+"row. This row has 2 places. Move over to place 2."
 msgstr ""
 
 #. one sentence of a longer line
@@ -7885,15 +7853,15 @@ msgid ""
 msgstr ""
 
 #. one sentence of a longer line
-msgid "Now solve the peal."
+msgid "Now solve the peal: work out which bells belong in it, in order."
 msgstr ""
 
 #. placeholders: {sentence_start}, {rep}
 msgid ""
-"Now solve the peal. Change bells, move between places, and ring your row "
-"until both bells are in place. {sentence_start} says your row, and {rep} "
-"reads back every row you have rung so far. When every bell rings out three "
-"times, the peal is found."
+"Now solve the peal: work out which bells belong in it, in order. Change "
+"bells, move between places, and ring your row until both bells are in "
+"place. {sentence_start} says your row, and {rep} reads back every row you "
+"have rung so far. When every bell rings out three times, the peal is found."
 msgstr ""
 
 #. one sentence of a longer line
@@ -7907,38 +7875,7 @@ msgid ""
 "rung so far."
 msgstr ""
 
-msgid ""
-"The old bell ringer left a secret sequence of bells, called a peal. Your "
-"job is to work out which bells belong in it and put them in order. Ring a "
-"guess, and the apprentice answers with clues. Start with a quick 2-bell "
-"practice peal."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "In Village, the same bell can appear more than once."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Open Help any time to read about hints and scoring."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Plain is a good mode to try first."
-msgstr ""
-
-#. placeholders: {rows}, {places}, {bells}
-msgid ""
-"Plain is a good mode to try first. You have {rows} rows to find {places} "
-"bells chosen from {bells}, and no bell repeats. In Village, the same bell "
-"can appear more than once. Open Help any time to read about hints and "
-"scoring."
-msgstr ""
-
-#. placeholders: {rows}, {places}, {bells}
-#. one sentence of a longer line
-msgid ""
-"You have {rows} rows to find {places} bells chosen from {bells}, and no "
-"bell repeats."
+msgid "The old bell ringer left a secret sequence of bells, called a peal."
 msgstr ""
 
 #. placeholders: {n}
@@ -11146,12 +11083,6 @@ msgstr "Se ha fijado en ti, y el resto del claro se calla."
 msgid "Stay a moment: the chickadee is waiting for you."
 msgstr "Quédate un momento: el carbonero te está esperando."
 
-msgid "Press"
-msgstr ""
-
-msgid "press"
-msgstr ""
-
 #. one sentence of a longer line
 msgid ""
 "A soft rustle is a turn, and a rustle with a soft thud means brambles or "
@@ -11218,36 +11149,7 @@ msgid "On a trail, every bird you befriend goes in your field guide."
 msgstr ""
 "En un sendero, cada pájaro del que te haces amigo entra en tu guía de campo."
 
-msgid ""
-"Walk a trail at dawn and answer birds' songs to befriend them and fill your "
-"field guide. There is no clock, and you cannot fail. Try it out in the "
-"practice glade."
-msgstr ""
-
-#. placeholders: {p}, {h}
-#. one sentence of a longer line
-msgid ""
-"Out on a trail, {p} names the nearest birds around you, and {h} points you "
-"toward the nearest new bird."
-msgstr ""
-
-#. placeholders: {p}, {h}, {home}
-msgid ""
-"Out on a trail, {p} names the nearest birds around you, and {h} points you "
-"toward the nearest new bird. Walk to the landmark at the end of the trail "
-"to finish, or {home} twice to head home. The birds change with the real "
-"seasons."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "The birds change with the real seasons."
-msgstr ""
-
-#. placeholders: {home}
-#. one sentence of a longer line
-msgid ""
-"Walk to the landmark at the end of the trail to finish, or {home} twice to "
-"head home."
+msgid "Walk a trail at dawn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {key}, {key2}
@@ -13527,9 +13429,7 @@ msgstr ""
 
 #. placeholders: {names}
 #. one sentence of a longer line
-msgid ""
-"In the practice room, the music pauses at each step and names the {names} "
-"for you."
+msgid "Here, the music pauses at each step and names the {names} for you."
 msgstr ""
 
 #. one sentence of a longer line
@@ -13539,9 +13439,9 @@ msgstr ""
 #. placeholders: {sentence_start}, {r}, {p}, {names}, {STEPS}
 msgid ""
 "The caller names each step one beat ahead. {sentence_start} dances left, "
-"{r} dances right, and {p} hops. In the practice room, the music pauses at "
-"each step and names the {names} for you. A scuff and a thud is a stumble: "
-"the wrong step, or none. Try dancing {STEPS} steps."
+"{r} dances right, and {p} hops. Here, the music pauses at each step and "
+"names the {names} for you. A scuff and a thud is a stumble: the wrong step, "
+"or none. Try dancing {STEPS} steps."
 msgstr ""
 
 #. placeholders: {STEPS}
@@ -13582,39 +13482,7 @@ msgstr "Justo en el tiempo da 3 puntos."
 msgid "Not spot on yet. Dance each step right on the beat after the call."
 msgstr ""
 
-msgid ""
-"You are on the floor at the village ceili, where the caller shouts each "
-"move a beat ahead of the music. You will start in the practice room, where "
-"the tune pauses for every step."
-msgstr ""
-
-#. placeholders: {control_prompt}
-#. one sentence of a longer line
-msgid ""
-"Before any dance starts, {control_prompt} to preview every step with its "
-"call."
-msgstr ""
-
-#. placeholders: {control_prompt}
-msgid ""
-"Before any dance starts, {control_prompt} to preview every step with its "
-"call. Choose Play on the title when you are ready for the first set."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Choose Play on the title when you are ready for the first set."
-msgstr ""
-
-#. placeholders: {h}
-#. one sentence of a longer line
-msgid ""
-"Before any dance starts, press {h} to preview every step with its call."
-msgstr ""
-
-#. placeholders: {h}
-msgid ""
-"Before any dance starts, press {h} to preview every step with its call. "
-"Choose Play on the title when you are ready for the first set."
+msgid "You are on the floor at the village ceili."
 msgstr ""
 
 msgid ""
@@ -15828,35 +15696,18 @@ msgid ""
 "A far tap on the roof tiles is a miss. Turn toward the hum and try again."
 msgstr ""
 
-msgid ""
-"You are standing on a rooftop at dusk with a bow in hand, while paper "
-"hearts drift across the evening sky. You will start on the practice field, "
-"with endless arrows."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Choose Play on the title to climb six rooftops, and check Help for the full "
-"scoring rules."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Hearts arrive in pairs of the same color, so hit both in a row for a "
-"sweetheart pair bonus."
-msgstr ""
-
-#. placeholders: {sentence_start}
-msgid ""
-"Hearts arrive in pairs of the same color, so hit both in a row for a "
-"sweetheart pair bonus. {sentence_start} lists everything in the sky. Choose "
-"Play on the title to climb six rooftops, and check Help for the full "
-"scoring rules."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 msgid "{sentence_start} lists everything in the sky."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} lists everything in the sky. Press it now."
+msgstr ""
+
+msgid ""
+"You are standing on a rooftop at dusk with a bow in hand, while paper "
+"hearts drift across the evening sky."
 msgstr ""
 
 msgid "Valentine's Day is soon."
@@ -18444,39 +18295,18 @@ msgid ""
 "roll, then rear up as the gong strikes."
 msgstr ""
 
-msgid ""
-"You are at the head of a long paper dragon in a street parade, and the rest "
-"of the dragon follows wherever you lead. You will warm up on the practice "
-"street first."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A red envelope rustles with little bells as it comes down its lane: step "
-"into that lane to catch it and grow longer."
-msgstr ""
-
-#. placeholders: {sentence_start}
-msgid ""
-"A red envelope rustles with little bells as it comes down its lane: step "
-"into that lane to catch it and grow longer. Firecrackers fizz and crackle "
-"in their lane: keep your head out of it. {sentence_start} lists what is "
-"coming down the street. Choose Play on the title when you are ready for the "
-"first street."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Choose Play on the title when you are ready for the first street."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Firecrackers fizz and crackle in their lane: keep your head out of it."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 msgid "{sentence_start} lists what is coming down the street."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} lists what is coming down the street. Press it now."
+msgstr ""
+
+msgid ""
+"You are at the head of a long paper dragon in a street parade, and the rest "
+"of the dragon follows wherever you lead."
 msgstr ""
 
 msgid "About the game on a touch screen"
@@ -19308,6 +19138,9 @@ msgstr "La misma tarde, enseguida. Solo se guarda tu mejor resultado."
 
 msgid "Enter"
 msgstr "Enter"
+
+msgid "Press"
+msgstr ""
 
 #. one sentence of a longer line
 msgid "It flashes once, long and low, then waits in the dark."
@@ -20999,39 +20832,7 @@ msgid ""
 "jar now."
 msgstr ""
 
-msgid ""
-"Wander a meadow at dusk and catch blinking fireflies in your jar. Nothing "
-"here can go wrong. Try it out on the practice patch."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A light tick means one flash answered, and a falling sigh means the blink "
-"ended before you answered them all."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Pick Play to walk the home meadow."
-msgstr ""
-
-#. placeholders: {press}
-#. one sentence of a longer line
-msgid ""
-"Some species flash two or three times in a row, so {press} once for every "
-"flash."
-msgstr ""
-
-#. placeholders: {press}
-msgid ""
-"Some species flash two or three times in a row, so {press} once for every "
-"flash. A light tick means one flash answered, and a falling sigh means the "
-"blink ended before you answered them all. Your jar holds 6 fireflies, and "
-"named chords are saved in your journal. Pick Play to walk the home meadow."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Your jar holds 6 fireflies, and named chords are saved in your journal."
+msgid "Wander a meadow at dusk."
 msgstr ""
 
 msgid ""
@@ -23001,13 +22802,7 @@ msgid ""
 "to the stock or the foundations."
 msgstr ""
 
-msgid ""
-"A game of patience by the fire: put all 52 cards on the four foundations by "
-"suit, ace to king. There is no clock, and any move can be taken back. Learn "
-"by playing a whole deal"
-msgstr ""
-
-msgid "Play deals a new game."
+msgid "A game of patience by the fire. Learn by playing a whole deal"
 msgstr ""
 
 msgid ""
@@ -27506,39 +27301,30 @@ msgid ""
 "junction turns, and Hint names how to handle whatever is coming up."
 msgstr ""
 
-msgid ""
-"You are a new bike courier hitting the streets of Courier City. Parked cars "
-"line your right, with the bike lane beside them and the traffic lane beyond "
-"that. Start on a quiet training street and build up your skills one ride at "
-"a time"
+msgid "You are a new bike courier hitting the streets of Courier City"
 msgstr ""
 
 msgid "Passed."
 msgstr "Superada."
 
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid ""
-"You are ready for Downtown, where cars roll up from behind and junctions "
-"call out your turns."
+msgid "{sentence_start} gives the nearest danger, your speed and your lane."
 msgstr ""
 
-#. placeholders: {control_prompt}, {h}
+#. placeholders: {sentence_start}
 msgid ""
-"You are ready for Downtown, where cars roll up from behind and junctions "
-"call out your turns. {control_prompt} anytime for the nearest danger, your "
-"speed and your lane, or {h} for advice on the next hazard. You can revisit "
-"these rides anytime under Practice lessons."
+"{sentence_start} gives the nearest danger, your speed and your lane. Press "
+"it now."
 msgstr ""
 
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "You can revisit these rides anytime under Practice lessons."
+msgid "{sentence_start} gives advice on the next hazard."
 msgstr ""
 
-#. placeholders: {control_prompt}, {h}
-#. one sentence of a longer line
-msgid ""
-"{control_prompt} anytime for the nearest danger, your speed and your lane, "
-"or {h} for advice on the next hazard."
+#. placeholders: {sentence_start}
+msgid "{sentence_start} gives advice on the next hazard. Press it now."
 msgstr ""
 
 msgid ""
@@ -28836,14 +28622,13 @@ msgid ""
 "Each monster steps up with its own sound one beat before its move. A low "
 "groan is the zombie: {d} dances its drag. A rattle of dry bones is the "
 "skeleton: {u} dances its rattle. A dusty moan is the mummy: {p} dances its "
-"unwrap. In the practice room, the music pauses for each move and names its "
-"key. A thud and a clatter of bones is a stumble: the wrong move, or none. "
-"Try dancing {STEPS} moves."
+"unwrap. Here, the music pauses for each move and names its key. A thud and "
+"a clatter of bones is a stumble: the wrong move, or none. Try dancing "
+"{STEPS} moves."
 msgstr ""
 
 #. one sentence of a longer line
-msgid ""
-"In the practice room, the music pauses for each move and names its key."
+msgid "Here, the music pauses for each move and names its key."
 msgstr ""
 
 #. placeholders: {STEPS}
@@ -28871,29 +28656,7 @@ msgstr "Ese era el último paso."
 
 msgid ""
 "Doctor Volt's monster has sparked a midnight dance craze, and you are "
-"leading the graveyard floor. You will warm up in the practice room first, "
-"where the music pauses for every move."
-msgstr ""
-
-#. placeholders: {press}
-#. one sentence of a longer line
-msgid ""
-"Before any song starts, {press} to preview every monster and its move."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Choose Play on the title when you are ready for the first night."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "In a real night, the music never stops."
-msgstr ""
-
-#. placeholders: {press}
-msgid ""
-"In a real night, the music never stops. Before any song starts, {press} to "
-"preview every monster and its move. Choose Play on the title when you are "
-"ready for the first night."
+"leading the graveyard floor."
 msgstr ""
 
 msgid ""
@@ -31878,33 +31641,7 @@ msgstr "Salsa de arándanos, hecha, calidad {quality}."
 msgid "{grade_of} Cranberry sauce, done, quality {quality}."
 msgstr "{grade_of} Salsa de arándanos, hecha, calidad {quality}."
 
-msgid ""
-"It is Thanksgiving, and you are running a kitchen with up to five cooking "
-"stations in an arc in front of you. Start with a single saucepan to get the "
-"hang of it"
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Choose Play to start course 1."
-msgstr ""
-
-#. placeholders: {l}, {r}
-#. one sentence of a longer line
-msgid ""
-"Later courses bring in more stations, and you move between them with {l} "
-"and {r}."
-msgstr ""
-
-#. placeholders: {l}, {r}, {hh}
-msgid ""
-"Later courses bring in more stations, and you move between them with {l} "
-"and {r}. {hh} anytime to find out what needs you most. Choose Play to start "
-"course 1."
-msgstr ""
-
-#. placeholders: {hh}
-#. one sentence of a longer line
-msgid "{hh} anytime to find out what needs you most."
+msgid "It is Thanksgiving, and you are running the kitchen"
 msgstr ""
 
 msgid ""
@@ -37071,36 +36808,7 @@ msgstr ""
 msgid "The shadow never follows you out of its room."
 msgstr ""
 
-msgid ""
-"The doors of Nevermore Manor have locked behind you. Each floor is a chain "
-"of rooms, and solving each room's puzzle unlocks the exit. Try the basics "
-"in this safe practice house"
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Deeper floors bring new dangers, and the house introduces each one the "
-"first time you meet it."
-msgstr ""
-
-#. placeholders: {keys_or_touch}
-msgid ""
-"Deeper floors bring new dangers, and the house introduces each one the "
-"first time you meet it. {keys_or_touch} anytime you need a reminder, and "
-"choose Play when you are ready to start your descent."
-msgstr ""
-
-#. placeholders: {keys_or_touch}
-#. one sentence of a longer line
-msgid ""
-"{keys_or_touch} anytime you need a reminder, and choose Play when you are "
-"ready to start your descent."
-msgstr ""
-
-msgid "Flick up with two fingers"
-msgstr ""
-
-msgid "Press F1"
+msgid "The doors of Nevermore Manor have locked behind you"
 msgstr ""
 
 msgid "Modes"
@@ -38989,44 +38697,19 @@ msgid ""
 "is at your current step."
 msgstr ""
 
-msgid ""
-"The lamps along the Long Hall have gone dark, and Mabel has handed you her "
-"old taper to light them back up"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid ""
-"If the taper runs out, Mabel lights you a fresh one so you can always "
-"finish."
-msgstr ""
-
-#. placeholders: {p}
-#. one sentence of a longer line
-msgid ""
-"In the evening round, your taper burns while you work, and {p} lights it to "
-"start."
-msgstr ""
-
-#. placeholders: {p}, {sentence_start}
-msgid ""
-"In the evening round, your taper burns while you work, and {p} lights it to "
-"start. Light every lamp before it burns down and every second left becomes "
-"a bonus point. If the taper runs out, Mabel lights you a fresh one so you "
-"can always finish. {sentence_start} checks how many lamps are left, your "
-"step and your taper time."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Light every lamp before it burns down and every second left becomes a bonus "
-"point."
+msgid "{sentence_start} checks how many lamps are left and your step."
 msgstr ""
 
 #. placeholders: {sentence_start}
-#. one sentence of a longer line
 msgid ""
-"{sentence_start} checks how many lamps are left, your step and your taper "
-"time."
+"{sentence_start} checks how many lamps are left and your step. Press it now."
+msgstr ""
+
+msgid ""
+"The lamps along the Long Hall have gone dark, and Mabel has handed you her "
+"old taper to light them back up"
 msgstr ""
 
 msgid ""
@@ -41017,29 +40700,7 @@ msgstr ""
 msgid "flick to turn a little, or swipe and hold to keep turning"
 msgstr ""
 
-msgid ""
-"You are out in a canoe on a night lake, gathering drifting lanterns to "
-"build the night's song. There is no timer here, and you can start on the "
-"practice pond to get the feel of paddling"
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Frogs and other creatures stay in the same spots all night to serve as your "
-"landmarks, and reeds brushing the canoe mean you have reached the shore."
-msgstr ""
-
-#. placeholders: {keys_or_touch}
-msgid ""
-"Frogs and other creatures stay in the same spots all night to serve as your "
-"landmarks, and reeds brushing the canoe mean you have reached the shore. "
-"{keys_or_touch}"
-msgstr ""
-
-msgid "Press F1 anytime to review your controls."
-msgstr ""
-
-msgid "Flick up with two fingers anytime to review your controls."
+msgid "You are out in a canoe on a night lake"
 msgstr ""
 
 msgid ""
@@ -45609,44 +45270,17 @@ msgid ""
 "A quick chat cheers a settler up, and they will tell you what they want."
 msgstr ""
 
-msgid ""
-"Larkfield starts as a quiet river hamlet, and you are its first farmer. "
-"Settlers arrive to build a life here, each with a dream to finish. Try the "
-"basics in a practice hamlet that is not saved"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "A sharp yelp at the hen house is a fox: chase it off."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Crackling and a rung bell mean a fire: follow the sound and throw water on "
-"it."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Everyone gathers for supper from the larder at dusk."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Settlers pick their own work based on what they are best at, and each one "
-"plays their own instrument while they work."
+msgid "{sentence_start} suggests what to do next."
 msgstr ""
 
 #. placeholders: {sentence_start}
-msgid ""
-"Settlers pick their own work based on what they are best at, and each one "
-"plays their own instrument while they work. Everyone gathers for supper "
-"from the larder at dusk. Crackling and a rung bell mean a fire: follow the "
-"sound and throw water on it. A sharp yelp at the hen house is a fox: chase "
-"it off. {sentence_start} suggests what to do next whenever you are not sure."
+msgid "{sentence_start} suggests what to do next. Press it now."
 msgstr ""
 
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid "{sentence_start} suggests what to do next whenever you are not sure."
+msgid ""
+"Larkfield starts as a quiet river hamlet, and you are its first farmer"
 msgstr ""
 
 msgid ""
@@ -48308,15 +47942,7 @@ msgstr ""
 msgid "Press Enter when you are done launching."
 msgstr ""
 
-msgid ""
-"You are the director of the Fourth of July fireworks show. Each level plays "
-"a pattern, and you launch it back on beat. Try it out on a single boom"
-msgstr ""
-
-msgid ""
-"Starting at level 11, fireworks also launch on the left or right. Score 60 "
-"percent or higher to clear a level, and visit the Practice room anytime to "
-"try every firework without scoring."
+msgid "You are the director of the Fourth of July fireworks show"
 msgstr ""
 
 msgid ""
@@ -50307,16 +49933,7 @@ msgid "Hold {l} or {r} to paddle across the stream."
 msgstr ""
 
 #. one sentence of a longer line
-msgid "A petal is a soft bell that rises in pitch as it floats up to you."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Steer until it is straight ahead as it reaches you."
-msgstr ""
-
-#. placeholders: {paddle}
-#. one sentence of a longer line
-msgid "{paddle} Lapping water means a bank is close on that side."
+msgid "Launch it now."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -50324,11 +49941,32 @@ msgstr ""
 msgid "{sentence_start} launches your boat."
 msgstr ""
 
-#. placeholders: {sentence_start}, {paddle}
+#. placeholders: {sentence_start}
+msgid "{sentence_start} launches your boat. Launch it now."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Lapping water means a bank is close on that side."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Paddle to one side now."
+msgstr ""
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+msgid "{paddle} Lapping water means a bank is close on that side."
+msgstr ""
+
+#. placeholders: {paddle}
 msgid ""
-"{sentence_start} launches your boat. {paddle} Lapping water means a bank is "
-"close on that side. A petal is a soft bell that rises in pitch as it floats "
-"up to you. Steer until it is straight ahead as it reaches you."
+"{paddle} Lapping water means a bank is close on that side. Paddle to one "
+"side now."
+msgstr ""
+
+msgid ""
+"A petal is a soft bell that rises in pitch as it floats up to you. Steer "
+"until it is straight ahead as it reaches you. Catch a petal."
 msgstr ""
 
 msgid "Caught."
@@ -50355,28 +49993,13 @@ msgstr ""
 msgid "Clean."
 msgstr "Limpia."
 
-msgid ""
-"Sail a paper boat down a winding stream, catching petals and scraps on the "
-"beat. Practice here in slow water where nothing can go wrong"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "A bump is a wooden knock and a splash."
+msgid "{sentence_start} checks your combo and multiplier."
 msgstr ""
 
-#. one sentence of a longer line
-msgid ""
-"On a real stream, steer clear of stones, with their low gurgle, and the "
-"banks, because a bump resets your combo."
-msgstr ""
-
-#. placeholders: {sentence_start}, {h}
-msgid ""
-"On a real stream, steer clear of stones, with their low gurgle, and the "
-"banks, because a bump resets your combo. A bump is a wooden knock and a "
-"splash. {sentence_start} checks your combo and multiplier, and pressing it "
-"again right away gives your score and progress. {h} tells you where the "
-"current is and what is coming next."
+#. placeholders: {sentence_start}
+msgid "{sentence_start} checks your combo and multiplier. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -50384,11 +50007,12 @@ msgstr ""
 msgid "{h} tells you where the current is and what is coming next."
 msgstr ""
 
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
+#. placeholders: {h}
 msgid ""
-"{sentence_start} checks your combo and multiplier, and pressing it again "
-"right away gives your score and progress."
+"{h} tells you where the current is and what is coming next. Press it now."
+msgstr ""
+
+msgid "Sail a paper boat down a winding stream"
 msgstr ""
 
 msgid ""
@@ -51773,16 +51397,13 @@ msgstr ""
 msgid "Return to the Midnight Lanes title."
 msgstr "Volver al menú principal de Midnight Lanes."
 
-msgid "Press it now."
-msgstr "Púlsalo ahora."
-
 #. one sentence of a longer line
 msgid "Each soft shoe step sounds from where you stand."
 msgstr ""
 
 #. one sentence of a longer line
 msgid ""
-"Rolling dead centre often leaves a split, so angling in from off centre "
+"Rolling dead center often leaves a split, so angling in from off center "
 "gives you a much better shot at a strike."
 msgstr ""
 
@@ -51798,7 +51419,7 @@ msgstr ""
 #. placeholders: {l}, {r}, {POCKET_STAND}
 msgid ""
 "You are starting on board 20, straight in line with the head pin. Rolling "
-"dead centre often leaves a split, so angling in from off centre gives you a "
+"dead center often leaves a split, so angling in from off center gives you a "
 "much better shot at a strike. Use {l} and {r} to step left to board "
 "{POCKET_STAND}. Each soft shoe step sounds from where you stand."
 msgstr ""
@@ -51925,15 +51546,7 @@ msgstr ""
 msgid "New rack: board {stand}, {aim_words}."
 msgstr "Bolos nuevos: tabla {stand}, {aim_words}."
 
-msgid ""
-"Lane nine is all yours for ten frames of bowling, two balls a frame. Start "
-"by picking your stance and aim"
-msgstr ""
-
-msgid ""
-"Knock down all ten pins on the first ball for a strike, or across both "
-"balls for a spare. Choose Play for a full game, and check Help anytime for "
-"scoring details."
+msgid "Lane nine is all yours tonight"
 msgstr ""
 
 #. one sentence of a longer line
@@ -51963,23 +51576,6 @@ msgstr "Pleno, los diez bolos."
 #. placeholders: {release}
 msgid "{release} Strike, all ten pins."
 msgstr "{release} Pleno, los diez bolos."
-
-#. one sentence of a longer line
-msgid "In a game, your second ball goes at the pins left."
-msgstr "En una partida, tu segundo tiro va a los bolos que quedan."
-
-#. placeholders: {release}, {sentence_start}
-#. one sentence of a longer line
-msgid "{release} {sentence_start} down."
-msgstr "{release} {sentence_start} derribados."
-
-#. placeholders: {release}, {sentence_start}
-msgid ""
-"{release} {sentence_start} down. In a game, your second ball goes at the "
-"pins left."
-msgstr ""
-"{release} {sentence_start} derribados. En una partida, tu segundo tiro va a "
-"los bolos que quedan."
 
 msgid ""
 "You are a rogue courier skimming the dead transit rails of Black Sky City "
@@ -57925,13 +57521,7 @@ msgstr "Ningún carril está libre. Atraviésalo con el impulso."
 
 msgid ""
 "You are piloting a stolen combat skimmer through the dead transit lines of "
-"Black Sky City. Try out the controls here before the rail starts moving"
-msgstr ""
-
-msgid ""
-"Miss too much traffic and network stress climbs, and at 100 the network "
-"collapses. Practice run takes you through a guided route that pauses to "
-"explain each new kind of traffic, and your first Play run starts there too."
+"Black Sky City"
 msgstr ""
 
 msgid ""
@@ -59448,16 +59038,7 @@ msgid "Return to the Pantry Mouse title."
 msgstr "Volver al menú principal de Pantry Mouse."
 
 #. one sentence of a longer line
-msgid "A quick crunch means you ate one."
-msgstr ""
-
-#. one sentence of a longer line
 msgid "A soft tap on the boards is a step, and a dull thud is a wall."
-msgstr ""
-
-#. placeholders: {CRUMBS}
-#. one sentence of a longer line
-msgid "Go eat {CRUMBS} crumbs."
 msgstr ""
 
 #. placeholders: {l}, {r}, {u}, {d}
@@ -59465,18 +59046,18 @@ msgstr ""
 msgid "Move one cell at a time with {l}, {r}, {u}, and {d}."
 msgstr ""
 
-#. placeholders: {l}, {r}, {u}, {d}, {sniff}, {h}, {CRUMBS}
+#. placeholders: {l}, {r}, {u}, {d}
 msgid ""
 "Move one cell at a time with {l}, {r}, {u}, and {d}. A soft tap on the "
-"boards is a step, and a dull thud is a wall. {sniff} to sniff out the "
-"nearest crumbs: each tiny bright tick is a crumb, from its direction, "
-"nearest first. {h} points toward a safe crumb. A quick crunch means you ate "
-"one. Go eat {CRUMBS} crumbs."
+"boards is a step, and a dull thud is a wall. Take a step now."
 msgstr ""
 
-#. placeholders: {h}
 #. one sentence of a longer line
-msgid "{h} points toward a safe crumb."
+msgid "Take a step now."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Sniff now."
 msgstr ""
 
 #. placeholders: {sniff}
@@ -59486,19 +59067,40 @@ msgid ""
 "from its direction, nearest first."
 msgstr ""
 
+#. placeholders: {sniff}
+msgid ""
+"{sniff} to sniff out the nearest crumbs: each tiny bright tick is a crumb, "
+"from its direction, nearest first. Sniff now."
+msgstr ""
+
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "Clear every crumb to finish a pantry."
+msgid "{sentence_start} points toward a safe crumb."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} points toward a safe crumb. Press it now."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A quick crunch means you ate a crumb."
+msgstr ""
+
+#. placeholders: {CRUMBS}
+msgid "A quick crunch means you ate a crumb. Go eat {CRUMBS} crumbs."
+msgstr ""
+
+#. placeholders: {CRUMBS}
+#. one sentence of a longer line
+msgid "Go eat {CRUMBS} crumbs."
 msgstr ""
 
 #. placeholders: {CRUMBS}, {CRUMB_POINTS}
-#. one sentence of a longer line
 msgid "{CRUMBS} crumbs eaten, worth {CRUMB_POINTS} points each."
 msgstr ""
 
-#. placeholders: {CRUMBS}, {CRUMB_POINTS}
-msgid ""
-"{CRUMBS} crumbs eaten, worth {CRUMB_POINTS} points each. Clear every crumb "
-"to finish a pantry."
+#. one sentence of a longer line
+msgid "A pounce and a squeak means a cat caught you."
 msgstr ""
 
 #. one sentence of a longer line
@@ -59509,12 +59111,6 @@ msgstr ""
 msgid ""
 "An indrawn breath means you froze, and a soft breath out means you can move "
 "again."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"In a real run, a pounce and a squeak means you were caught, and it costs a "
-"whisker."
 msgstr ""
 
 #. one sentence of a longer line
@@ -59529,10 +59125,10 @@ msgstr ""
 msgid ""
 "Track the cat as it prowls nearby. The ginger cat has a bell on its collar, "
 "and the tabby pads softly. A short rising meow from the cat's side means it "
-"is within 2 steps. In a real run, a pounce and a squeak means you were "
-"caught, and it costs a whisker. {freeze_now} to freeze in place for 3 "
-"seconds so the nearest cat loses your scent. An indrawn breath means you "
-"froze, and a soft breath out means you can move again. Try freezing now."
+"is within 2 steps. A pounce and a squeak means a cat caught you. "
+"{freeze_now} to freeze in place for 3 seconds so the nearest cat loses your "
+"scent. An indrawn breath means you froze, and a soft breath out means you "
+"can move again. Try freezing now."
 msgstr ""
 
 #. one sentence of a longer line
@@ -59546,27 +59142,16 @@ msgid ""
 "scent."
 msgstr ""
 
-msgid ""
-"You are a mouse sneaking through a farmhouse pantry at night, hunting for "
-"crumbs while keeping out of the cats' reach. Try the practice pantry first, "
-"where getting caught costs nothing"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid ""
-"The ginger cat chases straight after you, while the tabby wanders until you "
-"get close."
+msgid "{sentence_start} tells you where every cat is."
 msgstr ""
 
-#. placeholders: {check}
-msgid ""
-"The ginger cat chases straight after you, while the tabby wanders until you "
-"get close. {check} whenever you want to check where every cat is."
+#. placeholders: {sentence_start}
+msgid "{sentence_start} tells you where every cat is. Press it now."
 msgstr ""
 
-#. placeholders: {check}
-#. one sentence of a longer line
-msgid "{check} whenever you want to check where every cat is."
+msgid "You are a mouse sneaking through a farmhouse pantry at night"
 msgstr ""
 
 msgid ""
@@ -61267,42 +60852,8 @@ msgstr ""
 msgid "Your banked {kept} is safe."
 msgstr "Tus {kept} cobrados están a salvo."
 
-#. one sentence of a longer line
 msgid ""
-"Pull up a chair at a paddle steamer dice table with three fellow passengers."
-msgstr ""
-
-#. placeholders: {LANDINGS}
-msgid ""
-"Pull up a chair at a paddle steamer dice table with three fellow "
-"passengers. Whoever banks the most over {LANDINGS} landings wins. Try one "
-"landing here to get the feel of it"
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Try one landing here to get the feel of it"
-msgstr ""
-
-#. placeholders: {LANDINGS}
-#. one sentence of a longer line
-msgid "Whoever banks the most over {LANDINGS} landings wins."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Play starts a full night."
-msgstr "Jugar empieza una noche completa."
-
-#. placeholders: {l}, {h}
-#. one sentence of a longer line
-msgid ""
-"{l} to check each passenger and their total, or {h} to ask what a careful "
-"player would do."
-msgstr ""
-
-#. placeholders: {l}, {h}
-msgid ""
-"{l} to check each passenger and their total, or {h} to ask what a careful "
-"player would do. Play starts a full night."
+"Pull up a chair at a paddle steamer dice table with three fellow passengers"
 msgstr ""
 
 msgid ""
@@ -64566,9 +64117,6 @@ msgstr ""
 msgid "pick a seed with {u} and {d}, and press Enter to plant it"
 msgstr ""
 
-msgid "Touch and hold"
-msgstr ""
-
 #. one sentence of a longer line
 msgid ""
 "A hollow knock as you step means an empty planter, and the railing is the "
@@ -64644,35 +64192,25 @@ msgid ""
 "{press_t} to pick them off."
 msgstr ""
 
-msgid ""
-"Turn a city rooftop into a garden whose plants play music together. Learn "
-"how to plant seeds, water soil, and pick off pests in this practice garden"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid ""
-"Harvesting beside a different blooming or ripe plant can cross them into "
-"new seeds."
+msgid "{sentence_start} checks what needs you."
 msgstr ""
 
-#. placeholders: {press_t}
+#. placeholders: {sentence_start}
+msgid "{sentence_start} checks what needs you. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "When a plant ripens, it sparkles: {press_t} to harvest it."
+msgid "{sentence_start} points to the nearest job."
 msgstr ""
 
-#. placeholders: {press_t}, {bench}, {s}, {h}
-msgid ""
-"When a plant ripens, it sparkles: {press_t} to harvest it. Harvesting "
-"beside a different blooming or ripe plant can cross them into new seeds. "
-"{bench} to sit on the bench and pass time faster, {s} to check what needs "
-"you, or {h} to point to the nearest job."
+#. placeholders: {sentence_start}
+msgid "{sentence_start} points to the nearest job. Press it now."
 msgstr ""
 
-#. placeholders: {bench}, {s}, {h}
-#. one sentence of a longer line
-msgid ""
-"{bench} to sit on the bench and pass time faster, {s} to check what needs "
-"you, or {h} to point to the nearest job."
+msgid "Turn a city rooftop into a garden whose plants play music together"
 msgstr ""
 
 msgid ""
@@ -67525,10 +67063,6 @@ msgstr "Rueda fijada, y la caja se abre de par en par"
 msgid "Find the tumbler at {SECRET} first."
 msgstr "Primero encuentra el pestillo en el {SECRET}."
 
-#. one sentence of a longer line
-msgid "In a real safe that is a strike, and three strikes jam it."
-msgstr "En una caja real eso es un fallo, y con tres fallos se atasca."
-
 #. placeholders: {get}
 #. one sentence of a longer line
 msgid "That spring means the wheel sprang back: {get} is not the number."
@@ -67536,55 +67070,11 @@ msgstr ""
 
 #. placeholders: {get}, {SECRET}
 msgid ""
-"That spring means the wheel sprang back: {get} is not the number. In a real "
-"safe that is a strike, and three strikes jam it. Find the tumbler at "
-"{SECRET} first."
+"That spring means the wheel sprang back: {get} is not the number. Find the "
+"tumbler at {SECRET} first."
 msgstr ""
 
-msgid ""
-"You are about to crack a practice safe with one wheel and no clock, so you "
-"can get a feel for the dial and how the tumbler drops"
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A false gate is a hollow, rattling tick at a wrong number: ignore it."
-msgstr ""
-
-#. placeholders: {t}
-#. one sentence of a longer line
-msgid ""
-"In a real safe, turning the dial does not read every number out loud, so "
-"press {t} whenever you want to check where you are."
-msgstr ""
-
-#. placeholders: {t}
-msgid ""
-"In a real safe, turning the dial does not read every number out loud, so "
-"press {t} whenever you want to check where you are. Real safes have two to "
-"five wheels, and later ones bring in false gates and a night guard. A false "
-"gate is a hollow, rattling tick at a wrong number: ignore it. When the "
-"guard's footsteps stop and his keys jingle, keep still until he walks away. "
-"Play starts you on the office lockbox, and Practice dial gives you endless "
-"single wheels to warm up on."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Play starts you on the office lockbox, and Practice dial gives you endless "
-"single wheels to warm up on."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Real safes have two to five wheels, and later ones bring in false gates and "
-"a night guard."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"When the guard's footsteps stop and his keys jingle, keep still until he "
-"walks away."
+msgid "A small safe with one wheel sits in front of you"
 msgstr ""
 
 msgid ""
@@ -68851,23 +68341,22 @@ msgstr ""
 msgid "Match each dispatcher call with its {key}."
 msgstr ""
 
-#. one sentence of a longer line
-msgid "Now you are in the practice room, where there is no clock."
-msgstr ""
-
-#. placeholders: {sentence_start}, {key}, {sentence_start2}, {TRAINS}
-msgid ""
-"Now you are in the practice room, where there is no clock. {sentence_start} "
-"opens the line. Match each dispatcher call with its {key}. A rush from left "
-"to right means your answer was right and the train is through. "
-"{sentence_start2} repeats the call whenever you need it. Send {TRAINS} "
-"trains through."
-msgstr ""
-
 #. placeholders: {TRAINS}
 #. one sentence of a longer line
 msgid "Send {TRAINS} trains through."
 msgstr "Haz pasar {TRAINS} trenes."
+
+#. one sentence of a longer line
+msgid "There is no clock yet."
+msgstr ""
+
+#. placeholders: {sentence_start}, {key}, {sentence_start2}, {TRAINS}
+msgid ""
+"There is no clock yet. {sentence_start} opens the line. Match each "
+"dispatcher call with its {key}. A rush from left to right means your answer "
+"was right and the train is through. {sentence_start2} repeats the call "
+"whenever you need it. Send {TRAINS} trains through."
+msgstr ""
 
 #. placeholders: {sentence_start2}
 #. one sentence of a longer line
@@ -68895,15 +68384,15 @@ msgid "Answer each call before its time runs out."
 msgstr ""
 
 #. one sentence of a longer line
-msgid "Now on the clock, like a real shift."
+msgid "Now the clock runs."
 msgstr ""
 
 #. placeholders: {sentence_start}, {TIMED_TRAINS}
 msgid ""
-"Now on the clock, like a real shift. A dry, quiet tick keeps the tempo, and "
-"it quickens as the time to answer shrinks. Answer each call before its time "
-"runs out. A long squeal and a crash means a wrong or late answer derailed "
-"the train, and the shift starts over. {sentence_start} opens the line. Send "
+"Now the clock runs. A dry, quiet tick keeps the tempo, and it quickens as "
+"the time to answer shrinks. Answer each call before its time runs out. A "
+"long squeal and a crash means a wrong or late answer derailed the train, "
+"and the shift starts over. {sentence_start} opens the line. Send "
 "{TIMED_TRAINS} trains through."
 msgstr ""
 
@@ -68916,32 +68405,16 @@ msgstr ""
 msgid "{TIMED_TRAINS} trains through."
 msgstr ""
 
-msgid ""
-"You are working the night shift in a country junction signal box, throwing "
-"levers and ringing back before each train reaches the points"
-msgstr ""
-
-#. placeholders: {window_words}
-#. one sentence of a longer line
-msgid ""
-"On a real shift, each call has a time window, starting at {window_words} "
-"and shrinking as more trains pass."
-msgstr ""
-
-#. placeholders: {window_words}, {sentence_start}
-msgid ""
-"On a real shift, each call has a time window, starting at {window_words} "
-"and shrinking as more trains pass. One wrong or late move derails the train "
-"and ends the shift. {sentence_start} reads your shift status and score."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "One wrong or late move derails the train and ends the shift."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 msgid "{sentence_start} reads your shift status and score."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} reads your shift status and score. Press it now."
+msgstr ""
+
+msgid "You are working the night shift in a country junction signal box"
 msgstr ""
 
 msgid ""
@@ -72442,10 +71915,6 @@ msgstr "Hojas fuera a los {seconds_words}, {words}. {after}"
 msgid "The leaves steeped so long they came out on their own. Very strong."
 msgstr "Las hojas infusionaron tanto que salieron solas. Muy fuerte."
 
-#. one sentence of a longer line
-msgid "Try it now."
-msgstr ""
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
 msgid ""
@@ -72460,43 +71929,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"You run a small tea house at your own pace, where every cup is welcome. "
-"Brew a cup of Sencha to get the feel of the counter"
-msgstr ""
-
-#. placeholders: {t}
-#. one sentence of a longer line
-msgid ""
-"During a steep, the clock ticks each second and calls out every 5 seconds, "
-"so {t} checks the steam until you buy the sand timer."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"In the tea house, a small brass bell means a guest came in, and they say "
-"what they want."
-msgstr ""
-
-#. placeholders: {t}
-msgid ""
-"In the tea house, a small brass bell means a guest came in, and they say "
-"what they want. Three warm rising notes mean a perfect cup, two a lovely "
-"cup, and one soft note a kind cup. During a steep, the clock ticks each "
-"second and calls out every 5 seconds, so {t} checks the steam until you buy "
-"the sand timer. Play opens the doors for an afternoon, and Practice brewing "
-"lets you try any tea on your shelf."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Play opens the doors for an afternoon, and Practice brewing lets you try "
-"any tea on your shelf."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Three warm rising notes mean a perfect cup, two a lovely cup, and one soft "
-"note a kind cup."
+"You run a small tea house at your own pace, where every cup is welcome"
 msgstr ""
 
 msgid ""
@@ -74383,20 +73816,7 @@ msgid "Hold {l} or {r} to lean across the five lanes."
 msgstr ""
 
 #. one sentence of a longer line
-msgid ""
-"A bright chime means you took it, and a low falling note behind you means "
-"you missed it."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Line up in its lane as it reaches you to take it."
-msgstr ""
-
-#. placeholders: {lean}
-#. one sentence of a longer line
-msgid ""
-"{lean} A lantern lights ahead of you with a soft bell in its lane, and a "
-"crackling flame comes toward you."
+msgid "Push off now."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -74404,12 +73824,23 @@ msgstr ""
 msgid "{sentence_start} pushes off onto the ice."
 msgstr ""
 
-#. placeholders: {sentence_start}, {lean}
+#. placeholders: {sentence_start}
+msgid "{sentence_start} pushes off onto the ice. Push off now."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Lean into another lane now."
+msgstr ""
+
+#. placeholders: {lean}
+msgid "{lean} Lean into another lane now."
+msgstr ""
+
 msgid ""
-"{sentence_start} pushes off onto the ice. {lean} A lantern lights ahead of "
-"you with a soft bell in its lane, and a crackling flame comes toward you. "
-"Line up in its lane as it reaches you to take it. A bright chime means you "
-"took it, and a low falling note behind you means you missed it."
+"A lantern lights ahead of you with a soft bell in its lane, and a crackling "
+"flame comes toward you. Line up in its lane as it reaches you to take it. A "
+"bright chime means you took it, and a low falling note behind you means you "
+"missed it. Take a lantern."
 msgstr ""
 
 msgid ""
@@ -74485,31 +73916,17 @@ msgstr ""
 msgid "Landed."
 msgstr "Clavada."
 
-msgid ""
-"Glide across a frozen pond at night, catching lanterns as they light ahead "
-"of you. Practice here with no snow and no score"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
 msgid ""
-"On a real pond, snow settles as you skate and ends the night once it covers "
-"the ice, while each lantern sweeps part of the ice clear."
+"{sentence_start} checks nearby hazards, the next lantern, and your spot on "
+"the ice."
 msgstr ""
 
-#. placeholders: {sentence_start}, {h}
+#. placeholders: {sentence_start}
 msgid ""
-"On a real pond, snow settles as you skate and ends the night once it covers "
-"the ice, while each lantern sweeps part of the ice clear. Watch for thin "
-"ice on later ponds too: ice creaking and ticking comes toward you, so lean "
-"out of its way. {sentence_start} checks nearby hazards, the next lantern, "
-"and your spot on the ice, and pressing it again gives your score, line, and "
-"snow depth. {h} tells you which way to lean."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Watch for thin ice on later ponds too: ice creaking and ticking comes "
-"toward you, so lean out of its way."
+"{sentence_start} checks nearby hazards, the next lantern, and your spot on "
+"the ice. Press it now."
 msgstr ""
 
 #. placeholders: {h}
@@ -74517,11 +73934,14 @@ msgstr ""
 msgid "{h} tells you which way to lean."
 msgstr ""
 
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} checks nearby hazards, the next lantern, and your spot on "
-"the ice, and pressing it again gives your score, line, and snow depth."
+#. placeholders: {h}
+msgid "{h} tells you which way to lean. Press it now."
+msgstr ""
+
+msgid "Glide across a frozen pond at night"
+msgstr ""
+
+msgid "Choose Play when you are ready."
 msgstr ""
 
 msgid ""
@@ -76220,11 +75640,39 @@ msgstr ""
 msgid "Each time the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
+#. one sentence of a longer line
 msgid ""
-"Lesson 4 of 4, the landing. Fall freely until you get the Burn now call. A "
-"radio click comes before each call. A thud and a creak means you landed "
-"safely. A heavy crunch means you came down too fast, and you start again "
-"from the top."
+"A heavy crunch means you came down too fast, and you start again from the "
+"top."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A radio click comes before each call."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A thud and a creak means you landed safely."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Fall freely until you get the Burn now call."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Lesson 4 of 4, the landing."
+msgstr ""
+
+#. placeholders: {safe}
+msgid ""
+"Lesson 4 of 4, the landing. To land safely, touch down slower than {safe}. "
+"Fall freely until you get the Burn now call. A radio click comes before "
+"each call. A thud and a creak means you landed safely. A heavy crunch means "
+"you came down too fast, and you start again from the top."
+msgstr ""
+
+#. placeholders: {safe}
+#. one sentence of a longer line
+msgid "To land safely, touch down slower than {safe}."
 msgstr ""
 
 #. placeholders: {speed_words}
@@ -76234,41 +75682,25 @@ msgstr "Aterrizaje seguro a {speed_words}."
 msgid "landed"
 msgstr ""
 
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid ""
-"These four quick lessons on the practice pad give you endless fuel to get "
-"the feel of the lander"
+msgid "{sentence_start} reports your height, speed, and fuel."
 msgstr ""
 
-#. placeholders: {safe}
+#. placeholders: {sentence_start}
+msgid "{sentence_start} reports your height, speed, and fuel. Press it now."
+msgstr ""
+
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "To land safely, touch down slower than {safe}."
+msgid "{sentence_start} requests an immediate call-out."
 msgstr ""
 
-#. placeholders: {safe}
-msgid ""
-"To land safely, touch down slower than {safe}. These four quick lessons on "
-"the practice pad give you endless fuel to get the feel of the lander"
+#. placeholders: {sentence_start}
+msgid "{sentence_start} requests an immediate call-out. Press it now."
 msgstr ""
 
-#. one sentence of a longer line
-msgid ""
-"On a real moon your fuel tank is tight, so fall freely first and save your "
-"burn for the approach."
-msgstr ""
-
-#. placeholders: {sentence_start}, {sentence_start2}
-msgid ""
-"On a real moon your fuel tank is tight, so fall freely first and save your "
-"burn for the approach. {sentence_start} reports your height, speed, and "
-"fuel, and {sentence_start2} requests an immediate call-out."
-msgstr ""
-
-#. placeholders: {sentence_start}, {sentence_start2}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} reports your height, speed, and fuel, and "
-"{sentence_start2} requests an immediate call-out."
+msgid "You are at the controls of a small lander above the landing pad"
 msgstr ""
 
 msgid ""
@@ -78370,49 +77802,16 @@ msgstr ""
 msgid "Chest taken."
 msgstr "Cofre recogido."
 
-msgid ""
-"You are at the helm of a small salvage submarine. This practice dive puts a "
-"single chest nearby so you can get a feel for the sonar and controls"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid ""
-"A short stony knock is a rock, a rushing hiss is a current, and a soft low "
-"hum is a friendly whale that shares air."
+msgid "{sentence_start} points you to the nearest treasure."
 msgstr ""
 
-#. one sentence of a longer line
-msgid ""
-"A wreck echoes with a hollow metal clang: stop beside it and hold still "
-"while the grab arm clanks."
+#. placeholders: {sentence_start}
+msgid "{sentence_start} points you to the nearest treasure. Press it now."
 msgstr ""
 
-#. one sentence of a longer line
-msgid ""
-"On a real dive, make sure you surface before your air runs out: warnings "
-"sound at half, at a quarter, and again near the end."
-msgstr ""
-
-#. placeholders: {sentence_start}, {b}
-msgid ""
-"On a real dive, make sure you surface before your air runs out: warnings "
-"sound at half, at a quarter, and again near the end. A wreck echoes with a "
-"hollow metal clang: stop beside it and hold still while the grab arm "
-"clanks. A short stony knock is a rock, a rushing hiss is a current, and a "
-"soft low hum is a friendly whale that shares air. {sentence_start} points "
-"you to the nearest treasure, and {b} drops a marker buoy that beeps from "
-"where you left it. Practice dive gives you endless air."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Practice dive gives you endless air."
-msgstr ""
-
-#. placeholders: {sentence_start}, {b}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} points you to the nearest treasure, and {b} drops a marker "
-"buoy that beeps from where you left it."
+msgid "You are at the helm of a small salvage submarine"
 msgstr ""
 
 msgid ""
@@ -81287,35 +80686,16 @@ msgstr ""
 "Traza en orden todas las estrellas de una figura y entrará en tu diario de "
 "estrellas."
 
-msgid ""
-"You are lying back on a dark hilltop under the night sky with no clock to "
-"worry about. Try out the basics under tonight's sky"
-msgstr ""
-
+#. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid ""
-"The sky follows the real calendar, and more constellations rise as your "
-"journal grows."
-msgstr ""
-"El cielo sigue el calendario real, y salen más constelaciones según crece "
-"tu diario."
-
-#. placeholders: {sentence_start}, {keys_or_touch}
-msgid ""
-"The sky follows the real calendar, and more constellations rise as your "
-"journal grows. {sentence_start} reports where your point is, and "
-"{keys_or_touch}"
+msgid "{sentence_start} reports where your point is."
 msgstr ""
 
-#. placeholders: {sentence_start}, {keys_or_touch}
-#. one sentence of a longer line
-msgid "{sentence_start} reports where your point is, and {keys_or_touch}"
+#. placeholders: {sentence_start}
+msgid "{sentence_start} reports where your point is. Press it now."
 msgstr ""
 
-msgid "pressing Enter twice heads home."
-msgstr ""
-
-msgid "touching and holding twice heads home."
+msgid "You are lying back on a dark hilltop under the night sky"
 msgstr ""
 
 msgid ""
@@ -82183,13 +81563,6 @@ msgstr ""
 msgid "Return to the title of The Echo."
 msgstr "Volver al menú principal de The Echo."
 
-msgid "setting a pipe too early"
-msgstr ""
-
-#. placeholders: {control_name}
-msgid "pressing {control_name} too early"
-msgstr ""
-
 #. one sentence of a longer line
 msgid "A clear bell means it is in tune."
 msgstr ""
@@ -82259,30 +81632,7 @@ msgid ""
 "{tab} plays the true note on its own."
 msgstr ""
 
-msgid ""
-"Theo's notes lie open on the cellar bench: tune the Echo's pipes from low "
-"to high until every wobble settles still"
-msgstr ""
-
-#. placeholders: {right}
-#. one sentence of a longer line
-msgid ""
-"A full rank runs through several pipes from low to high, and {right} steps "
-"up the rank by hand."
-msgstr ""
-
-#. placeholders: {right}, {early}
-msgid ""
-"A full rank runs through several pipes from low to high, and {right} steps "
-"up the rank by hand. In a scored rank, using a hint or {early} costs a few "
-"points, though every tuned pipe still scores at least 2."
-msgstr ""
-
-#. placeholders: {early}
-#. one sentence of a longer line
-msgid ""
-"In a scored rank, using a hint or {early} costs a few points, though every "
-"tuned pipe still scores at least 2."
+msgid "Theo's notes lie open on the cellar bench"
 msgstr ""
 
 msgid ""
@@ -84948,31 +84298,7 @@ msgid "You gathered the crab."
 msgstr ""
 
 msgid ""
-"The tide is out and rock pools stretch along the shore in front of you. "
-"Practice leaning in and gathering creatures here with no tide to rush you"
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"On a real trip, you gather until the tide comes back in, and everything you "
-"find comes home to your aquarium."
-msgstr ""
-
-#. placeholders: {keys_or_touch}
-msgid ""
-"On a real trip, you gather until the tide comes back in, and everything you "
-"find comes home to your aquarium. These practice creatures stay in their "
-"pools. {keys_or_touch}"
-msgstr ""
-
-#. one sentence of a longer line
-msgid "These practice creatures stay in their pools."
-msgstr ""
-
-msgid "Press F1 anytime for the rest of the controls."
-msgstr ""
-
-msgid "Flick up with two fingers anytime for the rest of the controls."
+"The tide is out and rock pools stretch along the shore in front of you"
 msgstr ""
 
 msgid ""
@@ -86652,6 +85978,9 @@ msgstr ""
 msgid "flick"
 msgstr ""
 
+msgid "press"
+msgstr ""
+
 msgid "Holding adds no further shift; release between presses."
 msgstr "Mantener no te mueve más; suelta entre pulsaciones."
 
@@ -86909,14 +86238,7 @@ msgstr ""
 msgid "{sentence_start} reports your lean, and {h} gives advice."
 msgstr ""
 
-msgid ""
-"You are stepping out onto a wire strung between rooftops, high above the "
-"city. Start out on a low practice wire over the garden"
-msgstr ""
-
-msgid ""
-"Long wires sway the hardest near mid-span. You can walk this practice wire "
-"again any time from the title menu."
+msgid "You are stepping out onto a low wire strung over the garden"
 msgstr ""
 
 msgid ""
@@ -90909,38 +90231,16 @@ msgid ""
 "goes back on the shelf and costs points, never time."
 msgstr ""
 
-msgid ""
-"Winter Wonderland pairs Gift Sort on the workshop belt with the Wish Desk, "
-"and story mode plays both in order. Try out each part in turn"
-msgstr ""
-
-#. placeholders: {d}
-#. one sentence of a longer line
-msgid "From shift 3, {d} drops unwanted gifts in the return sack."
-msgstr ""
-
-#. placeholders: {d}, {sentence_start}, {sentence_start2}
-msgid ""
-"From shift 3, {d} drops unwanted gifts in the return sack. {sentence_start} "
-"reports your status, reading the gift and clock first in Gift Sort and the "
-"shift, gifts sorted, and score on a second press. {sentence_start2} gives a "
-"hint. Midnight Countdown, the New Year's Eve rhythm game, teaches itself on "
-"its first night."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Midnight Countdown, the New Year's Eve rhythm game, teaches itself on its "
-"first night."
-msgstr ""
-"Midnight Countdown, el juego de ritmo de Nochevieja, se enseña solo en su "
-"primera noche."
-
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid ""
-"{sentence_start} reports your status, reading the gift and clock first in "
-"Gift Sort and the shift, gifts sorted, and score on a second press."
+msgid "{sentence_start} reports your status."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} reports your status. Press it now."
+msgstr ""
+
+msgid "It is the busy season at Santa's workshop"
 msgstr ""
 
 #. placeholders: {name}
@@ -95033,6 +94333,39 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "In a game, your second ball goes at the pins left."
+#~ msgstr "En una partida, tu segundo tiro va a los bolos que quedan."
+
+#~ msgid "{release} {sentence_start} down."
+#~ msgstr "{release} {sentence_start} derribados."
+
+#~ msgid ""
+#~ "{release} {sentence_start} down. In a game, your second ball goes at the "
+#~ "pins left."
+#~ msgstr ""
+#~ "{release} {sentence_start} derribados. En una partida, tu segundo tiro va a "
+#~ "los bolos que quedan."
+
+#~ msgid "Play starts a full night."
+#~ msgstr "Jugar empieza una noche completa."
+
+#~ msgid "In a real safe that is a strike, and three strikes jam it."
+#~ msgstr "En una caja real eso es un fallo, y con tres fallos se atasca."
+
+#~ msgid ""
+#~ "The sky follows the real calendar, and more constellations rise as your "
+#~ "journal grows."
+#~ msgstr ""
+#~ "El cielo sigue el calendario real, y salen más constelaciones según crece "
+#~ "tu diario."
+
+#~ msgid ""
+#~ "Midnight Countdown, the New Year's Eve rhythm game, teaches itself on its "
+#~ "first night."
+#~ msgstr ""
+#~ "Midnight Countdown, el juego de ritmo de Nochevieja, se enseña solo en su "
+#~ "primera noche."
 
 #~ msgid "{said}Tutorial done."
 #~ msgstr "{said}Tutorial terminado."
@@ -99433,9 +98766,6 @@ msgstr "Theo"
 
 #~ msgid "Move to place 2."
 #~ msgstr "Ve a la posición 2."
-
-#~ msgid "This row has 2 places."
-#~ msgstr "Esta fila tiene 2 posiciones."
 
 #~ msgid ""
 #~ "{sentence_start} and {r} move between the places in your guess, called a "

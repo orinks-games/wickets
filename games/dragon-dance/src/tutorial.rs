@@ -110,15 +110,20 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, street: Live<DanceScreen>) -> Lesson {
         .start(move |_ctx| gong_street.with(|s| at_start.set(s.dance.perfect + s.dance.good)))
         .teaches(&[ParlorAction::Primary]);
 
+    let ahead = street.step_press(
+        format!(
+            "{} lists what is coming down the street. Press it now.",
+            sentence_start(&u)
+        ),
+        ParlorAction::Up,
+    );
+
     Lesson::new(
         ID,
         "Dragon Dance",
-        "You are at the head of a long paper dragon in a street parade, and the rest of the dragon follows wherever you lead. You will warm up on the practice street first.",
+        "You are at the head of a long paper dragon in a street parade, and the rest of the dragon follows wherever you lead.",
     )
     .step(follow)
     .step(gong)
-    .outro(format!(
-        "A red envelope rustles with little bells as it comes down its lane: step into that lane to catch it and grow longer. Firecrackers fizz and crackle in their lane: keep your head out of it. {} lists what is coming down the street. Choose Play on the title when you are ready for the first street.",
-        sentence_start(&u)
-    ))
+    .step(ahead)
 }

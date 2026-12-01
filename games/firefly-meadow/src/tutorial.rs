@@ -83,13 +83,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Secondary]);
 
-    Lesson::new(
-        ID,
-        "Firefly Meadow",
-        "Wander a meadow at dusk and catch blinking fireflies in your jar. Nothing here can go wrong. Try it out on the practice patch.",
-    )
-    .step(walk)
-    .step(catch)
-    .step(release)
-    .outro(format!("Some species flash two or three times in a row, so {} once for every flash. A light tick means one flash answered, and a falling sigh means the blink ended before you answered them all. Your jar holds 6 fireflies, and named chords are saved in your journal. Pick Play to walk the home meadow.", crate::evening::press(ctx, ParlorAction::Primary)))
+    Lesson::new(ID, "Firefly Meadow", "Wander a meadow at dusk.")
+        .step(walk)
+        .step(catch)
+        .step(release)
 }

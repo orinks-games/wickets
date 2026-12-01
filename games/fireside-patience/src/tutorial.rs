@@ -706,8 +706,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, screen: Live<PlayScreen>) -> Lesson {
     Lesson::new(
         ID,
         "Fireside Patience",
-        "A game of patience by the fire: put all 52 cards on the four foundations by suit, ace to king. There is no clock, and any move can be taken back. Learn by playing a whole deal",
+        "A game of patience by the fire. Learn by playing a whole deal",
     )
     .step(deal)
-    .outro("Play deals a new game.")
 }

@@ -88,16 +88,21 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     )
     .teaches(&[ParlorAction::Hint]);
 
+    let sky = field.step_press(
+        format!(
+            "{} lists everything in the sky. Press it now.",
+            sentence_start(&t)
+        ),
+        ParlorAction::Secondary,
+    );
+
     Lesson::new(
         ID,
         "Cupid's Quiver",
-        "You are standing on a rooftop at dusk with a bow in hand, while paper hearts drift across the evening sky. You will start on the practice field, with endless arrows.",
+        "You are standing on a rooftop at dusk with a bow in hand, while paper hearts drift across the evening sky.",
     )
     .step(turn)
     .step(draw)
     .step(hit)
-    .outro(format!(
-        "Hearts arrive in pairs of the same color, so hit both in a row for a sweetheart pair bonus. {} lists everything in the sky. Choose Play on the title to climb six rooftops, and check Help for the full scoring rules.",
-        sentence_start(&t)
-    ))
+    .step(sky)
 }

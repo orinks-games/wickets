@@ -64,7 +64,11 @@ fn the_dial_takes_play_gestures() {
         State::touch_mode(&Crack::with_seed(Mode::Practice, 42)),
         TouchMode::Play
     );
-    assert!(spoke(&h, "two-finger flick down pauses"), "{:?}", h.spoken());
+    assert!(
+        spoke(&h, "two-finger flick down pauses"),
+        "{:?}",
+        h.spoken()
+    );
 }
 
 #[test]
@@ -133,7 +137,10 @@ fn help_names_gestures_on_a_touch_screen() {
 fn help_md_has_a_touch_version_of_each_topic_that_names_keys() {
     let all = parlor_core::help::topics(safecracker::HELP);
     let touch = parlor_core::help::topics_for(&all, true);
-    assert_eq!(touch.len(), parlor_core::help::topics_for(&all, false).len());
+    assert_eq!(
+        touch.len(),
+        parlor_core::help::topics_for(&all, false).len()
+    );
     for topic in &touch {
         for page in &topic.pages {
             no_key_names(page);
@@ -149,6 +156,9 @@ fn the_tutorial_names_gestures() {
     h.frame(0.0);
     h.frame(0.1);
     let said = h.spoken().join(" ");
-    assert!(said.contains("Flick left turns it one number down"), "{said}");
+    assert!(
+        said.contains("Flick left turns it one number down"),
+        "{said}"
+    );
     no_key_names(&said);
 }

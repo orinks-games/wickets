@@ -35,10 +35,9 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `belt` and `desk`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, d, p, rep, s, h) = (
+    let (l, r, p, rep, s, h) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
-        k(ParlorAction::Down),
         k(ParlorAction::Primary),
         k(ParlorAction::Repeat),
         k(ParlorAction::Status),
@@ -138,10 +137,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     )
     .teaches(&[ParlorAction::Primary]);
 
+    let status = desk.step_press(
+        format!("{} reports your status. Press it now.", sentence_start(&s)),
+        ParlorAction::Status,
+    );
+    let hint = desk.step_press(
+        format!("{} gives a hint. Press it now.", sentence_start(&h)),
+        ParlorAction::Hint,
+    );
+
     Lesson::new(
         ID,
         "Winter Wonderland",
-        "Winter Wonderland pairs Gift Sort on the workshop belt with the Wish Desk, and story mode plays both in order. Try out each part in turn",
+        "It is the busy season at Santa's workshop",
     )
     .step(brief)
     .step(shake)
@@ -149,9 +157,6 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     .step(open)
     .step(find)
     .step(wrap)
-    .outro(format!(
-        "From shift 3, {d} drops unwanted gifts in the return sack. {} reports your status, reading the gift and clock first in Gift Sort and the shift, gifts sorted, and score on a second press. {} gives a hint. Midnight Countdown, the New Year's Eve rhythm game, teaches itself on its first night.",
-        sentence_start(&s),
-        sentence_start(&h)
-    ))
+    .step(status)
+    .step(hint)
 }

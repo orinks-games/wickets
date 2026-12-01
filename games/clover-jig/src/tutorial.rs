@@ -37,11 +37,10 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 /// The tutorial on `room`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     let k = |a| ctx.control_name(a);
-    let (l, r, p, h) = (
+    let (l, r, p) = (
         k(ParlorAction::Left),
         k(ParlorAction::Right),
         k(ParlorAction::Primary),
-        k(ParlorAction::Hint),
     );
 
     let touch = ctx.uses_touch();
@@ -69,7 +68,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     let names = if touch { "gesture" } else { "key" };
     let dance = room.step(
         format!(
-            "The caller names each step one beat ahead. {} dances left, {r} dances right, and {p} hops. In the practice room, the music pauses at each step and names the {names} for you. A scuff and a thud is a stumble: the wrong step, or none. Try dancing {STEPS} steps.",
+            "The caller names each step one beat ahead. {} dances left, {r} dances right, and {p} hops. Here, the music pauses at each step and names the {names} for you. A scuff and a thud is a stumble: the wrong step, or none. Try dancing {STEPS} steps.",
             sentence_start(&l)
         ),
         {
@@ -131,19 +130,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     Lesson::new(
         ID,
         "Clover Jig",
-        "You are on the floor at the village ceili, where the caller shouts each move a beat ahead of the music. You will start in the practice room, where the tune pauses for every step.",
+        "You are on the floor at the village ceili.",
     )
     .step(start)
     .step(dance)
     .step(live)
-    .outro(if touch {
-        format!(
-            "Before any dance starts, {} to preview every step with its call. Choose Play on the title when you are ready for the first set.",
-            ctx.control_prompt(ParlorAction::Hint).to_lowercase()
-        )
-    } else {
-        format!(
-            "Before any dance starts, press {h} to preview every step with its call. Choose Play on the title when you are ready for the first set."
-        )
-    })
 }

@@ -72,20 +72,11 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
     let k = |a| ctx.control_name(a);
     let set = ctx.control_prompt(ParlorAction::Primary);
-    let early = if ctx.uses_touch() {
-        "setting a pipe too early".to_string()
-    } else {
-        format!(
-            "pressing {} too early",
-            ctx.control_name(ParlorAction::Primary)
-        )
-    };
-    let (up, down, h, tab, right) = (
+    let (up, down, h, tab) = (
         k(ParlorAction::Up),
         k(ParlorAction::Down),
         k(ParlorAction::Hint),
         k(ParlorAction::Secondary),
-        k(ParlorAction::Right),
     );
 
     let first = rank.step(
@@ -115,15 +106,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
     )
     .teaches(&[ParlorAction::Hint, ParlorAction::Secondary]);
 
-    Lesson::new(
-        ID,
-        "The Echo",
-        "Theo's notes lie open on the cellar bench: tune the Echo's pipes from low to high until every wobble settles still",
-    )
-    .step(first)
-    .step(second)
-    .outro(format!(
-        "A full rank runs through several pipes from low to high, and {} steps up the rank by hand. In a scored rank, using a hint or {early} costs a few points, though every tuned pipe still scores at least 2.",
-        right
-    ))
+    Lesson::new(ID, "The Echo", "Theo's notes lie open on the cellar bench")
+        .step(first)
+        .step(second)
 }

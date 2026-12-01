@@ -78,23 +78,25 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, lanes: Live<RunScreen>) -> Lesson {
         })
         .teaches(&[ParlorAction::Secondary, ParlorAction::Primary]);
 
+    let status = lanes.step_press(
+        format!(
+            "{} gives your lane and what lands next. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
+    let hint = lanes.step_press(
+        format!("{} gives a hint. Press it now.", sentence_start(&h)),
+        ParlorAction::Hint,
+    );
+
     Lesson::new(
         ID,
         "Basket Run",
-        "It is Easter morning, and eggs are tumbling down from the trees over the meadow. Catch them in your basket and carry them back to the cart. You will try it out in the practice lanes first, where nothing costs a basket.",
+        "It is Easter morning, and eggs are tumbling down from the trees over the meadow",
     )
     .step(catch)
     .step(banked)
-    .outro(if ctx.uses_touch() {
-        format!(
-            "In a real run, mud clods fall with a low, gloopy wobble and bees dive with a buzz: step out of their lane. Golden eggs sparkle with little bells and are worth five regular eggs. Three wooden knocks mean your basket is full, and you need to bank before the bell ends the round. {} for your lane and what lands next, and again for the clock. {} whenever you want a hint.",
-            ctx.control_prompt(ParlorAction::Status),
-            ctx.control_prompt(ParlorAction::Hint)
-        )
-    } else {
-        format!(
-            "In a real run, mud clods fall with a low, gloopy wobble and bees dive with a buzz: step out of their lane. Golden eggs sparkle with little bells and are worth five regular eggs. Three wooden knocks mean your basket is full, and you need to bank before the bell ends the round. Press {} for your lane and what lands next, press it again for the clock, and press {h} whenever you want a hint.",
-            sentence_start(&s)
-        )
-    })
+    .step(status)
+    .step(hint)
 }
