@@ -249,6 +249,7 @@ impl Bowl {
             match ev {
                 Ev::Step(board) => {
                     sound::play_at(ctx, sound::STEP, board as f64);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say(board_words(board));
                 }
                 Ev::StepEdge(board) => {
@@ -284,6 +285,7 @@ impl Bowl {
                         ctx.audio.stop(s, 40);
                     }
                     sound::play_at(ctx, sound::RELEASE, self.session.stand as f64);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let s = ctx.audio.start_loop(
                         sound::BALL_ROLL,
                         Some(sound::board_place(self.session.stand as f64)),
@@ -296,6 +298,7 @@ impl Bowl {
                 Ev::Gutter => {
                     let board = self.session.ball_board().unwrap_or(1.0);
                     sound::play_at(ctx, sound::GUTTER, board);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     ctx.say("Gutter.");
                 }
                 Ev::Impact { down } => {
@@ -310,6 +313,7 @@ impl Bowl {
                             sound::PIN_HEAVY
                         };
                         sound::play(ctx, key);
+                        ctx.rumble(hearken::rumble::Effect::thump(0.5));
                     } else if down > 0 {
                         let key = if pumpkins {
                             sound::PUMPKIN_LIGHT
@@ -317,6 +321,7 @@ impl Bowl {
                             sound::PIN_LIGHT
                         };
                         sound::play(ctx, key);
+                        ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     }
                 }
                 Ev::Result(roll) => {
@@ -326,9 +331,11 @@ impl Bowl {
                         }
                         Mark::Strike => {
                             sound::play(ctx, sound::STRIKE);
+                            ctx.rumble(hearken::rumble::Effect::celebrate(800));
                         }
                         Mark::Spare => {
                             sound::play(ctx, sound::SPARE);
+                            ctx.rumble(hearken::rumble::Effect::celebrate(500));
                         }
                         _ => {}
                     }
@@ -338,9 +345,11 @@ impl Bowl {
                 }
                 Ev::NewRack => {
                     sound::play(ctx, sound::PINSETTER);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 }
                 Ev::Ready => {
                     sound::play_at(ctx, sound::BALL_RETURN, self.session.stand as f64);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     if self.session.leaves().is_some() {
                         let n = self.session.leave + 1;
                         ctx.say_queued(format!("Leave {n}. {}", self.rack_line()));

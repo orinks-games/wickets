@@ -137,7 +137,10 @@ impl Freestyle {
     fn fire(&mut self, ctx: &mut Ctx<Parlor>, kind: Kind) {
         let pos = self.wheel.take_aim(held_pos(ctx));
         match self.composer.launch(kind, pos) {
-            Some(l) => sound::launch(ctx, l),
+            Some(l) => {
+                sound::launch(ctx, l);
+                ctx.rumble(hearken::rumble::Effect::thump(0.4));
+            }
             None => ctx.say(format!(
                 "Your show is full at {FREESTYLE_CAP} fireworks. {} to finish it.",
                 finish_prompt(ctx)

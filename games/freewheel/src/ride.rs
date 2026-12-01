@@ -958,6 +958,7 @@ impl Ride {
                 match h.kind {
                     HazardKind::Door => {
                         sound::play_at(ctx, sound::DOOR_CLICK, pos);
+                        ctx.rumble(hearken::rumble::Effect::blip());
                         self.call(
                             ctx,
                             "door",
@@ -990,6 +991,7 @@ impl Ride {
                     }
                     HazardKind::Ramp => {
                         sound::play_at(ctx, sound::RAMP, pos);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                         self.call(
                             ctx,
                             "ramp",
@@ -1006,6 +1008,7 @@ impl Ride {
             WorldEvent::DoorOpen(i) => {
                 let pos = self.hazard_pos(i);
                 sound::play_at(ctx, sound::DOOR_OPEN, pos);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 self.call(
                     ctx,
                     "door_open",
@@ -1015,6 +1018,7 @@ impl Ride {
             }
             WorldEvent::ActNow(_) => {
                 sound::play(ctx, sound::ACT_NOW);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 self.call(
                     ctx,
                     "act_now",
@@ -1035,6 +1039,7 @@ impl Ride {
             }
             WorldEvent::Pothole { flat: true, .. } => {
                 sound::play(ctx, sound::FLAT);
+                ctx.rumble(hearken::rumble::Effect::bump(1.0));
                 // The hop lesson starts over anyway: no tube swap to explain.
                 let training = matches!(self.mode, Mode::Training(_));
                 let line = if !training && first_time("flat") {
@@ -1049,6 +1054,7 @@ impl Ride {
             }
             WorldEvent::Pothole { flat: false, .. } => {
                 sound::play(ctx, sound::BUMP);
+                ctx.rumble(hearken::rumble::Effect::bump(0.6));
                 self.call(
                     ctx,
                     "bump",
@@ -1059,6 +1065,7 @@ impl Ride {
             WorldEvent::CurbStrike { crash, .. } => {
                 sound::play(ctx, sound::CURB_STRIKE);
                 if !crash {
+                    ctx.rumble(hearken::rumble::Effect::thump(0.4));
                     let tip = if self.world.bike.clears_curbs() {
                         "Curb strike. Hop earlier."
                     } else {
@@ -1069,11 +1076,13 @@ impl Ride {
             }
             WorldEvent::Jump(_) => {
                 sound::play(ctx, sound::HOP);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.jumping = true;
                 self.call(ctx, "jump", "Jump.".to_string(), "Jump.".to_string());
             }
             WorldEvent::Crash(cause) => {
                 sound::play(ctx, sound::CRASH);
+                ctx.rumble(hearken::rumble::Effect::thump(1.0));
                 self.jumping = false;
                 let why = match cause {
                     Cause::Door => "Doored.",
@@ -1102,6 +1111,7 @@ impl Ride {
             }
             WorldEvent::Ride(RideEvent::Up) => {
                 sound::play(ctx, sound::UP);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 if self.lesson.failed {
                     self.restart_in = Some(0.5);
                     self.tell(ctx, "Back up. The lesson starts again.".to_string());
@@ -1112,6 +1122,7 @@ impl Ride {
             }
             WorldEvent::Ride(RideEvent::Hop) => {
                 sound::play(ctx, sound::HOP);
+                ctx.rumble(hearken::rumble::Effect::tap());
             }
             WorldEvent::Ride(RideEvent::Land { air, hard }) => {
                 sound::play(
@@ -1122,6 +1133,11 @@ impl Ride {
                         sound::LAND_CLEAN
                     },
                 );
+                ctx.rumble(if hard {
+                    hearken::rumble::Effect::thump(0.3)
+                } else {
+                    hearken::rumble::Effect::bump(0.4)
+                });
                 if std::mem::take(&mut self.jumping) {
                     self.best_air = self.best_air.max(air);
                     self.tell(ctx, format!("Landed, {:.1} seconds.", air));
@@ -1132,6 +1148,7 @@ impl Ride {
                 // only comes back once the sprint ends.
                 self.touch.sprint = false;
                 sound::play(ctx, sound::SPENT);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 self.call(
                     ctx,
                     "spent",
@@ -1141,6 +1158,7 @@ impl Ride {
             }
             WorldEvent::Ride(RideEvent::TubeSwapped) => {
                 sound::play(ctx, sound::TUBE);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let go = self.go_words(ctx);
                 self.tell(ctx, format!("Tube swapped. {go}"));
             }
@@ -1166,6 +1184,7 @@ impl Ride {
             }
             WorldEvent::Turned(i) => {
                 sound::play(ctx, sound::TURNED);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let line = match self.world.course.junctions[i].turn {
                     crate::course::Turn::Left => "Turned left.",
                     crate::course::Turn::Right => "Turned right.",
@@ -1174,6 +1193,7 @@ impl Ride {
             }
             WorldEvent::TurnWide(i) => {
                 sound::play(ctx, sound::SKID);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 let j = self.world.course.junctions[i];
                 let (lo, hi) = j.turn.band();
                 let x = self.world.rider.x;
@@ -1200,6 +1220,7 @@ impl Ride {
             }
             WorldEvent::Horn(_) => {
                 sound::play_at(ctx, sound::HORN, place(-1.0, -6.0));
+                ctx.rumble(hearken::rumble::Effect::blip());
                 self.call(
                     ctx,
                     "horn",
@@ -1209,6 +1230,7 @@ impl Ride {
             }
             WorldEvent::CarPassed { thanked: true, .. } => {
                 sound::play_at(ctx, sound::TOOT, place(-2.0, 6.0));
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.call(
                     ctx,
                     "toot",
@@ -1260,6 +1282,7 @@ impl Ride {
                 let p = self.world.leaves[i];
                 let r = &self.world.rider;
                 sound::play_at(ctx, sound::LEAVES, place(r.x - p.x, p.s - r.s));
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let side =
                     self.side_words(p.x - crate::world::LEAF_HALF, p.x + crate::world::LEAF_HALF);
                 self.call_queued(
@@ -1275,6 +1298,7 @@ impl Ride {
             WorldEvent::Leaves { crunched, .. } => {
                 if crunched {
                     sound::play(ctx, sound::CRUNCH);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     self.muffle = MUFFLE_S;
                     if self.loops.freehub != Sound::NONE {
                         ctx.audio.set_volume(self.loops.freehub, MUFFLED);
@@ -1292,6 +1316,7 @@ impl Ride {
                 if let Some(car) = self.world.oncoming.iter().find(|c| c.id == id) {
                     let pos = place(r.x - car.x, car.gap(&r));
                     sound::play_at(ctx, sound::ONCOMING_HORN, pos);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                 }
                 self.call(
                     ctx,
@@ -1303,6 +1328,7 @@ impl Ride {
             }
             WorldEvent::OncomingNow(_) => {
                 sound::play(ctx, sound::ACT_NOW);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 self.call(
                     ctx,
                     "act_now_car",
@@ -1335,9 +1361,11 @@ impl Ride {
             WorldEvent::Parcel(_) if matches!(self.mode, Mode::Clock(_)) => {
                 // The time it added is said with the TimeAdded that follows.
                 sound::play(ctx, sound::PARCEL_GRAB);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
             }
             WorldEvent::Parcel(i) => {
                 sound::play(ctx, sound::PARCEL_GRAB);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let value = self.world.course.parcels[i].value;
                 self.call(
                     ctx,
@@ -1731,6 +1759,14 @@ impl Ride {
         self.finished = true;
         self.stop_all(ctx);
         sound::play(ctx, sound::FINISH);
+        // Only reaching the line celebrates. Time up bumps, and running
+        // out of crashes already thumped at the last crash.
+        let w = &self.world;
+        if w.rider.s >= w.course.length {
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        } else if !w.crash_limit.is_some_and(|n| w.stats.crashes >= n) {
+            ctx.rumble(hearken::rumble::Effect::bump(0.6));
+        }
         let w = &self.world;
         // Time held for speech still counts toward the ride's time.
         let time = w.finished.unwrap_or(w.clock) + self.held;
@@ -2430,6 +2466,7 @@ impl State<Parlor> for Ride {
             ParlorAction::Down => {
                 if self.world.rider.v > 0.5 {
                     sound::play(ctx, sound::BRAKE);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 } else {
                     let go = self.go_words(ctx);
                     ctx.say(format!("Stopped. {go}"));
@@ -2470,6 +2507,7 @@ impl State<Parlor> for Ride {
                     ctx.say("No sprint on the moped.");
                 } else if self.world.rider.stamina > 0.05 {
                     sound::play(ctx, sound::SPRINT);
+                    ctx.rumble(hearken::rumble::Effect::sweep_right());
                     self.call(
                         ctx,
                         "sprint",
@@ -2485,6 +2523,7 @@ impl State<Parlor> for Ride {
                     );
                 } else {
                     sound::play(ctx, sound::SPENT);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                     ctx.say("Out of breath.");
                 }
             }
@@ -2508,6 +2547,7 @@ impl State<Parlor> for Ride {
             if self.countdown <= 0.0 {
                 self.countdown = 0.0;
                 sound::play(ctx, sound::GO);
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 let go = self.go_words(ctx);
                 self.tell(ctx, format!("Go. {go}"));
             } else if n < self.count_said {

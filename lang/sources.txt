@@ -3,6 +3,8 @@
 rust crates/parlor-core/src
 # How two copies of the records merge: save keys and field names, never spoken.
 skip crates/parlor-core/src/merge.rs
+# Rumble effect and state names: the play-test log's, never spoken.
+skip crates/hearken-app/src/controller/rumble.rs
 rust crates/wickets/src
 rust crates/wickets-rules/src
 rust games

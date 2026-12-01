@@ -46,6 +46,7 @@ fn shift(ctx: &mut Ctx<Parlor>, peal: &mut Peal, forward: bool) -> String {
 /// answer is spoken once they finish, from the step's tick.
 fn ring(ctx: &mut Ctx<Parlor>, peal: &mut Peal, ringer: &mut Ringer) -> Answer {
     sound::play(ctx, sound::ROPE);
+    ctx.rumble(hearken::rumble::Effect::tap());
     let bells = peal.row.clone();
     let answer = peal.ring().unwrap_or_default();
     let row = row_words(&bells);
@@ -73,9 +74,11 @@ fn play_cues(ctx: &mut Ctx<Parlor>, cues: Vec<Cue>) -> Option<String> {
             }
             Cue::Knock => {
                 sound::play(ctx, sound::KNOCK);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
             }
             Cue::Tap => {
                 sound::play(ctx, sound::TAP);
+                ctx.rumble(hearken::rumble::Effect::tap());
             }
             Cue::Speak(text) => words = Some(text),
         }
@@ -241,6 +244,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 fn answered(ctx: &mut Ctx<Parlor>, peal: &Peal, words: String) -> Reply {
     if peal.solved() {
         sound::play(ctx, sound::SOLVED);
+        ctx.rumble(hearken::rumble::Effect::celebrate(800));
         let n = peal.rows_used();
         Reply::done(format!(
             "{}: both in place. The peal is found, in {n} rows.",

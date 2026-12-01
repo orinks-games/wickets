@@ -342,6 +342,7 @@ impl SortRun {
             SortEvent::Fell { penalty, .. } => {
                 self.pending = None;
                 cue(ctx, sound::FALL);
+                ctx.rumble(hearken::rumble::Effect::thump(0.5));
                 ctx.say(format!("Crash. Minus {}.", secs(penalty)));
             }
             SortEvent::Correct { spot, points, .. } => {
@@ -358,6 +359,7 @@ impl SortRun {
                 } else {
                     cue_at(ctx, sound::SEND, spot);
                     cue_at(ctx, sound::CORRECT, spot);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let who = self.who(spot);
                     ctx.say(if more {
                         format!("{who} is delighted. Plus {points}. {to_go} to go.")
@@ -368,6 +370,7 @@ impl SortRun {
             }
             SortEvent::Wrong { spot, penalty } => {
                 cue_at(ctx, sound::WRONG, spot);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let penalty = secs(penalty);
                 ctx.say(if spot == Spot::Sack {
                     format!("Someone wished for that. Minus {penalty}.")
@@ -482,6 +485,7 @@ impl SortRun {
         let level = self.level;
         let head = if success {
             stinger(ctx, sound::WIN);
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
             String::new()
         } else {
             stinger(ctx, sound::LOSE);

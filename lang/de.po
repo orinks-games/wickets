@@ -91703,6 +91703,16 @@ msgstr ""
 "Ob das Spiel auf einen Gamecontroller hört. Enter, Left oder Right ändern "
 "es."
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "haptics"
 msgstr ""
 

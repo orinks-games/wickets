@@ -299,6 +299,7 @@ impl Descent {
         match self.mode {
             Mode::FullMoon => {
                 sound::play(ctx, sound::RADIO_CLICK);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 sound::play_vol(ctx, sound::CRICKETS, sound::CRICKETS_VOLUME);
                 self.first(ctx, "crickets")
                     .then_some("Crickets on the radio. Only atmosphere.")
@@ -310,6 +311,7 @@ impl Descent {
             }
             _ => {
                 sound::play(ctx, sound::RADIO_CLICK);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 None
             }
         }
@@ -452,6 +454,9 @@ impl Descent {
         }
         ctx.audio
             .set_pitch(self.tone_loop, tone_pitch(f.speed(), f.limit()));
+        if f.engine {
+            ctx.hold_rumble("engine", 0.2, 0.05);
+        }
         match (f.engine, self.engine_loop == Sound::NONE) {
             (true, true) => {
                 self.engine_loop = sound::start_loop(ctx, sound::ENGINE, sound::ENGINE_VOLUME)
@@ -482,6 +487,7 @@ impl Descent {
                 Ev::FuelLow(pct) => {
                     self.clock.reset();
                     sound::play(ctx, sound::FUEL_LOW);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                     ctx.say(format!("Fuel {pct} percent."));
                 }
                 Ev::TooFast => {
@@ -543,6 +549,11 @@ impl Descent {
                             sound::CRASH
                         },
                     );
+                    ctx.rumble(if outcome.landed() {
+                        hearken::rumble::Effect::bump(0.6)
+                    } else {
+                        hearken::rumble::Effect::thump(1.0)
+                    });
                     if !(outcome.landed() && self.lesson_says.contains("landed")) {
                         let line = self.down_words(outcome);
                         ctx.say(line);

@@ -498,6 +498,7 @@ impl SkateScreen {
                 }
                 HintSound::Take => {
                     sound::play_at(ctx, &sound::take_key(4), Vec3::new(0.0, 0.5, 0.0));
+                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
                 HintSound::Drift => {
                     let s = sound::play_at(ctx, sound::DRIFT, sound::lane_place(1));
@@ -505,9 +506,11 @@ impl SkateScreen {
                 }
                 HintSound::Wrong => {
                     sound::play(ctx, sound::WRONG);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 }
                 HintSound::Thin => {
                     let s = sound::play_at(ctx, sound::THIN, sound::lane_place(1));
+                    ctx.rumble(hearken::rumble::Effect::blip());
                     ctx.audio.stop(s, 2000);
                 }
                 HintSound::Partner => {
@@ -516,6 +519,7 @@ impl SkateScreen {
                 }
                 HintSound::SpinReady => {
                     sound::play(ctx, sound::SPIN_READY);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
             }
         }
@@ -711,6 +715,7 @@ impl SkateScreen {
                 self.drop_flame(ctx, lantern);
                 let note = self.skate.course.lanterns[lantern].note;
                 sound::play_at(ctx, &sound::take_key(note), Vec3::new(0.0, 0.5, 0.0));
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let words = if self.first("taken") {
                     Some(format!(
                         "Lantern taken, {}. Take the next for a line.",
@@ -731,6 +736,7 @@ impl SkateScreen {
             Ev::Wrong { lantern } => {
                 self.drop_flame(ctx, lantern);
                 sound::play(ctx, sound::WRONG);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if self.first("wrong") {
                     self.speak(ctx, "The second lit. Line lost. Take the first lit.");
                 } else {
@@ -740,6 +746,7 @@ impl SkateScreen {
             Ev::Passed { lantern, line_lost } => {
                 self.drop_flame(ctx, lantern);
                 sound::play_at(ctx, sound::PASSED, Vec3::new(0.0, -1.0, 0.0));
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if line_lost {
                     self.speak(ctx, "Line lost.");
                 } else if self.first("passed") || self.practice() {
@@ -773,6 +780,7 @@ impl SkateScreen {
             Ev::Drifted { patch } => {
                 self.drop_patch(ctx, patch);
                 sound::play_at(ctx, sound::DRIFTED, sound::UNDER);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let line = if self.line_before > 0 {
                     "Drift. Line lost."
                 } else {
@@ -783,6 +791,7 @@ impl SkateScreen {
             Ev::Cracked { patch } => {
                 self.drop_patch(ctx, patch);
                 sound::play_at(ctx, sound::CRACK, sound::UNDER);
+                ctx.rumble(hearken::rumble::Effect::thump(0.7));
                 let line = if self.line_before > 0 {
                     "Crack! Line lost."
                 } else {
@@ -803,6 +812,7 @@ impl SkateScreen {
             }
             Ev::SpinReady => {
                 sound::play(ctx, sound::SPIN_READY);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if self.first("spin ready") {
                     self.speak(ctx, "Spin ready. Let go.");
                 }
@@ -847,6 +857,7 @@ impl SkateScreen {
         match spin {
             Spin::Landed(points) => {
                 sound::play(ctx, sound::SPIN_LAND);
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 ctx.audio.play(music::SWEEP, Bus::MUSIC);
                 if self.practice() {
                     self.speak(ctx, "Spin landed.");
@@ -856,6 +867,7 @@ impl SkateScreen {
             }
             Spin::Stride => {
                 sound::play_at(ctx, sound::STRIDE, sound::UNDER);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if self.first("stride") {
                     let hold = if ctx.uses_touch() {
                         SPIN_GESTURE.instruction()
@@ -867,6 +879,7 @@ impl SkateScreen {
             }
             Spin::Wobble => {
                 sound::play(ctx, sound::WOBBLE);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let line = if self.line_before > 0 {
                     "Wobble. Line lost. Let go once the spin is ready."
                 } else {
@@ -876,6 +889,7 @@ impl SkateScreen {
             }
             Spin::TooSoon => {
                 sound::play_at(ctx, sound::STRIDE, sound::UNDER);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.speak(ctx, "One spin per lantern.");
             }
         }
@@ -927,6 +941,11 @@ impl SkateScreen {
             self.music.stop(&mut ctx.audio, 2500);
             let won = self.won();
             sound::play(ctx, if won { sound::WON } else { sound::LOST });
+            ctx.rumble(if won {
+                hearken::rumble::Effect::celebrate(1000)
+            } else {
+                hearken::rumble::Effect::bump(0.6)
+            });
             self.ending = Some(END_PAUSE);
         }
     }
@@ -1660,6 +1679,7 @@ impl State<Parlor> for SkateScreen {
         };
         if lean != 0 && lean != self.last_lean && self.skate.started() && !self.skate.spinning() {
             sound::play_at(ctx, sound::CARVE, sound::UNDER);
+            ctx.rumble(hearken::rumble::Effect::sweep_left());
         }
         self.last_lean = lean;
         self.line_before = self.skate.line;

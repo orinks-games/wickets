@@ -87237,6 +87237,16 @@ msgid ""
 "it."
 msgstr "游戏是否响应游戏手柄。Enter、Left或Right更改。"
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "haptics"
 msgstr ""
 

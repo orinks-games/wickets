@@ -87540,6 +87540,16 @@ msgid ""
 "it."
 msgstr "ゲームがコントローラーを使うかどうか。Enter、Left、Rightで切り替えます。"
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "haptics"
 msgstr ""
 

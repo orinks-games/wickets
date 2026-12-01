@@ -202,6 +202,7 @@ impl Menu for Shop {
                         if bought {
                             house.store(ctx);
                             sound::play(ctx, sound::BUY);
+                            ctx.rumble(hearken::rumble::Effect::bump(0.4));
                             s.menu.title = format!("Shop. You have {}", coins_words(house.coins));
                         } else {
                             sound::play(ctx, sound::NOPE);

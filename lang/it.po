@@ -91534,6 +91534,16 @@ msgid ""
 "it."
 msgstr "Se il gioco usa un controller. Enter, Left o Right lo cambiano."
 
+msgid "rumble"
+msgstr ""
+
+#. placeholders: {else}
+msgid "Rumble: {else}"
+msgstr ""
+
+msgid "Whether the controller rumbles. Enter, Left or Right changes it."
+msgstr ""
+
 msgid "haptics"
 msgstr ""
 

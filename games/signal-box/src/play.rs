@@ -320,6 +320,7 @@ impl Signal {
                     if self.thirteenth && train == THIRTEENTH {
                         self.stop_passing(ctx);
                         self.passing = sound::play(ctx, sound::GHOST_TRAIN);
+                        ctx.rumble(hearken::rumble::Effect::sweep_right());
                         self.ghost_seen = true;
                         progress::save_thirteenth(ctx);
                     } else if points > 1 {
@@ -327,6 +328,7 @@ impl Signal {
                         self.passing = sound::play(ctx, sound::SPECIAL);
                     } else {
                         sound::play(ctx, sound::TRAIN_PASS);
+                        ctx.rumble(hearken::rumble::Effect::sweep_left());
                     }
                     if !self.shift.timed() {
                         self.practice_unsaved += 1;
@@ -337,6 +339,7 @@ impl Signal {
                 }
                 Ev::Streak { trains, bonus } => {
                     sound::play(ctx, sound::STREAK);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     ctx.haptic(Haptic::Success);
                     ctx.say(format!(
                         "{} in a row. Bonus {}.",
@@ -362,6 +365,7 @@ impl Signal {
                 }
                 Ev::Derailed(miss) => {
                     sound::play(ctx, sound::BRAKE);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.6));
                     ctx.haptic(Haptic::Failure);
                     ctx.say(format!(
                         "{} {}",
@@ -372,6 +376,7 @@ impl Signal {
                 }
                 Ev::Cleared => {
                     sound::play(ctx, sound::STREAK);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     ctx.haptic(Haptic::Success);
                     ctx.say(format!(
                         "Timetable cleared. All {} through.",

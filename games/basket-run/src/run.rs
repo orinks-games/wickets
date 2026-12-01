@@ -394,6 +394,7 @@ impl RunScreen {
                     sound::CATCH_EGG
                 };
                 ctx.audio.play_at(key, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let text = if kind == Kind::Golden {
                     format!("Golden egg. {held} in the basket.")
                 } else {
@@ -404,6 +405,7 @@ impl RunScreen {
             Event::BasketFull => {
                 self.hold_next();
                 ctx.audio.play(sound::FULL, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 let cart = self.cart_text();
                 self.tell_queued(ctx, format!("Basket full. {cart}"));
             }
@@ -414,6 +416,7 @@ impl RunScreen {
                     sound::CRACK_EGG
                 };
                 ctx.audio.play_at(key, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 self.say_passing(ctx, format!("Basket full: the {} cracked.", kind.name()));
             }
             Event::Cracked { kind, lane } => {
@@ -423,6 +426,7 @@ impl RunScreen {
                     sound::CRACK_EGG
                 };
                 ctx.audio.play_at(key, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if kind == Kind::Golden {
                     self.chatter(ctx, "Golden egg lost.".to_string());
                 }
@@ -432,14 +436,17 @@ impl RunScreen {
             }
             Event::Streak(n) => {
                 ctx.audio.play(sound::STREAK, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.say_passing_queued(ctx, format!("Streak {n}."));
             }
             Event::Splat { lane, spoiled } => {
                 self.hold_next();
                 ctx.audio
                     .play_at(sound::SPLAT, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 if spoiled > 0 {
                     ctx.audio.play(sound::SPILL, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.6));
                     self.tell(
                         ctx,
                         format!("Mud! {} spoiled.", sentence_start(&eggs_phrase(spoiled))),
@@ -451,16 +458,19 @@ impl RunScreen {
             Event::MudMissed { lane } => {
                 ctx.audio
                     .play_at(sound::MUD_THUD, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.7));
             }
             Event::Stung { lane, lives } => {
                 ctx.haptic(Haptic::Failure);
                 self.hold_next();
                 ctx.audio
                     .play_at(sound::STING, ground(lane, lanes), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 if self.run.mode == Mode::Practice {
                     self.tell(ctx, "Stung! Free in practice.");
                 } else {
                     ctx.audio.play(sound::LIFE_LOST, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.8));
                     self.tell(
                         ctx,
                         format!("Stung! A basket breaks. {}", baskets_left(lives)),
@@ -473,6 +483,7 @@ impl RunScreen {
             }
             Event::CrackedBasket { lives } => {
                 ctx.audio.play(sound::LIFE_LOST, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::thump(0.8));
                 self.tell_queued(
                     ctx,
                     format!(
@@ -484,6 +495,7 @@ impl RunScreen {
             Event::Warning => {
                 self.hold_next();
                 ctx.audio.play(sound::WARNING, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::blip());
                 if self.run.basket.is_empty() {
                     self.tell(ctx, "Ten seconds left.");
                 } else {
@@ -498,6 +510,10 @@ impl RunScreen {
                 ctx.audio.play(sound::BELL, Bus::EFFECTS);
                 if lost > 0 {
                     ctx.audio.play(sound::SPILL, Bus::EFFECTS);
+                    // A run lost at the bell thumps once, at its end.
+                    if self.run.over() != Some(false) {
+                        ctx.rumble(hearken::rumble::Effect::bump(0.6));
+                    }
                     let note = format!("{eggs} lost.", eggs = sentence_start(&eggs_phrase(lost)));
                     self.tell(ctx, format!("Time. {note}"));
                     self.time_note = Some(note);
@@ -539,6 +555,7 @@ impl RunScreen {
                 };
                 if self.run.phase == Phase::Between {
                     ctx.audio.play_music(Some(sound::ROUND_CLEAR), false);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(600));
                     text.push_str(&format!(
                         " Next, round {}: {}",
                         round + 1,
@@ -595,6 +612,7 @@ impl RunScreen {
             }
             Event::PatternDone { pattern, bonus } => {
                 ctx.audio.play(sound::PATTERN_DONE, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let text = format!(
                     "{} caught. {bonus} bonus points.",
                     sentence_start(pattern.name())
@@ -603,6 +621,7 @@ impl RunScreen {
             }
             Event::PatternBroken { pattern } => {
                 ctx.audio.play(sound::PATTERN_BROKEN, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 self.chatter(
                     ctx,
                     format!(
@@ -632,6 +651,11 @@ impl RunScreen {
         let won = self.run.over() == Some(true);
         ctx.audio
             .play_music(Some(if won { sound::WIN } else { sound::LOSE }), false);
+        ctx.rumble(if won {
+            hearken::rumble::Effect::celebrate(1000)
+        } else {
+            hearken::rumble::Effect::thump(0.6)
+        });
         let mut lines = Vec::new();
         let mut title = self.headline.take().unwrap_or_default();
         if let Some(s) = self.summary.take() {
@@ -863,6 +887,7 @@ impl State<Parlor> for RunScreen {
                 match self.run.step(delta) {
                     Move::Moved { lane, at_cart } => {
                         ctx.audio.play(sound::STEP, Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                         sound::listen_from(ctx, lane, self.lanes());
                         if at_cart {
                             ctx.audio.play_at(
@@ -877,6 +902,7 @@ impl State<Parlor> for RunScreen {
                     }
                     Move::Edge => {
                         ctx.audio.play(sound::EDGE, Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::bump(0.3));
                         let side = if delta < 0 { "left" } else { "right" };
                         ctx.say(format!(
                             "The fence on the {side}. Lane {}.",
@@ -894,6 +920,7 @@ impl State<Parlor> for RunScreen {
             ParlorAction::Primary => match self.run.bank() {
                 Bank::Banked { eggs, points, full } => {
                     ctx.audio.play(sound::BANK, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     let eggs_phrase = eggs_phrase(eggs);
                     let score = self.run.score;
                     let mut text = if full {

@@ -97,6 +97,7 @@ impl CountScreen {
             match ev {
                 CountEv::Coming(_) => {
                     sound::play_vol(ctx, sound::WINGS, 0.7);
+                    ctx.rumble(hearken::rumble::Effect::sweep_right());
                     lines.push("A flock is coming.".to_string());
                 }
                 CountEv::Call { species, pos } => {
@@ -132,6 +133,7 @@ impl CountScreen {
                     let mut line = match points {
                         3 => {
                             sound::play(ctx, sound::FOUND);
+                            ctx.rumble(hearken::rumble::Effect::bump(0.4));
                             ctx.haptic(Haptic::Success);
                             format!(
                                 "{size}, exactly right. A flock of {size} {}.",
@@ -140,6 +142,7 @@ impl CountScreen {
                         }
                         1 => {
                             sound::play(ctx, sound::AGAIN);
+                            ctx.rumble(hearken::rumble::Effect::tap());
                             format!(
                                 "Close: there were {size}, and you counted {guess}. {}.",
                                 sentence_start(&plural(species.name))
@@ -147,6 +150,7 @@ impl CountScreen {
                         }
                         _ => {
                             sound::play(ctx, sound::AGAIN);
+                            ctx.rumble(hearken::rumble::Effect::tap());
                             format!(
                                 "There were {size}, and you counted {guess}. {}.",
                                 sentence_start(&plural(species.name))
@@ -160,6 +164,7 @@ impl CountScreen {
                         if learned.new_bird {
                             self.new_birds += 1;
                             sound::play(ctx, sound::NEW_SONG);
+                            ctx.rumble(hearken::rumble::Effect::tap());
                             line.push_str(" New in your field guide.");
                         }
                     }
@@ -167,6 +172,7 @@ impl CountScreen {
                 }
                 CountEv::Finished => {
                     sound::play(ctx, sound::ARRIVE);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     lines.push(format!(
                         "The last flock has gone. {} of {} points.",
                         self.count.score(),

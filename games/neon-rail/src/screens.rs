@@ -420,17 +420,31 @@ impl RunScreen {
         // Pages wait until every sound of this moment has started, so the
         // pause holds all of them.
         let mut steps: Vec<String> = Vec::new();
+        // A cue that sounds twice in one moment rumbles once.
+        let mut felt: Vec<&str> = Vec::new();
+        let mut feel = |ctx: &mut Ctx<Parlor>, key: &'static str| {
+            if felt.contains(&key) {
+                return;
+            }
+            felt.push(key);
+            if let Some(effect) = cues::felt(key) {
+                ctx.rumble(effect);
+            }
+        };
         for note in notes {
             match note {
                 Note::Cue(key) => {
                     ctx.audio.play(key, Bus::EFFECTS);
+                    feel(ctx, key);
                 }
                 Note::LaneCue(key, lane) => match lane_pos(lane, 1.0) {
                     Some(pos) => {
                         ctx.audio.play_at(key, pos, Bus::EFFECTS);
+                        feel(ctx, key);
                     }
                     None => {
                         ctx.audio.play(key, Bus::EFFECTS);
+                        feel(ctx, key);
                     }
                 },
                 Note::Say(text) | Note::SayQueued(text) => speak(ctx, text),
@@ -539,6 +553,10 @@ impl RunScreen {
             }),
             false,
         );
+        // A lost run already rumbled at its crash.
+        if won {
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        }
         if !report.unlocks.is_empty() {
             ctx.audio.play(cues::UNLOCK, Bus::UI);
         }

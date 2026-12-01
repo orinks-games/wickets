@@ -381,6 +381,7 @@ impl RunScreen {
         match event {
             Event::Go => {
                 ctx.audio.play(sound::LAUNCH, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::sweep_right());
             }
             Event::Heard { .. } => {}
             Event::Introduce(kind) => {
@@ -401,6 +402,7 @@ impl RunScreen {
                     .catch_note(ctx, combo, if clean { 1.0 } else { 0.8 });
                 if clean {
                     ctx.audio.play_at(sound::CLEAN, at(x), Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                 }
                 match kind {
                     Kind::Scrap => {
@@ -408,6 +410,7 @@ impl RunScreen {
                     }
                     Kind::Trinket | Kind::Lantern => {
                         ctx.audio.play_at(sound::TRINKET, at(x), Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     _ => {}
                 }
@@ -427,6 +430,7 @@ impl RunScreen {
                     sound::GATE
                 };
                 ctx.audio.play_at(key, at(x), Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
             }
             Event::Passed { .. } | Event::Around { .. } => {}
             Event::Bump {
@@ -440,6 +444,12 @@ impl RunScreen {
                     Some(_) => sound::BUMP_STONE,
                 };
                 ctx.audio.play_at(key, at(x), Bus::EFFECTS);
+                ctx.rumble(match hazard {
+                    None => hearken::rumble::Effect::bump(0.4),
+                    Some(Kind::Duck) => hearken::rumble::Effect::tap(),
+                    Some(Kind::Falls) => hearken::rumble::Effect::thump(0.5),
+                    Some(_) => hearken::rumble::Effect::bump(0.6),
+                });
                 ctx.haptic(Haptic::Warning);
                 if self.run.course.mode == Mode::Endless && soggy < SOGGY_SINKS {
                     self.tell(ctx, format!("Soggy, {soggy} of {SOGGY_SINKS}."));
@@ -450,6 +460,7 @@ impl RunScreen {
             }
             Event::NewBest => {
                 ctx.audio.play(sound::NEW_BEST, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::celebrate(800));
                 self.tell(ctx, "New best.");
             }
             Event::Current(on) => {
@@ -465,11 +476,13 @@ impl RunScreen {
             }
             Event::Mouth => {
                 ctx.audio.play(sound::MOUTH, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 ctx.haptic(Haptic::Success);
                 self.tell(ctx, "River mouth.");
             }
             Event::Sank => {
                 ctx.audio.play(sound::SANK, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::thump(0.8));
                 ctx.haptic(Haptic::Failure);
                 self.tell(ctx, "The boat sank.");
             }
@@ -585,6 +598,7 @@ impl RunScreen {
                     ));
                     title.push_str(&format!(" Ribbon: {}.", ribbon.name.to_lowercase()));
                     ctx.audio.play(sound::RIBBON, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(600));
                 }
             }
         }

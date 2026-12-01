@@ -25,6 +25,7 @@ fn click(ctx: &mut Ctx<Parlor>, n: i32) {
     sound::play(ctx, key);
     if n == SECRET {
         sound::play(ctx, sound::CLUNK);
+        ctx.rumble(hearken::rumble::Effect::bump(0.4));
     }
 }
 
@@ -45,6 +46,7 @@ fn spin(ctx: &mut Ctx<Parlor>, dial: &Cell<i32>, up: bool) -> bool {
     sound::play(ctx, sound::SPIN);
     if passed {
         sound::play(ctx, sound::CLUNK);
+        ctx.rumble(hearken::rumble::Effect::bump(0.4));
     }
     passed
 }
@@ -154,11 +156,14 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         move |ctx, a| match a {
             ParlorAction::Primary if dl.get() == SECRET => {
                 sound::play(ctx, sound::SET);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 sound::play(ctx, sound::OPEN);
+                ctx.rumble(hearken::rumble::Effect::celebrate(800));
                 Reply::done("Wheel set, and the safe swings open")
             }
             ParlorAction::Primary => {
                 sound::play(ctx, sound::SPRING);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 Reply::say(format!(
                     "The wheel sprang back: {} is not the number. In a real safe that is a strike, and three strikes jam it. Find the tumbler at {SECRET} first.",
                     dl.get()

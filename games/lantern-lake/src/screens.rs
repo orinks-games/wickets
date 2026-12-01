@@ -421,9 +421,15 @@ impl RunScreen {
                 Note::Queue(text) => ctx.say_queued(text),
                 Note::Cue(key) => {
                     ctx.audio.play(key, Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Note::At(key, pos, vol) => {
                     let s = ctx.audio.play_at(key, v3(pos), Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                     if vol < 1.0 {
                         ctx.audio.set_volume(s, vol);
                     }
@@ -435,6 +441,9 @@ impl RunScreen {
                     let p = self.lake.pos + right.scale(side.sign() * 0.8) + ahead.scale(0.4);
                     let key = if back { cues::BACKSTROKE } else { cues::STROKE };
                     let s = ctx.audio.play_at(key, v3(p), Bus::EFFECTS);
+                    if let Some(effect) = cues::felt(key) {
+                        ctx.rumble(effect);
+                    }
                     ctx.audio.set_volume(s, 0.7);
                 }
                 Note::Layer(n) => {
@@ -445,6 +454,7 @@ impl RunScreen {
                 }
                 Note::Complete => {
                     ctx.audio.play(cues::MUSIC_COMPLETE, Bus::MUSIC);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(1000));
                     self.ending = Some(ENDING);
                 }
             }

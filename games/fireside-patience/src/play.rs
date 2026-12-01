@@ -563,6 +563,7 @@ impl PlayScreen {
 
     fn nope(&self, ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
         sound::play(ctx, sound::NOPE);
+        ctx.rumble(hearken::rumble::Effect::tap());
         ctx.say(text.into());
     }
 
@@ -727,6 +728,7 @@ impl PlayScreen {
         let line = self.held_line(true);
         self.held = None;
         sound::play(ctx, sound::PLACE_OK);
+        ctx.rumble(hearken::rumble::Effect::tap());
         ctx.say(line);
     }
 
@@ -740,6 +742,7 @@ impl PlayScreen {
         }
         let Some(mv) = self.target() else {
             sound::play(ctx, sound::PLACE_REFUSED);
+            ctx.rumble(hearken::rumble::Effect::tap());
             ctx.say("Not on the stock.");
             return;
         };
@@ -754,11 +757,13 @@ impl PlayScreen {
                 self.depth = 0;
                 self.cursor = place_of(mv.to);
                 sound::play(ctx, sound::PLACE_OK);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say(placed_words(&played));
                 self.after_play(ctx, &played);
             }
             Err(refusal) => {
                 sound::play(ctx, sound::PLACE_REFUSED);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say(refusal.words());
             }
         }
@@ -774,12 +779,14 @@ impl PlayScreen {
         }
         if let Some(card) = played.flipped {
             sound::play(ctx, sound::CARD_FLIP);
+            ctx.rumble(hearken::rumble::Effect::tap());
             if let Spot::Pile(p) = played.mv.from {
                 ctx.say_queued(format!("Turned up in pile {}: {}.", p + 1, card.name()));
             }
         }
         if let Some(suit) = played.completed {
             sound::play(ctx, sound::FOUNDATION_DONE);
+            ctx.rumble(hearken::rumble::Effect::bump(0.4));
             ctx.say_queued(match suit {
                 Suit::Hearts => "Hearts foundation complete.",
                 Suit::Diamonds => "Diamonds foundation complete.",
@@ -819,6 +826,7 @@ impl PlayScreen {
         match self.game.turn() {
             Ok(Turned::Drew(cards)) => {
                 sound::play(ctx, sound::STOCK_TURN);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let left = to_turn(self.game.table.stock.len());
                 let top = cards.last().copied();
                 let left = sentence_start(&left);
@@ -844,6 +852,7 @@ impl PlayScreen {
             }
             Ok(Turned::Refilled(n)) => {
                 sound::play(ctx, sound::STOCK_TURN);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say(format!("{back}Stock refilled, {}.", to_turn(n)));
             }
             Err(refusal) => {
@@ -862,6 +871,7 @@ impl PlayScreen {
             self.depth = 0;
             self.told_stuck = false;
             sound::play(ctx, sound::UNDO);
+            ctx.rumble(hearken::rumble::Effect::tap());
             ctx.say(format!(
                 "Move taken back. {}.",
                 sentence_start(&moves_words(self.game.moves))
@@ -880,6 +890,7 @@ impl PlayScreen {
             return;
         }
         sound::play(ctx, sound::WIN_FLOURISH);
+        ctx.rumble(hearken::rumble::Effect::celebrate(1200));
         if self.job.is_some() {
             self.finish_job_deal(ctx);
             return;
@@ -903,6 +914,7 @@ impl PlayScreen {
         let score = Records::record(ctx, ID, deal.board(), points(moves));
         let mut pages = vec![event_first_page(deal, moves, score)];
         sound::play(ctx, sound::WIN_FLOURISH);
+        ctx.rumble(hearken::rumble::Effect::celebrate(1200));
         pages.push("Turning the stock cost no moves, for a lucky month.".to_string());
         let summary = format!("{} won in {}", deal.name(), moves_words(moves));
         let mut results = Some(after_event(deal, summary, pages.clone()));

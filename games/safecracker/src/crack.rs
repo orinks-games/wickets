@@ -468,16 +468,22 @@ impl Crack {
                         (_, d) => d,
                     };
                     sound::play(ctx, sound::detent(detent));
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     wait = AFTER_CLICK;
                 }
                 Ev::Spin { .. } => {
                     self.hush_yowl(ctx);
                     sound::play(ctx, sound::SPIN);
+                    ctx.rumble(hearken::rumble::Effect::sweep_right());
                     wait = AFTER_SPIN;
                     spun = true;
                 }
                 Ev::Clunk => {
                     self.later(wait, sound::CLUNK, self.run.spec.clunk);
+                    // As loud as the clunk, so the pad gives nothing away.
+                    ctx.rumble(hearken::rumble::Effect::bump(
+                        0.5 * f64::from(self.run.spec.clunk),
+                    ));
                     if self.run.unlucky_wheel == Some(self.run.wheel) {
                         self.later(wait + AFTER_CLUNK, sound::YOWL, YOWL_VOLUME);
                     }
@@ -495,6 +501,11 @@ impl Crack {
                 }
                 Ev::FalseGate => {
                     self.later(wait, sound::FALSE_GATE, self.run.spec.clunk * GATE_VOLUME);
+                    // A false gate feels like a real one, so the pad gives
+                    // nothing away.
+                    ctx.rumble(hearken::rumble::Effect::bump(
+                        0.5 * f64::from(self.run.spec.clunk),
+                    ));
                     wait += 0.25;
                     if self.teaching(3) && self.first("false") {
                         ctx.say("A false gate. Ignore it.");
@@ -503,12 +514,14 @@ impl Crack {
                 Ev::Set { wheel, of } => {
  ctx.haptic(Haptic::Success);
                     sound::play(ctx, sound::SET);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     ctx.say(format!("Wheel {wheel} set. {} to go.", of - wheel));
                     let p = self.wheel_prompt();
                     self.prompt(ctx, p);
                 }
                 Ev::PracticeSet { number, sets } => {
                     sound::play(ctx, sound::SET);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     self.practice_unsaved += 1;
                     ctx.say(format!("Set, {number}. {sets} this session. New number."));
                     let p = self.wheel_prompt();
@@ -517,6 +530,7 @@ impl Crack {
                 Ev::Wrong { why, strikes } => {
  ctx.haptic(Haptic::Warning);
                     sound::play(ctx, sound::SPRING);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     let text = if self.run.practice() {
                         match why {
                             Wrong::Number => {
@@ -544,6 +558,7 @@ impl Crack {
                 Ev::Opened { .. } => {
  ctx.haptic(Haptic::Success);
                     sound::play(ctx, sound::OPEN);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(800));
                 }
                 Ev::Hint(hint) => {
                     sound::play(ctx, sound::HINT);
@@ -551,6 +566,7 @@ impl Crack {
                 }
                 Ev::NoHints => {
                     sound::play(ctx, sound::NOPE);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say("No hints left for this safe.");
                 }
                 Ev::GuardComing => {
@@ -564,6 +580,7 @@ impl Crack {
                     self.clock.reset();
                     self.stop_steps(ctx);
                     ctx.audio.play_at(sound::STOP, sound::DOOR, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                     if self.run.suspicion > 0 {
                         // He heard you before: one more noise is the end.
                         ctx.say("He is back. One more noise and you are caught.");
@@ -589,6 +606,7 @@ impl Crack {
                         ctx.say("He heard something! One more noise and you are caught.");
                     } else {
                         ctx.audio.play_at(sound::CAUGHT, sound::DOOR, Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::thump(1.0));
                     }
                 }
                 Ev::TimeWarning(secs) => {
@@ -608,6 +626,7 @@ impl Crack {
                 Ev::Ended(outcome) => {
                     if outcome == Outcome::Jammed {
                         sound::play(ctx, sound::ALARM);
+                        ctx.rumble(hearken::rumble::Effect::blip());
                     }
                     self.finish(ctx, outcome);
                 }

@@ -144,3 +144,36 @@ pub const SOUND_CHECK: &[Entry] = &[
     e("Sector clear", "Sector clear bonus: stress eases and the multiplier rises.", SECTOR_CLEAR, Play::Once),
     e("Evacuation train through", "In the monthly Black Sky event, an evacuation train cleared: triple priority points.", CONVOY, Play::Once),
 ];
+
+/// The controller rumble that goes with a cue, if any.
+pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
+    Some(match key {
+        IMPACT => hearken::rumble::Effect::thump(0.7),
+        SMASH => hearken::rumble::Effect::thump(1.0),
+        RAILGUN_HIT => hearken::rumble::Effect::bump(0.5),
+        REPAIR_GET => hearken::rumble::Effect::bump(0.3),
+        SALVAGE_GET => hearken::rumble::Effect::tap(),
+        OVERLOAD => hearken::rumble::Effect::blip(),
+        STRESS_WARNING => hearken::rumble::Effect::blip(),
+        PRIORITY_NOTICE => hearken::rumble::Effect::blip(),
+        SECTOR_CLEAR => hearken::rumble::Effect::celebrate(800),
+        SECTOR_START => hearken::rumble::Effect::bump(0.4),
+        BOOST => hearken::rumble::Effect::sweep_right(),
+        BOOST_READY => hearken::rumble::Effect::tap(),
+        SHIELD => hearken::rumble::Effect::bump(0.4),
+        SHIFT => hearken::rumble::Effect::tap(),
+        EDGE => hearken::rumble::Effect::bump(0.3),
+        RAILGUN => hearken::rumble::Effect::bump(0.4),
+        NO_LOCK => hearken::rumble::Effect::tap(),
+        DENIED => hearken::rumble::Effect::tap(),
+        SLOWDOWN => hearken::rumble::Effect::bump(0.3),
+        OVERRIDE => hearken::rumble::Effect::sweep_left(),
+        CLEAN => hearken::rumble::Effect::tap(),
+        PASS => hearken::rumble::Effect::tap(),
+        MISSED => hearken::rumble::Effect::bump(0.3),
+        MULTIPLIER => hearken::rumble::Effect::tap(),
+        CONVOY => hearken::rumble::Effect::sweep_left(),
+        RECOVERY => hearken::rumble::Effect::tap(),
+        _ => return None,
+    })
+}

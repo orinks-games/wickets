@@ -9,7 +9,8 @@
 //! story story             # every .md under story/, read as scene text
 //! lines games/x/lines.txt 3   # field 3 of each `a|b|c` line
 //! fields days.md brief,special # the values of these `key: value` lines
-//! skip /some/path/part    # pass over .rs files whose path contains this
+//! skip /some/path/part    # pass over .rs files whose path contains this,
+//!                         # in the engine too when listed above its lines
 //! engine crates/hearken-app/src  # Hearken's own lines, from the pinned engine
 //! ```
 //!
@@ -48,10 +49,11 @@ pub fn read(root: &Path, file: &Path) -> Result<Sources, String> {
             "skip" => out.skip.push(path.to_string()),
             "engine" => {
                 let engine = engine_root()?;
+                // A `skip` listed above an engine line applies to it too.
                 let found = hearken_l10n_tools::rust_strings::extract(
                     &engine,
                     &[PathBuf::from(path)],
-                    &[],
+                    &out.skip,
                 )?;
                 for template in found {
                     let mut entry = Entry::new(&template.msgid);

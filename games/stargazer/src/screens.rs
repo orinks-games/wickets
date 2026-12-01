@@ -260,6 +260,9 @@ impl NightScreen {
                     pitch,
                 } => {
                     sound::play_from(ctx, key, pan, ahead, gain, pitch);
+                    if let Some(effect) = sound::felt(key) {
+                        ctx.rumble(effect);
+                    }
                 }
                 Cue::Say(text) => self.say(ctx, home_words(ctx, text)),
                 Cue::Queue(text) => self.queue(ctx, home_words(ctx, text)),
@@ -655,6 +658,7 @@ impl ShowerScreen {
         match self.watch.wish() {
             Wish::Made { bright } => {
                 sound::play(ctx, sound::WISH);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let n = self.watch.wishes;
                 let count = match n {
                     1 => "1 wish tonight".to_string(),
@@ -673,6 +677,7 @@ impl ShowerScreen {
             }
             Wish::Already => {
                 sound::play(ctx, sound::NOT_YET);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.say(ctx, "Already wished on that one.".to_string());
             }
             Wish::NoMeteor => {
@@ -880,6 +885,11 @@ impl State<Parlor> for ShowerScreen {
                     };
                     let s =
                         sound::play_from(ctx, key, pan, 0.6, if bright { 1.0 } else { 0.8 }, 1.0);
+                    ctx.rumble(if bright {
+                        hearken::rumble::Effect::bump(0.4)
+                    } else {
+                        hearken::rumble::Effect::tap()
+                    });
                     self.streak = Some(s);
                     if !self.told_first {
                         self.told_first = true;

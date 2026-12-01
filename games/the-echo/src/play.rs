@@ -227,8 +227,13 @@ impl Tuning {
     fn voice(&mut self, ctx: &mut Ctx<Parlor>, evs: Vec<Ev>) {
         for ev in evs {
             match ev {
-                Ev::Moved { .. } => {
+                Ev::Moved { up } => {
                     sound::play(ctx, sound::SLIDE);
+                    ctx.rumble(if up {
+                        hearken::rumble::Effect::sweep_right()
+                    } else {
+                        hearken::rumble::Effect::sweep_left()
+                    });
                     self.sound_pipe(ctx);
                 }
                 Ev::Limit => ctx.say("The pipe will go no further that way."),
@@ -246,6 +251,7 @@ impl Tuning {
                 }
                 Ev::InTune { points, .. } => {
                     sound::play(ctx, sound::IN_TUNE);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.haptic(Haptic::Success);
                     if self.mode == Mode::Practice {
                         ctx.say("In tune.");
@@ -258,6 +264,7 @@ impl Tuning {
                 }
                 Ev::NotYet { near } => {
                     sound::play(ctx, sound::NOT_YET);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.haptic(Haptic::Warning);
                     let line = if near {
                         "Nearly. The wobble is slow, but it is still there."
@@ -333,6 +340,7 @@ impl Tuning {
         }
         if self.tune.is_empty() {
             sound::play(ctx, sound::RANK_TUNED);
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
             self.ending = Some(END_PAUSE);
         }
     }

@@ -447,9 +447,11 @@ impl Floor {
                 match judgment {
                     Judgment::SpotOn => {
                         sound::play(ctx, sound::SPOT_ON);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     Judgment::Close => {
                         sound::play(ctx, sound::CLOSE);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                     }
                     _ => {}
                 }
@@ -468,6 +470,7 @@ impl Floor {
             }
             Ev::Missed { step, .. } => {
                 sound::play(ctx, sound::STUMBLE);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 if self.first("missed") {
                     ctx.say(format!(
                         "Missed. That was {}, {}.",
@@ -478,6 +481,7 @@ impl Floor {
             }
             Ev::Wrong { want, got, .. } => {
                 sound::play(ctx, sound::STUMBLE);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 if self.run.practice() {
                     let key = Self::step_key(ctx, want);
                     ctx.say(format!(
@@ -499,6 +503,7 @@ impl Floor {
             }
             Ev::Streak { run, bonus } => {
                 sound::play(ctx, sound::CLAP);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if self.first("streak") {
                     ctx.say(format!("{run} in a row. Bonus {bonus}."));
                 }
@@ -511,6 +516,7 @@ impl Floor {
             Ev::Go => self.release_parts(ctx),
             Ev::Ended => {
                 sound::play(ctx, sound::APPLAUSE);
+                ctx.rumble(hearken::rumble::Effect::celebrate(600));
             }
         }
     }

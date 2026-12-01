@@ -473,6 +473,7 @@ impl OutingScreen {
                     };
                     self.step_left = !self.step_left;
                     sound::play(ctx, key);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.place_pool(ctx);
                     let mut text = format!("Pool {}", pool + 1);
                     if pool + 1 == of {
@@ -486,12 +487,14 @@ impl OutingScreen {
                 }
                 Ev::Edge { left } => {
                     sound::play(ctx, sound::EDGE);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     let side = if left { "left" } else { "right" };
                     self.prompt(ctx, format!("No more pools to the {side}."));
                 }
                 Ev::Lean { lean, changed } => {
                     if !changed {
                         sound::play(ctx, sound::REACH);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                         ctx.say(match lean {
                             Lean::In => "Already leaning in.",
                             _ => "Already standing back.",
@@ -504,6 +507,7 @@ impl OutingScreen {
                         sound::LEAN_BACK
                     };
                     sound::play(ctx, key);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.place_pool(ctx);
                     let mut text = sentence_start(lean.words());
                     text.push('.');
@@ -529,6 +533,7 @@ impl OutingScreen {
                     lean,
                 } => {
                     sound::play_at(ctx, sound::creature(species), sound::pool_at(offset, lean));
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     if offset == 0 {
                         if self.named.insert(species) {
                             let sound = sentence_start(species.sound_words());
@@ -548,6 +553,7 @@ impl OutingScreen {
                 }
                 Ev::Hide { count } => {
                     sound::play_at(ctx, sound::HIDE, sound::pool_at(0, Lean::In));
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     if self.first("hide") {
                         ctx.say_queued("Something shy hid. Keep still until it creeps out.");
                     } else if count > 1 {
@@ -559,6 +565,7 @@ impl OutingScreen {
                 Ev::Emerge { .. } => {
                     self.clock.reset();
                     sound::play_at(ctx, sound::EMERGE, sound::pool_at(0, self.outing.lean));
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     if self.first("emerge") {
                         ctx.say_queued(format!(
                             "It crept out. {} after it calls.",
@@ -568,10 +575,12 @@ impl OutingScreen {
                 }
                 Ev::TooSoon => {
                     sound::play(ctx, sound::HIDE);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.prompt(ctx, "Too soon. It hid again.".to_string());
                 }
                 Ev::NotYet => {
                     sound::play(ctx, sound::EMPTY);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.prompt(
                         ctx,
                         format!(
@@ -582,10 +591,12 @@ impl OutingScreen {
                 }
                 Ev::EmptyPool => {
                     sound::play(ctx, sound::EMPTY);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.prompt(ctx, "This pool is empty.".to_string());
                 }
                 Ev::OutOfReach => {
                     sound::play(ctx, sound::REACH);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let lean = lean_line(ctx, &up);
                     self.prompt(ctx, format!("Out of reach. {lean}."));
                 }
@@ -595,6 +606,7 @@ impl OutingScreen {
                     target,
                 } => {
                     sound::play(ctx, sound::GATHER);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.haptic(Haptic::Success);
                     sound::play_at(ctx, sound::creature(species), Vec3::new(0.0, 0.4, 0.0));
                     if self.lesson {
@@ -606,6 +618,7 @@ impl OutingScreen {
                     let mut text = format!("{creature}. {points} points.");
                     if species.rare() {
                         sound::play(ctx, sound::RARE);
+                        ctx.rumble(hearken::rumble::Effect::celebrate(500));
                         text.push_str(" A rare find.");
                     }
                     if target {
@@ -621,6 +634,7 @@ impl OutingScreen {
                     if !self.owned.contains(&species) {
                         self.owned.push(species);
                         sound::play(ctx, sound::NEW);
+                        ctx.rumble(hearken::rumble::Effect::bump(0.4));
                         text.push_str(" New for your aquarium.");
                     }
                     let o = &self.outing;
@@ -631,11 +645,13 @@ impl OutingScreen {
                 }
                 Ev::TideTurned => {
                     sound::play(ctx, sound::TIDE_TURN);
+                    ctx.rumble(hearken::rumble::Effect::sweep_left());
                     ctx.say_queued("The tide has turned.");
                 }
                 Ev::TideWarning(secs) => {
                     self.clock.reset();
                     sound::play(ctx, sound::TIDE_WARN);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                     if secs >= 60 {
                         ctx.say_queued("Tide in about a minute.");
                     } else {
@@ -644,6 +660,7 @@ impl OutingScreen {
                 }
                 Ev::TideIn => {
                     sound::play(ctx, sound::WAVE_CRASH);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     self.finish(ctx, true);
                 }
                 Ev::AllGathered => self.finish(ctx, false),
@@ -834,6 +851,9 @@ impl OutingScreen {
         let pages = vec![pages.join(" ")];
         ctx.audio
             .play_music(Some(if won { sound::WIN } else { sound::HOME }), false);
+        if won {
+            ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+        }
         let summary = match (o.plan.mode, &self.challenge) {
             (Mode::Challenge(_), Some(c)) => format!("{} result: score {score}", c.title()),
             (Mode::Practice, _) => format!("Practice pools done. Score {score}"),
