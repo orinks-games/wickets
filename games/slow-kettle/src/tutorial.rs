@@ -65,6 +65,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                         return Reply::say("This lesson uses Sencha. Choose Sencha from the shelf.");
                     }
                     sound::play(ctx, sound::TIN);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     b.service.choose(tea);
                     // The next step says what Sencha wants, so it is not said twice.
                     return Reply::done("Sencha in the pot.");
@@ -72,6 +73,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 _ => return Reply::Nudge,
             }
             sound::play(ctx, sound::SHELF);
+            ctx.rumble(hearken::rumble::Effect::tap());
             let tea = teas[b.shelf];
             Reply::say(format!("{}. {}", tea.name, tea.about))
         },
@@ -99,6 +101,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 )),
                 ParlorAction::Primary if !heating => {
                     sound::play(ctx, sound::KETTLE_ON);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     b.service.heat();
                     let temp = b.service.kettle.temp;
                     b.song.start(ctx, temp);
@@ -176,6 +179,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                         ));
                     }
                     sound::play(ctx, sound::LIFT);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     let secs = b.service.seconds();
                     b.service.lift();
                     // Praise only what the strength words call ready.
@@ -215,6 +219,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 }
                 Cue::LongSteep => {
                     sound::play(ctx, sound::LIFT);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     return Some(Reply::done(
                         "The leaves steeped so long they came out on their own. Very strong.",
                     ));

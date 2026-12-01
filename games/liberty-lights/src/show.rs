@@ -422,6 +422,7 @@ impl Show {
                 }
                 Cue::Go => {
                     ctx.audio.play(sound::GO, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 }
                 Cue::Burst(l) => {
                     if self.mode.twist() == Some(Twist::NightFog) {
@@ -429,9 +430,11 @@ impl Show {
                     } else {
                         sound::launch(ctx, l);
                     }
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 }
                 Cue::TurnBegins => {
                     ctx.audio.play(sound::FUSE, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     if !self.lesson {
                         let line = self.turn_line(ctx);
                         ctx.say(line);
@@ -448,6 +451,7 @@ impl Show {
             Phase::Playing => {
                 if let Some(l) = self.round.launch_late(kind, pos, self.lag_ms) {
                     sound::launch(ctx, l);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.5));
                 }
             }
             Phase::YourTurn => ctx.say(format!(

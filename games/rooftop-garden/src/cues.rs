@@ -168,9 +168,20 @@ pub const SOUND_CHECK: &[Entry] = &[
 /// The controller rumble that goes with a cue, if any.
 pub fn felt(key: &str) -> Option<hearken::rumble::Effect> {
     Some(match key {
-        HARVEST => hearken::rumble::Effect::tap(),
+        HARVEST => hearken::rumble::Effect::bump(0.3),
         PICK => hearken::rumble::Effect::tap(),
         PLANT => hearken::rumble::Effect::bump(0.2),
+        WATER => hearken::rumble::Effect::tap(),
+        PRUNE => hearken::rumble::Effect::tap(),
+        COMPOST => hearken::rumble::Effect::tap(),
+        REVIVE => hearken::rumble::Effect::bump(0.3),
+        RAILING => hearken::rumble::Effect::bump(0.3),
+        NO => hearken::rumble::Effect::tap(),
+        STEP => hearken::rumble::Effect::tap(),
+        PEST_ARRIVE => hearken::rumble::Effect::blip(),
+        WILT => hearken::rumble::Effect::blip(),
+        BLOOM => hearken::rumble::Effect::tap(),
+        RIPE => hearken::rumble::Effect::tap(),
         _ => return None,
     })
 }

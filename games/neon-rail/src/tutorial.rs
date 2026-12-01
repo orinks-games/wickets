@@ -29,12 +29,14 @@ fn shift(ctx: &mut Ctx<Parlor>, lane: &Cell<usize>, a: ParlorAction) -> Option<S
         ParlorAction::Right if at < 2 => at + 1,
         ParlorAction::Left | ParlorAction::Right => {
             ctx.audio.play(cues::EDGE, Bus::EFFECTS);
+            ctx.rumble(hearken::rumble::Effect::bump(0.3));
             return Some("Rail edge.".to_string());
         }
         _ => return None,
     };
     lane.set(to);
     ctx.audio.play(cues::SHIFT, Bus::EFFECTS);
+    ctx.rumble(hearken::rumble::Effect::tap());
     Some(format!("{}.", LANES[to]))
 }
 
@@ -99,6 +101,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 ParlorAction::Down,
                 Box::new(|ctx: &mut Ctx<Parlor>| {
                     ctx.audio.play(cues::SLOWDOWN, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     "Slowdown pulse. It eases fast passers and priority traffic for a few seconds."
                         .to_string()
                 }),
@@ -107,6 +110,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 ParlorAction::Up,
                 Box::new(|ctx: &mut Ctx<Parlor>| {
                     ctx.audio.play(cues::OVERRIDE, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::sweep_left());
                     "Priority override. It holds priority traffic for you, whatever lane you are in.".to_string()
                 }),
             ),
@@ -124,6 +128,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             };
             if ln.get() == 0 {
                 ctx.audio.play(cues::CLEAN, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 Reply::done(format!("{line} Clean pass: you met it in its lane"))
             } else {
                 Reply::say(line)
@@ -144,7 +149,9 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             const CLEARED: &str = "Cleared. Meet a fast passer in its lane or use a slowdown pulse.";
             if a == ParlorAction::Down {
                 ctx.audio.play(cues::SLOWDOWN, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 ctx.audio.play(cues::CLEAN, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 return Reply::done(CLEARED);
             }
             let Some(line) = shift(ctx, &ln, a) else {
@@ -152,6 +159,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             };
             if ln.get() == 2 {
                 ctx.audio.play(cues::CLEAN, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 Reply::done(format!("{line} {CLEARED}"))
             } else {
                 Reply::say(line)
@@ -173,6 +181,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             };
             if ln.get() != hit.get() {
                 ctx.audio.play(cues::PASS, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 Reply::done(format!("{line} Dodged: it went by in another lane"))
             } else {
                 Reply::say(line)
@@ -196,6 +205,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             }
             ParlorAction::Left | ParlorAction::Right => {
                 ctx.audio.play(cues::EDGE, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 Reply::say("No lane is clear. Boost through it.")
             }
             _ => Reply::Nudge,
@@ -203,6 +213,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     )
     .start(|ctx| {
         ctx.audio.play(cues::BLOCKADE, Bus::EFFECTS);
+        ctx.rumble(hearken::rumble::Effect::thump(0.5));
         ctx.audio.play(cues::BOOST_CHIME, Bus::EFFECTS);
     });
 

@@ -193,9 +193,11 @@ flick down pauses. `crates/wickets/tests/touch.rs` and the gesture tests in
 
 ```sh
 rustup target add aarch64-apple-ios aarch64-apple-ios-sim
-python3 tools/overlay.py            # with the overlay checked out
 hearken release --ios --udid=<UDID>
 ```
+
+Hearken runs `tools/prepare.py` first, which pairs the overlay with this
+checkout and copies its sounds in (see AGENTS.md, "Building and playing").
 
 `hearken release` seals the records, so it needs the seal key as a desktop
 release does (`docs/releasing.md`). On a machine without the key, set

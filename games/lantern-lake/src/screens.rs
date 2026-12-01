@@ -454,6 +454,7 @@ impl RunScreen {
                 }
                 Note::Complete => {
                     ctx.audio.play(cues::MUSIC_COMPLETE, Bus::MUSIC);
+                    ctx.rumble(hearken::rumble::Effect::celebrate(1000));
                     self.ending = Some(ENDING);
                 }
             }

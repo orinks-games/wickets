@@ -523,9 +523,11 @@ impl DiveScreen {
             Event::Ping => {
                 self.hush_the_road(ctx, 60);
                 ctx.audio.play(cues::PING, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
             }
             Event::PingNotReady => {
                 ctx.audio.play(cues::NOT_READY, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 ctx.say("Sonar recharging.");
             }
             Event::Echo { kind, pos, empty } => {
@@ -554,6 +556,7 @@ impl DiveScreen {
             }
             Event::Pearl { value, carried } => {
                 ctx.audio.play(cues::PEARL, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 ctx.haptic(Haptic::Success);
                 self.tell(
                     ctx,
@@ -629,6 +632,7 @@ impl DiveScreen {
             }
             Event::WhaleAir { secs } => {
                 ctx.audio.play(cues::WHALE_AIR, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 let text = if secs < 0.5 {
                     "The whale swims beside you.".to_string()
                 } else {
@@ -848,6 +852,7 @@ impl State<Parlor> for DiveScreen {
                     None => {
                         let t = if up { MAX_THROTTLE } else { MIN_THROTTLE };
                         ctx.audio.play(cues::NOT_READY, Bus::EFFECTS);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                         ctx.say(format!("Already {}.", throttle_name(t)));
                     }
                 }
@@ -858,6 +863,7 @@ impl State<Parlor> for DiveScreen {
                 };
                 let n = exp.dive.drop_buoy();
                 ctx.audio.play(cues::BUOY_DROP, Bus::EFFECTS);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 let note = if n as usize > crate::rules::MAX_BUOYS {
                     " Your oldest buoy is gone."
                 } else {

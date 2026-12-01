@@ -161,7 +161,10 @@ impl State<Parlor> for Replay {
                 Cue::Go => {
                     ctx.audio.play(sound::GO, Bus::EFFECTS);
                 }
-                Cue::Burst(l) => sound::launch(ctx, l),
+                Cue::Burst(l) => {
+                    sound::launch(ctx, l);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.4));
+                }
                 Cue::TurnBegins => {}
             }
         }

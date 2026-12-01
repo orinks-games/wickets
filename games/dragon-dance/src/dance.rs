@@ -399,6 +399,7 @@ impl DanceScreen {
                 sound::play(ctx, if down { sound::DRUM_DOWN } else { sound::DRUM });
                 if self.dance.run_up && beat % 2 == 1 {
                     ctx.audio.play(sound::LION, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 }
             }
             Event::PearlMoved { to, .. } => {
@@ -446,6 +447,7 @@ impl DanceScreen {
             }
             Event::Roll { .. } => {
                 sound::play(ctx, sound::ROLL);
+                ctx.rumble(hearken::rumble::Effect::sweep_right());
                 let p = sentence_start(&Self::key(ctx, ParlorAction::Primary));
                 self.teach(
                     ctx,
@@ -508,12 +510,14 @@ impl DanceScreen {
             }
             Event::GongMissed { .. } => {
                 sound::play(ctx, sound::GONG_MISSED);
+                ctx.rumble(hearken::rumble::Effect::bump(0.5));
                 if self.callouts {
                     ctx.say_queued("Gong missed.");
                 }
             }
             Event::Stray { broke } => {
                 sound::play(ctx, sound::REAR_STRAY);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if let Some(o) = self.dance.last_rear_off {
                     let when = if o < 0.0 { "Too early." } else { "Too late." };
                     let tail = if broke { " Combo lost." } else { "" };
@@ -574,8 +578,10 @@ impl DanceScreen {
             } => {
                 let pos = shop_pos(side == rules::Side::Left, lanes);
                 sound::play_at(ctx, if cheer { sound::CHEER } else { sound::CLAP }, pos);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if self.dance.run_up {
                     sound::play_at(ctx, sound::LANTERNS_UP, pos);
+                    ctx.rumble(hearken::rumble::Effect::sweep_right());
                 }
                 if self.callouts && cheer && !self.cheer_said {
                     self.cheer_said = true;
@@ -593,10 +599,12 @@ impl DanceScreen {
             }
             Event::Combo { combo, bonus } => {
                 sound::play(ctx, sound::COMBO);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 self.tell_queued(ctx, format!("Combo {combo}, {bonus} points."));
             }
             Event::LostPearl { combo } => {
                 sound::play(ctx, sound::OFF_PEARL);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 let line = self.pearl_line();
                 // The pearl's lane once: not again if it was just said.
                 let text = if self.last.ends_with(&line) {
@@ -720,6 +728,7 @@ impl DanceScreen {
                 progress.parades.insert(year);
                 if progress.add_keepsake(animal, year) {
                     ctx.audio.play(sound::KEEPSAKE, Bus::EFFECTS);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     lines.push(format!(
                         "Keepsake for {}: {}. {} of 12 animals collected.",
                         festival::year_of(animal),
@@ -928,6 +937,7 @@ impl State<Parlor> for DanceScreen {
                     Move::Moved { lane } => {
                         self.steps += 1;
                         sound::play(ctx, sound::STEP);
+                        ctx.rumble(hearken::rumble::Effect::tap());
                         sound::listen_from(ctx, lane, lanes);
                         if lane == self.dance.pearl {
                             sound::play_at(ctx, sound::PEARL_HERE, pearl_pos(lane, lanes));
@@ -938,6 +948,7 @@ impl State<Parlor> for DanceScreen {
                     }
                     Move::Edge { left } => {
                         sound::play(ctx, sound::EDGE);
+                        ctx.rumble(hearken::rumble::Effect::bump(0.3));
                         let side = if left { "left" } else { "right" };
                         ctx.say(format!(
                             "The {side} edge of the street. Lane {}.",

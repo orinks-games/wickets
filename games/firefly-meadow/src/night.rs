@@ -160,12 +160,14 @@ impl Night {
         match self.show.press_late(late) {
             Press::OnBeat { rejoined, left } => {
                 sound::play(ctx, sound::IN_STEP);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 if rejoined && left == 0 {
                     self.say(ctx, "All in step.".to_string());
                 }
             }
             Press::OffBeat => {
                 sound::play(ctx, sound::OFF_BEAT);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 if !self.taught_off {
                     self.taught_off = true;
                     let p = crate::evening::press_verb(ctx);
@@ -177,9 +179,11 @@ impl Night {
             }
             Press::Already => {
                 sound::play(ctx, sound::OFF_BEAT);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
             }
             Press::NotYet => {
                 sound::play(ctx, sound::OFF_BEAT);
+                ctx.rumble(hearken::rumble::Effect::bump(0.3));
                 self.say(ctx, "The show starts in a moment.".to_string());
             }
             Press::Over => {}
@@ -308,10 +312,12 @@ impl State<Parlor> for Night {
             }
             Some(ParlorAction::Down) => {
                 sound::play(ctx, sound::STEP_GRASS);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 self.say(ctx, "You sit in the warm grass by the fire.".to_string());
             }
             Some(ParlorAction::Secondary) => {
                 sound::play(ctx, sound::FULL);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 self.say(
                     ctx,
                     "The jar stays shut tonight. These fireflies belong to the chorus.".to_string(),

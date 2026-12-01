@@ -206,6 +206,7 @@ impl Counter {
         let v = self.visit();
         self.service.arrive(v.cups);
         sound::play(ctx, sound::BELL);
+        ctx.rumble(hearken::rumble::Effect::bump(0.3));
         match v.who {
             Who::Holiday(Occasion::Halloween) => {
                 sound::play(ctx, sound::STRANGER);
@@ -254,6 +255,7 @@ impl Counter {
             (self.shelf_at + n - 1) % n
         };
         sound::play(ctx, sound::SHELF);
+        ctx.rumble(hearken::rumble::Effect::tap());
         let t = self.tea();
         ctx.say(format!("{}. {}", t.name, t.about));
     }
@@ -262,6 +264,7 @@ impl Counter {
         let n = self.cups.len();
         if n < 2 {
             sound::play(ctx, sound::NOPE);
+            ctx.rumble(hearken::rumble::Effect::tap());
             ctx.say("Only the plain white cup so far. The shop has more.");
             return;
         }
@@ -272,6 +275,7 @@ impl Counter {
         };
         let c = self.cup();
         sound::play(ctx, sound::cup(c));
+        ctx.rumble(hearken::rumble::Effect::tap());
         ctx.say(format!("{}. {}", c.name, c.about));
     }
 
@@ -280,6 +284,7 @@ impl Counter {
         let cup = self.cup();
         self.service.choose(tea);
         sound::play(ctx, sound::TIN);
+        ctx.rumble(hearken::rumble::Effect::tap());
         let p = ctx.control_name(ParlorAction::Primary);
         let s = ctx.control_name(ParlorAction::Status);
         let mut text = format!(
@@ -300,6 +305,7 @@ impl Counter {
     fn heat(&mut self, ctx: &mut Ctx<Parlor>) {
         self.service.heat();
         sound::play(ctx, sound::KETTLE_ON);
+        ctx.rumble(hearken::rumble::Effect::bump(0.3));
         self.song.start(ctx, self.service.kettle.temp);
         ctx.say("Kettle on.");
     }
@@ -323,6 +329,7 @@ impl Counter {
     fn lift(&mut self, ctx: &mut Ctx<Parlor>) {
         self.service.lift();
         sound::play(ctx, sound::LIFT);
+        ctx.rumble(hearken::rumble::Effect::tap());
         self.after_lift(ctx, false);
     }
 
@@ -350,6 +357,7 @@ impl Counter {
     fn pour_cup(&mut self, ctx: &mut Ctx<Parlor>) {
         let n = self.service.pour_cup();
         sound::play(ctx, sound::CUP_POUR);
+        ctx.rumble(hearken::rumble::Effect::bump(0.3));
         let left = self.service.cups - n;
         if self.service.phase == Phase::Served {
             ctx.say(format!("{} cup poured.", talk::ordinal(n)));
@@ -380,6 +388,7 @@ impl Counter {
         let verdict = judge(&brewed);
         if rules::iced(tea) {
             sound::play(ctx, sound::ICE);
+            ctx.rumble(hearken::rumble::Effect::tap());
         }
         sound::play(ctx, sound::cup(cup));
         sound::play(
@@ -398,6 +407,7 @@ impl Counter {
         // Challenge cups earn points, not coins.
         if !self.is_challenge() {
             sound::play(ctx, sound::COINS);
+            ctx.rumble(hearken::rumble::Effect::bump(0.4));
         }
         let mut first = said(&v.name(), rules::line(&mut self.rng, verdict.grade.lines()));
         if let Some(slip) = verdict.slip(tea) {
@@ -508,6 +518,7 @@ impl Counter {
         let words = talk::farewell(o, year, &self.regulars);
         if house.keep(o, year) {
             sound::play(ctx, sound::KEEPSAKE);
+            ctx.rumble(hearken::rumble::Effect::bump(0.5));
             format!("{words} It goes on your keepsake shelf.")
         } else {
             format!("{words} You already have one from this year, so you give it to the next guest who needs some luck.")
@@ -842,11 +853,13 @@ impl Counter {
             Phase::Ready if vertical => {
                 self.service.to_shelf();
                 sound::play(ctx, sound::SHELF);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let text = format!("Back to the shelf. {}", self.shelf_words());
                 self.prompt(ctx, text);
             }
             _ => {
                 sound::play(ctx, sound::NOPE);
+                ctx.rumble(hearken::rumble::Effect::tap());
                 let p = ctx.control_name(ParlorAction::Primary);
                 let pressed = sentence_start(&p);
                 let what = match self.service.phase {
@@ -885,6 +898,7 @@ impl Counter {
                 }
                 Cue::Timer => {
                     sound::play(ctx, sound::TIMER);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                     if self.taught.insert(TAUGHT_TIMER) {
                         ctx.say("Sand timer: steeped.");
                     } else if !self.quiet {
@@ -893,6 +907,7 @@ impl Counter {
                 }
                 Cue::LongSteep => {
                     sound::play(ctx, sound::LIFT);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.after_lift(ctx, true);
                 }
             }

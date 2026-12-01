@@ -275,6 +275,7 @@ impl Round {
                     };
                     self.left_foot = !self.left_foot;
                     sound::play(ctx, key);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     self.pass_burning(ctx);
                     self.pulse = PULSE_AFTER_STEP;
                     ctx.say(format!("{}.", to + 1));
@@ -313,21 +314,26 @@ impl Round {
                 }
                 Ev::AlreadyBurning { side } => {
                     sound::play_at(ctx, sound::ALREADY_BURNING, 0, side);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say(format!("Already burning on your {}.", side.word()));
                 }
                 Ev::TaperLow => {
                     sound::play(ctx, sound::TAPER_LOW);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                     ctx.haptic(Haptic::Warning);
                     ctx.say(format!("Taper low. {} left.", time_words(TAPER_LOW as u32)));
                 }
                 Ev::TaperOut => {
                     sound::play(ctx, sound::TAPER_OUT);
+                    ctx.rumble(hearken::rumble::Effect::bump(0.5));
                     ctx.haptic(Haptic::Failure);
                     sound::play(ctx, sound::NEW_TAPER);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.say("Taper out. Mabel lights a fresh one. Taper bonus gone.");
                 }
                 Ev::Draught { step, side } => {
                     sound::play(ctx, sound::DRAUGHT);
+                    ctx.rumble(hearken::rumble::Effect::sweep_left());
                     ctx.haptic(Haptic::Warning);
                     let ahead = step as i32 - self.hall.pos as i32;
                     let count = if lit {
@@ -361,6 +367,7 @@ impl Round {
         }
         self.hall.start();
         sound::play(ctx, sound::NEW_TAPER);
+        ctx.rumble(hearken::rumble::Effect::tap());
         self.pulse = PULSE_AFTER_STEP;
         ctx.say("Taper lit. Find the lamps that are out.");
     }

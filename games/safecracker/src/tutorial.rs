@@ -165,6 +165,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             }
             ParlorAction::Primary => {
                 sound::play(ctx, sound::SPRING);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 Reply::say(format!(
                     "That spring means the wheel sprang back: {} is not the number. In a real safe that is a strike, and three strikes jam it. Find the tumbler at {SECRET} first.",
                     dl.get()

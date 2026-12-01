@@ -74,9 +74,11 @@ fn play_cues(ctx: &mut Ctx<Parlor>, cues: Vec<Cue>) -> Option<String> {
             }
             Cue::Knock => {
                 sound::play(ctx, sound::KNOCK);
+                ctx.rumble(hearken::rumble::Effect::bump(0.4));
             }
             Cue::Tap => {
                 sound::play(ctx, sound::TAP);
+                ctx.rumble(hearken::rumble::Effect::tap());
             }
             Cue::Speak(text) => words = Some(text),
         }

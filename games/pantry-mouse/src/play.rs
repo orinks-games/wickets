@@ -474,6 +474,7 @@ impl Play {
                 Ev::Step { crumb } => {
                     self.bumped = false;
                     sound::play(ctx, sound::STEP);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     if crumb {
                         sound::play(ctx, sound::NIBBLE);
                         if self.mode == Mode::Practice {
@@ -492,6 +493,7 @@ impl Play {
                     left,
                 } => {
                     sound::play(ctx, sound::treat(treat));
+                    ctx.rumble(hearken::rumble::Effect::bump(0.3));
                     let line = match left {
                         0 => format!("{}, the last.", sentence_start(treat.name())),
                         n => format!("{}, {n} left.", sentence_start(treat.name())),
@@ -578,6 +580,7 @@ impl Play {
                 }
                 Ev::Frozen { cat, left } => {
                     sound::play(ctx, sound::FREEZE);
+                    ctx.rumble(hearken::rumble::Effect::blip());
                     self.held = None;
                     let lost = cat.map_or(String::new(), |i| {
                         format!(" {} lost you.", cat_title(self.run.cats[i].name))
@@ -596,6 +599,7 @@ impl Play {
                 }
                 Ev::Thawed => {
                     sound::play(ctx, sound::THAW);
+                    ctx.rumble(hearken::rumble::Effect::tap());
                     if self.first("thaw") {
                         self.clock.reset();
                         self.say(ctx, "You can move again.");
