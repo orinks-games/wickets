@@ -157,7 +157,7 @@ fn the_tutorial_names_gestures() {
     h.frame(0.1);
     let said = h.spoken().join(" ");
     assert!(
-        said.contains("Flick left turns it one number down"),
+        said.contains("Flick left turns the dial one number down"),
         "{said}"
     );
     no_key_names(&said);
