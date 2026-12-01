@@ -494,8 +494,9 @@ impl<S: State<Parlor> + 'static> Live<S> {
     }
 }
 
-/// The longest a drill's own sound waits for its step's line, in seconds.
-pub const START_WAIT_S: f64 = 30.0;
+/// The longest a drill's own sound waits for its step's line, in seconds:
+/// as long as Hearken's own speech hold lasts (`hearken::SpeechHold`).
+pub const START_WAIT_S: f64 = 20.0;
 
 /// A game's interactive tutorial. See the module docs.
 pub struct Lesson {
