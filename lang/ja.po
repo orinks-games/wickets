@@ -49729,7 +49729,7 @@ msgid ""
 "Bends: from the second sector of a built route, the rail bends left or "
 "right. A tone from the bend's side and a call-out warn of each one. Halfway "
 "round, your skimmer slides one lane to the outside, and in the outside lane "
-"already you scrape the wall and lose a little hull. Move to the inside "
+"already you scrape the wall, which counts as a hit. Move to the inside "
 "first, or boost at the bend's middle to hold your lane. While the rail "
 "bends, arrivals far ahead sound from the inside, then swing into their "
 "lanes. The challenge corridor and the guided run stay straight."
@@ -49745,7 +49745,7 @@ msgstr ""
 
 msgid ""
 "Halfway round, your skimmer slides one lane to the outside, and in the "
-"outside lane already you scrape the wall and lose a little hull."
+"outside lane already you scrape the wall, which counts as a hit."
 msgstr ""
 
 msgid ""
@@ -51019,13 +51019,16 @@ msgstr ""
 msgid "Interceptor {place}, {name}."
 msgstr ""
 
-msgid "Interceptor hit."
+msgid "Hit by the Interceptor."
 msgstr ""
 
 msgid "Rammed."
 msgstr ""
 
 msgid "Interceptor down."
+msgstr ""
+
+msgid "Armor hit."
 msgstr ""
 
 msgid "Lane shift"
@@ -51158,7 +51161,7 @@ msgid ""
 "The Interceptor is ahead of you. Fire now: the rail gun always locks on it."
 msgstr ""
 
-msgid "Interceptor hit"
+msgid "Interceptor armor hit"
 msgstr ""
 
 msgid "Your shot hit the Interceptor. It drops back behind you."
@@ -51180,8 +51183,8 @@ msgid "Bend ahead"
 msgstr ""
 
 msgid ""
-"The rail bends this way soon. Move to the inside lane, or boost at the "
-"bend's middle."
+"The rail bends soon, toward the side this tone comes from. Move to the "
+"inside lane, or boost at the bend's middle."
 msgstr ""
 
 msgid "Outside rail"
@@ -54518,6 +54521,10 @@ msgstr ""
 #. placeholders: {name}
 msgid "Clear the {name} once."
 msgstr "{name}を一回クリアする。"
+
+#. placeholders: {n}
+msgid "Clear Security intercept {n} times."
+msgstr ""
 
 #. placeholders: {name}, {n}
 msgid "Clear the {name} {n} times."

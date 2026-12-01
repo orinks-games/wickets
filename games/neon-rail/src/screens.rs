@@ -336,16 +336,9 @@ impl EngineSound {
     /// Follows the run's engine: a new state glides the hum's pitch and
     /// brings the rattle in or out. The new state, when it changed.
     fn follow(&mut self, ctx: &mut Ctx<Parlor>, run: &Run) -> Option<Engine> {
-        let state = run.engine();
-        if self.state == Some(state) {
-            return None;
-        }
-        let glide = if state == Engine::Boosting { 120 } else { 400 };
-        if let Some(hum) = self.hum {
-            ctx.audio
-                .set_pitch_over(hum, Self::pitch(state, song_sector(run)), glide);
-        }
-        match (state == Engine::Strained, self.rattle) {
+        // The rattle follows the hull alone: a chase, a boost or a pulse
+        // never hides it.
+        match (run.strained(), self.rattle) {
             (true, None) => {
                 self.rattle = Some(ctx.audio.start_loop(cues::RATTLE, None, Bus::AMBIENCE));
             }
@@ -354,6 +347,15 @@ impl EngineSound {
                 self.rattle = None;
             }
             _ => {}
+        }
+        let state = run.engine();
+        if self.state == Some(state) {
+            return None;
+        }
+        let glide = if state == Engine::Boosting { 120 } else { 400 };
+        if let Some(hum) = self.hum {
+            ctx.audio
+                .set_pitch_over(hum, Self::pitch(state, song_sector(run)), glide);
         }
         self.state = Some(state);
         Some(state)
@@ -1139,7 +1141,7 @@ pub fn mood(run: &Run) -> Mood {
         .with_flag(HURRY, run.pressure == Pressure::High)
         .with_flag(
             DANGER,
-            run.tension() >= 0.6 || run.engine() == Engine::Strained,
+            run.tension() >= 0.6 || run.strained(),
         )
 }
 

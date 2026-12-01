@@ -43,6 +43,8 @@ pub const LOCK_S: f64 = 1.3;
 pub const RAM_S: f64 = 1.0;
 /// How long it stays ahead, where the rail gun always locks on it.
 pub const AHEAD_S: f64 = 2.4;
+/// How soon its sector ends once it is shot down.
+pub const KILL_END_S: f64 = 2.0;
 /// Rail gun hits it takes.
 pub const ARMOR: u8 = 2;
 /// Hull lost to its lock and its ram.
@@ -198,7 +200,7 @@ impl Run {
             Chase::Locking if self.t >= c.until => {
                 let lane = Lane::from_index(c.lane);
                 if self.lane == c.lane {
-                    self.damage(LOCK_DAMAGE, "Interceptor hit.", 8, false, lane);
+                    self.damage(LOCK_DAMAGE, "Hit by the Interceptor.", 8, false, lane);
                 } else {
                     self.dodged(30, "", lane);
                 }
@@ -271,14 +273,21 @@ impl Run {
         let lane = Lane::from_index(c.lane);
         if c.armor == 0 {
             c.state = Chase::Destroyed;
+            let sector = c.sector;
             self.notes.push(Note::Chase(Chase::Destroyed, lane));
+            // Nothing else arrives in a chase, so the sector ends soon
+            // after the kill rather than leaving the rail empty.
+            if sector + 1 == self.sectors.len() {
+                let end = &mut self.sectors[sector].end;
+                *end = end.min(self.t + KILL_END_S);
+            }
             self.stats.kills += 1;
             self.stats.interceptors += 1;
             self.reduce_stress(15);
             self.reward(400, "Interceptor down.");
         } else {
             self.notes.push(Note::LaneCue(cues::INTERCEPTOR_HIT, lane));
-            self.reward(80, "");
+            self.reward(80, "Armor hit.");
             self.shadow_again();
         }
     }

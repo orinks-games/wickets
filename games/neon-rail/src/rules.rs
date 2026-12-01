@@ -18,7 +18,7 @@ mod bends;
 #[path = "chase.rs"]
 mod chase;
 pub use bends::{Bend, BendState, BEND_CLEAR, BEND_WARN, SCRAPE_DAMAGE};
-pub use chase::{Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, LOCK_S, RAM_S, SHADOW_S};
+pub use chase::{Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, KILL_END_S, LOCK_S, RAM_S, SHADOW_S};
 
 /// How long a boost lasts, in seconds.
 pub const BOOST_DURATION: f64 = 0.9;
@@ -2439,11 +2439,16 @@ impl Run {
             Engine::Braking
         } else if self.chased() {
             Engine::Chased
-        } else if self.hull * 3 < self.loadout.max_hull {
+        } else if self.strained() {
             Engine::Strained
         } else {
             Engine::Cruise
         }
+    }
+
+    /// Whether the hull is under a third: the engine rattles.
+    pub fn strained(&self) -> bool {
+        self.hull * 3 < self.loadout.max_hull
     }
 
     /// The Interceptor, while it is on the rail.

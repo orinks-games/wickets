@@ -175,6 +175,7 @@ impl Unlock {
             Unlock::RouteClears(route, 1) => {
                 format!("Clear the {} once.", route.name().to_lowercase())
             }
+            Unlock::RouteClears(Route::Intercept, n) => format!("Clear Security intercept {n} times."),
             Unlock::RouteClears(route, n) => {
                 format!("Clear the {} {n} times.", route.name().to_lowercase())
             }

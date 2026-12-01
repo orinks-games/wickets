@@ -61880,7 +61880,7 @@ msgid ""
 "Bends: from the second sector of a built route, the rail bends left or "
 "right. A tone from the bend's side and a call-out warn of each one. Halfway "
 "round, your skimmer slides one lane to the outside, and in the outside lane "
-"already you scrape the wall and lose a little hull. Move to the inside "
+"already you scrape the wall, which counts as a hit. Move to the inside "
 "first, or boost at the bend's middle to hold your lane. While the rail "
 "bends, arrivals far ahead sound from the inside, then swing into their "
 "lanes. The challenge corridor and the guided run stay straight."
@@ -61899,7 +61899,7 @@ msgstr ""
 #: games/neon-rail/help.md
 msgid ""
 "Halfway round, your skimmer slides one lane to the outside, and in the "
-"outside lane already you scrape the wall and lose a little hull."
+"outside lane already you scrape the wall, which counts as a hit."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -63435,7 +63435,7 @@ msgid "Interceptor {place}, {name}."
 msgstr ""
 
 #: games/neon-rail/src/chase.rs
-msgid "Interceptor hit."
+msgid "Hit by the Interceptor."
 msgstr ""
 
 #: games/neon-rail/src/chase.rs
@@ -63444,6 +63444,10 @@ msgstr ""
 
 #: games/neon-rail/src/chase.rs
 msgid "Interceptor down."
+msgstr ""
+
+#: games/neon-rail/src/chase.rs
+msgid "Armor hit."
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
@@ -63613,7 +63617,7 @@ msgid ""
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
-msgid "Interceptor hit"
+msgid "Interceptor armor hit"
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
@@ -63642,8 +63646,8 @@ msgstr ""
 
 #: games/neon-rail/src/cues.rs
 msgid ""
-"The rail bends this way soon. Move to the inside lane, or boost at the "
-"bend's middle."
+"The rail bends soon, toward the side this tone comes from. Move to the "
+"inside lane, or boost at the bend's middle."
 msgstr ""
 
 #: games/neon-rail/src/cues.rs
@@ -67760,6 +67764,11 @@ msgstr ""
 #. placeholders: {name}
 #: games/neon-rail/src/story.rs
 msgid "Clear the {name} once."
+msgstr ""
+
+#. placeholders: {n}
+#: games/neon-rail/src/story.rs
+msgid "Clear Security intercept {n} times."
 msgstr ""
 
 #. placeholders: {name}, {n}
