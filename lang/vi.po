@@ -70190,9 +70190,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees} độ, {words}."
 
 msgid "a little hot"
 msgstr ""
@@ -91830,9 +91830,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "Vòng số bật lại: {get} không phải số đó. Ở két thật, đó là một lỗi, và ba "
 #~ "lỗi sẽ làm két kẹt. Trước hết hãy tìm chốt khóa ở số {SECRET}."
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees} độ, {words}."
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "Rót ở {deg} độ, vừa đúng cho Sencha."

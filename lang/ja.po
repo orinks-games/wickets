@@ -68107,9 +68107,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees}度、{words}。"
 
 msgid "a little hot"
 msgstr ""
@@ -89029,9 +89029,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "ホイールが跳ね戻りました。{get}は違う数字です。本物の金庫ならストライクで、ストライク三つで動かなくなります。まず{SECRET}でタンブラーを見つ"
 #~ "けましょう。"
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees}度、{words}。"
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "{deg}度で注ぎました。煎茶にちょうどいい温度です。"

@@ -67861,9 +67861,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees}度，{words}。"
 
 msgid "a little hot"
 msgstr ""
@@ -88718,9 +88718,6 @@ msgstr "Theo"
 #~ "The wheel sprang back: {get} is not the number. In a real safe that is a "
 #~ "strike, and three strikes jam it. Find the tumbler at {SECRET} first."
 #~ msgstr "转轮弹回去了：{get}不是那个数字。在真正的保险柜里，这算一次失误，三次失误就会卡住。先在{SECRET}找到锁片。"
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees}度，{words}。"
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "在{deg}度时冲水，正适合煎茶。"

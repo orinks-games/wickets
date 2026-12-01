@@ -71137,9 +71137,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees} grados, {words}."
 
 msgid "a little hot"
 msgstr ""
@@ -93006,9 +93006,6 @@ msgstr "Theo"
 #~ "La rueda saltó atrás: {get} no es el número. En una caja real eso es un "
 #~ "fallo, y con tres fallos se atasca. Primero encuentra el pestillo en el "
 #~ "{SECRET}."
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees} grados, {words}."
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "Servido a {deg} grados, justo para Sencha."

@@ -71316,9 +71316,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees} Grad, {words}."
 
 msgid "a little hot"
 msgstr ""
@@ -93243,9 +93243,6 @@ msgstr "Theo"
 #~ "Die Scheibe ist zurückgesprungen: {get} ist nicht die Zahl. In einem echten "
 #~ "Tresor ist das ein Fehlversuch, und drei blockieren ihn. Finde zuerst die "
 #~ "Zuhaltung bei {SECRET}."
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees} Grad, {words}."
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "Aufgegossen bei {deg} Grad, richtig für Sencha."

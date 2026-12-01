@@ -70424,9 +70424,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees} derece, {words}."
 
 msgid "a little hot"
 msgstr ""
@@ -92088,9 +92088,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "Çark geri fırladı: {get} doğru sayı değil. Gerçek bir kasada bu bir hatadır "
 #~ "ve üç hata kasayı kilitler. Önce pimi {SECRET} sayısında bulun."
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees} derece, {words}."
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "{deg} derecede döküldü, Sencha için doğru."

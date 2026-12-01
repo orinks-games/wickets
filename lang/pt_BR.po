@@ -70880,9 +70880,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees} graus, {words}."
 
 msgid "a little hot"
 msgstr ""
@@ -92669,9 +92669,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "O disco voltou: {get} não é o número. Num cofre de verdade isso é uma "
 #~ "falha, e três falhas o emperram. Primeiro ache o pino no {SECRET}."
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees} graus, {words}."
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "Servido a {deg} graus, certo para o Sencha."

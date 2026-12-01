@@ -84497,9 +84497,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
+#. placeholders: {degrees}, {words}
 #: games/slow-kettle/src/tutorial.rs
-msgid "{degrees} degrees"
+msgid "{degrees} degrees, {words}."
 msgstr ""
 
 #: games/slow-kettle/src/tutorial.rs

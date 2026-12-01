@@ -70712,9 +70712,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees} {degrees:stopień|stopnie|stopni}, {words}."
 
 msgid "a little hot"
 msgstr ""
@@ -92494,9 +92494,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "Krążek odskoczył: {get} to nie ta liczba. W prawdziwym sejfie to błąd, a "
 #~ "trzy błędy go blokują. Najpierw znajdź zapadkę na {SECRET}."
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees} {degrees:stopień|stopnie|stopni}, {words}."
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr ""

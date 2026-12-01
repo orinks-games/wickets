@@ -71174,9 +71174,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees} gradi, {words}."
 
 msgid "a little hot"
 msgstr ""
@@ -93064,9 +93064,6 @@ msgstr "Theo"
 #~ "La ruota è scattata indietro: {get} non è il numero. In una vera cassaforte "
 #~ "è una penalità, e tre penalità la bloccano. Prima trova il nottolino al "
 #~ "{SECRET}."
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees} gradi, {words}."
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "Versato a {deg} gradi, giusto per il Sencha."

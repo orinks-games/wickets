@@ -145,3 +145,49 @@ fn no_tutorial_cuts_off_its_opening_line() {
         .collect();
     assert!(failures.is_empty(), "{failures:#?}");
 }
+
+/// A tutorial opens without the title's music, like a run, and the title
+/// starts its music again once the lesson is left.
+#[test]
+fn no_tutorial_keeps_the_title_music() {
+    let autumn = Date::new(2026, 10, 16);
+    let mut games: Vec<(GameInfo, Date)> =
+        wickets::games().into_iter().map(|g| (g, autumn)).collect();
+    games.extend(wickets::story_games().into_iter().map(|(g, _)| (g, autumn)));
+    for (g, holiday) in wickets::specials() {
+        let day = holiday.date(2026).expect("the holiday falls in 2026");
+        games.push((g, day));
+    }
+    let mut kept = Vec::new();
+    for (g, today) in games {
+        let data = ParlorData {
+            today: Some(today),
+            ..Default::default()
+        };
+        let mut h = Headless::new(data, Lobby::new());
+        h.app.ctx.push(CategoryList::new());
+        h.app.ctx.push(GameList::new(g.category));
+        h.frame(0.0);
+        (g.open)(&mut h.app.ctx);
+        h.frame(0.1);
+        let title = h.app.ctx.audio.music().map(str::to_string);
+        let lesson = (g.tutorial)(&mut h.app.ctx);
+        h.app.ctx.push(lesson);
+        for _ in 0..30 {
+            h.frame(0.1);
+        }
+        if title.is_some() && h.app.ctx.audio.music() == title.as_deref() {
+            kept.push(format!("{}: the title music plays on", g.id));
+        }
+        h.press(Key::Escape);
+        h.frame(0.1);
+        if h.app.ctx.audio.music() != title.as_deref() {
+            kept.push(format!(
+                "{}: back on the title with {:?}",
+                g.id,
+                h.app.ctx.audio.music()
+            ));
+        }
+    }
+    assert!(kept.is_empty(), "{kept:#?}");
+}

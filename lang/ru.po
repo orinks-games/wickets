@@ -70597,9 +70597,9 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}
-msgid "{degrees} degrees"
-msgstr ""
+#. placeholders: {degrees}, {words}
+msgid "{degrees} degrees, {words}."
+msgstr "{degrees} градусов, {words}."
 
 msgid "a little hot"
 msgstr ""
@@ -92340,9 +92340,6 @@ msgstr "Theo"
 #~ msgstr ""
 #~ "Диск отскочил: {get} не то число. В настоящем сейфе это промах, а три "
 #~ "промаха его заклинивают. Сначала найдите сувальду на {SECRET}."
-
-#~ msgid "{degrees} degrees, {words}."
-#~ msgstr "{degrees} градусов, {words}."
 
 #~ msgid "Poured at {deg} degrees, right for Sencha."
 #~ msgstr "Налито при {deg} градусах, как раз для Сенчи."
