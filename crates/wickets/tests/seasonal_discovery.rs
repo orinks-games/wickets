@@ -207,12 +207,7 @@ fn the_internet_date_decides_not_the_computer_clock() {
 fn ordinary_games_never_need_the_date() {
     let mut h = real_date(Status::Unavailable);
     for g in wickets::games() {
-        assert_eq!(
-            wickets::access(&mut h.app.ctx, g.id),
-            Access::Open,
-            "{}",
-            g.id
-        );
+        assert_eq!(wickets::access(&mut h.app.ctx, g.id), Access::Open, "{}", g.id);
     }
     simulate(None);
 }
@@ -229,9 +224,7 @@ fn offline_seasonal_list_offers_a_check_and_answers_it() {
     assert!(said(&h, "Checking."), "{:?}", h.spoken());
     assert_eq!(status(), Status::Checking);
     h.frame(0.1);
-    assert!(rows(&h)
-        .iter()
-        .any(|r| r == "Checking for holiday specials"));
+    assert!(rows(&h).iter().any(|r| r == "Checking for holiday specials"));
     // The answer arrives while the list is open.
     h.clear();
     simulate(Some(Status::Ready(Date::new(2026, 11, 10))));
@@ -252,11 +245,7 @@ fn a_failed_check_says_so_and_keeps_the_row() {
     h.clear();
     simulate(Some(Status::Unavailable));
     h.frame(0.1);
-    assert!(
-        said(&h, "No internet date. Try again later."),
-        "{:?}",
-        h.spoken()
-    );
+    assert!(said(&h, "No internet date. Try again later."), "{:?}", h.spoken());
     assert!(rows(&h).iter().any(|r| r == "Check for holiday specials"));
     simulate(None);
 }
@@ -272,11 +261,7 @@ fn a_stale_list_cannot_open_a_special_after_its_window() {
     h.clear();
     h.press(Key::Return);
     assert_eq!(h.app.top_name(), "games", "the game must not open");
-    assert!(
-        said(&h, "Graveyard Shuffle is back next season."),
-        "{:?}",
-        h.spoken()
-    );
+    assert!(said(&h, "Graveyard Shuffle is back next season."), "{:?}", h.spoken());
     assert!(!graveyard_shuffle::kept(&mut h.app.ctx));
     h.frame(0.1);
     assert!(!rows(&h).iter().any(|r| r.starts_with("Graveyard Shuffle")));
@@ -309,11 +294,7 @@ fn a_stale_continue_row_is_checked_too() {
     h.frame(0.0);
     h.press(Key::Escape);
     h.frame(0.0);
-    assert!(
-        rows(&h)[0].starts_with("Continue, Graveyard Shuffle"),
-        "{:?}",
-        rows(&h)
-    );
+    assert!(rows(&h)[0].starts_with("Continue, Graveyard Shuffle"), "{:?}", rows(&h));
     simulate(Some(Status::Unavailable));
     h.press(Key::Home);
     h.clear();
