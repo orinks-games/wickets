@@ -74546,10 +74546,6 @@ msgstr ""
 msgid "If the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
-#. one sentence of a longer line
-msgid "Let go."
-msgstr "Bırak."
-
 #. placeholders: {hold}
 msgid "Let go. If the game says Too fast, {hold} until Safe speed."
 msgstr ""
@@ -74573,6 +74569,9 @@ msgstr ""
 #. placeholders: {speed_words}
 msgid "Down safely at {speed_words}."
 msgstr "Güvenle inildi, hız {speed_words}."
+
+msgid "Let go."
+msgstr "Bırak."
 
 msgid "landed"
 msgstr ""

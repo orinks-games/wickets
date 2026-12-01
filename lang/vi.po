@@ -74328,10 +74328,6 @@ msgstr ""
 msgid "If the game says Too fast, {hold} until Safe speed."
 msgstr ""
 
-#. one sentence of a longer line
-msgid "Let go."
-msgstr "Thả ra."
-
 #. placeholders: {hold}
 msgid "Let go. If the game says Too fast, {hold} until Safe speed."
 msgstr ""
@@ -74355,6 +74351,9 @@ msgstr ""
 #. placeholders: {speed_words}
 msgid "Down safely at {speed_words}."
 msgstr "Đã xuống an toàn ở {speed_words}."
+
+msgid "Let go."
+msgstr "Thả ra."
 
 msgid "landed"
 msgstr ""
