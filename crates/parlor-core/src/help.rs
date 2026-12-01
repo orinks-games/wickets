@@ -14,7 +14,7 @@ use std::rc::Rc;
 use hearken::menu::{Menu, MenuCore, MenuItem};
 use hearken::{Bus, Ctx, InputEvent, Key, State, UiSound};
 
-use crate::{Parlor, ParlorAction};
+use crate::Parlor;
 
 /// One `## ` topic, split into pages.
 #[derive(Clone, Debug, PartialEq)]
@@ -184,9 +184,37 @@ fn list_item(line: &str) -> Option<&str> {
     None
 }
 
+/// What ends the heading of a topic written for the touch screen:
+/// `## Controls on a touch screen` is read in place of `## Controls` there, under
+/// the same name, and is left out at a keyboard. A help document places
+/// it before the topic it stands in for.
+pub const TOUCH_TOPIC: &str = " on a touch screen";
+
+/// The topics Help lists: on a touch screen each topic's touch version
+/// in place of the topic, where the document has one; at a keyboard no
+/// touch version.
+pub fn topics_for(all: &[Topic], touch: bool) -> Vec<Topic> {
+    let touch_version = |title: &str| {
+        all.iter()
+            .any(|t| t.title.strip_suffix(TOUCH_TOPIC) == Some(title))
+    };
+    all.iter()
+        .filter_map(|t| match t.title.strip_suffix(TOUCH_TOPIC) {
+            Some(title) => touch.then(|| Topic {
+                title: title.to_string(),
+                pages: t.pages.clone(),
+            }),
+            None => (!(touch && touch_version(&t.title))).then(|| t.clone()),
+        })
+        .collect()
+}
+
 /// The help menu: one row per topic, Enter reads it in pages.
 pub struct Help {
     menu: MenuCore<Self, Parlor>,
+    /// Every topic in the document.
+    all: Vec<Topic>,
+    /// The topics listed, for the keyboard or the touch screen.
     topics: Rc<Vec<Topic>>,
     /// The topic the reader was last on, so Escape lands back on it.
     reading: Rc<Cell<Option<usize>>>,
@@ -196,9 +224,10 @@ impl Help {
     pub fn new(doc: &str) -> Help {
         Help {
             menu: MenuCore::new("Help").with_intro_help(
-                "Up and Down move between help topics, Enter reads one, Escape goes back.",
+                "Use Up and Down to browse help topics, Enter to read one, and Escape to go back.",
             ),
-            topics: Rc::new(topics(doc)),
+            topics: Rc::new(topics_for(&topics(doc), false)),
+            all: topics(doc),
             reading: Rc::new(Cell::new(None)),
         }
     }
@@ -219,7 +248,8 @@ impl Menu for Help {
         &mut self.menu
     }
 
-    fn build_items(&mut self, _ctx: &mut Ctx<Parlor>) -> Vec<MenuItem<Self, Parlor>> {
+    fn build_items(&mut self, ctx: &mut Ctx<Parlor>) -> Vec<MenuItem<Self, Parlor>> {
+        self.topics = Rc::new(topics_for(&self.all, ctx.uses_touch()));
         (0..self.topics.len())
             .map(|i| {
                 MenuItem::new(
@@ -229,7 +259,7 @@ impl Menu for Help {
                         ctx.push(reader);
                     },
                 )
-                .help("Enter reads this topic a page at a time.")
+                .help("Press Enter to read this topic one page at a time.")
             })
             .collect()
     }
@@ -326,8 +356,7 @@ impl State<Parlor> for Reader {
     }
 
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
-        let action = ctx.action_for(event);
-        if action == Some(ParlorAction::Repeat) && !event.is_repeat() {
+        if crate::actions::rereads(ctx, event) {
             self.speak_page(ctx);
             return;
         }
@@ -397,7 +426,7 @@ impl State<Parlor> for Reader {
 
     fn help(&self, _ctx: &Ctx<Parlor>) -> String {
         format!(
-            "Page {} of {}. Up and Down read a page at a time. Left and Right change topic. Enter reads the rest. Escape goes back.",
+            "Page {} of {}. Use Up and Down to move a page at a time, Left and Right to switch topics, Enter to read the rest, and Escape to go back.",
             self.page + 1,
             self.current().pages.len().max(1)
         )
@@ -538,5 +567,40 @@ mod tests {
                 "Golden eggs. They sparkle.".to_string()
             ]
         );
+    }
+
+    const TOUCH_DOC: &str = "# Game\n\n## Rules\n\nPop the bubbles.\n\n## Controls on a touch screen\n\nDouble tap: pop.\n\n## Controls\n\nSpace: pop.\n";
+
+    #[test]
+    fn a_touch_topic_stands_in_for_its_topic_on_a_touch_screen() {
+        let all = topics(TOUCH_DOC);
+        let titles = |touch| -> Vec<String> {
+            topics_for(&all, touch)
+                .into_iter()
+                .map(|t| t.title)
+                .collect()
+        };
+        assert_eq!(titles(false), ["Rules", "Controls"]);
+        assert_eq!(titles(true), ["Rules", "Controls"]);
+        assert_eq!(topics_for(&all, false)[1].pages, ["Space: pop."]);
+        assert_eq!(topics_for(&all, true)[1].pages, ["Double tap: pop."]);
+    }
+
+    #[test]
+    fn help_reads_by_gesture() {
+        use hearken::touch::Gesture;
+        let mut h = Headless::new(Default::default(), Base);
+        h.app.ctx.set_uses_touch(true);
+        h.app.ctx.push(Help::new(TOUCH_DOC));
+        h.frame(0.0);
+        heard(&mut h);
+        h.gesture(Gesture::FLICK_RIGHT);
+        assert_eq!(heard(&mut h), ["Controls. 2 of 2."]);
+        h.gesture(Gesture::DOUBLE_TAP);
+        assert_eq!(heard(&mut h), ["Controls.", "Double tap: pop."]);
+        h.gesture(Gesture::TAP);
+        assert_eq!(heard(&mut h), ["Double tap: pop."]);
+        h.gesture(Gesture::TWO_FINGER_FLICK_DOWN);
+        assert_eq!(h.app.top_name(), "help");
     }
 }

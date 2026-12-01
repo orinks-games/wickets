@@ -616,6 +616,13 @@ pub struct Dance {
     step: FixedStep,
     events: Vec<Event>,
     pub finished: bool,
+    /// How far the last rear was from the nearest gong, in seconds, when
+    /// one was within a beat: below 0 is early.
+    pub last_rear_off: Option<f64>,
+    /// Extra seconds a gong stays open after its window, for a rear that
+    /// is reported late (a double tap is known only once no third tap
+    /// follows).
+    pub tap_grace: f64,
 }
 
 impl Dance {
@@ -664,6 +671,8 @@ impl Dance {
             step: FixedStep::hz(STEP_HZ),
             events: Vec::new(),
             finished: false,
+            last_rear_off: None,
+            tap_grace: 0.0,
         }
     }
 
@@ -758,9 +767,10 @@ impl Dance {
         }
         let clock = self.clock;
         let beat_len = self.street.beat_len();
+        let grace = self.tap_grace;
         let mut missed = Vec::new();
         for g in &mut self.gong_states {
-            if !g.done && clock > (g.beat + LEAD_IN) as f64 * beat_len + GOOD_S {
+            if !g.done && clock > (g.beat + LEAD_IN) as f64 * beat_len + GOOD_S + grace {
                 g.done = true;
                 missed.push(g.great);
             }
@@ -932,11 +942,25 @@ impl Dance {
     /// Rears the dragon up. Near a gong it scores; with no gong near it
     /// breaks the combo. The result is among the events.
     pub fn rear(&mut self) {
+        self.rear_late(0.0);
+    }
+
+    /// A rear reported `late` seconds after the player made it, judged at
+    /// the moment it was made.
+    pub fn rear_late(&mut self, late: f64) {
         if self.finished {
             return;
         }
-        let clock = self.clock;
+        let clock = self.clock - late;
         let beat_len = self.street.beat_len();
+        // The nearest gong, struck or not, says whether a rear was early
+        // or late.
+        self.last_rear_off = self
+            .gong_states
+            .iter()
+            .map(|g| clock - (g.beat + LEAD_IN) as f64 * beat_len)
+            .filter(|off| off.abs() <= beat_len)
+            .min_by(|a, b| a.abs().total_cmp(&b.abs()));
         let nearest = self
             .gong_states
             .iter_mut()

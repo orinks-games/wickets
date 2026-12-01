@@ -14,7 +14,7 @@ use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::play::{Descent, Mode};
+use crate::play::{engine_hold, Descent, Mode};
 use crate::rules::{advice, speed_words, Advice, Band, Outcome, SURVEY};
 use crate::ID;
 
@@ -48,7 +48,11 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 #[derive(Default)]
 struct Coach {
     burn: bool,
+    /// The player held the engine after the Burn now call.
+    burned: bool,
     ease: bool,
+    /// Let go has been called on this burn: said again on the next.
+    let_go: bool,
     crash: bool,
 }
 
@@ -61,12 +65,13 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
         k(ParlorAction::Status),
         k(ParlorAction::Hint),
     );
+    let hold = engine_hold(ctx);
     let moon = SURVEY[0];
     let safe = speed_words(moon.safe);
 
     let fall = pad.step(
         format!(
-            "Lesson 1 of 4, the fall. You wait {} above the pad. {} starts the descent. Let go and fall freely.",
+            "Lesson 1 of 4, the fall. You are hovering {} above the pad. {} starts the descent, then let go and fall freely.",
             parlor_core::units::length(moon.height),
             sentence_start(&p)
         ),
@@ -80,7 +85,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
 
     let engine = pad.step(
         format!(
-            "Lesson 2 of 4, the engine. Hold {p} to slow down. Let go at Safe speed."
+            "Lesson 2 of 4, the engine. {} to fire the thrusters and slow down, then let go as soon as you reach Safe speed.",
+            sentence_start(&hold)
         ),
         |d: &Descent, _| {
             let f = &d.flight;
@@ -95,7 +101,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
     let hint = pad
         .step(
             format!(
-                "Lesson 3 of 4, the hint. {} says when to burn. Press it now.",
+                "Lesson 3 of 4, the hint. {} calculates when to burn. Press it now.",
                 sentence_start(&h)
             ),
             move |d: &Descent, ctx| {
@@ -112,12 +118,16 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
         });
 
     let mut coach = Coach::default();
-    let burn_now = format!("Burn now. Hold {p} until Safe speed.");
-    let ease = format!("Let go. If the game says Too fast, hold {p} until Safe speed.");
-    let late = format!("Hold {p} as soon as the game says Burn now.");
-    let tap = format!("Each time the game says Too fast, hold {p} until Safe speed.");
+    let burn_now = format!("Burn now. {} until Safe speed.", sentence_start(&hold));
+    let ease = format!("Let go. If the game says Too fast, {hold} until Safe speed.");
+    let late = format!(
+        "{} as soon as the game says Burn now.",
+        sentence_start(&hold)
+    );
+    let tap = format!("Each time the game says Too fast, {hold} until Safe speed.");
+    let again = format!("If the game says Too fast, {hold} again until Safe speed.");
     let land = pad.step(
-        "Lesson 4 of 4, the landing. Fall freely until the game says Burn now.",
+        "Lesson 4 of 4, the landing. Fall freely until you get the Burn now call.",
         move |d: &Descent, ctx| {
             let f = &d.flight;
             match f.outcome {
@@ -128,7 +138,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
                     if !coach.crash {
                         coach.crash = true;
                         // Said after the crash: what to change next time.
-                        let tip = if coach.ease { &tap } else { &late };
+                        let tip = if coach.burned { &tap } else { &late };
                         ctx.say_queued(tip.clone());
                     }
                     return None;
@@ -143,9 +153,27 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
             if !coach.burn && !f.engine && matches!(advice(f), Advice::Burn { .. }) {
                 coach.burn = true;
                 ctx.say(burn_now.clone());
-            } else if coach.burn && !coach.ease && f.engine && f.speed() <= f.moon.safe * EASED {
+            } else if coach.burn && !coach.let_go && f.engine && f.speed() <= f.moon.safe * EASED {
+                // Held well past Safe speed: without this a player still
+                // holding climbs away from the pad.
+                coach.let_go = true;
+                if coach.ease {
+                    ctx.say("Let go.");
+                } else {
+                    coach.ease = true;
+                    ctx.say(ease.clone());
+                }
+            } else if coach.burned && !coach.ease && !f.engine {
+                // Let go at Safe speed, before the Let go call: the lander
+                // speeds up again, so say what to do when it does.
                 coach.ease = true;
-                ctx.say(ease.clone());
+                ctx.say_queued(again.clone());
+            }
+            if coach.burn && f.engine {
+                coach.burned = true;
+            }
+            if !f.engine {
+                coach.let_go = false;
             }
             None
         },
@@ -163,7 +191,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
         ID,
         "Soft Landing",
         format!(
-            "Touch the pad slower than {safe} to land. Four short lessons on the practice pad, with endless fuel"
+            "To land safely, touch down slower than {safe}. These four quick lessons on the practice pad give you endless fuel to get the feel of the lander"
         ),
     )
     .step(fall)
@@ -171,7 +199,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pad: Live<Descent>) -> Lesson {
     .step(hint)
     .step(land)
     .outro(format!(
-        "On a moon the tank is small: fall freely, then burn once. {} reads height, speed and fuel. {} asks for a call-out.",
+        "On a real moon your fuel tank is tight, so fall freely first and save your burn for the approach. {} reports your height, speed, and fuel, and {} requests an immediate call-out.",
         sentence_start(&s),
         sentence_start(&t)
     ))

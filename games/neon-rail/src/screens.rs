@@ -5,7 +5,7 @@ use std::collections::HashMap;
 
 use hearken::menu::{menu_input, Menu, MenuCore, MenuItem};
 use hearken::text::sentence_start;
-use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
+use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, TouchMode, Vec3};
 use parlor_core::menus::{self as shared, labels, Back, Leave};
 use parlor_core::score::{DANGER, HURRY};
 use parlor_core::{
@@ -51,6 +51,21 @@ fn pause(ctx: &mut Ctx<Parlor>, launch: &Launch) {
     shared::pause(ctx, HELP, leave);
 }
 
+/// "press it", or the status gesture on a touch screen, for a second
+/// status press.
+fn again_words(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        ctx.control_name(ParlorAction::Status)
+    } else {
+        "press it".to_string()
+    }
+}
+
+/// How to pause, for the launch pages.
+fn pause_words(ctx: &Ctx<Parlor>) -> &'static str {
+    ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses.")
+}
+
 /// The player's controls by name.
 pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
     Keys {
@@ -60,6 +75,8 @@ pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
         fire: ctx.control_name(ParlorAction::Secondary),
         slowdown: ctx.control_name(ParlorAction::Down),
         priority: ctx.control_name(ParlorAction::Up),
+        boost_prompt: ctx.control_prompt(ParlorAction::Primary),
+        touch: ctx.uses_touch(),
     }
 }
 
@@ -86,10 +103,14 @@ pub fn controls_pages(ctx: &Ctx<Parlor>) -> Vec<String> {
             sentence_start(&k.priority)
         ),
         format!(
-            "{} speaks the corridor summary. {} repeats the last call-out. {} says what is coming next and what to do about it. Escape opens the pause menu. F1 gives help for the current screen.",
+            "{} speaks the corridor summary. {} repeats the last call-out. {} says what is coming next and what to do about it. {}",
             sentence_start(&status),
             sentence_start(&repeat),
-            sentence_start(&hint)
+            sentence_start(&hint),
+            ctx.keys_or_touch(
+                "Escape opens the pause menu. F1 gives help for the current screen.",
+                "A two-finger flick down opens the pause menu. A two-finger flick up gives help for the current screen.",
+            )
         ),
     ]
 }
@@ -135,42 +156,50 @@ pub fn launch(ctx: &mut Ctx<Parlor>, launch: Launch, replace: bool) {
     match launch.mode {
         m if m.is_challenge() => {
             pages.push(format!(
-                "Center lane. {} and {} shift lanes. {} boosts. {} fires the rail gun. {} triggers a slowdown pulse. {} uses priority override. {} speaks lane, hull and stress; press it again for your tools, and again for the sector and the challenge's rule. Escape pauses.",
+                "Center lane. {} and {} shift lanes. {} boosts. {} fires the rail gun. {} triggers a slowdown pulse. {} uses priority override. {} speaks lane, hull and stress; {} again for your tools, and again for the sector and the challenge's rule. {}",
                 sentence_start(&k.left),
                 k.right,
                 sentence_start(&k.boost),
                 sentence_start(&k.fire),
                 sentence_start(&k.slowdown),
                 sentence_start(&k.priority),
-                sentence_start(&ctx.control_name(ParlorAction::Status))
+                sentence_start(&ctx.control_name(ParlorAction::Status)),
+                again_words(ctx),
+                pause_words(ctx)
             ));
         }
         Mode::Tutorial => pages.push(
-            "Guided run: each new kind of traffic is explained as it comes, and the run pauses while you read."
+            "Guided run: the rail pauses to explain each new kind of traffic as it arrives, so you can take it at your own pace."
                 .to_string(),
         ),
         _ => {
             match launch.mode {
                 Mode::BlackSky => pages.push(
-                    "A Black Sky Run is five sectors. After each sector you fit one upgrade and choose the route ahead. The fifth sector is the extraction sprint.".to_string(),
+                    "A Black Sky Run spans five sectors. Between sectors you fit one upgrade and pick the next route, leading up to the fifth-sector extraction sprint.".to_string(),
                 ),
                 Mode::Endless => pages.push(
-                    "The endless rail never ends. Every sector is harder than the last. Choose an upgrade and a route after each one, and go as deep as you can.".to_string(),
+                    "The endless rail keeps going until your hull or the network gives out. Each sector ramps up the pressure, with an upgrade and route choice after every clear.".to_string(),
                 ),
                 Mode::ColdStart => pages.push(
-                    "Cold start: a bare skimmer with no rank bonuses or workshop parts, nine sectors with an upgrade and a route choice between them, and one life. It keeps its own board and pays no credits, parts or intel.".to_string(),
+                    "Cold start puts you in a bare skimmer with no rank bonuses or workshop parts across nine sectors and one life, with upgrades and routes between sectors. It keeps its own board and pays no credits, parts or intel.".to_string(),
                 ),
                 Mode::FridayNight => pages.push(
-                    "A Friday night run is three sectors made from tonight's date, the same for every pilot, on a standard skimmer. Salvage comes as cargo crates, worth double.".to_string(),
+                    "Friday night run is three sectors built from tonight's date, the same rail for every pilot on a standard skimmer. Salvage appears as cargo crates worth double.".to_string(),
                 ),
                 _ => pages.push(
-                    "The challenge corridor: six fixed sectors in two minutes, the same every time. Learn it, then chase the best score.".to_string(),
+                    "The challenge corridor is six fixed sectors in two minutes, identical every time. Learn the route and chase a top score.".to_string(),
                 ),
             }
             // The keys are taught by the tutorial and the guided run; a
             // pilot who has finished a run only needs to know where they are.
             if profile.runs_completed > 0 {
-                pages.push("Rogue courier route open. F1 lists the controls.".to_string());
+                pages.push(
+                    ctx.keys_or_touch(
+                        "Rogue courier route open. F1 lists the controls.",
+                        "Rogue courier route open. Flick up with two fingers for the controls.",
+                    )
+                    .to_string(),
+                );
             } else {
             pages.push(format!(
                 "Rogue courier route open. Center lane. {} and {} shift lanes. {} boosts through blockades.",
@@ -179,11 +208,13 @@ pub fn launch(ctx: &mut Ctx<Parlor>, launch: Launch, replace: bool) {
                 sentence_start(&k.boost)
             ));
             pages.push(format!(
-                "{} fires the rail gun. {} triggers a slowdown pulse. {} uses priority override. {} speaks lane, hull and stress; press it again for your tools. Escape pauses.",
+                "{} fires the rail gun. {} triggers a slowdown pulse. {} uses priority override. {} speaks lane, hull and stress; {} again for your tools. {}",
                 sentence_start(&k.fire),
                 sentence_start(&k.slowdown),
                 sentence_start(&k.priority),
-                sentence_start(&ctx.control_name(ParlorAction::Status))
+                sentence_start(&ctx.control_name(ParlorAction::Status)),
+                again_words(ctx),
+                pause_words(ctx)
             ));
             }
         }
@@ -214,7 +245,7 @@ fn tutorial_text(step: u8, k: &Keys) -> String {
         4 => "Repair pickup on the left. Be in its lane when it arrives to restore hull.".to_string(),
         5 => format!("Drone in the left lane. {} fires the rail gun at a drone or unstable vehicle as it closes in. It locks only in the last second of the approach. Fire too early and the game says No lock.", sentence_start(&k.fire)),
         6 => format!("Heavy blocker on the left. {} boosts. Boosting into a heavy blocker forces it open, and then boost needs time to recharge.", sentence_start(&k.boost)),
-        7 => format!("Full blockade next. It fills all three lanes, so you cannot dodge it. {} boosts: press it just before it hits.", sentence_start(&k.boost)),
+        7 => format!("Full blockade next. It fills all three lanes, so you cannot dodge it. {} boosts: {} just before it hits.", sentence_start(&k.boost), if k.touch { k.boost.as_str() } else { "press it" }),
         8 => format!("Priority traffic on the right. Priority vehicles raise stress if delayed. {} activates priority override when you need to protect the route.", sentence_start(&k.priority)),
         9 => "Salvage in the center lane. Salvage adds to your score now, and your score becomes credits at the debrief. Every debrief pays, even after a failed run.".to_string(),
         _ => format!("Unstable vehicle on the left. Dodge it or boost through it. If stress spikes, {} triggers a slowdown pulse for a recovery window.", k.slowdown),
@@ -289,6 +320,12 @@ impl RunScreen {
         run.earned = profile.earned_upgrades();
         profile.runs_started += 1;
         profile.save(ctx);
+        let clock = RunClock::start(ctx, ID);
+        let clock = if launch.mode == Mode::Tutorial {
+            clock.waiting(true)
+        } else {
+            clock
+        };
         RunScreen {
             run: Some(run),
             launch,
@@ -300,14 +337,22 @@ impl RunScreen {
             status_key: Default::default(),
             tutorial_log: Vec::new(),
             // The pace is fixed for the run: a change in Settings applies
-            // from the next one.
-            clock: RunClock::start(ctx, ID),
+            // from the next one. The guided run is a tutorial, and a
+            // tutorial always waits for speech.
+            clock,
             fire_waiting: false,
         }
     }
 
     /// The run going on after an intermission, at the run's `pace`.
-    pub fn continuing(run: Run, launch: Launch, route: Route, pace: Pace) -> RunScreen {
+    /// It waits for speech as the run did from its start (`waits`).
+    pub fn continuing(
+        run: Run,
+        launch: Launch,
+        route: Route,
+        pace: Pace,
+        waits: bool,
+    ) -> RunScreen {
         RunScreen {
             run: Some(run),
             launch,
@@ -318,7 +363,7 @@ impl RunScreen {
             score: Score::new(),
             status_key: Default::default(),
             tutorial_log: Vec::new(),
-            clock: RunClock::new(pace),
+            clock: RunClock::new(pace).waiting(waits),
             fire_waiting: false,
         }
     }
@@ -633,6 +678,10 @@ impl State<Parlor> for RunScreen {
         "neon_rail_run"
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         ctx.audio.set_bed(Some(cues::SKIMMER));
         self.place_listener(ctx);
@@ -796,7 +845,11 @@ impl State<Parlor> for RunScreen {
                 self.stop_sounds(ctx);
                 if let Some(run) = self.run.take() {
                     let launch = self.launch;
-                    ctx.replace(UpgradeMenu::new(run, launch).at_pace(self.clock.pace()));
+                    ctx.replace(
+                        UpgradeMenu::new(run, launch)
+                            .at_pace(self.clock.pace())
+                            .waiting(self.clock.waits()),
+                    );
                 }
             }
             Phase::Over { .. } => self.finish(ctx),
@@ -916,12 +969,20 @@ pub struct UpgradeMenu {
     fragment: Option<String>,
     /// The run's pace, carried to the sectors after.
     pace: Pace,
+    /// Whether the run waits for speech, carried the same way.
+    waits: bool,
 }
 
 impl UpgradeMenu {
     /// The menu of a run at `pace`.
     pub fn at_pace(mut self, pace: Pace) -> UpgradeMenu {
         self.pace = pace;
+        self
+    }
+
+    /// The menu of a run that waits for speech, or not.
+    pub fn waiting(mut self, waits: bool) -> UpgradeMenu {
+        self.waits = waits;
         self
     }
 
@@ -938,6 +999,7 @@ impl UpgradeMenu {
             options,
             fragment: None,
             pace: Pace::Normal,
+            waits: true,
         }
     }
 }
@@ -1036,6 +1098,7 @@ impl Menu for UpgradeMenu {
                         let launch = s.launch;
                         let mut menu = RouteMenu::new(run, launch, u.name());
                         menu.pace = s.pace;
+                        menu.waits = s.waits;
                         ctx.replace(menu);
                     },
                 )
@@ -1058,7 +1121,13 @@ impl Menu for UpgradeMenu {
                         };
                         run.end_here();
                         let mut screen =
-                            RunScreen::continuing(run, s.launch, Route::Standard, s.pace);
+                            RunScreen::continuing(
+                            run,
+                            s.launch,
+                            Route::Standard,
+                            s.pace,
+                            s.waits,
+                        );
                         screen.finish(ctx);
                     },
                 )
@@ -1079,6 +1148,8 @@ pub struct RouteMenu {
     options: Vec<Route>,
     /// The run's pace, carried to the sectors after.
     pace: Pace,
+    /// Whether the run waits for speech, carried the same way.
+    waits: bool,
 }
 
 impl RouteMenu {
@@ -1096,6 +1167,7 @@ impl RouteMenu {
             run: Some(run),
             launch,
             pace: Pace::Normal,
+            waits: true,
         }
     }
 }
@@ -1164,7 +1236,7 @@ impl Menu for RouteMenu {
                         };
                         run.choose_route(r);
                         let launch = s.launch;
-                        ctx.replace(RunScreen::continuing(run, launch, r, s.pace));
+                        ctx.replace(RunScreen::continuing(run, launch, r, s.pace, s.waits));
                     },
                 )
                 .help(blurb(r))

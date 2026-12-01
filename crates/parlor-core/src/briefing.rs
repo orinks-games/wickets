@@ -202,7 +202,7 @@ pub fn row() -> SettingsRow<Parlor> {
         enabled,
         |ctx, on| Records::store(ctx, OFF_KEY, &!on),
         |_ctx, _on| None,
-        "Before each run, a short briefing says what the run is. Number keys play the sounds it needs. Off starts the run at once.",
+        "Hear a short briefing before each run, with number keys to preview its sounds. Turn this off to start runs right away.",
     )
 }
 
@@ -220,6 +220,16 @@ pub fn keys_line(cues: usize) -> String {
     match cues {
         0 => "Enter starts.".to_string(),
         n => format!("{} Enter starts.", numbers_line(n)),
+    }
+}
+
+/// [`keys_line`] on a touch screen: "Flick right and left to play the
+/// sounds. Double tap starts."
+pub fn touch_line(cues: usize) -> String {
+    match cues {
+        0 => "Double tap starts.".to_string(),
+        1 => "Flick right to play the sound. Double tap starts.".to_string(),
+        _ => "Flick right and left to play the sounds. Double tap starts.".to_string(),
     }
 }
 
@@ -351,7 +361,12 @@ impl Briefing {
         if Self::learned(ctx) {
             ctx.say(self.text.clone());
         } else {
-            ctx.say(format!("{} {}", self.text, keys_line(self.cues.len())));
+            let keys = if ctx.uses_touch() {
+                touch_line(self.cues.len())
+            } else {
+                keys_line(self.cues.len())
+            };
+            ctx.say(format!("{} {keys}", self.text));
         }
     }
 
@@ -470,12 +485,12 @@ impl State<Parlor> for Briefing {
         if event.is_repeat() || matches!(self.phase, Phase::Started | Phase::Left) {
             return;
         }
-        let action = ctx.action_for(event);
-        if action == Some(ParlorAction::Repeat) {
+        if crate::actions::rereads(ctx, event) {
             ctx.stop_speech();
             self.speak(ctx);
             return;
         }
+        let action = ctx.action_for(event);
         let key = event.pressed();
         let plain = !matches!(event, InputEvent::KeyDown { mods, .. } if mods.ctrl || mods.alt);
         if let Some(i) = key.filter(|_| plain).and_then(number) {
@@ -527,6 +542,13 @@ impl State<Parlor> for Briefing {
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {
         let repeat = ctx.control_name(ParlorAction::Repeat);
+        if ctx.uses_touch() {
+            return format!(
+                "{} A two-finger flick down goes back. {} repeats the briefing.",
+                touch_line(self.cues.len()),
+                hearken::text::sentence_start(&repeat)
+            );
+        }
         let mut line = numbers_line(self.cues.len());
         if !self.cues.is_empty() {
             line.push_str(" Left and Right step through them. ");
@@ -816,6 +838,28 @@ mod tests {
         );
         assert!(!enabled(&h.app.ctx));
         h.press(Key::F1);
-        assert!(h.spoken().last().unwrap().starts_with("Before each run"));
+        assert!(h
+            .spoken()
+            .last()
+            .unwrap()
+            .starts_with("Hear a short briefing"));
+    }
+
+    #[test]
+    fn a_touch_screen_hears_the_gestures() {
+        use hearken::touch::Gesture;
+        let (mut h, ran) = open();
+        h.app.ctx.set_uses_touch(true);
+        h.clear();
+        h.gesture(Gesture::TAP);
+        assert_eq!(
+            h.spoken(),
+            ["Serve the orders. Flick right and left to play the sounds. Double tap starts."]
+        );
+        h.clear();
+        h.gesture(Gesture::FLICK_RIGHT);
+        assert_eq!(h.phase(), Some("naming"));
+        h.gesture(Gesture::DOUBLE_TAP);
+        assert!(ran.get());
     }
 }

@@ -2,4 +2,5 @@
 
 mod common;
 mod rules;
+mod touch;
 mod walkthrough;

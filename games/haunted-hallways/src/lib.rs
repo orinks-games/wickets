@@ -59,7 +59,7 @@ pub const INFO: GameInfo = GameInfo {
     id: ID,
     name: NAME,
     category: Category::Seasonal,
-    blurb: "Halloween: find your way down a haunted house of a hundred floors, and freeze when the ghost comes near.",
+    blurb: "Descend a hundred haunted floors of Nevermore Manor, solving each room's puzzle while freezing when ghosts drift past.",
     open: |ctx| ctx.push(title()),
     challenge: Some(open_challenge),
     event: Some(allhallows::event),
@@ -333,7 +333,7 @@ impl TitleGame for HauntedHallways {
     }
 
     fn settings(_ctx: &Ctx<Parlor>) -> Vec<SettingsRow<Parlor>> {
-        vec![pace::row(ID)]
+        vec![pace::row(ID), pace::wait_row(ID)]
     }
 
     fn lesson(&mut self, ctx: &mut Ctx<Parlor>) -> parlor_core::Lesson {

@@ -142,7 +142,7 @@ fn normal_is_the_default_and_settings_has_the_pace_row() {
     h.frame(0.0);
     assert_eq!(s.borrow().clock.pace(), Pace::Normal);
     let rows = <winter_wonderland::Winter as parlor_core::menus::TitleGame>::settings(&h.app.ctx);
-    assert_eq!(rows.len(), 1);
+    assert_eq!(rows.len(), 2);
 }
 
 #[test]
@@ -388,14 +388,14 @@ fn the_tutorial_says_shake_it_now_with_a_gift_on_the_belt() {
     h.press(Key::Space);
     assert!(belt.with(|s| s.playing()));
     for _ in 0..2000 {
-        if h.spoken().iter().any(|l| l.contains("Shake it now.")) {
+        if h.spoken().iter().any(|l| l.contains("Try shaking it now.")) {
             break;
         }
         quiet(&mut h);
         h.frame(0.01);
     }
     assert!(
-        h.spoken().iter().any(|l| l.contains("Shake it now.")),
+        h.spoken().iter().any(|l| l.contains("Try shaking it now.")),
         "{:?}",
         h.spoken()
     );
@@ -403,16 +403,21 @@ fn the_tutorial_says_shake_it_now_with_a_gift_on_the_belt() {
 }
 
 #[test]
-fn space_while_the_tutorial_says_the_wishes_starts_the_belt_after_them() {
+fn space_while_the_tutorial_says_the_wishes_starts_the_belt_at_once() {
     let (mut h, belt) = tutorial();
-    // The wishes are still being said: the press is kept, not dropped.
+    // The wishes are still being said: the belt starts, and nothing is
+    // said over them.
+    h.clear();
     h.press(Key::Space);
     h.frame(0.01);
-    assert!(!belt.with(|s| s.playing()));
+    assert!(belt.with(|s| s.playing()));
+    assert!(h.spoken().is_empty(), "{:?}", h.spoken());
+    // No gift lands until they have been said.
+    for _ in 0..500 {
+        h.frame(0.01);
+    }
     assert!(belt.with(|s| s.clock.held()));
-    quiet(&mut h);
-    h.frame(0.01);
-    assert!(belt.with(|s| s.playing()), "the belt starts once they end");
+    assert!(belt.with(|s| s.shift().gift.is_none()));
 }
 
 #[test]

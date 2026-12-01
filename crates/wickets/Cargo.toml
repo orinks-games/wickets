@@ -35,6 +35,10 @@ update = true
 update-key = "ed25519:a03d280b19505838690fd8d43347bba108a74c73f35cbdc90df0a8f93adca438"
 # Built for WebAssembly too, so orinks.net can replay a ranked run.
 rules = "wickets-rules"
+# Before every `hearken play` or `hearken release`: pair the private overlay
+# (secrets/) with this checkout, copy its sounds in and pin the full build,
+# so checking out any pull request and running `hearken play` is enough.
+prepare = "tools/prepare.py"
 
 [lib]
 # No unit tests or doc examples here (tools/check_test_targets.py keeps
@@ -68,9 +72,8 @@ ureq = { version = "=2.12.1", default-features = false, features = ["tls"] }
 serde.workspace = true
 serde_json.workspace = true
 # Hearken must be a direct dependency: build.rs reads Prism's link arguments
-# from it. `discord`: the "Playing Wicket's" status (see
-# parlor-core's presence module).
-hearken = { workspace = true, features = ["discord"] }
+# from it.
+hearken.workspace = true
 parlor-core.workspace = true
 # GAMES-BEGIN (one line per game; the launcher lists them in src/games.rs)
 liberty-lights = { path = "../../games/liberty-lights" }
@@ -114,6 +117,16 @@ wickets-slot-e = { path = "../../extras/slot-e" }
 wickets-slot-f = { path = "../../extras/slot-f" }
 wickets-slot-g = { path = "../../extras/slot-g" }
 wickets-slot-h = { path = "../../extras/slot-h" }
+
+# `discord`: the "Playing Wicket's" status (see parlor-core's presence
+# module), on a computer only.
+[target.'cfg(not(any(target_os = "ios", target_os = "android")))'.dependencies]
+hearken = { workspace = true, features = ["discord"] }
+
+# The iPhone and iPad app (docs/ios.md) takes its name and bundle ID from
+# the table above.
+[package.metadata.hearken.ios]
+icon = "crates/wickets/ios/icon.png"
 
 [build-dependencies]
 wickets-content = { path = "../wickets-content" }

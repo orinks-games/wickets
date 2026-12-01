@@ -39,6 +39,9 @@ pub const CATCH: f64 = 16.0;
 pub const LINE_TOP: u32 = 5;
 /// How clear the ice is at the push-off.
 pub const CLEAR_FULL: f64 = 100.0;
+/// How far the ice clears past a step before the snow counts as lighter
+/// again, and the next deepening is spoken anew.
+pub const COVER_MARGIN: f64 = 12.0;
 /// How much clear ice a crack costs: water comes up, and snow settles in it.
 pub const CRACK_SNOW: f64 = 12.0;
 /// How long a crack leaves you finding your feet, with no lean.
@@ -585,6 +588,10 @@ pub struct Tally {
     pub best_line: u32,
     /// Points from spins.
     pub spin_points: u32,
+    /// Drifts heard so far, and which of them (counted from 1) was the
+    /// last one skated clear of: the tutorial waits for a new one.
+    pub drifts_heard: u32,
+    pub last_drift_cleared: u32,
 }
 
 /// A skate in progress.
@@ -604,6 +611,8 @@ pub struct Skate {
     lit: Vec<bool>,
     patch_heard: Vec<bool>,
     patch_done: Vec<bool>,
+    /// Drifts passed, hit or not, counted the same way as heard ones.
+    drifts_passed: u32,
     stall_heard: Vec<bool>,
     cover: Cover,
     started: bool,
@@ -632,6 +641,7 @@ impl Skate {
             lit: Vec::new(),
             patch_heard: Vec::new(),
             patch_done: Vec::new(),
+            drifts_passed: 0,
             stall_heard: Vec::new(),
             cover: Cover::Clear,
             started: false,
@@ -670,6 +680,8 @@ impl Skate {
         ));
         next.x = self.x;
         next.tally = self.tally;
+        // Drifts heard on the last loop but not yet passed are gone.
+        next.drifts_passed = self.tally.drifts_heard;
         next.started = true;
         *self = next;
     }
@@ -851,14 +863,23 @@ impl Skate {
             let p = self.course.patches[i];
             if !self.patch_heard[i] && now >= p.heard_at() {
                 self.patch_heard[i] = true;
+                if p.kind == PatchKind::Drift {
+                    self.tally.drifts_heard += 1;
+                }
                 evs.push(Ev::PatchHeard { patch: i });
             }
             if self.patch_done[i] || now < p.at {
                 continue;
             }
             self.patch_done[i] = true;
+            if p.kind == PatchKind::Drift {
+                self.drifts_passed += 1;
+            }
             if !p.under(self.x) {
                 self.tally.patches_cleared += 1;
+                if p.kind == PatchKind::Drift {
+                    self.tally.last_drift_cleared = self.drifts_passed;
+                }
                 evs.push(Ev::PatchClear { patch: i });
                 continue;
             }
@@ -923,8 +944,12 @@ impl Skate {
         let cover = Cover::of(self.clear);
         if cover < self.cover {
             evs.push(Ev::Deeper(cover));
+            self.cover = cover;
+        } else {
+            // Back up a step only well clear of it, so a lantern taken at the
+            // edge does not bring the same line round again a moment later.
+            self.cover = self.cover.max(Cover::of(self.clear - COVER_MARGIN));
         }
-        self.cover = cover;
         if snow > 0.0 && self.clear <= 0.0 {
             self.end(End::SnowedOver, evs);
         } else if self.course.end.is_some_and(|e| now >= e) {

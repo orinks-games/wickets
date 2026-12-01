@@ -1,4 +1,7 @@
-use hearken::{Action, Chord, ControllerButton, Key, PadChord};
+use hearken::touch::Gesture;
+use hearken::{Action, Chord, ControllerButton, Ctx, InputEvent, Key, PadChord};
+
+use crate::Parlor;
 
 /// The controls every game shares, rebindable from Settings.
 ///
@@ -6,6 +9,12 @@ use hearken::{Action, Chord, ControllerButton, Key, PadChord};
 /// and name them with `ctx.control_name(..)` so spoken instructions follow
 /// the player's own bindings. A game may also read keys of its own (number
 /// keys, letters) straight from the event.
+///
+/// On a touch screen each has a gesture (see `docs/ios.md`): the four
+/// flicks move, a double tap is the main action, a triple tap the second,
+/// a tap says the status, and a two-finger flick left or right repeats or
+/// asks for a hint. A play screen sets `touch_mode` to `TouchMode::Play`
+/// to get them; on a menu or a reader the gestures press the menu's keys.
 ///
 /// On a controller, Hearken turns A into Enter, B and Start into Escape and
 /// the d-pad into the arrows before a game sees them, so the shared
@@ -88,4 +97,26 @@ impl Action for ParlorAction {
             ParlorAction::Hint => const { &[PadChord::plain(ControllerButton::LeftShoulder)] },
         }
     }
+    fn default_gestures(self) -> &'static [Gesture] {
+        match self {
+            ParlorAction::Left => &[Gesture::FLICK_LEFT],
+            ParlorAction::Right => &[Gesture::FLICK_RIGHT],
+            ParlorAction::Up => &[Gesture::FLICK_UP],
+            ParlorAction::Down => &[Gesture::FLICK_DOWN],
+            ParlorAction::Primary => &[Gesture::DOUBLE_TAP],
+            ParlorAction::Secondary => &[Gesture::TRIPLE_TAP],
+            ParlorAction::Status => &[Gesture::TAP],
+            ParlorAction::Repeat => &[Gesture::TWO_FINGER_FLICK_LEFT],
+            ParlorAction::Hint => &[Gesture::TWO_FINGER_FLICK_RIGHT],
+        }
+    }
+}
+
+/// Whether `event` asks a reader (pages, a help topic, a briefing) to say
+/// its page again: the repeat control, or a tap, which reads a menu's row
+/// again too.
+pub fn rereads(ctx: &Ctx<Parlor>, event: &InputEvent) -> bool {
+    !event.is_repeat()
+        && (ctx.action_for(event) == Some(ParlorAction::Repeat)
+            || event.as_gesture() == Some(Gesture::TAP))
 }

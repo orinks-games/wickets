@@ -543,3 +543,30 @@ fn status_reads_in_a_fixed_order() {
         "Lane 3 of 3, pearl in lane 2, 1 lane to your left, firecrackers in lane 1 in 3 beats, gong in 4 beats. 24 points, dragon 6 long, combo 4, bar 1 of 8."
     );
 }
+
+#[test]
+fn a_rear_near_a_gong_knows_if_it_was_early_or_late() {
+    let mut d = written(vec![at(6, Mark::Gong { great: false })]);
+    run_to(&mut d, 6);
+    let gong = d.time_of(6);
+    while d.clock < gong + 0.15 {
+        d.update(1.0 / 240.0);
+    }
+    d.rear();
+    assert!(d.last_rear_off.is_some_and(|o| o > 0.0), "late");
+
+    let mut d = written(vec![at(6, Mark::Gong { great: false })]);
+    run_to(&mut d, 5);
+    let gong = d.time_of(6);
+    let beat = d.street.beat_len();
+    while d.clock < gong - beat * 0.6 {
+        d.update(1.0 / 240.0);
+    }
+    d.rear();
+    assert!(d.last_rear_off.is_some_and(|o| o < 0.0), "early");
+    // Far from any gong, a rear is neither.
+    let mut d = written(vec![at(6, Mark::Gong { great: false })]);
+    run_to(&mut d, 2);
+    d.rear();
+    assert_eq!(d.last_rear_off, None);
+}

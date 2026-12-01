@@ -70,9 +70,6 @@ pub struct SortRun {
     /// spoken. In the lesson it also keeps the belt from starting until
     /// the step's prompt has been said.
     pub clock: RunClock,
-    /// In the lesson, the start key was pressed while the wishes were
-    /// still being said: the belt starts once they have been.
-    start_waiting: bool,
     /// Game time held for speech while this shift's belt ran: it comes
     /// off the time left for the clock bonus, so a hold never raises it.
     shift_held: f64,
@@ -120,7 +117,6 @@ impl SortRun {
             score: Score::new(),
             lesson: false,
             clock: RunClock::default(),
-            start_waiting: false,
             shift_held: 0.0,
         }
     }
@@ -449,7 +445,6 @@ impl SortRun {
         self.level += 1;
         self.shift = Self::make_shift(&self.mode, self.level, Rng::seeded(self.rng.next_u64()));
         self.phase = Phase::Briefing;
-        self.start_waiting = false;
         self.shift_held = 0.0;
         self.told_low = false;
         let (bonus, score) = (self.bonus, self.score());
@@ -686,14 +681,14 @@ impl SortRun {
                 let left_keys = sentence_start(&Self::name(ctx, ParlorAction::Left));
                 let right_keys = Self::name(ctx, ParlorAction::Right);
                 if self.shift.spec.recipients == 2 {
-                    format!(
+                    crate::touch::words(ctx, format!(
                         "{shake_keys} shakes the gift. {left_keys} and {right_keys} send it. F1 explains the keys."
-                    )
+                    ))
                 } else {
                     let ahead_keys = Self::name(ctx, ParlorAction::Up);
-                    format!(
+                    crate::touch::words(ctx, format!(
                         "{shake_keys} shakes the gift. {left_keys}, {ahead_keys} and {right_keys} send it. F1 explains the keys."
-                    )
+                    ))
                 }
             }
         }
@@ -701,6 +696,10 @@ impl SortRun {
 }
 
 impl State<Parlor> for SortRun {
+    fn touch_mode(&self) -> hearken::touch::TouchMode {
+        hearken::touch::TouchMode::Play
+    }
+
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
@@ -769,13 +768,6 @@ impl State<Parlor> for SortRun {
                 let layers = self.status(ctx);
                 self.status_key.speak(ctx, layers);
             }
-            (Phase::Briefing, ParlorAction::Primary) if self.lesson && self.clock.held() => {
-                // The lesson is still saying the wishes: a soft knock, and
-                // nothing said over them. The press is kept, and the belt
-                // starts once they have been said.
-                cue(ctx, sound::EMPTY);
-                self.start_waiting = true;
-            }
             (Phase::Briefing, ParlorAction::Primary) => self.start_belt(ctx),
             (Phase::Briefing, ParlorAction::Repeat | ParlorAction::Secondary) => {
                 let b = self.briefing(ctx);
@@ -813,11 +805,6 @@ impl State<Parlor> for SortRun {
         let held = self.clock.take_held_time();
         if self.phase == Phase::Playing {
             self.shift_held += held;
-        }
-        if self.phase == Phase::Briefing && self.start_waiting && !self.clock.held() {
-            self.start_waiting = false;
-            self.start_belt(ctx);
-            return;
         }
         if self.phase != Phase::Playing {
             return;
@@ -894,9 +881,9 @@ impl State<Parlor> for SortRun {
                 let start_key = sentence_start(&n(ParlorAction::Primary));
                 let repeat_key = sentence_start(&n(ParlorAction::Repeat));
                 let status_key = n(ParlorAction::Status);
-                format!(
+                crate::touch::words(ctx, format!(
                     "Gift Sort briefing. {start_key} starts the belt. {repeat_key} repeats the wishes, {status_key} speaks the shift, Escape pauses."
-                )
+                ))
             }
             Phase::Playing => {
                 let shake_keys = sentence_start(&n(ParlorAction::Primary));
@@ -920,9 +907,9 @@ impl State<Parlor> for SortRun {
                 let repeat_keys = sentence_start(&n(ParlorAction::Repeat));
                 let status_keys = sentence_start(&n(ParlorAction::Status));
                 let hint_keys = sentence_start(&n(ParlorAction::Hint));
-                format!(
+                crate::touch::words(ctx, format!(
                     "Gift Sort. {shake_keys} shakes the gift. {send} {repeat_keys} repeats the wishes, {status_keys} speaks the clock and score, {hint_keys} gives a hint at half points. Escape pauses."
-                )
+                ))
             }
         }
     }

@@ -335,7 +335,11 @@ impl Menu for SoundCheck {
         self.stop(ctx);
     }
 
-    fn build_items(&mut self, _ctx: &mut Ctx<Parlor>) -> Vec<MenuItem<Self, Parlor>> {
+    fn build_items(&mut self, ctx: &mut Ctx<Parlor>) -> Vec<MenuItem<Self, Parlor>> {
+        let hard = ctx.keys_or_touch(
+            "A deeper splash and a long pull: Left Shift or Right Shift, for a quick dodge.",
+            "A deeper splash and a long pull: a flick left or right, for a quick dodge.",
+        );
         vec![
             float_row("A petal", Kind::Petal, "A soft bell that rises in pitch as it floats up to you. Catch it."),
             float_row("A leaf", Kind::Leaf, "A low wooden note. Catch it."),
@@ -355,7 +359,7 @@ impl Menu for SoundCheck {
             .help("Lapping water at the left bank, then the right. It gets louder as you get close."),
             plain("The current", sound::CURRENT_IN, "A rising swish as you slip into the current. Its hiss is ahead of you while you ride it."),
             plain("A paddle stroke", sound::PADDLE[0], "A dip and pull through the water, on the side you paddle toward."),
-            plain("A hard stroke", sound::PADDLE_HARD, "A deeper splash and a long pull: Left Shift or Right Shift, for a quick dodge."),
+            plain("A hard stroke", sound::PADDLE_HARD, hard),
             plain("A clean catch", sound::CLEAN, "A bright ring on top of the note: you caught it dead centre, for double points."),
             plain("Bumping the bank", sound::BUMP_BANK, "A wooden knock and a splash. A bump resets your combo, or halves it in the leaf boat."),
             plain("Combo goes up", sound::MULTIPLIER, "A rising chime: your multiplier goes up by one."),

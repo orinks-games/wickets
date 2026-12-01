@@ -475,6 +475,12 @@ impl Evening {
 
     /// A press of the catch key.
     pub fn catch(&mut self) -> Catch {
+        self.catch_late(0.0)
+    }
+
+    /// A catch that reached the game `late` seconds after the player made
+    /// it, with that much more grace after a flash.
+    pub fn catch_late(&mut self, late: f64) -> Catch {
         if self.over {
             return Catch::Over;
         }
@@ -485,7 +491,7 @@ impl Evening {
         };
         let fly = &self.flies[i];
         let pattern = fly.pattern();
-        let Some(flash) = pattern.near(fly.phase, EARLY_GRACE, LATE_GRACE) else {
+        let Some(flash) = pattern.near(fly.phase, EARLY_GRACE, LATE_GRACE + late) else {
             return Catch::Early {
                 species: fly.species,
             };

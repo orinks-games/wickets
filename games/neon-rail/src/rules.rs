@@ -1267,8 +1267,11 @@ impl Run {
         let (id, kind, lane) = (self.events[i].id, self.events[i].kind, self.events[i].lane);
         self.notes.push(Note::Spawn(id));
         match kind {
-            Kind::Priority => self.cue(cues::PRIORITY_NOTICE),
-            Kind::HeavyBlocker | Kind::Unstable => self.cue(cues::STRESS_WARNING),
+            // In the arrival's lane, so the warning says where it is.
+            Kind::Priority => self.notes.push(Note::LaneCue(cues::PRIORITY_NOTICE, lane)),
+            Kind::HeavyBlocker | Kind::Unstable => {
+                self.notes.push(Note::LaneCue(cues::STRESS_WARNING, lane))
+            }
             _ => {}
         }
         if self.callouts {
@@ -2151,8 +2154,8 @@ impl Run {
                 keys.fire
             ),
             (Kind::Blockade, _) => format!(
-                "You cannot dodge it. Press {} just before it hits.",
-                keys.boost
+                "You cannot dodge it. {} just before it hits.",
+                keys.boost_prompt
             ),
             (Kind::Debris, true) => format!(
                 "Shift out with {} or {}, or boost through it with {}.",
@@ -2204,6 +2207,10 @@ pub struct Keys {
     pub fire: String,
     pub slowdown: String,
     pub priority: String,
+    /// "Press Space", or "Double tap" on a touch screen.
+    pub boost_prompt: String,
+    /// Whether the names are gestures.
+    pub touch: bool,
 }
 
 /// "3 seconds", rounding up as the original did.
