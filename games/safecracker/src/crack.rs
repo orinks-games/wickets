@@ -3,6 +3,7 @@
 use parlor_core::status::sentences;
 use std::collections::HashSet;
 
+use hearken::touch::{Haptic, TouchMode};
 use hearken::text::sentence_start;
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
@@ -178,8 +179,12 @@ impl Crack {
                 let r = ctx.control_name(ParlorAction::Right);
                 let p = ctx.control_name(ParlorAction::Primary);
                 format!(
-                    "The practice safe. One wheel at a time, forever, and nothing to lose. {} and {r} turn the dial. At the clunk, {p} sets the wheel and a new number is waiting. Escape pauses, and you leave from there.",
-                    sentence_start(&l)
+                    "The practice safe. One wheel at a time, forever, and nothing to lose. {} and {r} turn the dial. At the clunk, {p} sets the wheel and a new number is waiting. {}",
+                    sentence_start(&l),
+                    ctx.keys_or_touch(
+                        "Escape pauses, and you leave from there.",
+                        "A two-finger flick down pauses, and you leave from there."
+                    ),
                 )
             }
             Mode::Safe(n) => {
@@ -328,11 +333,15 @@ impl Crack {
         let rep = ctx.control_name(ParlorAction::Repeat);
         let h = ctx.control_name(ParlorAction::Hint);
         format!(
-            "{} and {r} turn the dial one number down or up. {} spins it ten numbers up and {d} ten down. {} sets the wheel. {} says the number, {s} the dial, wheel and guard, twice for strikes, hints and time, {rep} repeats, {h} gives a hint. F1 helps, Escape pauses.",
+            "{} and {r} turn the dial one number down or up. {} spins it ten numbers up and {d} ten down. {} sets the wheel. {} says the number, {s} the dial, wheel and guard, twice for strikes, hints and time, {rep} repeats, {h} gives a hint. {}",
             sentence_start(&l),
             sentence_start(&u),
             sentence_start(&p),
-            sentence_start(&t)
+            sentence_start(&t),
+            ctx.keys_or_touch(
+                "F1 helps, Escape pauses.",
+                "A two-finger flick up helps, and a two-finger flick down pauses."
+            ),
         )
     }
 
@@ -492,6 +501,7 @@ impl Crack {
                     }
                 }
                 Ev::Set { wheel, of } => {
+ ctx.haptic(Haptic::Success);
                     sound::play(ctx, sound::SET);
                     ctx.say(format!("Wheel {wheel} set. {} to go.", of - wheel));
                     let p = self.wheel_prompt();
@@ -505,6 +515,7 @@ impl Crack {
                     self.last_prompt = p;
                 }
                 Ev::Wrong { why, strikes } => {
+ ctx.haptic(Haptic::Warning);
                     sound::play(ctx, sound::SPRING);
                     let text = if self.run.practice() {
                         match why {
@@ -531,6 +542,7 @@ impl Crack {
                     ctx.say(text);
                 }
                 Ev::Opened { .. } => {
+ ctx.haptic(Haptic::Success);
                     sound::play(ctx, sound::OPEN);
                 }
                 Ev::Hint(hint) => {
@@ -570,6 +582,7 @@ impl Crack {
                     self.stop_steps(ctx);
                 }
                 Ev::Heard { suspicion } => {
+ ctx.haptic(Haptic::Warning);
                     self.clock.reset();
                     if suspicion < SUSPICION {
                         ctx.audio.play_at(sound::HEARD, sound::DOOR, Bus::EFFECTS);
@@ -875,6 +888,10 @@ impl State<Parlor> for Crack {
         CRACK_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.started = true;
         // The pace is fixed for the safe, or the whole job: a change in
@@ -903,7 +920,11 @@ impl State<Parlor> for Crack {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            let more = ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "A two-finger flick up lists the controls.",
+            );
+            ctx.say_queued(more);
         }
         let p = self.wheel_prompt();
         self.prompt(ctx, p);

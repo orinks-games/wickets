@@ -45,34 +45,65 @@ stamps the tag's version in, so About says "1.3.0-beta.1" and Cargo.toml
 needs no edit. Numbers count up from 1 for each version. A tag that is
 none of these fails the build.
 
-Since 1.3.0-beta.1 sorts before 1.3.0, bump `Cargo.toml` to the next
-version right after a stable release, before the next beta or alpha tag.
+Since 1.9.1-alpha.1 sorts before 1.9.1 and after 1.9.0, bump `Cargo.toml`
+to the next **patch** version (for example `1.9.1`) right after a stable
+release, before the next beta or alpha tag. Only bump the minor version
+(for example `1.10.0`) when you are ready to ship a new stable game or
+major player feature. That way patch releases (`v1.9.1`) and alphas
+(`v1.9.1-alpha.1`) both cut straight off `main` with no backport branch,
+and promoting to a minor version later (`v1.10.0`) still sorts ahead of
+any `1.9.1` prereleases.
 
 Release notes go in `docs/release-notes/<tag>.md`, as for stable:
 `docs/release-notes/v1.4.0-alpha.1.md`.
 
 ## Who gets what
 
-Each release reaches its own channel only:
+A release reaches its own channel and every less steady one:
 
-- A stable release reaches stable players.
-- A beta release reaches beta players.
-- An alpha release reaches alpha players.
+| Release | Stable players | Beta players | Alpha players |
+|---------|----------------|--------------|---------------|
+| stable  | yes            | yes          | yes           |
+| beta    |                | yes          | yes           |
+| alpha   |                |              | yes           |
 
-The release workflow publishes one update manifest per platform, for the
-tag's channel, and nothing else. `tools/check_channel_manifests.py` fails
-the release before anything is published if dist/ holds a manifest for
-another channel, and CI fails if the workflow could publish one. A beta or
-stable package leaves out alpha-only games, so offering it to alpha
-players hides those games (1.4.0-beta.3 and 1.3.2 did this).
+A copy shows what is ready for the channel it was built for, so each
+channel gets a copy built for it. A stable tag builds three copies of the
+same code per platform: the plain one for stable, and
+`wickets-1.9.0-windows-x64-for-beta.zip` and `...-for-alpha.zip`, each with
+its own `update-<channel>-<platform>.json` in the same GitHub release. An
+alpha player who takes the stable release keeps every alpha game.
+(Offering alpha players a stable package once hid their alpha games:
+1.4.0-beta.3 and 1.3.2 did this.)
 
-Alpha copies also ignore an alpha manifest whose package was not built
-for alpha (`OWN_BUILD` in `crates/parlor-core/src/channel.rs`), as if
-nothing were published. Copies from before this have no such check.
+`tools/release_channels.py` decides which channels get a copy. A channel
+is left out when it already has a release as new as this one or newer,
+such as a 1.8.3 patch while 1.9.0 alphas are out. A player's copy looks
+only at the newest release that carries its channel's manifest, so
+publishing an older version there would hide the newer one. Those players
+get the fixes in their channel's next release.
 
-The updater only offers versions newer than the installed copy, so to
-reach alpha players an alpha release must sort after the newest release
-they may have installed.
+Each build job runs `tools/check_channel_manifests.py`, which fails before
+anything is published unless the job's one manifest is for its own
+channel and names a package built for that channel. Alpha copies also
+ignore any manifest whose package was not built for alpha (`OWN_BUILD` in
+`crates/parlor-core/src/channel.rs`).
+
+The updater only offers versions newer than the installed copy, so bump
+`Cargo.toml` right after each stable release, before the next beta or
+alpha tag.
+
+## Tagging from the cloud
+
+The Tag release workflow (`.github/workflows/tag-release.yml`) tags and
+releases with no one's computer involved. Run it from the Actions tab or
+the API with `tag` (like `v1.9.0-alpha.1`) and `commit` (the full SHA).
+It checks the tag against Cargo.toml at that commit, and for a stable tag
+that `docs/release-notes/<tag>.md` is there. Then it pushes the tag and
+starts the Release workflow on it. Set `dry_run` to only run the checks.
+It doesn't tag wickets-secrets: the Release workflow builds the overlay
+commit named in `.github/overlay-ref` (its main when there is no such
+file).
 
 ## Commands (Windows, PowerShell or cmd)
 
@@ -84,9 +115,12 @@ git tag v1.4.0-alpha.1
 git push origin v1.4.0-alpha.1
 ```
 
-The Release workflow builds Windows, macOS and Linux, and publishes them to
-`orinks-games/wickets` as a prerelease named "Wicket's 1.4.0-alpha.1". To
-fix its notes afterwards:
+The Release workflow builds Windows, macOS and Linux, a copy for each
+channel the release reaches, and publishes them to `orinks-games/wickets`
+as a prerelease named "Wicket's 1.4.0-alpha.1". The release stays a draft
+while the builds attach their files and is published once every build has
+finished, so nobody sees it with one platform. If a build fails, the draft
+waits: re-run the failed jobs. To fix its notes afterwards:
 
 ```
 gh release edit v1.4.0-alpha.1 --repo orinks-games/wickets --notes-file docs\release-notes\v1.4.0-alpha.1.md
@@ -95,27 +129,29 @@ gh release edit v1.4.0-alpha.1 --repo orinks-games/wickets --notes-file docs\rel
 To build packages for a channel without a release, run the Release workflow
 by hand from the Actions tab and pick the channel.
 
-## Patch releases while the next version is in development
+## Patch releases
 
-Use a patch version, such as 1.3.1, for corrections to text, instructions,
-settings or existing behavior. Use a minor version, such as 1.4.0, for new
-player features. Hearken accepts patch versions and offers them as updates
-when they are newer than the installed copy.
+Use a patch version, such as `1.9.1`, for corrections to text,
+instructions, settings, or existing behavior. Use a minor version, such
+as `1.10.0`, when promoting a new game or major player feature to stable.
+Hearken accepts patch versions and offers them as updates when they are
+newer than the installed copy.
 
-If main already contains work for the next minor version, create a patch
-branch from the latest stable tag. Cherry-pick only the relevant fixes,
-set the workspace version to the patch version, and update Cargo.lock with
-`cargo update --workspace`. Keep the engine dependency pinned unless the
-patch needs an engine fix. Run the normal checks on this release branch.
+Because `Cargo.toml` on `main` stays on the next patch version after each
+stable release and unfinished work is gated in `channel.rs`, normal patch
+releases cut straight from `main`: add `docs/release-notes/v1.9.1.md`,
+run Tag release for `v1.9.1`, and then bump `Cargo.toml` to `1.9.2`.
+Because `1.9.1` sorts after `1.9.1-alpha.N`, the Release workflow builds
+stable, beta, and alpha copies so alpha players get the fixes too while
+keeping their alpha games.
 
-When branching from an older tag, carry over the current channel policy in
-`.github/workflows/release.yml` and `tools/check_channel_manifests.py`: a
-release publishes only its own channel's manifest.
-
-Add notes in `docs/release-notes/v1.3.1.md`, then push the branch and its
-matching tag. The Release workflow uses the tagged branch's workspace
-version, so main can stay on 1.4.0. Keep the same fixes on main for the next
-minor release; do not merge the patch branch's older version number into main.
-
-Players already running a newer alpha or beta do not downgrade to the patch.
-They receive the fixes in a later release of their development version.
+Only create a separate patch branch from an older stable tag if `main`
+already bumped its minor version ahead of the patch you need. When
+branching from an older tag, cherry-pick only the relevant fixes, set the
+workspace version to the patch version, update `Cargo.lock` with
+`cargo update --workspace`, copy `main`'s `.github/workflows/`,
+`tools/release_channels.py`, and `tools/check_channel_manifests.py` over
+unchanged, and pin the tested overlay commit in `.github/overlay-ref`
+(one full SHA). Players already running a newer minor alpha or beta do
+not downgrade to an older patch; they receive the fixes in their next
+release.

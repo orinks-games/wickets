@@ -663,7 +663,15 @@ impl Round {
         if self.phase != Phase::Playing {
             return None;
         }
-        let l = Launch::new(kind, pos, self.elapsed_ms());
+        self.launch_late(kind, pos, 0)
+    }
+
+    /// Records a launch that arrived `lag_ms` after the player made it.
+    pub fn launch_late(&mut self, kind: Kind, pos: Pos, lag_ms: i32) -> Option<Launch> {
+        if self.phase != Phase::Playing {
+            return None;
+        }
+        let l = Launch::new(kind, pos, self.elapsed_ms() - lag_ms);
         self.launches.push(l);
         Some(l)
     }

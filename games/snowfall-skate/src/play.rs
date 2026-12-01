@@ -3,6 +3,7 @@
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, UiSound, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Date, Pages, Parlor, ParlorAction, Period, Records, ScoreResult};
@@ -13,9 +14,12 @@ use crate::music::{self, Medley, Mood};
 use crate::ponds::{self, pond};
 use crate::progress::{self, Progress};
 use crate::rules::{
-    lane_words, lanterns_words, nearest_lane, points_words, stars_for, stars_words, Course, Cover,
-    End, Ev, PatchKind, Skate, Spin, BANK, LINE_TOP,
+    lane_words, lane_x, lanterns_words, nearest_lane, points_words, stars_for, stars_words, Course,
+    Cover, End, Ev, PatchKind, Skate, Spin, BANK, LANE, LINE_TOP,
 };
+
+/// On a touch screen: winds a spin while held, as holding the main key does.
+pub const SPIN_GESTURE: Gesture = Gesture::TOUCH_AND_HOLD;
 use crate::{sound, HELP, ID, TITLE_NAME};
 
 /// The play screen's `State::name`.
@@ -151,6 +155,10 @@ pub struct SkateScreen {
     at_bank: bool,
     /// The start key is still down from the push-off.
     start_held: bool,
+    /// The spin gesture is held on the touch screen.
+    touch_spin: bool,
+    /// Where a flick is leaning you to: one lane over.
+    nudge: Option<f64>,
     /// Whether this is the last day of the year or the 1st of January.
     new_year: bool,
     /// The line before this frame's events, so a drift says "Line lost"
@@ -218,6 +226,8 @@ impl SkateScreen {
             last_lean: 0,
             at_bank: false,
             start_held: false,
+            touch_spin: false,
+            nudge: None,
             line_before: 0,
             new_year: mode == Mode::Midnight || events::new_year(today),
         }
@@ -258,6 +268,35 @@ impl SkateScreen {
         self.skate.course.level.pairs
     }
 
+    /// "Hold the Left arrow or the Right arrow", or on a touch screen
+    /// "Swipe and hold left or right", to start a sentence about leaning.
+    fn hold_to_lean(ctx: &Ctx<Parlor>) -> String {
+        if ctx.uses_touch() {
+            "Swipe and hold left or right".to_string()
+        } else {
+            format!(
+                "Hold {} or {}",
+                Self::key(ctx, ParlorAction::Left),
+                Self::key(ctx, ParlorAction::Right)
+            )
+        }
+    }
+
+    /// How to wind and land a spin, as a sentence.
+    fn spin_words(ctx: &Ctx<Parlor>) -> String {
+        if ctx.uses_touch() {
+            format!(
+                "{} to wind a spin, and lift your finger once it is ready.",
+                SPIN_GESTURE.instruction()
+            )
+        } else {
+            format!(
+                "Hold {} to wind a spin, and let go once it is ready.",
+                Self::key(ctx, ParlorAction::Primary)
+            )
+        }
+    }
+
     fn start_prompt(&self, ctx: &Ctx<Parlor>) -> String {
         format!(
             "{} pushes off. {} plays what you will meet on the ice.",
@@ -289,7 +328,8 @@ impl SkateScreen {
                 }
             }
             Mode::Practice => {
-                "The village pond, slowly, everything named. Nothing is scored.".to_string()
+                "Skate the village pond at a slower pace with every lantern named and no score."
+                    .to_string()
             }
             Mode::Challenge(_) => challenge::rule(&self.skate.course),
         };
@@ -300,30 +340,32 @@ impl SkateScreen {
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         let mut parts = vec![format!(
-            "Hold {} or {} to lean across the ice. Be in a lantern's lane as it passes to take it.",
-            k(ParlorAction::Left),
-            k(ParlorAction::Right)
+            "{} to lean across the ice, and line up in each lantern's lane as it passes to take it.",
+            Self::hold_to_lean(ctx)
         )];
+        if ctx.uses_touch() {
+            parts.push("A flick left or right moves you one lane.".to_string());
+        }
         if self.pairs() {
-            parts.push("Lanterns come in pairs: take the one that lit first.".to_string());
+            parts.push("Lanterns light in pairs, so take the one that lit first.".to_string());
         } else {
-            parts.push("Lanterns in a row make a line, worth more each time.".to_string());
+            parts.push(
+                "Lanterns taken in a row build a line worth more points each time.".to_string(),
+            );
         }
         if self.skate.course.has_drifts() || self.skate.course.has_ice() {
-            parts.push("Keep out of drifts and thin ice.".to_string());
+            parts.push("Lean around drifts and thin ice.".to_string());
         }
         if self.skate.course.level.partner {
-            parts.push("Your partner skates the easy way a little ahead.".to_string());
+            parts.push("Your partner skates a safe line just ahead of you.".to_string());
         }
+        parts.push(Self::spin_words(ctx));
         parts.push(format!(
-            "Hold {} for a spin, and let go once it is ready.",
-            k(ParlorAction::Primary)
-        ));
-        parts.push(format!(
-            "{} speaks the status, twice for more. {} repeats, {} hints, and Escape pauses.",
+            "{} checks your status, or press it twice for more. {} repeats, {} gives a hint, and {} pauses.",
             sentence_start(&k(ParlorAction::Status)),
             sentence_start(&k(ParlorAction::Repeat)),
-            k(ParlorAction::Hint)
+            k(ParlorAction::Hint),
+            ctx.keys_or_touch("Escape", "a two-finger flick down")
         ));
         parts.join(" ")
     }
@@ -815,7 +857,12 @@ impl SkateScreen {
             Spin::Stride => {
                 sound::play_at(ctx, sound::STRIDE, sound::UNDER);
                 if self.first("stride") {
-                    self.speak(ctx, format!("A stride. Hold {p} longer for a spin."));
+                    let hold = if ctx.uses_touch() {
+                        SPIN_GESTURE.instruction()
+                    } else {
+                        format!("Hold {p}")
+                    };
+                    self.speak(ctx, format!("A stride. {hold} longer for a spin."));
                 }
             }
             Spin::Wobble => {
@@ -1006,7 +1053,11 @@ impl SkateScreen {
         let line = if self.showing || s.ended().is_some() {
             "The night is over.".to_string()
         } else if s.spin_ready() {
-            format!("Spin ready: let go of {p}.")
+            if ctx.uses_touch() {
+                "Spin ready: lift your finger.".to_string()
+            } else {
+                format!("Spin ready: let go of {p}.")
+            }
         } else if let Some(i) = s.patch_ahead().filter(|&i| s.course.patches[i].under(s.x)) {
             let patch = s.course.patches[i];
             let away = if patch.x > s.x || (patch.x - s.x).abs() < 1.0 && s.x > 0.0 {
@@ -1045,15 +1096,23 @@ impl SkateScreen {
         Some(auto_target(&self.skate))
     }
 
+    /// The lean toward a flick's lane, until you are in it.
+    fn nudge_lean(&mut self) -> i32 {
+        let Some(to) = self.nudge else { return 0 };
+        let off = to - self.skate.x;
+        if off.abs() < 1.0 || !self.skate.started() {
+            self.nudge = None;
+            return 0;
+        }
+        off.signum() as i32
+    }
+
     fn preview(&mut self, ctx: &mut Ctx<Parlor>, action: ParlorAction) {
         self.delayed.clear();
         match action {
             ParlorAction::Left | ParlorAction::Right => {
-                ctx.say(format!(
-                    "Once moving, hold {} or {} to lean.",
-                    Self::key(ctx, ParlorAction::Left),
-                    Self::key(ctx, ParlorAction::Right)
-                ));
+                let hold = Self::hold_to_lean(ctx).to_lowercase();
+                ctx.say(format!("Once moving, {hold} to lean."));
             }
             _ => {
                 ctx.play_ui(UiSound::Error);
@@ -1417,7 +1476,11 @@ impl State<Parlor> for SkateScreen {
             let c = self.controls(ctx);
             ctx.say_queued(c);
         } else {
-            ctx.say_queued("F1 lists the controls.");
+            let more = ctx.keys_or_touch(
+                "F1 lists the controls.",
+                "A two-finger flick up lists the controls.",
+            );
+            ctx.say_queued(more);
         }
     }
 
@@ -1454,7 +1517,17 @@ impl State<Parlor> for SkateScreen {
         }
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
+        if let InputEvent::GestureEnd { gesture } = event {
+            if *gesture == SPIN_GESTURE {
+                self.touch_spin = false;
+            }
+            return;
+        }
         if self.ending.is_some()
             || self.showing
             || self.skate.ended().is_some()
@@ -1462,7 +1535,18 @@ impl State<Parlor> for SkateScreen {
         {
             return;
         }
-        if !matches!(event, InputEvent::KeyDown { .. }) && event.pressed().is_none() {
+        if !matches!(
+            event,
+            InputEvent::KeyDown { .. } | InputEvent::Gesture { .. }
+        ) && event.pressed().is_none()
+        {
+            return;
+        }
+        if event.as_gesture() == Some(SPIN_GESTURE) {
+            if self.skate.started() {
+                self.touch_spin = true;
+                self.primary_down(ctx);
+            }
             return;
         }
         let action = ctx.action_for(event);
@@ -1482,14 +1566,31 @@ impl State<Parlor> for SkateScreen {
             Some(a @ (ParlorAction::Left | ParlorAction::Right)) if !self.skate.started() => {
                 self.preview(ctx, a)
             }
-            // Left and Right are read as held, in update.
-            Some(ParlorAction::Left | ParlorAction::Right) => {}
+            // Left and Right are read as held, in update; a flick leans
+            // one lane over.
+            Some(a @ (ParlorAction::Left | ParlorAction::Right)) => {
+                let flick = matches!(event.as_gesture(), Some(Gesture::Flick { .. }));
+                if flick && !ctx.action_held(a) {
+                    let step = if a == ParlorAction::Left { -LANE } else { LANE };
+                    let from = self.nudge.unwrap_or(lane_x(nearest_lane(self.skate.x)));
+                    self.nudge = Some((from + step).clamp(-BANK, BANK));
+                }
+            }
             Some(ParlorAction::Up | ParlorAction::Down) if self.skate.started() => {
                 ctx.play_ui(UiSound::Error);
                 let line = format!(
                     "{} and {} lean. You glide forward on your own.",
                     sentence_start(&Self::key(ctx, ParlorAction::Left)),
                     Self::key(ctx, ParlorAction::Right)
+                );
+                ctx.say(line);
+            }
+            Some(_) if ctx.uses_touch() => {
+                ctx.play_ui(UiSound::Error);
+                let line = format!(
+                    "Flick left and flick right lean. {} pushes off. {} spins.",
+                    sentence_start(&Self::key(ctx, ParlorAction::Primary)),
+                    SPIN_GESTURE.instruction()
                 );
                 ctx.say(line);
             }
@@ -1524,7 +1625,7 @@ impl State<Parlor> for SkateScreen {
             return;
         }
         self.play_due(ctx, dt);
-        let held = ctx.action_held(ParlorAction::Primary);
+        let held = ctx.action_held(ParlorAction::Primary) || self.touch_spin;
         if self.start_held && !held {
             self.start_held = false;
         }
@@ -1553,7 +1654,7 @@ impl State<Parlor> for SkateScreen {
                 match (l, r) {
                     (true, false) => -1,
                     (false, true) => 1,
-                    _ => 0,
+                    _ => self.nudge_lean(),
                 }
             }
         };

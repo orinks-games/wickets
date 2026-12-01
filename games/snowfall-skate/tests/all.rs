@@ -6,4 +6,5 @@ mod music;
 mod rules;
 mod season;
 mod sounds;
+mod touch;
 mod walkthrough;

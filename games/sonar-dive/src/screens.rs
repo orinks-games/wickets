@@ -2,6 +2,7 @@
 
 use hearken::menu::{menu_enter, Menu, MenuCore, MenuItem};
 use hearken::text::sentence_start;
+use hearken::touch::{Gesture, Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, UiSound, Vec3};
 use parlor_core::challenges::today;
 use parlor_core::menus::{self as shared, labels, Back, Leave, Results};
@@ -14,7 +15,7 @@ use parlor_core::{
 use crate::cues;
 use crate::rules::{
     clock, clock_of, compass, throttle_name, AirWarning, DiveEnd, Event, Expedition, ExpeditionEnd,
-    Kind, Return, MAX_THROTTLE, MINE_HEARING, MIN_THROTTLE, V2,
+    Kind, Return, MAX_THROTTLE, MINE_HEARING, MIN_THROTTLE, TURN_RATE, V2,
 };
 use crate::save::{Saved, DEEP_UNLOCK};
 use crate::{HELP, ID};
@@ -127,6 +128,13 @@ pub fn readout(returns: &[Return]) -> String {
 /// Seconds after the last turn before the heading is spoken.
 pub const HEADING_PAUSE: f64 = 0.3;
 
+/// Seconds a flick turns the sub: one clock hour. A swipe and hold
+/// keeps renewing it while the finger stays down.
+pub const FLICK_TURN: f64 = 30.0 / TURN_RATE as f64;
+
+/// Seconds a swipe and hold's repeat keeps the sub turning.
+const HOLD_TURN: f64 = 0.25;
+
 /// The keys a dive uses, by their current names.
 pub struct Keys {
     pub ping: String,
@@ -138,6 +146,10 @@ pub struct Keys {
     pub status: String,
     pub repeat: String,
     pub hint: String,
+    /// How to turn, as a sentence.
+    pub turn: String,
+    /// How to pause, as a sentence.
+    pub pause: String,
 }
 
 impl Keys {
@@ -152,21 +164,37 @@ impl Keys {
             status: ctx.control_name(ParlorAction::Status),
             repeat: ctx.control_name(ParlorAction::Repeat),
             hint: ctx.control_name(ParlorAction::Hint),
+            turn: if ctx.uses_touch() {
+                format!(
+                    "{} or {} to turn. A flick turns one hour of the clock.",
+                    sentence_start(&Gesture::HOLD_LEFT.spoken()),
+                    Gesture::HOLD_RIGHT.spoken()
+                )
+            } else {
+                format!(
+                    "{} and {} turn while held.",
+                    sentence_start(&ctx.control_name(ParlorAction::Left)),
+                    ctx.control_name(ParlorAction::Right)
+                )
+            },
+            pause: ctx
+                .keys_or_touch("Escape pauses.", "Flick down with two fingers to pause.")
+                .to_string(),
         }
     }
 
     pub fn summary(&self) -> String {
         format!(
-            "{} pings sonar. {} and {} turn while held. {} and {} set the throttle. {} drops a marker buoy. {} speaks air, hull and the bell, twice for the rest, {} repeats the last message, {} gives a hint. Escape pauses.",
+            "{} pings sonar. {} {} and {} set the throttle. {} drops a marker buoy. {} speaks air, hull and the bell, twice for the rest, {} repeats the last message, and {} gives a hint. {}",
             sentence_start(&self.ping),
-            sentence_start(&self.left),
-            self.right,
+            self.turn,
             sentence_start(&self.up),
             self.down,
             sentence_start(&self.buoy),
             sentence_start(&self.status),
             self.repeat,
-            self.hint
+            self.hint,
+            self.pause
         )
     }
 
@@ -175,19 +203,19 @@ impl Keys {
     pub fn pages(&self) -> Vec<String> {
         vec![
             format!(
-                "{} pings sonar. {} and {} turn while held. {} and {} set the throttle.",
+                "{} pings sonar. {} {} and {} set the throttle.",
                 sentence_start(&self.ping),
-                sentence_start(&self.left),
-                self.right,
+                self.turn,
                 sentence_start(&self.up),
                 self.down,
             ),
             format!(
-                "{} speaks air, hull and the bell, twice for the rest. {} gives a hint. {} drops a marker buoy. {} repeats. Escape pauses.",
+                "{} speaks air, hull and the bell, twice for the rest. {} gives a hint. {} drops a marker buoy. {} repeats. {}",
                 sentence_start(&self.status),
                 sentence_start(&self.hint),
                 sentence_start(&self.buoy),
                 sentence_start(&self.repeat),
+                self.pause,
             ),
         ]
     }
@@ -203,6 +231,8 @@ pub struct DiveScreen {
     readout: bool,
     last: String,
     was_turning: bool,
+    /// A turn by gesture: its direction and the seconds it has left.
+    touch_turn: (i32, f64),
     /// Seconds until the heading is spoken after the last turn, so a run
     /// of taps says it once.
     heading_in: Option<f64>,
@@ -226,6 +256,11 @@ pub struct DiveScreen {
 }
 
 impl DiveScreen {
+    /// Whether a flick or a swipe and hold is turning the sub.
+    pub fn touch_turning(&self) -> bool {
+        self.touch_turn.1 > 0.0
+    }
+
     pub fn new(exp: Expedition, mode: Mode, challenge: Option<Challenge>) -> DiveScreen {
         DiveScreen {
             status_key: Default::default(),
@@ -237,6 +272,7 @@ impl DiveScreen {
             readout: false,
             last: String::new(),
             was_turning: false,
+            touch_turn: (0, 0.0),
             heading_in: None,
             tick_sector: 0,
             mine_taught: false,
@@ -509,6 +545,7 @@ impl DiveScreen {
             }
             Event::Chest { value, carried } => {
                 ctx.audio.play(cues::CHEST, Bus::EFFECTS);
+                ctx.haptic(Haptic::Success);
                 self.tell(
                     ctx,
                     format!("Treasure chest, {value} coins. Carrying {carried}."),
@@ -516,6 +553,7 @@ impl DiveScreen {
             }
             Event::Pearl { value, carried } => {
                 ctx.audio.play(cues::PEARL, Bus::EFFECTS);
+                ctx.haptic(Haptic::Success);
                 self.tell(
                     ctx,
                     format!("Glow pearl, {value} coins. Carrying {carried}."),
@@ -531,6 +569,7 @@ impl DiveScreen {
             }
             Event::SalvageDone { value, carried, .. } => {
                 ctx.audio.play(cues::SALVAGED, Bus::EFFECTS);
+                ctx.haptic(Haptic::Success);
                 self.tell(ctx, format!("Salvaged {value} coins. Carrying {carried}."));
             }
             Event::SalvageBroken => {
@@ -551,6 +590,7 @@ impl DiveScreen {
             Event::MineHit { hull, .. } => {
                 self.clock.reset();
                 ctx.audio.play(cues::MINE_BLAST, Bus::EFFECTS);
+                ctx.haptic(Haptic::Failure);
                 let practice = self.exp.as_ref().is_some_and(|e| e.dive.practice);
                 if practice {
                     self.tell(ctx, "Mine. No harm in practice.");
@@ -680,6 +720,10 @@ impl State<Parlor> for DiveScreen {
         "sonar_dive_dive"
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.readout = Saved::load(ctx).readout;
         let pace = *self.pace.get_or_insert_with(|| pace::get(ctx, ID));
@@ -732,6 +776,26 @@ impl State<Parlor> for DiveScreen {
     }
 
     fn handle_input(&mut self, ctx: &mut Ctx<Parlor>, event: &InputEvent) {
+        if event.as_gesture().is_some() && self.exp.is_some() {
+            let dir = match ctx.action_for(event) {
+                Some(ParlorAction::Left) => -1,
+                Some(ParlorAction::Right) => 1,
+                _ => 0,
+            };
+            if dir != 0 {
+                let secs = if event.is_repeat() {
+                    HOLD_TURN
+                } else {
+                    FLICK_TURN
+                };
+                let left = if self.touch_turn.0 == dir {
+                    self.touch_turn.1
+                } else {
+                    0.0
+                };
+                self.touch_turn = (dir, left.max(secs));
+            }
+        }
         if event.is_repeat() || self.exp.is_none() {
             return;
         }
@@ -815,7 +879,13 @@ impl State<Parlor> for DiveScreen {
     fn update(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) {
         let left = ctx.action_held(ParlorAction::Left);
         let right = ctx.action_held(ParlorAction::Right);
-        let turn = right as i32 - left as i32;
+        let touch = if self.touch_turn.1 > 0.0 {
+            self.touch_turn.1 -= dt;
+            self.touch_turn.0
+        } else {
+            0
+        };
+        let turn = (right as i32 - left as i32 + touch).signum();
         let Some(exp) = self.exp.as_mut() else {
             return;
         };

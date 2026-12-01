@@ -1,10 +1,10 @@
 //! The tutorial: the real practice patch, one skill at a time.
 
 use hearken::text::sentence_start;
-use hearken::{Ctx, Key};
+use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::evening::{plan_for, EveningScreen, Mode};
+use crate::evening::{heads_home, plan_for, EveningScreen, Mode};
 use crate::ID;
 
 const SEED: u64 = 5;
@@ -18,8 +18,7 @@ pub fn patch(ctx: &mut Ctx<Parlor>) -> Live<EveningScreen> {
     // The lesson's own steps say when a firefly is in reach.
     screen.taught_already(&["near"]);
     Live::new(screen).guard(|_, _, event| {
-        matches!(event.pressed(), Some(Key::Return | Key::KpEnter))
-            .then(|| "Stay out a little longer: the lesson ends in the meadow.".to_string())
+        heads_home(event).then(|| "Stay out a little longer: the lesson ends in the meadow.".to_string())
     })
 }
 
@@ -46,7 +45,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
     // reaching it never comes before it is taught.
     let walk = patch.step(
         format!(
-            "{}, {d}, {l} and {r} walk one step at a time, and {u} is always north. A firefly drifts in the meadow. Walk until it is in reach.",
+            "{}, {d}, {l}, and {r} walk one step at a time, with {u} always north. A firefly is drifting out in the meadow. Walk toward it until it is in reach.",
             sentence_start(&u)
         ),
         move |s: &EveningScreen, _| {
@@ -58,8 +57,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
 
     let catch = patch.step(
         format!(
-            "{} catches a firefly in reach, but only while it glows. Press as it lights up.",
-            sentence_start(&p)
+            "{} catches a firefly in reach, as long as it is glowing. {} right as the firefly lights up.",
+            sentence_start(&p),
+            if ctx.uses_touch() { ctx.control_prompt(ParlorAction::Primary) } else { "Press it".to_string() }
         ),
         // The meadow says what was caught; the lesson goes on without a
         // second line.
@@ -68,7 +68,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
 
     let release = patch.step(
         format!(
-            "{} releases the fireflies from your jar. Their notes ring together as a chord. Set them free now.",
+            "{} sets the fireflies in your jar free, ringing their notes together as a chord. Release your jar now.",
             sentence_start(&t)
         ),
         |s: &EveningScreen, _| (s.evening.releases >= 1).then(String::new),
@@ -77,10 +77,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
     Lesson::new(
         ID,
         "Firefly Meadow",
-        "It is dusk, nothing here can go wrong, and you catch fireflies in a jar. Learn on the practice patch",
+        "Wander a meadow at dusk and catch blinking fireflies in your jar. Nothing here can go wrong. Try it out on the practice patch.",
     )
     .step(walk)
     .step(catch)
     .step(release)
-    .outro("Some species flash two or three times: press once for every flash. Your jar holds 6, and chords with names go in your journal. Play walks the home meadow.")
+    .outro(format!("Some species flash two or three times in a row, so {} once for every flash. Your jar holds 6 fireflies, and named chords are saved in your journal. Pick Play to walk the home meadow.", crate::evening::press(ctx, ParlorAction::Primary)))
 }

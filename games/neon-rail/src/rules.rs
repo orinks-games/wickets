@@ -2151,8 +2151,8 @@ impl Run {
                 keys.fire
             ),
             (Kind::Blockade, _) => format!(
-                "You cannot dodge it. Press {} just before it hits.",
-                keys.boost
+                "You cannot dodge it. {} just before it hits.",
+                keys.boost_prompt
             ),
             (Kind::Debris, true) => format!(
                 "Shift out with {} or {}, or boost through it with {}.",
@@ -2204,6 +2204,10 @@ pub struct Keys {
     pub fire: String,
     pub slowdown: String,
     pub priority: String,
+    /// "Press Space", or "Double tap" on a touch screen.
+    pub boost_prompt: String,
+    /// Whether the names are gestures.
+    pub touch: bool,
 }
 
 /// "3 seconds", rounding up as the original did.

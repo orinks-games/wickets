@@ -320,6 +320,9 @@ pub struct Dance {
     pub streak: u32,
     pub best_streak: u32,
     pub bonus: u32,
+    /// How long after its window a step may still arrive, made in time:
+    /// on a touch screen a tap is known only once no second tap follows.
+    pub input_lag_ms: i64,
 }
 
 impl Dance {
@@ -340,6 +343,7 @@ impl Dance {
             streak: 0,
             best_streak: 0,
             bonus: 0,
+            input_lag_ms: 0,
         }
     }
 
@@ -507,7 +511,7 @@ impl Dance {
                     });
                     return;
                 }
-                if beat_at + WINDOW_MS < now {
+                if beat_at + WINDOW_MS + self.input_lag_ms < now {
                     self.judged[i] = Some(Judgment::Missed);
                     self.streak = 0;
                     out.push(Ev::Missed {
@@ -530,6 +534,16 @@ impl Dance {
     }
 
     /// The player dances `step` now.
+    /// A step that reached the game `late_ms` after the player made it,
+    /// judged when it was made.
+    pub fn press_late(&mut self, step: Monster, late_ms: i64) -> Vec<Ev> {
+        let now = self.now;
+        self.now -= late_ms;
+        let out = self.press(step);
+        self.now = now;
+        out
+    }
+
     pub fn press(&mut self, step: Monster) -> Vec<Ev> {
         let mut out = Vec::new();
         if self.ended || self.counting_in() {
@@ -763,6 +777,14 @@ impl Run {
     }
 
     /// The player dances `step`.
+    /// [`Self::press`] for a step that reached the game `late_ms` late.
+    pub fn press_late(&mut self, step: Monster, late_ms: i64) -> Vec<Ev> {
+        match self.phase {
+            Phase::Dancing => self.dance.press_late(step, late_ms),
+            _ => vec![Ev::Stray(step)],
+        }
+    }
+
     pub fn press(&mut self, step: Monster) -> Vec<Ev> {
         match self.phase {
             Phase::Dancing => self.dance.press(step),

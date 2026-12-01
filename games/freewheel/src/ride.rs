@@ -7,7 +7,8 @@ use std::cell::RefCell;
 use std::collections::HashSet;
 
 use hearken::text::sentence_start;
-use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, Vec3};
+use hearken::touch::Gesture;
+use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, TouchMode, Vec3};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{
     units, Challenge, Challenges, Pace, Pages, Parlor, ParlorAction, Period, Rng, RunClock,
@@ -179,6 +180,53 @@ pub struct Ride {
     /// Time held for speech while rolling: it counts toward the ride's
     /// time, so a hold never improves a time or its ride points.
     held: f64,
+    /// The riding controls from the touch screen.
+    touch: TouchRide,
+}
+
+/// How long a flick brakes or steers, and how long a swipe and hold keeps
+/// on after its last repeat, in seconds.
+const TOUCH_PULSE: f64 = 0.35;
+
+/// The riding controls on a touch screen. A flick up starts pedalling and
+/// a flick down stops it, leaving the finger free to steer and hop. A
+/// triple tap starts a sprint, which ends with the pedalling.
+#[derive(Clone, Copy, Debug, Default)]
+struct TouchRide {
+    pedal: bool,
+    sprint: bool,
+    /// Seconds of braking left.
+    brake: f64,
+    /// Seconds of steering left, and the way: 1 is left, -1 is right.
+    steer: f64,
+    steer_way: f32,
+}
+
+/// "Hold Up arrow" on a keyboard. On a touch screen, the gesture that
+/// keeps a riding control on: a flick up for pedalling, a swipe and hold
+/// for the rest.
+pub(crate) fn hold_prompt(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
+    if !ctx.uses_touch() {
+        return format!("Hold {}", ctx.control_name(action));
+    }
+    match ctx.bindings.gestures(action).first() {
+        Some(gesture) if action != ParlorAction::Up => match gesture {
+            Gesture::Flick { fingers, direction } => {
+                Gesture::hold_with(*fingers, Some(*direction)).instruction()
+            }
+            other => other.instruction(),
+        },
+        _ => ctx.control_prompt(action),
+    }
+}
+
+/// A prompt for the middle of a sentence: "hold Up arrow".
+pub(crate) fn mid(prompt: String) -> String {
+    let mut chars = prompt.chars();
+    match chars.next() {
+        Some(first) => first.to_lowercase().chain(chars).collect(),
+        None => prompt,
+    }
 }
 
 impl Ride {
@@ -219,6 +267,7 @@ impl Ride {
             tick_in: 0.0,
             run_clock: RunClock::new(Pace::Normal),
             held: 0.0,
+            touch: TouchRide::default(),
         }
     }
 
@@ -257,11 +306,11 @@ impl Ride {
 
     /// "Hold the Up arrow to pedal.", or on the moped, "for throttle".
     fn go_words(&self, ctx: &Ctx<Parlor>) -> String {
-        let up = Self::key(ctx, ParlorAction::Up);
+        let up = hold_prompt(ctx, ParlorAction::Up);
         if self.world.bike.motor() {
-            format!("Hold {up} for throttle.")
+            format!("{up} for throttle.")
         } else {
-            format!("Hold {up} to pedal.")
+            format!("{up} to pedal.")
         }
     }
 
@@ -759,7 +808,6 @@ impl Ride {
     pub fn hint(&self, ctx: &Ctx<Parlor>) -> String {
         let w = &self.world;
         let r = &w.rider;
-        let up = Self::key(ctx, ParlorAction::Up);
         let down = Self::key(ctx, ParlorAction::Down);
         if !self.rolling() {
             return format!("Wait for go. {}", self.go_words(ctx));
@@ -769,7 +817,8 @@ impl Ride {
         }
         if r.flat && !self.danger_soon() {
             return format!(
-                "Flat tyre. Hold {down} to stop, then wait {} to swap the tube.",
+                "Flat tyre. {} to stop, then wait {} to swap the tube.",
+                hold_prompt(ctx, ParlorAction::Down),
                 secs_words(TUBE_SWAP_S)
             );
         }
@@ -862,10 +911,14 @@ impl Ride {
             }
         }
         if w.bike.motor() {
-            return format!("Clear road. Hold {up} for throttle.");
+            return format!(
+                "Clear road. {} for throttle.",
+                hold_prompt(ctx, ParlorAction::Up)
+            );
         }
         format!(
-            "Clear road. Hold {up} to pedal, {} to sprint.",
+            "Clear road. {} to pedal, {} to sprint.",
+            hold_prompt(ctx, ParlorAction::Up),
             Self::key(ctx, ParlorAction::Secondary)
         )
     }
@@ -1075,6 +1128,9 @@ impl Ride {
                 }
             }
             WorldEvent::Ride(RideEvent::Spent) => {
+                // A touch sprint stays on until it is tapped off, and stamina
+                // only comes back once the sprint ends.
+                self.touch.sprint = false;
                 sound::play(ctx, sound::SPENT);
                 self.call(
                     ctx,
@@ -1337,7 +1393,10 @@ impl Ride {
                     } else if r.since_hop < 1.0 {
                         "Too early. Hop as you reach the pothole.".to_string()
                     } else {
-                        format!("No hop. Press {p} as you reach the pothole.")
+                        format!(
+                            "No hop. {} as you reach the pothole.",
+                            ctx.control_prompt(ParlorAction::Primary)
+                        )
                     };
                     // After the pothole's own line, not over it.
                     ctx.say_queued(line.clone());
@@ -1565,15 +1624,17 @@ impl Ride {
             return;
         };
         let r = self.world.rider;
-        let down = Self::key(ctx, ParlorAction::Down);
-        let right = Self::key(ctx, ParlorAction::Right);
         let passed = match n {
             1 => {
                 if !self.lesson.fast && r.v >= 5.5 {
                     self.lesson.fast = true;
                     self.tell(
                         ctx,
-                        format!("{}. Now let go and coast.", units::per_hour(20.0)),
+                        format!(
+                            "{}. {}",
+                            units::per_hour(20.0),
+                            ctx.keys_or_touch("Now let go and coast.", "Now flick down to coast.")
+                        ),
                     );
                 }
                 if self.lesson.fast && !r.pedalling && r.v > 1.0 {
@@ -1584,7 +1645,13 @@ impl Ride {
             2 => {
                 if !self.lesson.fast && r.v >= training::BRAKE_FROM {
                     self.lesson.fast = true;
-                    self.tell(ctx, format!("Now hold {down} to brake to a stop."));
+                    self.tell(
+                        ctx,
+                        format!(
+                            "Now {} to brake to a stop.",
+                            mid(hold_prompt(ctx, ParlorAction::Down))
+                        ),
+                    );
                 }
                 if !self.lesson.fast {
                     if r.v > 1.0 {
@@ -1602,7 +1669,10 @@ impl Ride {
                     self.lesson.out = true;
                     self.tell(
                         ctx,
-                        format!("In the traffic lane. Now hold {right} to steer back into the bike lane."),
+                        format!(
+                            "In the traffic lane. Now {} to steer back into the bike lane.",
+                            mid(hold_prompt(ctx, ParlorAction::Right))
+                        ),
                     );
                 }
                 self.lesson.out && r.x <= 3.2
@@ -2019,6 +2089,7 @@ impl Ride {
 
     fn input(&self, ctx: &Ctx<Parlor>) -> Input {
         let held = |a| ctx.action_held(a);
+        let touch = self.touch;
         let mut steer = 0.0;
         if held(ParlorAction::Left) {
             steer += 1.0;
@@ -2026,12 +2097,56 @@ impl Ride {
         if held(ParlorAction::Right) {
             steer -= 1.0;
         }
+        if steer == 0.0 && touch.steer > 0.0 {
+            steer = touch.steer_way;
+        }
         Input {
-            pedal: held(ParlorAction::Up),
-            brake: held(ParlorAction::Down),
+            pedal: held(ParlorAction::Up) || touch.pedal,
+            brake: held(ParlorAction::Down) || touch.brake > 0.0,
             steer,
             hop: self.hop,
-            sprint: held(ParlorAction::Secondary),
+            sprint: held(ParlorAction::Secondary) || (touch.sprint && touch.pedal),
+        }
+    }
+
+    /// A riding gesture from the touch screen, before the ride answers it
+    /// as a press. True when the gesture needs nothing more.
+    fn touch_ride(&mut self, ctx: &mut Ctx<Parlor>, action: ParlorAction, repeat: bool) -> bool {
+        let touch = &mut self.touch;
+        match action {
+            ParlorAction::Up => {
+                touch.pedal = true;
+                repeat
+            }
+            ParlorAction::Down if !repeat && touch.pedal => {
+                touch.pedal = false;
+                touch.sprint = false;
+                ctx.say("Coasting.");
+                true
+            }
+            ParlorAction::Down => {
+                touch.brake = TOUCH_PULSE;
+                repeat
+            }
+            ParlorAction::Left | ParlorAction::Right => {
+                touch.steer = TOUCH_PULSE;
+                touch.steer_way = if action == ParlorAction::Left {
+                    1.0
+                } else {
+                    -1.0
+                };
+                repeat
+            }
+            ParlorAction::Secondary if !repeat && touch.sprint => {
+                touch.sprint = false;
+                ctx.say("Sprint off.");
+                true
+            }
+            ParlorAction::Secondary => {
+                touch.sprint = true;
+                repeat
+            }
+            _ => repeat,
         }
     }
 
@@ -2215,6 +2330,10 @@ impl State<Parlor> for Ride {
         RIDE_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.started = true;
         // The pace is fixed for the ride: a change in Settings applies
@@ -2254,6 +2373,7 @@ impl State<Parlor> for Ride {
             return;
         }
         self.run_clock.reset();
+        self.touch = TouchRide::default();
         // Settings, from the pause menu, may have changed the call-outs.
         self.call_outs = Choices::load(ctx).call_outs;
         let status = self.status_layers().remove(0);
@@ -2272,7 +2392,11 @@ impl State<Parlor> for Ride {
             }
             return;
         }
-        if event.is_repeat() {
+        if let (InputEvent::Gesture { repeat, .. }, Some(action)) = (event, action) {
+            if self.touch_ride(ctx, action, *repeat) {
+                return;
+            }
+        } else if event.is_repeat() {
             return;
         }
         let Some(action) = action else {
@@ -2349,7 +2473,14 @@ impl State<Parlor> for Ride {
                     self.call(
                         ctx,
                         "sprint",
-                        format!("Sprint. Hold it with {up} until you run out of breath."),
+                        if ctx.uses_touch() {
+                            format!(
+                                "Sprint until you run out of breath. {} again to stop.",
+                                ctx.control_prompt(ParlorAction::Secondary)
+                            )
+                        } else {
+                            format!("Sprint. Hold it with {up} until you run out of breath.")
+                        },
                         "Sprint.".to_string(),
                     );
                 } else {
@@ -2390,7 +2521,9 @@ impl State<Parlor> for Ride {
         // The street runs on game time, at the ride's pace. While a line
         // is spoken it holds, unless a riding key is held: then the bike
         // keeps answering it through speech.
-        if input.pedal || input.brake || input.sprint || riding_steer(ctx) {
+        self.touch.brake = (self.touch.brake - dt).max(0.0);
+        self.touch.steer = (self.touch.steer - dt).max(0.0);
+        if input.pedal || input.brake || input.sprint || input.steer != 0.0 || riding_steer(ctx) {
             self.run_clock.bypass();
         }
         let game_dt = self.run_clock.game_dt(ctx, dt);
@@ -2423,6 +2556,20 @@ impl State<Parlor> for Ride {
 
     fn help(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| ctx.control_name(a);
+        if ctx.uses_touch() {
+            return format!(
+                "{} to pedal, and {} to coast. {} to brake. {} or {} to steer. {} hops, {} sprints. {} says where you are, {} what to do next. A two-finger flick down pauses.",
+                hold_prompt(ctx, ParlorAction::Up),
+                k(ParlorAction::Down),
+                hold_prompt(ctx, ParlorAction::Down),
+                hold_prompt(ctx, ParlorAction::Left),
+                mid(hold_prompt(ctx, ParlorAction::Right)),
+                sentence_start(&k(ParlorAction::Primary)),
+                k(ParlorAction::Secondary),
+                sentence_start(&k(ParlorAction::Status)),
+                k(ParlorAction::Hint)
+            );
+        }
         format!(
             "{} pedals and {} brakes. {} and {} steer. {} hops, {} sprints. {} says where you are, {} what to do next. Escape pauses.",
             sentence_start(&k(ParlorAction::Up)),

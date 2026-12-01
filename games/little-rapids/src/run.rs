@@ -1,6 +1,7 @@
 //! A run down a stream, and the results after it.
 
 use hearken::text::{end_sentence, sentence_start};
+use hearken::touch::{Direction, Gesture, Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Challenges, Pages, Parlor, ParlorAction, Records, Rng, ScoreResult};
@@ -68,21 +69,21 @@ pub fn boat_for(mode: Mode, progress: &Progress, seed: u64) -> Boat {
 pub fn introduction(kind: Kind) -> &'static str {
     match kind {
         Kind::Petal => {
-            "A petal, floating toward you. Steer so it is straight ahead as it reaches you."
+            "A petal is floating toward you. Steer until it is straight ahead as it reaches your boat."
         }
-        Kind::Leaf => "A leaf. Catch it like a petal.",
-        Kind::Scrap => "A paper scrap. Scraps fold into new boats.",
-        Kind::Trinket => "A trinket. They are rare. Catch it for your shelf.",
-        Kind::Lantern => "A floating lantern. Worth five petals.",
-        Kind::Stone => "A stone. Steer clear, or the bump costs your combo.",
+        Kind::Leaf => "A leaf is floating down. Catch it just like a petal.",
+        Kind::Scrap => "A paper scrap is floating toward you. Collect scraps to fold new boats in the Boatyard.",
+        Kind::Trinket => "A rare trinket is floating down. Catch it to add it to your keepsake shelf.",
+        Kind::Lantern => "A floating lantern is coming down the stream. It is worth five petals.",
+        Kind::Stone => "A stone sits ahead in the stream. Steer clear so you do not bump it and lose your combo.",
         Kind::Gate => {
-            "A gate between two stones. Go through the middle for points. Going round is fine."
+            "A gate lies between two stones ahead. Thread the middle for bonus points, or go round safely."
         }
         Kind::Falls => {
-            "A waterfall through a gap in the rocks. Steer into the gap, or you bump the rocks."
+            "A waterfall pours through a gap in the rocks. Steer into the gap, or you will bump the stone."
         }
-        Kind::Mill => "A mill wheel on one side. Be on the other side of the stream as it passes.",
-        Kind::Duck => "A duck, paddling across. Steer clear of it.",
+        Kind::Mill => "A turning mill wheel blocks one side of the stream. Tuck onto the clear side as it passes.",
+        Kind::Duck => "A duck is paddling across the stream. Steer around it.",
     }
 }
 
@@ -127,6 +128,9 @@ pub struct RunScreen {
     stroke: usize,
     /// Left Shift and Right Shift last frame, so a hard stroke fires once a press.
     shifts: (bool, bool),
+    /// A one-finger flick left (-1) or right (1) since the last frame: a
+    /// hard stroke, as Shift is on a keyboard.
+    flicked: i8,
 }
 
 impl RunScreen {
@@ -161,6 +165,7 @@ impl RunScreen {
             stroke_in: 0.0,
             stroke: 0,
             shifts: (true, true),
+            flicked: 0,
         }
     }
 
@@ -357,6 +362,8 @@ impl RunScreen {
             _ => 0,
         };
         self.shifts = now;
+        let dir = if dir == 0 { self.flicked } else { dir };
+        self.flicked = 0;
         if self.run.hard_stroke(dir) {
             let side = f64::from(dir) * 0.6;
             ctx.audio.play_at(
@@ -433,6 +440,7 @@ impl RunScreen {
                     Some(_) => sound::BUMP_STONE,
                 };
                 ctx.audio.play_at(key, at(x), Bus::EFFECTS);
+                ctx.haptic(Haptic::Warning);
                 if self.run.course.mode == Mode::Endless && soggy < SOGGY_SINKS {
                     self.tell(ctx, format!("Soggy, {soggy} of {SOGGY_SINKS}."));
                 }
@@ -457,10 +465,12 @@ impl RunScreen {
             }
             Event::Mouth => {
                 ctx.audio.play(sound::MOUTH, Bus::EFFECTS);
+                ctx.haptic(Haptic::Success);
                 self.tell(ctx, "River mouth.");
             }
             Event::Sank => {
                 ctx.audio.play(sound::SANK, Bus::EFFECTS);
+                ctx.haptic(Haptic::Failure);
                 self.tell(ctx, "The boat sank.");
             }
         }
@@ -673,6 +683,10 @@ impl State<Parlor> for RunScreen {
         RUN_NAME
     }
 
+    fn touch_mode(&self) -> TouchMode {
+        TouchMode::Play
+    }
+
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.build(ctx);
         parlor_core::songs::begin(ctx);
@@ -725,9 +739,8 @@ impl State<Parlor> for RunScreen {
                 if self.run.start_now() {
                     // The Go event plays the launch.
                 } else {
-                    let l = ctx.control_name(ParlorAction::Left);
-                    let r = ctx.control_name(ParlorAction::Right);
-                    ctx.say(format!("{} and {r} paddle.", sentence_start(&l)));
+                    let line = paddle_line(ctx);
+                    ctx.say(line);
                 }
             }
             ParlorAction::Status => {
@@ -747,14 +760,18 @@ impl State<Parlor> for RunScreen {
                 }
             }
             ParlorAction::Up | ParlorAction::Down | ParlorAction::Secondary => {
-                let l = ctx.control_name(ParlorAction::Left);
-                let r = ctx.control_name(ParlorAction::Right);
-                ctx.say(format!(
-                    "The stream carries you. {} and {r} paddle.",
-                    sentence_start(&l)
-                ));
+                let line = format!("The stream carries you. {}", paddle_line(ctx));
+                ctx.say(line);
             }
-            ParlorAction::Left | ParlorAction::Right => {}
+            ParlorAction::Left | ParlorAction::Right => {
+                if let Some(Gesture::Flick {
+                    fingers: 1,
+                    direction,
+                }) = event.as_gesture()
+                {
+                    self.flicked = if direction == Direction::Left { -1 } else { 1 };
+                }
+            }
         }
     }
 
@@ -846,15 +863,31 @@ impl State<Parlor> for RunScreen {
     }
 }
 
+/// How to paddle, as a sentence: held keys, or a swipe and hold.
+fn paddle_line(ctx: &Ctx<Parlor>) -> String {
+    if ctx.uses_touch() {
+        return "Swipe left or right and hold to paddle.".to_string();
+    }
+    let l = ctx.control_name(ParlorAction::Left);
+    let r = ctx.control_name(ParlorAction::Right);
+    format!("{} and {r} paddle.", sentence_start(&l))
+}
+
 /// The controls in a paragraph, naming the player's own keys.
 pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
-    let left = ctx.control_name(ParlorAction::Left);
-    let right = ctx.control_name(ParlorAction::Right);
     let status = ctx.control_name(ParlorAction::Status);
     let hint = ctx.control_name(ParlorAction::Hint);
     let repeat = ctx.control_name(ParlorAction::Repeat);
+    let paddle = if ctx.uses_touch() {
+        "Swipe left or right and hold to paddle across the stream, and flick left or right for one hard stroke.".to_string()
+    } else {
+        let left = ctx.control_name(ParlorAction::Left);
+        let right = ctx.control_name(ParlorAction::Right);
+        format!("Hold {left} or {right} to paddle across the stream, and press Left Shift or Right Shift for one hard stroke.")
+    };
+    let pause = ctx.keys_or_touch("Escape pauses.", "Flick down with two fingers to pause.");
     format!(
-        "Hold {left} or {right} to paddle that way, and Left Shift or Right Shift for one hard stroke. Catch things as they reach you, steer clear of stones and ducks, and ride the current for points. {} gives your combo, and again for your score. {} says where the current is and what comes next. {} repeats the last line. Escape pauses.",
+        "{paddle} Catch items as they reach you, steer clear of stones and ducks, and ride the current for extra points. {} checks your combo, and pressing it again gives your score. {} tells you where the current is and what comes next. {} repeats the last line. {pause}",
         sentence_start(&status),
         sentence_start(&hint),
         sentence_start(&repeat),
@@ -895,7 +928,8 @@ impl State<Parlor> for PlayPage {
         let passes = matches!(
             event.pressed(),
             Some(Key::Return | Key::KpEnter | Key::Escape)
-        ) || ctx.action_for(event) == Some(ParlorAction::Repeat);
+        ) || ctx.action_for(event) == Some(ParlorAction::Repeat)
+            || event.as_gesture() == Some(Gesture::TAP);
         if passes {
             self.inner.handle_input(ctx, event);
         }
@@ -919,11 +953,11 @@ pub fn results(launch: Launch, title: String, lines: Vec<String>) -> Results {
     let (again, help) = match launch.mode.period() {
         Some(period) => (
             labels::challenge_again(period),
-            "The same stream again. Only your best result is kept.",
+            "Sail the exact same stream again. Only your best score is kept.",
         ),
         None => (
             "Sail again".to_string(),
-            "The same stream again, with new things floating down.",
+            "Sail this stream again with a fresh mix of items floating down.",
         ),
     };
     Results::new(title, lines, back).again(again, help, move |ctx| {
