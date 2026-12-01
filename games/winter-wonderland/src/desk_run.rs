@@ -720,7 +720,7 @@ impl State<Parlor> for DeskRun {
             }
             return;
         };
-        if event.pressed().is_none() && event.as_gesture().is_none() {
+        if !event.is_press() {
             return;
         }
         match (self.phase, action) {

@@ -1554,11 +1554,7 @@ impl State<Parlor> for SkateScreen {
         {
             return;
         }
-        if !matches!(
-            event,
-            InputEvent::KeyDown { .. } | InputEvent::Gesture { .. }
-        ) && event.pressed().is_none()
-        {
+        if !event.is_press() {
             return;
         }
         if event.as_gesture() == Some(SPIN_GESTURE) {

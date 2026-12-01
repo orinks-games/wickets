@@ -537,6 +537,25 @@ pub fn settler_pages(h: &Hamlet) -> Vec<String> {
 }
 
 impl State<Parlor> for HamletScreen {
+    /// J, L and P on the triggers and the right stick.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[
+            (
+                PadChord::plain(ControllerButton::RightTrigger),
+                hearken::Key::J,
+            ),
+            (
+                PadChord::plain(ControllerButton::LeftTrigger),
+                hearken::Key::L,
+            ),
+            (
+                PadChord::plain(ControllerButton::RightStickUp),
+                hearken::Key::P,
+            ),
+        ];
+        KEYS
+    }
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }

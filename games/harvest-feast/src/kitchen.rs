@@ -754,6 +754,18 @@ fn station_key(event: &InputEvent) -> Option<Station> {
 }
 
 impl State<Parlor> for Kitchen {
+    /// The station keys 1 to 5 on the right stick, clockwise from up, and the left stick click.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[
+            (PadChord::plain(ControllerButton::RightStickUp), hearken::Key::Num1),
+            (PadChord::plain(ControllerButton::RightStickRight), hearken::Key::Num2),
+            (PadChord::plain(ControllerButton::RightStickDown), hearken::Key::Num3),
+            (PadChord::plain(ControllerButton::RightStickLeft), hearken::Key::Num4),
+            (PadChord::plain(ControllerButton::LeftStick), hearken::Key::Num5),
+        ];
+        KEYS
+    }
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
