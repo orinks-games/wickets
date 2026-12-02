@@ -4268,7 +4268,7 @@ msgstr ""
 msgid "The music under a meteor shower."
 msgstr ""
 
-#: crates/wickets/src/soundtrack.rs games/the-echo/src/lib.rs
+#: crates/wickets/src/soundtrack.rs games/the-echo/src/public.rs
 msgid "the-echo"
 msgstr ""
 
@@ -45150,7 +45150,7 @@ msgid ""
 msgstr ""
 
 #. placeholders: {b}
-#: games/lamplighter/src/lib.rs games/the-echo/src/lib.rs
+#: games/lamplighter/src/lib.rs games/the-echo/src/public.rs
 msgid "best score {b}"
 msgstr ""
 
@@ -96488,103 +96488,12 @@ msgstr ""
 msgid "Opening the challenge of The Echo."
 msgstr ""
 
-#: games/the-echo/src/lib.rs games/the-echo/src/tutorial.rs lang/names.txt
-msgid "The Echo"
-msgstr ""
-
-#: games/the-echo/src/lib.rs
-msgid ""
-"Tune the pipes of the cellar's Echo one by one until every wobble settles "
-"still."
-msgstr ""
-
-#: games/the-echo/src/lib.rs
-msgid "1 rank"
-msgstr ""
-
-#. placeholders: {n}
-#: games/the-echo/src/lib.rs
-msgid "{n} ranks"
-msgstr ""
-
-#: games/the-echo/src/lib.rs
-msgid "1 practice rank"
-msgstr ""
-
-#. placeholders: {n}
-#: games/the-echo/src/lib.rs
-msgid "{n} practice ranks"
-msgstr ""
-
-#. placeholders: {best}, {ranks}
-#. one sentence of a longer line
-#: games/the-echo/src/lib.rs
-msgid "Evening tuning: {best}, {ranks} tuned."
-msgstr ""
-
-#. placeholders: {best}, {ranks}
-#: games/the-echo/src/lib.rs
-msgid "Records. Evening tuning: {best}, {ranks} tuned."
-msgstr ""
-
-#. placeholders: {pipes_words}, {perfect}, {practice}
-#: games/the-echo/src/lib.rs
-msgid ""
-"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
-"hint, and {practice}."
-msgstr ""
-
-#. placeholders: {PLAY}, {b}
-#: games/the-echo/src/lib.rs
-msgid "{PLAY}, evening tuning, best {b}"
-msgstr ""
-
-#. placeholders: {PLAY}
-#: games/the-echo/src/lib.rs
-msgid "{PLAY}, evening tuning"
-msgstr ""
-
-#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
-#: games/the-echo/src/lib.rs
-msgid ""
-"Tune a rank of {pipes_words}, each starting between {steps_words} and "
-"{steps_words2} out of tune."
-msgstr ""
-
-#: games/the-echo/src/lib.rs games/the-echo/src/play.rs
-msgid "Practice rank"
-msgstr ""
-
-#: games/the-echo/src/lib.rs
-msgid ""
-"Tune four pipes with free hints and no score to get a feel for the wobble."
-msgstr ""
-
-#: games/the-echo/src/lib.rs
-msgid ""
-"Review your best score, the ranks and pipes you have tuned, and your "
-"challenge results."
-msgstr ""
-
-#: games/the-echo/src/lib.rs
-msgid "Preview the cellar tuning cues one by one."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/the-echo/src/lib.rs
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/the-echo/src/lib.rs
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player. "
-"{resets}"
-msgstr ""
-
 #: games/the-echo/src/play.rs
 msgid "Evening tuning"
+msgstr ""
+
+#: games/the-echo/src/play.rs games/the-echo/src/public.rs
+msgid "Practice rank"
 msgstr ""
 
 #. placeholders: {sentence_start3}, {k2}
@@ -96875,6 +96784,97 @@ msgstr ""
 
 #: games/the-echo/src/progress.rs
 msgid "rank"
+msgstr ""
+
+#: games/the-echo/src/public.rs games/the-echo/src/tutorial.rs lang/names.txt
+msgid "The Echo"
+msgstr ""
+
+#: games/the-echo/src/public.rs
+msgid ""
+"Tune the pipes of the cellar's Echo one by one until every wobble settles "
+"still."
+msgstr ""
+
+#: games/the-echo/src/public.rs
+msgid "1 rank"
+msgstr ""
+
+#. placeholders: {n}
+#: games/the-echo/src/public.rs
+msgid "{n} ranks"
+msgstr ""
+
+#: games/the-echo/src/public.rs
+msgid "1 practice rank"
+msgstr ""
+
+#. placeholders: {n}
+#: games/the-echo/src/public.rs
+msgid "{n} practice ranks"
+msgstr ""
+
+#. placeholders: {best}, {ranks}
+#. one sentence of a longer line
+#: games/the-echo/src/public.rs
+msgid "Evening tuning: {best}, {ranks} tuned."
+msgstr ""
+
+#. placeholders: {best}, {ranks}
+#: games/the-echo/src/public.rs
+msgid "Records. Evening tuning: {best}, {ranks} tuned."
+msgstr ""
+
+#. placeholders: {pipes_words}, {perfect}, {practice}
+#: games/the-echo/src/public.rs
+msgid ""
+"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
+"hint, and {practice}."
+msgstr ""
+
+#. placeholders: {PLAY}, {b}
+#: games/the-echo/src/public.rs
+msgid "{PLAY}, evening tuning, best {b}"
+msgstr ""
+
+#. placeholders: {PLAY}
+#: games/the-echo/src/public.rs
+msgid "{PLAY}, evening tuning"
+msgstr ""
+
+#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
+#: games/the-echo/src/public.rs
+msgid ""
+"Tune a rank of {pipes_words}, each starting between {steps_words} and "
+"{steps_words2} out of tune."
+msgstr ""
+
+#: games/the-echo/src/public.rs
+msgid ""
+"Tune four pipes with free hints and no score to get a feel for the wobble."
+msgstr ""
+
+#: games/the-echo/src/public.rs
+msgid ""
+"Review your best score, the ranks and pipes you have tuned, and your "
+"challenge results."
+msgstr ""
+
+#: games/the-echo/src/public.rs
+msgid "Preview the cellar tuning cues one by one."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/the-echo/src/public.rs
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/the-echo/src/public.rs
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player. "
+"{resets}"
 msgstr ""
 
 #: games/the-echo/src/rules.rs
