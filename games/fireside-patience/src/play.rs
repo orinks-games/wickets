@@ -1246,10 +1246,9 @@ impl State<Parlor> for PlayScreen {
                     Some(LAST_GESTURE) => self.jump(ctx, PLACES - 1),
                     _ => {}
                 }
-                if let InputEvent::KeyDown {
-                    key, repeat: false, ..
-                } = event
-                {
+                // A key, or the pad button that stands for one.
+                if let Some(key) = event.pressed().filter(|_| !event.is_repeat()) {
+                    let key = &key;
                     if *key == UNDO_KEY {
                         if self.guide_allows(Did::Undo) {
                             self.undo(ctx);
