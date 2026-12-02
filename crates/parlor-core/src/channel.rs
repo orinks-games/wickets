@@ -129,16 +129,30 @@ impl View {
 thread_local! {
     static PINNED: Cell<Option<Stage>> = const { Cell::new(None) };
     static PLAYER: Cell<Player> = const { Cell::new(Player::Everyone) };
+    static PINNED_PLAYER: Cell<Option<Player>> = const { Cell::new(None) };
 }
 
 /// Who plays this copy: set once a frame from the tester answer (see
-/// `testers`), and by tests.
+/// `testers`).
 pub fn set_player(player: Player) {
     PLAYER.with(|p| p.set(player));
 }
 
-/// Who plays this copy, as last set.
+/// Makes this thread play as `player` whatever the tester answer says,
+/// for tests; `None` goes back to the answer.
+pub fn pin_player(player: Option<Player>) {
+    PINNED_PLAYER.with(|p| p.set(player));
+}
+
+/// Who plays this copy: a test's pinned player, a debug build's preview,
+/// else the last answer.
 pub fn player() -> Player {
+    if let Some(player) = PINNED_PLAYER.with(Cell::get) {
+        return player;
+    }
+    if preview_tester() {
+        return Player::Tester;
+    }
     PLAYER.with(Cell::get)
 }
 
