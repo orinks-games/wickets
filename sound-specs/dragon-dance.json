@@ -3,20 +3,68 @@
  "sounds": [
   {
    "out": "drum/beat.wav",
+   "genny": "oriol",
+   "loudness": -17.5,
    "layers": [
     {
      "type": "drum",
      "kind": "taiko",
      "at": 0,
-     "gain": 1.0,
+     "gain": 0.9,
      "params": {
-      "tune": 72,
-      "decay": 0.5
+      "tune": 78,
+      "decay": 0.45
+     }
+    },
+    {
+     "type": "drum",
+     "kind": "tom",
+     "at": 0,
+     "gain": 0.9,
+     "params": {
+      "tune": 175,
+      "decay": 0.2
+     }
+    },
+    {
+     "type": "drum",
+     "kind": "frame_drum",
+     "at": 0,
+     "gain": 0.5,
+     "params": {
+      "tune": 240,
+      "stroke": "rim"
      }
     }
    ],
-   "normalize": -6,
    "fx": [
+    {
+     "type": "normalize"
+    },
+    {
+     "type": "gain",
+     "db": 5
+    },
+    {
+     "type": "limiter",
+     "ceiling": -1
+    },
+    {
+     "type": "eq",
+     "freq": 900,
+     "gain": 6,
+     "q": 0.8
+    },
+    {
+     "type": "lowshelf",
+     "freq": 90,
+     "gain": -4
+    },
+    {
+     "type": "reverb",
+     "mix": 0.1,
+     "size": 0.4
+    },
     {
      "type": "mono"
     }
@@ -24,15 +72,37 @@
   },
   {
    "out": "drum/down.wav",
+   "genny": "oriol",
+   "loudness": -17.5,
    "layers": [
     {
      "type": "drum",
      "kind": "taiko",
      "at": 0,
-     "gain": 1.0,
+     "gain": 0.9,
      "params": {
-      "tune": 66,
-      "decay": 0.6
+      "tune": 72,
+      "decay": 0.55
+     }
+    },
+    {
+     "type": "drum",
+     "kind": "tom",
+     "at": 0,
+     "gain": 0.9,
+     "params": {
+      "tune": 160,
+      "decay": 0.22
+     }
+    },
+    {
+     "type": "drum",
+     "kind": "frame_drum",
+     "at": 0,
+     "gain": 0.5,
+     "params": {
+      "tune": 240,
+      "stroke": "rim"
      }
     },
     {
@@ -45,8 +115,34 @@
      }
     }
    ],
-   "normalize": -5,
    "fx": [
+    {
+     "type": "normalize"
+    },
+    {
+     "type": "gain",
+     "db": 5
+    },
+    {
+     "type": "limiter",
+     "ceiling": -1
+    },
+    {
+     "type": "eq",
+     "freq": 900,
+     "gain": 6,
+     "q": 0.8
+    },
+    {
+     "type": "lowshelf",
+     "freq": 90,
+     "gain": -4
+    },
+    {
+     "type": "reverb",
+     "mix": 0.1,
+     "size": 0.4
+    },
     {
      "type": "mono"
     }
@@ -360,12 +456,13 @@
     {
      "type": "mono"
     }
-   ]
+   ],
+   "loudness": -19.5
   },
   {
    "out": "gong/strike.wav",
    "genny": "oriol",
-   "loudness": -14,
+   "loudness": -12.5,
    "layers": [
     {
      "type": "drum",
@@ -405,6 +502,8 @@
   },
   {
    "out": "gong/great.wav",
+   "genny": "oriol",
+   "loudness": -12,
    "layers": [
     {
      "type": "drum",
@@ -412,19 +511,43 @@
      "at": 0,
      "gain": 1.0,
      "params": {
-      "tune": 70,
+      "tune": 90,
       "decay": 4.0
+     }
+    },
+    {
+     "type": "drum",
+     "kind": "gong",
+     "at": 0,
+     "gain": 0.6,
+     "params": {
+      "tune": 140,
+      "decay": 3.0
      }
     },
     {
      "type": "drum",
      "kind": "taiko",
      "at": 0,
-     "gain": 0.8,
+     "gain": 0.7,
      "params": {
-      "tune": 50,
+      "tune": 55,
       "decay": 1.2
      }
+    },
+    {
+     "type": "drum",
+     "kind": "ride_bell",
+     "at": 0,
+     "gain": 0.5,
+     "params": {}
+    },
+    {
+     "type": "drum",
+     "kind": "finger_cymbals",
+     "at": 0,
+     "gain": 0.35,
+     "params": {}
     },
     {
      "type": "drum",
@@ -436,11 +559,21 @@
      }
     }
    ],
-   "normalize": -2,
    "fx": [
     {
+     "type": "normalize"
+    },
+    {
+     "type": "gain",
+     "db": 9
+    },
+    {
+     "type": "limiter",
+     "ceiling": -1
+    },
+    {
      "type": "reverb",
-     "mix": 0.25,
+     "mix": 0.22,
      "size": 0.8
     },
     {
