@@ -2634,14 +2634,20 @@ msgstr ""
 "yapıldı."
 
 msgid ""
-"Sound synthesis powered by Klang. Parts of genny, the procedural sound generator that made the game's sounds, are derived from the Klang procedural sound library, Copyright 2025 Chris Nash, under the Klang Open License 1.0. That licence is the Apache License 2.0 with an attribution requirement."
+"Sound synthesis powered by Klang. Parts of genny, the procedural sound "
+"generator that made the game's sounds, are derived from the Klang "
+"procedural sound library, Copyright 2025 Chris Nash, under the Klang Open "
+"License 1.0. That licence is the Apache License 2.0 with an attribution "
+"requirement."
 msgstr ""
 
 msgid "Sound synthesis powered by Klang."
 msgstr "Ses sentezi Klang ile yapılır."
 
 msgid ""
-"Parts of genny, the procedural sound generator that made the game's sounds, are derived from the Klang procedural sound library, Copyright 2025 Chris Nash, under the Klang Open License 1.0."
+"Parts of genny, the procedural sound generator that made the game's sounds, "
+"are derived from the Klang procedural sound library, Copyright 2025 Chris "
+"Nash, under the Klang Open License 1.0."
 msgstr ""
 
 msgid ""
