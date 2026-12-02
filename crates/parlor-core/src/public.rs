@@ -7,6 +7,7 @@
 
 mod actions;
 pub mod almanac;
+pub mod band;
 pub mod briefing;
 pub mod calendar;
 pub mod challenges;
@@ -44,7 +45,7 @@ pub use calendar::{Happening, Holiday, Nearness, Season};
 pub use challenges::{Challenge, Challenges, Date, Period};
 pub use help::Help;
 pub use pace::{Pace, RunClock};
-pub use pages::{explain, Pages};
+pub use pages::{explain, explain_holding, Pages};
 pub use records::{Records, ScoreResult};
 pub use rng::Rng;
 pub use score::{Mood, Score, Stem};
@@ -83,6 +84,8 @@ pub struct ParlorData {
     pub open: Option<OpenGame>,
     /// Whether the lobby has named today's events yet this session.
     pub events_told: bool,
+    /// Whether help has said how to page through a topic yet this session.
+    pub help_paging_told: bool,
     /// Pins the player's local time for story mode, so tests are not tied
     /// to the clock. `None` (the default) reads the trusted clock.
     pub now: Option<hearken::LocalTime>,

@@ -518,7 +518,7 @@ fn info_keys_never_improve_a_crossing_time_or_its_par_bonus() {
         "with nothing said, as before: {time}"
     );
     assert!(
-        line.contains(&format!(" {time:.1} seconds, par ")),
+        line.contains(&format!(" {} seconds, par ", time.round() as u32)),
         "{line}"
     );
     let (spam_time, spam_score, spam_line, held) = cross_still(true);
@@ -530,7 +530,7 @@ fn info_keys_never_improve_a_crossing_time_or_its_par_bonus() {
     assert!(spam_score < score);
     // What is said is what is saved.
     assert!(
-        spam_line.contains(&format!(" {spam_time:.1} seconds, par ")),
+        spam_line.contains(&format!(" {} seconds, par ", spam_time.round() as u32)),
         "{spam_line}"
     );
     assert!(

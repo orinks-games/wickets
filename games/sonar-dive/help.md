@@ -126,6 +126,7 @@ Gestures work anywhere on the screen.
 These are the default keys. If you change them in Settings, the game's instructions follow your bindings.
 
 - Left and Right arrows: turn while held. Letting go announces your heading.
+- Ctrl with the Left or Right arrow: make a quarter turn, which is three hours of the clock. On a controller, hold the right bumper and press Left or Right.
 - Up and Down arrows: move the engine telegraph one step between slow astern, all stop, slow ahead, half ahead, and full ahead.
 - Space: send a sonar ping.
 - Tab: drop a marker buoy where you are.

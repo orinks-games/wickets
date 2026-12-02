@@ -52,6 +52,13 @@ pub fn explain(ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
     }
 }
 
+/// Explanation during active play that always opens as holding pages so
+/// the run clock pauses even when the help fits on one page.
+pub fn explain_holding(ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
+    let pages = crate::help::pages_of(&text.into());
+    ctx.push(Pages::new(pages).holding());
+}
+
 /// Where a game keeps that its player knows Enter turns the page: under
 /// the open game's id, or the launcher's own key in the lobby and story.
 fn learned_key(ctx: &Ctx<Parlor>) -> String {
@@ -157,11 +164,26 @@ impl Pages {
         // A briefing always says Enter starts, since its last page is a
         // choice between playing and going back. Turning a page is said
         // once, until the player has done it in this game.
-        let hint = !self.hinted && !knows_enter(ctx);
+        let was_hinted = self.hinted;
+        let hint = !was_hinted && !knows_enter(ctx);
         self.hinted = true;
         let line = if last && self.briefing {
             let start = ctx.keys_or_touch("Enter to start.", "Double tap to start.");
             format!("{page} {start}")
+        } else if self.hold && !was_hinted {
+            if !last {
+                let more = ctx.keys_or_touch(
+                    "Enter for more, Escape to return.",
+                    "Double tap for more, flick down with two fingers to return.",
+                );
+                format!("{page} {n} pages. {more}")
+            } else {
+                let back = ctx.keys_or_touch(
+                    "Enter or Escape to return.",
+                    "Double tap or flick down with two fingers to return.",
+                );
+                format!("{page} {back}")
+            }
         } else if !hint {
             page.clone()
         } else if !last {
@@ -227,19 +249,32 @@ impl State<Parlor> for Pages {
         // end they say the page again rather than leave it.
         let key = event.pressed();
         if action == Some(ParlorAction::Up) || key == Some(Key::Up) {
-            self.at = self.at.saturating_sub(1);
-            self.speak(ctx);
+            if self.at == 0 {
+                ctx.play_ui(UiSound::Back);
+                self.speak(ctx);
+            } else {
+                self.at -= 1;
+                self.speak(ctx);
+            }
             return;
         }
         if action == Some(ParlorAction::Down) || key == Some(Key::Down) {
-            self.at = (self.at + 1).min(self.pages.len().saturating_sub(1));
-            self.read = self.read.max(self.at);
-            self.speak(ctx);
+            let last = self.pages.len().saturating_sub(1);
+            if self.at >= last {
+                ctx.play_ui(UiSound::Back);
+                self.speak(ctx);
+            } else {
+                self.at += 1;
+                self.read = self.read.max(self.at);
+                self.speak(ctx);
+            }
             return;
         }
         match key {
             Some(Key::Return | Key::KpEnter | Key::Space) => {
-                learn_enter(ctx);
+                if !self.hold || self.pages.len() > 1 {
+                    learn_enter(ctx);
+                }
                 // Enter goes on: to the first page not yet heard, or out
                 // once all have been, never back through pages re-read
                 // with Up.

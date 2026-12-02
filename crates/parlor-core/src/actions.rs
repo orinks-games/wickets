@@ -8,7 +8,10 @@ use crate::Parlor;
 /// Games read them with `ctx.action_for(event)` and `ctx.action_held(..)`,
 /// and name them with `ctx.control_name(..)` so spoken instructions follow
 /// the player's own bindings. A game may also read keys of its own (number
-/// keys, letters) straight from the event.
+/// keys, letters) straight from the event; its play screen puts those on
+/// free controller inputs with `State::pad_keys` (numbers on the right
+/// stick, clockwise from up; letters on the triggers first), and the player
+/// can move them in Settings, Controller keys.
 ///
 /// On a touch screen each has a gesture (see `docs/ios.md`): the four
 /// flicks move, a double tap is the main action, a triple tap the second,

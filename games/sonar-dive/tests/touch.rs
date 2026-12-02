@@ -1,5 +1,6 @@
 //! Sonar Dive on a touch screen: a flick turns the sub one hour of the
-//! clock, a double tap pings, and help names gestures.
+//! clock, a double tap pings, and help names gestures. Also the quarter
+//! turn, by Ctrl with a turn key or the right bumper with a turn button.
 use std::cell::RefCell;
 use std::rc::Rc;
 
@@ -103,6 +104,63 @@ fn a_double_tap_pings() {
     assert_eq!(
         s.borrow().expedition().expect("diving").dive.pings,
         pings + 1
+    );
+}
+
+/// A dive played on the keyboard.
+fn keyboard_dive() -> (Headless<Parlor>, Rc<RefCell<DiveScreen>>) {
+    let (mut h, s) = dive();
+    h.app.ctx.set_uses_touch(false);
+    (h, s)
+}
+
+#[test]
+fn ctrl_with_a_turn_key_makes_a_quarter_turn_and_no_more_while_held() {
+    use hearken::{Key, Mods};
+    let (mut h, s) = keyboard_dive();
+    let start = heading(&s);
+    // Held down well past the quarter turn.
+    h.send(InputEvent::key_mods(Key::Right, Mods::CTRL));
+    run(&mut h, 2.5);
+    let turned = wrap(heading(&s) - start);
+    assert!((turned - 90.0).abs() < 1.0, "turned {turned}");
+    h.send(InputEvent::key_up(Key::Right));
+    run(&mut h, 0.2);
+    // Two presses the same way add up to a half turn.
+    let start = heading(&s);
+    for _ in 0..2 {
+        h.send(InputEvent::key_mods(Key::Left, Mods::CTRL));
+        h.send(InputEvent::key_up(Key::Left));
+    }
+    run(&mut h, 3.0);
+    let turned = wrap(start - heading(&s));
+    assert!((turned - 180.0).abs() < 1.0, "turned {turned}");
+    // A turn key alone still turns for as long as it is held.
+    let start = heading(&s);
+    h.send(InputEvent::key(Key::Right));
+    run(&mut h, 2.0);
+    h.send(InputEvent::key_up(Key::Right));
+    let turned = wrap(heading(&s) - start);
+    assert!(turned > 120.0, "turned {turned}");
+}
+
+#[test]
+fn the_right_bumper_with_a_turn_button_makes_a_quarter_turn() {
+    use hearken::ControllerButton;
+    let (mut h, s) = keyboard_dive();
+    h.connect_pad();
+    let start = heading(&s);
+    h.send(InputEvent::button(ControllerButton::RightShoulder));
+    h.send(InputEvent::button(ControllerButton::DPadLeft));
+    run(&mut h, 2.5);
+    let turned = wrap(start - heading(&s));
+    assert!((turned - 90.0).abs() < 1.0, "turned {turned}");
+    h.send(InputEvent::button_up(ControllerButton::DPadLeft));
+    h.send(InputEvent::button_up(ControllerButton::RightShoulder));
+    let help = screen().help(&h.app.ctx);
+    assert!(
+        help.contains("The right bumper with a turn button makes a quarter turn."),
+        "{help}"
     );
 }
 

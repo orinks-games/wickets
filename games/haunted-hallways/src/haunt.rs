@@ -1719,6 +1719,15 @@ fn floor_page(number: u32, time: f64, bonus: u64, score: u64, saved: FloorSaved)
 }
 
 impl State<Parlor> for Haunt {
+    /// I on the right trigger.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[(
+            PadChord::plain(ControllerButton::RightTrigger),
+            hearken::Key::I,
+        )];
+        KEYS
+    }
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }

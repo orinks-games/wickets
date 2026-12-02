@@ -485,10 +485,10 @@ impl RunClock {
     /// game bypassed the hold for this frame), else `dt` at the pace's
     /// scale. Call it once a frame, from the screen's `update`.
     pub fn game_dt(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) -> f64 {
-        let busy = !self.bypass && ctx.speech_busy();
-        if busy && !self.waits && !crate::songs::in_lesson(ctx) {
+        if ctx.speech_busy() && !self.waits && !crate::songs::in_lesson(ctx) {
             return self.run_through(dt);
         }
+        let busy = !self.bypass && ctx.speech_busy();
         self.step(busy, dt)
     }
 

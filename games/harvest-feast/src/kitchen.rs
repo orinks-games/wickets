@@ -754,6 +754,18 @@ fn station_key(event: &InputEvent) -> Option<Station> {
 }
 
 impl State<Parlor> for Kitchen {
+    /// The station keys 1 to 5 on the right stick, clockwise from up, and the left stick click.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[
+            (PadChord::plain(ControllerButton::RightStickUp), hearken::Key::Num1),
+            (PadChord::plain(ControllerButton::RightStickRight), hearken::Key::Num2),
+            (PadChord::plain(ControllerButton::RightStickDown), hearken::Key::Num3),
+            (PadChord::plain(ControllerButton::RightStickLeft), hearken::Key::Num4),
+            (PadChord::plain(ControllerButton::LeftStick), hearken::Key::Num5),
+        ];
+        KEYS
+    }
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
@@ -864,8 +876,9 @@ impl State<Parlor> for Kitchen {
             Some(ParlorAction::Primary) => match self.phase {
                 Phase::Ready => self.begin(ctx),
                 // Lesson speech holds the meal clock; ignore Space so early
-                // presses do not stack fumbles over the prompt.
-                _ if self.hold > 0.0 => {}
+                // presses do not stack fumbles over the prompt. The lesson
+                // never fumbles, so there it says the dish is not called.
+                _ if self.hold > 0.0 && !self.lesson => {}
                 _ => self.act(ctx),
             },
             Some(ParlorAction::Left) => self.step_focus(ctx, -1),

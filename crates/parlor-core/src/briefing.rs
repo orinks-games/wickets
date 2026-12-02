@@ -442,6 +442,23 @@ impl Briefing {
 }
 
 impl State<Parlor> for Briefing {
+    /// The cue keys 1 to 0: 1 to 5 on the right stick, clockwise from up, and the left stick click; 6 to 0 the same with the right bumper held.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[
+            (PadChord::plain(ControllerButton::RightStickUp), hearken::Key::Num1),
+            (PadChord::plain(ControllerButton::RightStickRight), hearken::Key::Num2),
+            (PadChord::plain(ControllerButton::RightStickDown), hearken::Key::Num3),
+            (PadChord::plain(ControllerButton::RightStickLeft), hearken::Key::Num4),
+            (PadChord::plain(ControllerButton::LeftStick), hearken::Key::Num5),
+            (PadChord::modified(ControllerButton::RightStickUp), hearken::Key::Num6),
+            (PadChord::modified(ControllerButton::RightStickRight), hearken::Key::Num7),
+            (PadChord::modified(ControllerButton::RightStickDown), hearken::Key::Num8),
+            (PadChord::modified(ControllerButton::RightStickLeft), hearken::Key::Num9),
+            (PadChord::modified(ControllerButton::LeftStick), hearken::Key::Num0),
+        ];
+        KEYS
+    }
     fn name(&self) -> &'static str {
         NAME
     }

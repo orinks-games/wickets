@@ -89,7 +89,7 @@ impl Menu for SoundCheck {
             };
             items.push(
                 MenuItem::new(
-                    label(meaning),
+                    label(&meaning),
                     move |s: &mut Self, ctx: &mut Ctx<Parlor>| {
                         s.hear(ctx, key, bus);
                         ctx.stop_speech();

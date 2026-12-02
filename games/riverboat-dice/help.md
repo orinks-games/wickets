@@ -66,7 +66,7 @@ Press S for the current landing, what the table holds, and whether you are seate
 
 ## Scoring and records
 
-Your score is your banked night total, and players tied for first share the win. Records tracks your best night, how many nights you have won, and the longest stay, meaning the most rolls anyone stayed seated through in a single landing.
+Your score is your banked night total, and players tied for first share the win. Records tracks your best night, how many nights you have won, and the longest stay, meaning the most rolls you stayed seated through in a single landing.
 
 ## Challenges
 

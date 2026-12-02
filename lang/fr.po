@@ -520,6 +520,9 @@ msgstr "stable"
 msgid "dev"
 msgstr ""
 
+msgid "testers"
+msgstr ""
+
 msgid " on a touch screen"
 msgstr ""
 
@@ -535,6 +538,9 @@ msgid "help"
 msgstr "aide"
 
 msgid "Press Enter to read this topic one page at a time."
+msgstr ""
+
+msgid "Down for the next page, Enter for the rest."
 msgstr ""
 
 #. placeholders: {n}
@@ -690,10 +696,16 @@ msgstr "Oui, quitter"
 msgid "No, keep playing"
 msgstr "Non, continuer"
 
+msgid "Back to the online game"
+msgstr ""
+
 msgid "End this run and return to the game's title screen."
 msgstr ""
 
 msgid "Leave without counting this challenge so you can try again later."
+msgstr ""
+
+msgid "Stop here for now. Your seat is kept, and you carry on from here."
 msgstr ""
 
 msgid "Paused"
@@ -998,6 +1010,18 @@ msgstr ""
 #. Said after the last page of a briefing; Enter is the key name.
 msgid "Enter to start."
 msgstr "Enter pour commencer."
+
+msgid "Enter for more, Escape to return."
+msgstr ""
+
+msgid "Double tap for more, flick down with two fingers to return."
+msgstr ""
+
+msgid "Enter or Escape to return."
+msgstr ""
+
+msgid "Double tap or flick down with two fingers to return."
+msgstr ""
 
 msgid "Double tap for more."
 msgstr ""
@@ -1493,6 +1517,10 @@ msgstr ""
 msgid "{label} on {screen}"
 msgstr ""
 
+#. placeholders: {label}, {screen}
+msgid "{label} on the controller on {screen}"
+msgstr ""
+
 msgid "Press it now."
 msgstr "Appuie dessus maintenant."
 
@@ -1572,6 +1600,10 @@ msgstr "{prompt} {again} Escape pour quitter le tutoriel."
 msgid "units"
 msgstr ""
 
+#. placeholders: {from_celsius}
+msgid "{from_celsius} degrees"
+msgstr ""
+
 msgid "1 metre"
 msgstr "1 mètre"
 
@@ -1647,11 +1679,9 @@ msgid "Units: US. Feet, miles and miles an hour."
 msgstr "Unités : US. Pieds, miles et miles à l'heure."
 
 msgid ""
-"How games say distances and speeds: metric, or US feet and miles. Enter, "
-"Left or Right changes it."
+"How games say distances, speeds and temperatures: metric, or US feet, miles "
+"and Fahrenheit. Enter, Left or Right changes it."
 msgstr ""
-"Comment les jeux disent distances et vitesses : métrique, ou pieds et miles "
-"US. Enter, Left ou Right pour changer."
 
 msgid "Units: metric"
 msgstr "Unités : métriques"
@@ -1836,6 +1866,29 @@ msgstr ""
 msgid "Every game plays with a keyboard or controller."
 msgstr ""
 
+msgid "Getting started"
+msgstr ""
+
+msgid ""
+"Story picks a few games for you each part of the day, and it is the easiest "
+"place to start. Play holds every game. Each game starts with a short "
+"tutorial. Controls, the last topic, lists every key."
+msgstr ""
+
+msgid ""
+"Story picks a few games for you each part of the day, and it is the easiest "
+"place to start."
+msgstr ""
+
+msgid "Play holds every game."
+msgstr ""
+
+msgid "Each game starts with a short tutorial."
+msgstr ""
+
+msgid "Controls, the last topic, lists every key."
+msgstr ""
+
 msgid "Moving around on a touch screen"
 msgstr ""
 
@@ -1912,6 +1965,21 @@ msgstr ""
 msgid ""
 "Pressing Escape in the lobby asks whether to quit, with the cursor starting "
 "on No so you never leave by accident."
+msgstr ""
+
+msgid ""
+"Help works in pages too. Press Enter to open a topic, Up and Down to move "
+"through its pages, Left and Right to switch topics, Enter to read the rest "
+"of the topic, and Escape to return to the topic list."
+msgstr ""
+
+msgid "Help works in pages too."
+msgstr ""
+
+msgid ""
+"Press Enter to open a topic, Up and Down to move through its pages, Left "
+"and Right to switch topics, Enter to read the rest of the topic, and Escape "
+"to return to the topic list."
 msgstr ""
 
 msgid "Continue"
@@ -2033,6 +2101,45 @@ msgid "Story games do not have lamps of their own in the Long Hall."
 msgstr ""
 
 msgid ""
+"Happening today sits right below Play in the lobby and shows how many game "
+"events are live. Inside, you find every game event on today, the story's "
+"Happening, and your daily, weekly, and monthly challenge progress in one "
+"list."
+msgstr ""
+
+msgid ""
+"Happening today sits right below Play in the lobby and shows how many game "
+"events are live."
+msgstr ""
+
+msgid ""
+"Inside, you find every game event on today, the story's Happening, and your "
+"daily, weekly, and monthly challenge progress in one list."
+msgstr ""
+
+msgid ""
+"Press Enter on a game event to open that game's title screen, Enter on the "
+"story row to jump straight to the Happening in Story mode, or Enter on a "
+"challenge row to open that period's list. On a quiet day with no events, "
+"the top row names which game has the next one and when. In the lobby, H "
+"moves between Happening today and Help."
+msgstr ""
+
+msgid ""
+"Press Enter on a game event to open that game's title screen, Enter on the "
+"story row to jump straight to the Happening in Story mode, or Enter on a "
+"challenge row to open that period's list."
+msgstr ""
+
+msgid ""
+"On a quiet day with no events, the top row names which game has the next "
+"one and when."
+msgstr ""
+
+msgid "In the lobby, H moves between Happening today and Help."
+msgstr "Dans l'entrée, H passe d'Aujourd'hui au salon à Aide."
+
+msgid ""
 "Every game offers a daily, weekly, and monthly challenge with the same "
 "setup for every player. Open Challenges in the lobby to see them all in one "
 "place, along with what you have finished and your current streak. Each "
@@ -2077,6 +2184,172 @@ msgstr ""
 
 msgid "Challenge runs never overwrite your regular best scores."
 msgstr ""
+
+msgid "Holidays and events"
+msgstr "Fêtes et événements"
+
+msgid ""
+"Wicket's follows the real calendar. Seasonal games build up in the days "
+"leading to their holiday and run a special event on the day itself. Other "
+"games hold events for full moons, meteor showers, Friday the 13th, and "
+"occasions like king tides in Tide Pools. When the lobby opens, it announces "
+"what is on today, Happening today lists everything in one place, and F1 on "
+"any game describes its event."
+msgstr ""
+
+msgid "Wicket's follows the real calendar."
+msgstr ""
+
+msgid ""
+"Seasonal games build up in the days leading to their holiday and run a "
+"special event on the day itself."
+msgstr ""
+
+msgid ""
+"Other games hold events for full moons, meteor showers, Friday the 13th, "
+"and occasions like king tides in Tide Pools."
+msgstr ""
+
+msgid ""
+"When the lobby opens, it announces what is on today, Happening today lists "
+"everything in one place, and F1 on any game describes its event."
+msgstr ""
+
+msgid ""
+"Holidays run from the day before through the day after so players in every "
+"time zone get the full window. Wicket's checks an internet time server for "
+"the date, so changing your system clock does not unlock events early. When "
+"you are offline, it falls back to your computer's clock."
+msgstr ""
+
+msgid ""
+"Holidays run from the day before through the day after so players in every "
+"time zone get the full window."
+msgstr ""
+
+msgid ""
+"Wicket's checks an internet time server for the date, so changing your "
+"system clock does not unlock events early."
+msgstr ""
+
+msgid "When you are offline, it falls back to your computer's clock."
+msgstr ""
+
+msgid "Holiday specials"
+msgstr "Spéciaux fêtes"
+
+msgid ""
+"Holiday specials appear in Seasonal games around their holiday and stay for "
+"two extra weeks so you have time to catch up. Start playing one, even in "
+"practice mode, and its regular game stays in your collection all year. You "
+"do not need a star or a high score, and earlier play counts too."
+msgstr ""
+
+msgid ""
+"Holiday specials appear in Seasonal games around their holiday and stay for "
+"two extra weeks so you have time to catch up."
+msgstr ""
+
+msgid ""
+"Start playing one, even in practice mode, and its regular game stays in "
+"your collection all year."
+msgstr ""
+
+msgid "You do not need a star or a high score, and earlier play counts too."
+msgstr ""
+
+msgid ""
+"Discovering a new holiday special requires checking the date online. If you "
+"are offline, Seasonal games shows a Check for holiday specials row so you "
+"can try again later. Specials you have already played still open offline."
+msgstr ""
+
+msgid "Discovering a new holiday special requires checking the date online."
+msgstr ""
+
+msgid ""
+"If you are offline, Seasonal games shows a Check for holiday specials row "
+"so you can try again later."
+msgstr ""
+
+msgid "Specials you have already played still open offline."
+msgstr ""
+
+msgid ""
+"Once its season wraps up, any special you kept moves to its usual category, "
+"while its holiday finale still follows the calendar. Specials you have not "
+"played stay hidden until their next season. Press F1 on a listed game to "
+"see what you can keep."
+msgstr ""
+
+msgid ""
+"Once its season wraps up, any special you kept moves to its usual category, "
+"while its holiday finale still follows the calendar."
+msgstr ""
+
+msgid "Specials you have not played stay hidden until their next season."
+msgstr ""
+
+msgid "Press F1 on a listed game to see what you can keep."
+msgstr ""
+
+msgid ""
+"Story and event games, under Games in the lobby's Settings, choose which "
+"categories and games appear in Story mode and daily events. Use Left and "
+"Right on a category to toggle the whole group, or press Enter to open it "
+"and toggle individual games."
+msgstr ""
+
+msgid ""
+"Story and event games, under Games in the lobby's Settings, choose which "
+"categories and games appear in Story mode and daily events."
+msgstr ""
+
+msgid ""
+"Use Left and Right on a category to toggle the whole group, or press Enter "
+"to open it and toggle individual games."
+msgstr ""
+
+msgid ""
+"Turning a game off removes it from story sittings, the Long Hall's lamps, "
+"Happening today, and the lobby's event announcement. You can still play it "
+"and its event modes anytime from Play. Everything starts turned on, and at "
+"least one game stays on."
+msgstr ""
+
+msgid ""
+"Turning a game off removes it from story sittings, the Long Hall's lamps, "
+"Happening today, and the lobby's event announcement."
+msgstr ""
+
+msgid "You can still play it and its event modes anytime from Play."
+msgstr ""
+
+msgid "Everything starts turned on, and at least one game stays on."
+msgstr ""
+
+msgid "Stories, tutorials and results"
+msgstr "Histoires, tutoriels et résultats"
+
+msgid ""
+"Stories, tutorials, and results read one page at a time, and the game's "
+"clock pauses while you read. Press Enter to move on, Up and Down to step "
+"back or forward a page, R to repeat the current page, and Escape to skip to "
+"the end. On a results menu, S repeats the summary."
+msgstr ""
+
+msgid ""
+"Stories, tutorials, and results read one page at a time, and the game's "
+"clock pauses while you read."
+msgstr ""
+
+msgid ""
+"Press Enter to move on, Up and Down to step back or forward a page, R to "
+"repeat the current page, and Escape to skip to the end."
+msgstr ""
+
+msgid "On a results menu, S repeats the summary."
+msgstr "Dans un menu de résultats, S redit le résumé."
 
 msgid ""
 "Soundtrack in the lobby collects the music from Wicket's and every game, "
@@ -2189,188 +2462,6 @@ msgstr ""
 msgid ""
 "Files go into the Music folder inside your Wicket's folder, sorted by album "
 "name, and Escape cancels an export partway."
-msgstr ""
-
-msgid "Holidays and events"
-msgstr "Fêtes et événements"
-
-msgid ""
-"Wicket's follows the real calendar. Seasonal games build up in the days "
-"leading to their holiday and run a special event on the day itself. Other "
-"games hold events for full moons, meteor showers, Friday the 13th, and "
-"occasions like king tides in Tide Pools. When the lobby opens, it announces "
-"what is on today, Happening today lists everything in one place, and F1 on "
-"any game describes its event."
-msgstr ""
-
-msgid "Wicket's follows the real calendar."
-msgstr ""
-
-msgid ""
-"Seasonal games build up in the days leading to their holiday and run a "
-"special event on the day itself."
-msgstr ""
-
-msgid ""
-"Other games hold events for full moons, meteor showers, Friday the 13th, "
-"and occasions like king tides in Tide Pools."
-msgstr ""
-
-msgid ""
-"When the lobby opens, it announces what is on today, Happening today lists "
-"everything in one place, and F1 on any game describes its event."
-msgstr ""
-
-msgid ""
-"Holidays run from the day before through the day after so players in every "
-"time zone get the full window. Wicket's checks an internet time server for "
-"the date, so changing your system clock does not unlock events early. When "
-"you are offline, it falls back to your computer's clock."
-msgstr ""
-
-msgid ""
-"Holidays run from the day before through the day after so players in every "
-"time zone get the full window."
-msgstr ""
-
-msgid ""
-"Wicket's checks an internet time server for the date, so changing your "
-"system clock does not unlock events early."
-msgstr ""
-
-msgid "When you are offline, it falls back to your computer's clock."
-msgstr ""
-
-msgid "Holiday specials"
-msgstr "Spéciaux fêtes"
-
-msgid ""
-"Holiday specials appear in Seasonal games around their holiday and stay for "
-"two extra weeks so you have time to catch up. Start playing one, even in "
-"practice mode, and its regular game stays in your collection all year. You "
-"do not need a star or a high score, and earlier play counts too."
-msgstr ""
-
-msgid ""
-"Holiday specials appear in Seasonal games around their holiday and stay for "
-"two extra weeks so you have time to catch up."
-msgstr ""
-
-msgid ""
-"Start playing one, even in practice mode, and its regular game stays in "
-"your collection all year."
-msgstr ""
-
-msgid "You do not need a star or a high score, and earlier play counts too."
-msgstr ""
-
-msgid ""
-"Discovering a new holiday special requires checking the date online. If you "
-"are offline, Seasonal games shows a Check for holiday specials row so you "
-"can try again later. Specials you have already played still open offline."
-msgstr ""
-
-msgid "Discovering a new holiday special requires checking the date online."
-msgstr ""
-
-msgid ""
-"If you are offline, Seasonal games shows a Check for holiday specials row "
-"so you can try again later."
-msgstr ""
-
-msgid "Specials you have already played still open offline."
-msgstr ""
-
-msgid ""
-"Once its season wraps up, any special you kept moves to its usual category, "
-"while its holiday finale still follows the calendar. Specials you have not "
-"played stay hidden until their next season. Press F1 on a listed game to "
-"see what you can keep."
-msgstr ""
-
-msgid ""
-"Once its season wraps up, any special you kept moves to its usual category, "
-"while its holiday finale still follows the calendar."
-msgstr ""
-
-msgid "Specials you have not played stay hidden until their next season."
-msgstr ""
-
-msgid "Press F1 on a listed game to see what you can keep."
-msgstr ""
-
-msgid ""
-"Happening today sits right below Play in the lobby and shows how many game "
-"events are live. Inside, you find every game event on today, the story's "
-"Happening, and your daily, weekly, and monthly challenge progress in one "
-"list."
-msgstr ""
-
-msgid ""
-"Happening today sits right below Play in the lobby and shows how many game "
-"events are live."
-msgstr ""
-
-msgid ""
-"Inside, you find every game event on today, the story's Happening, and your "
-"daily, weekly, and monthly challenge progress in one list."
-msgstr ""
-
-msgid ""
-"Press Enter on a game event to open that game's title screen, Enter on the "
-"story row to jump straight to the Happening in Story mode, or Enter on a "
-"challenge row to open that period's list. On a quiet day with no events, "
-"the top row names which game has the next one and when. In the lobby, H "
-"moves between Happening today and Help."
-msgstr ""
-
-msgid ""
-"Press Enter on a game event to open that game's title screen, Enter on the "
-"story row to jump straight to the Happening in Story mode, or Enter on a "
-"challenge row to open that period's list."
-msgstr ""
-
-msgid ""
-"On a quiet day with no events, the top row names which game has the next "
-"one and when."
-msgstr ""
-
-msgid "In the lobby, H moves between Happening today and Help."
-msgstr "Dans l'entrée, H passe d'Aujourd'hui au salon à Aide."
-
-msgid ""
-"Story and event games, under Games in the lobby's Settings, choose which "
-"categories and games appear in Story mode and daily events. Use Left and "
-"Right on a category to toggle the whole group, or press Enter to open it "
-"and toggle individual games."
-msgstr ""
-
-msgid ""
-"Story and event games, under Games in the lobby's Settings, choose which "
-"categories and games appear in Story mode and daily events."
-msgstr ""
-
-msgid ""
-"Use Left and Right on a category to toggle the whole group, or press Enter "
-"to open it and toggle individual games."
-msgstr ""
-
-msgid ""
-"Turning a game off removes it from story sittings, the Long Hall's lamps, "
-"Happening today, and the lobby's event announcement. You can still play it "
-"and its event modes anytime from Play. Everything starts turned on, and at "
-"least one game stays on."
-msgstr ""
-
-msgid ""
-"Turning a game off removes it from story sittings, the Long Hall's lamps, "
-"Happening today, and the lobby's event announcement."
-msgstr ""
-
-msgid "You can still play it and its event modes anytime from Play."
-msgstr ""
-
-msgid "Everything starts turned on, and at least one game stays on."
 msgstr ""
 
 msgid "Speech voice"
@@ -2520,44 +2611,6 @@ msgid ""
 "in Settings."
 msgstr ""
 
-msgid "Stories, tutorials and results"
-msgstr "Histoires, tutoriels et résultats"
-
-msgid ""
-"Stories, tutorials, and results read one page at a time, and the game's "
-"clock pauses while you read. Press Enter to move on, Up and Down to step "
-"back or forward a page, R to repeat the current page, and Escape to skip to "
-"the end. On a results menu, S repeats the summary."
-msgstr ""
-
-msgid ""
-"Stories, tutorials, and results read one page at a time, and the game's "
-"clock pauses while you read."
-msgstr ""
-
-msgid ""
-"Press Enter to move on, Up and Down to step back or forward a page, R to "
-"repeat the current page, and Escape to skip to the end."
-msgstr ""
-
-msgid "On a results menu, S repeats the summary."
-msgstr "Dans un menu de résultats, S redit le résumé."
-
-msgid ""
-"Help works in pages too. Press Enter to open a topic, Up and Down to move "
-"through its pages, Left and Right to switch topics, Enter to read the rest "
-"of the topic, and Escape to return to the topic list."
-msgstr ""
-
-msgid "Help works in pages too."
-msgstr ""
-
-msgid ""
-"Press Enter to open a topic, Up and Down to move through its pages, Left "
-"and Right to switch topics, Enter to read the rest of the topic, and Escape "
-"to return to the topic list."
-msgstr ""
-
 msgid "Sounds"
 msgstr "Sons"
 
@@ -2670,7 +2723,9 @@ msgstr ""
 msgid ""
 "Arrow keys: move, aim, or choose. Space: main action. Tab: second action. "
 "S: report your status, such as score and lives. R: repeat the last prompt "
-"or pattern. H: ask for a hint, when the game offers one."
+"or pattern. H: ask for a hint, when the game offers one. Escape: pause, or "
+"go back a screen. F1: help for this screen. F2: stop speech. Press S again "
+"for more status."
 msgstr ""
 
 msgid "Arrow keys: move, aim, or choose."
@@ -2689,6 +2744,18 @@ msgid "R: repeat the last prompt or pattern."
 msgstr ""
 
 msgid "H: ask for a hint, when the game offers one."
+msgstr ""
+
+msgid "Escape: pause, or go back a screen."
+msgstr ""
+
+msgid "F1: help for this screen."
+msgstr "F1 : aide pour cet écran."
+
+msgid "F2: stop speech."
+msgstr "F2 : couper la voix."
+
+msgid "Press S again for more status."
 msgstr ""
 
 msgid ""
@@ -2860,6 +2927,9 @@ msgstr "Nommer {label}."
 
 msgid "Return."
 msgstr "Retour."
+
+msgid "New here? Story picks games for you. F1 explains any row."
+msgstr ""
 
 #. placeholders: {game}, {event}
 msgid "Happening today in {game}: {event}."
@@ -5154,12 +5224,9 @@ msgstr ""
 msgid "Lane {lane} of {lanes}, basket {basket} of {capacity}."
 msgstr "Couloir {lane} sur {lanes}, panier {basket} sur {capacity}."
 
-#. placeholders: {sentence_start}, {lane}, {relative}, {left}
-msgid ""
-"{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
+#. placeholders: {sentence_start}, {lane}, {relative}, {soon_words}
+msgid "{sentence_start} in lane {lane}, {relative}, lands {soon_words}."
 msgstr ""
-"{sentence_start} au couloir {lane}, {relative}, atterrit dans {left} "
-"secondes."
 
 msgid "Getting ready."
 msgstr "Préparation."
@@ -5205,13 +5272,11 @@ msgstr "Motifs réussis sans faute : {patterns_done}."
 msgid "Nothing is falling right now."
 msgstr "Rien ne tombe pour l'instant."
 
-#. placeholders: {with_article}, {left}, {with_article2}
+#. placeholders: {with_article}, {soon_words}, {with_article2}
 msgid ""
-"Stay here: {with_article} lands in your lane in {left} seconds. Then step "
-"aside: {with_article2} follows it."
+"Stay here: {with_article} lands in your lane {soon_words}. Then step aside: "
+"{with_article2} follows it."
 msgstr ""
-"Reste ici : {with_article} tombe dans ton couloir dans {left} secondes. "
-"Puis écarte-toi : {with_article2} suit juste après."
 
 #. placeholders: {with_article2}
 #. one sentence of a longer line
@@ -5226,16 +5291,14 @@ msgstr "Va à {way}."
 msgid "Step {n} lanes {way}, to lane {to}."
 msgstr "Va de {n} couloirs à {way}, au couloir {to}."
 
-#. placeholders: {sentence_start}, {left}
+#. placeholders: {sentence_start}, {soon_words}
 #. one sentence of a longer line
-msgid "{sentence_start} is coming down in your lane in {left} seconds."
-msgstr "{sentence_start} tombe dans ton couloir dans {left} secondes."
-
-#. placeholders: {sentence_start}, {left}, {step}
-msgid ""
-"{sentence_start} is coming down in your lane in {left} seconds. {step}"
+msgid "{sentence_start} is coming down in your lane {soon_words}."
 msgstr ""
-"{sentence_start} tombe dans ton couloir dans {left} secondes. {step}"
+
+#. placeholders: {sentence_start}, {soon_words}, {step}
+msgid "{sentence_start} is coming down in your lane {soon_words}. {step}"
+msgstr ""
 
 msgid "Your basket is full and you are at the cart: bank it now."
 msgstr ""
@@ -5257,18 +5320,14 @@ msgstr ""
 "Ton panier est plein. La charrette est à {lanes_phrase} à {to_cart}, au "
 "couloir {cart}."
 
-#. placeholders: {with_article}, {left}
-msgid "Stay here: {with_article} lands in your lane in {left} seconds."
+#. placeholders: {with_article}, {soon_words}
+msgid "Stay here: {with_article} lands in your lane {soon_words}."
 msgstr ""
-"Reste ici : {with_article} tombe dans ton couloir dans {left} secondes."
 
-#. placeholders: {way}, {with_article}, {lane}, {relative}, {left}
+#. placeholders: {way}, {with_article}, {lane}, {relative}, {soon_words}
 msgid ""
-"Move {way}: {with_article} lands in lane {lane}, {relative}, in {left} "
-"seconds."
+"Move {way}: {with_article} lands in lane {lane}, {relative}, {soon_words}."
 msgstr ""
-"Va à {way} : {with_article} tombe au couloir {lane}, {relative}, dans "
-"{left} secondes."
 
 #. placeholders: {lanes_phrase}, {to_cart}
 #. one sentence of a longer line
@@ -5317,6 +5376,16 @@ msgstr "1 œuf"
 #. placeholders: {n}
 msgid "{n} eggs"
 msgstr "{n} œufs"
+
+msgid "right away"
+msgstr ""
+
+msgid "in 1 second"
+msgstr ""
+
+#. placeholders: {n}
+msgid "in {n} seconds"
+msgstr ""
 
 #. placeholders: {sentence_start2}
 #. one sentence of a longer line
@@ -7036,6 +7105,10 @@ msgstr "Bilan. {join}"
 #. placeholders: {PLAY}
 msgid "{PLAY}, Village"
 msgstr "{PLAY}, Village"
+
+#. placeholders: {PLAY}, {name}
+msgid "{PLAY}, {name}, the easier peal"
+msgstr ""
 
 #. placeholders: {name}
 msgid "{name}, the easier peal"
@@ -11996,9 +12069,6 @@ msgid ""
 "H: before a dance, preview every step with its call; during a dance, name "
 "the next step, its key, and how many beats away it is."
 msgstr ""
-
-msgid "F2: stop speech."
-msgstr "F2 : couper la voix."
 
 msgid ""
 "Escape: pause the dance, with Resume, Settings, Help, Back to the title, "
@@ -22487,6 +22557,11 @@ msgstr "Tape mate : rien à faire là pour l'instant."
 msgid "nothing to do there just now."
 msgstr "rien à faire là pour l'instant."
 
+msgid ""
+"Up and Down choose a sound, Enter plays it, F1 explains it, Escape goes "
+"back."
+msgstr ""
+
 msgid "Return to the Fireside Patience title."
 msgstr "Revenir à l'écran titre de Fireside Patience."
 
@@ -23718,9 +23793,6 @@ msgstr "R : répéter la dernière phrase."
 
 msgid "Escape: pause."
 msgstr "Escape : pause."
-
-msgid "F1: help for this screen."
-msgstr "F1 : aide pour cet écran."
 
 msgid ""
 "On a controller, the d-pad steers, pedals and brakes, A hops, X sprints and "
@@ -39415,6 +39487,11 @@ msgid "Return to the Lantern Lake title."
 msgstr "Revenir à l'écran titre de Lantern Lake."
 
 msgid ""
+"Up and Down move through the sounds you need in play. Enter plays the "
+"chosen sound. F1 explains it. Escape goes back."
+msgstr ""
+
+msgid ""
 "Paddle a quiet lake at night and gather floating lanterns, each adding a "
 "note to the night's song."
 msgstr ""
@@ -47411,14 +47488,17 @@ msgstr "À toi, en attente de ton décompte."
 msgid "{seconds} since the go"
 msgstr "{seconds} depuis le départ"
 
-#. placeholders: {launches}, {n}, {clock}
-#. one sentence of a longer line
-msgid "Launched {launches} of {n}, {clock}."
-msgstr "{launches} lancées sur {n}, {clock}."
+#. placeholders: {launches}
+msgid "Launched {launches}"
+msgstr ""
 
-#. placeholders: {launches}, {n}, {clock}, {trim_end_matches}
-msgid "Launched {launches} of {n}, {clock}. {trim_end_matches} selected."
-msgstr "{launches} lancées sur {n}, {clock}. {trim_end_matches} choisi."
+#. placeholders: {launches}, {n}
+msgid "Launched {launches} of {n}"
+msgstr ""
+
+#. placeholders: {launched}, {clock}, {trim_end_matches}
+msgid "{launched}, {clock}. {trim_end_matches} selected."
+msgstr ""
 
 #. placeholders: {trim_end_matches}
 #. one sentence of a longer line
@@ -50395,11 +50475,9 @@ msgstr "{sentence_start2} tourne la visée à droite et {k2} à gauche."
 #. placeholders: {sentence_start3}
 #. one sentence of a longer line
 msgid ""
-"{sentence_start3} starts the swing, and again lets go at the top of the "
-"swing."
+"{sentence_start3} starts the swing, and pressing it again throws the ball "
+"at the top of the swing."
 msgstr ""
-"{sentence_start3} lance le balancier, et encore pour lâcher en haut du "
-"balancier."
 
 #. placeholders: {sentence_start4}, {k3}, {k4}, {keys_or_touch}
 #. one sentence of a longer line
@@ -50418,9 +50496,10 @@ msgstr "{sentence_start} et {k} déplacent d'une latte à gauche ou à droite."
 msgid ""
 "{sentence_start} and {k} step one board left or right. {sentence_start2} "
 "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
-"swing, and again lets go at the top of the swing. {sentence_start4} speaks "
-"the frame, pins and your line, twice for the score, {k3} repeats the last "
-"result, {k4} suggests a line, and {keys_or_touch}."
+"swing, and pressing it again throws the ball at the top of the swing. "
+"{sentence_start4} speaks the frame, pins and your line, twice for the "
+"score, {k3} repeats the last result, {k4} suggests a line, and "
+"{keys_or_touch}."
 msgstr ""
 
 msgid "Game over."
@@ -50576,13 +50655,13 @@ msgid "Mid swing."
 msgstr "En plein balancier."
 
 #. placeholders: {sentence_start}
-msgid "Mid swing. {sentence_start} lets go."
-msgstr "En plein balancier. {sentence_start} pour lâcher."
+msgid "Mid swing. {sentence_start} throws the ball."
+msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} lets go."
-msgstr "{sentence_start} pour lâcher."
+msgid "{sentence_start} throws the ball."
+msgstr ""
 
 msgid "The last ball is bowled."
 msgstr "La dernière boule est jouée."
@@ -50753,14 +50832,13 @@ msgid "Board {stand}, {aim_words}"
 msgstr "Latte {stand}, {aim_words}"
 
 #. placeholders: {sentence_start}
-msgid "Mid swing. {sentence_start} lets go at the top of the swing."
+msgid "Mid swing. {sentence_start} throws the ball at the top of the swing."
 msgstr ""
-"En plein balancier. {sentence_start} pour lâcher en haut du balancier."
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start} lets go at the top of the swing."
-msgstr "{sentence_start} pour lâcher en haut du balancier."
+msgid "{sentence_start} throws the ball at the top of the swing."
+msgstr ""
 
 msgid "Ball rolling."
 msgstr "La boule roule."
@@ -51460,7 +51538,18 @@ msgid "Traffic you join"
 msgstr "Le trafic à rejoindre"
 
 msgid ""
+"Move into the lane of friendly traffic or pickups before they reach you. "
+"Friendly traffic is safe to enter, and meeting it in its lane scores a "
+"clean pass instead of a crash."
+msgstr ""
+
+msgid ""
 "Move into the lane of friendly traffic or pickups before they reach you."
+msgstr ""
+
+msgid ""
+"Friendly traffic is safe to enter, and meeting it in its lane scores a "
+"clean pass instead of a crash."
 msgstr ""
 
 msgid ""
@@ -51535,6 +51624,129 @@ msgstr ""
 
 msgid ""
 "Drone: shoot it down with the rail gun, dodge it, or ram it with boost."
+msgstr ""
+
+msgid ""
+"Hunter drone: from the third sector, and on ambush corridors, some drones "
+"hunt. A hunter follows your lane, with a chirp from each lane it moves to. "
+"Just before it arrives it sounds a lock tone and stops. Shift out after the "
+"tone, ram it with boost, or shoot it. A shot after the lock tone always "
+"hits. Some hunters dodge a shot fired before the tone, moving one lane over "
+"with a thruster burst, and keep hunting. Hard lock stops the dodge."
+msgstr ""
+
+msgid ""
+"Hunter drone: from the third sector, and on ambush corridors, some drones "
+"hunt."
+msgstr ""
+
+msgid "A hunter follows your lane, with a chirp from each lane it moves to."
+msgstr ""
+
+msgid "Shift out after the tone, ram it with boost, or shoot it."
+msgstr ""
+
+msgid "A shot after the lock tone always hits."
+msgstr ""
+
+msgid ""
+"Some hunters dodge a shot fired before the tone, moving one lane over with "
+"a thruster burst, and keep hunting."
+msgstr ""
+
+msgid "Hard lock stops the dodge."
+msgstr ""
+
+msgid ""
+"Crossing traffic: from the third sector, traffic sweeps across all three "
+"lanes, one after another, gliding from its side. It only hits you in the "
+"lane it is passing, so be out of each lane as it passes, or step in behind "
+"it once it has passed yours. A slowdown pulse lets it clear the rail. Boost "
+"does not help."
+msgstr ""
+
+msgid ""
+"Crossing traffic: from the third sector, traffic sweeps across all three "
+"lanes, one after another, gliding from its side."
+msgstr ""
+
+msgid ""
+"It only hits you in the lane it is passing, so be out of each lane as it "
+"passes, or step in behind it once it has passed yours."
+msgstr ""
+
+msgid "A slowdown pulse lets it clear the rail."
+msgstr ""
+
+msgid ""
+"The Interceptor: Security's chase craft ends every Security intercept "
+"sector, a cold start's last sector, and every fifth sector of the endless "
+"rail. It sits behind you in a lane, its engine muffled, and follows your "
+"shifts a beat late. When it locks your lane, rising beeps play: shift out "
+"before they end. When its engine surges, shift out of its lane and it "
+"shoots past you. Once it is ahead, its engine turns clear and the rail gun "
+"always locks on it. Two hits bring it down. A slowdown pulse forces it "
+"ahead at any time. If the sector ends first, it breaks off."
+msgstr ""
+
+msgid ""
+"The Interceptor: Security's chase craft ends every Security intercept "
+"sector, a cold start's last sector, and every fifth sector of the endless "
+"rail."
+msgstr ""
+
+msgid ""
+"It sits behind you in a lane, its engine muffled, and follows your shifts a "
+"beat late."
+msgstr ""
+
+msgid ""
+"Once it is ahead, its engine turns clear and the rail gun always locks on "
+"it."
+msgstr ""
+
+msgid "Two hits bring it down."
+msgstr ""
+
+msgid "A slowdown pulse forces it ahead at any time."
+msgstr ""
+
+msgid "If the sector ends first, it breaks off."
+msgstr ""
+
+msgid ""
+"Bends: from the second sector of a built route, the rail bends left or "
+"right. A tone from the bend's side and a call-out warn of each one. Halfway "
+"round, your skimmer slides one lane to the outside, and in the outside lane "
+"already you scrape the wall, which counts as a hit. Move to the inside "
+"first, or boost at the bend's middle to hold your lane. While the rail "
+"bends, arrivals far ahead sound from the inside, then swing into their "
+"lanes. The challenge corridor and the guided run stay straight."
+msgstr ""
+
+msgid ""
+"Bends: from the second sector of a built route, the rail bends left or "
+"right."
+msgstr ""
+
+msgid "A tone from the bend's side and a call-out warn of each one."
+msgstr ""
+
+msgid ""
+"Halfway round, your skimmer slides one lane to the outside, and in the "
+"outside lane already you scrape the wall, which counts as a hit."
+msgstr ""
+
+msgid ""
+"Move to the inside first, or boost at the bend's middle to hold your lane."
+msgstr ""
+
+msgid ""
+"While the rail bends, arrivals far ahead sound from the inside, then swing "
+"into their lanes."
+msgstr ""
+
+msgid "The challenge corridor and the guided run stay straight."
 msgstr ""
 
 msgid ""
@@ -52212,17 +52424,33 @@ msgid "Unlock it in the workshop from rank 3."
 msgstr ""
 
 msgid ""
+"Security intercept: no flow traffic and no pickups, hunter drones in pairs, "
+"heavy blockers two abreast, and the Interceptor at the end, paying two and "
+"a half times the bonus. It opens with Security's last log, and every cold "
+"start offers it."
+msgstr ""
+
+msgid ""
+"Security intercept: no flow traffic and no pickups, hunter drones in pairs, "
+"heavy blockers two abreast, and the Interceptor at the end, paying two and "
+"a half times the bonus."
+msgstr ""
+
+msgid "It opens with Security's last log, and every cold start offers it."
+msgstr ""
+
+msgid ""
 "Upgrades stay fitted for the rest of the run: shield plating, boost coils, "
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
 "unlock four extra upgrades for every run's pool. Reach sector 4 for Hard "
-"lock, which extends your rail gun lock window. Reach sector 7 for Scrap "
-"mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold "
-"start for the Dead man's switch, which saves you from one hull breach per "
-"run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 "
-"clean plays instead of 4. Pilot progress lists them all. Tap during an "
-"intermission to check your skimmer, or flick right with two fingers for "
-"advice."
+"lock, which extends your rail gun lock window and stops hunter drones "
+"dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and "
+"salvage mends 2 hull. Finish a cold start for the Dead man's switch, which "
+"saves you from one hull breach per run at 20 hull. Finish three for Hot "
+"chain, raising your multiplier every 3 clean plays instead of 4. Pilot "
+"progress lists them all. Tap during an intermission to check your skimmer, "
+"or flick right with two fingers for advice."
 msgstr ""
 
 msgid ""
@@ -52235,7 +52463,8 @@ msgid "Cold starts unlock four extra upgrades for every run's pool."
 msgstr ""
 
 msgid ""
-"Reach sector 4 for Hard lock, which extends your rail gun lock window."
+"Reach sector 4 for Hard lock, which extends your rail gun lock window and "
+"stops hunter drones dodging."
 msgstr ""
 
 msgid ""
@@ -52269,12 +52498,13 @@ msgid ""
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
 "unlock four extra upgrades for every run's pool. Reach sector 4 for Hard "
-"lock, which extends your rail gun lock window. Reach sector 7 for Scrap "
-"mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold "
-"start for the Dead man's switch, which saves you from one hull breach per "
-"run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 "
-"clean plays instead of 4. Pilot progress lists them all. Press S during an "
-"intermission to check your skimmer, or H for advice."
+"lock, which extends your rail gun lock window and stops hunter drones "
+"dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and "
+"salvage mends 2 hull. Finish a cold start for the Dead man's switch, which "
+"saves you from one hull breach per run at 20 hull. Finish three for Hot "
+"chain, raising your multiplier every 3 clean plays instead of 4. Pilot "
+"progress lists them all. Press S during an intermission to check your "
+"skimmer, or H for advice."
 msgstr ""
 
 msgid ""
@@ -52379,13 +52609,14 @@ msgid ""
 "reach extraction, while later ones open one per run as you gather intel "
 "fragments. Each side strand unlocks one log per run from a specific style "
 "of play: the unions from salvage stretches, the hunters from standard "
-"rushes, security from ambush corridors, the weather service from the storm "
-"rail, the signal from data relays, the Black box from lost runs, the deep "
-"rail from endless rail depth, the hangar from your own record, and Origin "
-"from extractions after finishing the data core. The Blackout Convoy event "
-"log opens once you complete a monthly Black Sky event. Logs found mid-run "
-"pause the rail while they play; the rest appear at the debrief and in the "
-"archive on the title menu, where every strand explains how it unlocks."
+"rushes, security from ambush corridors, the intercept from Security "
+"intercept and the Interceptor, the weather service from the storm rail, the "
+"signal from data relays, the Black box from lost runs, the deep rail from "
+"endless rail depth, the hangar from your own record, and Origin from "
+"extractions after finishing the data core. The Blackout Convoy event log "
+"opens once you complete a monthly Black Sky event. Logs found mid-run pause "
+"the rail while they play; the rest appear at the debrief and in the archive "
+"on the title menu, where every strand explains how it unlocks."
 msgstr ""
 
 msgid "The story archive is grouped into strands."
@@ -52400,10 +52631,11 @@ msgstr ""
 msgid ""
 "Each side strand unlocks one log per run from a specific style of play: the "
 "unions from salvage stretches, the hunters from standard rushes, security "
-"from ambush corridors, the weather service from the storm rail, the signal "
-"from data relays, the Black box from lost runs, the deep rail from endless "
-"rail depth, the hangar from your own record, and Origin from extractions "
-"after finishing the data core."
+"from ambush corridors, the intercept from Security intercept and the "
+"Interceptor, the weather service from the storm rail, the signal from data "
+"relays, the Black box from lost runs, the deep rail from endless rail "
+"depth, the hangar from your own record, and Origin from extractions after "
+"finishing the data core."
 msgstr ""
 
 msgid ""
@@ -52666,6 +52898,13 @@ msgstr ""
 "F1 : l'aide de l'écran actuel. Pendant une partie, il met le rail en pause "
 "et lit les commandes page par page. F2 coupe la voix."
 
+#. placeholders: {side}
+msgid "Bend {side}."
+msgstr ""
+
+msgid "Wall scrape."
+msgstr ""
+
 msgid "Blackout Convoy"
 msgstr ""
 
@@ -52787,6 +53026,25 @@ msgstr ""
 msgid "Opening the Neon Rail challenge."
 msgstr "Ouverture du défi de Neon Rail."
 
+msgid "behind"
+msgstr ""
+
+#. placeholders: {place}, {name}
+msgid "Interceptor {place}, {name}."
+msgstr ""
+
+msgid "Hit by the Interceptor."
+msgstr ""
+
+msgid "Rammed."
+msgstr ""
+
+msgid "Interceptor down."
+msgstr ""
+
+msgid "Armor hit."
+msgstr ""
+
 msgid "Lane shift"
 msgstr "Changement de couloir"
 
@@ -52864,6 +53122,119 @@ msgstr ""
 
 msgid "Drone"
 msgstr "Drone"
+
+msgid ""
+"A drone that follows your lane, then locks on just before it arrives. Shift "
+"out after its lock tone, boost through it, or fire the rail gun."
+msgstr ""
+
+msgid "Hunter drone"
+msgstr ""
+
+msgid "A hunter drone moved one lane, toward you."
+msgstr ""
+
+msgid "Hunter shift"
+msgstr ""
+
+msgid ""
+"A hunter drone locked on and stops following. Shift out now, or fire: a "
+"shot after the lock tone always hits."
+msgstr ""
+
+msgid "Lock tone"
+msgstr ""
+
+msgid ""
+"A hunter drone dodged your shot and moved one lane over. It keeps hunting."
+msgstr ""
+
+msgid "Hunter sidestep"
+msgstr ""
+
+msgid "Crossing traffic"
+msgstr ""
+
+msgid ""
+"Traffic sweeping across all three lanes, one after another. Be out of each "
+"lane as it passes, or step in behind it. A slowdown pulse lets it clear the "
+"rail."
+msgstr ""
+
+msgid "Interceptor behind"
+msgstr ""
+
+msgid ""
+"Security's chase craft, behind you in a lane. It follows your shifts a beat "
+"late."
+msgstr ""
+
+msgid "Interceptor lock"
+msgstr ""
+
+msgid "The Interceptor locks on your lane. Shift out before the beeps end."
+msgstr ""
+
+msgid "Interceptor surge"
+msgstr ""
+
+msgid ""
+"The Interceptor surges to ram you. Shift out of its lane and it shoots past."
+msgstr ""
+
+msgid "Interceptor ahead"
+msgstr ""
+
+msgid ""
+"The Interceptor is ahead of you. Fire now: the rail gun always locks on it."
+msgstr ""
+
+msgid "Interceptor armor hit"
+msgstr ""
+
+msgid "Your shot hit the Interceptor. It drops back behind you."
+msgstr ""
+
+msgid "Interceptor down"
+msgstr ""
+
+msgid "The Interceptor is destroyed."
+msgstr ""
+
+msgid "Interceptor gone"
+msgstr ""
+
+msgid "The sector ended and the Interceptor broke off."
+msgstr ""
+
+msgid "Bend ahead"
+msgstr ""
+
+msgid ""
+"The rail bends soon, toward the side this tone comes from. Move to the "
+"inside lane, or boost at the bend's middle."
+msgstr ""
+
+msgid "Outside rail"
+msgstr ""
+
+msgid ""
+"You are in a bend. The rail sings on the outside, the side you slide toward."
+msgstr ""
+
+msgid "Bend slide"
+msgstr ""
+
+msgid "Halfway round the bend, your skimmer slid one lane outward."
+msgstr ""
+
+msgid "Wall scrape"
+msgstr ""
+
+msgid ""
+"You were in the outside lane at the bend's middle and scraped the wall. It "
+"counts as a hit."
+msgstr ""
 
 msgid ""
 "A barrier across all three lanes. Boost on the bright chime to breach it."
@@ -53061,6 +53432,12 @@ msgstr "Bouclier"
 
 msgid "Shield plating absorbed a hit."
 msgstr "Le blindage de bouclier a absorbé un choc."
+
+msgid "Strained engine"
+msgstr ""
+
+msgid "Your hull is under a third. The engine rattles until you repair it."
+msgstr ""
 
 msgid "Four clean plays in a row raised the score multiplier."
 msgstr "Quatre actions propres d'affilée ont augmenté le multiplicateur."
@@ -54170,6 +54547,12 @@ msgstr "débris"
 msgid "drone"
 msgstr "drone"
 
+msgid "hunter drone"
+msgstr ""
+
+msgid "crossing traffic"
+msgstr ""
+
 msgid "full blockade"
 msgstr "barrage complet"
 
@@ -54201,6 +54584,14 @@ msgstr "Débris {l}."
 #. placeholders: {l}
 msgid "Drone {l}."
 msgstr "Drone {l}."
+
+#. placeholders: {l}
+msgid "Hunter {l}."
+msgstr ""
+
+#. placeholders: {l}
+msgid "Crossing from {l}."
+msgstr ""
 
 msgid "Full blockade. Boost just before it hits."
 msgstr "Barrage complet. Booste juste avant l'impact."
@@ -54260,6 +54651,158 @@ msgstr "Véhicule instable {l}."
 msgid "Unstable vehicle {l}. Clear the lane."
 msgstr "Véhicule instable {l}. Libère le couloir."
 
+#. one sentence of a longer line
+msgid "A shot after the tone always hits."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Hunter drone."
+msgstr ""
+
+#. placeholders: {fire}
+msgid ""
+"Hunter drone. It follows your lane: a chirp from each lane it moves to. "
+"Just before it arrives it sounds a lock tone and stops. Shift out after the "
+"tone, boost through it, or fire with {fire}. A shot after the tone always "
+"hits. Some hunters dodge a shot fired before it."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It follows your lane: a chirp from each lane it moves to."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Just before it arrives it sounds a lock tone and stops."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out after the tone, boost through it, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Some hunters dodge a shot fired before it."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Be out of each lane as it passes, or step in behind it once it has passed "
+"yours."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Boost does not help."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Crossing traffic."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid ""
+"Crossing traffic. It sweeps across all three lanes, one after another, and "
+"you hear it glide across. Be out of each lane as it passes, or step in "
+"behind it once it has passed yours. {sentence_start} lets it clear the "
+"rail. Boost does not help."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"It sweeps across all three lanes, one after another, and you hear it glide "
+"across."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} lets it clear the rail."
+msgstr ""
+
+msgid "Interceptor"
+msgstr ""
+
+msgid "Bend"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A bend."
+msgstr ""
+
+#. placeholders: {boost}
+msgid ""
+"A bend. A tone and a call-out warn of it from its side. Halfway round, your "
+"skimmer slides one lane to the outside. In the outside lane already, you "
+"scrape the wall, which counts as a hit. Move to the inside before the bend, "
+"or boost with {boost} at its middle to hold your lane. While it bends, "
+"arrivals far ahead sound from the inside, then swing into their lanes."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A tone and a call-out warn of it from its side."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Halfway round, your skimmer slides one lane to the outside."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"In the outside lane already, you scrape the wall, which counts as a hit."
+msgstr ""
+
+#. placeholders: {boost}
+#. one sentence of a longer line
+msgid ""
+"Move to the inside before the bend, or boost with {boost} at its middle to "
+"hold your lane."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"While it bends, arrivals far ahead sound from the inside, then swing into "
+"their lanes."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It sits behind you in a lane, and you hear its muffled engine there."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It takes 2 hits."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Once it is ahead, its engine turns clear: fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The Interceptor."
+msgstr ""
+
+#. placeholders: {fire}, {sentence_start}
+msgid ""
+"The Interceptor. It sits behind you in a lane, and you hear its muffled "
+"engine there. When it locks your lane, rising beeps play: shift out before "
+"they end. When its engine surges, shift out of its lane and it shoots past "
+"you. Once it is ahead, its engine turns clear: fire with {fire}. It takes 2 "
+"hits. {sentence_start} forces it ahead at any time."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"When it locks your lane, rising beeps play: shift out before they end."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"When its engine surges, shift out of its lane and it shoots past you."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} forces it ahead at any time."
+msgstr ""
+
 msgid "Run abandoned."
 msgstr "Partie abandonnée."
 
@@ -54293,6 +54836,9 @@ msgstr "Sprint d'extraction"
 msgid "Evacuation convoy"
 msgstr "Convoi d'évacuation"
 
+msgid "Security intercept"
+msgstr ""
+
 msgid "scripted"
 msgstr ""
 
@@ -54312,6 +54858,9 @@ msgid "extraction"
 msgstr ""
 
 msgid "convoy"
+msgstr ""
+
+msgid "intercept"
 msgstr ""
 
 msgid "The fixed corridor."
@@ -54360,6 +54909,11 @@ msgid ""
 msgstr ""
 "Les trains d'évacuation roulent en trafic prioritaire parmi chasseurs et "
 "débris. Bonus de secteur une fois et quart."
+
+msgid ""
+"No flow and no pickups. Hunters in pairs, then the Interceptor. Sector "
+"bonus two and a half times."
+msgstr ""
 
 msgid ""
 "Lighter traffic, mostly flow and priority. Recovers a radio fragment."
@@ -54501,8 +55055,8 @@ msgstr "Esquiver les dangers rapporte double."
 msgid "Every stress gain is a quarter smaller."
 msgstr "Chaque hausse de stress est un quart plus faible."
 
-msgid "The rail gun locks half a second sooner."
-msgstr "Le canon à rail verrouille une demi-seconde plus tôt."
+msgid "The rail gun locks half a second sooner, and hunters cannot dodge."
+msgstr ""
 
 msgid "Repairs also ease 10 stress. Salvage also restores 2 hull."
 msgstr ""
@@ -54570,6 +55124,9 @@ msgstr " Fragment de renseignement récupéré du relais."
 msgid " 2 intel fragments recovered from the relay."
 msgstr " 2 fragments de renseignement récupérés du relais."
 
+msgid "Crossing traffic hit."
+msgstr ""
+
 #. placeholders: {name}
 #. one sentence of a longer line
 msgid "Evacuation train {name}."
@@ -54598,6 +55155,12 @@ msgstr "Percussion au boost."
 
 msgid "Drone hit."
 msgstr "Drone touché."
+
+msgid "Hunter hit."
+msgstr ""
+
+msgid "Crossing eased past."
+msgstr ""
 
 msgid "Blockade breached."
 msgstr "Barrage percé."
@@ -54814,6 +55377,9 @@ msgstr "Pas de verrouillage. Tire quand il approche."
 msgid "No lock."
 msgstr "Pas de verrouillage."
 
+msgid "Hunter dodged."
+msgstr ""
+
 #. placeholders: {name}
 msgid "Threat cleared {name}."
 msgstr "Menace éliminée {name}."
@@ -54877,6 +55443,10 @@ msgid ""
 msgstr ""
 "Couloir {sentence}. Coque {hull} sur {max_hull}. Stress {stress} sur "
 "{MAX_STRESS}, {text}."
+
+#. placeholders: {side}, {first}
+msgid "Bend {side}. {first}"
+msgstr ""
 
 msgid "Boost offline."
 msgstr "Boost hors ligne."
@@ -54944,6 +55514,59 @@ msgstr "{seconds} avant la fin du secteur."
 msgid "Score {score}, multiplier {multiplier}."
 msgstr "Score {score}, multiplicateur {multiplier}."
 
+#. placeholders: {side}, {out}
+#. one sentence of a longer line
+msgid "Bend {side}: you slide {out} at its middle."
+msgstr ""
+
+#. placeholders: {side}, {out}, {sentence_start}
+msgid ""
+"Bend {side}: you slide {out} at its middle. {sentence_start} holds your "
+"lane."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} holds your lane."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Fire now with {fire}."
+msgstr ""
+
+#. placeholders: {status}, {fire}
+msgid "{status} Fire now with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Shift out of its lane."
+msgstr ""
+
+#. placeholders: {status}
+msgid "{status} Shift out of its lane."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Shift out when it locks or surges."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} forces it ahead."
+msgstr ""
+
+#. placeholders: {status}
+#. one sentence of a longer line
+msgid "{status} Shift out when it locks or surges."
+msgstr ""
+
+#. placeholders: {status}, {sentence_start}
+msgid ""
+"{status} Shift out when it locks or surges. {sentence_start} forces it "
+"ahead."
+msgstr ""
+
 msgid "Corridor clear for now."
 msgstr "Couloir dégagé pour l'instant."
 
@@ -54961,6 +55584,14 @@ msgstr "Couloir dégagé."
 
 msgid "Evacuation train"
 msgstr "Train d'évacuation"
+
+#. placeholders: {else}
+msgid "from the {else}"
+msgstr ""
+
+#. placeholders: {name}
+msgid "passing the {name} lane"
+msgstr ""
 
 msgid "across all lanes"
 msgstr "sur tous les couloirs"
@@ -54998,6 +55629,39 @@ msgstr "Écarte-toi avec {left} ou {right}. Le boost est hors ligne."
 msgid "Shift out, or fire the rail gun with {fire} inside its last second."
 msgstr ""
 "Écarte-toi, ou tire au canon à rail avec {fire} dans sa dernière seconde."
+
+#. one sentence of a longer line
+msgid "Locked on."
+msgstr ""
+
+#. placeholders: {fire}
+msgid "Locked on. Shift out now, or fire with {fire}."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out now, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It follows your lane."
+msgstr ""
+
+#. placeholders: {fire}
+msgid ""
+"It follows your lane. Shift out after its lock tone, or fire with {fire} "
+"once it locks."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out after its lock tone, or fire with {fire} once it locks."
+msgstr ""
+
+#. placeholders: {slowdown}
+msgid ""
+"Step in behind it once it passes your lane, or pulse with {slowdown}."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "You cannot dodge it."
@@ -55909,6 +56573,13 @@ msgstr ""
 "Les portes de partition sont ouvertes quatre-vingt-dix secondes. Fais "
 "passer les trains."
 
+msgid "Security has cleared the rail for you. Hunters in pairs."
+msgstr ""
+
+msgid ""
+"Operator Nine's own sector. The traffic is gone, and the drones are not."
+msgstr ""
+
 msgid "The corridor."
 msgstr "Le couloir."
 
@@ -55920,6 +56591,9 @@ msgstr "Secteur {index}."
 #. placeholders: {index}, {name}
 msgid "Sector {index}. {name}"
 msgstr "Secteur {index}. {name}"
+
+msgid " The Interceptor waits at the end."
+msgstr ""
 
 msgid "Stolen Skimmer"
 msgstr "Le glisseur volé"
@@ -56143,9 +56817,16 @@ msgstr ""
 "Termine une fois le rail de tempête. Demande les Cartes des tempêtes, sauf "
 "en départ à froid."
 
+msgid "Clear Security intercept once. It opens with Security's last report."
+msgstr ""
+
 #. placeholders: {name}
 msgid "Clear the {name} once."
 msgstr "Termine une fois : {name}."
+
+#. placeholders: {n}
+msgid "Clear Security intercept {n} times."
+msgstr ""
 
 #. placeholders: {name}, {n}
 msgid "Clear the {name} {n} times."
@@ -56192,6 +56873,13 @@ msgid "Recover all 12 data core logs, then reach extraction {n} more times."
 msgstr ""
 "Récupère les 12 journaux du noyau de données, puis atteins l'extraction {n} "
 "fois de plus."
+
+msgid "Shoot down the Interceptor."
+msgstr ""
+
+#. placeholders: {n}
+msgid "Shoot down the Interceptor {n} times."
+msgstr ""
 
 msgid ""
 "Story. You are a rogue courier-pilot in a stolen combat skimmer. Black Sky "
@@ -56602,6 +57290,79 @@ msgstr ""
 "que ce bureau valide chaque mois. Toutes correspondent. Une demande de "
 "confirmation a été déposée avant la sortie 42, et aucune réponse n'est "
 "arrivée."
+
+msgid "Intercept"
+msgstr ""
+
+msgid ""
+"Operator Nine's reports from Security intercept, where the desk flies its "
+"own craft."
+msgstr ""
+
+msgid "Rail Cleared"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 43: The eastern artery was emptied of traffic for "
+"this sortie, at this desk's request. No hauler and no commuter was within 2 "
+"kilometres of the core. The Interceptor was flown from this desk, not from "
+"the rack."
+msgstr ""
+
+msgid ""
+"The request for confirmation filed before sortie 42 has still not been "
+"answered. Until it is, no round from this desk lands near a carriage of "
+"people. The rail was cleared so that nothing on it could be called a "
+"mistake."
+msgstr ""
+
+msgid "Craft Lost"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 44: The Interceptor was lost to the skimmer's rail "
+"gun at the end of the cleared artery. For 2 seconds before the round, its "
+"camera held the skimmer's cockpit. 1 pilot, no transit code, hands steady "
+"on the stick."
+msgstr ""
+
+msgid ""
+"A replacement craft was on the rack within the hour, signed out to this "
+"desk before this desk asked for one. The signature on the order is the one "
+"from the evacuation schedule. Whoever signs both expects this desk to keep "
+"flying."
+msgstr ""
+
+msgid "This Desk's Code"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 47: The evacuation schedules this desk clears each "
+"month were pulled for the last 2 years. Every one carries this desk's code "
+"beside the signature. This desk has never cleared a schedule it was shown."
+msgstr ""
+
+msgid ""
+"So the record says Operator Nine approved every train that left the eastern "
+"districts, and every pardon that came with it. If the core is destroyed, "
+"that record is the only one left. Sortie 48 is scheduled for tonight."
+msgstr ""
+
+msgid "Sortie 50"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 50: The artery is cleared as usual, and the "
+"Interceptor stays on its rack. This report goes out on the hunt channel "
+"instead of the desk line, unsigned. Sable will know whose it is."
+msgstr ""
+
+msgid ""
+"This desk's code is now on a schedule for a train out of the eastern "
+"districts, departing at the next stand down. No other operator has been "
+"named for this desk. The core keeps the only copy of the truth, so do not "
+"let them take it."
+msgstr ""
 
 msgid "Weather service"
 msgstr "Service météo"
@@ -58697,10 +59458,6 @@ msgstr "{a} cases à droite et {b} en bas"
 msgid "{w} seconds"
 msgstr "{w} secondes"
 
-#. placeholders: {w}, {p}
-msgid "{w}.{p} seconds"
-msgstr "{w},{p} secondes"
-
 msgid "a juicy chew"
 msgstr "une mastication juteuse"
 
@@ -59285,8 +60042,8 @@ msgstr ""
 msgid ""
 "Your score is your banked night total, and players tied for first share the "
 "win. Records tracks your best night, how many nights you have won, and the "
-"longest stay, meaning the most rolls anyone stayed seated through in a "
-"single landing."
+"longest stay, meaning the most rolls you stayed seated through in a single "
+"landing."
 msgstr ""
 
 msgid ""
@@ -59296,8 +60053,8 @@ msgstr ""
 
 msgid ""
 "Records tracks your best night, how many nights you have won, and the "
-"longest stay, meaning the most rolls anyone stayed seated through in a "
-"single landing."
+"longest stay, meaning the most rolls you stayed seated through in a single "
+"landing."
 msgstr ""
 
 msgid ""
@@ -62422,10 +63179,8 @@ msgstr ""
 
 msgid ""
 "Up and Down move through the sounds you need in play. Enter plays the "
-"selected sound. Escape goes back."
+"selected sound. F1 explains it. Escape goes back."
 msgstr ""
-"Up et Down parcourent les sons utiles en jeu. Enter joue le son choisi. "
-"Escape revient."
 
 msgid ""
 "Grow a rooftop garden of plants that bloom into layers of music, cross new "
@@ -64126,13 +64881,30 @@ msgstr "Trouver le numéro d'une roue"
 
 msgid ""
 "Every safe has between two and five wheels, and each wheel has its own "
-"secret number. Turn the dial and pay attention to the tumbler-clunk cue, "
-"which marks the right number right after the dial click. When you land on "
-"it, Space sets the wheel and moves you to the next one."
+"secret number. Turn the dial until the tumbler drops into place right after "
+"the dial click. When you land on it, Space sets the wheel and moves you to "
+"the next one."
+msgstr ""
+
+msgid ""
+"Turn the dial until the tumbler drops into place right after the dial click."
 msgstr ""
 
 msgid ""
 "When you land on it, Space sets the wheel and moves you to the next one."
+msgstr ""
+
+msgid ""
+"If the tumbler drops during a spin of ten, the secret number is either the "
+"number you landed on or one of the nine you just passed. Step back one "
+"number at a time until it drops again, then set it. Under the direction "
+"rule, from the jeweller's safe on, spin back ten instead and step forward "
+"in the required direction."
+msgstr ""
+
+msgid ""
+"If the tumbler drops during a spin of ten, the secret number is either the "
+"number you landed on or one of the nine you just passed."
 msgstr ""
 
 msgid "Wrong sets and strikes"
@@ -64212,9 +64984,9 @@ msgstr "Fausses encoches"
 
 msgid ""
 "From the pawnbroker's safe on, wheels include false gates at wrong numbers. "
-"Ignore the false-gate cue and only set the wheel on the real tumbler-clunk "
-"cue. If you want to get used to telling them apart, Sound check plays both "
-"cues."
+"Ignore a false gate and only set the wheel when the real tumbler drops into "
+"place. If you want to get used to telling them apart, Sound check plays "
+"both cues."
 msgstr ""
 
 msgid ""
@@ -64222,8 +64994,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Ignore the false-gate cue and only set the wheel on the real tumbler-clunk "
-"cue."
+"Ignore a false gate and only set the wheel when the real tumbler drops into "
+"place."
 msgstr ""
 
 msgid ""
@@ -66687,8 +67459,16 @@ msgstr ""
 msgid "Click and clunk"
 msgstr "Clic et bruit sourd"
 
+msgid ""
+"Dial click together with the tumbler dropping into place on the right "
+"number."
+msgstr ""
+
 msgid "Quiet clunk"
 msgstr "Bruit sourd discret"
+
+msgid "The quieter tumbler drop on the hardest safes."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Each number is one click."
@@ -68248,8 +69028,9 @@ msgstr ""
 msgid ""
 "Different teas want different water temperatures. Green and white teas like "
 "around 75 or 80 degrees, oolongs and roasted teas like about 90, and black "
-"teas and herbs want 100 degrees. S reads the current temperature alongside "
-"what the tea wants, and Tab checks the kettle up close."
+"teas and herbs want 100 degrees. These are in Celsius; set Units to US in "
+"Settings to hear Fahrenheit. S reads the current temperature alongside what "
+"the tea wants, and Tab checks the kettle up close."
 msgstr ""
 
 msgid "Different teas want different water temperatures."
@@ -68258,6 +69039,10 @@ msgstr ""
 msgid ""
 "Green and white teas like around 75 or 80 degrees, oolongs and roasted teas "
 "like about 90, and black teas and herbs want 100 degrees."
+msgstr ""
+
+msgid ""
+"These are in Celsius; set Units to US in Settings to hear Fahrenheit."
 msgstr ""
 
 msgid ""
@@ -68303,10 +69088,10 @@ msgid ""
 "Your guest takes a sip and tells you how it turned out: perfect, lovely, "
 "pleasant, or kind. Every cup scores up to 100 points. Picking a tea that "
 "matches the guest's taste matters most, followed by water within 3 degrees "
-"of the target and a steep within 1 second. A matching cup adds a small "
-"bonus, and 90 or higher makes a perfect cup. Whenever a cup falls short of "
-"perfect, the guest mentions the one change that would help most, like \"A "
-"little strong\" or \"It wanted hotter water.\""
+"Celsius of the target and a steep within 1 second. A matching cup adds a "
+"small bonus, and 90 or higher makes a perfect cup. Whenever a cup falls "
+"short of perfect, the guest mentions the one change that would help most, "
+"like \"A little strong\" or \"It wanted hotter water.\""
 msgstr ""
 
 msgid ""
@@ -68319,7 +69104,7 @@ msgstr ""
 
 msgid ""
 "Picking a tea that matches the guest's taste matters most, followed by "
-"water within 3 degrees of the target and a steep within 1 second."
+"water within 3 degrees Celsius of the target and a steep within 1 second."
 msgstr ""
 
 msgid ""
@@ -69696,14 +70481,14 @@ msgstr " {sentence_start} dit la chaleur que veut ce thé."
 msgid "Kettle on."
 msgstr "Bouilloire allumée."
 
-#. placeholders: {at}
+#. placeholders: {degrees}
 #. one sentence of a longer line
-msgid "Poured at {at} degrees."
-msgstr "Versé à {at} degrés."
+msgid "Poured at {degrees}."
+msgstr ""
 
-#. placeholders: {at}
-msgid "Poured at {at} degrees. Steeping."
-msgstr "Versé à {at} degrés. Infusion."
+#. placeholders: {degrees}
+msgid "Poured at {degrees}. Steeping."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Steeping."
@@ -69764,20 +70549,17 @@ msgstr " Un mot sur la soucoupe : {note}"
 msgid "A {word} cup, {points} points."
 msgstr "Une tasse {word}, {points} points."
 
-#. placeholders: {word}, {points}, {heat}, {name}, {heat2}, {seconds_words}, {steep}, {sentence_start}
+#. placeholders: {word}, {points}, {heat}, {name}, {from_celsius}, {seconds_words}, {steep}, {sentence_start}
 msgid ""
-"A {word} cup, {points} points. Poured at {heat} degrees, {name} wants "
-"{heat2}. Steeped {seconds_words}, it likes {steep}. {sentence_start} brews "
-"another."
+"A {word} cup, {points} points. Poured at {heat}, {name} wants "
+"{from_celsius}. Steeped {seconds_words}, it likes {steep}. {sentence_start} "
+"brews another."
 msgstr ""
-"Une tasse {word}, {points} points. Versé à {heat} degrés, {name} en veut "
-"{heat2}. Infusé {seconds_words}, il aime {steep}. {sentence_start} en "
-"prépare un autre."
 
-#. placeholders: {heat}, {name}, {heat2}
+#. placeholders: {heat}, {name}, {from_celsius}
 #. one sentence of a longer line
-msgid "Poured at {heat} degrees, {name} wants {heat2}."
-msgstr "Versé à {heat} degrés, {name} en veut {heat2}."
+msgid "Poured at {heat}, {name} wants {from_celsius}."
+msgstr ""
 
 #. placeholders: {seconds_words}, {steep}
 #. one sentence of a longer line
@@ -69905,12 +70687,12 @@ msgid "kettle cold"
 msgstr "bouilloire froide"
 
 #. placeholders: {degrees}
-msgid "it wants {degrees} degrees"
-msgstr "il veut {degrees} degrés"
+msgid "it wants {degrees}"
+msgstr ""
 
-#. placeholders: {degrees}, {words}
-msgid "kettle at {degrees} degrees, {words}"
-msgstr "bouilloire à {degrees} degrés, {words}"
+#. placeholders: {temp_words}, {words}
+msgid "kettle at {temp_words}, {words}"
+msgstr ""
 
 #. placeholders: {name}, {heat_words}
 msgid "{name} wants {heat_words}"
@@ -70017,9 +70799,9 @@ msgstr "Un client vient au comptoir."
 msgid "{about} {needs} It tastes {join}."
 msgstr "{about} {needs} Goût : {join}."
 
-#. placeholders: {words}, {degrees}
-msgid "The kettle: {words}, {degrees} degrees."
-msgstr "La bouilloire : {words}, {degrees} degrés."
+#. placeholders: {words}, {temp_words}
+msgid "The kettle: {words}, {temp_words}."
+msgstr ""
 
 #. placeholders: {strength_words}, {secs}
 msgid "You breathe in the steam: {strength_words}, {secs}."
@@ -70317,17 +71099,21 @@ msgstr "l'ébullition, avec un doux sifflet"
 msgid "Quiet."
 msgstr "Silence."
 
-msgid "Low rumble, about 40 degrees."
-msgstr "Grondement sourd, environ 40 degrés."
+#. placeholders: {about}
+msgid "Low rumble, about {about}."
+msgstr ""
 
-msgid "Small bubbles, about 65 degrees."
-msgstr "Petites bulles, environ 65 degrés."
+#. placeholders: {about}
+msgid "Small bubbles, about {about}."
+msgstr ""
 
-msgid "Soft hiss, about 80 degrees."
-msgstr "Léger sifflement, environ 80 degrés."
+#. placeholders: {about}
+msgid "Soft hiss, about {about}."
+msgstr ""
 
-msgid "Rolling hiss, about 92 degrees."
-msgstr "Sifflement roulant, environ 92 degrés."
+#. placeholders: {about}
+msgid "Rolling hiss, about {about}."
+msgstr ""
 
 msgid "The boil. The kettle whistles."
 msgstr "L'ébullition. La bouilloire siffle."
@@ -70587,47 +71373,6 @@ msgid "a click. The kettle is on."
 msgstr "un clic. La bouilloire chauffe."
 
 #. the name or the meaning of a longer line
-msgid "Rumble"
-msgstr "Grondement"
-
-msgid ""
-"Rumble: the kettle's low song as it starts to warm, up to about 65 degrees."
-msgstr ""
-"Grondement : le chant grave de la bouilloire qui commence à chauffer, "
-"jusqu'à environ 65 degrés."
-
-#. the name or the meaning of a longer line
-msgid "the kettle's low song as it starts to warm, up to about 65 degrees."
-msgstr ""
-"le chant grave de la bouilloire qui commence à chauffer, jusqu'à environ 65 "
-"degrés."
-
-#. the name or the meaning of a longer line
-msgid "Hiss"
-msgstr "Sifflement"
-
-msgid ""
-"Hiss: the kettle's rushing song from about 80 degrees, rising toward the "
-"boil."
-msgstr ""
-"Sifflement : le chant pressé de la bouilloire dès environ 80 degrés, qui "
-"monte vers l'ébullition."
-
-#. the name or the meaning of a longer line
-msgid ""
-"the kettle's rushing song from about 80 degrees, rising toward the boil."
-msgstr ""
-"le chant pressé de la bouilloire dès environ 80 degrés, qui monte vers "
-"l'ébullition."
-
-msgid "Whistle: a gentle whistle. The kettle is at the boil, 100 degrees."
-msgstr "Sifflet : un doux sifflet. La bouilloire bout, 100 degrés."
-
-#. the name or the meaning of a longer line
-msgid "a gentle whistle. The kettle is at the boil, 100 degrees."
-msgstr "un doux sifflet. La bouilloire bout, 100 degrés."
-
-#. the name or the meaning of a longer line
 msgid "Pour"
 msgstr "Versement"
 
@@ -70747,6 +71492,55 @@ msgstr "Bruit mat"
 
 msgid "Soft thud: nothing to do just now."
 msgstr "Bruit mat : rien à faire pour l'instant."
+
+#. the name or the meaning of a longer line
+msgid "Rumble"
+msgstr "Grondement"
+
+#. placeholders: {d}
+msgid "Rumble: the kettle's low song as it starts to warm, up to about {d}."
+msgstr ""
+
+#. placeholders: {d}
+#. the name or the meaning of a longer line
+msgid "the kettle's low song as it starts to warm, up to about {d}."
+msgstr ""
+
+#. the name or the meaning of a longer line
+msgid "Hiss"
+msgstr "Sifflement"
+
+#. placeholders: {d}
+msgid ""
+"Hiss: the kettle's rushing song from about {d}, rising toward the boil."
+msgstr ""
+
+#. placeholders: {d}
+#. the name or the meaning of a longer line
+msgid "the kettle's rushing song from about {d}, rising toward the boil."
+msgstr ""
+
+#. placeholders: {d}
+#. one sentence of a longer line
+msgid "The kettle is at the boil, {d}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Whistle: a gentle whistle."
+msgstr ""
+
+#. placeholders: {d}
+msgid "Whistle: a gentle whistle. The kettle is at the boil, {d}."
+msgstr ""
+
+#. the name or the meaning of a longer line
+msgid "a gentle whistle."
+msgstr ""
+
+#. placeholders: {d}
+#. the name or the meaning of a longer line
+msgid "a gentle whistle. The kettle is at the boil, {d}."
+msgstr ""
 
 msgid "One of the cups, set down on the counter."
 msgstr "Une des tasses, posée sur le comptoir."
@@ -71534,10 +72328,6 @@ msgid ""
 "temperature."
 msgstr ""
 
-#. placeholders: {degrees}, {words}
-msgid "{degrees} degrees, {words}."
-msgstr "{degrees} degrés, {words}."
-
 msgid "a little hot"
 msgstr ""
 
@@ -71655,10 +72445,6 @@ msgstr ""
 
 msgid ""
 "You run a small tea house at your own pace, where every cup is welcome"
-msgstr ""
-
-#. placeholders: {d}
-msgid "{d} degrees"
 msgstr ""
 
 msgid ""
@@ -72276,256 +73062,6 @@ msgstr "La rivière est gelée, et la foire est sur la glace aujourd'hui."
 msgid "Midnight skate"
 msgstr "Patinage de minuit"
 
-msgid "Snowfall Skate"
-msgstr "Snowfall Skate"
-
-msgid ""
-"A winter special. Glide across a frozen pond at night, catching lanterns "
-"and landing spins as snow settles on the ice. Play once, even in practice, "
-"to keep it all year."
-msgstr ""
-
-msgid ""
-"Glide across a frozen pond at night, catching lanterns and landing spins as "
-"snow settles on the ice. The Frost Fair returns each winter."
-msgstr ""
-
-msgid ""
-"Snowfall Skate is yours to keep. After the winter, it moves to the Cozy "
-"games."
-msgstr ""
-"Snowfall Skate est à toi pour de bon. Après l'hiver, il passe dans les Jeux "
-"tranquilles."
-
-msgid ""
-"A winter special. Glide across a frozen pond at night, catching lanterns "
-"and landing spins as snow settles on the ice."
-msgstr ""
-
-#. placeholders: {title}
-msgid "{title}: locked."
-msgstr "{title} : verrouillé."
-
-#. placeholders: {points_words}
-msgid "The Frost Fair: best {points_words}."
-msgstr "La Frost Fair : record {points_words}."
-
-msgid "The Frost Fair: not skated yet."
-msgstr "La Frost Fair : pas encore patinée."
-
-msgid "1 Frost Fair ribbon"
-msgstr "1 ruban de la Frost Fair"
-
-#. one sentence of a longer line
-msgid "Frost Fair ribbons"
-msgstr "rubans de la Frost Fair"
-
-#. placeholders: {n}
-msgid "{n} Frost Fair ribbons"
-msgstr "{n} rubans de la Frost Fair"
-
-#. placeholders: {b}, {LANTERN_PAIRS}, {whole_tunes}
-msgid ""
-"Lantern skate: best {b} of {LANTERN_PAIRS} in order, the whole tune "
-"{whole_tunes} times."
-msgstr ""
-"Patinage aux lanternes : record {b} sur {LANTERN_PAIRS} dans l'ordre, l'air "
-"entier {whole_tunes} fois."
-
-msgid "Lantern skate: not skated yet."
-msgstr "Patinage aux lanternes : pas encore patiné."
-
-#. placeholders: {stars_words}, {join}, {fair}, {lanterns}
-msgid "Records. {stars_words} in all. {join} {fair} {lanterns}"
-msgstr "Bilan. {stars_words} en tout. {join} {fair} {lanterns}"
-
-#. placeholders: {stars_words}
-#. one sentence of a longer line
-msgid "{stars_words} in all."
-msgstr "{stars_words} en tout."
-
-#. placeholders: {cracks}
-#. one sentence of a longer line
-msgid "Cracks in the ice: {cracks}."
-msgstr "Craquements de la glace : {cracks}."
-
-#. placeholders: {lanterns}
-#. one sentence of a longer line
-msgid "Lanterns taken: {lanterns}."
-msgstr "Lanternes prises : {lanterns}."
-
-#. placeholders: {best_line}
-#. one sentence of a longer line
-msgid "Longest line: {best_line}."
-msgstr "Plus longue chaîne : {best_line}."
-
-#. placeholders: {spins}
-#. one sentence of a longer line
-msgid "Spins landed: {spins}."
-msgstr "Pirouettes réussies : {spins}."
-
-#. placeholders: {format}, {lanterns}, {best_line}, {spins}, {drifts}, {cracks}, {sentence_start}
-msgid ""
-"{format}. Lanterns taken: {lanterns}. Longest line: {best_line}. Spins "
-"landed: {spins}. Drifts: {drifts}. Cracks in the ice: {cracks}. "
-"{sentence_start}."
-msgstr ""
-"{format}. Lanternes prises : {lanterns}. Plus longue chaîne : {best_line}. "
-"Pirouettes réussies : {spins}. Congères : {drifts}. Craquements de la glace "
-": {cracks}. {sentence_start}."
-
-msgid "1 skate"
-msgstr "1 patinage"
-
-#. placeholders: {n}
-msgid "{n} skates"
-msgstr "{n} patinages"
-
-#. placeholders: {open}, {stars_words}
-msgid "Choose a pond, {open} of 3 open, {stars_words}"
-msgstr "Choisir un étang, {open} sur 3 ouverts, {stars_words}"
-
-msgid ""
-"Pick any open pond and check its stars, best score, and targets. A star on "
-"one pond opens the next."
-msgstr ""
-
-#. placeholders: {LANTERN_ROW}, {n}, {LANTERN_PAIRS}
-msgid "{LANTERN_ROW}, {n} of {LANTERN_PAIRS} tonight"
-msgstr "{LANTERN_ROW}, {n} sur {LANTERN_PAIRS} ce soir"
-
-#. placeholders: {LANTERN_ROW}
-msgid "{LANTERN_ROW}, tonight's lanterns"
-msgstr "{LANTERN_ROW}, les lanternes de ce soir"
-
-#. one sentence of a longer line
-msgid "Take the first lit of each pair."
-msgstr "Prends la première allumée de chaque paire."
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid "{sentence_start} in pairs, the same for everyone tonight."
-msgstr "{sentence_start} par paires, les mêmes pour tout le monde ce soir."
-
-#. placeholders: {sentence_start}
-msgid ""
-"{sentence_start} in pairs, the same for everyone tonight. Take the first "
-"lit of each pair."
-msgstr ""
-"{sentence_start} par paires, les mêmes pour tout le monde ce soir. Prends "
-"la première allumée de chaque paire."
-
-msgid ""
-"The lantern skate is lit every evening, from 4 in the afternoon to 9 at "
-"night, by your clock."
-msgstr ""
-"Le patinage aux lanternes est allumé chaque soir, de 4 heures de "
-"l'après-midi à 9 heures du soir, à ton horloge."
-
-msgid "Lanterns in pairs, every evening by your clock."
-msgstr "Des lanternes par paires, chaque soir à ton horloge."
-
-#. placeholders: {FAIR_ROW}, {points_words}
-msgid "{FAIR_ROW}, best {points_words}"
-msgstr "{FAIR_ROW}, record {points_words}"
-
-#. one sentence of a longer line
-msgid "The long skate down the frozen river, past the stalls."
-msgstr "Le long patinage sur la rivière gelée, devant les stands."
-
-#. placeholders: {sentence_start}
-msgid ""
-"The long skate down the frozen river, past the stalls. {sentence_start} on "
-"the day earns this winter's ribbon."
-msgstr ""
-"Le long patinage sur la rivière gelée, devant les stands. {sentence_start} "
-"le jour même rapporte le ruban de cet hiver."
-
-#. placeholders: {sentence_start}
-#. one sentence of a longer line
-msgid "{sentence_start} on the day earns this winter's ribbon."
-msgstr "{sentence_start} le jour même rapporte le ruban de cet hiver."
-
-#. placeholders: {fair_date_words}
-msgid "The Frost Fair opens on {fair_date_words}."
-msgstr "La Frost Fair ouvre le {fair_date_words}."
-
-msgid ""
-"The river freezes once a winter for the fair, and you skate it for a ribbon."
-msgstr ""
-"La rivière gèle une fois par hiver pour la foire, et tu y patines pour un "
-"ruban."
-
-msgid "Skate the village pond to midnight and the fireworks."
-msgstr "Patine sur l'étang du village jusqu'à minuit et au feu d'artifice."
-
-msgid ""
-"The midnight skate opens at 11 at night on New Year's Eve, by your clock, "
-"until 1 in the morning."
-msgstr ""
-"Le patinage de minuit ouvre à 11 heures du soir le soir du Nouvel An, à ton "
-"horloge, jusqu'à 1 heure du matin."
-
-msgid "Skate to midnight on New Year's Eve."
-msgstr "Patine jusqu'à minuit le soir du Nouvel An."
-
-msgid "Practice skate"
-msgstr "Patinage d'entraînement"
-
-msgid ""
-"Skate the village pond at a slower pace with no snow, no score, and every "
-"lantern named."
-msgstr ""
-
-msgid ""
-"Your stars and best scores on every pond, the Frost Fair, the lantern "
-"skate, your tallies, and your challenge results."
-msgstr ""
-
-msgid ""
-"Preview the lanterns, drifts, thin ice, your partner, and the spin cues."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
-"every player."
-msgstr ""
-"L'étang de ce soir, la semaine de la glace fine et le patinage du cœur de "
-"l'hiver : la même glace pour tout le monde."
-
-#. placeholders: {resets}
-msgid ""
-"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
-"every player. {resets}"
-msgstr ""
-"L'étang de ce soir, la semaine de la glace fine et le patinage du cœur de "
-"l'hiver : la même glace pour tout le monde. {resets}"
-
-msgid "Spoken call-outs: on. The game also names each lantern's lane."
-msgstr ""
-"Annonces : activé. Le jeu nomme aussi le couloir de chaque lanterne."
-
-msgid "Spoken call-outs: off. The lanterns play without names."
-msgstr "Annonces : désactivé. Les lanternes jouent sans nom."
-
-msgid "When on, the game also names each lantern's lane as it lights."
-msgstr ""
-"Activé, le jeu nomme aussi le couloir de chaque lanterne quand elle "
-"s'allume."
-
-msgid ""
-"Clear your stars and ribbons, and start Snowfall Skate over? Best scores "
-"and settings are kept."
-msgstr ""
-"Effacer tes étoiles et rubans, et recommencer Snowfall Skate ? Les records "
-"et paramètres sont gardés."
-
-msgid ""
-"Clears your stars, ribbons and tallies. Best scores and challenges are kept."
-msgstr ""
-"Efface tes étoiles, rubans et totaux. Les records et défis sont gardés."
-
 msgid "waltz-a"
 msgstr ""
 
@@ -72608,6 +73144,9 @@ msgstr "Revenir à l'écran titre de Snowfall Skate."
 
 msgid "midnight"
 msgstr ""
+
+msgid "Practice skate"
+msgstr "Patinage d'entraînement"
 
 msgid "Swipe and hold left or right"
 msgstr ""
@@ -73159,6 +73698,11 @@ msgstr ""
 "Lanternes prises : {taken} sur {passed_count}. Plus longue chaîne : "
 "{best_line}."
 
+#. placeholders: {best_line}
+#. one sentence of a longer line
+msgid "Longest line: {best_line}."
+msgstr "Plus longue chaîne : {best_line}."
+
 #. placeholders: {wrong}
 msgid "Taken out of order: {wrong}."
 msgstr "Prises dans le désordre : {wrong}."
@@ -73332,6 +73876,261 @@ msgstr ""
 
 msgid "lantern skate"
 msgstr ""
+
+msgid "Snowfall Skate"
+msgstr "Snowfall Skate"
+
+msgid ""
+"A winter special. Skate a frozen pond at night, taking lanterns as they "
+"light, while the snow comes down. Play once, even in practice, to keep it "
+"all year."
+msgstr ""
+"Un spécial d'hiver. Patine sur un étang gelé la nuit, en prenant les "
+"lanternes qui s'allument, pendant que la neige tombe. Joue une fois, même "
+"en entraînement, pour le garder toute l'année."
+
+msgid ""
+"Skate a frozen pond at night, taking lanterns as they light, while the snow "
+"comes down. The Frost Fair opens in winter."
+msgstr ""
+"Patine sur un étang gelé la nuit, en prenant les lanternes qui s'allument, "
+"pendant que la neige tombe. La Frost Fair ouvre en hiver."
+
+msgid ""
+"Snowfall Skate is yours to keep. After the winter, it moves to the Cozy "
+"games."
+msgstr ""
+"Snowfall Skate est à toi pour de bon. Après l'hiver, il passe dans les Jeux "
+"tranquilles."
+
+msgid ""
+"A winter special. Skate a frozen pond at night, taking lanterns as they "
+"light, while the snow comes down."
+msgstr ""
+"Un spécial d'hiver. Patine sur un étang gelé la nuit, en prenant les "
+"lanternes qui s'allument, pendant que la neige tombe."
+
+#. placeholders: {title}
+msgid "{title}: locked."
+msgstr "{title} : verrouillé."
+
+#. placeholders: {points_words}
+msgid "The Frost Fair: best {points_words}."
+msgstr "La Frost Fair : record {points_words}."
+
+msgid "The Frost Fair: not skated yet."
+msgstr "La Frost Fair : pas encore patinée."
+
+msgid "1 Frost Fair ribbon"
+msgstr "1 ruban de la Frost Fair"
+
+#. one sentence of a longer line
+msgid "Frost Fair ribbons"
+msgstr "rubans de la Frost Fair"
+
+#. placeholders: {n}
+msgid "{n} Frost Fair ribbons"
+msgstr "{n} rubans de la Frost Fair"
+
+#. placeholders: {b}, {LANTERN_PAIRS}, {whole_tunes}
+msgid ""
+"Lantern skate: best {b} of {LANTERN_PAIRS} in order, the whole tune "
+"{whole_tunes} times."
+msgstr ""
+"Patinage aux lanternes : record {b} sur {LANTERN_PAIRS} dans l'ordre, l'air "
+"entier {whole_tunes} fois."
+
+msgid "Lantern skate: not skated yet."
+msgstr "Patinage aux lanternes : pas encore patiné."
+
+#. placeholders: {stars_words}, {join}, {fair}, {lanterns}
+msgid "Records. {stars_words} in all. {join} {fair} {lanterns}"
+msgstr "Bilan. {stars_words} en tout. {join} {fair} {lanterns}"
+
+#. placeholders: {stars_words}
+#. one sentence of a longer line
+msgid "{stars_words} in all."
+msgstr "{stars_words} en tout."
+
+#. placeholders: {cracks}
+#. one sentence of a longer line
+msgid "Cracks in the ice: {cracks}."
+msgstr "Craquements de la glace : {cracks}."
+
+#. placeholders: {lanterns}
+#. one sentence of a longer line
+msgid "Lanterns taken: {lanterns}."
+msgstr "Lanternes prises : {lanterns}."
+
+#. placeholders: {spins}
+#. one sentence of a longer line
+msgid "Spins landed: {spins}."
+msgstr "Pirouettes réussies : {spins}."
+
+#. placeholders: {format}, {lanterns}, {best_line}, {spins}, {drifts}, {cracks}, {sentence_start}
+msgid ""
+"{format}. Lanterns taken: {lanterns}. Longest line: {best_line}. Spins "
+"landed: {spins}. Drifts: {drifts}. Cracks in the ice: {cracks}. "
+"{sentence_start}."
+msgstr ""
+"{format}. Lanternes prises : {lanterns}. Plus longue chaîne : {best_line}. "
+"Pirouettes réussies : {spins}. Congères : {drifts}. Craquements de la glace "
+": {cracks}. {sentence_start}."
+
+msgid "1 skate"
+msgstr "1 patinage"
+
+#. placeholders: {n}
+msgid "{n} skates"
+msgstr "{n} patinages"
+
+#. placeholders: {open}, {stars_words}
+msgid "Choose a pond, {open} of 3 open, {stars_words}"
+msgstr "Choisir un étang, {open} sur 3 ouverts, {stars_words}"
+
+msgid "Every pond with its stars and best. A star on one opens the next."
+msgstr ""
+"Chaque étang avec ses étoiles et son record. Une étoile sur l'un débloque "
+"le suivant."
+
+#. placeholders: {LANTERN_ROW}, {n}, {LANTERN_PAIRS}
+msgid "{LANTERN_ROW}, {n} of {LANTERN_PAIRS} tonight"
+msgstr "{LANTERN_ROW}, {n} sur {LANTERN_PAIRS} ce soir"
+
+#. placeholders: {LANTERN_ROW}
+msgid "{LANTERN_ROW}, tonight's lanterns"
+msgstr "{LANTERN_ROW}, les lanternes de ce soir"
+
+#. one sentence of a longer line
+msgid "Take the first lit of each pair."
+msgstr "Prends la première allumée de chaque paire."
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} in pairs, the same for everyone tonight."
+msgstr "{sentence_start} par paires, les mêmes pour tout le monde ce soir."
+
+#. placeholders: {sentence_start}
+msgid ""
+"{sentence_start} in pairs, the same for everyone tonight. Take the first "
+"lit of each pair."
+msgstr ""
+"{sentence_start} par paires, les mêmes pour tout le monde ce soir. Prends "
+"la première allumée de chaque paire."
+
+msgid ""
+"The lantern skate is lit every evening, from 4 in the afternoon to 9 at "
+"night, by your clock."
+msgstr ""
+"Le patinage aux lanternes est allumé chaque soir, de 4 heures de "
+"l'après-midi à 9 heures du soir, à ton horloge."
+
+msgid "Lanterns in pairs, every evening by your clock."
+msgstr "Des lanternes par paires, chaque soir à ton horloge."
+
+#. placeholders: {FAIR_ROW}, {points_words}
+msgid "{FAIR_ROW}, best {points_words}"
+msgstr "{FAIR_ROW}, record {points_words}"
+
+#. one sentence of a longer line
+msgid "The long skate down the frozen river, past the stalls."
+msgstr "Le long patinage sur la rivière gelée, devant les stands."
+
+#. placeholders: {sentence_start}
+msgid ""
+"The long skate down the frozen river, past the stalls. {sentence_start} on "
+"the day earns this winter's ribbon."
+msgstr ""
+"Le long patinage sur la rivière gelée, devant les stands. {sentence_start} "
+"le jour même rapporte le ruban de cet hiver."
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} on the day earns this winter's ribbon."
+msgstr "{sentence_start} le jour même rapporte le ruban de cet hiver."
+
+#. placeholders: {fair_date_words}
+msgid "The Frost Fair opens on {fair_date_words}."
+msgstr "La Frost Fair ouvre le {fair_date_words}."
+
+msgid ""
+"The river freezes once a winter for the fair, and you skate it for a ribbon."
+msgstr ""
+"La rivière gèle une fois par hiver pour la foire, et tu y patines pour un "
+"ruban."
+
+msgid "Skate the village pond to midnight and the fireworks."
+msgstr "Patine sur l'étang du village jusqu'à minuit et au feu d'artifice."
+
+msgid ""
+"The midnight skate opens at 11 at night on New Year's Eve, by your clock, "
+"until 1 in the morning."
+msgstr ""
+"Le patinage de minuit ouvre à 11 heures du soir le soir du Nouvel An, à ton "
+"horloge, jusqu'à 1 heure du matin."
+
+msgid "Skate to midnight on New Year's Eve."
+msgstr "Patine jusqu'à minuit le soir du Nouvel An."
+
+msgid ""
+"The village pond, slowly, with no snow and nothing scored. Every lantern is "
+"named."
+msgstr ""
+"L'étang du village, lentement, sans neige et sans score. Chaque lanterne "
+"est nommée."
+
+msgid ""
+"Your stars and bests on every pond, the Frost Fair and the lantern skate, "
+"your tallies, and your challenge results."
+msgstr ""
+"Tes étoiles et records sur chaque étang, la Frost Fair et le patinage aux "
+"lanternes, tes totaux, et tes résultats de défis."
+
+msgid ""
+"Plays the lanterns, the drifts, the thin ice, your partner and the spin."
+msgstr ""
+"Joue les lanternes, les congères, la glace fine, ton partenaire et la "
+"pirouette."
+
+#. one sentence of a longer line
+msgid ""
+"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
+"every player."
+msgstr ""
+"L'étang de ce soir, la semaine de la glace fine et le patinage du cœur de "
+"l'hiver : la même glace pour tout le monde."
+
+#. placeholders: {resets}
+msgid ""
+"Tonight's pond, thin ice week and the midwinter skate: the same ice for "
+"every player. {resets}"
+msgstr ""
+"L'étang de ce soir, la semaine de la glace fine et le patinage du cœur de "
+"l'hiver : la même glace pour tout le monde. {resets}"
+
+msgid "Spoken call-outs: on. The game also names each lantern's lane."
+msgstr ""
+"Annonces : activé. Le jeu nomme aussi le couloir de chaque lanterne."
+
+msgid "Spoken call-outs: off. The lanterns play without names."
+msgstr "Annonces : désactivé. Les lanternes jouent sans nom."
+
+msgid "When on, the game also names each lantern's lane as it lights."
+msgstr ""
+"Activé, le jeu nomme aussi le couloir de chaque lanterne quand elle "
+"s'allume."
+
+msgid ""
+"Clear your stars and ribbons, and start Snowfall Skate over? Best scores "
+"and settings are kept."
+msgstr ""
+"Effacer tes étoiles et rubans, et recommencer Snowfall Skate ? Les records "
+"et paramètres sont gardés."
+
+msgid ""
+"Clears your stars, ribbons and tallies. Best scores and challenges are kept."
+msgstr ""
+"Efface tes étoiles, rubans et totaux. Les records et défis sont gardés."
 
 msgid "the middle"
 msgstr "le milieu"
@@ -76047,6 +76846,20 @@ msgid "Left and Right arrows: turn while held."
 msgstr "Flèches Left et Right : tourner tant qu'elles sont maintenues."
 
 msgid ""
+"Ctrl with the Left or Right arrow: make a quarter turn, which is three "
+"hours of the clock. On a controller, hold the right bumper and press Left "
+"or Right."
+msgstr ""
+
+msgid ""
+"Ctrl with the Left or Right arrow: make a quarter turn, which is three "
+"hours of the clock."
+msgstr ""
+
+msgid "On a controller, hold the right bumper and press Left or Right."
+msgstr ""
+
+msgid ""
 "Up and Down arrows: move the engine telegraph one step between slow astern, "
 "all stop, slow ahead, half ahead, and full ahead."
 msgstr ""
@@ -76649,7 +77462,18 @@ msgid ""
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
+#. one sentence of a longer line
 msgid "{sentence_start} and {control_name} turn while held."
+msgstr ""
+
+#. placeholders: {sentence_start}, {control_name}, {else}
+msgid "{sentence_start} and {control_name} turn while held. {else}"
+msgstr ""
+
+msgid "The right bumper with a turn button makes a quarter turn."
+msgstr ""
+
+msgid "Ctrl with a turn key makes a quarter turn."
 msgstr ""
 
 #. placeholders: {sentence_start3}
@@ -77399,6 +78223,11 @@ msgstr ""
 
 msgid "The chest is ahead of you."
 msgstr "Le coffre est devant toi."
+
+msgid ""
+"Ping to find a wreck: it echoes back with a hollow metal clang. Swim to it, "
+"slow to all stop, and hold still while the grab arm works."
+msgstr ""
 
 msgid ""
 "A mine is south of you. It echoes with a harsh buzzing ring, and ticks "
@@ -82313,6 +83142,11 @@ msgstr ""
 msgid "Opening the Tide Pools challenge."
 msgstr "Ouverture du défi de Tide Pools."
 
+msgid ""
+"Up and Down move through the game's sounds, Enter plays one, F1 explains "
+"it, Escape goes back."
+msgstr ""
+
 msgid "Two creatures, one in the pool on each side of you."
 msgstr "Deux créatures, une dans la flaque de chaque côté de toi."
 
@@ -84721,6 +85555,13 @@ msgstr "Revenir à l'écran titre de Tightrope."
 msgid "Tightrope"
 msgstr "Tightrope"
 
+msgid ""
+"Up and Down move through the sounds you need in play. Enter plays the "
+"selected sound. Escape goes back."
+msgstr ""
+"Up et Down parcourent les sons utiles en jeu. Enter joue le son choisi. "
+"Escape revient."
+
 msgid "Balance tone"
 msgstr "Son d'équilibre"
 
@@ -85323,23 +86164,21 @@ msgstr " Aucune chute."
 msgid "Across."
 msgstr "Traversé."
 
-#. placeholders: {to}, {t}, {par}, {clean_text}, {bonus}, {score}
+#. placeholders: {to}, {secs}, {par}, {clean_text}, {bonus}, {score}
 msgid ""
-"Across. You step onto {to}. {t} seconds, par {par}.{clean_text} Bonus "
-"{bonus}. Score {score}."
+"Across. You step onto {to}. {secs}, par {par}.{clean_text} Bonus {bonus}. "
+"Score {score}."
 msgstr ""
-"Traversé. Tu poses le pied sur {to}. {t} secondes, temps cible "
-"{par}.{clean_text} Bonus {bonus}. Score {score}."
 
 #. placeholders: {to}
 #. one sentence of a longer line
 msgid "You step onto {to}."
 msgstr "Tu poses le pied sur {to}."
 
-#. placeholders: {t}, {par}, {clean_text}, {bonus}
+#. placeholders: {secs}, {par}, {clean_text}, {bonus}
 #. one sentence of a longer line
-msgid "{t} seconds, par {par}.{clean_text} Bonus {bonus}."
-msgstr "{t} secondes, temps cible {par}.{clean_text} Bonus {bonus}."
+msgid "{secs}, par {par}.{clean_text} Bonus {bonus}."
+msgstr ""
 
 #. placeholders: {SKYLINE_LEN}
 #. one sentence of a longer line
@@ -85451,15 +86290,26 @@ msgstr "La partie est finie."
 msgid "Wind pushing you {name}: press {into}."
 msgstr "Le vent te pousse à {name} : appuie sur {into}."
 
-#. placeholders: {into}, {crouch}
+#. placeholders: {from_words}, {plural}, {into}
+msgid ""
+"Crouching. Wind {from_words} in {plural}. Hold steady or lean into it with "
+"{into}."
+msgstr ""
+
+#. placeholders: {into}
 #. one sentence of a longer line
-msgid "Lean into it with {into}, or crouch with {crouch}."
-msgstr "Penche face à lui avec {into}, ou accroupis-toi avec {crouch}."
+msgid "Hold steady or lean into it with {into}."
+msgstr ""
 
 #. placeholders: {from_words}, {plural}
 #. one sentence of a longer line
 msgid "Wind {from_words} in {plural}."
 msgstr "Vent {from_words} dans {plural}."
+
+#. placeholders: {into}, {crouch}
+#. one sentence of a longer line
+msgid "Lean into it with {into}, or crouch with {crouch}."
+msgstr "Penche face à lui avec {into}, ou accroupis-toi avec {crouch}."
 
 #. placeholders: {from_words}, {plural}, {into}, {crouch}
 msgid ""
@@ -85669,13 +86519,9 @@ msgstr "La course de la semaine"
 msgid "Opening the Tightrope challenge."
 msgstr "Ouverture du défi de Tightrope."
 
-#. placeholders: {t}
-msgid " {t} seconds, par "
-msgstr " {t} secondes, temps cible "
-
-#. placeholders: {timed}
-msgid " {timed} seconds, par "
-msgstr " {timed} secondes, temps cible "
+#. placeholders: {secs}
+msgid " {secs}, par "
+msgstr ""
 
 #. placeholders: {old_score}
 msgid ". Score {old_score}."
@@ -87873,6 +88719,14 @@ msgstr ""
 msgid " No wrong boxes: {bonus} bonus points."
 msgstr " Aucune mauvaise boîte : {bonus} points de bonus."
 
+#. placeholders: {bonuses}
+msgid " No wrong boxes: {bonuses} bonus points."
+msgstr ""
+
+#. placeholders: {bonuses}
+msgid " {bonuses} bonus points for stacks with no wrong boxes."
+msgstr ""
+
 msgid "letters"
 msgstr "lettres"
 
@@ -89735,6 +90589,10 @@ msgstr ""
 msgid "push {name} over {over}"
 msgstr ""
 
+#. placeholders: {name}, {over}
+msgid "push {name} quietly over {over}"
+msgstr ""
+
 #. placeholders: {top_name}
 msgid "pop {top_name}"
 msgstr ""
@@ -90020,16 +90878,34 @@ msgstr "stick droit vers la gauche"
 msgid "right stick right"
 msgstr "stick droit vers la droite"
 
+msgid "left stick up"
+msgstr ""
+
+msgid "left stick down"
+msgstr ""
+
+msgid "left stick left"
+msgstr ""
+
+msgid "left stick right"
+msgstr ""
+
+msgid "the left trigger"
+msgstr ""
+
+msgid "the right trigger"
+msgstr ""
+
 msgid "unknown"
 msgstr "unknown"
 
 msgid "an unnamed button"
 msgstr "un bouton sans nom"
 
-msgid "spoken"
+msgid "every line"
 msgstr ""
 
-msgid "sound only"
+msgid "a sound"
 msgstr ""
 
 #. placeholders: {spoken}
@@ -90040,24 +90916,103 @@ msgstr ""
 msgid "{spoken} reads the chat back, newest first."
 msgstr ""
 
+#. placeholders: {spoken}
+msgid "{spoken} opens the chat list."
+msgstr ""
+
+msgid "said"
+msgstr ""
+
+msgid "counted"
+msgstr ""
+
+#. placeholders: {name}, {name2}
+msgid "[quiet] {name} -> {name2}"
+msgstr ""
+
+msgid "[chat] out: none -> sending"
+msgstr ""
+
+msgid "[chat] out: sending -> refused"
+msgstr ""
+
+msgid "[chat] out: refused -> none"
+msgstr ""
+
 #. placeholders: {unwrap_or_else}
 msgid "Say to {unwrap_or_else}"
+msgstr ""
+
+#. placeholders: {label}
+msgid "Say in the {label}"
 msgstr ""
 
 #. placeholders: {name}
 msgid "Say in {name}"
 msgstr ""
 
+#. placeholders: {one}
+msgid "Say to {one}"
+msgstr ""
+
 msgid "Say to the other players"
 msgstr ""
 
-msgid "Type a line, then press Enter to send it. Escape cancels."
+#. placeholders: {site}
+msgid "A typed line needs a {site} account."
+msgstr ""
+
+msgid "Type a line. Enter sends it. Escape cancels."
+msgstr ""
+
+msgid ""
+"Type a line. Enter sends it. Up and Down choose a ready line. Escape "
+"cancels."
+msgstr ""
+
+#. placeholders: {site}
+msgid ""
+"Ready lines. A typed line needs a {site} account. Up and Down choose, Enter "
+"sends."
+msgstr ""
+
+#. placeholders: {rules}
+msgid "{rules} Enter agrees."
+msgstr ""
+
+msgid "Agree"
+msgstr ""
+
+msgid "[chat] rules: asked -> agreed"
 msgstr ""
 
 msgid "Nothing said yet."
 msgstr ""
 
 msgid "That is the oldest line."
+msgstr ""
+
+#. placeholders: {id}, {name}, {name2}
+msgid "[chat] line {id}: {name} -> {name2}"
+msgstr ""
+
+msgid "[chat] out: sending -> none"
+msgstr ""
+
+#. placeholders: {id}
+msgid "[chat] line {id}: new -> waiting"
+msgstr ""
+
+#. placeholders: {count}
+msgid "{count} new chat lines."
+msgstr ""
+
+#. placeholders: {name}
+msgid "quiet {name}"
+msgstr ""
+
+#. placeholders: {id}, {name}, {line}
+msgid "chat line {id} {name}: {line}"
 msgstr ""
 
 msgid "hearken-clock-sync"
@@ -90152,6 +91107,111 @@ msgid ""
 msgstr ""
 "La voix intégrée ne parle qu'anglais. Pour une autre langue, utilise un "
 "lecteur d'écran."
+
+msgid "Play online"
+msgstr ""
+
+msgid "all"
+msgstr ""
+
+msgid "friends and my games"
+msgstr ""
+
+msgid "kept"
+msgstr ""
+
+msgid "invites"
+msgstr ""
+
+msgid "friends"
+msgstr ""
+
+msgid "notices"
+msgstr ""
+
+msgid "notice"
+msgstr ""
+
+msgid "chat"
+msgstr ""
+
+msgid "mutes"
+msgstr ""
+
+msgid "waits"
+msgstr ""
+
+msgid "wait"
+msgstr ""
+
+#. placeholders: {plural}, {verb}
+msgid "{plural} {verb} on you."
+msgstr ""
+
+msgid "player"
+msgstr ""
+
+msgid "players"
+msgstr ""
+
+#. placeholders: {clean}, {label}
+msgid "{clean} sat down. {label}."
+msgstr ""
+
+#. placeholders: {label}, {clean}
+msgid "Your move. {label}, {clean}."
+msgstr ""
+
+#. placeholders: {label}
+msgid "Your move. {label}."
+msgstr ""
+
+#. placeholders: {clean}, {label}
+msgid "{clean} invites you. {label}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+msgid "{name} said yes. {game}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+msgid "{name} said no. {game}."
+msgstr ""
+
+#. placeholders: {name}, {game}
+msgid "No answer from {name}. {game}."
+msgstr ""
+
+#. placeholders: {clean}
+msgid "{clean} is here."
+msgstr ""
+
+#. placeholders: {label}, {clean}
+msgid "Open table. {label}, {clean}."
+msgstr ""
+
+#. placeholders: {label}
+msgid "Open table. {label}."
+msgstr ""
+
+#. placeholders: {clean}, {label}
+msgid "{clean} spoke in the {label}."
+msgstr ""
+
+#. placeholders: {id}, {name}, {name2}, {name3}
+msgid "[notice] {id} {name}: {name2} -> {name3}"
+msgstr ""
+
+msgid "Other players can see you are here. Settings, Online changes it."
+msgstr ""
+
+#. placeholders: {id}, {name}
+msgid "[notice] {id} {name}: new -> waiting"
+msgstr ""
+
+#. placeholders: {id}, {name}, {name2}, {line}
+msgid "notice {id} {name} {name2}: {line}"
+msgstr ""
 
 msgid "info"
 msgstr ""
@@ -90291,6 +91351,18 @@ msgstr ""
 msgid "interval"
 msgstr "interval"
 
+msgid "A chooses"
+msgstr ""
+
+msgid "B goes back"
+msgstr ""
+
+msgid "the D-pad moves"
+msgstr ""
+
+msgid "a modifier key cannot be used"
+msgstr ""
+
 msgid "this game takes no reports"
 msgstr "ce jeu ne prend pas de signalements"
 
@@ -90401,6 +91473,91 @@ msgstr "Réinitialiser tous les boutons de la manette"
 msgid "Puts every control on this screen back where it started."
 msgstr "Remet chaque commande de cet écran à sa place d'origine."
 
+msgid "out"
+msgstr ""
+
+msgid "joining"
+msgstr ""
+
+msgid "in"
+msgstr ""
+
+msgid "Chat"
+msgstr ""
+
+#. placeholders: {name}, {name2}
+msgid "[chat] link: {name} -> {name2}"
+msgstr ""
+
+#. placeholders: {site}
+msgid "Asking {site}."
+msgstr "Demande à {site}."
+
+msgid "Say something"
+msgstr ""
+
+msgid "Type a line, or choose a ready line with Up and Down."
+msgstr ""
+
+msgid "Enter mutes, blocks or reports this player."
+msgstr ""
+
+msgid "Players"
+msgstr ""
+
+msgid "Mute, block or report a player at this table."
+msgstr ""
+
+msgid ""
+"Say something sends a line. The lines are newest first; Enter on one mutes, "
+"blocks or reports the player."
+msgstr ""
+
+msgid "Blocked and muted players"
+msgstr ""
+
+msgid "Nobody blocked or muted."
+msgstr ""
+
+msgid "A player"
+msgstr "Un joueur"
+
+#. placeholders: {name}
+msgid "{name}, blocked"
+msgstr ""
+
+#. placeholders: {name}
+msgid "Unblock {name}?"
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}, muted"
+msgstr ""
+
+#. placeholders: {name}
+msgid "Unmute {name}?"
+msgstr ""
+
+msgid "Still asking."
+msgstr ""
+
+#. placeholders: {handle}
+msgid "free {handle}"
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} unblocked."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} unmuted."
+msgstr ""
+
+msgid ""
+"Players you blocked or muted. Enter lets one reach you again. Blocked "
+"players stay hidden from you, and you from them, until you unblock them."
+msgstr ""
+
 msgid "No"
 msgstr "Non"
 
@@ -90419,6 +91576,261 @@ msgstr ""
 
 msgid "Press Enter to hear this topic."
 msgstr "Appuie sur Enter pour écouter cette rubrique."
+
+#. placeholders: {label}
+msgid "{label}, new lines"
+msgstr ""
+
+#. placeholders: {label}, {n}
+msgid "{label}, new lines, {n} here"
+msgstr ""
+
+#. placeholders: {label}, {n}
+msgid "{label}, {n} here"
+msgstr ""
+
+#. placeholders: {name}
+msgid "Invite sent to {name}."
+msgstr ""
+
+msgid "Invite declined."
+msgstr ""
+
+msgid "Invite taken back."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} added to friends."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} removed from friends."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} reported and muted."
+msgstr ""
+
+msgid "Connect an account or play as a guest"
+msgstr ""
+
+#. placeholders: {article}, {site}
+msgid "Connect {article} {site} account to play online"
+msgstr ""
+
+msgid ""
+"Online play needs an account, so other players know who they are playing."
+msgstr ""
+"Le jeu en ligne demande un compte, pour que les autres joueurs sachent avec "
+"qui ils jouent."
+
+#. placeholders: {what}
+msgid "{what}, none"
+msgstr ""
+
+msgid "Chat with everyone online. Enter opens it."
+msgstr ""
+
+msgid "Who's here"
+msgstr ""
+
+msgid ""
+"Everyone online now, friends first, and where they are. Enter on a player "
+"invites them or adds a friend."
+msgstr ""
+
+msgid "Invites"
+msgstr ""
+
+msgid "Invites to answer, and yours waiting on others."
+msgstr ""
+
+msgid "Friends"
+msgstr ""
+
+msgid "The players you added, here or away. Add friends from Who's here."
+msgstr ""
+
+msgid "Notices"
+msgstr ""
+
+msgid "What happened online since you looked: Enter opens one."
+msgstr ""
+
+#. placeholders: {label}
+msgid "{label} online"
+msgstr "{label} en ligne"
+
+msgid ""
+"Create a game with a code, join with a code, play with anyone, and your "
+"games."
+msgstr ""
+
+msgid "Nobody else is here."
+msgstr ""
+
+msgid "No friends yet. Add them from Who's here."
+msgstr ""
+
+msgid ", friend"
+msgstr ""
+
+msgid ""
+"Everyone online now, friends first. Enter on a player invites them, adds a "
+"friend, or mutes them."
+msgstr ""
+
+msgid ""
+"The players you added, here or away. Enter on a friend invites them or "
+"removes them. An invite to a friend who is away waits for them."
+msgstr ""
+
+#. placeholders: {site}
+msgid "Still asking {site}."
+msgstr "Toujours en attente de {site}."
+
+#. placeholders: {label}
+msgid "Invite to {label}"
+msgstr ""
+
+#. placeholders: {name}
+msgid ""
+"{name} hears the invite wherever they are. If they say yes, the game starts."
+msgstr ""
+
+msgid "Remove friend"
+msgstr ""
+
+msgid "Add friend"
+msgstr ""
+
+msgid ""
+"Friends are listed first, and you hear when they come in. They are not "
+"asked."
+msgstr ""
+
+msgid "Unmute"
+msgstr ""
+
+msgid "Their chat lines and invites reach you again."
+msgstr ""
+
+msgid "Mute"
+msgstr ""
+
+msgid "Stops their chat lines and invites reaching you. They are not told."
+msgstr ""
+
+msgid "Unblock"
+msgstr ""
+
+msgid "You and they can reach each other again."
+msgstr ""
+
+msgid "Block"
+msgstr ""
+
+msgid ""
+"You stop seeing each other, and you are never seated together. They are not "
+"told. Settings, Online has the list of blocked players."
+msgstr ""
+
+#. placeholders: {name}
+msgid "Block {name}?"
+msgstr ""
+
+msgid "block"
+msgstr ""
+
+msgid "Report"
+msgstr ""
+
+#. placeholders: {name}, {site}
+msgid "Report {name}'s name to {site}?"
+msgstr ""
+
+msgid "report"
+msgstr ""
+
+#. placeholders: {site_name}
+msgid ""
+"Sends this player's name to {site_name}, for a name that should not be "
+"here, and mutes them for you."
+msgstr ""
+
+msgid "Invite this player, add them as a friend, or mute them."
+msgstr ""
+
+#. placeholders: {clean_text}, {kind_label}
+msgid "{clean_text} invites you. {kind_label}."
+msgstr ""
+
+#. placeholders: {clean_text}, {kind_label}
+msgid "You invited {clean_text}. {kind_label}, waiting."
+msgstr ""
+
+msgid "No invites."
+msgstr ""
+
+msgid ""
+"Enter on an invite to you accepts or declines it. Enter on one of yours "
+"takes it back. An invite nobody answers ends after 3 days."
+msgstr ""
+
+#. placeholders: {clean_text}
+msgid "Invite to {clean_text}"
+msgstr ""
+
+#. placeholders: {clean_text}
+msgid "Invite from {clean_text}"
+msgstr ""
+
+msgid "Take back"
+msgstr ""
+
+msgid "Accept"
+msgstr "Accept"
+
+msgid "The game starts, and you go to the table."
+msgstr ""
+
+msgid "Decline"
+msgstr ""
+
+msgid "Enter chooses. Escape goes back."
+msgstr ""
+
+msgid "No notices."
+msgstr ""
+
+msgid "Enter on a notice goes there, or puts it off."
+msgstr ""
+
+msgid "Notice"
+msgstr ""
+
+msgid "That notice is over."
+msgstr ""
+
+msgid "Declines the invite."
+msgstr ""
+
+msgid "Clears the notice."
+msgstr ""
+
+msgid "Go there"
+msgstr ""
+
+msgid "Later"
+msgstr ""
+
+#. placeholders: {G}
+msgid "Keeps it in {G}, under Notices."
+msgstr ""
+
+#. placeholders: {G}
+msgid "Go there opens it. Later keeps it in {G}. No clears it."
+msgstr ""
 
 msgid "connected"
 msgstr ""
@@ -90528,10 +91940,6 @@ msgid "Stopped playing online on this computer."
 msgstr "Jeu en ligne arrêté sur cet ordinateur."
 
 #. placeholders: {site}
-msgid "Still asking {site}."
-msgstr "Toujours en attente de {site}."
-
-#. placeholders: {site}
 msgid "Disconnected from {site}."
 msgstr "Déconnecté de {site}."
 
@@ -90580,6 +91988,78 @@ msgstr ""
 "Connecte-toi sur {site}, ouvre sa page pour connecter un jeu, et saisis le "
 "code. Enter répète le code, Escape arrête la connexion."
 
+#. placeholders: {input_name}, {action}
+msgid "{input_name} is used for {action}."
+msgstr ""
+
+msgid "Controller keys"
+msgstr ""
+
+msgid ""
+"Up and Down pick a controller button, Left and Right choose the key it "
+"presses, Escape goes back."
+msgstr ""
+
+#. placeholders: {spoken}, {input_value}
+msgid "Press the key for {spoken}. Escape keeps {input_value}."
+msgstr ""
+
+msgid ""
+"Press a controller button. Hold the right bumper for the second layer. B "
+"stops."
+msgstr ""
+
+#. placeholders: {sentence_start}, {input_value}
+msgid "{sentence_start}. Press another, or keep {input_value} with Escape."
+msgstr ""
+
+#. placeholders: {input_name}, {key_spoken_name}
+msgid "{input_name} is now {key_spoken_name}."
+msgstr ""
+
+#. placeholders: {spoken}, {label}
+msgid "{spoken} is used for {label}"
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start}. Press another, or B to stop."
+msgstr ""
+
+#. placeholders: {input_name}
+msgid "{input_name} added. Left and Right choose its key."
+msgstr ""
+
+msgid "Nothing added."
+msgstr ""
+
+#. placeholders: {input_value}
+msgid "Kept {input_value}."
+msgstr ""
+
+msgid "Every controller key is back to its default."
+msgstr ""
+
+msgid ""
+"Left and Right choose the key this presses. Enter, then press a key on the "
+"keyboard."
+msgstr ""
+
+msgid "Add a controller button"
+msgstr ""
+
+msgid "Enter, then press a free controller button to give it a key."
+msgstr ""
+
+msgid "Reset every controller key"
+msgstr ""
+
+msgid "Puts every controller key back where it started."
+msgstr ""
+
+#. placeholders: {input_value}
+msgid "Press a key on the keyboard, or B to keep {input_value}."
+msgstr ""
+
 msgid "Up and Down move, Enter chooses, Escape goes back to the game."
 msgstr ""
 "Up et Down pour te déplacer, Enter pour choisir, Escape pour revenir au jeu."
@@ -90599,12 +92079,6 @@ msgstr "Quitter la partie et revenir à l'écran titre."
 msgid "Close the game."
 msgstr "Fermer le jeu."
 
-msgid "Players"
-msgstr ""
-
-msgid "players"
-msgstr ""
-
 msgid "No other players yet."
 msgstr ""
 
@@ -90616,59 +92090,34 @@ msgid ""
 "them. Escape goes back."
 msgstr ""
 
-msgid "Still asking."
-msgstr ""
-
-msgid "player"
-msgstr ""
-
-msgid "Unmute"
-msgstr ""
-
 #. placeholders: {name}
 msgid "Hear what {name} says again."
-msgstr ""
-
-msgid "Mute"
 msgstr ""
 
 #. placeholders: {name}
 msgid "Stop hearing what {name} says, in every game. They are not told."
 msgstr ""
 
-msgid "Unblock"
-msgstr ""
-
 #. placeholders: {name}
 msgid "Let {name} and you reach each other again."
 msgstr ""
 
-msgid "Block"
-msgstr ""
-
 #. placeholders: {name}
 msgid ""
-"Neither of you hears the other, and Play with anyone never seats you with "
-"{name}. They are not told."
-msgstr ""
-
-msgid "Report"
+"You stop seeing each other, and you are never seated together. {name} is "
+"not told. Settings, Online has the list of blocked players."
 msgstr ""
 
 #. placeholders: {name}, {site}
-msgid ""
-"Report {name} to {site}? What they said in this game goes with the report."
+msgid "Report {name}? Their lines here go to {site}."
+msgstr ""
+
+#. placeholders: {name}, {site_help}
+msgid "Sends what {name} said here to {site_help} and mutes {name} for you."
 msgstr ""
 
 #. placeholders: {name}
-msgid "Reported {name}."
-msgstr ""
-
-msgid "Send what this player said here to the people who run the server."
-msgstr ""
-
-#. placeholders: {name}
-msgid "{name} heard again."
+msgid "{name} blocked. This match goes on."
 msgstr ""
 
 #. placeholders: {name}
@@ -90759,9 +92208,6 @@ msgstr "Ce qui s'est passé est trop long à envoyer. Raccourcis-le."
 #. placeholders: {other}
 msgid "The report cannot be sent: {other}."
 msgstr "Le signalement ne peut pas être envoyé : {other}."
-
-msgid "report"
-msgstr ""
 
 #. placeholders: {name}
 msgid ""
@@ -90911,10 +92357,6 @@ msgstr "{label} avec {names} : {standing}"
 msgid "{line}. {count} new"
 msgstr "{line}. {count} nouveaux"
 
-#. placeholders: {label}
-msgid "{label} online"
-msgstr "{label} en ligne"
-
 msgid "Creating a game"
 msgstr "Création d'une partie"
 
@@ -90926,16 +92368,6 @@ msgstr "Connexion à la partie"
 
 msgid "Play online: connect an account or play as a guest"
 msgstr "Jouer en ligne : connecte un compte ou joue en invité"
-
-#. placeholders: {article}, {site}
-msgid "Connect {article} {site} account to play online"
-msgstr ""
-
-msgid ""
-"Online play needs an account, so other players know who they are playing."
-msgstr ""
-"Le jeu en ligne demande un compte, pour que les autres joueurs sachent avec "
-"qui ils jouent."
 
 msgid "Create a game"
 msgstr "Créer une partie"
@@ -90989,10 +92421,6 @@ msgstr ""
 "Les parties où tu joues : à qui le tour, et ce qui s'est passé depuis ta "
 "dernière visite."
 
-#. placeholders: {site}
-msgid "Asking {site}."
-msgstr "Demande à {site}."
-
 #. placeholders: {label}
 msgid "{label} game"
 msgstr "Partie de {label}"
@@ -91000,9 +92428,6 @@ msgstr "Partie de {label}"
 #. placeholders: {spell_code}
 msgid "Invite code {spell_code}"
 msgstr "Code d'invitation {spell_code}"
-
-msgid "A player"
-msgstr "Un joueur"
 
 #. placeholders: {name}
 msgid "{name} joined."
@@ -91083,9 +92508,6 @@ msgstr "Cette partie est {spoken}."
 #. placeholders: {s}
 msgid "Over: {s}."
 msgstr "Finie : {s}."
-
-msgid "Say something"
-msgstr ""
 
 msgid "Type a line for the other players."
 msgstr ""
@@ -91344,6 +92766,9 @@ msgstr "Attribuer une commande à une autre touche."
 msgid "Move any control to another controller button."
 msgstr "Attribuer une commande à un autre bouton de la manette."
 
+msgid "Put keyboard keys on free controller buttons, sticks and triggers."
+msgstr ""
+
 #. placeholders: {else}
 msgid "Controller: {else}"
 msgstr "Manette : {else}"
@@ -91415,17 +92840,39 @@ msgstr "Jouer en invité ou se connecter"
 msgid "Connect"
 msgstr "Se connecter"
 
-msgid "chat"
-msgstr ""
-
 #. placeholders: {spoken}
 msgid "Chat: {spoken}"
 msgstr ""
 
 msgid ""
-"How other players' lines reach you in a game: spoken as they come, a sound "
-"for each, or nothing. Reading the chat back works either way. Enter, Left "
-"or Right changes it."
+"How other players' lines reach you in a game: every line as it comes, a "
+"sound for each, or nothing. Reading the chat back works either way. Enter, "
+"Left or Right changes it."
+msgstr ""
+
+#. placeholders: {spoken}
+msgid "Online notices: {spoken}"
+msgstr ""
+
+#. placeholders: {G}
+msgid ""
+"Which online news reaches you in a game: all of it, only your games and "
+"friends, or none. {G} lists everything either way. Enter, Left or Right "
+"changes it."
+msgstr ""
+
+#. placeholders: {spoken}
+msgid "Show me as here: {spoken}"
+msgstr ""
+
+msgid ""
+"Who sees you in Who's here: everyone, only the players you added as "
+"friends, or nobody. Invites still reach you. Enter, Left or Right changes "
+"it."
+msgstr ""
+
+msgid ""
+"The players you blocked or muted. Choose one to unblock or unmute them."
 msgstr ""
 
 msgid "updates"
@@ -92410,7 +93857,31 @@ msgstr ""
 msgid "mode"
 msgstr ""
 
+msgid "seq"
+msgstr ""
+
 msgid "note"
+msgstr ""
+
+msgid "state"
+msgstr ""
+
+msgid "unknown-invite"
+msgstr ""
+
+msgid "No such invite."
+msgstr ""
+
+msgid "friend"
+msgstr ""
+
+msgid "place"
+msgstr "endroit"
+
+msgid "show"
+msgstr ""
+
+msgid "heard"
 msgstr ""
 
 msgid "rooms"
@@ -92434,9 +93905,6 @@ msgstr ""
 msgid "leave"
 msgstr ""
 
-msgid "seq"
-msgstr ""
-
 msgid "more"
 msgstr ""
 
@@ -92445,6 +93913,16 @@ msgstr ""
 
 #. placeholders: {in_flight}
 msgid ", {in_flight} in flight"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
+msgid ""
+"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
+"{invites} invites, {waiting} waiting, {open} open"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}
+msgid "lobby: {name} {as_deref}, no pulse answered yet"
 msgstr ""
 
 #. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
@@ -92529,7 +94007,7 @@ msgstr "Tu as trop de parties ouvertes. Finis-en une ou quittes-en une."
 msgid "You are not in that game."
 msgstr "Tu ne fais pas partie de cette partie."
 
-msgid "Wait a moment before the next line."
+msgid "Wait a moment."
 msgstr ""
 
 msgid "You cannot reach that player."
@@ -92551,6 +94029,59 @@ msgstr ""
 msgid "phase"
 msgstr ""
 
+msgid "everyone"
+msgstr ""
+
+msgid "nobody"
+msgstr ""
+
+msgid "friends only"
+msgstr ""
+
+msgid "sent"
+msgstr ""
+
+msgid "accepted"
+msgstr ""
+
+msgid "declined"
+msgstr ""
+
+msgid "withdrawn"
+msgstr ""
+
+msgid "lapsed"
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}, away"
+msgstr ""
+
+#. placeholders: {name}, {clean_text}
+msgid "{name}, in {clean_text}"
+msgstr ""
+
+msgid "arrived"
+msgstr ""
+
+msgid "sat-down"
+msgstr ""
+
+msgid "your-move"
+msgstr ""
+
+msgid "invited"
+msgstr ""
+
+msgid "friend-here"
+msgstr ""
+
+msgid "open-table"
+msgstr ""
+
+msgid "channel-line"
+msgstr ""
+
 msgid "waiting for players"
 msgstr "en attente de joueurs"
 
@@ -92561,9 +94092,6 @@ msgid "abandoned"
 msgstr "abandonnée"
 
 msgid "muted"
-msgstr ""
-
-msgid "heard"
 msgstr ""
 
 msgid "Someone"
@@ -93212,9 +94740,6 @@ msgstr "la source des mises à jour est introuvable"
 msgid "the update source answered oddly: {why}"
 msgstr "la source des mises à jour a répondu bizarrement : {why}"
 
-msgid "Accept"
-msgstr "Accept"
-
 msgid "the release list is not JSON"
 msgstr "la liste des versions n'est pas du JSON"
 
@@ -93270,17 +94795,25 @@ msgstr "Wicket"
 msgid "Theo"
 msgstr "Theo"
 
-#~ msgid "{said}Tutorial done."
-#~ msgstr "{said}Tutoriel terminé."
+#~ msgid "The rail gun locks half a second sooner."
+#~ msgstr "Le canon à rail verrouille une demi-seconde plus tôt."
 
-#~ msgid "{said}Tutorial done. {outro}"
-#~ msgstr "{said}Tutoriel terminé. {outro}"
+#~ msgid "The bow faces straight ahead again."
+#~ msgstr "L'arc regarde de nouveau droit devant."
 
-#~ msgid "Step {at} of {steps}"
-#~ msgstr "Étape {at} sur {steps}"
+#~ msgid "Cleared. Meet a fast passer in its lane or use a slowdown pulse."
+#~ msgstr ""
+#~ "Passé. Croise un bolide dans son couloir ou utilise une impulsion de "
+#~ "ralentissement."
 
-#~ msgid "Banked as points."
-#~ msgstr "Déposés en points."
+#~ msgid "Walk {left_keys} to box {number}."
+#~ msgstr "Marche avec {left_keys} jusqu'à la boîte {number}."
+
+#~ msgid "Walk {right_keys} to box {number}."
+#~ msgstr "Marche avec {right_keys} jusqu'à la boîte {number}."
+
+#~ msgid "This row has 2 places."
+#~ msgstr "Cette rangée a 2 places."
 
 #~ msgid ""
 #~ "{sentence_start} and {r} move between the places in your guess, called a "
@@ -93289,37 +94822,38 @@ msgstr "Theo"
 #~ "{sentence_start} et {r} pour passer d'une place à l'autre dans ton essai, "
 #~ "qu'on appelle une rangée."
 
-#~ msgid "{sentence_start} starts the dance after four count-in beats."
-#~ msgstr "{sentence_start} lance la danse après quatre temps de décompte."
-
-#~ msgid "The bow faces straight ahead again."
-#~ msgstr "L'arc regarde de nouveau droit devant."
-
 #~ msgid "{sentence_start} eases the string without shooting."
 #~ msgstr "{sentence_start} relâche la corde sans tirer."
 
-#~ msgid "That is a shot."
-#~ msgstr "Voilà un tir."
-
-#~ msgid "A hit."
-#~ msgstr "Touché."
-
-#~ msgid "Find the ace of hearts."
-#~ msgstr "Trouve l'as de cœur."
-
-#~ msgid "Put the ace on the hearts foundation, past the stock."
-#~ msgstr "Pose l'as sur la fondation de cœur, après la pioche."
-
-#~ msgid "Placed."
-#~ msgstr "Posée."
-
-#~ msgid "A face-down card turns up when you move the cards off it."
+#~ msgid "Every room is a grid of floorboards, and you always face north."
 #~ msgstr ""
-#~ "Une carte face cachée se retourne quand tu déplaces les cartes posées "
-#~ "dessus."
+#~ "Chaque pièce est une grille de planches, et tu fais toujours face au nord."
 
-#~ msgid "Turn it over now."
-#~ msgstr "Retourne-la maintenant."
+#~ msgid "The dial runs from 0 to 99."
+#~ msgstr "Le cadran va de 0 à 99."
+
+#~ msgid "Falls cost nothing here."
+#~ msgstr "Les chutes ne coûtent rien ici."
+
+#~ msgid ""
+#~ "A gift left too long rides off the edge of the belt, and if it falls it "
+#~ "breaks."
+#~ msgstr ""
+#~ "Un cadeau laissé trop longtemps file au bout du tapis, et s'il tombe, il se "
+#~ "casse."
+
+#~ msgid ""
+#~ "{GIFTS} gifts sorted. A gift left too long rides off the edge of the belt, "
+#~ "and if it falls it breaks."
+#~ msgstr ""
+#~ "{GIFTS} cadeaux triés. Un cadeau laissé trop longtemps file au bout du "
+#~ "tapis, et s'il tombe, il se casse."
+
+#~ msgid "Hold {p} to wrap it."
+#~ msgstr "Maintiens {p} pour l'emballer."
+
+#~ msgid "Let go early and nothing is wrapped."
+#~ msgstr "Lâche trop tôt et rien n'est emballé."
 
 #~ msgid "Flat tyre."
 #~ msgstr "Pneu crevé."
@@ -93397,28 +94931,6 @@ msgstr "Theo"
 #~ msgid "a long tyre skid at a turn taken too fast."
 #~ msgstr "un long dérapage de pneu dans un virage pris trop vite."
 
-#~ msgid "Start the cranberries on the left burner."
-#~ msgstr "Lance les canneberges sur le feu de gauche."
-
-#~ msgid "Starting before its call is a fumble."
-#~ msgstr "Lancer avant l'appel, c'est une maladresse."
-
-#~ msgid "The recipe calls out each dish as you cook."
-#~ msgstr "La recette appelle chaque plat pendant que tu cuisines."
-
-#~ msgid "Every room is a grid of floorboards, and you always face north."
-#~ msgstr ""
-#~ "Chaque pièce est une grille de planches, et tu fais toujours face au nord."
-
-#~ msgid "{sentence_start} walks toward the far wall and {down} walks back."
-#~ msgstr "{sentence_start} avance vers le mur du fond et {down} recule."
-
-#~ msgid "The ball left the lane."
-#~ msgstr "La boule a quitté la piste."
-
-#~ msgid "{release} Gutter."
-#~ msgstr "{release} Rigole."
-
 #~ msgid "In a game, your second ball goes at the pins left."
 #~ msgstr "En partie, ta deuxième boule vise les quilles restantes."
 
@@ -93432,22 +94944,61 @@ msgstr "Theo"
 #~ "{release} {sentence_start} tombées. En partie, ta deuxième boule vise les "
 #~ "quilles restantes."
 
-#~ msgid "Cleared. Meet a fast passer in its lane or use a slowdown pulse."
-#~ msgstr ""
-#~ "Passé. Croise un bolide dans son couloir ou utilise une impulsion de "
-#~ "ralentissement."
-
 #~ msgid "Play starts a full night."
 #~ msgstr "Jouer lance une soirée complète."
 
-#~ msgid "Seeds sprout after part of a day."
-#~ msgstr "Les graines germent en une partie de journée."
-
-#~ msgid "The dial runs from 0 to 99."
-#~ msgstr "Le cadran va de 0 à 99."
-
 #~ msgid "In a real safe that is a strike, and three strikes jam it."
 #~ msgstr "Sur un vrai coffre, c'est une faute, et trois fautes le bloquent."
+
+#~ msgid ""
+#~ "The sky follows the real calendar, and more constellations rise as your "
+#~ "journal grows."
+#~ msgstr ""
+#~ "Le ciel suit le vrai calendrier, et d'autres constellations se lèvent à "
+#~ "mesure que ton journal grandit."
+
+#~ msgid ""
+#~ "Midnight Countdown, the New Year's Eve rhythm game, teaches itself on its "
+#~ "first night."
+#~ msgstr ""
+#~ "Compte à rebours de minuit, le jeu de rythme du réveillon du Nouvel An, "
+#~ "s'apprend tout seul pendant sa première nuit."
+
+#~ msgid "{said}Tutorial done."
+#~ msgstr "{said}Tutoriel terminé."
+
+#~ msgid "{said}Tutorial done. {outro}"
+#~ msgstr "{said}Tutoriel terminé. {outro}"
+
+#~ msgid "Banked as points."
+#~ msgstr "Déposés en points."
+
+#~ msgid "{sentence_start} starts the dance after four count-in beats."
+#~ msgstr "{sentence_start} lance la danse après quatre temps de décompte."
+
+#~ msgid "That is a shot."
+#~ msgstr "Voilà un tir."
+
+#~ msgid "A hit."
+#~ msgstr "Touché."
+
+#~ msgid "Starting before its call is a fumble."
+#~ msgstr "Lancer avant l'appel, c'est une maladresse."
+
+#~ msgid "The recipe calls out each dish as you cook."
+#~ msgstr "La recette appelle chaque plat pendant que tu cuisines."
+
+#~ msgid "{sentence_start} walks toward the far wall and {down} walks back."
+#~ msgstr "{sentence_start} avance vers le mur du fond et {down} recule."
+
+#~ msgid "The ball left the lane."
+#~ msgstr "La boule a quitté la piste."
+
+#~ msgid "{release} Gutter."
+#~ msgstr "{release} Rigole."
+
+#~ msgid "Seeds sprout after part of a day."
+#~ msgstr "Les graines germent en une partie de journée."
 
 #~ msgid "The wheel sprang back: {get} is not the number."
 #~ msgstr "La roue s'est détendue : {get} n'est pas le numéro."
@@ -93459,23 +95010,6 @@ msgstr "Theo"
 #~ "La roue s'est détendue : {get} n'est pas le numéro. Sur un vrai coffre, "
 #~ "c'est une faute, et trois fautes le bloquent. Trouve d'abord le cliquet à "
 #~ "{SECRET}."
-
-#~ msgid "Poured at {deg} degrees, right for Sencha."
-#~ msgstr "Versé à {deg} degrés, parfait pour le Sencha."
-
-#~ msgid "Poured at {deg} degrees, right for Sencha. The leaves are steeping."
-#~ msgstr ""
-#~ "Versé à {deg} degrés, parfait pour le Sencha. Les feuilles infusent."
-
-#~ msgid "Poured at {deg} degrees, {why}."
-#~ msgstr "Versé à {deg} degrés, {why}."
-
-#~ msgid ""
-#~ "Poured at {deg} degrees, {why}. Fresh water in the kettle. Press "
-#~ "{control_name} to try again."
-#~ msgstr ""
-#~ "Versé à {deg} degrés, {why}. De l'eau fraîche dans la bouilloire. Appuie "
-#~ "sur {control_name} pour réessayer."
 
 #~ msgid "The chest is on your right."
 #~ msgstr "Le coffre est à ta droite."
@@ -93490,41 +95024,8 @@ msgstr "Theo"
 #~ msgid "At the bell."
 #~ msgstr "À la cloche."
 
-#~ msgid ""
-#~ "The sky follows the real calendar, and more constellations rise as your "
-#~ "journal grows."
-#~ msgstr ""
-#~ "Le ciel suit le vrai calendrier, et d'autres constellations se lèvent à "
-#~ "mesure que ton journal grandit."
-
-#~ msgid "Falls cost nothing here."
-#~ msgstr "Les chutes ne coûtent rien ici."
-
-#~ msgid "Walk {left_keys} to box {number}."
-#~ msgstr "Marche avec {left_keys} jusqu'à la boîte {number}."
-
-#~ msgid "Walk {right_keys} to box {number}."
-#~ msgstr "Marche avec {right_keys} jusqu'à la boîte {number}."
-
 #~ msgid "A wrong delivery costs clock time."
 #~ msgstr "Une erreur coûte du temps."
-
-#~ msgid ""
-#~ "A gift left too long rides off the edge of the belt, and if it falls it "
-#~ "breaks."
-#~ msgstr ""
-#~ "Un cadeau laissé trop longtemps file au bout du tapis, et s'il tombe, il se "
-#~ "casse."
-
-#~ msgid ""
-#~ "{GIFTS} gifts sorted. A gift left too long rides off the edge of the belt, "
-#~ "and if it falls it breaks."
-#~ msgstr ""
-#~ "{GIFTS} cadeaux triés. Un cadeau laissé trop longtemps file au bout du "
-#~ "tapis, et s'il tombe, il se casse."
-
-#~ msgid "Hold {p} to wrap it."
-#~ msgstr "Maintiens {p} pour l'emballer."
 
 #~ msgid ""
 #~ "Hold {p} to wrap it. Keep holding until it is wrapped. Let go early and "
@@ -93536,9 +95037,6 @@ msgstr "Theo"
 #~ msgid "Keep holding until it is wrapped."
 #~ msgstr "Garde la touche jusqu'à ce qu'elle soit emballée."
 
-#~ msgid "Let go early and nothing is wrapped."
-#~ msgstr "Lâche trop tôt et rien n'est emballé."
-
 #~ msgid ""
 #~ "Wrapped and stamped. A wrong box goes back on the shelf and costs points, "
 #~ "never time."
@@ -93546,12 +95044,14 @@ msgstr "Theo"
 #~ "Emballé et tamponné. Une mauvaise boîte retourne sur l'étagère et coûte des "
 #~ "points, jamais du temps."
 
-#~ msgid ""
-#~ "Midnight Countdown, the New Year's Eve rhythm game, teaches itself on its "
-#~ "first night."
-#~ msgstr ""
-#~ "Compte à rebours de minuit, le jeu de rythme du réveillon du Nouvel An, "
-#~ "s'apprend tout seul pendant sa première nuit."
+#~ msgid "{page} Enter to start."
+#~ msgstr "{page} Enter pour commencer."
+
+#~ msgid "{page} Enter for more."
+#~ msgstr "{page} Enter pour la suite."
+
+#~ msgid "{page} Enter to continue."
+#~ msgstr "{page} Enter pour continuer."
 
 #~ msgid "{p} rings the row, {t} plays it back."
 #~ msgstr "{p} sonne la rangée, {t} la rejoue."
@@ -94169,32 +95669,6 @@ msgstr "Theo"
 #~ "trajectoire, et Escape met en pause."
 
 #~ msgid ""
-#~ "{sentence_start} and {k} step one board left or right. {sentence_start2} "
-#~ "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
-#~ "swing, and again lets go at the top of the swing. {sentence_start4} speaks "
-#~ "the frame, pins and your line, twice for the score, {k3} repeats the last "
-#~ "result, {k4} suggests a line, and Escape pauses."
-#~ msgstr ""
-#~ "{sentence_start} et {k} déplacent d'une latte à gauche ou à droite. "
-#~ "{sentence_start2} tourne la visée à droite et {k2} à gauche. "
-#~ "{sentence_start3} lance le balancier, et encore pour lâcher en haut du "
-#~ "balancier. {sentence_start4} donne la frame, les quilles et ta trajectoire, "
-#~ "deux fois pour le score, {k3} répète le dernier résultat, {k4} propose une "
-#~ "trajectoire, et Escape met en pause."
-
-#~ msgid ""
-#~ "Press {control_name} again, and let go right at the top of the swing."
-#~ msgstr ""
-#~ "Appuie encore sur {control_name}, et lâche pile en haut du balancier."
-
-#~ msgid ""
-#~ "The swing ran out. Press {control_name} again, and let go right at the top "
-#~ "of the swing."
-#~ msgstr ""
-#~ "Le balancier s'est épuisé. Appuie encore sur {control_name}, et lâche pile "
-#~ "en haut du balancier."
-
-#~ msgid ""
 #~ "{sentence_start} speaks the frame, the pins standing and your score. Press "
 #~ "it now."
 #~ msgstr ""
@@ -94691,14 +96165,227 @@ msgstr "Theo"
 #~ "{sentence_start} répète. {sentence_start2} donne un conseil. Escape met en "
 #~ "pause."
 
-#~ msgid "{page} Enter to start."
-#~ msgstr "{page} Enter pour commencer."
+#~ msgid "Step {at} of {steps}"
+#~ msgstr "Étape {at} sur {steps}"
 
-#~ msgid "{page} Enter for more."
-#~ msgstr "{page} Enter pour la suite."
+#~ msgid "Find the ace of hearts."
+#~ msgstr "Trouve l'as de cœur."
 
-#~ msgid "{page} Enter to continue."
-#~ msgstr "{page} Enter pour continuer."
+#~ msgid "Put the ace on the hearts foundation, past the stock."
+#~ msgstr "Pose l'as sur la fondation de cœur, après la pioche."
+
+#~ msgid "Placed."
+#~ msgstr "Posée."
+
+#~ msgid "A face-down card turns up when you move the cards off it."
+#~ msgstr ""
+#~ "Une carte face cachée se retourne quand tu déplaces les cartes posées "
+#~ "dessus."
+
+#~ msgid "Turn it over now."
+#~ msgstr "Retourne-la maintenant."
+
+#~ msgid ""
+#~ "{sentence_start} in lane {lane}, {relative}, lands in {left} seconds."
+#~ msgstr ""
+#~ "{sentence_start} au couloir {lane}, {relative}, atterrit dans {left} "
+#~ "secondes."
+
+#~ msgid ""
+#~ "Stay here: {with_article} lands in your lane in {left} seconds. Then step "
+#~ "aside: {with_article2} follows it."
+#~ msgstr ""
+#~ "Reste ici : {with_article} tombe dans ton couloir dans {left} secondes. "
+#~ "Puis écarte-toi : {with_article2} suit juste après."
+
+#~ msgid "{sentence_start} is coming down in your lane in {left} seconds."
+#~ msgstr "{sentence_start} tombe dans ton couloir dans {left} secondes."
+
+#~ msgid ""
+#~ "{sentence_start} is coming down in your lane in {left} seconds. {step}"
+#~ msgstr ""
+#~ "{sentence_start} tombe dans ton couloir dans {left} secondes. {step}"
+
+#~ msgid "Stay here: {with_article} lands in your lane in {left} seconds."
+#~ msgstr ""
+#~ "Reste ici : {with_article} tombe dans ton couloir dans {left} secondes."
+
+#~ msgid ""
+#~ "Move {way}: {with_article} lands in lane {lane}, {relative}, in {left} "
+#~ "seconds."
+#~ msgstr ""
+#~ "Va à {way} : {with_article} tombe au couloir {lane}, {relative}, dans "
+#~ "{left} secondes."
+
+#~ msgid "Start the cranberries on the left burner."
+#~ msgstr "Lance les canneberges sur le feu de gauche."
+
+#~ msgid ""
+#~ "{sentence_start3} starts the swing, and again lets go at the top of the "
+#~ "swing."
+#~ msgstr ""
+#~ "{sentence_start3} lance le balancier, et encore pour lâcher en haut du "
+#~ "balancier."
+
+#~ msgid ""
+#~ "{sentence_start} and {k} step one board left or right. {sentence_start2} "
+#~ "turns the aim right and {k2} turns it left. {sentence_start3} starts the "
+#~ "swing, and again lets go at the top of the swing. {sentence_start4} speaks "
+#~ "the frame, pins and your line, twice for the score, {k3} repeats the last "
+#~ "result, {k4} suggests a line, and Escape pauses."
+#~ msgstr ""
+#~ "{sentence_start} et {k} déplacent d'une latte à gauche ou à droite. "
+#~ "{sentence_start2} tourne la visée à droite et {k2} à gauche. "
+#~ "{sentence_start3} lance le balancier, et encore pour lâcher en haut du "
+#~ "balancier. {sentence_start4} donne la frame, les quilles et ta trajectoire, "
+#~ "deux fois pour le score, {k3} répète le dernier résultat, {k4} propose une "
+#~ "trajectoire, et Escape met en pause."
+
+#~ msgid "Mid swing. {sentence_start} lets go."
+#~ msgstr "En plein balancier. {sentence_start} pour lâcher."
+
+#~ msgid "{sentence_start} lets go."
+#~ msgstr "{sentence_start} pour lâcher."
+
+#~ msgid "Mid swing. {sentence_start} lets go at the top of the swing."
+#~ msgstr ""
+#~ "En plein balancier. {sentence_start} pour lâcher en haut du balancier."
+
+#~ msgid "{sentence_start} lets go at the top of the swing."
+#~ msgstr "{sentence_start} pour lâcher en haut du balancier."
+
+#~ msgid ""
+#~ "Press {control_name} again, and let go right at the top of the swing."
+#~ msgstr ""
+#~ "Appuie encore sur {control_name}, et lâche pile en haut du balancier."
+
+#~ msgid ""
+#~ "The swing ran out. Press {control_name} again, and let go right at the top "
+#~ "of the swing."
+#~ msgstr ""
+#~ "Le balancier s'est épuisé. Appuie encore sur {control_name}, et lâche pile "
+#~ "en haut du balancier."
+
+#~ msgid "{w}.{p} seconds"
+#~ msgstr "{w},{p} secondes"
+
+#~ msgid ""
+#~ "Across. You step onto {to}. {t} seconds, par {par}.{clean_text} Bonus "
+#~ "{bonus}. Score {score}."
+#~ msgstr ""
+#~ "Traversé. Tu poses le pied sur {to}. {t} secondes, temps cible "
+#~ "{par}.{clean_text} Bonus {bonus}. Score {score}."
+
+#~ msgid "{t} seconds, par {par}.{clean_text} Bonus {bonus}."
+#~ msgstr "{t} secondes, temps cible {par}.{clean_text} Bonus {bonus}."
+
+#~ msgid " {t} seconds, par "
+#~ msgstr " {t} secondes, temps cible "
+
+#~ msgid " {timed} seconds, par "
+#~ msgstr " {timed} secondes, temps cible "
+
+#~ msgid ""
+#~ "How games say distances and speeds: metric, or US feet and miles. Enter, "
+#~ "Left or Right changes it."
+#~ msgstr ""
+#~ "Comment les jeux disent distances et vitesses : métrique, ou pieds et miles "
+#~ "US. Enter, Left ou Right pour changer."
+
+#~ msgid "Poured at {at} degrees."
+#~ msgstr "Versé à {at} degrés."
+
+#~ msgid "Poured at {at} degrees. Steeping."
+#~ msgstr "Versé à {at} degrés. Infusion."
+
+#~ msgid ""
+#~ "A {word} cup, {points} points. Poured at {heat} degrees, {name} wants "
+#~ "{heat2}. Steeped {seconds_words}, it likes {steep}. {sentence_start} brews "
+#~ "another."
+#~ msgstr ""
+#~ "Une tasse {word}, {points} points. Versé à {heat} degrés, {name} en veut "
+#~ "{heat2}. Infusé {seconds_words}, il aime {steep}. {sentence_start} en "
+#~ "prépare un autre."
+
+#~ msgid "Poured at {heat} degrees, {name} wants {heat2}."
+#~ msgstr "Versé à {heat} degrés, {name} en veut {heat2}."
+
+#~ msgid "it wants {degrees} degrees"
+#~ msgstr "il veut {degrees} degrés"
+
+#~ msgid "kettle at {degrees} degrees, {words}"
+#~ msgstr "bouilloire à {degrees} degrés, {words}"
+
+#~ msgid "The kettle: {words}, {degrees} degrees."
+#~ msgstr "La bouilloire : {words}, {degrees} degrés."
+
+#~ msgid "Low rumble, about 40 degrees."
+#~ msgstr "Grondement sourd, environ 40 degrés."
+
+#~ msgid "Small bubbles, about 65 degrees."
+#~ msgstr "Petites bulles, environ 65 degrés."
+
+#~ msgid "Soft hiss, about 80 degrees."
+#~ msgstr "Léger sifflement, environ 80 degrés."
+
+#~ msgid "Rolling hiss, about 92 degrees."
+#~ msgstr "Sifflement roulant, environ 92 degrés."
+
+#~ msgid ""
+#~ "Rumble: the kettle's low song as it starts to warm, up to about 65 degrees."
+#~ msgstr ""
+#~ "Grondement : le chant grave de la bouilloire qui commence à chauffer, "
+#~ "jusqu'à environ 65 degrés."
+
+#~ msgid "the kettle's low song as it starts to warm, up to about 65 degrees."
+#~ msgstr ""
+#~ "le chant grave de la bouilloire qui commence à chauffer, jusqu'à environ 65 "
+#~ "degrés."
+
+#~ msgid ""
+#~ "Hiss: the kettle's rushing song from about 80 degrees, rising toward the "
+#~ "boil."
+#~ msgstr ""
+#~ "Sifflement : le chant pressé de la bouilloire dès environ 80 degrés, qui "
+#~ "monte vers l'ébullition."
+
+#~ msgid ""
+#~ "the kettle's rushing song from about 80 degrees, rising toward the boil."
+#~ msgstr ""
+#~ "le chant pressé de la bouilloire dès environ 80 degrés, qui monte vers "
+#~ "l'ébullition."
+
+#~ msgid "Whistle: a gentle whistle. The kettle is at the boil, 100 degrees."
+#~ msgstr "Sifflet : un doux sifflet. La bouilloire bout, 100 degrés."
+
+#~ msgid "a gentle whistle. The kettle is at the boil, 100 degrees."
+#~ msgstr "un doux sifflet. La bouilloire bout, 100 degrés."
+
+#~ msgid "{degrees} degrees, {words}."
+#~ msgstr "{degrees} degrés, {words}."
+
+#~ msgid "Poured at {deg} degrees, right for Sencha."
+#~ msgstr "Versé à {deg} degrés, parfait pour le Sencha."
+
+#~ msgid "Poured at {deg} degrees, right for Sencha. The leaves are steeping."
+#~ msgstr ""
+#~ "Versé à {deg} degrés, parfait pour le Sencha. Les feuilles infusent."
+
+#~ msgid "Poured at {deg} degrees, {why}."
+#~ msgstr "Versé à {deg} degrés, {why}."
+
+#~ msgid ""
+#~ "Poured at {deg} degrees, {why}. Fresh water in the kettle. Press "
+#~ "{control_name} to try again."
+#~ msgstr ""
+#~ "Versé à {deg} degrés, {why}. De l'eau fraîche dans la bouilloire. Appuie "
+#~ "sur {control_name} pour réessayer."
+
+#~ msgid "Launched {launches} of {n}, {clock}."
+#~ msgstr "{launches} lancées sur {n}, {clock}."
+
+#~ msgid "Launched {launches} of {n}, {clock}. {trim_end_matches} selected."
+#~ msgstr "{launches} lancées sur {n}, {clock}. {trim_end_matches} choisi."
 
 #~ msgid "{word}, {points} points{tail}."
 #~ msgstr "{word}, {points} points{tail}."
@@ -97720,9 +99407,6 @@ msgstr "Theo"
 #~ "{sentence_start} passe à la cloche suivante vers le grave, {d} remonte. La "
 #~ "cloche 1, l'aiguë, est la plus haute. Change de cloche jusqu'à la cloche 6, "
 #~ "le bourdon, la plus grave."
-
-#~ msgid "This row has 2 places."
-#~ msgstr "Cette rangée a 2 places."
 
 #~ msgid ""
 #~ "{sentence_start} and {r} move between the places in your guess, called a "
@@ -118967,54 +120651,6 @@ msgstr "Theo"
 #~ "Le long lac sous une forte neige, le même pour tout le monde ce mois-ci. "
 #~ "Chaque lanterne dégage moins la glace."
 
-#~ msgid ""
-#~ "A winter special. Skate a frozen pond at night, taking lanterns as they "
-#~ "light, while the snow comes down. Play once, even in practice, to keep it "
-#~ "all year."
-#~ msgstr ""
-#~ "Un spécial d'hiver. Patine sur un étang gelé la nuit, en prenant les "
-#~ "lanternes qui s'allument, pendant que la neige tombe. Joue une fois, même "
-#~ "en entraînement, pour le garder toute l'année."
-
-#~ msgid ""
-#~ "Skate a frozen pond at night, taking lanterns as they light, while the snow "
-#~ "comes down. The Frost Fair opens in winter."
-#~ msgstr ""
-#~ "Patine sur un étang gelé la nuit, en prenant les lanternes qui s'allument, "
-#~ "pendant que la neige tombe. La Frost Fair ouvre en hiver."
-
-#~ msgid ""
-#~ "A winter special. Skate a frozen pond at night, taking lanterns as they "
-#~ "light, while the snow comes down."
-#~ msgstr ""
-#~ "Un spécial d'hiver. Patine sur un étang gelé la nuit, en prenant les "
-#~ "lanternes qui s'allument, pendant que la neige tombe."
-
-#~ msgid "Every pond with its stars and best. A star on one opens the next."
-#~ msgstr ""
-#~ "Chaque étang avec ses étoiles et son record. Une étoile sur l'un débloque "
-#~ "le suivant."
-
-#~ msgid ""
-#~ "The village pond, slowly, with no snow and nothing scored. Every lantern is "
-#~ "named."
-#~ msgstr ""
-#~ "L'étang du village, lentement, sans neige et sans score. Chaque lanterne "
-#~ "est nommée."
-
-#~ msgid ""
-#~ "Your stars and bests on every pond, the Frost Fair and the lantern skate, "
-#~ "your tallies, and your challenge results."
-#~ msgstr ""
-#~ "Tes étoiles et records sur chaque étang, la Frost Fair et le patinage aux "
-#~ "lanternes, tes totaux, et tes résultats de défis."
-
-#~ msgid ""
-#~ "Plays the lanterns, the drifts, the thin ice, your partner and the spin."
-#~ msgstr ""
-#~ "Joue les lanternes, les congères, la glace fine, ton partenaire et la "
-#~ "pirouette."
-
 #~ msgid "The village pond, slowly, everything named. Nothing is scored."
 #~ msgstr "L'étang du village, lentement, tout est nommé. Rien n'est noté."
 
@@ -127318,9 +128954,6 @@ msgstr "Theo"
 
 #~ msgid " and found {found} {else}"
 #~ msgstr " et trouvé {found} {else}"
-
-#~ msgid "place"
-#~ msgstr "endroit"
 
 #~ msgid "places"
 #~ msgstr "endroits"

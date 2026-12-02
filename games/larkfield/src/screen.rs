@@ -537,6 +537,25 @@ pub fn settler_pages(h: &Hamlet) -> Vec<String> {
 }
 
 impl State<Parlor> for HamletScreen {
+    /// J, L and P on the triggers and the right stick.
+    fn pad_keys(&self) -> &'static [hearken::PadKey] {
+        use hearken::{ControllerButton, PadChord};
+        const KEYS: &[hearken::PadKey] = &[
+            (
+                PadChord::plain(ControllerButton::RightTrigger),
+                hearken::Key::J,
+            ),
+            (
+                PadChord::plain(ControllerButton::LeftTrigger),
+                hearken::Key::L,
+            ),
+            (
+                PadChord::plain(ControllerButton::RightStickUp),
+                hearken::Key::P,
+            ),
+        ];
+        KEYS
+    }
     fn visuals(&self, ctx: &Ctx<Parlor>) -> hearken::visuals::Scene {
         self.visual_scene(ctx)
     }
@@ -587,7 +606,12 @@ impl State<Parlor> for HamletScreen {
     }
 
     fn resume(&mut self, ctx: &mut Ctx<Parlor>) {
+        let from_overlay = self.waiting == Waiting::Nothing;
         self.resume_quiet(ctx);
+        if from_overlay && !self.done && self.h.borrow().phase == Phase::Day {
+            let line = self.h.borrow().where_line();
+            ctx.say(line);
+        }
     }
 
     fn resume_quiet(&mut self, ctx: &mut Ctx<Parlor>) {

@@ -18,7 +18,7 @@ Each cup pairs well with certain tastes: the big mug for strong and warming cups
 
 Space puts the kettle on, and it takes about 13 seconds to heat from cold to a full boil. Press Space again to lift the kettle off and pour onto the leaves.
 
-Different teas want different water temperatures. Green and white teas like around 75 or 80 degrees, oolongs and roasted teas like about 90, and black teas and herbs want 100 degrees. S reads the current temperature alongside what the tea wants, and Tab checks the kettle up close.
+Different teas want different water temperatures. Green and white teas like around 75 or 80 degrees, oolongs and roasted teas like about 90, and black teas and herbs want 100 degrees. These are in Celsius; set Units to US in Settings to hear Fahrenheit. S reads the current temperature alongside what the tea wants, and Tab checks the kettle up close.
 
 ## Steeping
 
@@ -26,7 +26,7 @@ Once you pour, the leaves start steeping, and Space lifts them out. Most teas st
 
 ## How the cup went
 
-Your guest takes a sip and tells you how it turned out: perfect, lovely, pleasant, or kind. Every cup scores up to 100 points. Picking a tea that matches the guest's taste matters most, followed by water within 3 degrees of the target and a steep within 1 second. A matching cup adds a small bonus, and 90 or higher makes a perfect cup. Whenever a cup falls short of perfect, the guest mentions the one change that would help most, like "A little strong" or "It wanted hotter water."
+Your guest takes a sip and tells you how it turned out: perfect, lovely, pleasant, or kind. Every cup scores up to 100 points. Picking a tea that matches the guest's taste matters most, followed by water within 3 degrees Celsius of the target and a steep within 1 second. A matching cup adds a small bonus, and 90 or higher makes a perfect cup. Whenever a cup falls short of perfect, the guest mentions the one change that would help most, like "A little strong" or "It wanted hotter water."
 
 ## Coins and tips
 

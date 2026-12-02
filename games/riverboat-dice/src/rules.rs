@@ -460,7 +460,9 @@ impl Night {
                 report.doubled = true;
             }
             self.rolls += 1;
-            self.longest_stay = self.longest_stay.max(self.rolls);
+            if self.seats[YOU].seated {
+                self.longest_stay = self.longest_stay.max(self.rolls);
+            }
             report.pot = self.pot;
             // Everyone decides on the same table, before anyone stands.
             let standing: Vec<usize> = (0..self.seats.len())

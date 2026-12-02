@@ -40,8 +40,18 @@ fn shift(ctx: &mut Ctx<Parlor>, lane: &Cell<usize>, a: ParlorAction) -> Option<S
     Some(format!("{}.", LANES[to]))
 }
 
-/// The tutorial, naming the player's own controls.
+/// The tutorial, with its own music in place of the title's (see
+/// [`crate::music`]).
 pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
+    let music = Rc::new(std::cell::RefCell::new(crate::music::LessonMusic::new()));
+    let m = Rc::clone(&music);
+    steps(ctx)
+        .every_frame(move |ctx, step, dt| m.borrow_mut().frame(ctx, step, dt))
+        .on_exit(move |ctx| music.borrow_mut().stop(ctx))
+}
+
+/// The tutorial's steps, naming the player's own controls.
+fn steps(ctx: &mut Ctx<Parlor>) -> Lesson {
     let k = |a| ctx.control_name(a);
     let (l, r, boost, fire, slow, prio) = (
         k(ParlorAction::Left),

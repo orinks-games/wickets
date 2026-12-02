@@ -350,9 +350,17 @@ impl RunScreen {
         last.1 = timed;
         let old_score = run.score;
         run.score -= lost;
+        let secs = |v: f64| {
+            let n = v.round() as u32;
+            if n == 1 {
+                "1 second".to_string()
+            } else {
+                format!("{n} seconds")
+            }
+        };
         let mut said = line.replacen(
-            &format!(" {t:.1} seconds, par "),
-            &format!(" {timed:.1} seconds, par "),
+            &format!(" {}, par ", secs(t)),
+            &format!(" {}, par ", secs(timed)),
             1,
         );
         said = said.replacen(

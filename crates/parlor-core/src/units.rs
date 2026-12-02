@@ -63,6 +63,21 @@ pub fn store(ctx: &mut Ctx<Parlor>, units: Units) {
     set_current(units);
 }
 
+/// Degrees Celsius in the current units: Fahrenheit for US.
+pub fn from_celsius(c: f64) -> f64 {
+    if us() {
+        c * 9.0 / 5.0 + 32.0
+    } else {
+        c
+    }
+}
+
+/// A temperature in whole degrees: "80 degrees", or "176 degrees" in US
+/// units.
+pub fn degrees(c: f64) -> String {
+    format!("{} degrees", from_celsius(c).round() as i64)
+}
+
 /// Metres in the current units: feet for US.
 pub fn from_metres(m: f64) -> f64 {
     if us() {
@@ -223,7 +238,7 @@ pub fn row() -> SettingsRow<Parlor> {
             }
             .to_string())
         },
-        "How games say distances and speeds: metric, or US feet and miles. Enter, Left or Right changes it.",
+        "How games say distances, speeds and temperatures: metric, or US feet, miles and Fahrenheit. Enter, Left or Right changes it.",
     )
 }
 

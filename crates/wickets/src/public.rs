@@ -22,7 +22,7 @@ pub use games::{
 };
 pub use lobby::{
     after_comma, happenings, happenings_line, last_game, CategoryList, ChallengeBoard,
-    ChallengeList, GameList, Lobby, StoryGameList, LAST_GAME_KEY, NEEDS_DATE,
+    ChallengeList, GameList, Lobby, StoryGameList, LAST_GAME_KEY, NEEDS_DATE, NEW_HERE,
 };
 pub use today::TodayList;
 
