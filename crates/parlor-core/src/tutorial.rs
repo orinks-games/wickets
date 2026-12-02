@@ -1582,7 +1582,7 @@ mod tests {
         h.clear();
         h.send(InputEvent::axis(hearken::ControllerAxis::TriggerRight, 32767));
         h.send(InputEvent::axis(hearken::ControllerAxis::TriggerRight, 0));
-        assert_eq!(h.spoken(), ["Shot.", "One. Tutorial done."]);
+        assert_eq!(h.spoken(), ["Shot.", "One. Tutorial done. Enter to continue."]);
     }
 
     #[test]
