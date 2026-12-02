@@ -3300,8 +3300,8 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid ""
-"Sound synthesis powered by Klang. Parts of blal1's genny, the procedural "
-"sound generator that made the game's sounds, are derived from the Klang "
+"Sound synthesis powered by Klang. Parts of genny, the procedural sound "
+"generator that made the game's sounds, are derived from the Klang "
 "procedural sound library, Copyright 2025 Chris Nash, under the Klang Open "
 "License 1.0. That licence is the Apache License 2.0 with an attribution "
 "requirement."
@@ -3313,9 +3313,9 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid ""
-"Parts of blal1's genny, the procedural sound generator that made the game's "
-"sounds, are derived from the Klang procedural sound library, Copyright 2025 "
-"Chris Nash, under the Klang Open License 1.0."
+"Parts of genny, the procedural sound generator that made the game's sounds, "
+"are derived from the Klang procedural sound library, Copyright 2025 Chris "
+"Nash, under the Klang Open License 1.0."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3969,9 +3969,7 @@ msgid ""
 msgstr ""
 
 #: crates/wickets/src/public.rs
-msgid ""
-"Built-in voice: genny speech, by Oriol Gomez and blal1, used with "
-"permission."
+msgid "Built-in voice: genny speech, by Oriol Gomez, used with permission."
 msgstr ""
 
 #: crates/wickets/src/public.rs
