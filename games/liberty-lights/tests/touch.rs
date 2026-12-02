@@ -61,8 +61,9 @@ fn turn(h: &mut Headless<Parlor>) {
 #[test]
 fn the_tutorial_runs_on_gestures() {
     let mut h = phone();
-    let sky = tutorial::sky();
-    let lesson = tutorial::lesson_on(&mut h.app.ctx, sky.clone());
+    let done = std::rc::Rc::new(std::cell::Cell::new(false));
+    let sky = tutorial::sky_with(std::rc::Rc::clone(&done));
+    let lesson = tutorial::lesson_on(&mut h.app.ctx, sky.clone(), done);
     assert!(
         lesson.prompts()[1].starts_with("Double tap for your own count-in"),
         "{:?}",

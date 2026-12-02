@@ -18,7 +18,8 @@ pub fn patch(ctx: &mut Ctx<Parlor>) -> Live<EveningScreen> {
     // The lesson's own steps say when a firefly is in reach.
     screen.taught_already(&["near"]);
     Live::new(screen).guard(|_, _, event| {
-        heads_home(event).then(|| "Stay out a little longer: the lesson ends in the meadow.".to_string())
+        heads_home(event)
+            .then(|| "Stay out a little longer: the lesson ends in the meadow.".to_string())
     })
 }
 
@@ -45,7 +46,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
     // reaching it never comes before it is taught.
     let walk = patch.step(
         format!(
-            "{}, {d}, {l}, and {r} walk one step at a time, with {u} always north. A firefly is drifting out in the meadow. Walk toward it until it is in reach.",
+            "{}, {d}, {l}, and {r} walk, with {u} always north. Walk toward the firefly until a soft hum says it is close enough to catch.",
             sentence_start(&u)
         ),
         move |s: &EveningScreen, _| {
@@ -53,34 +54,43 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, patch: Live<EveningScreen>) -> Lesson {
             let walked = (x - start.0).abs() + (y - start.1).abs() >= 1.0;
             (walked && s.evening.in_reach()).then(|| "In reach.".to_string())
         },
-    );
-
-    let catch = patch.step(
-        format!(
-            "{} catches a firefly in reach, as long as it is glowing. {} right as the firefly lights up.",
-            sentence_start(&p),
-            if ctx.uses_touch() { ctx.control_prompt(ParlorAction::Primary) } else { "Press it".to_string() }
-        ),
-        // The meadow says what was caught; the lesson goes on without a
-        // second line.
-        |s: &EveningScreen, _| (s.evening.caught >= 1).then(String::new),
-    );
-
-    let release = patch.step(
-        format!(
-            "{} sets the fireflies in your jar free, ringing their notes together as a chord. Release your jar now.",
-            sentence_start(&t)
-        ),
-        |s: &EveningScreen, _| (s.evening.releases >= 1).then(String::new),
-    );
-
-    Lesson::new(
-        ID,
-        "Firefly Meadow",
-        "Wander a meadow at dusk and catch blinking fireflies in your jar. Nothing here can go wrong. Try it out on the practice patch.",
     )
-    .step(walk)
-    .step(catch)
-    .step(release)
-    .outro(format!("Some species flash two or three times in a row, so {} once for every flash. Your jar holds 6 fireflies, and named chords are saved in your journal. Pick Play to walk the home meadow.", crate::evening::press(ctx, ParlorAction::Primary)))
+    .teaches(&[
+        ParlorAction::Up,
+        ParlorAction::Down,
+        ParlorAction::Left,
+        ParlorAction::Right,
+    ]);
+
+    let catch = patch
+        .step(
+            format!(
+                "{} catches it, but only while it glows. {} right as it lights up.",
+                sentence_start(&p),
+                if ctx.uses_touch() {
+                    ctx.control_prompt(ParlorAction::Primary)
+                } else {
+                    "Press it".to_string()
+                }
+            ),
+            // The meadow says what was caught; the lesson goes on without a
+            // second line.
+            |s: &EveningScreen, _| (s.evening.caught >= 1).then(String::new),
+        )
+        .teaches(&[ParlorAction::Primary]);
+
+    let release = patch
+        .step(
+            format!(
+                "{} sets the fireflies in your jar free. Release your jar now.",
+                sentence_start(&t)
+            ),
+            |s: &EveningScreen, _| (s.evening.releases >= 1).then(String::new),
+        )
+        .teaches(&[ParlorAction::Secondary]);
+
+    Lesson::new(ID, "Firefly Meadow", "Wander a meadow at dusk.")
+        .step(walk)
+        .step(catch)
+        .step(release)
 }

@@ -364,6 +364,8 @@
   },
   {
    "out": "gong/strike.wav",
+   "genny": "oriol",
+   "loudness": -14,
    "layers": [
     {
      "type": "drum",
@@ -371,13 +373,31 @@
      "at": 0,
      "gain": 1.0,
      "params": {
-      "tune": 110,
-      "decay": 2.2
+      "tune": 140,
+      "decay": 2.4
      }
+    },
+    {
+     "type": "drum",
+     "kind": "ride_bell",
+     "at": 0,
+     "gain": 0.45,
+     "params": {}
+    },
+    {
+     "type": "drum",
+     "kind": "finger_cymbals",
+     "at": 0,
+     "gain": 0.3,
+     "params": {}
     }
    ],
-   "normalize": -4,
    "fx": [
+    {
+     "type": "reverb",
+     "mix": 0.15,
+     "size": 0.6
+    },
     {
      "type": "mono"
     }

@@ -26,12 +26,11 @@ pub fn kitchen() -> Live<Kitchen> {
     Live::new(Kitchen::with_course(Mode::Course(1), course(1)).in_lesson())
 }
 
-/// Holds the meal's clock while `line` is read, about 0.4 seconds plus
-/// 15 characters a second, so no call or "Hurry" talks over the step.
-fn hold_for(kitchen: &Live<Kitchen>, line: &str) -> impl FnMut(&mut Ctx<Parlor>) {
+/// Brief beat after a step prompt before the meal's clock resumes; the
+/// kitchen's own `RunClock` already holds the clock while speech plays.
+fn hold_for(kitchen: &Live<Kitchen>, _line: &str) -> impl FnMut(&mut Ctx<Parlor>) {
     let kitchen = kitchen.clone();
-    let secs = 0.4 + line.chars().count() as f64 / 15.0;
-    move |_ctx| kitchen.with_mut(|k| k.hold = secs)
+    move |_ctx| kitchen.with_mut(|k| k.hold = 0.5)
 }
 
 /// "Perfect." for a step's timing score.
@@ -52,18 +51,18 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
         k(ParlorAction::Right),
         k(ParlorAction::Primary),
     );
-    let (pp, hh) = (
-        press(ctx, ParlorAction::Primary),
-        sentence_start(&press(ctx, ParlorAction::Hint)),
-    );
+    let pp = press(ctx, ParlorAction::Primary);
 
-    let begin = kitchen.step(
-        format!("{} starts cooking. Start now.", sentence_start(&p)),
-        |k: &Kitchen, _| (k.phase == Phase::Cooking).then(String::new),
-    );
+    let begin = kitchen
+        .step(
+            format!("{} starts cooking. Start now.", sentence_start(&p)),
+            |k: &Kitchen, _| (k.phase == Phase::Cooking).then(String::new),
+        )
+        .teaches(&[ParlorAction::Primary]);
 
     let start_text = format!(
-        "The recipe calls out each dish as you cook. Move to its station with {l} and {r}, then {pp} to get it going. Starting before its call is a fumble. Start the cranberries on the left burner."
+        "{} and {r} move between stations. Wait for the recipe to call the cranberries, go to their station, and {pp} to start them.",
+        sentence_start(&l)
     );
     let start_hold = hold_for(&kitchen, &start_text);
     let start = kitchen
@@ -72,10 +71,11 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
             d.started()
                 .then(|| format!("On the heat. {}", grade_of(d.scores.last())))
         })
-        .start(start_hold);
+        .start(start_hold)
+        .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     let tend_text = format!(
-        "When the sauce bubbles up, {pp} to stir right away for a perfect score. Stir it twice, then take it off the heat."
+        "When the sauce bubbles up, {pp} to stir. Three rising bells mean perfect. Stir it twice, then {pp} once more to take it off the heat."
     );
     let tend_hold = hold_for(&kitchen, &tend_text);
     let tend = kitchen
@@ -94,12 +94,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, kitchen: Live<Kitchen>) -> Lesson {
     Lesson::new(
         ID,
         "Harvest Feast",
-        "It is Thanksgiving, and you are running a kitchen with up to five cooking stations in an arc in front of you. Start with a single saucepan to get the hang of it",
+        "It is Thanksgiving, and you are running the kitchen",
     )
     .step(begin)
     .step(start)
     .step(tend)
-    .outro(format!(
-        "Later courses bring in more stations, and you move between them with {l} and {r}. {hh} anytime to find out what needs you most. Choose Play to start course 1."
-    ))
 }

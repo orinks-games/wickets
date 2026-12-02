@@ -155,7 +155,11 @@ fn normal_is_the_default_and_settings_ends_with_pace() {
     h.frame(0.0);
     assert_eq!(s.borrow().run_clock.pace(), Pace::Normal);
     let rows = <freewheel::Freewheel as parlor_core::menus::TitleGame>::settings(&h.app.ctx);
-    assert_eq!(rows.len(), 4, "call-outs, units, then pace, then wait for speech");
+    assert_eq!(
+        rows.len(),
+        4,
+        "call-outs, units, then pace, then wait for speech"
+    );
 }
 
 #[test]
@@ -379,7 +383,9 @@ fn records_course_select_and_the_title_name_both_boards() {
     h.press(Key::F1);
     let said = h.spoken().join(" ");
     assert!(
-        said.contains("Opens on Station Run, best 1 minute 4.0 seconds, relaxed best 1 minute 50.0 seconds."),
+        said.contains(
+            "Opens on Station Run, best 1 minute 4.0 seconds, relaxed best 1 minute 50.0 seconds."
+        ),
         "{said}"
     );
 }

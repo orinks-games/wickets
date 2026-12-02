@@ -313,6 +313,9 @@ fn the_drift_step_waits_for_a_drift_heard_after_it_starts() {
     h.app.ctx.push(lesson);
     h.frame(0.0);
     tap(&mut h, Key::Space);
+    // Into another lane, for the leaning step.
+    pond.with_mut(|s| s.skate.x += snowfall_skate::rules::lane_x(1));
+    h.frame(DT);
     // One drift is already on its way when the drift step begins.
     pond.with_mut(|s| {
         s.skate.tally.taken = 1;

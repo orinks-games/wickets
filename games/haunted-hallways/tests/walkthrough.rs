@@ -75,7 +75,7 @@ fn the_tutorial_walks_the_practice_house() {
     assert_eq!(h.app.top_name(), "lesson");
     assert!(spoke(
         &h,
-        "The doors of Nevermore Manor have locked behind you. Each floor is a chain of rooms, and solving each room's puzzle unlocks the exit."
+        "The doors of Nevermore Manor have locked behind you."
     ));
     assert!(spoke(&h, "The Up arrow walks north"), "{:?}", h.spoken());
     h.press(Key::Escape);
@@ -131,10 +131,9 @@ fn the_tutorial_walks_the_practice_house() {
     // The foyer: walking, status in two presses, a named thing, the door.
     let run = house.with(|x| x.run.clone());
     walk(&mut h, &house, (run.x + 2, run.y));
-    said(&h, "Good, you are moving through the house.");
+    said(&h, "Good.");
     h.press(Key::S);
     h.press(Key::S);
-    said(&h, "That second check gives the full picture");
     // The lesson names the thing, and so does the second S.
     said(&h, "This room wants the ticking clock");
     said(&h, "Puzzle: find the ticking clock.");
@@ -146,29 +145,28 @@ fn the_tutorial_walks_the_practice_house() {
         "Room 1 of 4: The foyer. Find the ticking clock. The exit is in the north wall, at column 3 of 5.",
     );
     solve(&mut h, &house);
-    said(&h, "Solving a room unlocks its exit");
+    said(&h, "A bolt slides back: the door is open.");
     out(&mut h, &house);
     said(&h, "There is no going back.");
 
     // The library: a ghost to freeze for, a charm, a phonograph, a hint.
-    assert!(spoke(&h, "One is coming now."));
+    assert!(spoke(&h, "A ghost is coming."));
     for _ in 0..30 * 4 {
-        if spoke(&h, "It drifts away without spotting you.") {
+        if spoke(&h, "it drifted away.") {
             break;
         }
         wait(&mut h, 0.25);
     }
-    said(&h, "It drifts away without spotting you.");
+    said(&h, "it drifted away.");
     assert_eq!(house.with(|x| x.run.courage), 3);
     walk(&mut h, &house, (4, 1));
-    said(&h, "That is salt, which wards off one catch.");
+    said(&h, "Salt wards off one catch.");
     assert!(!spoke(&h, "You carry 1 pinch"), "{:?}", h.spoken());
     assert!(!spoke(&h, "candle stub"), "{:?}", h.spoken());
     assert_eq!(house.with(|x| x.run.salt), 1);
     solve(&mut h, &house);
-    said(&h, "Riddle rooms work the same way");
+    said(&h, "Solved.");
     h.press(Key::H);
-    said(&h, "Hints cost a little more time the deeper you go.");
     out(&mut h, &house);
 
     // The dining hall: around the rotten board to the spirit, and an
@@ -196,7 +194,7 @@ fn the_tutorial_walks_the_practice_house() {
     // The parlour: the candle, with the shadow about. Finding it ends the
     // lesson; the hound is taught where it is first met.
     solve(&mut h, &house);
-    said(&h, "The shadow never follows you out of its room.");
+    said(&h, "You found the candle.");
     // The room gives its name, its thing and its door; the lesson does
     // the teaching.
     said(
@@ -206,7 +204,8 @@ fn the_tutorial_walks_the_practice_house() {
     assert!(!spoke(&h, "follows your footsteps"), "{:?}", h.spoken());
     assert!(!spoke(&h, "hound"), "{:?}", h.spoken());
     said(&h, "Tutorial done.");
-    said(&h, "Deeper floors bring new dangers");
+    // The lesson waits on its closing line for Enter.
+    h.press(Key::Return);
     assert_eq!(h.app.top_name(), "haunted_hallways");
 }
 
@@ -256,43 +255,23 @@ fn the_practice_house_holds_each_door_until_its_lesson_is_done() {
         }
     };
 
-    // The foyer, solved before the walking and status steps are done:
-    // its door stays held, and walking, Space and S all say so.
-    solve(&mut h, &house);
-    assert_eq!(house.with(|x| x.run.exit_state()), ExitState::Held);
-    let room = house.with(|x| x.run.current().clone());
-    walk(&mut h, &house, room.inside(room.exit));
-    h.clear();
-    h.press(key_for(room.exit.side));
-    assert!(
-        spoke(&h, "Not yet. F1 says what the lesson asks."),
-        "{:?}",
-        h.spoken()
-    );
-    assert_eq!(house.with(|x| x.run.room), 0);
+    // The foyer: Space is not taught before the find step, so it says
+    // nothing and solves nothing until then.
     h.clear();
     h.press(Key::Space);
-    assert!(spoke(&h, "Not yet."), "{:?}", h.spoken());
-    assert!(!spoke(&h, "Open."), "{:?}", h.spoken());
-    h.clear();
-    h.press(Key::S);
-    assert!(
-        spoke(&h, "Exit door held for the lesson"),
-        "{:?}",
-        h.spoken()
-    );
-
-    // Status twice finishes the walking and status steps, the find step
-    // sees the solved room, and the door opens.
+    assert!(h.spoken().is_empty(), "{:?}", h.spoken());
+    assert!(!house.with(|x| x.run.current().solved));
+    // Walking to the clue finishes the walking step, status twice the
+    // status step, and the find step opens the door.
+    let goal = house.with(|x| x.run.goal());
+    walk(&mut h, &house, goal);
     h.press(Key::S);
     h.press(Key::S);
     wait(&mut h, 0.1);
+    solve(&mut h, &house);
     assert_eq!(house.with(|x| x.run.exit_state()), ExitState::Open);
-    // Past the second-press window, S starts again at its first layer.
-    wait(&mut h, 7.0);
-    h.clear();
-    h.press(Key::S);
-    assert!(spoke(&h, "Exit door open"), "{:?}", h.spoken());
+    let room = house.with(|x| x.run.current().clone());
+    walk(&mut h, &house, room.inside(room.exit));
     h.press(key_for(room.exit.side));
     assert_eq!(house.with(|x| x.run.room), 1);
 

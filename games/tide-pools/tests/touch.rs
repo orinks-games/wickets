@@ -124,6 +124,6 @@ fn the_tutorial_names_gestures() {
     h.frame(0.0);
     h.frame(0.1);
     let said = h.spoken().join(" ");
-    assert!(said.contains("Flick up leans closer"), "{said}");
+    assert!(said.contains("Flick up leans in close"), "{said}");
     no_key_names(&said);
 }

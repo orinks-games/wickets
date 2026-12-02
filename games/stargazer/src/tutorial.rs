@@ -13,7 +13,8 @@ use crate::ID;
 /// kept back: the lesson ends before the night is summed up.
 pub fn hill(ctx: &mut Ctx<Parlor>) -> Live<NightScreen> {
     Live::new(NightScreen::free(ctx).for_tutorial()).guard(|_, _, event| {
-        is_home(event).then(|| "Stay a little longer: the tutorial ends with a traced star.".to_string())
+        is_home(event)
+            .then(|| "Stay a little longer: the tutorial ends with a traced star.".to_string())
     })
 }
 
@@ -39,12 +40,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
 
     let sweep = hill.step(
         format!(
-            "{} and {r} sweep your listening point around the sky 5 degrees at a time, and {u} and {d} raise and lower it. {} tells you the next star and how many steps away it is. Move until your point rests on a star.",
+            "{} and {r} move your listening point around the sky, and {u} and {d} raise and lower it. Stars chime from where they are: a higher chime is above you. {} tells you how far the next star is. Move onto a star.",
             sentence_start(&l),
             sentence_start(&h)
         ),
-        |s: &NightScreen, _| {
+        {
+            // The night may open on a star: only a star the player moves
+            // onto counts.
+            let mut start = None;
+            move |s: &NightScreen, _| {
             let n = &s.night;
+            if *start.get_or_insert(n.point()) == n.point() {
+                return None;
+            }
             // A faint star counts: it chimes like any other, and the
             // trace step says which stars belong to a pattern.
             match n.sky.object_at(n.point()).map(|o| o.body) {
@@ -57,41 +65,55 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
                 ),
                 _ => None,
             }
+            }
         },
-    );
+    )
+    .teaches(&[
+        ParlorAction::Left,
+        ParlorAction::Right,
+        ParlorAction::Up,
+        ParlorAction::Down,
+        ParlorAction::Hint,
+    ]);
 
     let guide = hill.step(
         format!(
-            "{} toggles the guide tone, which leads you straight toward the next star. Try turning it on now.",
+            "{} turns on a guide tone that pulses from the next star, faster as you near it. Turn it on now.",
             sentence_start(&t)
         ),
         // The game has just said "Guide tone on, toward …", so the step
         // ends without a line of its own.
         |s: &NightScreen, _| s.night.guide.then(String::new),
-    );
+    )
+    .teaches(&[ParlorAction::Secondary]);
 
     let trace = hill.step(
         format!(
-            "Every constellation has its stars in order, and the one you need is announced as next. Land on it and press {p} to trace it. Try tracing one star now."
+            "Land on the star that is called next and press {p} to trace it. Trace one star now."
         ),
         |s: &NightScreen, _| {
             (s.night.traced.values().sum::<usize>() >= 1).then(|| {
                 "Trace every star of a pattern in order, and it goes into your star journal.".to_string()
             })
         },
+    )
+    .teaches(&[ParlorAction::Primary]);
+
+    let status = hill.step_press(
+        format!(
+            "{} reports where your point is. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
     );
 
     Lesson::new(
         ID,
         "Stargazer",
-        "You are lying back on a dark hilltop under the night sky with no clock to worry about. Try out the basics under tonight's sky",
+        "You are lying back on a dark hilltop under the night sky",
     )
     .step(sweep)
     .step(guide)
     .step(trace)
-    .outro(format!(
-        "The sky follows the real calendar, and more constellations rise as your journal grows. {} reports where your point is, and {}",
-        sentence_start(&s),
-        ctx.keys_or_touch("pressing Enter twice heads home.", "touching and holding twice heads home.")
-    ))
+    .step(status)
 }

@@ -9,6 +9,7 @@ use std::cell::Cell;
 use std::rc::Rc;
 
 use crate::play::{Mode, SkateScreen, SPIN_GESTURE};
+use crate::rules::nearest_lane;
 use crate::ID;
 
 /// The practice pond, going round again for as long as the lesson needs.
@@ -38,11 +39,27 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
     } else {
         format!("Hold {l} or {r} to lean across the five lanes.")
     };
+    let push = pond
+        .step(
+            format!(
+                "{} pushes off onto the ice. Push off now.",
+                sentence_start(&go)
+            ),
+            |s: &SkateScreen, _| s.skate.started().then(String::new),
+        )
+        .teaches(&[ParlorAction::Primary]);
+    let mut start_lane = None;
+    let leaning = pond
+        .step(
+            format!("{lean} Lean into another lane now."),
+            move |s: &SkateScreen, _| {
+                let now = s.skate.lane();
+                (now != *start_lane.get_or_insert(now)).then(String::new)
+            },
+        )
+        .teaches(&[ParlorAction::Left, ParlorAction::Right]);
     let lantern = pond.step(
-        format!(
-            "{} pushes off onto the ice. {lean} A lantern lights ahead of you, so line up in its lane as it reaches you to take it.",
-            sentence_start(&go)
-        ),
+        "A lantern lights ahead of you with a soft bell in its lane, and a crackling flame comes toward you. Line up in its lane as it reaches you to take it. A bright chime means you took it, and a low falling note behind you means you missed it. Take a lantern.",
         |s: &SkateScreen, _| (s.skate.tally.taken >= 1).then(|| "Taken.".to_string()),
     );
     let line = pond.step(
@@ -53,7 +70,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
     let heard_before = Rc::new(Cell::new(u32::MAX));
     let drift = pond
         .step(
-            "Snow drifts sit on the ice between some lanterns, slowing you down and breaking your line if you hit them. Lean around the next drift you meet.",
+            "Snow drifts sit on the ice between some lanterns, slowing you down and breaking your line if you hit them. A drift ahead is soft blown snow coming toward you, and a soft crunch and a slide means you skated into it. Lean around the next drift you meet.",
             {
                 let before = Rc::clone(&heard_before);
                 move |s: &SkateScreen, _| {
@@ -66,33 +83,57 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
             let pond = pond.clone();
             move |_| heard_before.set(pond.with(|s| s.skate.tally.drifts_heard))
         });
+    // The partner's lane is safe: follow it once it moves.
+    let partner_from = Rc::new(Cell::new(None::<i32>));
+    let moved = Rc::new(Cell::new(false));
+    let partner = pond.step(
+        "Your partner skates just ahead in the safe lane: another pair of blades, a little ahead. Lean toward your partner.",
+        move |s: &SkateScreen, _| {
+            let theirs = nearest_lane(s.skate.partner_x());
+            match partner_from.get() {
+                None => partner_from.set(Some(theirs)),
+                Some(l) if l != theirs => moved.set(true),
+                _ => {}
+            }
+            (moved.get() && nearest_lane(s.skate.x) == theirs)
+                .then(|| "With your partner.".to_string())
+        },
+    );
     let wind = if touch {
         format!(
             "{} until the spin is ready, then lift your finger before you wobble.",
             SPIN_GESTURE.instruction()
         )
     } else {
-        format!("Hold {go} until the spin is ready, then let go before you wobble.")
+        format!("Hold {go}. A rising shimmer means the spin is ready: let go then. Hold too long and a scuffing stagger means you wobbled.")
     };
     let spin = pond.step(
-        format!("Between lanterns you can spin for bonus points. {wind} Land a spin."),
+        format!("Between lanterns you can spin for bonus points. {wind} A clean scrape and a ring means you landed it. Land a spin."),
         |s: &SkateScreen, _| (s.skate.tally.spins >= 1).then(|| "Landed.".to_string()),
     );
+    let status = pond.step_press(
+        format!(
+            "{} checks nearby hazards, the next lantern, and your spot on the ice. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
+    );
+    let hint = pond.step_press(
+        format!("{h} tells you which way to lean. Press it now."),
+        ParlorAction::Hint,
+    );
     let quiet = pond.clone();
-    Lesson::new(
-        ID,
-        crate::NAME,
-        "Glide across a frozen pond at night, catching lanterns as they light ahead of you. Practice here with no snow and no score",
-    )
-    .step(lantern)
-    .step(line)
-    .step(drift)
-    .step(spin)
-    .outro(format!(
-        "On a real pond, snow settles as you skate and ends the night once it covers the ice, while each lantern sweeps part of the ice clear. Watch for thin ice on later ponds too. {} checks nearby hazards, the next lantern, and your spot on the ice, and pressing it again gives your score, line, and snow depth. {h} tells you which way to lean.",
-        sentence_start(&s)
-    ))
-    .on_exit(move |ctx| {
-        quiet.with_mut(|s| s.silence(ctx));
-    })
+    Lesson::new(ID, crate::NAME, "Glide across a frozen pond at night")
+        .step(push)
+        .step(leaning)
+        .step(lantern)
+        .step(line)
+        .step(drift)
+        .step(partner)
+        .step(spin)
+        .step(status)
+        .step(hint)
+        .on_exit(move |ctx| {
+            quiet.with_mut(|s| s.silence(ctx));
+        })
 }
