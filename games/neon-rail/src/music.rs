@@ -9,7 +9,8 @@
 //! high). Each frame it reads the run's bands. A new pair that holds for
 //! [`HOLD_S`] turns the song, but never sooner than [`GAP_S`] after the
 //! last turn, so a hit or a single hunter does not swing the music back
-//! and forth. Moments go to the layers and fills instead: a boost asks for
+//! and forth. The song also turns as each new sector begins, and after
+//! [`DRIFT_S`] without a turn, so a steady run still moves on. Moments go to the layers and fills instead: a boost asks for
 //! a fill, a slowdown pulse slows the band, danger brings in its layer.
 //!
 //! # The tutorial
@@ -42,6 +43,10 @@ pub const HOLD_S: f64 = 1.5;
 
 /// The least time between two turns, in seconds.
 pub const GAP_S: f64 = 12.0;
+
+/// After this long without a turn, the song turns anyway, in the same
+/// mood: a new key and lead.
+pub const DRIFT_S: f64 = 30.0;
 
 /// A mood as bands: tension 0 at ease to 2 dire, energy 0 low to 2 high.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -85,12 +90,16 @@ pub struct Director {
     pending: Option<(Bands, f64)>,
     /// Time since the last turn.
     since_turn: f64,
+    /// The sector the song was in, to turn as a new one begins.
+    sector: Option<usize>,
 }
 
 impl Director {
     /// A director for a song started in `run`'s mood now.
     pub fn new(run: &Run) -> Director {
-        Director::at(Bands::of(run.tension(), run.energy()))
+        let mut d = Director::at(Bands::of(run.tension(), run.energy()));
+        d.sector = run.current_sector;
+        d
     }
 
     /// A director for a song started in the mood `shown` now.
@@ -99,6 +108,7 @@ impl Director {
             shown,
             pending: None,
             since_turn: 0.0,
+            sector: None,
         }
     }
 
@@ -110,7 +120,24 @@ impl Director {
     /// One frame of `dt` seconds of real time: the turn to make now, if
     /// the run's mood has changed and held.
     pub fn update(&mut self, run: &Run, dt: f64) -> Option<Turn> {
-        self.turn_to(Bands::of(run.tension(), run.energy()), dt)
+        let now = Bands::of(run.tension(), run.energy());
+        if run.current_sector.is_some() && run.current_sector != self.sector {
+            // A new sector: the song turns as it begins.
+            let first = self.sector.is_none();
+            self.sector = run.current_sector;
+            if !first {
+                return Some(self.turn_now(now));
+            }
+        }
+        self.turn_to(now, dt)
+    }
+
+    /// Turns the song to `now` at once.
+    fn turn_now(&mut self, now: Bands) -> Turn {
+        self.shown = now;
+        self.pending = None;
+        self.since_turn = 0.0;
+        now.turn()
     }
 
     /// One frame of `dt` seconds of real time in the mood `now`: the turn
@@ -119,6 +146,10 @@ impl Director {
         self.since_turn += dt;
         if now == self.shown {
             self.pending = None;
+            if self.since_turn >= DRIFT_S {
+                // Steady for a long while: the song moves on anyway.
+                return Some(self.turn_now(now));
+            }
             return None;
         }
         let held = match self.pending {
@@ -127,10 +158,7 @@ impl Director {
         };
         self.pending = Some((now, held));
         if held >= HOLD_S && self.since_turn >= GAP_S {
-            self.shown = now;
-            self.pending = None;
-            self.since_turn = 0.0;
-            return Some(now.turn());
+            return Some(self.turn_now(now));
         }
         None
     }

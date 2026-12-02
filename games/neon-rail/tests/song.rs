@@ -64,6 +64,24 @@ fn the_song_turns_only_when_the_mood_holds() {
     assert!(director.update(&run, GAP_S).is_some(), "after the gap it does");
 }
 
+#[test]
+fn a_steady_run_still_turns_its_song() {
+    use neon_rail::music::{Director, DRIFT_S};
+    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    run.current_sector = Some(0);
+    let mut director = Director::new(&run);
+    let calm = director.shown();
+    // The same mood for a long while: it turns anyway, in that mood.
+    assert!(director.update(&run, DRIFT_S - 1.0).is_none());
+    assert!(director.update(&run, 1.0).is_some(), "a steady mood still moves on");
+    assert_eq!(director.shown(), calm);
+    // A new sector turns it as it begins, gap or no gap.
+    assert!(director.update(&run, 1.0).is_none());
+    run.current_sector = Some(1);
+    assert!(director.update(&run, 0.1).is_some(), "a new sector turns the song");
+    assert!(director.update(&run, 0.1).is_none());
+}
+
 struct Under;
 
 impl hearken::State<parlor_core::Parlor> for Under {
