@@ -1995,12 +1995,12 @@ msgid "units"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs games/freewheel/src/progress.rs
-msgid "1 metre"
+msgid "1 meter"
 msgstr ""
 
 #. placeholders: {n}
 #: crates/parlor-core/src/units.rs
-msgid "{n} metres"
+msgid "{n} meters"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
@@ -2017,16 +2017,16 @@ msgid "feet"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
-msgid "metres"
+msgid "meters"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
-msgid "1 kilometre"
+msgid "1 kilometer"
 msgstr ""
 
 #. placeholders: {km}
 #: crates/parlor-core/src/units.rs
-msgid "{km} kilometres"
+msgid "{km} kilometers"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
@@ -2043,16 +2043,16 @@ msgid "miles an hour"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
-msgid "kilometres an hour"
+msgid "kilometers an hour"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
-msgid "1 kilometre an hour"
+msgid "1 kilometer an hour"
 msgstr ""
 
 #. placeholders: {n}
 #: crates/parlor-core/src/units.rs
-msgid "{n} kilometres an hour"
+msgid "{n} kilometers an hour"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
@@ -2065,12 +2065,12 @@ msgid "{n} miles an hour"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
-msgid "1 metre a second"
+msgid "1 meter a second"
 msgstr ""
 
 #. placeholders: {n}
 #: crates/parlor-core/src/units.rs
-msgid "{n} metres a second"
+msgid "{n} meters a second"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
@@ -2083,7 +2083,7 @@ msgid "{n} feet a second"
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
-msgid "Units: metric. Metres, kilometres and kilometres an hour."
+msgid "Units: metric. Meters, kilometers and kilometers an hour."
 msgstr ""
 
 #: crates/parlor-core/src/units.rs
@@ -10675,7 +10675,7 @@ msgid ""
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
-msgid "A song thrush cracks snail shells open on a favourite stone."
+msgid "A song thrush cracks snail shells open on a favorite stone."
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs games/birdsong-trail/src/rules.rs
@@ -10984,8 +10984,7 @@ msgid "three or four clear opening notes, then a jumbled, cheerful trill"
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
-msgid ""
-"A young song sparrow learns its tunes by listening to its neighbours."
+msgid "A young song sparrow learns its tunes by listening to its neighbors."
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
@@ -11194,7 +11193,7 @@ msgid "grey-wagtail"
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
-msgid "grey wagtail"
+msgid "gray wagtail"
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
@@ -11202,7 +11201,7 @@ msgid "a sharp, metallic call, two notes quick together"
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
-msgid "A grey wagtail bobs its long tail all the time, from rock to rock."
+msgid "A gray wagtail bobs its long tail all the time, from rock to rock."
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
@@ -11504,7 +11503,7 @@ msgid "a dipper"
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
-msgid "a grey wagtail"
+msgid "a gray wagtail"
 msgstr ""
 
 #: games/birdsong-trail/src/birds.rs
@@ -13452,11 +13451,6 @@ msgstr ""
 msgid "Nearby: {lines}."
 msgstr ""
 
-#. one sentence of a longer line
-#: games/birdsong-trail/src/walk.rs
-msgid "Not quite."
-msgstr ""
-
 #. placeholders: {name}
 #: games/birdsong-trail/src/walk.rs
 msgid "Not quite. The {name} sings again."
@@ -13540,6 +13534,15 @@ msgstr ""
 #. one sentence of a longer line
 #: games/birdsong-trail/src/walk.rs
 msgid "Walk on to {end_name}."
+msgstr ""
+
+#: games/birdsong-trail/src/walk.rs
+msgid "Not quite."
+msgstr ""
+
+#. placeholders: {n}, {word}
+#: games/birdsong-trail/src/walk.rs
+msgid "Not quite: note {n} is {word}."
 msgstr ""
 
 #. placeholders: {bird_name}
@@ -14040,7 +14043,7 @@ msgstr ""
 
 #: games/clover-jig/help.md
 msgid ""
-"Set 4, the harbour hall: every step in the book, paired with the fastest "
+"Set 4, the harbor hall: every step in the book, paired with the fastest "
 "tunes."
 msgstr ""
 
@@ -14738,7 +14741,7 @@ msgstr ""
 
 #: games/clover-jig/src/lib.rs
 msgid ""
-"Practise any unlocked tune at your own pace. The music holds at each step "
+"Practice any unlocked tune at your own pace. The music holds at each step "
 "until you dance it."
 msgstr ""
 
@@ -14828,7 +14831,7 @@ msgstr ""
 #. placeholders: {number}, {name}
 #: games/clover-jig/src/picker.rs
 msgid ""
-"Earn a star on every tune of set {number} to practise the tunes of {name}."
+"Earn a star on every tune of set {number} to practice the tunes of {name}."
 msgstr ""
 
 #. placeholders: {sentence_start2}
@@ -15280,7 +15283,7 @@ msgid "The same set again, with new calls."
 msgstr ""
 
 #: games/clover-jig/src/play.rs games/graveyard-shuffle/src/play.rs games/snowfall-skate/src/play.rs
-msgid "Practise again"
+msgid "Practice again"
 msgstr ""
 
 #: games/clover-jig/src/play.rs
@@ -15860,7 +15863,7 @@ msgid "fair-day"
 msgstr ""
 
 #: games/clover-jig/src/tunes.rs
-msgid "The Harbour Lights"
+msgid "The Harbor Lights"
 msgstr ""
 
 #: games/clover-jig/src/tunes.rs
@@ -15963,12 +15966,12 @@ msgid "Fair day in the square, with stalls all round and a crowd to watch."
 msgstr ""
 
 #: games/clover-jig/src/tunes.rs
-msgid "the harbour hall"
+msgid "the harbor hall"
 msgstr ""
 
 #: games/clover-jig/src/tunes.rs
 msgid ""
-"The big hall by the harbour, the sea outside and the fastest band in the "
+"The big hall by the harbor, the sea outside and the fastest band in the "
 "county."
 msgstr ""
 
@@ -16060,12 +16063,29 @@ msgstr ""
 msgid "{STEPS} steps danced. {live_prompt}"
 msgstr ""
 
+#. one sentence of a longer line
 #: games/clover-jig/src/tutorial.rs
-msgid "Spot on: 3 points."
+msgid "No spot on yet."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/clover-jig/src/tutorial.rs
+msgid "The tune is over."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/clover-jig/src/tutorial.rs
+msgid "The tune is over. No spot on yet. {sentence_start} starts it again."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/clover-jig/src/tutorial.rs
+msgid "{sentence_start} starts it again."
 msgstr ""
 
 #: games/clover-jig/src/tutorial.rs
-msgid "Right on the beat scores 3 points."
+msgid "Spot on: 3 points."
 msgstr ""
 
 #: games/clover-jig/src/tutorial.rs
@@ -16080,9 +16100,9 @@ msgstr ""
 msgid ""
 "Climb onto the rooftops at dusk with Cupid's bow and shoot down paper "
 "hearts drifting across the evening sky. Turn to track each target, draw the "
-"string, lead the drift, and match hearts of the same colour back to back "
-"for sweetheart pair bonuses. Each rooftop gives you a quiver of arrows and "
-"a target count to clear, and falling short ends the evening."
+"string, lead the drift, and match hearts of the same color back to back for "
+"sweetheart pair bonuses. Each rooftop gives you a quiver of arrows and a "
+"target count to clear, and falling short ends the evening."
 msgstr ""
 
 #: games/cupids-quiver/help.md
@@ -16094,7 +16114,7 @@ msgstr ""
 #: games/cupids-quiver/help.md
 msgid ""
 "Turn to track each target, draw the string, lead the drift, and match "
-"hearts of the same colour back to back for sweetheart pair bonuses."
+"hearts of the same color back to back for sweetheart pair bonuses."
 msgstr ""
 
 #: games/cupids-quiver/help.md
@@ -16262,14 +16282,14 @@ msgstr ""
 
 #: games/cupids-quiver/help.md
 msgid ""
-"Hearts drift across the sky in pairs of matching colour: red, pink, peach, "
+"Hearts drift across the sky in pairs of matching color: red, pink, peach, "
 "violet, or white. The second heart of a pair arrives a moment after the "
 "first from either side."
 msgstr ""
 
 #: games/cupids-quiver/help.md
 msgid ""
-"Hearts drift across the sky in pairs of matching colour: red, pink, peach, "
+"Hearts drift across the sky in pairs of matching color: red, pink, peach, "
 "violet, or white."
 msgstr ""
 
@@ -16284,7 +16304,7 @@ msgid ""
 "Hit both hearts of a pair one after the other to score a sweetheart pair "
 "for 50 bonus points. A miss, or hitting a different target in between, "
 "breaks the pair. Tap, triple tap and the two-finger flick right always name "
-"every heart's colour."
+"every heart's color."
 msgstr ""
 
 #: games/cupids-quiver/help.md
@@ -16300,7 +16320,7 @@ msgstr ""
 #: games/cupids-quiver/help.md
 msgid ""
 "Tap, triple tap and the two-finger flick right always name every heart's "
-"colour."
+"color."
 msgstr ""
 
 #: games/cupids-quiver/help.md
@@ -16311,11 +16331,11 @@ msgstr ""
 msgid ""
 "Hit both hearts of a pair one after the other to score a sweetheart pair "
 "for 50 bonus points. A miss, or hitting a different target in between, "
-"breaks the pair. S, Tab, and H always name every heart's colour."
+"breaks the pair. S, Tab, and H always name every heart's color."
 msgstr ""
 
 #: games/cupids-quiver/help.md
-msgid "S, Tab, and H always name every heart's colour."
+msgid "S, Tab, and H always name every heart's color."
 msgstr ""
 
 #: games/cupids-quiver/help.md
@@ -17792,7 +17812,7 @@ msgstr ""
 
 #: games/cupids-quiver/src/lib.rs
 msgid ""
-"Practise with one slow heart at a time and endless arrows. Nothing is "
+"Practice with one slow heart at a time and endless arrows. Nothing is "
 "saved, and Escape pauses."
 msgstr ""
 
@@ -17867,7 +17887,7 @@ msgid ""
 msgstr ""
 
 #: games/cupids-quiver/src/notes.rs
-msgid "In red crayon: You are my favourite person in this whole town."
+msgid "In red crayon: You are my favorite person in this whole town."
 msgstr ""
 
 #: games/cupids-quiver/src/notes.rs
@@ -17889,7 +17909,7 @@ msgid ""
 msgstr ""
 
 #: games/cupids-quiver/src/notes.rs
-msgid "In shaky letters: I practised saying this for a week. I like you."
+msgid "In shaky letters: I practiced saying this for a week. I like you."
 msgstr ""
 
 #: games/cupids-quiver/src/notes.rs
@@ -17928,7 +17948,7 @@ msgstr ""
 
 #: games/cupids-quiver/src/notes.rs
 msgid ""
-"On a library card: I borrowed your favourite book so I could talk to you."
+"On a library card: I borrowed your favorite book so I could talk to you."
 msgstr ""
 
 #: games/cupids-quiver/src/notes.rs
@@ -18074,7 +18094,7 @@ msgid "The great clock ticks behind you, slow and steady."
 msgstr ""
 
 #: games/cupids-quiver/src/rules.rs
-msgid "The old theatre"
+msgid "The old theater"
 msgstr ""
 
 #: games/cupids-quiver/src/rules.rs
@@ -21634,7 +21654,7 @@ msgid "Temple Road"
 msgstr ""
 
 #: games/dragon-dance/src/streets.rs
-msgid "Harbour Front"
+msgid "Harbor Front"
 msgstr ""
 
 #: games/dragon-dance/src/streets.rs
@@ -21808,7 +21828,7 @@ msgstr ""
 #: games/firefly-meadow/help.md
 msgid ""
 "Nothing can go wrong, and outside challenges there is no clock. Touch and "
-"hold whenever you are ready to head home. Distances here are in metres; set "
+"hold whenever you are ready to head home. Distances here are in meters; set "
 "Units to US in Settings for feet instead."
 msgstr ""
 
@@ -21822,7 +21842,7 @@ msgstr ""
 
 #: games/firefly-meadow/help.md
 msgid ""
-"Distances here are in metres; set Units to US in Settings for feet instead."
+"Distances here are in meters; set Units to US in Settings for feet instead."
 msgstr ""
 
 #: games/firefly-meadow/help.md
@@ -21841,7 +21861,7 @@ msgstr ""
 #: games/firefly-meadow/help.md
 msgid ""
 "Nothing can go wrong, and outside challenges there is no clock. Press Enter "
-"whenever you are ready to head home. Distances here are in metres; set "
+"whenever you are ready to head home. Distances here are in meters; set "
 "Units to US in Settings for feet instead."
 msgstr ""
 
@@ -21930,7 +21950,7 @@ msgstr ""
 #: games/firefly-meadow/help.md
 msgid ""
 "A two-finger flick right gives the direction and distance to the nearest "
-"firefly, such as \"5 metres ahead and to the left\", and marks its spot."
+"firefly, such as \"5 meters ahead and to the left\", and marks its spot."
 msgstr ""
 
 #: games/firefly-meadow/help.md
@@ -21940,7 +21960,7 @@ msgstr ""
 #: games/firefly-meadow/help.md
 msgid ""
 "H gives the direction and distance to the nearest firefly, such as \"5 "
-"metres ahead and to the left\", and marks its spot."
+"meters ahead and to the left\", and marks its spot."
 msgstr ""
 
 #: games/firefly-meadow/help.md
@@ -24827,7 +24847,7 @@ msgstr ""
 #: games/fireside-patience/help.md
 msgid ""
 "Each pile starts with face-down cards underneath one face-up card on top. "
-"Piles build down in alternating colours: a black 7 goes on a red 8, and a "
+"Piles build down in alternating colors: a black 7 goes on a red 8, and a "
 "red queen goes on a black king. Only a king can move onto an empty pile."
 msgstr ""
 
@@ -24838,7 +24858,7 @@ msgstr ""
 
 #: games/fireside-patience/help.md
 msgid ""
-"Piles build down in alternating colours: a black 7 goes on a red 8, and a "
+"Piles build down in alternating colors: a black 7 goes on a red 8, and a "
 "red queen goes on a black king."
 msgstr ""
 
@@ -27154,7 +27174,7 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Every ride runs down a single city street. Parked cars line the curb on "
-"your right, with the bike lane beside them. The first metre of the bike "
+"your right, with the bike lane beside them. The first meter of the bike "
 "lane is the door zone, where a parked car door can swing open in front of "
 "you."
 msgstr ""
@@ -27170,26 +27190,26 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"The first metre of the bike lane is the door zone, where a parked car door "
+"The first meter of the bike lane is the door zone, where a parked car door "
 "can swing open in front of you."
 msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
 "A painted line separates the bike lane from the traffic lane, which "
-"stretches out to the centre line. You can steer anywhere between the parked "
-"cars and the centre line, and you cannot cross either edge."
+"stretches out to the center line. You can steer anywhere between the parked "
+"cars and the center line, and you cannot cross either edge."
 msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
 "A painted line separates the bike lane from the traffic lane, which "
-"stretches out to the centre line."
+"stretches out to the center line."
 msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"You can steer anywhere between the parked cars and the centre line, and you "
+"You can steer anywhere between the parked cars and the center line, and you "
 "cannot cross either edge."
 msgstr ""
 
@@ -27442,8 +27462,8 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Each junction turn is called out ahead of time with its distance. Move into "
-"the bike lane for a right turn, or out near the centre line for a left "
-"turn. Either way, slow down to 22 kilometres an hour or less before the "
+"the bike lane for a right turn, or out near the center line for a left "
+"turn. Either way, slow down to 22 kilometers an hour or less before the "
 "junction line, or you will run wide and lose speed."
 msgstr ""
 
@@ -27453,13 +27473,13 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Move into the bike lane for a right turn, or out near the centre line for a "
+"Move into the bike lane for a right turn, or out near the center line for a "
 "left turn."
 msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Either way, slow down to 22 kilometres an hour or less before the junction "
+"Either way, slow down to 22 kilometers an hour or less before the junction "
 "line, or you will run wide and lose speed."
 msgstr ""
 
@@ -27514,9 +27534,9 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Parcels sit along the route, and you grab them by riding over them at 20 "
-"kilometres an hour or less. Go any faster and you sail right past. Shop "
+"kilometers an hour or less. Go any faster and you sail right past. Shop "
 "doorway parcels sit in the door zone and pay 3 dollars, while parcel "
-"lockers on the traffic island by the centre line sit out in traffic and pay "
+"lockers on the traffic island by the center line sit out in traffic and pay "
 "6 dollars. You keep all the cash you pick up, even if you end the ride "
 "early."
 msgstr ""
@@ -27524,7 +27544,7 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Parcels sit along the route, and you grab them by riding over them at 20 "
-"kilometres an hour or less."
+"kilometers an hour or less."
 msgstr ""
 
 #: games/freewheel/help.md
@@ -27534,7 +27554,7 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Shop doorway parcels sit in the door zone and pay 3 dollars, while parcel "
-"lockers on the traffic island by the centre line sit out in traffic and pay "
+"lockers on the traffic island by the center line sit out in traffic and pay "
 "6 dollars."
 msgstr ""
 
@@ -27595,9 +27615,9 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Drops work like parcels in the endless ride: roll over one at 20 kilometres "
+"Drops work like parcels in the endless ride: roll over one at 20 kilometers "
 "an hour or less to complete it. A shop doorway drop in the door zone adds "
-"14 seconds and pays 3 dollars, while a parcel locker by the centre line "
+"14 seconds and pays 3 dollars, while a parcel locker by the center line "
 "adds 18 seconds and pays 6 dollars. Make a drop within 30 seconds of the "
 "last one for a quick drop bonus of 4 extra seconds. The clock caps at 90 "
 "seconds."
@@ -27605,14 +27625,14 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Drops work like parcels in the endless ride: roll over one at 20 kilometres "
+"Drops work like parcels in the endless ride: roll over one at 20 kilometers "
 "an hour or less to complete it."
 msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
 "A shop doorway drop in the door zone adds 14 seconds and pays 3 dollars, "
-"while a parcel locker by the centre line adds 18 seconds and pays 6 dollars."
+"while a parcel locker by the center line adds 18 seconds and pays 6 dollars."
 msgstr ""
 
 #: games/freewheel/help.md
@@ -27731,8 +27751,8 @@ msgstr ""
 msgid ""
 "The mountain bike rides on knobbly tyres that roll through potholes, hop "
 "curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 "
-"kilometres an hour. The moped trades pedals for an engine that reaches 50 "
-"kilometres an hour, though it cannot hop or sprint."
+"kilometers an hour. The moped trades pedals for an engine that reaches 50 "
+"kilometers an hour, though it cannot hop or sprint."
 msgstr ""
 
 #: games/freewheel/help.md
@@ -27742,12 +27762,12 @@ msgid ""
 msgstr ""
 
 #: games/freewheel/help.md
-msgid "The e-bike adds motor assist up to 25 kilometres an hour."
+msgid "The e-bike adds motor assist up to 25 kilometers an hour."
 msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"The moped trades pedals for an engine that reaches 50 kilometres an hour, "
+"The moped trades pedals for an engine that reaches 50 kilometers an hour, "
 "though it cannot hop or sprint."
 msgstr ""
 
@@ -27776,7 +27796,7 @@ msgid ""
 "Tap for a quick status check with danger first: any close hazard or "
 "oncoming car, a flat tyre, then your speed and lane. Tap a second time soon "
 "after for the rest, including what else is ahead, your distance from the "
-"parked cars or centre line, the clock, your stamina, and in the endless "
+"parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
 "press leads with time left and the second gives your drops and cash."
 msgstr ""
@@ -27790,7 +27810,7 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Tap a second time soon after for the rest, including what else is ahead, "
-"your distance from the parked cars or centre line, the clock, your stamina, "
+"your distance from the parked cars or center line, the clock, your stamina, "
 "and in the endless ride your distance, cash and crashes left."
 msgstr ""
 
@@ -27853,7 +27873,7 @@ msgid ""
 "Press S for a quick status check with danger first: any close hazard or "
 "oncoming car, a flat tyre, then your speed and lane. Press S a second time "
 "right away for the rest, including what else is ahead, your distance from "
-"the parked cars or centre line, the clock, your stamina, and in the endless "
+"the parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
 "press leads with time left and the second gives your drops and cash."
 msgstr ""
@@ -27867,7 +27887,7 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Press S a second time right away for the rest, including what else is "
-"ahead, your distance from the parked cars or centre line, the clock, your "
+"ahead, your distance from the parked cars or center line, the clock, your "
 "stamina, and in the endless ride your distance, cash and crashes left."
 msgstr ""
 
@@ -28083,7 +28103,7 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Free ride: 3 kilometres of Downtown with no clock, ideal for getting a feel "
+"Free ride: 3 kilometers of Downtown with no clock, ideal for getting a feel "
 "for the street."
 msgstr ""
 
@@ -28122,9 +28142,9 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Every player rides the exact same challenge courses. Morning run is a new "
-"700 metre course each day, alternating between the road bike and the BMX by "
-"weekday. Rush hour is a new 1200 metre course every Monday in heavy "
-"traffic. Cross-town ride is a new 2200 metre course every month with 3 "
+"700 meter course each day, alternating between the road bike and the BMX by "
+"weekday. Rush hour is a new 1200 meter course every Monday in heavy "
+"traffic. Cross-town ride is a new 2200 meter course every month with 3 "
 "junction turns. Your best ride points count, and finishing a ride keeps "
 "your streak alive. Choosing Leave the challenge from the pause menu does "
 "not count."
@@ -28136,17 +28156,17 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Morning run is a new 700 metre course each day, alternating between the "
+"Morning run is a new 700 meter course each day, alternating between the "
 "road bike and the BMX by weekday."
 msgstr ""
 
 #: games/freewheel/help.md
-msgid "Rush hour is a new 1200 metre course every Monday in heavy traffic."
+msgid "Rush hour is a new 1200 meter course every Monday in heavy traffic."
 msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Cross-town ride is a new 2200 metre course every month with 3 junction "
+"Cross-town ride is a new 2200 meter course every month with 3 junction "
 "turns."
 msgstr ""
 
@@ -28192,7 +28212,7 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Leaf season ride runs from 17 October to the end of November, and stays "
-"locked under Events the rest of the year. It is 1000 metres of autumn "
+"locked under Events the rest of the year. It is 1000 meters of autumn "
 "Downtown, identical all season for every rider, with leaf piles sitting in "
 "the middle of the bike lane. Each pile signals its spot once the hazards "
 "ahead of it are behind you. Ride through a pile for 1000 ride points; leaf "
@@ -28208,7 +28228,7 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"It is 1000 metres of autumn Downtown, identical all season for every rider, "
+"It is 1000 meters of autumn Downtown, identical all season for every rider, "
 "with leaf piles sitting in the middle of the bike lane."
 msgstr ""
 
@@ -28231,7 +28251,7 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Car-free Sunday opens on the third Sunday of every month with a 1200 metre "
+"Car-free Sunday opens on the third Sunday of every month with a 1200 meter "
 "course seeded from that day's date, shared by every rider, on streets "
 "closed to cars. On other days it stays locked under Events and shows when "
 "it opens next."
@@ -28239,7 +28259,7 @@ msgstr ""
 
 #: games/freewheel/help.md
 msgid ""
-"Car-free Sunday opens on the third Sunday of every month with a 1200 metre "
+"Car-free Sunday opens on the third Sunday of every month with a 1200 meter "
 "course seeded from that day's date, shared by every rider, on streets "
 "closed to cars."
 msgstr ""
@@ -28256,7 +28276,7 @@ msgstr ""
 #: games/freewheel/help.md
 msgid ""
 "Leaf season ride runs from 17 October to the end of November, and stays "
-"locked under Events the rest of the year. It is 1000 metres of autumn "
+"locked under Events the rest of the year. It is 1000 meters of autumn "
 "Downtown, identical all season for every rider, with leaf piles sitting in "
 "the middle of the bike lane. Each pile signals its spot once the hazards "
 "ahead of it are behind you. Ride through a pile for 1000 ride points; leaf "
@@ -28889,21 +28909,21 @@ msgid "under 1 foot"
 msgstr ""
 
 #: games/freewheel/src/progress.rs
-msgid "under half a metre"
+msgid "under half a meter"
 msgstr ""
 
 #: games/freewheel/src/progress.rs
-msgid "half a metre"
-msgstr ""
-
-#. placeholders: {h}
-#: games/freewheel/src/progress.rs
-msgid "{h} metres"
+msgid "half a meter"
 msgstr ""
 
 #. placeholders: {h}
 #: games/freewheel/src/progress.rs
-msgid "{h}.5 metres"
+msgid "{h} meters"
+msgstr ""
+
+#. placeholders: {h}
+#: games/freewheel/src/progress.rs
+msgid "{h}.5 meters"
 msgstr ""
 
 #: games/freewheel/src/public.rs
@@ -29372,7 +29392,7 @@ msgstr ""
 
 #. placeholders: {near_words}
 #: games/freewheel/src/ride.rs
-msgid "{near_words} from the centre line"
+msgid "{near_words} from the center line"
 msgstr ""
 
 #. placeholders: {speed}
@@ -30082,7 +30102,7 @@ msgstr ""
 #: games/freewheel/src/ride.rs
 msgid ""
 "Ran wide, wrong side for a left turn. Be in the left of the traffic lane, "
-"near the centre line."
+"near the center line."
 msgstr ""
 
 #: games/freewheel/src/ride.rs
@@ -30315,7 +30335,7 @@ msgid "Edge: parked cars on your right."
 msgstr ""
 
 #: games/freewheel/src/ride.rs
-msgid "Edge: centre line on your left."
+msgid "Edge: center line on your left."
 msgstr ""
 
 #: games/freewheel/src/ride.rs
@@ -30330,13 +30350,13 @@ msgstr ""
 msgid "Now let go and coast."
 msgstr ""
 
+#: games/freewheel/src/ride.rs
+msgid "Faster first."
+msgstr ""
+
 #. placeholders: {mid}
 #: games/freewheel/src/ride.rs
 msgid "Now {mid} to brake to a stop."
-msgstr ""
-
-#: games/freewheel/src/ride.rs
-msgid "Faster first."
 msgstr ""
 
 #. one sentence of a longer line
@@ -30757,7 +30777,7 @@ msgstr ""
 #. placeholders: {limit}
 #: games/freewheel/src/ride.rs
 msgid ""
-"Be in the left of the traffic lane, near the centre line, under {limit}."
+"Be in the left of the traffic lane, near the center line, under {limit}."
 msgstr ""
 
 #. placeholders: {distance}
@@ -31256,13 +31276,13 @@ msgstr ""
 #: games/freewheel/src/sound.rs
 msgid ""
 "E-bike motor: a high electric whine while you pedal. It fades above 25 "
-"kilometres an hour."
+"kilometers an hour."
 msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
 msgid ""
-"a high electric whine while you pedal. It fades above 25 kilometres an hour."
+"a high electric whine while you pedal. It fades above 25 kilometers an hour."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -31523,14 +31543,14 @@ msgstr ""
 #: games/freewheel/src/sound.rs
 msgid ""
 "Edge rumble: a low rumble from the edge you are pressed against, the parked "
-"cars or the centre line."
+"cars or the center line."
 msgstr ""
 
 #. the name or the meaning of a longer line
 #: games/freewheel/src/sound.rs
 msgid ""
 "a low rumble from the edge you are pressed against, the parked cars or the "
-"centre line."
+"center line."
 msgstr ""
 
 #. the name or the meaning of a longer line
@@ -33215,7 +33235,7 @@ msgstr ""
 
 #: games/graveyard-shuffle/src/lib.rs
 msgid ""
-"Practise any unlocked song at your own pace. The music holds for each "
+"Practice any unlocked song at your own pace. The music holds for each "
 "monster until you dance its move."
 msgstr ""
 
@@ -33291,7 +33311,7 @@ msgstr ""
 #. placeholders: {number}, {name}
 #: games/graveyard-shuffle/src/picker.rs
 msgid ""
-"Earn a star on every song of night {number} to practise the songs of {name}."
+"Earn a star on every song of night {number} to practice the songs of {name}."
 msgstr ""
 
 #. placeholders: {n}
@@ -34000,8 +34020,24 @@ msgstr ""
 
 #: games/graveyard-shuffle/src/tutorial.rs
 msgid ""
-"Now dance one in time: hit the next move right on its beat. A small spooky "
-"chime means spot on."
+"Now the music keeps going. Dance the next move right on its beat. A small "
+"spooky chime means spot on."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/graveyard-shuffle/src/tutorial.rs
+msgid "No move in time yet."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/graveyard-shuffle/src/tutorial.rs
+msgid "The song is over."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/graveyard-shuffle/src/tutorial.rs
+msgid ""
+"The song is over. No move in time yet. {sentence_start} starts it again."
 msgstr ""
 
 #: games/graveyard-shuffle/src/tutorial.rs
@@ -34009,7 +34045,7 @@ msgid "In time."
 msgstr ""
 
 #: games/graveyard-shuffle/src/tutorial.rs
-msgid "That was the last move."
+msgid "Dance the next move right on its beat, after its call."
 msgstr ""
 
 #: games/graveyard-shuffle/src/tutorial.rs
@@ -34790,7 +34826,7 @@ msgstr ""
 #: games/harvest-feast/help.md
 msgid ""
 "Each year a different relative visits and asks for one of those five "
-"dishes, named in the intro. That favourite dish scores double, counting its "
+"dishes, named in the intro. That favorite dish scores double, counting its "
 "quality twice in your points."
 msgstr ""
 
@@ -34802,8 +34838,7 @@ msgstr ""
 
 #: games/harvest-feast/help.md
 msgid ""
-"That favourite dish scores double, counting its quality twice in your "
-"points."
+"That favorite dish scores double, counting its quality twice in your points."
 msgstr ""
 
 #: games/harvest-feast/help.md
@@ -34815,14 +34850,14 @@ msgstr ""
 #: games/harvest-feast/help.md
 msgid ""
 "Once you serve the dinner, it is saved as that year's keepsake with your "
-"best points, most stars and how well you cooked the favourite. You can "
+"best points, most stars and how well you cooked the favorite. You can "
 "browse every year's keepsake in Records."
 msgstr ""
 
 #: games/harvest-feast/help.md
 msgid ""
 "Once you serve the dinner, it is saved as that year's keepsake with your "
-"best points, most stars and how well you cooked the favourite."
+"best points, most stars and how well you cooked the favorite."
 msgstr ""
 
 #: games/harvest-feast/help.md
@@ -42129,7 +42164,7 @@ msgid "the dining hall"
 msgstr ""
 
 #: games/haunted-hallways/src/rules.rs games/haunted-hallways/src/tutorial.rs
-msgid "the parlour"
+msgid "the parlor"
 msgstr ""
 
 #: games/haunted-hallways/src/rules.rs
@@ -48591,7 +48626,7 @@ msgstr ""
 msgid ""
 "Every settler carries a three-step dream, such as a proper oven or a boat "
 "on the river. Each step calls for something specific: a building, stocked "
-"goods in the larder, enough neighbours, a festival or a cheerful day. "
+"goods in the larder, enough neighbors, a festival or a cheerful day. "
 "Completed steps appear in the bedtime news, and finishing all three earns a "
 "keepsake on your shelf, which you can browse from the title menu."
 msgstr ""
@@ -48605,7 +48640,7 @@ msgstr ""
 #: games/larkfield/help.md
 msgid ""
 "Each step calls for something specific: a building, stocked goods in the "
-"larder, enough neighbours, a festival or a cheerful day."
+"larder, enough neighbors, a festival or a cheerful day."
 msgstr ""
 
 #: games/larkfield/help.md
@@ -51630,7 +51665,7 @@ msgid "keeping people company"
 msgstr ""
 
 #: games/larkfield/src/rules.rs
-msgid "practising music"
+msgid "practicing music"
 msgstr ""
 
 #: games/larkfield/src/rules.rs
@@ -51738,7 +51773,7 @@ msgid "new in Larkfield"
 msgstr ""
 
 #: games/larkfield/src/rules.rs
-msgid "a new neighbour"
+msgid "a new neighbor"
 msgstr ""
 
 #: games/larkfield/src/rules.rs
@@ -56946,7 +56981,7 @@ msgstr ""
 
 #: games/little-rapids/help.md
 msgid ""
-"Catching something near the dead centre of your boat counts as a clean "
+"Catching something near the dead center of your boat counts as a clean "
 "catch and scores double points. If clean catches feel too strict or too "
 "generous, you can adjust Clean catch width in Settings between Narrow, "
 "Normal, and Wide."
@@ -56954,7 +56989,7 @@ msgstr ""
 
 #: games/little-rapids/help.md
 msgid ""
-"Catching something near the dead centre of your boat counts as a clean "
+"Catching something near the dead center of your boat counts as a clean "
 "catch and scores double points."
 msgstr ""
 
@@ -57361,7 +57396,7 @@ msgstr ""
 msgid ""
 "The endless river opens as soon as you earn your first star on Garden "
 "brook. It stitches together every stream you have unlocked and grows busier "
-"the farther you travel, scoring your run in metres."
+"the farther you travel, scoring your run in meters."
 msgstr ""
 
 #: games/little-rapids/help.md
@@ -57372,7 +57407,7 @@ msgstr ""
 #: games/little-rapids/help.md
 msgid ""
 "It stitches together every stream you have unlocked and grows busier the "
-"farther you travel, scoring your run in metres."
+"farther you travel, scoring your run in meters."
 msgstr ""
 
 #: games/little-rapids/help.md
@@ -57464,7 +57499,7 @@ msgstr ""
 
 #: games/little-rapids/help.md
 msgid ""
-"Clean catch width: choose Narrow, Normal, or Wide for how close to centre a "
+"Clean catch width: choose Narrow, Normal, or Wide for how close to center a "
 "clean catch must be."
 msgstr ""
 
@@ -57729,7 +57764,7 @@ msgstr ""
 
 #. placeholders: {m}
 #: games/little-rapids/src/lib.rs
-msgid "The endless river: {m} metres at best."
+msgid "The endless river: {m} meters at best."
 msgstr ""
 
 #: games/little-rapids/src/lib.rs
@@ -57780,7 +57815,7 @@ msgstr ""
 
 #. placeholders: {m}
 #: games/little-rapids/src/lib.rs
-msgid "best {m} metres"
+msgid "best {m} meters"
 msgstr ""
 
 #: games/little-rapids/src/lib.rs
@@ -57883,7 +57918,7 @@ msgstr ""
 
 #: games/little-rapids/src/lib.rs
 msgid ""
-"How close to dead centre a catch must be for a clean catch and double "
+"How close to dead center a catch must be for a clean catch and double "
 "points."
 msgstr ""
 
@@ -58238,7 +58273,7 @@ msgstr ""
 
 #: games/little-rapids/src/menus.rs
 msgid ""
-"A bright ring on top of the note: you caught it dead centre, for double "
+"A bright ring on top of the note: you caught it dead center, for double "
 "points."
 msgstr ""
 
@@ -58493,7 +58528,7 @@ msgstr ""
 
 #. placeholders: {metres}
 #: games/little-rapids/src/rules.rs
-msgid "{metres} metres down the river."
+msgid "{metres} meters down the river."
 msgstr ""
 
 #: games/little-rapids/src/rules.rs games/little-rapids/src/tutorial.rs
@@ -58653,7 +58688,7 @@ msgstr ""
 
 #. placeholders: {metres}
 #: games/little-rapids/src/run.rs
-msgid "The boat sank at {metres} metres."
+msgid "The boat sank at {metres} meters."
 msgstr ""
 
 #. placeholders: {best_combo}
@@ -58685,7 +58720,7 @@ msgstr ""
 
 #. placeholders: {best}
 #: games/little-rapids/src/run.rs
-msgid " Best {best} metres."
+msgid " Best {best} meters."
 msgstr ""
 
 #. placeholders: {score}
@@ -59502,14 +59537,14 @@ msgstr ""
 
 #: games/midnight-lanes/help.md
 msgid ""
-"Stand off centre and angle your shot into the pocket beside the head pin, "
+"Stand off center and angle your shot into the pocket beside the head pin, "
 "around board 17 or board 23. Rolling straight into the head pin often "
 "leaves a tough split like the 4, 6, 7 and 10."
 msgstr ""
 
 #: games/midnight-lanes/help.md
 msgid ""
-"Stand off centre and angle your shot into the pocket beside the head pin, "
+"Stand off center and angle your shot into the pocket beside the head pin, "
 "around board 17 or board 23."
 msgstr ""
 
@@ -60738,17 +60773,17 @@ msgstr ""
 
 #. placeholders: {board}
 #: games/midnight-lanes/src/rules.rs
-msgid "Board {board}, left of centre."
+msgid "Board {board}, left of center."
 msgstr ""
 
 #. placeholders: {board}
 #: games/midnight-lanes/src/rules.rs
-msgid "Board {board}, centre."
+msgid "Board {board}, center."
 msgstr ""
 
 #. placeholders: {board}
 #: games/midnight-lanes/src/rules.rs
-msgid "Board {board}, right of centre."
+msgid "Board {board}, right of center."
 msgstr ""
 
 #: games/midnight-lanes/src/rules.rs
@@ -61353,7 +61388,7 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
-"Use Sound check from the title to practise recognising each lane position "
+"Use Sound check from the title to practice recognising each lane position "
 "and gameplay cue."
 msgstr ""
 
@@ -67066,7 +67101,7 @@ msgstr ""
 
 #: games/neon-rail/src/strands.rs
 msgid ""
-"Cockpit log, Sable. Partition wall at 400 metres, and the gate is standing "
+"Cockpit log, Sable. Partition wall at 400 meters, and the gate is standing "
 "open with no traffic listed for it. I am cutting the engine, because "
 "something is coming through anyway and I want to see it."
 msgstr ""
@@ -67168,7 +67203,7 @@ msgstr ""
 #: games/neon-rail/src/strands.rs
 msgid ""
 "Eastern weather service, evening bulletin. Gusts from the east at 60 "
-"kilometres an hour, rain on the storm rail by midnight. The receiver count "
+"kilometers an hour, rain on the storm rail by midnight. The receiver count "
 "on this frequency has shown 0 for 26 weeks."
 msgstr ""
 
@@ -67214,7 +67249,7 @@ msgstr ""
 msgid ""
 "Partition gates open while the grid is down, so the pressure drop gives you "
 "40 minutes of warning. Next drop is due in 9 days by my count, and this "
-"frequency will call it. The roof light is on, 200 metres east of the second "
+"frequency will call it. The roof light is on, 200 meters east of the second "
 "relay, and nothing on any schedule stops there."
 msgstr ""
 
@@ -67303,7 +67338,7 @@ msgstr ""
 #: games/neon-rail/src/strands.rs
 msgid ""
 "Transit Authority recovery crew, first tag on this craft. Stolen combat "
-"skimmer, found 300 metres past a dead gate, nose down in the ballast. Hull "
+"skimmer, found 300 meters past a dead gate, nose down in the ballast. Hull "
 "torn open on the port side, 3 drone hits, pilot not at the site."
 msgstr ""
 
@@ -67720,6 +67755,16 @@ msgstr ""
 msgid "{line} Clean pass: you met it in its lane"
 msgstr ""
 
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "Its lane is the left lane."
+msgstr ""
+
+#. placeholders: {line}
+#: games/neon-rail/src/tutorial.rs
+msgid "{line} Its lane is the left lane."
+msgstr ""
+
 #. placeholders: {slow}
 #. one sentence of a longer line
 #: games/neon-rail/src/tutorial.rs
@@ -67989,7 +68034,7 @@ msgstr ""
 
 #: games/pantry-mouse/help.md
 msgid ""
-"The grey cat wanders just like the tabby cat and appears only in the "
+"The gray cat wanders just like the tabby cat and appears only in the "
 "monthly challenge."
 msgstr ""
 
@@ -68325,14 +68370,14 @@ msgstr ""
 #: games/pantry-mouse/help.md
 msgid ""
 "The big larder is the monthly challenge: one 13 by 13 maze with the ginger, "
-"tabby, and grey cats, with hints turned off. A new maze arrives on the "
+"tabby, and gray cats, with hints turned off. A new maze arrives on the "
 "first of every month."
 msgstr ""
 
 #: games/pantry-mouse/help.md
 msgid ""
 "The big larder is the monthly challenge: one 13 by 13 maze with the ginger, "
-"tabby, and grey cats, with hints turned off."
+"tabby, and gray cats, with hints turned off."
 msgstr ""
 
 #: games/pantry-mouse/help.md
@@ -68527,7 +68572,7 @@ msgstr ""
 
 #: games/pantry-mouse/src/challenge.rs
 msgid ""
-"One 13 by 13 maze with the ginger, tabby and grey cats. Hint does not work "
+"One 13 by 13 maze with the ginger, tabby and gray cats. Hint does not work "
 "here."
 msgstr ""
 
@@ -69267,7 +69312,7 @@ msgstr ""
 
 #: games/pantry-mouse/src/public.rs
 msgid ""
-"Practise the maze with one slow cat, where getting caught costs no whiskers."
+"Practice the maze with one slow cat, where getting caught costs no whiskers."
 msgstr ""
 
 #: games/pantry-mouse/src/public.rs
@@ -69307,7 +69352,7 @@ msgid "tabby cat"
 msgstr ""
 
 #: games/pantry-mouse/src/rules.rs
-msgid "grey cat"
+msgid "gray cat"
 msgstr ""
 
 #: games/pantry-mouse/src/rules.rs
@@ -69528,7 +69573,7 @@ msgid ""
 msgstr ""
 
 #: games/pantry-mouse/src/sound.rs
-msgid "Grey cat"
+msgid "Gray cat"
 msgstr ""
 
 #: games/pantry-mouse/src/sound.rs
@@ -69695,6 +69740,22 @@ msgstr ""
 #. one sentence of a longer line
 #: games/pantry-mouse/src/tutorial.rs
 msgid "{freeze_now} to freeze, and the cat loses your scent."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/pantry-mouse/src/tutorial.rs
+msgid "Not a step now."
+msgstr ""
+
+#. placeholders: {freeze_now}
+#: games/pantry-mouse/src/tutorial.rs
+msgid "Not a step now. {freeze_now} to freeze."
+msgstr ""
+
+#. placeholders: {freeze_now}
+#. one sentence of a longer line
+#: games/pantry-mouse/src/tutorial.rs
+msgid "{freeze_now} to freeze."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -71834,8 +71895,8 @@ msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"Chilli: thirsty, quick in sunshine and slow under cloud or rain. A "
-"neighbour leaves you chilli seeds after you fill 5 requests."
+"Chilli: thirsty, quick in sunshine and slow under cloud or rain. A neighbor "
+"leaves you chilli seeds after you fill 5 requests."
 msgstr ""
 
 #: games/rooftop-garden/help.md
@@ -71843,7 +71904,7 @@ msgid "Chilli: thirsty, quick in sunshine and slow under cloud or rain."
 msgstr ""
 
 #: games/rooftop-garden/help.md
-msgid "A neighbour leaves you chilli seeds after you fill 5 requests."
+msgid "A neighbor leaves you chilli seeds after you fill 5 requests."
 msgstr ""
 
 #: games/rooftop-garden/help.md
@@ -72100,9 +72161,9 @@ msgstr ""
 msgid ""
 "In your own garden, two different plants sitting side by side can cross. "
 "When you harvest a ripe plant next to a different plant that is blooming or "
-"ripe, they may cross and leave a packet of new seeds. Neighbours count "
+"ripe, they may cross and leave a packet of new seeds. Neighbors count "
 "ahead, behind, left, or right, and can be another species or another "
-"variety of the same species. Even a plant with no different neighbour "
+"variety of the same species. Even a plant with no different neighbor "
 "occasionally throws new seeds on its own."
 msgstr ""
 
@@ -72119,13 +72180,13 @@ msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"Neighbours count ahead, behind, left, or right, and can be another species "
+"Neighbors count ahead, behind, left, or right, and can be another species "
 "or another variety of the same species."
 msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"Even a plant with no different neighbour occasionally throws new seeds on "
+"Even a plant with no different neighbor occasionally throws new seeds on "
 "its own."
 msgstr ""
 
@@ -72294,14 +72355,14 @@ msgstr ""
 #: games/rooftop-garden/help.md
 msgid ""
 "You earn a star for every new variety you discover, every heirloom you "
-"raise, and every neighbour's request you fill. Stars unlock keepsakes for "
+"raise, and every neighbor's request you fill. Stars unlock keepsakes for "
 "your rooftop, each announced as it arrives:"
 msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
 "You earn a star for every new variety you discover, every heirloom you "
-"raise, and every neighbour's request you fill."
+"raise, and every neighbor's request you fill."
 msgstr ""
 
 #: games/rooftop-garden/help.md
@@ -72355,7 +72416,7 @@ msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"Swap board, at 140 stars: neighbours can post up to 3 requests at once, and "
+"Swap board, at 140 stars: neighbors can post up to 3 requests at once, and "
 "every request you fill brings gift seeds."
 msgstr ""
 
@@ -72383,34 +72444,34 @@ msgid "Keepsakes stay even if you start your garden over."
 msgstr ""
 
 #: games/rooftop-garden/help.md
-msgid "Neighbours' requests"
+msgid "Neighbors' requests"
 msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\" Fresh requests arrive on new garden days, "
 "up to 2 at once, or 3 with the swap board. Harvest a matching plant and "
-"your neighbour thanks you with a star, and sometimes leaves seeds of a "
+"your neighbor thanks you with a star, and sometimes leaves seeds of a "
 "variety you have not found yet."
 msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\" Fresh requests arrive on new garden days, "
 "up to 2 at once, or 3 with the swap board."
 msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"Harvest a matching plant and your neighbour thanks you with a star, and "
+"Harvest a matching plant and your neighbor thanks you with a star, and "
 "sometimes leaves seeds of a variety you have not found yet."
 msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\""
 msgstr ""
 
@@ -72478,9 +72539,9 @@ msgstr ""
 #: games/rooftop-garden/help.md
 msgid ""
 "Your rooftop starts with two rows of three planters, a squash already "
-"growing, and a tomato seed freshly sown. At 4 harvests a neighbour lends "
-"you a third row nearest you, and at 9 harvests a fourth planter joins the "
-"right of every row. New seeds unlock as you go."
+"growing, and a tomato seed freshly sown. At 4 harvests a neighbor lends you "
+"a third row nearest you, and at 9 harvests a fourth planter joins the right "
+"of every row. New seeds unlock as you go."
 msgstr ""
 
 #: games/rooftop-garden/help.md
@@ -72491,7 +72552,7 @@ msgstr ""
 
 #: games/rooftop-garden/help.md
 msgid ""
-"At 4 harvests a neighbour lends you a third row nearest you, and at 9 "
+"At 4 harvests a neighbor lends you a third row nearest you, and at 9 "
 "harvests a fourth planter joins the right of every row."
 msgstr ""
 
@@ -72795,7 +72856,7 @@ msgid "Three-finger tap: list every planter, row by row."
 msgstr ""
 
 #: games/rooftop-garden/help.md
-msgid "Three-finger flick up: read open neighbours' requests."
+msgid "Three-finger flick up: read open neighbors' requests."
 msgstr ""
 
 #: games/rooftop-garden/help.md
@@ -72912,7 +72973,7 @@ msgid "L: list every planter, row by row."
 msgstr ""
 
 #: games/rooftop-garden/help.md
-msgid "N: read open neighbours' requests."
+msgid "N: read open neighbors' requests."
 msgstr ""
 
 #: games/rooftop-garden/help.md
@@ -73226,7 +73287,7 @@ msgstr ""
 
 #: games/rooftop-garden/src/breeding.rs
 msgid ""
-"Neighbours can ask for 3 things at once, and every filled request brings "
+"Neighbors can ask for 3 things at once, and every filled request brings "
 "gift seeds."
 msgstr ""
 
@@ -73793,12 +73854,12 @@ msgid "Requests, {n}"
 msgstr ""
 
 #: games/rooftop-garden/src/menus.rs games/rooftop-garden/src/rules.rs
-msgid "No requests. Neighbours ask as the days go by."
+msgid "No requests. Neighbors ask as the days go by."
 msgstr ""
 
 #: games/rooftop-garden/src/menus.rs
 msgid ""
-"What your neighbours would like from your harvests. Each one filled earns a "
+"What your neighbors would like from your harvests. Each one filled earns a "
 "star."
 msgstr ""
 
@@ -73842,7 +73903,7 @@ msgstr ""
 #: games/rooftop-garden/src/menus.rs
 msgid ""
 "Grow two different plants side by side. Harvest a ripe plant while its "
-"neighbour is in bloom or ripe, and they may cross."
+"neighbor is in bloom or ripe, and they may cross."
 msgstr ""
 
 #: games/rooftop-garden/src/menus.rs
@@ -74062,7 +74123,7 @@ msgstr ""
 #: games/rooftop-garden/src/public.rs
 msgid ""
 "Browse every seed and variety you have found, check your keepsakes, and "
-"read your neighbours' requests."
+"read your neighbors' requests."
 msgstr ""
 
 #: games/rooftop-garden/src/public.rs
@@ -74392,7 +74453,7 @@ msgstr ""
 
 #: games/rooftop-garden/src/rules.rs
 msgid ""
-"A rain shower comes every day, but the grey skies slow growing a little."
+"A rain shower comes every day, but the gray skies slow growing a little."
 msgstr ""
 
 #: games/rooftop-garden/src/rules.rs
@@ -75251,7 +75312,7 @@ msgid ""
 "{sentence2} waters, or plants in empty soil; watering moist soil waterlogs "
 "it. {sentence3} picks aphids, harvests or prunes. {sentence4} composts a "
 "plant. {sentence5} sits on the bench to pass time faster. {sentence6} lists "
-"every planter. {sentence7} reads the neighbours' requests. With those "
+"every planter. {sentence7} reads the neighbors' requests. With those "
 "keepsakes, {cold} sets the cold frame and {pot} uses the potting bench. "
 "{sentence8} says what needs you; do it twice for the day, weather and "
 "harmony. {sentence9} repeats. {sentence10} points to the nearest job. "
@@ -75307,7 +75368,7 @@ msgstr ""
 #. placeholders: {sentence7}
 #. one sentence of a longer line
 #: games/rooftop-garden/src/screens.rs
-msgid "{sentence7} reads the neighbours' requests."
+msgid "{sentence7} reads the neighbors' requests."
 msgstr ""
 
 #. placeholders: {sentence8}
@@ -75690,6 +75751,10 @@ msgstr ""
 #: games/rooftop-garden/src/tutorial.rs
 msgid ""
 "{press_w} on a planted planter to water it. Give your new seed a drink."
+msgstr ""
+
+#: games/rooftop-garden/src/tutorial.rs
+msgid "That plant was already here. Water the seed you just planted."
 msgstr ""
 
 #. one sentence of a longer line
@@ -76996,7 +77061,7 @@ msgid "the shipping office safe"
 msgstr ""
 
 #: games/safecracker/src/challenge.rs
-msgid "the theatre box office safe"
+msgid "the theater box office safe"
 msgstr ""
 
 #: games/safecracker/src/challenge.rs
@@ -78229,7 +78294,7 @@ msgstr ""
 
 #: games/safecracker/src/public.rs
 msgid ""
-"Endless single wheels with no strikes and no clock, for practising the "
+"Endless single wheels with no strikes and no clock, for practicing the "
 "tumbler."
 msgstr ""
 
@@ -78958,6 +79023,27 @@ msgstr ""
 #. placeholders: {n}
 #: games/safecracker/src/tutorial.rs
 msgid "{n}. There it is. The number is {n}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/safecracker/src/tutorial.rs
+msgid "Too far."
+msgstr ""
+
+#. placeholders: {n}, {sentence_start}
+#: games/safecracker/src/tutorial.rs
+msgid "{n}. Too far. {sentence_start} steps back."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/safecracker/src/tutorial.rs
+msgid "{sentence_start} steps back."
+msgstr ""
+
+#. placeholders: {n}, {sentence_start}
+#: games/safecracker/src/tutorial.rs
+msgid "{n}. Wrong way. {sentence_start} steps back."
 msgstr ""
 
 #. one sentence of a longer line
@@ -80737,9 +80823,9 @@ msgid ""
 "Once you pour, the leaves start steeping, and Space lifts them out. Most "
 "teas steep best between 5 and 15 seconds, with green teas on the shorter "
 "side and herbs on the longer side. Tab checks whether the brew is still "
-"pale, taking colour, rich and ready, getting strong, or very strong. S "
-"gives the seconds elapsed so far. After 40 seconds, the leaves come out on "
-"their own."
+"pale, taking color, rich and ready, getting strong, or very strong. S gives "
+"the seconds elapsed so far. After 40 seconds, the leaves come out on their "
+"own."
 msgstr ""
 
 #: games/slow-kettle/help.md
@@ -80754,7 +80840,7 @@ msgstr ""
 
 #: games/slow-kettle/help.md
 msgid ""
-"Tab checks whether the brew is still pale, taking colour, rich and ready, "
+"Tab checks whether the brew is still pale, taking color, rich and ready, "
 "getting strong, or very strong."
 msgstr ""
 
@@ -81452,7 +81538,7 @@ msgstr ""
 
 #: games/slow-kettle/src/days.rs
 msgid ""
-"My neighbour is baking pies already, for Thanksgiving. The whole stairwell "
+"My neighbor is baking pies already, for Thanksgiving. The whole stairwell "
 "smells of apples."
 msgstr ""
 
@@ -81476,7 +81562,7 @@ msgstr ""
 #: games/slow-kettle/src/guests.rs
 msgid ""
 "I walked my old round today, just for the walk. Number 9 still has the dog "
-"that used to chase me. He has gone grey, and so have I."
+"that used to chase me. He has gone gray, and so have I."
 msgstr ""
 
 #: games/slow-kettle/src/guests.rs
@@ -81558,13 +81644,13 @@ msgstr ""
 
 #: games/slow-kettle/src/guests.rs
 msgid ""
-"My neighbour saw the plant and asked for seeds. Now there are tomatoes on "
+"My neighbor saw the plant and asked for seeds. Now there are tomatoes on "
 "three balconies."
 msgstr ""
 
 #: games/slow-kettle/src/guests.rs
 msgid ""
-"The neighbours from all three balconies had a tomato party on the stairs. "
+"The neighbors from all three balconies had a tomato party on the stairs. "
 "Gerald came too. I am on day shifts next month, but I will still come here."
 msgstr ""
 
@@ -81594,7 +81680,7 @@ msgstr ""
 
 #: games/slow-kettle/src/guests.rs
 msgid ""
-"Biscuit and I practised scales for an hour. He howled on every high note. I "
+"Biscuit and I practiced scales for an hour. He howled on every high note. I "
 "think he was being supportive."
 msgstr ""
 
@@ -81897,7 +81983,7 @@ msgid "Something bright to wake me up?"
 msgstr ""
 
 #: games/slow-kettle/src/guests.rs
-msgid "A fisherman smelling of the harbour comes in."
+msgid "A fisherman smelling of the harbor comes in."
 msgstr ""
 
 #: games/slow-kettle/src/guests.rs
@@ -83095,7 +83181,7 @@ msgid "still pale"
 msgstr ""
 
 #: games/slow-kettle/src/rules.rs
-msgid "taking colour"
+msgid "taking color"
 msgstr ""
 
 #: games/slow-kettle/src/rules.rs
@@ -86938,7 +87024,15 @@ msgid ""
 msgstr ""
 
 #: games/snowfall-skate/src/tutorial.rs
+msgid "Into the drift. Lean out of its lane next time."
+msgstr ""
+
+#: games/snowfall-skate/src/tutorial.rs
 msgid "Clear of the drift."
+msgstr ""
+
+#: games/snowfall-skate/src/tutorial.rs
+msgid "That drift was in another lane. Lean around the next one."
 msgstr ""
 
 #: games/snowfall-skate/src/tutorial.rs
@@ -87234,9 +87328,9 @@ msgstr ""
 #: games/soft-landing/help.md
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second. Marks start at every 50 metres. Flick up "
+"falling speed in meters a second. Marks start at every 50 meters. Flick up "
 "to space call-outs farther apart and flick down to make them more frequent, "
-"cycling between 100, 50, and 10 metres. Your choice is saved everywhere "
+"cycling between 100, 50, and 10 meters. Your choice is saved everywhere "
 "except the practice pad. A triple tap requests an immediate call-out with "
 "height, speed, and fuel, and a two-finger flick left repeats the last "
 "call-out."
@@ -87245,17 +87339,17 @@ msgstr ""
 #: games/soft-landing/help.md
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second."
+"falling speed in meters a second."
 msgstr ""
 
 #: games/soft-landing/help.md
-msgid "Marks start at every 50 metres."
+msgid "Marks start at every 50 meters."
 msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
 "Flick up to space call-outs farther apart and flick down to make them more "
-"frequent, cycling between 100, 50, and 10 metres."
+"frequent, cycling between 100, 50, and 10 meters."
 msgstr ""
 
 #: games/soft-landing/help.md
@@ -87275,9 +87369,9 @@ msgstr ""
 #: games/soft-landing/help.md
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second. Marks start at every 50 metres. Up arrow "
+"falling speed in meters a second. Marks start at every 50 meters. Up arrow "
 "spaces call-outs farther apart and Down arrow makes them more frequent, "
-"cycling between 100, 50, and 10 metres. Your choice is saved everywhere "
+"cycling between 100, 50, and 10 meters. Your choice is saved everywhere "
 "except the practice pad. Tab requests an immediate call-out with height, "
 "speed, and fuel, and R repeats the last call-out."
 msgstr ""
@@ -87285,7 +87379,7 @@ msgstr ""
 #: games/soft-landing/help.md
 msgid ""
 "Up arrow spaces call-outs farther apart and Down arrow makes them more "
-"frequent, cycling between 100, 50, and 10 metres."
+"frequent, cycling between 100, 50, and 10 meters."
 msgstr ""
 
 #: games/soft-landing/help.md
@@ -87296,7 +87390,7 @@ msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
-"A tap reads your height, falling speed in metres a second, and remaining "
+"A tap reads your height, falling speed in meters a second, and remaining "
 "fuel. Tap again right away for the moon, its safe speed, and a hint. The "
 "pad is always straight below you. A two-finger flick right calculates what "
 "to do next, such as falling for about 10 seconds before burning, or burning "
@@ -87306,7 +87400,7 @@ msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
-"A tap reads your height, falling speed in metres a second, and remaining "
+"A tap reads your height, falling speed in meters a second, and remaining "
 "fuel."
 msgstr ""
 
@@ -87330,7 +87424,7 @@ msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
-"S reads your height, falling speed in metres a second, and remaining fuel. "
+"S reads your height, falling speed in meters a second, and remaining fuel. "
 "Press S again right away for the moon, its safe speed, and a hint. The pad "
 "is always straight below you. H calculates what to do next, such as falling "
 "for about 10 seconds before burning, or burning now for about 3 seconds. "
@@ -87339,7 +87433,7 @@ msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
-"S reads your height, falling speed in metres a second, and remaining fuel."
+"S reads your height, falling speed in meters a second, and remaining fuel."
 msgstr ""
 
 #: games/soft-landing/help.md
@@ -87364,18 +87458,18 @@ msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
-"Moon 1, Thistle: light gravity, 300 metres up, safe speed 3 metres a second."
+"Moon 1, Thistle: light gravity, 300 meters up, safe speed 3 meters a second."
 msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
-"Moon 2, Marrow: medium gravity, 450 metres up, safe speed 3 metres a "
+"Moon 2, Marrow: medium gravity, 450 meters up, safe speed 3 meters a "
 "second, with a faster starting drop."
 msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
-"Moon 3, Ember: heavy gravity, 600 metres up, safe speed 2.5 metres a "
+"Moon 3, Ember: heavy gravity, 600 meters up, safe speed 2.5 meters a "
 "second, and a tighter fuel tank."
 msgstr ""
 
@@ -87537,14 +87631,14 @@ msgstr ""
 #: games/soft-landing/help.md
 msgid ""
 "The practice pad flies the first moon with endless fuel and call-outs every "
-"10 metres once you slow down. Only your count of practice landings is "
+"10 meters once you slow down. Only your count of practice landings is "
 "saved, and each touchdown resets you at the top for another run."
 msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
 "The practice pad flies the first moon with endless fuel and call-outs every "
-"10 metres once you slow down."
+"10 meters once you slow down."
 msgstr ""
 
 #: games/soft-landing/help.md
@@ -87610,14 +87704,14 @@ msgstr ""
 #: games/soft-landing/help.md
 msgid ""
 "The deep moon is the monthly challenge: one heavy-gravity moon with very "
-"little spare fuel, a safe speed of 2.5 metres a second, and no hints. A new "
+"little spare fuel, a safe speed of 2.5 meters a second, and no hints. A new "
 "moon arrives on the first of every month."
 msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
 "The deep moon is the monthly challenge: one heavy-gravity moon with very "
-"little spare fuel, a safe speed of 2.5 metres a second, and no hints."
+"little spare fuel, a safe speed of 2.5 meters a second, and no hints."
 msgstr ""
 
 #: games/soft-landing/help.md
@@ -87648,7 +87742,7 @@ msgstr ""
 msgid ""
 "Tranquility pad opens from 19 to 21 July, around the anniversary of the "
 "first moon landing, with its own row on the title. You land at Tranquility "
-"Base in light gravity from 400 metres up with a roomy tank, and mission "
+"Base in light gravity from 400 meters up with a roomy tank, and mission "
 "control confirms that the Eagle has landed when you touch down safely."
 msgstr ""
 
@@ -87660,7 +87754,7 @@ msgstr ""
 
 #: games/soft-landing/help.md
 msgid ""
-"You land at Tranquility Base in light gravity from 400 metres up with a "
+"You land at Tranquility Base in light gravity from 400 meters up with a "
 "roomy tank, and mission control confirms that the Eagle has landed when you "
 "touch down safely."
 msgstr ""
@@ -88646,7 +88740,7 @@ msgstr ""
 #. placeholders: {count}
 #: games/soft-landing/src/public.rs
 msgid ""
-"Endless fuel and call-outs every {count} when slow, so you can practise "
+"Endless fuel and call-outs every {count} when slow, so you can practice "
 "landings with nothing at stake."
 msgstr ""
 
@@ -88759,7 +88853,7 @@ msgid "foot"
 msgstr ""
 
 #: games/soft-landing/src/rules.rs
-msgid "metre"
+msgid "meter"
 msgstr ""
 
 #. placeholders: {one}
@@ -89150,12 +89244,12 @@ msgstr ""
 
 #: games/sonar-dive/help.md
 msgid ""
-"This guide gives distances and depths in metres. If you switch Units to US "
+"This guide gives distances and depths in meters. If you switch Units to US "
 "in Settings, the game reports feet instead."
 msgstr ""
 
 #: games/sonar-dive/help.md
-msgid "This guide gives distances and depths in metres."
+msgid "This guide gives distances and depths in meters."
 msgstr ""
 
 #: games/sonar-dive/help.md
@@ -89314,7 +89408,7 @@ msgstr ""
 #: games/sonar-dive/help.md
 msgid ""
 "A wreck pays out much more, though it takes a steady hand. Pull up within a "
-"few metres of it, set your throttle to all stop, and hold still for 3 "
+"few meters of it, set your throttle to all stop, and hold still for 3 "
 "seconds while the grab arm works. If you move off or get pushed by a "
 "current, salvage breaks off and you have to start over."
 msgstr ""
@@ -89325,7 +89419,7 @@ msgstr ""
 
 #: games/sonar-dive/help.md
 msgid ""
-"Pull up within a few metres of it, set your throttle to all stop, and hold "
+"Pull up within a few meters of it, set your throttle to all stop, and hold "
 "still for 3 seconds while the grab arm works."
 msgstr ""
 
@@ -89343,13 +89437,13 @@ msgstr ""
 
 #: games/sonar-dive/help.md
 msgid ""
-"Mines start warning you once you come within about 16 metres. Touching one "
+"Mines start warning you once you come within about 16 meters. Touching one "
 "costs a hull point. You start with 3 hull points, and losing the last one "
 "ends the expedition, though surfacing repairs one."
 msgstr ""
 
 #: games/sonar-dive/help.md
-msgid "Mines start warning you once you come within about 16 metres."
+msgid "Mines start warning you once you come within about 16 meters."
 msgstr ""
 
 #: games/sonar-dive/help.md
@@ -89450,7 +89544,7 @@ msgstr ""
 #: games/sonar-dive/help.md
 msgid ""
 "A friendly whale circles somewhere on most dive sites. Swim within a few "
-"metres of it and it shares a breath of 25 extra seconds of air, once per "
+"meters of it and it shares a breath of 25 extra seconds of air, once per "
 "dive. If your tank is still nearly full, it holds onto its gift so you can "
 "swing back later."
 msgstr ""
@@ -89461,7 +89555,7 @@ msgstr ""
 
 #: games/sonar-dive/help.md
 msgid ""
-"Swim within a few metres of it and it shares a breath of 25 extra seconds "
+"Swim within a few meters of it and it shares a breath of 25 extra seconds "
 "of air, once per dive."
 msgstr ""
 
@@ -89478,7 +89572,7 @@ msgstr ""
 #: games/sonar-dive/help.md
 msgid ""
 "The boat's bell hangs right where you started the dive. Swim back within a "
-"few metres of it to surface and bank your treasure."
+"few meters of it to surface and bank your treasure."
 msgstr ""
 
 #: games/sonar-dive/help.md
@@ -89487,7 +89581,7 @@ msgstr ""
 
 #: games/sonar-dive/help.md
 msgid ""
-"Swim back within a few metres of it to surface and bank your treasure."
+"Swim back within a few meters of it to surface and bank your treasure."
 msgstr ""
 
 #: games/sonar-dive/help.md
@@ -91521,6 +91615,14 @@ msgid "The chest is ahead of you."
 msgstr ""
 
 #: games/sonar-dive/src/tutorial.rs
+msgid "Not ahead yet. The chest is to your right."
+msgstr ""
+
+#: games/sonar-dive/src/tutorial.rs
+msgid "Not ahead yet. The chest is to your left."
+msgstr ""
+
+#: games/sonar-dive/src/tutorial.rs
 msgid ""
 "A mine is south of you. It echoes with a harsh buzzing ring, and ticks "
 "faster as you get close. Ping to find it."
@@ -92400,7 +92502,7 @@ msgstr ""
 #: games/stargazer/src/almanac.rs
 msgid ""
 "The Perseids are dust from the comet Swift Tuttle, burning up about 100 "
-"kilometres overhead. On warm August nights they are the most watched shower "
+"kilometers overhead. On warm August nights they are the most watched shower "
 "of the year."
 msgstr ""
 
@@ -94434,7 +94536,7 @@ msgstr ""
 
 #: games/stargazer/src/sky.rs
 msgid ""
-"Its brightest stars make the shape of a teapot. The centre of our galaxy "
+"Its brightest stars make the shape of a teapot. The center of our galaxy "
 "lies just beyond its spout, behind thick clouds of dust."
 msgstr ""
 
@@ -94499,7 +94601,7 @@ msgstr ""
 #: games/stargazer/src/sky.rs
 msgid ""
 "She stretches from a corner of the Great Square. Near Mirach glows the "
-"Andromeda Galaxy, our great neighbour in space."
+"Andromeda Galaxy, our great neighbor in space."
 msgstr ""
 
 #: games/stargazer/src/sky.rs
@@ -95673,6 +95775,16 @@ msgstr ""
 #. placeholders: {points_words}
 #: games/the-echo/src/play.rs
 msgid " That try cost {points_words}."
+msgstr ""
+
+#. placeholders: {key}
+#: games/the-echo/src/play.rs
+msgid " It is sharp: {key} lowers it."
+msgstr ""
+
+#. placeholders: {key}
+#: games/the-echo/src/play.rs
+msgid " It is flat: {key} raises it."
 msgstr ""
 
 #. one sentence of a longer line

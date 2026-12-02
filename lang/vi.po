@@ -1561,11 +1561,11 @@ msgstr "{prompt} {again} Escape để rời hướng dẫn."
 msgid "units"
 msgstr "đơn vị"
 
-msgid "1 metre"
+msgid "1 meter"
 msgstr "1 mét"
 
 #. placeholders: {n}
-msgid "{n} metres"
+msgid "{n} meters"
 msgstr "{n} mét"
 
 msgid "1 foot"
@@ -1578,14 +1578,14 @@ msgstr "{n} bộ"
 msgid "feet"
 msgstr "bộ"
 
-msgid "metres"
+msgid "meters"
 msgstr "mét"
 
-msgid "1 kilometre"
+msgid "1 kilometer"
 msgstr "1 ki-lô-mét"
 
 #. placeholders: {km}
-msgid "{km} kilometres"
+msgid "{km} kilometers"
 msgstr "{km} ki-lô-mét"
 
 msgid "1 mile"
@@ -1598,14 +1598,14 @@ msgstr "{mi} dặm"
 msgid "miles an hour"
 msgstr "dặm một giờ"
 
-msgid "kilometres an hour"
+msgid "kilometers an hour"
 msgstr "ki-lô-mét một giờ"
 
-msgid "1 kilometre an hour"
+msgid "1 kilometer an hour"
 msgstr "1 ki-lô-mét một giờ"
 
 #. placeholders: {n}
-msgid "{n} kilometres an hour"
+msgid "{n} kilometers an hour"
 msgstr "{n} ki-lô-mét một giờ"
 
 msgid "1 mile an hour"
@@ -1615,11 +1615,11 @@ msgstr "1 dặm một giờ"
 msgid "{n} miles an hour"
 msgstr "{n} dặm một giờ"
 
-msgid "1 metre a second"
+msgid "1 meter a second"
 msgstr "1 mét mỗi giây"
 
 #. placeholders: {n}
-msgid "{n} metres a second"
+msgid "{n} meters a second"
 msgstr "{n} mét mỗi giây"
 
 msgid "1 foot a second"
@@ -1629,7 +1629,7 @@ msgstr "1 bộ mỗi giây"
 msgid "{n} feet a second"
 msgstr "{n} bộ mỗi giây"
 
-msgid "Units: metric. Metres, kilometres and kilometres an hour."
+msgid "Units: metric. Meters, kilometers and kilometers an hour."
 msgstr "Đơn vị: hệ mét. Mét, ki-lô-mét và ki-lô-mét một giờ."
 
 msgid "Units: US. Feet, miles and miles an hour."
@@ -8707,7 +8707,7 @@ msgid ""
 "each phrase sung twice or three times over, as if to be sure you heard it"
 msgstr "mỗi câu hót hai ba lần, như muốn chắc bạn đã nghe"
 
-msgid "A song thrush cracks snail shells open on a favourite stone."
+msgid "A song thrush cracks snail shells open on a favorite stone."
 msgstr "Chim hét ca đập vỡ vỏ ốc trên hòn đá ưa thích."
 
 msgid "chickadee"
@@ -8961,8 +8961,7 @@ msgstr "chim sẻ ca"
 msgid "three or four clear opening notes, then a jumbled, cheerful trill"
 msgstr "ba bốn nốt mở đầu trong trẻo, rồi một tiếng láy vui, lộn xộn"
 
-msgid ""
-"A young song sparrow learns its tunes by listening to its neighbours."
+msgid "A young song sparrow learns its tunes by listening to its neighbors."
 msgstr "Chim sẻ ca non học bài hót bằng cách nghe hàng xóm."
 
 msgid "mourning-dove"
@@ -9127,13 +9126,13 @@ msgstr "Chim lội suối đi dọc lòng suối dưới nước, tìm côn trù
 msgid "grey-wagtail"
 msgstr ""
 
-msgid "grey wagtail"
+msgid "gray wagtail"
 msgstr "chim chìa vôi xám"
 
 msgid "a sharp, metallic call, two notes quick together"
 msgstr "tiếng kêu sắc, như kim loại, hai nốt nhanh liền nhau"
 
-msgid "A grey wagtail bobs its long tail all the time, from rock to rock."
+msgid "A gray wagtail bobs its long tail all the time, from rock to rock."
 msgstr ""
 "Chìa vôi xám cứ nhún chiếc đuôi dài suốt, từ hòn đá này sang hòn đá khác."
 
@@ -9365,7 +9364,7 @@ msgstr "chim bói cá"
 msgid "a dipper"
 msgstr "chim lội suối"
 
-msgid "a grey wagtail"
+msgid "a gray wagtail"
 msgstr "chim chìa vôi xám"
 
 msgid "a sand martin"
@@ -11001,10 +11000,6 @@ msgstr "bạn {name} của bạn"
 msgid "Nearby: {lines}."
 msgstr "Gần đây: {lines}."
 
-#. one sentence of a longer line
-msgid "Not quite."
-msgstr "Chưa đúng."
-
 #. placeholders: {name}
 msgid "Not quite. The {name} sings again."
 msgstr "Chưa đúng. Con {name} hót lại."
@@ -11072,6 +11067,13 @@ msgstr "Mọi con chim ở đây đều là bạn. Đi tiếp đến {end_name}.
 #. one sentence of a longer line
 msgid "Walk on to {end_name}."
 msgstr "Đi tiếp đến {end_name}."
+
+msgid "Not quite."
+msgstr "Chưa đúng."
+
+#. placeholders: {n}, {word}
+msgid "Not quite: note {n} is {word}."
+msgstr ""
 
 #. placeholders: {bird_name}
 #. one sentence of a longer line
@@ -11479,7 +11481,7 @@ msgstr ""
 "nhịp."
 
 msgid ""
-"Set 4, the harbour hall: every step in the book, paired with the fastest "
+"Set 4, the harbor hall: every step in the book, paired with the fastest "
 "tunes."
 msgstr ""
 
@@ -12061,7 +12063,7 @@ msgid "Practice room"
 msgstr "Phòng luyện tập"
 
 msgid ""
-"Practise any unlocked tune at your own pace. The music holds at each step "
+"Practice any unlocked tune at your own pace. The music holds at each step "
 "until you dance it."
 msgstr ""
 
@@ -12136,7 +12138,7 @@ msgstr "Từ {title}, {bpm} nhịp một phút."
 
 #. placeholders: {number}, {name}
 msgid ""
-"Earn a star on every tune of set {number} to practise the tunes of {name}."
+"Earn a star on every tune of set {number} to practice the tunes of {name}."
 msgstr ""
 "Có sao ở mọi giai điệu của bộ {number} để tập các giai điệu của {name}."
 
@@ -12506,7 +12508,7 @@ msgstr "Bộ kế tiếp: {title}"
 msgid "The same set again, with new calls."
 msgstr "Lại bộ đó, với lời hô mới."
 
-msgid "Practise again"
+msgid "Practice again"
 msgstr "Tập lại"
 
 msgid "The same tune again, holding at each step."
@@ -12993,7 +12995,7 @@ msgstr "Ngày phiên chợ"
 msgid "fair-day"
 msgstr ""
 
-msgid "The Harbour Lights"
+msgid "The Harbor Lights"
 msgstr "Đèn bến cảng"
 
 msgid "harbour-lights"
@@ -13073,11 +13075,11 @@ msgid "Fair day in the square, with stalls all round and a crowd to watch."
 msgstr ""
 "Ngày phiên chợ ở quảng trường, quầy hàng bao quanh và đám đông đứng xem."
 
-msgid "the harbour hall"
+msgid "the harbor hall"
 msgstr "hội trường bến cảng"
 
 msgid ""
-"The big hall by the harbour, the sea outside and the fastest band in the "
+"The big hall by the harbor, the sea outside and the fastest band in the "
 "county."
 msgstr ""
 "Hội trường lớn bên bến cảng, biển ở ngoài kia và ban nhạc nhanh nhất vùng."
@@ -13154,11 +13156,25 @@ msgstr ""
 msgid "{STEPS} steps danced. {live_prompt}"
 msgstr "Đã nhảy {STEPS} bước. {live_prompt}"
 
-msgid "Spot on: 3 points."
+#. one sentence of a longer line
+msgid "No spot on yet."
 msgstr ""
 
-msgid "Right on the beat scores 3 points."
-msgstr "Đúng nhịp được 3 điểm."
+#. one sentence of a longer line
+msgid "The tune is over."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "The tune is over. No spot on yet. {sentence_start} starts it again."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} starts it again."
+msgstr ""
+
+msgid "Spot on: 3 points."
+msgstr ""
 
 msgid "Not spot on yet. Dance each step right on the beat after the call."
 msgstr ""
@@ -13169,9 +13185,9 @@ msgstr ""
 msgid ""
 "Climb onto the rooftops at dusk with Cupid's bow and shoot down paper "
 "hearts drifting across the evening sky. Turn to track each target, draw the "
-"string, lead the drift, and match hearts of the same colour back to back "
-"for sweetheart pair bonuses. Each rooftop gives you a quiver of arrows and "
-"a target count to clear, and falling short ends the evening."
+"string, lead the drift, and match hearts of the same color back to back for "
+"sweetheart pair bonuses. Each rooftop gives you a quiver of arrows and a "
+"target count to clear, and falling short ends the evening."
 msgstr ""
 
 msgid ""
@@ -13181,7 +13197,7 @@ msgstr ""
 
 msgid ""
 "Turn to track each target, draw the string, lead the drift, and match "
-"hearts of the same colour back to back for sweetheart pair bonuses."
+"hearts of the same color back to back for sweetheart pair bonuses."
 msgstr ""
 
 msgid ""
@@ -13318,13 +13334,13 @@ msgid "Sweetheart pairs on a touch screen"
 msgstr ""
 
 msgid ""
-"Hearts drift across the sky in pairs of matching colour: red, pink, peach, "
+"Hearts drift across the sky in pairs of matching color: red, pink, peach, "
 "violet, or white. The second heart of a pair arrives a moment after the "
 "first from either side."
 msgstr ""
 
 msgid ""
-"Hearts drift across the sky in pairs of matching colour: red, pink, peach, "
+"Hearts drift across the sky in pairs of matching color: red, pink, peach, "
 "violet, or white."
 msgstr ""
 
@@ -13337,7 +13353,7 @@ msgid ""
 "Hit both hearts of a pair one after the other to score a sweetheart pair "
 "for 50 bonus points. A miss, or hitting a different target in between, "
 "breaks the pair. Tap, triple tap and the two-finger flick right always name "
-"every heart's colour."
+"every heart's color."
 msgstr ""
 
 msgid ""
@@ -13350,7 +13366,7 @@ msgstr ""
 
 msgid ""
 "Tap, triple tap and the two-finger flick right always name every heart's "
-"colour."
+"color."
 msgstr ""
 
 msgid "Sweetheart pairs"
@@ -13359,10 +13375,10 @@ msgstr "Cặp tình nhân"
 msgid ""
 "Hit both hearts of a pair one after the other to score a sweetheart pair "
 "for 50 bonus points. A miss, or hitting a different target in between, "
-"breaks the pair. S, Tab, and H always name every heart's colour."
+"breaks the pair. S, Tab, and H always name every heart's color."
 msgstr ""
 
-msgid "S, Tab, and H always name every heart's colour."
+msgid "S, Tab, and H always name every heart's color."
 msgstr ""
 
 msgid "Scoring"
@@ -14586,7 +14602,7 @@ msgid "{PLAY}, the rooftops"
 msgstr "{PLAY}, các mái nhà"
 
 msgid ""
-"Practise with one slow heart at a time and endless arrows. Nothing is "
+"Practice with one slow heart at a time and endless arrows. Nothing is "
 "saved, and Escape pauses."
 msgstr ""
 
@@ -14648,7 +14664,7 @@ msgid ""
 msgstr ""
 "Gấp thành ô vuông tí xíu: Tớ viết tên cậu lên lớp sương giá trên cửa sổ."
 
-msgid "In red crayon: You are my favourite person in this whole town."
+msgid "In red crayon: You are my favorite person in this whole town."
 msgstr "Bằng bút sáp đỏ: Mẹ là người con thương nhất cả thị trấn này."
 
 msgid "On the corner of a map: Every road here leads back to you."
@@ -14667,7 +14683,7 @@ msgid ""
 msgstr ""
 "Trên thẻ công thức: Hai chén bột, một chén đường, và cả trái tim anh."
 
-msgid "In shaky letters: I practised saying this for a week. I like you."
+msgid "In shaky letters: I practiced saying this for a week. I like you."
 msgstr "Chữ run run: Tớ tập nói câu này cả tuần rồi. Tớ thích cậu."
 
 msgid "On sheet music: This one is yours. I play it every evening at six."
@@ -14699,7 +14715,7 @@ msgstr ""
 "Trên khăn giấy: Em ngước lên đúng lúc anh ngước lên. Anh cứ nghĩ mãi."
 
 msgid ""
-"On a library card: I borrowed your favourite book so I could talk to you."
+"On a library card: I borrowed your favorite book so I could talk to you."
 msgstr ""
 "Trên thẻ thư viện: Em mượn cuốn sách anh thích nhất để có cớ nói chuyện với "
 "anh."
@@ -14812,7 +14828,7 @@ msgstr "Tháp đồng hồ"
 msgid "The great clock ticks behind you, slow and steady."
 msgstr "Chiếc đồng hồ lớn tích tắc sau lưng bạn, chậm và đều."
 
-msgid "The old theatre"
+msgid "The old theater"
 msgstr "Nhà hát cũ"
 
 msgid "Music drifts up through the skylight from the evening show."
@@ -17736,7 +17752,7 @@ msgstr "Cầu Đèn Lồng"
 msgid "Temple Road"
 msgstr "Đường Đền"
 
-msgid "Harbour Front"
+msgid "Harbor Front"
 msgstr "Bến Cảng"
 
 msgid "Jade Gate"
@@ -17878,7 +17894,7 @@ msgstr ""
 
 msgid ""
 "Nothing can go wrong, and outside challenges there is no clock. Touch and "
-"hold whenever you are ready to head home. Distances here are in metres; set "
+"hold whenever you are ready to head home. Distances here are in meters; set "
 "Units to US in Settings for feet instead."
 msgstr ""
 
@@ -17889,7 +17905,7 @@ msgid "Touch and hold whenever you are ready to head home."
 msgstr ""
 
 msgid ""
-"Distances here are in metres; set Units to US in Settings for feet instead."
+"Distances here are in meters; set Units to US in Settings for feet instead."
 msgstr ""
 
 msgid ""
@@ -17905,7 +17921,7 @@ msgstr ""
 
 msgid ""
 "Nothing can go wrong, and outside challenges there is no clock. Press Enter "
-"whenever you are ready to head home. Distances here are in metres; set "
+"whenever you are ready to head home. Distances here are in meters; set "
 "Units to US in Settings for feet instead."
 msgstr ""
 
@@ -17977,7 +17993,7 @@ msgstr ""
 
 msgid ""
 "A two-finger flick right gives the direction and distance to the nearest "
-"firefly, such as \"5 metres ahead and to the left\", and marks its spot."
+"firefly, such as \"5 meters ahead and to the left\", and marks its spot."
 msgstr ""
 
 msgid "Finding fireflies"
@@ -17985,7 +18001,7 @@ msgstr "Tìm đom đóm"
 
 msgid ""
 "H gives the direction and distance to the nearest firefly, such as \"5 "
-"metres ahead and to the left\", and marks its spot."
+"meters ahead and to the left\", and marks its spot."
 msgstr ""
 
 msgid "Catching a firefly on a touch screen"
@@ -20357,7 +20373,7 @@ msgstr "Cột"
 
 msgid ""
 "Each pile starts with face-down cards underneath one face-up card on top. "
-"Piles build down in alternating colours: a black 7 goes on a red 8, and a "
+"Piles build down in alternating colors: a black 7 goes on a red 8, and a "
 "red queen goes on a black king. Only a king can move onto an empty pile."
 msgstr ""
 
@@ -20366,7 +20382,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Piles build down in alternating colours: a black 7 goes on a red 8, and a "
+"Piles build down in alternating colors: a black 7 goes on a red 8, and a "
 "red queen goes on a black king."
 msgstr ""
 
@@ -22271,7 +22287,7 @@ msgstr ""
 
 msgid ""
 "Every ride runs down a single city street. Parked cars line the curb on "
-"your right, with the bike lane beside them. The first metre of the bike "
+"your right, with the bike lane beside them. The first meter of the bike "
 "lane is the door zone, where a parked car door can swing open in front of "
 "you."
 msgstr ""
@@ -22284,23 +22300,23 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The first metre of the bike lane is the door zone, where a parked car door "
+"The first meter of the bike lane is the door zone, where a parked car door "
 "can swing open in front of you."
 msgstr ""
 
 msgid ""
 "A painted line separates the bike lane from the traffic lane, which "
-"stretches out to the centre line. You can steer anywhere between the parked "
-"cars and the centre line, and you cannot cross either edge."
+"stretches out to the center line. You can steer anywhere between the parked "
+"cars and the center line, and you cannot cross either edge."
 msgstr ""
 
 msgid ""
 "A painted line separates the bike lane from the traffic lane, which "
-"stretches out to the centre line."
+"stretches out to the center line."
 msgstr ""
 
 msgid ""
-"You can steer anywhere between the parked cars and the centre line, and you "
+"You can steer anywhere between the parked cars and the center line, and you "
 "cannot cross either edge."
 msgstr ""
 
@@ -22505,8 +22521,8 @@ msgstr "Rẽ ở ngã tư"
 
 msgid ""
 "Each junction turn is called out ahead of time with its distance. Move into "
-"the bike lane for a right turn, or out near the centre line for a left "
-"turn. Either way, slow down to 22 kilometres an hour or less before the "
+"the bike lane for a right turn, or out near the center line for a left "
+"turn. Either way, slow down to 22 kilometers an hour or less before the "
 "junction line, or you will run wide and lose speed."
 msgstr ""
 
@@ -22514,12 +22530,12 @@ msgid "Each junction turn is called out ahead of time with its distance."
 msgstr ""
 
 msgid ""
-"Move into the bike lane for a right turn, or out near the centre line for a "
+"Move into the bike lane for a right turn, or out near the center line for a "
 "left turn."
 msgstr ""
 
 msgid ""
-"Either way, slow down to 22 kilometres an hour or less before the junction "
+"Either way, slow down to 22 kilometers an hour or less before the junction "
 "line, or you will run wide and lose speed."
 msgstr ""
 
@@ -22564,16 +22580,16 @@ msgstr ""
 
 msgid ""
 "Parcels sit along the route, and you grab them by riding over them at 20 "
-"kilometres an hour or less. Go any faster and you sail right past. Shop "
+"kilometers an hour or less. Go any faster and you sail right past. Shop "
 "doorway parcels sit in the door zone and pay 3 dollars, while parcel "
-"lockers on the traffic island by the centre line sit out in traffic and pay "
+"lockers on the traffic island by the center line sit out in traffic and pay "
 "6 dollars. You keep all the cash you pick up, even if you end the ride "
 "early."
 msgstr ""
 
 msgid ""
 "Parcels sit along the route, and you grab them by riding over them at 20 "
-"kilometres an hour or less."
+"kilometers an hour or less."
 msgstr ""
 
 msgid "Go any faster and you sail right past."
@@ -22581,7 +22597,7 @@ msgstr ""
 
 msgid ""
 "Shop doorway parcels sit in the door zone and pay 3 dollars, while parcel "
-"lockers on the traffic island by the centre line sit out in traffic and pay "
+"lockers on the traffic island by the center line sit out in traffic and pay "
 "6 dollars."
 msgstr ""
 
@@ -22631,22 +22647,22 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Drops work like parcels in the endless ride: roll over one at 20 kilometres "
+"Drops work like parcels in the endless ride: roll over one at 20 kilometers "
 "an hour or less to complete it. A shop doorway drop in the door zone adds "
-"14 seconds and pays 3 dollars, while a parcel locker by the centre line "
+"14 seconds and pays 3 dollars, while a parcel locker by the center line "
 "adds 18 seconds and pays 6 dollars. Make a drop within 30 seconds of the "
 "last one for a quick drop bonus of 4 extra seconds. The clock caps at 90 "
 "seconds."
 msgstr ""
 
 msgid ""
-"Drops work like parcels in the endless ride: roll over one at 20 kilometres "
+"Drops work like parcels in the endless ride: roll over one at 20 kilometers "
 "an hour or less to complete it."
 msgstr ""
 
 msgid ""
 "A shop doorway drop in the door zone adds 14 seconds and pays 3 dollars, "
-"while a parcel locker by the centre line adds 18 seconds and pays 6 dollars."
+"while a parcel locker by the center line adds 18 seconds and pays 6 dollars."
 msgstr ""
 
 msgid ""
@@ -22744,8 +22760,8 @@ msgstr ""
 msgid ""
 "The mountain bike rides on knobbly tyres that roll through potholes, hop "
 "curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 "
-"kilometres an hour. The moped trades pedals for an engine that reaches 50 "
-"kilometres an hour, though it cannot hop or sprint."
+"kilometers an hour. The moped trades pedals for an engine that reaches 50 "
+"kilometers an hour, though it cannot hop or sprint."
 msgstr ""
 
 msgid ""
@@ -22753,11 +22769,11 @@ msgid ""
 "curbs and hold speed over cobbles."
 msgstr ""
 
-msgid "The e-bike adds motor assist up to 25 kilometres an hour."
+msgid "The e-bike adds motor assist up to 25 kilometers an hour."
 msgstr ""
 
 msgid ""
-"The moped trades pedals for an engine that reaches 50 kilometres an hour, "
+"The moped trades pedals for an engine that reaches 50 kilometers an hour, "
 "though it cannot hop or sprint."
 msgstr ""
 
@@ -22781,7 +22797,7 @@ msgid ""
 "Tap for a quick status check with danger first: any close hazard or "
 "oncoming car, a flat tyre, then your speed and lane. Tap a second time soon "
 "after for the rest, including what else is ahead, your distance from the "
-"parked cars or centre line, the clock, your stamina, and in the endless "
+"parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
 "press leads with time left and the second gives your drops and cash."
 msgstr ""
@@ -22793,7 +22809,7 @@ msgstr ""
 
 msgid ""
 "Tap a second time soon after for the rest, including what else is ahead, "
-"your distance from the parked cars or centre line, the clock, your stamina, "
+"your distance from the parked cars or center line, the clock, your stamina, "
 "and in the endless ride your distance, cash and crashes left."
 msgstr ""
 
@@ -22846,7 +22862,7 @@ msgid ""
 "Press S for a quick status check with danger first: any close hazard or "
 "oncoming car, a flat tyre, then your speed and lane. Press S a second time "
 "right away for the rest, including what else is ahead, your distance from "
-"the parked cars or centre line, the clock, your stamina, and in the endless "
+"the parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
 "press leads with time left and the second gives your drops and cash."
 msgstr ""
@@ -22858,7 +22874,7 @@ msgstr ""
 
 msgid ""
 "Press S a second time right away for the rest, including what else is "
-"ahead, your distance from the parked cars or centre line, the clock, your "
+"ahead, your distance from the parked cars or center line, the clock, your "
 "stamina, and in the endless ride your distance, cash and crashes left."
 msgstr ""
 
@@ -23038,7 +23054,7 @@ msgid "Job board: timed courier deliveries for cash."
 msgstr ""
 
 msgid ""
-"Free ride: 3 kilometres of Downtown with no clock, ideal for getting a feel "
+"Free ride: 3 kilometers of Downtown with no clock, ideal for getting a feel "
 "for the street."
 msgstr ""
 
@@ -23070,9 +23086,9 @@ msgstr ""
 
 msgid ""
 "Every player rides the exact same challenge courses. Morning run is a new "
-"700 metre course each day, alternating between the road bike and the BMX by "
-"weekday. Rush hour is a new 1200 metre course every Monday in heavy "
-"traffic. Cross-town ride is a new 2200 metre course every month with 3 "
+"700 meter course each day, alternating between the road bike and the BMX by "
+"weekday. Rush hour is a new 1200 meter course every Monday in heavy "
+"traffic. Cross-town ride is a new 2200 meter course every month with 3 "
 "junction turns. Your best ride points count, and finishing a ride keeps "
 "your streak alive. Choosing Leave the challenge from the pause menu does "
 "not count."
@@ -23082,15 +23098,15 @@ msgid "Every player rides the exact same challenge courses."
 msgstr ""
 
 msgid ""
-"Morning run is a new 700 metre course each day, alternating between the "
+"Morning run is a new 700 meter course each day, alternating between the "
 "road bike and the BMX by weekday."
 msgstr ""
 
-msgid "Rush hour is a new 1200 metre course every Monday in heavy traffic."
+msgid "Rush hour is a new 1200 meter course every Monday in heavy traffic."
 msgstr ""
 
 msgid ""
-"Cross-town ride is a new 2200 metre course every month with 3 junction "
+"Cross-town ride is a new 2200 meter course every month with 3 junction "
 "turns."
 msgstr ""
 
@@ -23128,7 +23144,7 @@ msgstr ""
 
 msgid ""
 "Leaf season ride runs from 17 October to the end of November, and stays "
-"locked under Events the rest of the year. It is 1000 metres of autumn "
+"locked under Events the rest of the year. It is 1000 meters of autumn "
 "Downtown, identical all season for every rider, with leaf piles sitting in "
 "the middle of the bike lane. Each pile signals its spot once the hazards "
 "ahead of it are behind you. Ride through a pile for 1000 ride points; leaf "
@@ -23142,7 +23158,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"It is 1000 metres of autumn Downtown, identical all season for every rider, "
+"It is 1000 meters of autumn Downtown, identical all season for every rider, "
 "with leaf piles sitting in the middle of the bike lane."
 msgstr ""
 
@@ -23161,14 +23177,14 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Car-free Sunday opens on the third Sunday of every month with a 1200 metre "
+"Car-free Sunday opens on the third Sunday of every month with a 1200 meter "
 "course seeded from that day's date, shared by every rider, on streets "
 "closed to cars. On other days it stays locked under Events and shows when "
 "it opens next."
 msgstr ""
 
 msgid ""
-"Car-free Sunday opens on the third Sunday of every month with a 1200 metre "
+"Car-free Sunday opens on the third Sunday of every month with a 1200 meter "
 "course seeded from that day's date, shared by every rider, on streets "
 "closed to cars."
 msgstr ""
@@ -23182,7 +23198,7 @@ msgstr "Chuyến đặc biệt"
 
 msgid ""
 "Leaf season ride runs from 17 October to the end of November, and stays "
-"locked under Events the rest of the year. It is 1000 metres of autumn "
+"locked under Events the rest of the year. It is 1000 meters of autumn "
 "Downtown, identical all season for every rider, with leaf piles sitting in "
 "the middle of the bike lane. Each pile signals its spot once the hazards "
 "ahead of it are behind you. Ride through a pile for 1000 ride points; leaf "
@@ -23698,18 +23714,18 @@ msgstr "{m} phút {secs}"
 msgid "under 1 foot"
 msgstr "dưới 1 foot"
 
-msgid "under half a metre"
+msgid "under half a meter"
 msgstr "dưới nửa mét"
 
-msgid "half a metre"
+msgid "half a meter"
 msgstr "nửa mét"
 
 #. placeholders: {h}
-msgid "{h} metres"
+msgid "{h} meters"
 msgstr "{h} mét"
 
 #. placeholders: {h}
-msgid "{h}.5 metres"
+msgid "{h}.5 meters"
 msgstr "{h},5 mét"
 
 msgid "freewheel"
@@ -24099,7 +24115,7 @@ msgid "traffic lane"
 msgstr "làn xe chạy"
 
 #. placeholders: {near_words}
-msgid "{near_words} from the centre line"
+msgid "{near_words} from the center line"
 msgstr "cách vạch giữa {near_words}"
 
 #. placeholders: {speed}
@@ -24669,7 +24685,7 @@ msgstr "Dưới {speed_words} khi rẽ."
 
 msgid ""
 "Ran wide, wrong side for a left turn. Be in the left of the traffic lane, "
-"near the centre line."
+"near the center line."
 msgstr ""
 "Văng rộng, sai bên để rẽ trái. Hãy ở phía trái làn xe chạy, gần vạch giữa."
 
@@ -24852,7 +24868,7 @@ msgstr ""
 msgid "Edge: parked cars on your right."
 msgstr "Mép đường: xe đỗ bên phải bạn."
 
-msgid "Edge: centre line on your left."
+msgid "Edge: center line on your left."
 msgstr "Mép đường: vạch giữa bên trái bạn."
 
 msgid "Edge."
@@ -24864,12 +24880,12 @@ msgstr ""
 msgid "Now let go and coast."
 msgstr "Giờ thả ra và để xe trôi."
 
+msgid "Faster first."
+msgstr "Nhanh hơn đã."
+
 #. placeholders: {mid}
 msgid "Now {mid} to brake to a stop."
 msgstr ""
-
-msgid "Faster first."
-msgstr "Nhanh hơn đã."
 
 #. one sentence of a longer line
 msgid "In the traffic lane."
@@ -25213,7 +25229,7 @@ msgstr "Hãy ở làn xe đạp, dưới {limit}."
 
 #. placeholders: {limit}
 msgid ""
-"Be in the left of the traffic lane, near the centre line, under {limit}."
+"Be in the left of the traffic lane, near the center line, under {limit}."
 msgstr "Hãy ở phía trái làn xe chạy, gần vạch giữa, dưới {limit}."
 
 #. placeholders: {distance}
@@ -25622,14 +25638,14 @@ msgstr "Động cơ xe đạp điện"
 
 msgid ""
 "E-bike motor: a high electric whine while you pedal. It fades above 25 "
-"kilometres an hour."
+"kilometers an hour."
 msgstr ""
 "Động cơ xe đạp điện: tiếng rít điện cao khi đạp. Tắt dần trên 25 ki-lô-mét "
 "một giờ."
 
 #. the name or the meaning of a longer line
 msgid ""
-"a high electric whine while you pedal. It fades above 25 kilometres an hour."
+"a high electric whine while you pedal. It fades above 25 kilometers an hour."
 msgstr "tiếng rít điện cao khi đạp. Tắt dần trên 25 ki-lô-mét một giờ."
 
 #. the name or the meaning of a longer line
@@ -25835,7 +25851,7 @@ msgstr "Rung mép đường"
 
 msgid ""
 "Edge rumble: a low rumble from the edge you are pressed against, the parked "
-"cars or the centre line."
+"cars or the center line."
 msgstr ""
 "Rung mép đường: tiếng rung trầm từ mép bạn đang sát, hàng xe đỗ hoặc vạch "
 "giữa."
@@ -25843,7 +25859,7 @@ msgstr ""
 #. the name or the meaning of a longer line
 msgid ""
 "a low rumble from the edge you are pressed against, the parked cars or the "
-"centre line."
+"center line."
 msgstr "tiếng rung trầm từ mép bạn đang sát, hàng xe đỗ hoặc vạch giữa."
 
 #. the name or the meaning of a longer line
@@ -27276,7 +27292,7 @@ msgid "Pick any night you have unlocked and check your stars on each."
 msgstr ""
 
 msgid ""
-"Practise any unlocked song at your own pace. The music holds for each "
+"Practice any unlocked song at your own pace. The music holds for each "
 "monster until you dance its move."
 msgstr ""
 
@@ -27341,7 +27357,7 @@ msgstr "Từ {title_in_sentence}, {bpm} phách một phút."
 
 #. placeholders: {number}, {name}
 msgid ""
-"Earn a star on every song of night {number} to practise the songs of {name}."
+"Earn a star on every song of night {number} to practice the songs of {name}."
 msgstr "Đạt một sao ở mọi bài của đêm {number} để tập các bài của {name}."
 
 #. placeholders: {n}
@@ -27930,15 +27946,28 @@ msgid "That was a stumble. Listen for the monster, then dance its move."
 msgstr ""
 
 msgid ""
-"Now dance one in time: hit the next move right on its beat. A small spooky "
-"chime means spot on."
+"Now the music keeps going. Dance the next move right on its beat. A small "
+"spooky chime means spot on."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "No move in time yet."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The song is over."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid ""
+"The song is over. No move in time yet. {sentence_start} starts it again."
 msgstr ""
 
 msgid "In time."
 msgstr "Đúng nhịp."
 
-msgid "That was the last move."
-msgstr "Đó là động tác cuối."
+msgid "Dance the next move right on its beat, after its call."
+msgstr ""
 
 msgid ""
 "Doctor Volt's monster has sparked a midnight dance craze, and you are "
@@ -28579,7 +28608,7 @@ msgstr "Bánh hồ đào, trong lò nướng: xoay khay, rồi lấy ra."
 
 msgid ""
 "Each year a different relative visits and asks for one of those five "
-"dishes, named in the intro. That favourite dish scores double, counting its "
+"dishes, named in the intro. That favorite dish scores double, counting its "
 "quality twice in your points."
 msgstr ""
 
@@ -28589,8 +28618,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"That favourite dish scores double, counting its quality twice in your "
-"points."
+"That favorite dish scores double, counting its quality twice in your points."
 msgstr ""
 
 msgid ""
@@ -28600,13 +28628,13 @@ msgstr ""
 
 msgid ""
 "Once you serve the dinner, it is saved as that year's keepsake with your "
-"best points, most stars and how well you cooked the favourite. You can "
+"best points, most stars and how well you cooked the favorite. You can "
 "browse every year's keepsake in Records."
 msgstr ""
 
 msgid ""
 "Once you serve the dinner, it is saved as that year's keepsake with your "
-"best points, most stars and how well you cooked the favourite."
+"best points, most stars and how well you cooked the favorite."
 msgstr ""
 
 msgid "You can browse every year's keepsake in Records."
@@ -34627,7 +34655,7 @@ msgstr "tiền sảnh"
 msgid "the dining hall"
 msgstr "phòng ăn lớn"
 
-msgid "the parlour"
+msgid "the parlor"
 msgstr "phòng khách"
 
 msgid "the cloakroom"
@@ -40039,7 +40067,7 @@ msgstr "Giấc mơ và kỷ vật"
 msgid ""
 "Every settler carries a three-step dream, such as a proper oven or a boat "
 "on the river. Each step calls for something specific: a building, stocked "
-"goods in the larder, enough neighbours, a festival or a cheerful day. "
+"goods in the larder, enough neighbors, a festival or a cheerful day. "
 "Completed steps appear in the bedtime news, and finishing all three earns a "
 "keepsake on your shelf, which you can browse from the title menu."
 msgstr ""
@@ -40051,7 +40079,7 @@ msgstr ""
 
 msgid ""
 "Each step calls for something specific: a building, stocked goods in the "
-"larder, enough neighbours, a festival or a cheerful day."
+"larder, enough neighbors, a festival or a cheerful day."
 msgstr ""
 
 msgid ""
@@ -42498,7 +42526,7 @@ msgstr "chăm người ốm"
 msgid "keeping people company"
 msgstr "trò chuyện cho người khác đỡ buồn"
 
-msgid "practising music"
+msgid "practicing music"
 msgstr "tập nhạc"
 
 msgid "in bed"
@@ -42579,7 +42607,7 @@ msgstr "giữa trưa"
 msgid "new in Larkfield"
 msgstr "mới tới Larkfield"
 
-msgid "a new neighbour"
+msgid "a new neighbor"
 msgstr "một người hàng xóm mới"
 
 msgid "Less than a day of food."
@@ -46930,14 +46958,14 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Catching something near the dead centre of your boat counts as a clean "
+"Catching something near the dead center of your boat counts as a clean "
 "catch and scores double points. If clean catches feel too strict or too "
 "generous, you can adjust Clean catch width in Settings between Narrow, "
 "Normal, and Wide."
 msgstr ""
 
 msgid ""
-"Catching something near the dead centre of your boat counts as a clean "
+"Catching something near the dead center of your boat counts as a clean "
 "catch and scores double points."
 msgstr ""
 
@@ -47265,7 +47293,7 @@ msgstr ""
 msgid ""
 "The endless river opens as soon as you earn your first star on Garden "
 "brook. It stitches together every stream you have unlocked and grows busier "
-"the farther you travel, scoring your run in metres."
+"the farther you travel, scoring your run in meters."
 msgstr ""
 
 msgid ""
@@ -47274,7 +47302,7 @@ msgstr ""
 
 msgid ""
 "It stitches together every stream you have unlocked and grows busier the "
-"farther you travel, scoring your run in metres."
+"farther you travel, scoring your run in meters."
 msgstr ""
 
 msgid ""
@@ -47350,7 +47378,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Clean catch width: choose Narrow, Normal, or Wide for how close to centre a "
+"Clean catch width: choose Narrow, Normal, or Wide for how close to center a "
 "clean catch must be."
 msgstr ""
 
@@ -47564,7 +47592,7 @@ msgid "{name}: locked."
 msgstr "{name}: đã khóa."
 
 #. placeholders: {m}
-msgid "The endless river: {m} metres at best."
+msgid "The endless river: {m} meters at best."
 msgstr "Dòng sông bất tận: kỷ lục {m} mét."
 
 msgid "The endless river: not sailed yet."
@@ -47608,7 +47636,7 @@ msgstr ""
 "{trinkets} trên {TRINKETS}. Ruy băng: {ribbons} trên {RIBBONS}."
 
 #. placeholders: {m}
-msgid "best {m} metres"
+msgid "best {m} meters"
 msgstr "kỷ lục {m} mét"
 
 msgid "not sailed yet"
@@ -47695,7 +47723,7 @@ msgid "Clean catch width: {name}"
 msgstr "Độ rộng bắt gọn: {name}"
 
 msgid ""
-"How close to dead centre a catch must be for a clean catch and double "
+"How close to dead center a catch must be for a clean catch and double "
 "points."
 msgstr ""
 "Phải bắt sát chính giữa tới đâu thì mới là bắt gọn và được gấp đôi điểm."
@@ -48001,7 +48029,7 @@ msgid "A hard stroke"
 msgstr "Nhát chèo mạnh"
 
 msgid ""
-"A bright ring on top of the note: you caught it dead centre, for double "
+"A bright ring on top of the note: you caught it dead center, for double "
 "points."
 msgstr ""
 "Tiếng ngân sáng trên nốt nhạc: bạn bắt sát chính giữa, được gấp đôi điểm."
@@ -48197,7 +48225,7 @@ msgid "{count} caught."
 msgstr "Đã bắt {count}."
 
 #. placeholders: {metres}
-msgid "{metres} metres down the river."
+msgid "{metres} meters down the river."
 msgstr "Đã xuôi {metres} mét."
 
 msgid "Riding the current."
@@ -48323,7 +48351,7 @@ msgid "The boat sank."
 msgstr "Thuyền đã chìm."
 
 #. placeholders: {metres}
-msgid "The boat sank at {metres} metres."
+msgid "The boat sank at {metres} meters."
 msgstr "Thuyền chìm ở mét thứ {metres}."
 
 #. placeholders: {best_combo}
@@ -48351,7 +48379,7 @@ msgid " A new best."
 msgstr " Kỷ lục mới."
 
 #. placeholders: {best}
-msgid " Best {best} metres."
+msgid " Best {best} meters."
 msgstr " Kỷ lục {best} mét."
 
 #. placeholders: {score}
@@ -49001,13 +49029,13 @@ msgid "The pocket"
 msgstr "Vùng túi"
 
 msgid ""
-"Stand off centre and angle your shot into the pocket beside the head pin, "
+"Stand off center and angle your shot into the pocket beside the head pin, "
 "around board 17 or board 23. Rolling straight into the head pin often "
 "leaves a tough split like the 4, 6, 7 and 10."
 msgstr ""
 
 msgid ""
-"Stand off centre and angle your shot into the pocket beside the head pin, "
+"Stand off center and angle your shot into the pocket beside the head pin, "
 "around board 17 or board 23."
 msgstr ""
 
@@ -50016,15 +50044,15 @@ msgid "none"
 msgstr "không có"
 
 #. placeholders: {board}
-msgid "Board {board}, left of centre."
+msgid "Board {board}, left of center."
 msgstr "Ván {board}, lệch trái tâm."
 
 #. placeholders: {board}
-msgid "Board {board}, centre."
+msgid "Board {board}, center."
 msgstr "Ván {board}, chính giữa."
 
 #. placeholders: {board}
-msgid "Board {board}, right of centre."
+msgid "Board {board}, right of center."
 msgstr "Ván {board}, lệch phải tâm."
 
 msgid "aim straight"
@@ -50536,7 +50564,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Use Sound check from the title to practise recognising each lane position "
+"Use Sound check from the title to practice recognising each lane position "
 "and gameplay cue."
 msgstr ""
 
@@ -55460,7 +55488,7 @@ msgstr ""
 "nói với bạn rằng tôi bị bắt ở đó."
 
 msgid ""
-"Cockpit log, Sable. Partition wall at 400 metres, and the gate is standing "
+"Cockpit log, Sable. Partition wall at 400 meters, and the gate is standing "
 "open with no traffic listed for it. I am cutting the engine, because "
 "something is coming through anyway and I want to see it."
 msgstr ""
@@ -55572,7 +55600,7 @@ msgstr "Bản tin buổi tối"
 
 msgid ""
 "Eastern weather service, evening bulletin. Gusts from the east at 60 "
-"kilometres an hour, rain on the storm rail by midnight. The receiver count "
+"kilometers an hour, rain on the storm rail by midnight. The receiver count "
 "on this frequency has shown 0 for 26 weeks."
 msgstr ""
 "Sở khí tượng phía đông, bản tin buổi tối. Gió giật từ phía đông 60 kilômét "
@@ -55627,7 +55655,7 @@ msgstr ""
 msgid ""
 "Partition gates open while the grid is down, so the pressure drop gives you "
 "40 minutes of warning. Next drop is due in 9 days by my count, and this "
-"frequency will call it. The roof light is on, 200 metres east of the second "
+"frequency will call it. The roof light is on, 200 meters east of the second "
 "relay, and nothing on any schedule stops there."
 msgstr ""
 "Cổng phân khu mở khi lưới ngừng hoạt động, nên lần tụt áp cho bạn 40 phút "
@@ -55724,7 +55752,7 @@ msgstr "Không ai đụng vào"
 
 msgid ""
 "Transit Authority recovery crew, first tag on this craft. Stolen combat "
-"skimmer, found 300 metres past a dead gate, nose down in the ballast. Hull "
+"skimmer, found 300 meters past a dead gate, nose down in the ballast. Hull "
 "torn open on the port side, 3 drone hits, pilot not at the site."
 msgstr ""
 "Đội thu hồi Sở Giao thông, thẻ đầu tiên trên con tàu này. Tàu lướt chiến "
@@ -56180,6 +56208,14 @@ msgstr "Vượt sạch: bạn đã gặp nó ở đúng làn"
 msgid "{line} Clean pass: you met it in its lane"
 msgstr "{line} Vượt sạch: bạn đã gặp nó ở đúng làn"
 
+#. one sentence of a longer line
+msgid "Its lane is the left lane."
+msgstr ""
+
+#. placeholders: {line}
+msgid "{line} Its lane is the left lane."
+msgstr ""
+
 #. placeholders: {slow}
 #. one sentence of a longer line
 msgid "Shift into its lane, or press {slow} for a slowdown pulse."
@@ -56400,7 +56436,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The grey cat wanders just like the tabby cat and appears only in the "
+"The gray cat wanders just like the tabby cat and appears only in the "
 "monthly challenge."
 msgstr ""
 
@@ -56678,13 +56714,13 @@ msgstr ""
 
 msgid ""
 "The big larder is the monthly challenge: one 13 by 13 maze with the ginger, "
-"tabby, and grey cats, with hints turned off. A new maze arrives on the "
+"tabby, and gray cats, with hints turned off. A new maze arrives on the "
 "first of every month."
 msgstr ""
 
 msgid ""
 "The big larder is the monthly challenge: one 13 by 13 maze with the ginger, "
-"tabby, and grey cats, with hints turned off."
+"tabby, and gray cats, with hints turned off."
 msgstr ""
 
 msgid "A new maze arrives on the first of every month."
@@ -56844,7 +56880,7 @@ msgstr ""
 "nhanh hơn."
 
 msgid ""
-"One 13 by 13 maze with the ginger, tabby and grey cats. Hint does not work "
+"One 13 by 13 maze with the ginger, tabby and gray cats. Hint does not work "
 "here."
 msgstr ""
 "Một mê cung 13 nhân 13 với mèo vàng, mèo mướp và mèo xám. Gợi ý không dùng "
@@ -57467,7 +57503,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Practise the maze with one slow cat, where getting caught costs no whiskers."
+"Practice the maze with one slow cat, where getting caught costs no whiskers."
 msgstr ""
 
 msgid ""
@@ -57500,7 +57536,7 @@ msgstr "mèo vàng"
 msgid "tabby cat"
 msgstr "mèo mướp"
 
-msgid "grey cat"
+msgid "gray cat"
 msgstr "mèo xám"
 
 msgid "turkey scrap"
@@ -57677,7 +57713,7 @@ msgstr ""
 "Tiếng gừ gừ trầm. Nó đi lang thang như mèo mướp, và tham gia thử thách "
 "tháng."
 
-msgid "Grey cat"
+msgid "Gray cat"
 msgstr "Mèo xám"
 
 msgid ""
@@ -57819,6 +57855,19 @@ msgstr "Đứng im ngay."
 #. placeholders: {freeze_now}
 #. one sentence of a longer line
 msgid "{freeze_now} to freeze, and the cat loses your scent."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Not a step now."
+msgstr ""
+
+#. placeholders: {freeze_now}
+msgid "Not a step now. {freeze_now} to freeze."
+msgstr ""
+
+#. placeholders: {freeze_now}
+#. one sentence of a longer line
+msgid "{freeze_now} to freeze."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -59624,14 +59673,14 @@ msgid "Unlocked at 12 harvests."
 msgstr "Mở khóa khi thu hoạch 12 lần."
 
 msgid ""
-"Chilli: thirsty, quick in sunshine and slow under cloud or rain. A "
-"neighbour leaves you chilli seeds after you fill 5 requests."
+"Chilli: thirsty, quick in sunshine and slow under cloud or rain. A neighbor "
+"leaves you chilli seeds after you fill 5 requests."
 msgstr ""
 
 msgid "Chilli: thirsty, quick in sunshine and slow under cloud or rain."
 msgstr ""
 
-msgid "A neighbour leaves you chilli seeds after you fill 5 requests."
+msgid "A neighbor leaves you chilli seeds after you fill 5 requests."
 msgstr ""
 
 msgid ""
@@ -59840,9 +59889,9 @@ msgstr "Giống và lai giống"
 msgid ""
 "In your own garden, two different plants sitting side by side can cross. "
 "When you harvest a ripe plant next to a different plant that is blooming or "
-"ripe, they may cross and leave a packet of new seeds. Neighbours count "
+"ripe, they may cross and leave a packet of new seeds. Neighbors count "
 "ahead, behind, left, or right, and can be another species or another "
-"variety of the same species. Even a plant with no different neighbour "
+"variety of the same species. Even a plant with no different neighbor "
 "occasionally throws new seeds on its own."
 msgstr ""
 
@@ -59856,12 +59905,12 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Neighbours count ahead, behind, left, or right, and can be another species "
+"Neighbors count ahead, behind, left, or right, and can be another species "
 "or another variety of the same species."
 msgstr ""
 
 msgid ""
-"Even a plant with no different neighbour occasionally throws new seeds on "
+"Even a plant with no different neighbor occasionally throws new seeds on "
 "its own."
 msgstr ""
 
@@ -59997,13 +60046,13 @@ msgstr "Sao và kỷ vật"
 
 msgid ""
 "You earn a star for every new variety you discover, every heirloom you "
-"raise, and every neighbour's request you fill. Stars unlock keepsakes for "
+"raise, and every neighbor's request you fill. Stars unlock keepsakes for "
 "your rooftop, each announced as it arrives:"
 msgstr ""
 
 msgid ""
 "You earn a star for every new variety you discover, every heirloom you "
-"raise, and every neighbour's request you fill."
+"raise, and every neighbor's request you fill."
 msgstr ""
 
 msgid ""
@@ -60049,7 +60098,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Swap board, at 140 stars: neighbours can post up to 3 requests at once, and "
+"Swap board, at 140 stars: neighbors can post up to 3 requests at once, and "
 "every request you fill brings gift seeds."
 msgstr ""
 
@@ -60072,30 +60121,30 @@ msgstr ""
 msgid "Keepsakes stay even if you start your garden over."
 msgstr ""
 
-msgid "Neighbours' requests"
+msgid "Neighbors' requests"
 msgstr "Yêu cầu của hàng xóm"
 
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\" Fresh requests arrive on new garden days, "
 "up to 2 at once, or 3 with the swap board. Harvest a matching plant and "
-"your neighbour thanks you with a star, and sometimes leaves seeds of a "
+"your neighbor thanks you with a star, and sometimes leaves seeds of a "
 "variety you have not found yet."
 msgstr ""
 
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\" Fresh requests arrive on new garden days, "
 "up to 2 at once, or 3 with the swap board."
 msgstr ""
 
 msgid ""
-"Harvest a matching plant and your neighbour thanks you with a star, and "
+"Harvest a matching plant and your neighbor thanks you with a star, and "
 "sometimes leaves seeds of a variety you have not found yet."
 msgstr ""
 
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\""
 msgstr ""
 
@@ -60149,9 +60198,9 @@ msgstr "Mở rộng khu vườn"
 
 msgid ""
 "Your rooftop starts with two rows of three planters, a squash already "
-"growing, and a tomato seed freshly sown. At 4 harvests a neighbour lends "
-"you a third row nearest you, and at 9 harvests a fourth planter joins the "
-"right of every row. New seeds unlock as you go."
+"growing, and a tomato seed freshly sown. At 4 harvests a neighbor lends you "
+"a third row nearest you, and at 9 harvests a fourth planter joins the right "
+"of every row. New seeds unlock as you go."
 msgstr ""
 
 msgid ""
@@ -60160,7 +60209,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"At 4 harvests a neighbour lends you a third row nearest you, and at 9 "
+"At 4 harvests a neighbor lends you a third row nearest you, and at 9 "
 "harvests a fourth planter joins the right of every row."
 msgstr ""
 
@@ -60411,7 +60460,7 @@ msgstr ""
 msgid "Three-finger tap: list every planter, row by row."
 msgstr ""
 
-msgid "Three-finger flick up: read open neighbours' requests."
+msgid "Three-finger flick up: read open neighbors' requests."
 msgstr ""
 
 msgid ""
@@ -60506,7 +60555,7 @@ msgstr ""
 msgid "L: list every planter, row by row."
 msgstr "L: liệt kê mọi chậu, từng hàng một."
 
-msgid "N: read open neighbours' requests."
+msgid "N: read open neighbors' requests."
 msgstr ""
 
 msgid ""
@@ -60747,7 +60796,7 @@ msgid "C sets it over a planter. The soil under it never dries out."
 msgstr "C đặt nó lên một bồn cây. Đất bên dưới không bao giờ khô."
 
 msgid ""
-"Neighbours can ask for 3 things at once, and every filled request brings "
+"Neighbors can ask for 3 things at once, and every filled request brings "
 "gift seeds."
 msgstr ""
 "Hàng xóm có thể nhờ 3 thứ một lúc, và mỗi lời nhờ được đáp ứng sẽ mang lại "
@@ -61210,11 +61259,11 @@ msgstr "Lời nhờ, không có"
 msgid "Requests, {n}"
 msgstr "Lời nhờ, {n}"
 
-msgid "No requests. Neighbours ask as the days go by."
+msgid "No requests. Neighbors ask as the days go by."
 msgstr "Chưa có lời nhờ. Hàng xóm sẽ nhờ khi ngày tháng trôi qua."
 
 msgid ""
-"What your neighbours would like from your harvests. Each one filled earns a "
+"What your neighbors would like from your harvests. Each one filled earns a "
 "star."
 msgstr ""
 "Những gì hàng xóm muốn từ vụ thu hoạch của bạn. Mỗi lời nhờ được đáp ứng "
@@ -61252,7 +61301,7 @@ msgstr "Chưa có"
 
 msgid ""
 "Grow two different plants side by side. Harvest a ripe plant while its "
-"neighbour is in bloom or ripe, and they may cross."
+"neighbor is in bloom or ripe, and they may cross."
 msgstr ""
 "Trồng hai cây khác nhau cạnh nhau. Thu hoạch một cây chín khi cây bên cạnh "
 "đang ra hoa hoặc đã chín, và chúng có thể lai với nhau."
@@ -61443,7 +61492,7 @@ msgstr "{seeds}, {n} giống"
 
 msgid ""
 "Browse every seed and variety you have found, check your keepsakes, and "
-"read your neighbours' requests."
+"read your neighbors' requests."
 msgstr ""
 
 msgid "Start the garden over, nothing to clear"
@@ -61699,7 +61748,7 @@ msgid ""
 msgstr "Ngày nào cũng nắng và đất khô nhanh gần gấp đôi. Không có mưa rào."
 
 msgid ""
-"A rain shower comes every day, but the grey skies slow growing a little."
+"A rain shower comes every day, but the gray skies slow growing a little."
 msgstr ""
 "Ngày nào cũng có mưa rào, nhưng trời xám làm cây lớn chậm đi một chút."
 
@@ -62393,7 +62442,7 @@ msgid ""
 "{sentence2} waters, or plants in empty soil; watering moist soil waterlogs "
 "it. {sentence3} picks aphids, harvests or prunes. {sentence4} composts a "
 "plant. {sentence5} sits on the bench to pass time faster. {sentence6} lists "
-"every planter. {sentence7} reads the neighbours' requests. With those "
+"every planter. {sentence7} reads the neighbors' requests. With those "
 "keepsakes, {cold} sets the cold frame and {pot} uses the potting bench. "
 "{sentence8} says what needs you; do it twice for the day, weather and "
 "harmony. {sentence9} repeats. {sentence10} points to the nearest job. "
@@ -62443,7 +62492,7 @@ msgstr ""
 
 #. placeholders: {sentence7}
 #. one sentence of a longer line
-msgid "{sentence7} reads the neighbours' requests."
+msgid "{sentence7} reads the neighbors' requests."
 msgstr ""
 
 #. placeholders: {sentence8}
@@ -62765,6 +62814,9 @@ msgstr ""
 #. placeholders: {press_w}
 msgid ""
 "{press_w} on a planted planter to water it. Give your new seed a drink."
+msgstr ""
+
+msgid "That plant was already here. Water the seed you just planted."
 msgstr ""
 
 #. one sentence of a longer line
@@ -63847,7 +63899,7 @@ msgstr "két của nhà đấu giá"
 msgid "the shipping office safe"
 msgstr "két của văn phòng vận tải biển"
 
-msgid "the theatre box office safe"
+msgid "the theater box office safe"
 msgstr "két của phòng vé nhà hát"
 
 msgid "the observatory safe"
@@ -64888,7 +64940,7 @@ msgid "Practice dial"
 msgstr "Núm luyện tập"
 
 msgid ""
-"Endless single wheels with no strikes and no clock, for practising the "
+"Endless single wheels with no strikes and no clock, for practicing the "
 "tumbler."
 msgstr ""
 
@@ -65545,6 +65597,23 @@ msgstr "Đây rồi."
 #. placeholders: {n}
 msgid "{n}. There it is. The number is {n}."
 msgstr "{n}. Đây rồi. Số đó là {n}."
+
+#. one sentence of a longer line
+msgid "Too far."
+msgstr ""
+
+#. placeholders: {n}, {sentence_start}
+msgid "{n}. Too far. {sentence_start} steps back."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} steps back."
+msgstr ""
+
+#. placeholders: {n}, {sentence_start}
+msgid "{n}. Wrong way. {sentence_start} steps back."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Set it now."
@@ -67024,9 +67093,9 @@ msgid ""
 "Once you pour, the leaves start steeping, and Space lifts them out. Most "
 "teas steep best between 5 and 15 seconds, with green teas on the shorter "
 "side and herbs on the longer side. Tab checks whether the brew is still "
-"pale, taking colour, rich and ready, getting strong, or very strong. S "
-"gives the seconds elapsed so far. After 40 seconds, the leaves come out on "
-"their own."
+"pale, taking color, rich and ready, getting strong, or very strong. S gives "
+"the seconds elapsed so far. After 40 seconds, the leaves come out on their "
+"own."
 msgstr ""
 
 msgid "Once you pour, the leaves start steeping, and Space lifts them out."
@@ -67038,7 +67107,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Tab checks whether the brew is still pale, taking colour, rich and ready, "
+"Tab checks whether the brew is still pale, taking color, rich and ready, "
 "getting strong, or very strong."
 msgstr ""
 
@@ -67629,7 +67698,7 @@ msgstr ""
 "choàng uống trà ở đâu đó trong thị trấn vào Halloween."
 
 msgid ""
-"My neighbour is baking pies already, for Thanksgiving. The whole stairwell "
+"My neighbor is baking pies already, for Thanksgiving. The whole stairwell "
 "smells of apples."
 msgstr ""
 "Hàng xóm tôi đã nướng bánh rồi, cho Lễ Tạ ơn. Cả cầu thang thơm mùi táo."
@@ -67649,7 +67718,7 @@ msgstr "một bác đưa thư về hưu chống gậy"
 
 msgid ""
 "I walked my old round today, just for the walk. Number 9 still has the dog "
-"that used to chase me. He has gone grey, and so have I."
+"that used to chase me. He has gone gray, and so have I."
 msgstr ""
 "Hôm nay tôi đi lại tuyến thư cũ, chỉ để đi dạo thôi. Nhà số 9 vẫn còn con "
 "chó ngày xưa hay đuổi tôi. Nó đã bạc lông, và tôi cũng vậy."
@@ -67735,12 +67804,12 @@ msgstr ""
 "khoác, lúc sáu giờ sáng, và nó thật hoàn hảo."
 
 msgid ""
-"My neighbour saw the plant and asked for seeds. Now there are tomatoes on "
+"My neighbor saw the plant and asked for seeds. Now there are tomatoes on "
 "three balconies."
 msgstr "Hàng xóm thấy cây và xin hạt. Giờ ba ban công đều có cà chua."
 
 msgid ""
-"The neighbours from all three balconies had a tomato party on the stairs. "
+"The neighbors from all three balconies had a tomato party on the stairs. "
 "Gerald came too. I am on day shifts next month, but I will still come here."
 msgstr ""
 "Hàng xóm của cả ba ban công mở tiệc cà chua ngoài cầu thang. Gerald cũng "
@@ -67766,7 +67835,7 @@ msgid "a cello student, with her dog Biscuit at her heels"
 msgstr "một cô sinh viên cello, chú chó Biscuit theo sát gót"
 
 msgid ""
-"Biscuit and I practised scales for an hour. He howled on every high note. I "
+"Biscuit and I practiced scales for an hour. He howled on every high note. I "
 "think he was being supportive."
 msgstr ""
 "Biscuit và tôi tập gam suốt một tiếng. Nó tru lên ở mọi nốt cao. Tôi nghĩ "
@@ -68065,7 +68134,7 @@ msgstr "Cô thiếu niên"
 msgid "Something bright to wake me up?"
 msgstr "Thứ gì đó tươi sáng cho tỉnh ngủ?"
 
-msgid "A fisherman smelling of the harbour comes in."
+msgid "A fisherman smelling of the harbor comes in."
 msgstr "Một ông ngư dân mang mùi bến cảng bước vào."
 
 msgid "The fisherman"
@@ -69037,7 +69106,7 @@ msgstr "Sôi rồi. Ấm huýt lên."
 msgid "still pale"
 msgstr "vẫn còn nhạt"
 
-msgid "taking colour"
+msgid "taking color"
 msgstr "đang lên màu"
 
 msgid "rich and ready"
@@ -72220,8 +72289,14 @@ msgid ""
 "around the next drift you meet."
 msgstr ""
 
+msgid "Into the drift. Lean out of its lane next time."
+msgstr ""
+
 msgid "Clear of the drift."
 msgstr "Đã qua đống tuyết."
+
+msgid "That drift was in another lane. Lean around the next one."
+msgstr ""
 
 msgid ""
 "Your partner skates just ahead in the safe lane: another pair of blades, a "
@@ -72463,9 +72538,9 @@ msgstr ""
 
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second. Marks start at every 50 metres. Flick up "
+"falling speed in meters a second. Marks start at every 50 meters. Flick up "
 "to space call-outs farther apart and flick down to make them more frequent, "
-"cycling between 100, 50, and 10 metres. Your choice is saved everywhere "
+"cycling between 100, 50, and 10 meters. Your choice is saved everywhere "
 "except the practice pad. A triple tap requests an immediate call-out with "
 "height, speed, and fuel, and a two-finger flick left repeats the last "
 "call-out."
@@ -72473,15 +72548,15 @@ msgstr ""
 
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second."
+"falling speed in meters a second."
 msgstr ""
 
-msgid "Marks start at every 50 metres."
+msgid "Marks start at every 50 meters."
 msgstr ""
 
 msgid ""
 "Flick up to space call-outs farther apart and flick down to make them more "
-"frequent, cycling between 100, 50, and 10 metres."
+"frequent, cycling between 100, 50, and 10 meters."
 msgstr ""
 
 msgid "Your choice is saved everywhere except the practice pad."
@@ -72497,16 +72572,16 @@ msgstr "Lời báo"
 
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second. Marks start at every 50 metres. Up arrow "
+"falling speed in meters a second. Marks start at every 50 meters. Up arrow "
 "spaces call-outs farther apart and Down arrow makes them more frequent, "
-"cycling between 100, 50, and 10 metres. Your choice is saved everywhere "
+"cycling between 100, 50, and 10 meters. Your choice is saved everywhere "
 "except the practice pad. Tab requests an immediate call-out with height, "
 "speed, and fuel, and R repeats the last call-out."
 msgstr ""
 
 msgid ""
 "Up arrow spaces call-outs farther apart and Down arrow makes them more "
-"frequent, cycling between 100, 50, and 10 metres."
+"frequent, cycling between 100, 50, and 10 meters."
 msgstr ""
 
 msgid ""
@@ -72515,7 +72590,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"A tap reads your height, falling speed in metres a second, and remaining "
+"A tap reads your height, falling speed in meters a second, and remaining "
 "fuel. Tap again right away for the moon, its safe speed, and a hint. The "
 "pad is always straight below you. A two-finger flick right calculates what "
 "to do next, such as falling for about 10 seconds before burning, or burning "
@@ -72524,7 +72599,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"A tap reads your height, falling speed in metres a second, and remaining "
+"A tap reads your height, falling speed in meters a second, and remaining "
 "fuel."
 msgstr ""
 
@@ -72543,7 +72618,7 @@ msgid "Hints never recommend a burn longer than the fuel you have left."
 msgstr ""
 
 msgid ""
-"S reads your height, falling speed in metres a second, and remaining fuel. "
+"S reads your height, falling speed in meters a second, and remaining fuel. "
 "Press S again right away for the moon, its safe speed, and a hint. The pad "
 "is always straight below you. H calculates what to do next, such as falling "
 "for about 10 seconds before burning, or burning now for about 3 seconds. "
@@ -72551,7 +72626,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"S reads your height, falling speed in metres a second, and remaining fuel."
+"S reads your height, falling speed in meters a second, and remaining fuel."
 msgstr ""
 
 msgid "Press S again right away for the moon, its safe speed, and a hint."
@@ -72571,18 +72646,18 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Moon 1, Thistle: light gravity, 300 metres up, safe speed 3 metres a second."
+"Moon 1, Thistle: light gravity, 300 meters up, safe speed 3 meters a second."
 msgstr ""
 "Mặt trăng 1, Thistle: trọng lực nhẹ, cao 300 mét, tốc độ an toàn 3 mét mỗi "
 "giây."
 
 msgid ""
-"Moon 2, Marrow: medium gravity, 450 metres up, safe speed 3 metres a "
+"Moon 2, Marrow: medium gravity, 450 meters up, safe speed 3 meters a "
 "second, with a faster starting drop."
 msgstr ""
 
 msgid ""
-"Moon 3, Ember: heavy gravity, 600 metres up, safe speed 2.5 metres a "
+"Moon 3, Ember: heavy gravity, 600 meters up, safe speed 2.5 meters a "
 "second, and a tighter fuel tank."
 msgstr ""
 
@@ -72716,13 +72791,13 @@ msgstr "Bãi đáp luyện tập"
 
 msgid ""
 "The practice pad flies the first moon with endless fuel and call-outs every "
-"10 metres once you slow down. Only your count of practice landings is "
+"10 meters once you slow down. Only your count of practice landings is "
 "saved, and each touchdown resets you at the top for another run."
 msgstr ""
 
 msgid ""
 "The practice pad flies the first moon with endless fuel and call-outs every "
-"10 metres once you slow down."
+"10 meters once you slow down."
 msgstr ""
 
 msgid ""
@@ -72776,13 +72851,13 @@ msgstr ""
 
 msgid ""
 "The deep moon is the monthly challenge: one heavy-gravity moon with very "
-"little spare fuel, a safe speed of 2.5 metres a second, and no hints. A new "
+"little spare fuel, a safe speed of 2.5 meters a second, and no hints. A new "
 "moon arrives on the first of every month."
 msgstr ""
 
 msgid ""
 "The deep moon is the monthly challenge: one heavy-gravity moon with very "
-"little spare fuel, a safe speed of 2.5 metres a second, and no hints."
+"little spare fuel, a safe speed of 2.5 meters a second, and no hints."
 msgstr ""
 
 msgid "A new moon arrives on the first of every month."
@@ -72808,7 +72883,7 @@ msgstr ""
 msgid ""
 "Tranquility pad opens from 19 to 21 July, around the anniversary of the "
 "first moon landing, with its own row on the title. You land at Tranquility "
-"Base in light gravity from 400 metres up with a roomy tank, and mission "
+"Base in light gravity from 400 meters up with a roomy tank, and mission "
 "control confirms that the Eagle has landed when you touch down safely."
 msgstr ""
 
@@ -72818,7 +72893,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"You land at Tranquility Base in light gravity from 400 metres up with a "
+"You land at Tranquility Base in light gravity from 400 meters up with a "
 "roomy tank, and mission control confirms that the Eagle has landed when you "
 "touch down safely."
 msgstr ""
@@ -73631,7 +73706,7 @@ msgstr "Bãi đáp luyện tập"
 
 #. placeholders: {count}
 msgid ""
-"Endless fuel and call-outs every {count} when slow, so you can practise "
+"Endless fuel and call-outs every {count} when slow, so you can practice "
 "landings with nothing at stake."
 msgstr ""
 
@@ -73719,7 +73794,7 @@ msgstr "trọng lực mạnh"
 msgid "foot"
 msgstr "feet"
 
-msgid "metre"
+msgid "meter"
 msgstr "mét"
 
 #. placeholders: {one}
@@ -74060,11 +74135,11 @@ msgid ""
 msgstr ""
 
 msgid ""
-"This guide gives distances and depths in metres. If you switch Units to US "
+"This guide gives distances and depths in meters. If you switch Units to US "
 "in Settings, the game reports feet instead."
 msgstr ""
 
-msgid "This guide gives distances and depths in metres."
+msgid "This guide gives distances and depths in meters."
 msgstr ""
 
 msgid ""
@@ -74193,7 +74268,7 @@ msgstr ""
 
 msgid ""
 "A wreck pays out much more, though it takes a steady hand. Pull up within a "
-"few metres of it, set your throttle to all stop, and hold still for 3 "
+"few meters of it, set your throttle to all stop, and hold still for 3 "
 "seconds while the grab arm works. If you move off or get pushed by a "
 "current, salvage breaks off and you have to start over."
 msgstr ""
@@ -74202,7 +74277,7 @@ msgid "A wreck pays out much more, though it takes a steady hand."
 msgstr ""
 
 msgid ""
-"Pull up within a few metres of it, set your throttle to all stop, and hold "
+"Pull up within a few meters of it, set your throttle to all stop, and hold "
 "still for 3 seconds while the grab arm works."
 msgstr ""
 
@@ -74217,12 +74292,12 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Mines start warning you once you come within about 16 metres. Touching one "
+"Mines start warning you once you come within about 16 meters. Touching one "
 "costs a hull point. You start with 3 hull points, and losing the last one "
 "ends the expedition, though surfacing repairs one."
 msgstr ""
 
-msgid "Mines start warning you once you come within about 16 metres."
+msgid "Mines start warning you once you come within about 16 meters."
 msgstr ""
 
 msgid "Touching one costs a hull point."
@@ -74305,7 +74380,7 @@ msgstr ""
 
 msgid ""
 "A friendly whale circles somewhere on most dive sites. Swim within a few "
-"metres of it and it shares a breath of 25 extra seconds of air, once per "
+"meters of it and it shares a breath of 25 extra seconds of air, once per "
 "dive. If your tank is still nearly full, it holds onto its gift so you can "
 "swing back later."
 msgstr ""
@@ -74314,7 +74389,7 @@ msgid "A friendly whale circles somewhere on most dive sites."
 msgstr ""
 
 msgid ""
-"Swim within a few metres of it and it shares a breath of 25 extra seconds "
+"Swim within a few meters of it and it shares a breath of 25 extra seconds "
 "of air, once per dive."
 msgstr ""
 
@@ -74328,14 +74403,14 @@ msgstr "Phao và chuông"
 
 msgid ""
 "The boat's bell hangs right where you started the dive. Swim back within a "
-"few metres of it to surface and bank your treasure."
+"few meters of it to surface and bank your treasure."
 msgstr ""
 
 msgid "The boat's bell hangs right where you started the dive."
 msgstr ""
 
 msgid ""
-"Swim back within a few metres of it to surface and bank your treasure."
+"Swim back within a few meters of it to surface and bank your treasure."
 msgstr ""
 
 msgid ""
@@ -76026,6 +76101,12 @@ msgstr ""
 msgid "The chest is ahead of you."
 msgstr "Chiếc rương ở phía trước bạn."
 
+msgid "Not ahead yet. The chest is to your right."
+msgstr ""
+
+msgid "Not ahead yet. The chest is to your left."
+msgstr ""
+
 msgid ""
 "A mine is south of you. It echoes with a harsh buzzing ring, and ticks "
 "faster as you get close. Ping to find it."
@@ -76757,7 +76838,7 @@ msgstr ""
 
 msgid ""
 "The Perseids are dust from the comet Swift Tuttle, burning up about 100 "
-"kilometres overhead. On warm August nights they are the most watched shower "
+"kilometers overhead. On warm August nights they are the most watched shower "
 "of the year."
 msgstr ""
 "Perseids là bụi từ sao chổi Swift Tuttle, cháy rụi ở độ cao khoảng 100 cây "
@@ -78466,7 +78547,7 @@ msgid "Nunki"
 msgstr "Nunki"
 
 msgid ""
-"Its brightest stars make the shape of a teapot. The centre of our galaxy "
+"Its brightest stars make the shape of a teapot. The center of our galaxy "
 "lies just beyond its spout, behind thick clouds of dust."
 msgstr ""
 "Những ngôi sáng nhất của nó tạo hình một ấm trà. Tâm thiên hà của chúng ta "
@@ -78520,7 +78601,7 @@ msgstr "Almach"
 
 msgid ""
 "She stretches from a corner of the Great Square. Near Mirach glows the "
-"Andromeda Galaxy, our great neighbour in space."
+"Andromeda Galaxy, our great neighbor in space."
 msgstr ""
 "Nàng trải dài từ một góc của Hình Vuông Lớn. Gần Mirach có Thiên hà Tiên Nữ "
 "tỏa sáng, người hàng xóm lớn của chúng ta trong vũ trụ."
@@ -79519,6 +79600,14 @@ msgstr "Chưa được. Ống vẫn còn rung."
 #. placeholders: {points_words}
 msgid " That try cost {points_words}."
 msgstr " Lần thử đó mất {points_words}."
+
+#. placeholders: {key}
+msgid " It is sharp: {key} lowers it."
+msgstr ""
+
+#. placeholders: {key}
+msgid " It is flat: {key} raises it."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "This pipe is in tune."
@@ -91667,6 +91756,12 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Right on the beat scores 3 points."
+#~ msgstr "Đúng nhịp được 3 điểm."
+
+#~ msgid "That was the last move."
+#~ msgstr "Đó là động tác cuối."
 
 #~ msgid "{said}Tutorial done."
 #~ msgstr "{said}Xong hướng dẫn."
