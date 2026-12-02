@@ -51021,6 +51021,17 @@ msgstr ""
 msgid "Swing."
 msgstr "Swing."
 
+#. placeholders: {primary}
+#. one sentence of a longer line
+msgid "Swing again, and press {primary} right as the hum stops rising."
+msgstr ""
+
+#. placeholders: {release_words}, {primary}
+msgid ""
+"{release_words} Swing again, and press {primary} right as the hum stops "
+"rising."
+msgstr ""
+
 #. one sentence of a longer line
 msgid "The swing ran out."
 msgstr "Lo swing è finito."

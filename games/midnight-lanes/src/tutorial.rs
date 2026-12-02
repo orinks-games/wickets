@@ -30,6 +30,9 @@ struct Ball {
     down: Rack,
 }
 
+/// A release further than this from the top of the swing is tried again.
+const RETRY_AFTER: f64 = 0.10;
+
 /// The tutorial, naming the player's own controls.
 pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let k = |a| ctx.control_name(a);
@@ -125,6 +128,15 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Some((t, s)) => {
                     ctx.audio.stop(s, 40);
                     let error = t - SWING_TOP;
+                    if error.abs() > RETRY_AFTER {
+                        // Well off the top: the ball stays in hand, and
+                        // the swing is tried again.
+                        let primary = ctx.control_name(ParlorAction::Primary);
+                        return Reply::say(format!(
+                            "{} Swing again, and press {primary} right as the hum stops rising.",
+                            release_words(error)
+                        ));
+                    }
                     let line = Line::new(ball.stand, ball.aim, pull(error, &mut Rng::seeded(9)));
                     bowl(ctx, &mut ball, line, release_words(error))
                 }
