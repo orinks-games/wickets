@@ -227,7 +227,7 @@ your own recording with the same filename in the sounds folder.
 
 Wicket's was made by Orinks, with the assistance of an agentic coder.
 
-Sound synthesis powered by Klang. Parts of blal1's genny, the procedural sound
+Sound synthesis powered by Klang. Parts of genny, the procedural sound
 generator that made the game's sounds, are derived from the Klang procedural
 sound library, Copyright 2025 Chris Nash, under the Klang Open License 1.0.
 That licence is the Apache License 2.0 with an attribution requirement.
