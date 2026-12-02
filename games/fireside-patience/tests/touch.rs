@@ -69,7 +69,9 @@ fn double_tap_picks_up_and_three_finger_tap_puts_back() {
     h.gesture(Gesture::DOUBLE_TAP);
     assert!(s.borrow().held.is_some(), "{:?}", h.spoken());
     assert!(
-        h.spoken().iter().any(|l| l.contains("three-finger tap puts")),
+        h.spoken()
+            .iter()
+            .any(|l| l.contains("three-finger tap puts")),
         "{:?}",
         h.spoken()
     );

@@ -605,12 +605,10 @@ impl DeskRun {
             let number = answer + 1;
             let way = match answer.cmp(&self.stack.at) {
                 std::cmp::Ordering::Less => {
-                    let left_keys = Self::name(ctx, ParlorAction::Left);
-                    format!("Walk {left_keys} to box {number}.")
+                    format!("Walk left to box {number}.")
                 }
                 std::cmp::Ordering::Greater => {
-                    let right_keys = Self::name(ctx, ParlorAction::Right);
-                    format!("Walk {right_keys} to box {number}.")
+                    format!("Walk right to box {number}.")
                 }
                 std::cmp::Ordering::Equal => "It is the box in front of you.".to_string(),
             };

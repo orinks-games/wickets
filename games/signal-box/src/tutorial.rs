@@ -6,12 +6,14 @@ use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction, Step};
 
 use crate::play::{Mode, Signal};
-use crate::rules::{window_words, Call, START_WINDOW};
+use crate::rules::Call;
 use crate::sound;
 use crate::ID;
 
 /// Trains the lesson sends through in the practice room.
 const TRAINS: u32 = 5;
+/// Trains the lesson sends through on the clock.
+pub const TIMED_TRAINS: u32 = 3;
 
 /// The practice room.
 pub fn room() -> Live<Signal> {
@@ -20,13 +22,21 @@ pub fn room() -> Live<Signal> {
     Live::new(signal)
 }
 
-/// The tutorial, naming the player's own controls.
-pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
-    lesson_on(ctx, room())
+/// A shift on the clock, for the lesson's last step: a derailment starts
+/// it over.
+pub fn timed_room() -> Live<Signal> {
+    let mut signal = Signal::with_seed(Mode::Shift, 9);
+    signal.lesson = true;
+    Live::new(signal)
 }
 
-/// The tutorial on `room`, which a test can watch.
-pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>) -> Lesson {
+/// The tutorial, naming the player's own controls.
+pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
+    lesson_on(ctx, room(), timed_room())
+}
+
+/// The tutorial on `room` and `timed`, which a test can watch.
+pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>, timed: Live<Signal>) -> Lesson {
     let k = |a| ctx.control_name(a);
     let (p, s, rep) = (
         k(ParlorAction::Primary),
@@ -63,25 +73,41 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Signal>) -> Lesson {
 
     let trains = room.step(
         format!(
-            "Now you are in the practice room, where there is no clock. {} opens the line. Match each dispatcher call with its {key}. {} repeats the call whenever you need it. Send {TRAINS} trains through.",
+            "{} opens the line. Answer each call with its {key}. {} repeats a call. Send {TRAINS} trains through.",
             sentence_start(&p),
             sentence_start(&rep)
         ),
         |sig: &Signal, _| {
             (sig.shift.passed >= TRAINS).then(|| format!("{TRAINS} trains through."))
         },
+    )
+    .teaches(&[ParlorAction::Primary, ParlorAction::Repeat]);
+
+    let clocked = timed.step(
+        format!(
+            "Now the clock runs: a quiet tick that speeds up as time runs out. Answer each call before it does. {} opens the line. Send {TIMED_TRAINS} trains through.",
+            sentence_start(&p)
+        ),
+        |sig: &Signal, _| {
+            (sig.shift.passed >= TIMED_TRAINS).then(|| format!("{TIMED_TRAINS} trains through."))
+        },
+    );
+
+    let status = timed.step_press(
+        format!(
+            "{} reads your shift status and score. Press it now.",
+            sentence_start(&s)
+        ),
+        ParlorAction::Status,
     );
 
     Lesson::new(
         ID,
         "Signal Box",
-        "You are working the night shift in a country junction signal box, throwing levers and ringing back before each train reaches the points",
+        "You are working the night shift in a country junction signal box",
     )
     .step(calls)
     .step(trains)
-    .outro(format!(
-        "On a real shift, each call has a time window, starting at {} and shrinking as more trains pass. One wrong or late move derails the train and ends the shift. {} reads your shift status and score.",
-        window_words(START_WINDOW),
-        sentence_start(&s)
-    ))
+    .step(clocked)
+    .step(status)
 }

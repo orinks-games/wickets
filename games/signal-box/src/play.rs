@@ -363,6 +363,18 @@ impl Signal {
                     let answer = answer_words(&key, call);
                     ctx.say(format!("Not {wrong}. {right}: {answer}"));
                 }
+                Ev::Derailed(miss) if self.lesson => {
+                    // The tutorial's timed run starts over instead of
+                    // ending, so the clock can be learned.
+                    sound::play(ctx, sound::BRAKE);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.6));
+                    let open = sentence_start(&Self::key(ctx, ParlorAction::Primary));
+                    ctx.say(format!(
+                        "Derailed. {} Try again: {open} opens the line.",
+                        miss.words()
+                    ));
+                    self.shift = Shift::endless(self.shift.score as u64 + 1);
+                }
                 Ev::Derailed(miss) => {
                     sound::play(ctx, sound::BRAKE);
                     ctx.rumble(hearken::rumble::Effect::thump(0.6));

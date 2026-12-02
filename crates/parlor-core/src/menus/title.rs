@@ -507,11 +507,11 @@ mod tests {
         assert_eq!(h.app.top_name(), "lesson");
         h.clear();
         h.press(Key::Space);
+        assert_eq!(h.spoken(), ["Played. Tutorial done. Enter to continue."]);
+        h.clear();
+        h.press(Key::Return);
         assert_eq!(h.app.top_name(), "dummy");
-        assert_eq!(
-            h.spoken(),
-            ["Played. Tutorial done.", "Play, round 1. 1 of 9."]
-        );
+        assert_eq!(h.spoken(), ["Dummy.", "Play, round 1. 1 of 9."]);
         h.press(Key::Escape);
         h.clear();
         h.app.ctx.push(Title::new(Dummy::default()));

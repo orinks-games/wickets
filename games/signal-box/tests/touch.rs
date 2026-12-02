@@ -28,7 +28,11 @@ fn the_shift_takes_play_gestures() {
 fn a_flick_before_the_line_opens_plays_its_call() {
     let mut h = practice();
     h.gesture(Gesture::FLICK_RIGHT);
-    assert!(said(&h).contains("Flick right throws the points right."), "{}", said(&h));
+    assert!(
+        said(&h).contains("Flick right throws the points right."),
+        "{}",
+        said(&h)
+    );
     h.clear();
     h.gesture(Gesture::TWO_FINGER_FLICK_RIGHT);
     let hint = said(&h);
@@ -57,5 +61,8 @@ fn touch_help_names_gestures() {
         assert!(!help.contains(key), "{key} in {help}");
     }
     assert!(help.contains("Double tap opens the line."), "{help}");
-    assert!(help.contains("Flick down with two fingers to pause."), "{help}");
+    assert!(
+        help.contains("Flick down with two fingers to pause."),
+        "{help}"
+    );
 }

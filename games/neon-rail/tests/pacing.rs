@@ -155,7 +155,7 @@ fn normal_is_the_default_and_settings_has_the_pace_row() {
     let screen = RunScreen::start(&mut h.app.ctx, launch);
     assert_eq!(screen.clock.pace(), Pace::Normal);
     let rows = <neon_rail::NeonRail as parlor_core::menus::TitleGame>::settings(&h.app.ctx);
-    assert_eq!(rows.len(), 2, "call-outs, then pace");
+    assert_eq!(rows.len(), 3, "call-outs, then pace, then wait for speech");
 }
 
 #[test]
@@ -252,7 +252,7 @@ fn pace_stays_fixed_for_the_run_and_resume_gives_a_fresh_hold() {
         seed: Some(7),
         day: None,
     };
-    let next = RunScreen::continuing(run, launch, Route::Standard, Pace::Relaxed);
+    let next = RunScreen::continuing(run, launch, Route::Standard, Pace::Relaxed, true);
     assert_eq!(next.clock.pace(), Pace::Relaxed);
     // The next run takes the new pace.
     let (_h, s) = start(Mode::BlackSky, Pace::Quick);
@@ -430,4 +430,32 @@ fn a_run_that_scores_0_goes_on_no_board() {
         None,
         "a 0 is not recorded"
     );
+}
+
+#[test]
+fn with_wait_for_speech_off_the_rail_runs_but_the_guided_run_still_waits() {
+    for (mode, waits) in [(Mode::BlackSky, false), (Mode::Tutorial, true)] {
+        let mut h = headless();
+        pace::set_waits(&mut h.app.ctx, ID, false);
+        pace::set(&mut h.app.ctx, ID, Pace::Normal);
+        let launch = Launch {
+            mode,
+            seed: Some(7),
+            day: Some(TODAY),
+        };
+        let s = Rc::new(RefCell::new(RunScreen::start(&mut h.app.ctx, launch)));
+        h.app.ctx.push(Observed(s.clone()));
+        h.frame(0.0);
+        quiet(&mut h);
+        assert_eq!(s.borrow().clock.waits(), waits, "{mode:?}");
+        let before = t(&s);
+        h.app.ctx.say("A line still being spoken.");
+        tick(&mut h, &s, 0.2);
+        if waits {
+            assert_eq!(t(&s), before, "the guided run is a tutorial: it waits");
+        } else {
+            let ran = t(&s) - before;
+            assert!(close(ran, 0.2 * Pace::Normal.scale()), "{mode:?} runs through speech: {ran}");
+        }
+    }
 }

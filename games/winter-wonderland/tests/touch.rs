@@ -96,7 +96,10 @@ fn touch_and_hold_wraps_and_an_early_lift_stops_it() {
 fn touch_help_names_gestures_not_keys() {
     let (mut h, s) = on_touch(DeskRun::new(Mode::Free, 1));
     let briefing = s.borrow().help(&h.app.ctx);
-    assert!(briefing.contains("two-finger flick down pauses"), "{briefing}");
+    assert!(
+        briefing.contains("two-finger flick down pauses"),
+        "{briefing}"
+    );
     h.gesture(Gesture::DOUBLE_TAP);
     let help = s.borrow().help(&h.app.ctx);
     assert!(help.contains("Touch and hold to wrap"), "{help}");

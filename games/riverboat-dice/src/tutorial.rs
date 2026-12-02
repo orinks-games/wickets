@@ -8,7 +8,7 @@ use hearken::text::sentence_start;
 use hearken::{Ctx, InputEvent};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::rules::{Dice, Night, Roll, LANDINGS, ONE_ROLLS, SALOON};
+use crate::rules::{Dice, Night, Roll, SALOON};
 use crate::table::TableScreen;
 use crate::ID;
 
@@ -129,12 +129,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     let table = table.guard(move |s, ctx, event| guard(s, ctx, event, open.get()));
     let u = ctx.control_name(ParlorAction::Up);
     let k = |a| ctx.control_prompt(a);
-    let (l, p, t, h) = (
-        k(ParlorAction::Left),
-        k(ParlorAction::Primary),
-        k(ParlorAction::Secondary),
-        lower_start(&k(ParlorAction::Hint)),
-    );
+    let (p, t) = (k(ParlorAction::Primary), k(ParlorAction::Secondary));
     let then_t = lower_start(&t);
 
     // Each step ends once the dealer has said his piece and it has been
@@ -142,18 +137,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
     let mut heard = Heard::default();
     let roll = table.step(
         format!(
-            "{p} to call a roll. The dealer shakes two dice, calls the faces and their sum, and puts that sum on the table. Go ahead and call a roll."
+            "{p} to call a roll. The dealer rolls two dice and puts their sum on the table. Call a roll now."
         ),
         move |s: &TableScreen, ctx| {
             let rolled = !s.table.night.history.is_empty();
             heard.after(rolled, !s.table.busy(), ctx).then(String::new)
         },
-    );
+    )
+    .teaches(&[ParlorAction::Primary]);
 
     let mut heard = Heard::default();
     let bank = table.step(
         format!(
-            "{p} to stay in for another roll and grow the pot, or {then_t} to bank what the table holds and stand until the next landing. On your first night, {then_t} twice to confirm your first bank. Roll once more, then bank."
+            "A 1 on either die loses what the table holds for everyone still seated. {p} to roll again and grow the pot, or {then_t} to bank it and stand. For your first bank, {then_t} twice. Roll once more, then bank."
         ),
         move |s: &TableScreen, ctx| {
             let banked = s.table.night.you().banked.is_some();
@@ -166,10 +162,12 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
             heard.after(banked, true, ctx).then(String::new)
         },
     )
-    .start(move |_ctx| first.set(false));
+    .start(move |_ctx| first.set(false))
+    .teaches(&[ParlorAction::Secondary]);
 
     let one_prompt = format!(
-        "A 1 on either die ends the landing, and everyone still seated loses what the table holds. {ONE_ROLLS} of 36 rolls show a 1, and {u} gives the odds anytime. You already banked, so wait for the 1."
+        "You banked, so wait for the 1. {} gives the odds of rolling one.",
+        sentence_start(&u)
     );
     let wait = speech_secs(&one_prompt);
     let held = table.clone();
@@ -187,19 +185,15 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, table: Live<TableScreen>) -> Lesson {
                 }
             })
         })
-        .start(move |_ctx| held.with_mut(|s| s.hold(wait)));
+        .start(move |_ctx| held.with_mut(|s| s.hold(wait)))
+        .teaches(&[ParlorAction::Up]);
 
     Lesson::new(
         ID,
         "Riverboat Dice",
-        format!(
-            "Pull up a chair at a paddle steamer dice table with three fellow passengers. Whoever banks the most over {LANDINGS} landings wins. Try one landing here to get the feel of it"
-        ),
+        "Pull up a chair at a paddle steamer dice table with three fellow passengers",
     )
     .step(roll)
     .step(bank)
     .step(one)
-    .outro(format!(
-        "{l} to check each passenger and their total, or {h} to ask what a careful player would do. Play starts a full night."
-    ))
 }

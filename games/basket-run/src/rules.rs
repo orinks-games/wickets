@@ -814,6 +814,9 @@ pub enum Bank {
 
 /// One run of rounds.
 pub struct Run {
+    /// The tutorial's round: its clock never runs out, so a step that
+    /// waits on the player is never cut off by the bell.
+    pub endless: bool,
     pub mode: Mode,
     pub rng: Rng,
     pub spec: RoundSpec,
@@ -873,6 +876,7 @@ impl Run {
     pub fn with_twist(mode: Mode, rng: Rng, twist: Option<Twist>) -> Run {
         let spec = round_spec(mode, 1);
         let mut run = Run {
+            endless: false,
             mode,
             rng,
             spec,
@@ -1163,6 +1167,10 @@ impl Run {
 
     fn play(&mut self, dt: f64) {
         self.clock += dt;
+        if self.endless && self.time_left() <= WARNING_AT + 5.0 {
+            // Wind the clock back; drops still to come come a little later.
+            self.clock -= 30.0;
+        }
         while self.schedule.first().is_some_and(|p| p.at <= self.clock) {
             let p = self.schedule.remove(0);
             // Late by part of a frame: fall that much less, never below

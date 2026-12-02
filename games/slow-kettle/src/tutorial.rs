@@ -49,7 +49,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b = Rc::clone(&brew);
     let shelf = Step::new(
         format!(
-            "{} and {d} move along your tea shelf. Find Sencha, then press {p} to measure it into the pot.",
+            "{} and {d} move along your tea shelf. Find Sencha, then press {p} to put it in the pot.",
             sentence_start(&u)
         ),
         move |ctx, a| {
@@ -77,14 +77,17 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             let tea = teas[b.shelf];
             Reply::say(format!("{}. {}", tea.name, tea.about))
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down, ParlorAction::Primary]);
 
     let b = Rc::clone(&brew);
     let b2 = Rc::clone(&brew);
     let kettle = Step::new(
         format!(
-            "{} puts the kettle on to heat. Sencha wants water around 75 degrees, well before a full boil, so press {p} again to pour when it gets there. {} checks the current temperature.",
+            "{} puts the kettle on. It rumbles as it warms, then hisses from about {}. Sencha wants water around {}, before the whistle: press {p} again to pour then. {} checks the temperature.",
             sentence_start(&p),
+            degrees(80.0),
+            degrees(sencha.heat as f64),
             sentence_start(&s)
         ),
         move |ctx, a| {
@@ -109,10 +112,18 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                     ctx.rumble(hearken::rumble::Effect::bump(0.2));
                     b.song.stop(ctx);
                     let heat = b.service.pour();
-                    let deg = heat.round() as u32;
+                    let deg = degrees(heat);
                     let want = sencha.heat as f64;
                     if (heat - want).abs() <= NEAR {
-                        Reply::done(format!("Poured at {deg} degrees, right for Sencha. The leaves are steeping."))
+                        // Close enough to go on, but only a near pour is right.
+                        let how = if (heat - want).abs() <= crate::rules::HEAT_SLACK {
+                            "right"
+                        } else if heat > want {
+                            "a little hot"
+                        } else {
+                            "a little cool"
+                        };
+                        Reply::done(format!("Poured at {deg}, {how} for Sencha. The leaves are steeping."))
                     } else {
                         let why = if heat > want {
                             "too hot: green tea turns bitter"
@@ -122,7 +133,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                         b.service.kettle.temp = crate::rules::ROOM;
                         b.service.choose(sencha);
                         Reply::say(format!(
-                            "Poured at {deg} degrees, {why}. Fresh water in the kettle. Press {} to try again.",
+                            "Poured at {deg}, {why}. Fresh water in the kettle. Press {} to try again.",
                             ctx.control_name(ParlorAction::Primary)
                         ))
                     }
@@ -131,6 +142,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             }
         },
     )
+    .teaches(&[ParlorAction::Status])
     .tick(move |ctx, dt| {
         let mut b = b2.borrow_mut();
         if !b.song.playing() {
@@ -147,9 +159,10 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 
     let b = Rc::clone(&brew);
     let b2 = Rc::clone(&brew);
+    let p_lift = p.clone();
     let steep = Step::new(
         format!(
-            "Sencha likes a 6-second steep. {} checks the steam to tell how strong it is getting, and {p} lifts the leaves out when it is ready.",
+            "The clock ticks once a second while it steeps. Sencha wants 6 ticks. {} checks the steam, and {p} lifts the leaves out.",
             sentence_start(&t)
         ),
         move |ctx, a| {
@@ -158,6 +171,13 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             match a {
                 ParlorAction::Secondary => Reply::say(format!("You breathe in the steam: {words}.")),
                 ParlorAction::Primary => {
+                    let ready = strength_words(sencha.steep as f64, sencha.steep as f64);
+                    if words != ready && b.service.steeped < sencha.steep as f64 {
+                        // Too soon: the leaves stay in for another try.
+                        return Reply::say(format!(
+                            "Not yet: {words}. Wait until it is {ready}, then {p_lift} lifts the leaves."
+                        ));
+                    }
                     sound::play(ctx, sound::LIFT);
                     ctx.rumble(hearken::rumble::Effect::tap());
                     let secs = b.service.seconds();
@@ -178,9 +198,21 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             }
         },
     )
-    .tick(move |ctx, dt| {
+    .tick({
+        // The lesson says once when the steep is ready, so the player
+        // need not count.
+        let mut told = false;
+        move |ctx, dt| {
         let mut b = b2.borrow_mut();
-        for cue in b.service.update(dt) {
+        let ready = strength_words(sencha.steep as f64, sencha.steep as f64);
+        let before = strength_words(b.service.steeped, sencha.steep as f64);
+        let cues = b.service.update(dt);
+        let now = strength_words(b.service.steeped, sencha.steep as f64);
+        if !told && now == ready && before != ready {
+            told = true;
+            ctx.say(format!("{}.", sentence_start(ready)));
+        }
+        for cue in cues {
             match cue {
                 Cue::Tick(_) => {
                     sound::play(ctx, sound::TICK);
@@ -196,14 +228,16 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             }
         }
         None
+        }
     })
     .start(|ctx| {
         sound::play(ctx, sound::TICK);
-    });
+    })
+    .teaches(&[ParlorAction::Secondary]);
 
     let hint = Step::press(
         format!(
-            "{} gives you a free hint whenever you want one, like which teas on your shelf fit a guest's taste. Try it now.",
+            "{} gives a hint, like which teas suit a guest. Press it now.",
             sentence_start(&h)
         ),
         ParlorAction::Hint,
@@ -217,12 +251,16 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     Lesson::new(
         ID,
         "Slow Kettle",
-        "You run a small tea house at your own pace, where every cup is welcome. Brew a cup of Sencha to get the feel of the counter",
+        "You run a small tea house at your own pace, where every cup is welcome",
     )
     .step(shelf)
     .step(kettle)
     .step(steep)
     .step(hint)
-    .outro("In the tea house, guests come in and tell you what they are in the mood for. Play opens the doors for an afternoon, and Practice brewing gives you a calm counter to try out any tea on your shelf.")
     .on_exit(move |ctx| b.borrow_mut().song.stop(ctx))
+}
+
+/// "75 degrees": the lesson speaks Celsius, like the rest of the game.
+fn degrees(d: f64) -> String {
+    format!("{} degrees", d.round() as i64)
 }

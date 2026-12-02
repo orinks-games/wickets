@@ -114,6 +114,9 @@ fn touch_help_names_gestures() {
     for key in ["Space", "Escape", "Tab", "release between presses"] {
         assert!(!help.contains(key), "{key} in {help}");
     }
-    assert!(help.contains("Flick left and flick right shift your weight once per flick"), "{help}");
+    assert!(
+        help.contains("Flick left and flick right shift your weight once per flick"),
+        "{help}"
+    );
     assert!(help.contains("Double tap steps"), "{help}");
 }

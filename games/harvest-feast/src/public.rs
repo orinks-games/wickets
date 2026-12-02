@@ -254,7 +254,7 @@ impl TitleGame for HarvestFeast {
             |_ctx, _on| None,
             "When on, the kitchen calls out whenever a dish needs you. Cook a full course with it off for 10 percent more points.",
         ),
-            parlor_core::pace::row_with(ID, progress::pace),
+            parlor_core::pace::row_with(ID, progress::pace), parlor_core::pace::wait_row(ID),
         ]
     }
 

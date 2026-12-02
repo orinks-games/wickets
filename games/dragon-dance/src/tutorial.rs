@@ -8,7 +8,7 @@ use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
 use crate::dance::{DanceScreen, Launch, Mode};
-use crate::rules::{Dance, Mark, Street, COMBO_EVERY};
+use crate::rules::{Dance, Mark, Street};
 use crate::streets::PRACTICE;
 use crate::ID;
 
@@ -60,18 +60,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, street: Live<DanceScreen>) -> Lesson {
 
     let follow = street.step(
         format!(
-            "{} and {r} move your head one lane at a time. The pearl shifts from lane to lane, and {} names its lane whenever you need it. Stay with the pearl for {FOLLOW} beats in a row.",
+            "{} and {r} move the dragon's head one lane at a time. The pearl shimmers ahead of you. A bright chime means it moved, and a soft high ping means you reached it. {} names its lane. Stay with the pearl for {FOLLOW} beats in a row.",
             sentence_start(&l),
             t
         ),
         |s: &DanceScreen, _| {
             (s.steps > 0 && s.dance.combo >= FOLLOW).then(|| {
                 format!(
-                    "{FOLLOW} beats in a row. Every beat in the pearl's lane scores, and every {COMBO_EVERY} earn a cheer."
+                    "{FOLLOW} beats in a row."
                 )
             })
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Secondary]);
 
     // Only a rear after this step begins counts: one on an early gong,
     // before the step was taught, would end it as soon as it opened.
@@ -79,31 +80,50 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, street: Live<DanceScreen>) -> Lesson {
     let (at_start, gong_street) = (Rc::clone(&before), street.clone());
     let gong_prompt = if ctx.uses_touch() {
         format!(
-            "Every so often a gong strikes. {} right on the gong to rear the dragon up, with the second tap on the gong. Keep following the pearl, and rear up on the next gong.",
+            "A drum roll means a gong strikes in 2 beats. {} right on the gong to rear the dragon up, with the second tap on the gong. Rear up on the next gong.",
             ctx.control_prompt(ParlorAction::Primary)
         )
     } else {
         format!(
-            "Every so often a gong strikes. Press {} right on the gong to rear the dragon up. Keep following the pearl, and rear up on the next gong.",
+            "A drum roll means a gong strikes in 2 beats. Press {} right on the gong to rear the dragon up. Rear up on the next gong.",
             sentence_start(&p)
         )
     };
     let gong = street
-        .step(gong_prompt, move |s: &DanceScreen, _| {
-            (s.dance.perfect + s.dance.good > before.get())
-                .then(|| "A rear on the gong.".to_string())
+        .step(gong_prompt, {
+            let mut gongs = None;
+            move |s: &DanceScreen, ctx: &mut Ctx<Parlor>| {
+                if s.dance.perfect + s.dance.good > before.get() {
+                    return Some(
+                        "A rear on the gong."
+                            .to_string(),
+                    );
+                }
+                let was = *gongs.get_or_insert(s.dance.gongs);
+                if s.dance.gongs > was {
+                    gongs = Some(s.dance.gongs);
+                    ctx.say_queued("A dull wooden knock means the gong passed without a rear. Wait for the drum roll, then rear up as the gong strikes.");
+                }
+                None
+            }
         })
-        .start(move |_ctx| gong_street.with(|s| at_start.set(s.dance.perfect + s.dance.good)));
+        .start(move |_ctx| gong_street.with(|s| at_start.set(s.dance.perfect + s.dance.good)))
+        .teaches(&[ParlorAction::Primary]);
+
+    let ahead = street.step_press(
+        format!(
+            "{} lists what is coming down the street. Press it now.",
+            sentence_start(&u)
+        ),
+        ParlorAction::Up,
+    );
 
     Lesson::new(
         ID,
         "Dragon Dance",
-        "You are at the head of a long paper dragon in a street parade, and the rest of the dragon follows wherever you lead. You will warm up on the practice street first.",
+        "You are at the head of a long paper dragon in a street parade, and the rest of the dragon follows wherever you lead.",
     )
     .step(follow)
     .step(gong)
-    .outro(format!(
-        "Step into a red envelope's lane to catch it and grow longer, and stay out of firecrackers' lanes. {} lists what is coming down the street. Choose Play on the title when you are ready for the first street.",
-        sentence_start(&u)
-    ))
+    .step(ahead)
 }

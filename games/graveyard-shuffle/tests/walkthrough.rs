@@ -109,12 +109,14 @@ fn the_tutorial_teaches_in_the_practice_room() {
     );
     assert!(spoke(&h, "Here comes the band."));
     assert!(spoke(&h, "spot on, for 3 points."));
-    assert!(spoke(&h, "Now try one in time"));
+    assert!(spoke(&h, "Now dance one in time"));
     assert!(spoke(&h, "In time. Tutorial done."));
     assert!(
         !spoke(&h, "Zombie, the Down arrow."),
         "the wait names each move, so the call does not"
     );
+    // The lesson waits on its closing line for Enter.
+    h.press(hearken::Key::Return);
     assert_eq!(h.app.top_name(), TITLE_NAME);
 }
 

@@ -72,35 +72,27 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
     let k = |a| ctx.control_name(a);
     let set = ctx.control_prompt(ParlorAction::Primary);
-    let early = if ctx.uses_touch() {
-        "setting a pipe too early".to_string()
-    } else {
-        format!(
-            "pressing {} too early",
-            ctx.control_name(ParlorAction::Primary)
-        )
-    };
-    let (up, down, h, tab, right) = (
+    let (up, down, h, tab) = (
         k(ParlorAction::Up),
         k(ParlorAction::Down),
         k(ParlorAction::Hint),
         k(ParlorAction::Secondary),
-        k(ParlorAction::Right),
     );
 
     let first = rank.step(
         format!(
-            "This pipe is out of tune with its target note, so it wobbles. {} raises the pipe and {down} lowers it. Find the direction that slows the wobble, and keep going until it settles still. {set} to set the pipe.",
+            "Two organ tones play together: this pipe and its true note. Out of tune, they wobble. {} raises the pipe and {down} lowers it. Tune until the wobble stops. {set} to set the pipe.",
             sentence_start(&up)
         ),
         {
             let mut heard = Heard::default();
             move |t: &Tuning, ctx| heard.after(t.rank.tuned() >= 1, ctx).then(String::new)
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down, ParlorAction::Primary]);
     let second = rank.step(
         format!(
-            "The next pipe is higher, and you tune it the same way. {} tells you which way it is out, and {tab} plays the true note on its own.",
+            "Tune the next pipe the same way. {} tells you which way it is out, and {tab} plays the true note on its own.",
             sentence_start(&h)
         ),
         {
@@ -111,17 +103,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rank: Live<Tuning>) -> Lesson {
                 (heard.after(t.rank.finished(), ctx) && t.played_back()).then(String::new)
             }
         },
-    );
-
-    Lesson::new(
-        ID,
-        "The Echo",
-        "Theo's notes lie open on the cellar bench: tune the Echo's pipes from low to high until every wobble settles still",
     )
-    .step(first)
-    .step(second)
-    .outro(format!(
-        "A full rank runs through several pipes from low to high, and {} steps up the rank by hand. In a scored rank, using a hint or {early} costs a few points, though every tuned pipe still scores at least 2.",
-        right
-    ))
+    .teaches(&[ParlorAction::Hint, ParlorAction::Secondary]);
+
+    Lesson::new(ID, "The Echo", "Theo's notes lie open on the cellar bench")
+        .step(first)
+        .step(second)
 }

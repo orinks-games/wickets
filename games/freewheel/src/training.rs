@@ -65,25 +65,24 @@ pub fn page(ctx: &Ctx<Parlor>, n: u32) -> String {
             parlor_core::units::per_hour(20.0)
         ),
         2 => format!(
-            "Lesson 2 of {LESSONS}: brake. {} to brake. Your brakes build up over a moment, so start early. Pedal up to {}, then brake to a full stop.",
+            "Lesson 2 of {LESSONS}: brake. {} to brake. The brakes take a moment to bite, so start early. Pedal up to {}, then brake to a full stop.",
             hold_prompt(ctx, ParlorAction::Down),
             parlor_core::units::per_hour(BRAKE_FROM * 3.6)
         ),
         3 if ctx.uses_touch() => format!(
-            "Lesson 3 of {LESSONS}: steer. {} or {} to slide across the road, with a painted line separating the bike lane from the traffic lane. Get moving, steer out into the traffic lane, then back into the bike lane.",
+            "Lesson 3 of {LESSONS}: steer. {} or {} to slide across the road. A short thrum means you crossed the line between the bike lane and the traffic lane. Get moving, steer out into the traffic lane, then back into the bike lane.",
             hold_prompt(ctx, ParlorAction::Left),
             mid(hold_prompt(ctx, ParlorAction::Right))
         ),
         3 => format!(
-            "Lesson 3 of {LESSONS}: steer. {} and {right} slide you across the road while you hold them, with a painted line separating the bike lane from the traffic lane. Get moving, steer out into the traffic lane, then back into the bike lane.",
-            sentence_start(&left)
+            "Lesson 3 of {LESSONS}: steer. Hold {left} or {right} to slide across the road. A short thrum means you crossed the line between the bike lane and the traffic lane. Get moving, steer out into the traffic lane, then back into the bike lane."
         ),
         4 => format!(
-            "Lesson 4 of {LESSONS}: the door zone. Parked car doors can swing open into your path. {} steers left, so move out of the door zone before they open and make it past both doors.",
+            "Lesson 4 of {LESSONS}: the door zone. Parked car doors can swing open into your path. A sharp click is a door handle, and the door opens a moment later. {} steers left: move out from the parked cars and get past both doors.",
             sentence_start(&left)
         ),
         _ => format!(
-            "Lesson 5 of {LESSONS}: hop. {} hops while you are moving. Two potholes sit ahead in the bike lane, so hop over one of them as you reach it.",
+            "Lesson 5 of {LESSONS}: hop. {} hops while you are moving. A pothole ticks ahead of you, faster as you get closer. Hop as you reach it.",
             sentence_start(&p)
         ),
     }

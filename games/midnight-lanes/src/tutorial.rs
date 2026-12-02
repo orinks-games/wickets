@@ -30,6 +30,9 @@ struct Ball {
     down: Rack,
 }
 
+/// A release further than this from the top of the swing is tried again.
+const RETRY_AFTER: f64 = 0.10;
+
 /// The tutorial, naming the player's own controls.
 pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let k = |a| ctx.control_name(a);
@@ -57,8 +60,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b = Rc::clone(&ball);
     let stand = Step::new(
         format!(
-            "You are starting on board 20, straight in line with the head pin. Rolling dead centre often leaves a split, so angling in from off centre gives you a much better shot at a strike. Use {} and {r} to step left to board {POCKET_STAND}.",
-            sentence_start(&l)
+            "You are starting on board 20, straight in line with the head pin. Rolling dead center often leaves a split, so angling in from off center gives you a much better shot at a strike. Use {l} and {r} to step left to board {POCKET_STAND}. Each soft shoe step sounds from where you stand."
         ),
         move |ctx, a| {
             let mut ball = b.borrow_mut();
@@ -76,12 +78,13 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(words)
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
     let b = Rc::clone(&ball);
     let aim = Step::new(
         format!(
-            "{} turns your aim one step right, and {d} turns it one step left. Aim right until your line crosses board {POCKET_AT}, the pocket right beside the head pin.",
+            "{} turns your aim one step right, and {d} turns it one step left. A soft high tone sounds from where the ball would cross the pins. Aim right until your line crosses board {POCKET_AT}, the pocket right beside the head pin.",
             sentence_start(&u)
         ),
         move |ctx, a| {
@@ -100,13 +103,14 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Reply::say(line)
             }
         },
-    );
+    )
+    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
     let b = Rc::clone(&ball);
     let b2 = Rc::clone(&ball);
     let swing = Step::new(
         format!(
-            "{} starts your swing as it climbs to the top and falls back down. {again} again right at the top to release the ball cleanly.",
+            "{} starts your swing. A hum rises as the swing climbs to the top, then falls as it comes back down. Tap it, don't hold it. {again} again right as the hum stops rising, to release the ball cleanly. A thump is the ball meeting the lane, and a low rumble rolls toward the pins.",
             sentence_start(&p)
         ),
         move |ctx, a| {
@@ -124,6 +128,15 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                 Some((t, s)) => {
                     ctx.audio.stop(s, 40);
                     let error = t - SWING_TOP;
+                    if error.abs() > RETRY_AFTER {
+                        // Well off the top: the ball stays in hand, and
+                        // the swing is tried again.
+                        let primary = ctx.control_name(ParlorAction::Primary);
+                        return Reply::say(format!(
+                            "{} Swing again, and press {primary} right as the hum stops rising.",
+                            release_words(error)
+                        ));
+                    }
                     let line = Line::new(ball.stand, ball.aim, pull(error, &mut Rng::seeded(9)));
                     bowl(ctx, &mut ball, line, release_words(error))
                 }
@@ -141,11 +154,13 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         }
         ctx.audio.stop(s, 40);
         ball.swing = None;
+        let primary = ctx.control_name(ParlorAction::Primary);
         Some(Reply::say(format!(
-            "The swing ran out. {} again, and let go right at the top of the swing.",
+            "The swing ran out. {} again, then press {primary} once more at the top of the swing.",
             ctx.control_prompt(ParlorAction::Primary)
         )))
-    });
+    })
+    .teaches(&[ParlorAction::Primary]);
 
     let b = Rc::clone(&ball);
     let status = Step::press(
@@ -188,17 +203,12 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         },
     );
 
-    Lesson::new(
-        ID,
-        NAME,
-        "Lane nine is all yours for ten frames of bowling, two balls a frame. Start by picking your stance and aim",
-    )
-    .step(stand)
-    .step(aim)
-    .step(swing)
-    .step(status)
-    .step(hint)
-    .outro("Knock down all ten pins on the first ball for a strike, or across both balls for a spare. Choose Play for a full game, and check Help anytime for scoring details.")
+    Lesson::new(ID, NAME, "Lane nine is all yours tonight")
+        .step(stand)
+        .step(aim)
+        .step(swing)
+        .step(status)
+        .step(hint)
 }
 
 /// The ball rolls, and the pins fall by the game's own pin model.
@@ -209,7 +219,7 @@ fn bowl(ctx: &mut Ctx<Parlor>, ball: &mut Ball, line: Line, release: &str) -> Re
         sound::play_at(ctx, sound::GUTTER, line.at);
         ctx.rumble(hearken::rumble::Effect::bump(0.3));
         return Reply::say(format!(
-            "{release} Gutter. The ball left the lane. {} to swing again.",
+            "{release} A hollow rattle is the gutter: the ball left the lane. {} to swing again.",
             ctx.control_prompt(ParlorAction::Primary)
         ));
     }
@@ -234,7 +244,7 @@ fn bowl(ctx: &mut Ctx<Parlor>, ball: &mut Ball, line: Line, release: &str) -> Re
         Reply::done(format!("{release} Strike, all ten pins."))
     } else {
         Reply::done(format!(
-            "{release} {} down. In a game, your second ball goes at the pins left.",
+            "{release} {} down.",
             sentence_start(&pins_words(down))
         ))
     }
