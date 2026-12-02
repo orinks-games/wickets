@@ -22,18 +22,12 @@ log = "0.4"
 # against a local checkout, add to .cargo/config.toml (or ~/.cargo/config.toml):
 #   [patch."https://github.com/orinks-games/hearken"]
 #   hearken = { path = "../hearken/crates/hearken" }
-hearken = { git = "https://github.com/orinks-games/hearken", rev = "f8268543f6faa36141d0a1614a28d86a7fb693ea", features = ["visuals", "online", "report"] }
-hearken-l10n-tools = { git = "https://github.com/orinks-games/hearken", rev = "f8268543f6faa36141d0a1614a28d86a7fb693ea" }
-hearken-replay = { git = "https://github.com/orinks-games/hearken", rev = "f8268543f6faa36141d0a1614a28d86a7fb693ea" }
+hearken = { git = "https://github.com/orinks-games/hearken", rev = "caae07501ad8957cb3aab647871a0c51af68b925", features = ["visuals", "online", "report"] }
+hearken-l10n-tools = { git = "https://github.com/orinks-games/hearken", rev = "caae07501ad8957cb3aab647871a0c51af68b925" }
+hearken-replay = { git = "https://github.com/orinks-games/hearken", rev = "caae07501ad8957cb3aab647871a0c51af68b925" }
 parlor-core = { path = "crates/parlor-core" }
 wickets-rules = { path = "crates/wickets-rules" }
 
-# Local test build only, never to be pushed: f9ff834 (combine-prompt fix)
-# merged with dbcd9b1 (band, lobby and chat).
-[patch."https://github.com/orinks-games/hearken"]
-hearken = { path = "target/hearken-next/crates/hearken" }
-hearken-l10n-tools = { path = "target/hearken-next/crates/hearken-l10n-tools" }
-hearken-replay = { path = "target/hearken-next/crates/hearken-replay" }
 
 [profile.release]
 opt-level = 3
