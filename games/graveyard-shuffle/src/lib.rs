@@ -250,7 +250,7 @@ impl TitleGame for GraveyardShuffle {
             MenuItem::new("Practice room", |_s: &mut Title, ctx: &mut Ctx<Parlor>| {
                 ctx.push(picker::TuneSelect::new())
             })
-            .help("Practise any unlocked song at your own pace. The music holds for each monster until you dance its move."),
+            .help("Practice any unlocked song at your own pace. The music holds for each monster until you dance its move."),
         )
     }
 

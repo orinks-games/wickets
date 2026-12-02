@@ -97,17 +97,23 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     // The tune waits while this is said, then counts in, so its first
     // call is not lost under the words.
     let page = format!("{STEPS} steps danced. {live_prompt}");
+    let again = format!("The tune is over. No spot on yet. {} starts it again.", sentence_start(&p));
     let live = room
-        .step(live_prompt, {
+        .step_mut(live_prompt, {
             let mut seen = 0;
-            move |f: &Floor, ctx: &mut Ctx<Parlor>| {
+            move |f: &mut Floor, ctx: &mut Ctx<Parlor>| {
                 let (t, b) = (f.run.dance.tally(), before.get());
                 let live = (t.good + t.close + t.missed) - (b.good + b.close + b.missed);
                 if t.spot_on > b.spot_on {
                     return Some("Spot on: 3 points.".to_string());
                 }
+                // The tune ran out first: it starts again, and the step waits.
                 if f.run.finished() {
-                    return Some("Right on the beat scores 3 points.".to_string());
+                    f.tune_again(ctx);
+                    before.set(Tally::default());
+                    seen = 0;
+                    ctx.say_queued(again.clone());
+                    return None;
                 }
                 // Every few steps without a spot on, say how to get one.
                 if live >= seen + LIVE_STEPS / 2 {

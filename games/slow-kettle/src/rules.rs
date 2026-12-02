@@ -130,7 +130,7 @@ pub fn strength_words(steeped: f64, ideal: f64) -> &'static str {
     let r = steeped / ideal.max(1.0);
     match r {
         r if r < 0.5 => "still pale",
-        r if r < 0.85 => "taking colour",
+        r if r < 0.85 => "taking color",
         r if r <= 1.15 => "rich and ready",
         r if r < 1.6 => "getting strong",
         _ => "very strong",

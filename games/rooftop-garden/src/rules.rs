@@ -622,7 +622,7 @@ impl Twist {
     pub fn describe(self) -> &'static str {
         match self {
             Twist::HeatWave => "Every day is sunny and the soil dries almost twice as fast. No showers come.",
-            Twist::Drizzle => "A rain shower comes every day, but the grey skies slow growing a little.",
+            Twist::Drizzle => "A rain shower comes every day, but the gray skies slow growing a little.",
             Twist::Aphids => "Aphids come far more often. Pick them off quickly with the tend key.",
             Twist::GreenThumb => "Everything grows half again as fast, and drinks a little more.",
             Twist::Festival => "The whole building is coming up for the party. Four planters start with sprouts already up, plants grow a quarter faster, and every one of the six seeds is yours to plant.",
@@ -1850,7 +1850,7 @@ impl Garden {
     /// N: the neighbours' requests.
     pub fn requests_text(&self) -> String {
         if self.book.requests.is_empty() {
-            return "No requests. Neighbours ask as the days go by.".into();
+            return "No requests. Neighbors ask as the days go by.".into();
         }
         self.book
             .requests

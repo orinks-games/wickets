@@ -56,7 +56,7 @@ pub const STRANDS: &[Strand] = &[
                 title: "Where I Stopped",
                 pages: &[
                     "Sable, hunt channel: 3 clean nights through the mixed traffic, and the craft gives up my last cockpit entry. It stops at the partition wall. The Authority will tell you I was caught there.",
-                    "Cockpit log, Sable. Partition wall at 400 metres, and the gate is standing open with no traffic listed for it. I am cutting the engine, because something is coming through anyway and I want to see it.",
+                    "Cockpit log, Sable. Partition wall at 400 meters, and the gate is standing open with no traffic listed for it. I am cutting the engine, because something is coming through anyway and I want to see it.",
                 ],
                 unlock: Unlock::RouteClears(Route::Standard, 3),
             },
@@ -109,7 +109,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Evening Bulletin",
                 pages: &[
-                    "Eastern weather service, evening bulletin. Gusts from the east at 60 kilometres an hour, rain on the storm rail by midnight. The receiver count on this frequency has shown 0 for 26 weeks.",
+                    "Eastern weather service, evening bulletin. Gusts from the east at 60 kilometers an hour, rain on the storm rail by midnight. The receiver count on this frequency has shown 0 for 26 weeks.",
                     "One skimmer took the storm rail under this station tonight, full speed, no lights. Nothing else has run that rail at night in months. From tonight the bulletin goes out when the skimmer passes.",
                 ],
                 unlock: Unlock::RouteClears(Route::Storm, 1),
@@ -126,7 +126,7 @@ pub const STRANDS: &[Strand] = &[
                 title: "Gate Forecast",
                 pages: &[
                     "Gate forecast, from the eastern weather service, for the skimmer on the storm rail. Pressure on this rail falls hard 40 minutes before the orbital grid stands down, 14 times out of 14. Weather does not keep a schedule, so whatever stands the grid down moves the air on this rail first.",
-                    "Partition gates open while the grid is down, so the pressure drop gives you 40 minutes of warning. Next drop is due in 9 days by my count, and this frequency will call it. The roof light is on, 200 metres east of the second relay, and nothing on any schedule stops there.",
+                    "Partition gates open while the grid is down, so the pressure drop gives you 40 minutes of warning. Next drop is due in 9 days by my count, and this frequency will call it. The roof light is on, 200 meters east of the second relay, and nothing on any schedule stops there.",
                 ],
                 unlock: Unlock::RouteClears(Route::Storm, 6),
             },
@@ -171,7 +171,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Nobody Touched It",
                 pages: &[
-                    "Transit Authority recovery crew, first tag on this craft. Stolen combat skimmer, found 300 metres past a dead gate, nose down in the ballast. Hull torn open on the port side, 3 drone hits, pilot not at the site.",
+                    "Transit Authority recovery crew, first tag on this craft. Stolen combat skimmer, found 300 meters past a dead gate, nose down in the ballast. Hull torn open on the port side, 3 drone hits, pilot not at the site.",
                     "Core intact, housing scorched, warm through the glove. At 31 minutes of a 40 minute crane wait, the dead gate took power and the craft ran. Crew chief: filed as gone from the site, and nobody on this crew touched it.",
                 ],
                 unlock: Unlock::Failures(1),

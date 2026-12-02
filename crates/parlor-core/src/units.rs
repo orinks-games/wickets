@@ -72,27 +72,27 @@ pub fn from_metres(m: f64) -> f64 {
     }
 }
 
-/// A whole number of the current length unit: "1 metre", "40 metres",
+/// A whole number of the current length unit: "1 meter", "40 meters",
 /// "1 foot", "130 feet".
 pub fn count(n: i64) -> String {
     match (us(), n) {
-        (false, 1) => "1 metre".to_string(),
-        (false, n) => format!("{n} metres"),
+        (false, 1) => "1 meter".to_string(),
+        (false, n) => format!("{n} meters"),
         (true, 1) => "1 foot".to_string(),
         (true, n) => format!("{n} feet"),
     }
 }
 
-/// The length unit's plural: "metres" or "feet".
+/// The length unit's plural: "meters" or "feet".
 pub fn plural() -> &'static str {
     if us() {
         "feet"
     } else {
-        "metres"
+        "meters"
     }
 }
 
-/// A length in whole metres or feet: "4 metres", "13 feet".
+/// A length in whole metres or feet: "4 meters", "13 feet".
 pub fn length(m: f64) -> String {
     count(from_metres(m).round() as i64)
 }
@@ -108,7 +108,7 @@ pub fn length_rounded(m: f64, tens_from: f64) -> String {
     }
 }
 
-/// A route or course length: "600 metres", "2200 metres" or "3 kilometres"
+/// A route or course length: "600 meters", "2200 meters" or "3 kilometers"
 /// (only a whole number of kilometres from 2), "550 feet" or "1.9 miles" (miles from 1000 feet).
 pub fn route(m: f64) -> String {
     if us() {
@@ -125,7 +125,7 @@ pub fn route(m: f64) -> String {
     }
 }
 
-/// A long distance from kilometres, to one decimal: "12.4 kilometres" or
+/// A long distance from kilometres, to one decimal: "12.4 kilometers" or
 /// "7.7 miles".
 pub fn long(km: f64) -> String {
     if us() {
@@ -138,9 +138,9 @@ pub fn long(km: f64) -> String {
 fn kilometres(km: f64) -> String {
     let km = tenths(km);
     if km == "1" {
-        "1 kilometre".to_string()
+        "1 kilometer".to_string()
     } else {
-        format!("{km} kilometres")
+        format!("{km} kilometers")
     }
 }
 
@@ -168,22 +168,22 @@ pub fn per_hour_value(kmh: f64) -> i64 {
     }
 }
 
-/// "kilometres an hour" or "miles an hour".
+/// "kilometers an hour" or "miles an hour".
 pub fn per_hour_unit() -> &'static str {
     if us() {
         "miles an hour"
     } else {
-        "kilometres an hour"
+        "kilometers an hour"
     }
 }
 
-/// A road speed from kilometres an hour: "29 kilometres an hour" or
+/// A road speed from kilometres an hour: "29 kilometers an hour" or
 /// "18 miles an hour".
 pub fn per_hour(kmh: f64) -> String {
     let n = per_hour_value(kmh);
     match (us(), n) {
-        (false, 1) => "1 kilometre an hour".to_string(),
-        (false, n) => format!("{n} kilometres an hour"),
+        (false, 1) => "1 kilometer an hour".to_string(),
+        (false, n) => format!("{n} kilometers an hour"),
         (true, 1) => "1 mile an hour".to_string(),
         (true, n) => format!("{n} miles an hour"),
     }
@@ -195,12 +195,12 @@ pub fn speed(m_per_s: f64) -> String {
 }
 
 /// A slow speed in metres or feet a second, with `decimals` places:
-/// "2.4 metres a second", "7.9 feet a second".
+/// "2.4 meters a second", "7.9 feet a second".
 pub fn per_second(m_per_s: f64, decimals: usize) -> String {
     let n = format!("{:.*}", decimals, from_metres(m_per_s));
     match (us(), n.as_str()) {
-        (false, "1") => "1 metre a second".to_string(),
-        (false, _) => format!("{n} metres a second"),
+        (false, "1") => "1 meter a second".to_string(),
+        (false, _) => format!("{n} meters a second"),
         (true, "1") => "1 foot a second".to_string(),
         (true, _) => format!("{n} feet a second"),
     }
@@ -218,7 +218,7 @@ pub fn row() -> SettingsRow<Parlor> {
             };
             store(ctx, next);
             Some(match next {
-                Units::Metric => "Units: metric. Metres, kilometres and kilometres an hour.",
+                Units::Metric => "Units: metric. Meters, kilometers and kilometers an hour.",
                 Units::Us => "Units: US. Feet, miles and miles an hour.",
             }
             .to_string())
@@ -241,14 +241,14 @@ mod tests {
     #[test]
     fn metric_words() {
         set_current(Units::Metric);
-        assert_eq!(length(1.2), "1 metre");
-        assert_eq!(length_rounded(47.0, 20.0), "50 metres");
-        assert_eq!(route(600.0), "600 metres");
-        assert_eq!(route(3000.0), "3 kilometres");
-        assert_eq!(route(2200.0), "2200 metres");
-        assert_eq!(long(12.44), "12.4 kilometres");
-        assert_eq!(speed(8.0), "29 kilometres an hour");
-        assert_eq!(per_second(2.44, 1), "2.4 metres a second");
+        assert_eq!(length(1.2), "1 meter");
+        assert_eq!(length_rounded(47.0, 20.0), "50 meters");
+        assert_eq!(route(600.0), "600 meters");
+        assert_eq!(route(3000.0), "3 kilometers");
+        assert_eq!(route(2200.0), "2200 meters");
+        assert_eq!(long(12.44), "12.4 kilometers");
+        assert_eq!(speed(8.0), "29 kilometers an hour");
+        assert_eq!(per_second(2.44, 1), "2.4 meters a second");
     }
 
     #[test]

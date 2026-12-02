@@ -333,7 +333,7 @@ impl Task {
             Task::Fish => "fishing",
             Task::Mend => "nursing the sick",
             Task::Cheer => "keeping people company",
-            Task::Practise => "practising music",
+            Task::Practise => "practicing music",
             Task::Rest => "in bed",
         }
     }
@@ -998,7 +998,7 @@ impl Hamlet {
         for other in self.settlers.iter_mut() {
             let start = liking_between(other, &s);
             other.liking.insert(name.clone(), start);
-            other.think("a new neighbour", 0.1, 2);
+            other.think("a new neighbor", 0.1, 2);
         }
         self.settlers.push(s);
         self.events.push(Event::Arrived(name));

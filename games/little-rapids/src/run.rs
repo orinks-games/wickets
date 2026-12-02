@@ -516,7 +516,7 @@ impl RunScreen {
         let mode = r.course.mode;
         let mut progress = Progress::load(ctx);
         let mut title = if mode == Mode::Endless {
-            format!("The boat sank at {} metres.", r.metres())
+            format!("The boat sank at {} meters.", r.metres())
         } else {
             String::new()
         };
@@ -549,7 +549,7 @@ impl RunScreen {
                 match result {
                     ScoreResult::First => title.push_str(" Your first run here."),
                     ScoreResult::NewBest { .. } => title.push_str(" A new best."),
-                    ScoreResult::Short { best } => title.push_str(&format!(" Best {best} metres.")),
+                    ScoreResult::Short { best } => title.push_str(&format!(" Best {best} meters.")),
                 }
                 lines.push(format!("{} points on the way.", r.score));
                 Records::record(ctx, ID, "endless_score", r.score);

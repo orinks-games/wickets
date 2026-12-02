@@ -73,9 +73,31 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
             "Snow drifts sit on the ice between some lanterns, slowing you down and breaking your line if you hit them. A drift ahead is soft blown snow coming toward you, and a soft crunch and a slide means you skated into it. Lean around the next drift you meet.",
             {
                 let before = Rc::clone(&heard_before);
-                move |s: &SkateScreen, _| {
-                    (s.skate.tally.last_drift_cleared > before.get())
-                        .then(|| "Clear of the drift.".to_string())
+                // The lane each drift was first heard in: clearing it counts
+                // only after a lean away from that lane.
+                let (mut heard, mut lane_then, mut hit) = (None::<u32>, 0, None::<u32>);
+                move |s: &SkateScreen, ctx: &mut Ctx<Parlor>| {
+                    let t = &s.skate.tally;
+                    let hits = *hit.get_or_insert(t.drifts);
+                    if heard != Some(t.drifts_heard) {
+                        heard = Some(t.drifts_heard);
+                        lane_then = s.skate.lane();
+                    }
+                    if t.drifts > hits {
+                        hit = Some(t.drifts);
+                        before.set(t.last_drift_cleared.max(before.get()));
+                        ctx.say_queued("Into the drift. Lean out of its lane next time.");
+                        return None;
+                    }
+                    if t.last_drift_cleared > before.get() {
+                        if s.skate.lane() != lane_then {
+                            return Some("Clear of the drift.".to_string());
+                        }
+                        // It passed in another lane: wait for the next one.
+                        before.set(t.last_drift_cleared);
+                        ctx.say_queued("That drift was in another lane. Lean around the next one.");
+                    }
+                    None
                 }
             },
         )

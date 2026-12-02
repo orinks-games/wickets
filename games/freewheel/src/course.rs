@@ -315,7 +315,7 @@ pub struct CourseInfo {
 }
 
 impl CourseInfo {
-    /// "600 metres from the station to the post office.", in the player's units.
+    /// "600 meters from the station to the post office.", in the player's units.
     pub fn about(&self) -> String {
         let length = parlor_core::units::route(self.length);
         match self.id {

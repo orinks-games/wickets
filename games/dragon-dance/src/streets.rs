@@ -159,7 +159,7 @@ pub const STREETS: [Street; 8] = [
         shops: TEMPLE,
     },
     Street {
-        name: "Harbour Front",
+        name: "Harbor Front",
         lanes: 5,
         bpm: 104.0,
         bars: 36,

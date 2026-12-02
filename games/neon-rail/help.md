@@ -12,7 +12,7 @@ Every approaching arrival is placed relative to your current lane. Straight ahea
 
 Spoken call-outs are on by default, so each arrival is named as it appears, like "Debris left." You can turn Spoken call-outs off in Settings from the title or the pause menu if you want to fly without them. The hint key always tells you what is coming next.
 
-Use Sound check from the title to practise recognising each lane position and gameplay cue.
+Use Sound check from the title to practice recognising each lane position and gameplay cue.
 
 ## Traffic you join
 

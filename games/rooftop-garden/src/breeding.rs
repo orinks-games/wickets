@@ -348,7 +348,7 @@ impl Keepsake {
             }
             Keepsake::StringLights => "Lights come on each evening, and plants grow faster under them.",
             Keepsake::ColdFrame => "C sets it over a planter. The soil under it never dries out.",
-            Keepsake::SwapBoard => "Neighbours can ask for 3 things at once, and every filled request brings gift seeds.",
+            Keepsake::SwapBoard => "Neighbors can ask for 3 things at once, and every filled request brings gift seeds.",
             Keepsake::PottingBench => {
                 "Once a garden day, use P to select two different varieties in bloom or ripe and try for new seeds."
             }

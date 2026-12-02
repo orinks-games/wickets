@@ -6,9 +6,9 @@ Distances and speeds here are in metric. Switch Units to US in Settings if you p
 
 ## The street
 
-Every ride runs down a single city street. Parked cars line the curb on your right, with the bike lane beside them. The first metre of the bike lane is the door zone, where a parked car door can swing open in front of you.
+Every ride runs down a single city street. Parked cars line the curb on your right, with the bike lane beside them. The first meter of the bike lane is the door zone, where a parked car door can swing open in front of you.
 
-A painted line separates the bike lane from the traffic lane, which stretches out to the centre line. You can steer anywhere between the parked cars and the centre line, and you cannot cross either edge.
+A painted line separates the bike lane from the traffic lane, which stretches out to the center line. You can steer anywhere between the parked cars and the center line, and you cannot cross either edge.
 
 ## Riding on a touch screen
 
@@ -52,7 +52,7 @@ If you are riding in the middle of the traffic lane, a car cannot get past and h
 
 ## Junction turns
 
-Each junction turn is called out ahead of time with its distance. Move into the bike lane for a right turn, or out near the centre line for a left turn. Either way, slow down to 22 kilometres an hour or less before the junction line, or you will run wide and lose speed.
+Each junction turn is called out ahead of time with its distance. Move into the bike lane for a right turn, or out near the center line for a left turn. Either way, slow down to 22 kilometers an hour or less before the junction line, or you will run wide and lose speed.
 
 ## Crashes
 
@@ -62,7 +62,7 @@ Crashing into an open door, a passing car, or a curb on the road bike or e-bike 
 
 In the endless ride, you keep going until your third crash. The farther you get, the closer hazards pack together and the more often oncoming cars show up. Your best distance in each district is saved.
 
-Parcels sit along the route, and you grab them by riding over them at 20 kilometres an hour or less. Go any faster and you sail right past. Shop doorway parcels sit in the door zone and pay 3 dollars, while parcel lockers on the traffic island by the centre line sit out in traffic and pay 6 dollars. You keep all the cash you pick up, even if you end the ride early.
+Parcels sit along the route, and you grab them by riding over them at 20 kilometers an hour or less. Go any faster and you sail right past. Shop doorway parcels sit in the door zone and pay 3 dollars, while parcel lockers on the traffic island by the center line sit out in traffic and pay 6 dollars. You keep all the cash you pick up, even if you end the ride early.
 
 ## Oncoming cars
 
@@ -72,7 +72,7 @@ During the endless ride, oncoming cars overtake toward you in the traffic lane. 
 
 Make delivery drops to keep the clock alive. You start with 60 seconds in your chosen district, with the first drop right near the start. There is no crash limit and no finish line: the ride ends when the clock hits zero.
 
-Drops work like parcels in the endless ride: roll over one at 20 kilometres an hour or less to complete it. A shop doorway drop in the door zone adds 14 seconds and pays 3 dollars, while a parcel locker by the centre line adds 18 seconds and pays 6 dollars. Make a drop within 30 seconds of the last one for a quick drop bonus of 4 extra seconds. The clock caps at 90 seconds.
+Drops work like parcels in the endless ride: roll over one at 20 kilometers an hour or less to complete it. A shop doorway drop in the door zone adds 14 seconds and pays 3 dollars, while a parcel locker by the center line adds 18 seconds and pays 6 dollars. Make a drop within 30 seconds of the last one for a quick drop bonus of 4 extra seconds. The clock caps at 90 seconds.
 
 After each drop, you get the time added and the time remaining. Crashing costs 8 seconds off the clock on top of the 3 seconds you spend getting back up. You get calls at 30 seconds and 10 seconds left, and the clock ticks once a second from 15 seconds down, then twice as fast from 5 seconds down.
 
@@ -88,13 +88,13 @@ The job board lists three courier deliveries across the districts you own, showi
 
 Spend your cash in the bike shop to unlock new bikes and districts. Anything you buy becomes active right away, and you can switch anytime later from Bike select or District select in the garage.
 
-The mountain bike rides on knobbly tyres that roll through potholes, hop curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 kilometres an hour. The moped trades pedals for an engine that reaches 50 kilometres an hour, though it cannot hop or sprint.
+The mountain bike rides on knobbly tyres that roll through potholes, hop curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 kilometers an hour. The moped trades pedals for an engine that reaches 50 kilometers an hour, though it cannot hop or sprint.
 
 Riverside's wet streets give your brakes less grip, so you need more room to stop. Old Town's cobbles slow down bikes with thin road tyres.
 
 ## Status, hint and call-outs on a touch screen
 
-Tap for a quick status check with danger first: any close hazard or oncoming car, a flat tyre, then your speed and lane. Tap a second time soon after for the rest, including what else is ahead, your distance from the parked cars or centre line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
+Tap for a quick status check with danger first: any close hazard or oncoming car, a flat tyre, then your speed and lane. Tap a second time soon after for the rest, including what else is ahead, your distance from the parked cars or center line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
 
 Flick right with two fingers to find out what the next hazard is, how soon you will reach it, and what to do. Flick left with two fingers to repeat the last line.
 
@@ -102,7 +102,7 @@ Spoken call-outs, found in Settings from the title or pause menu, controls how o
 
 ## Status, hint and call-outs
 
-Press S for a quick status check with danger first: any close hazard or oncoming car, a flat tyre, then your speed and lane. Press S a second time right away for the rest, including what else is ahead, your distance from the parked cars or centre line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
+Press S for a quick status check with danger first: any close hazard or oncoming car, a flat tyre, then your speed and lane. Press S a second time right away for the rest, including what else is ahead, your distance from the parked cars or center line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
 
 Press H to find out what the next hazard is, how soon you will reach it, and what to do. Press R to repeat the last line.
 
@@ -132,7 +132,7 @@ Against the clock: keep the timer alive by making delivery drops in your chosen 
 
 Job board: timed courier deliveries for cash.
 
-Free ride: 3 kilometres of Downtown with no clock, ideal for getting a feel for the street.
+Free ride: 3 kilometers of Downtown with no clock, ideal for getting a feel for the street.
 
 ## Scoring and best times
 
@@ -140,23 +140,23 @@ Every course saves your best time on each bike. Ride points reward speed: finish
 
 ## Challenges
 
-Every player rides the exact same challenge courses. Morning run is a new 700 metre course each day, alternating between the road bike and the BMX by weekday. Rush hour is a new 1200 metre course every Monday in heavy traffic. Cross-town ride is a new 2200 metre course every month with 3 junction turns. Your best ride points count, and finishing a ride keeps your streak alive. Choosing Leave the challenge from the pause menu does not count.
+Every player rides the exact same challenge courses. Morning run is a new 700 meter course each day, alternating between the road bike and the BMX by weekday. Rush hour is a new 1200 meter course every Monday in heavy traffic. Cross-town ride is a new 2200 meter course every month with 3 junction turns. Your best ride points count, and finishing a ride keeps your streak alive. Choosing Leave the challenge from the pause menu does not count.
 
 ## Special rides on a touch screen
 
 Two special rides live under Events on the title and open only on their own days. Each saves its own best time and ride points per bike, separate from the regular time trial boards. Once an event closes, Play again on its results screen will not start a new run.
 
-Leaf season ride runs from 17 October to the end of November, and stays locked under Events the rest of the year. It is 1000 metres of autumn Downtown, identical all season for every rider, with leaf piles sitting in the middle of the bike lane. Each pile signals its spot once the hazards ahead of it are behind you. Ride through a pile for 1000 ride points; leaf piles are never hazards, and hopping goes right over them. The status tap counts the piles you have hit, and the hint names the next one.
+Leaf season ride runs from 17 October to the end of November, and stays locked under Events the rest of the year. It is 1000 meters of autumn Downtown, identical all season for every rider, with leaf piles sitting in the middle of the bike lane. Each pile signals its spot once the hazards ahead of it are behind you. Ride through a pile for 1000 ride points; leaf piles are never hazards, and hopping goes right over them. The status tap counts the piles you have hit, and the hint names the next one.
 
-Car-free Sunday opens on the third Sunday of every month with a 1200 metre course seeded from that day's date, shared by every rider, on streets closed to cars. On other days it stays locked under Events and shows when it opens next.
+Car-free Sunday opens on the third Sunday of every month with a 1200 meter course seeded from that day's date, shared by every rider, on streets closed to cars. On other days it stays locked under Events and shows when it opens next.
 
 ## Special rides
 
 Two special rides live under Events on the title and open only on their own days. Each saves its own best time and ride points per bike, separate from the regular time trial boards. Once an event closes, Play again on its results screen will not start a new run.
 
-Leaf season ride runs from 17 October to the end of November, and stays locked under Events the rest of the year. It is 1000 metres of autumn Downtown, identical all season for every rider, with leaf piles sitting in the middle of the bike lane. Each pile signals its spot once the hazards ahead of it are behind you. Ride through a pile for 1000 ride points; leaf piles are never hazards, and hopping goes right over them. S counts the piles you have hit, and H names the next one.
+Leaf season ride runs from 17 October to the end of November, and stays locked under Events the rest of the year. It is 1000 meters of autumn Downtown, identical all season for every rider, with leaf piles sitting in the middle of the bike lane. Each pile signals its spot once the hazards ahead of it are behind you. Ride through a pile for 1000 ride points; leaf piles are never hazards, and hopping goes right over them. S counts the piles you have hit, and H names the next one.
 
-Car-free Sunday opens on the third Sunday of every month with a 1200 metre course seeded from that day's date, shared by every rider, on streets closed to cars. On other days it stays locked under Events and shows when it opens next.
+Car-free Sunday opens on the third Sunday of every month with a 1200 meter course seeded from that day's date, shared by every rider, on streets closed to cars. On other days it stays locked under Events and shows when it opens next.
 
 ## Controls on a touch screen
 

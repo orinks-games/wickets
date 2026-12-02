@@ -330,8 +330,28 @@ fn the_drift_step_waits_for_a_drift_heard_after_it_starts() {
     pond.with_mut(|s| s.skate.tally.last_drift_cleared = 1);
     h.frame(DT);
     assert!(!spoke(&h, "Clear of the drift."), "{:?}", h.spoken());
-    // The next drift does.
+    // The next drift passing in another lane, with no lean, does not.
+    pond.with_mut(|s| s.skate.tally.drifts_heard = 2);
+    h.frame(DT);
     pond.with_mut(|s| s.skate.tally.last_drift_cleared = 2);
+    h.frame(DT);
+    assert!(!spoke(&h, "Clear of the drift."), "{:?}", h.spoken());
+    assert!(spoke(&h, "That drift was in another lane."), "{:?}", h.spoken());
+    // Skating into one says so, and the step waits.
+    h.clear();
+    pond.with_mut(|s| {
+        s.skate.tally.drifts_heard = 3;
+        s.skate.tally.drifts = 1;
+    });
+    h.frame(DT);
+    assert!(spoke(&h, "Into the drift."), "{:?}", h.spoken());
+    assert!(!spoke(&h, "Clear of the drift."), "{:?}", h.spoken());
+    // A lean away from the lane a drift was heard in clears it.
+    pond.with_mut(|s| s.skate.tally.drifts_heard = 4);
+    h.frame(DT);
+    pond.with_mut(|s| s.skate.x -= snowfall_skate::rules::lane_x(1));
+    h.frame(DT);
+    pond.with_mut(|s| s.skate.tally.last_drift_cleared = 4);
     h.frame(DT);
     assert!(spoke(&h, "Clear of the drift."), "{:?}", h.spoken());
 }

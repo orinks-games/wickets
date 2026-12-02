@@ -99,7 +99,7 @@ pub fn rooms() -> Vec<Room> {
     // 4: the shadow walks while you find the candle. The lesson ends
     // when it is found.
     let mut parlour = room(
-        "the parlour",
+        "the parlor",
         door(South, 3),
         door(East, 2),
         Puzzle::Find(Item::Candle),

@@ -25,7 +25,7 @@ You start with 3 seeds: tomato, squash, and bean, and you can unlock 7 more in y
 - Lavender: happy in dry soil, unlocked at 3 harvests.
 - Mint: the thirstiest of all, unlocked at 6 harvests.
 - Strawberry: while in bloom, it occasionally roots a runner of the same variety in an empty neighbouring planter. Unlocked at 12 harvests.
-- Chilli: thirsty, quick in sunshine and slow under cloud or rain. A neighbour leaves you chilli seeds after you fill 5 requests.
+- Chilli: thirsty, quick in sunshine and slow under cloud or rain. A neighbor leaves you chilli seeds after you fill 5 requests.
 - Rose: slow, gets aphids half as often, and gets leggy more often. Arrives with the trellis keepsake.
 - Jasmine: opens its flowers late in the afternoon and closes at dawn, singing and counting toward harmony only while open. Unlocked by your first chorus of six voices.
 
@@ -55,7 +55,7 @@ Different species blooming and well watered at the same time create a harmony: t
 
 ## Varieties and crosses
 
-In your own garden, two different plants sitting side by side can cross. When you harvest a ripe plant next to a different plant that is blooming or ripe, they may cross and leave a packet of new seeds. Neighbours count ahead, behind, left, or right, and can be another species or another variety of the same species. Even a plant with no different neighbour occasionally throws new seeds on its own.
+In your own garden, two different plants sitting side by side can cross. When you harvest a ripe plant next to a different plant that is blooming or ripe, they may cross and leave a packet of new seeds. Neighbors count ahead, behind, left, or right, and can be another species or another variety of the same species. Even a plant with no different neighbor occasionally throws new seeds on its own.
 
 The new seeds belong to the harvested plant's species, inheriting traits from both parents and sometimes gaining a new one. Four traits can vary:
 
@@ -72,7 +72,7 @@ Seed shed on the title menu lists every variety you have found under Varieties f
 
 ## Stars and keepsakes
 
-You earn a star for every new variety you discover, every heirloom you raise, and every neighbour's request you fill. Stars unlock keepsakes for your rooftop, each announced as it arrives:
+You earn a star for every new variety you discover, every heirloom you raise, and every neighbor's request you fill. Stars unlock keepsakes for your rooftop, each announced as it arrives:
 
 - Bird bath, at 3 stars: sparrows visit and eat some aphids before they settle.
 - Rain barrel, at 8 stars: every rain shower fills it so it can water the next 3 thirsty plants for you.
@@ -82,14 +82,14 @@ You earn a star for every new variety you discover, every heirloom you raise, an
 - Wind chimes, at 60 stars: on breezy days pollen carries farther, letting plants cross diagonally or two planters away.
 - String lights, at 85 stars: the lights switch on each evening, helping plants grow faster until morning.
 - Cold frame, at 110 stars: press C to place it over your current planter so its soil never dries out, or press C on another planter to move it.
-- Swap board, at 140 stars: neighbours can post up to 3 requests at once, and every request you fill brings gift seeds.
+- Swap board, at 140 stars: neighbors can post up to 3 requests at once, and every request you fill brings gift seeds.
 - Potting bench, at 180 stars: once per garden day, press P on a blooming or ripe plant to select it, then press P on a different blooming or ripe variety to cross them by hand for new seeds.
 
 Keepsakes in the seed shed lists every keepsake and how many stars you still need. Keepsakes stay even if you start your garden over.
 
-## Neighbours' requests
+## Neighbors' requests
 
-Neighbours in your building send up requests for your crops, such as "Rosa wants beans from a hardy plant." Fresh requests arrive on new garden days, up to 2 at once, or 3 with the swap board. Harvest a matching plant and your neighbour thanks you with a star, and sometimes leaves seeds of a variety you have not found yet.
+Neighbors in your building send up requests for your crops, such as "Rosa wants beans from a hardy plant." Fresh requests arrive on new garden days, up to 2 at once, or 3 with the swap board. Harvest a matching plant and your neighbor thanks you with a star, and sometimes leaves seeds of a variety you have not found yet.
 
 Press N in the garden to hear open requests, press S twice for the count, or check Requests in the seed shed.
 
@@ -108,7 +108,7 @@ Rain waters every planter while it falls and revives wilted plants.
 
 ## Growing your garden
 
-Your rooftop starts with two rows of three planters, a squash already growing, and a tomato seed freshly sown. At 4 harvests a neighbour lends you a third row nearest you, and at 9 harvests a fourth planter joins the right of every row. New seeds unlock as you go.
+Your rooftop starts with two rows of three planters, a squash already growing, and a tomato seed freshly sown. At 4 harvests a neighbor lends you a third row nearest you, and at 9 harvests a fourth planter joins the right of every row. New seeds unlock as you go.
 
 Play on the title menu opens your garden and reads its current day, plant count, harvests, and fullest harmony. Records on the title menu gives your bests, unlocked seeds, collection totals, and challenge results.
 
@@ -149,7 +149,7 @@ Gestures work anywhere on the screen.
 - Triple tap: tend the plant at your planter, picking off aphids first, then harvesting a ripe crop, then pruning leggy stems.
 - Touch and hold: sit on the bench or stand back up. Sitting speeds time up 6 times, and you stand automatically as soon as a plant needs you.
 - Three-finger tap: list every planter, row by row.
-- Three-finger flick up: read open neighbours' requests.
+- Three-finger flick up: read open neighbors' requests.
 - Three-finger flick down: pull up a plant and compost it, after asking to confirm.
 - Three-finger flick left: set or move the cold frame onto your current planter, once unlocked.
 - Three-finger flick right: select a plant for the potting bench, once unlocked.
@@ -169,7 +169,7 @@ These are the default keys. If you change them in Settings, the game's instructi
 - Delete or Backspace: pull up a plant and compost it to make room for another, after asking to confirm.
 - Enter: sit on the bench or stand back up. Sitting speeds time up 6 times, and you stand automatically as soon as a plant needs you.
 - L: list every planter, row by row.
-- N: read open neighbours' requests.
+- N: read open neighbors' requests.
 - C: set or move the cold frame onto your current planter, once unlocked.
 - P: select a plant for the potting bench, once unlocked.
 - S: check status, giving what needs you, any rain, and your current planter. Press it again right away for the day, time of day, weather, harmony, and harvests.

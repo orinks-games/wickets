@@ -12,7 +12,7 @@ Hold Left or Right to paddle across the stream, and let go to drift to a stop. L
 
 Everything floating toward you approaches from its real spot across the stream. Steer until an item is lined up straight ahead of your boat as it arrives, and you will scoop it right up.
 
-Catching something near the dead centre of your boat counts as a clean catch and scores double points. If clean catches feel too strict or too generous, you can adjust Clean catch width in Settings between Narrow, Normal, and Wide.
+Catching something near the dead center of your boat counts as a clean catch and scores double points. If clean catches feel too strict or too generous, you can adjust Clean catch width in Settings between Narrow, Normal, and Wide.
 
 ## What floats down
 
@@ -76,7 +76,7 @@ Some trinkets belong to a matching set. Complete a whole set and the shelf tells
 
 ## The endless river
 
-The endless river opens as soon as you earn your first star on Garden brook. It stitches together every stream you have unlocked and grows busier the farther you travel, scoring your run in metres.
+The endless river opens as soon as you earn your first star on Garden brook. It stitches together every stream you have unlocked and grows busier the farther you travel, scoring your run in meters.
 
 On the endless river, every bump makes your boat soggier, and the fifth bump sinks it. Catching 20 items dries the boat out by one bump.
 
@@ -105,7 +105,7 @@ Your best score and streak appear at the end of each run and inside the Challeng
 
 Open Settings from the title or the pause menu to find Little Rapids options right below speech, volume, and controls.
 
-- Clean catch width: choose Narrow, Normal, or Wide for how close to centre a clean catch must be.
+- Clean catch width: choose Narrow, Normal, or Wide for how close to center a clean catch must be.
 - Gentle streams: sends fewer items down the water and calms the current on every stream and the endless river. Challenges are not changed.
 - Say trinket names: announces a trinket's name as you catch it. Turn it off to wait for the results instead.
 - Banks louder up close: raises the nearer bank as you drift toward it. Turn it off to keep both banks soft.

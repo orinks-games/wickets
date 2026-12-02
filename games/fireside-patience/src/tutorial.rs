@@ -249,6 +249,9 @@ pub struct Guide {
     seen: Table,
     /// The last move named, so a run of turns is named once.
     named: Option<String>,
+    /// The deal cannot be won from the table as it stands, and Backspace
+    /// has been named to undo.
+    stuck: bool,
 }
 
 impl Guide {
@@ -269,6 +272,7 @@ impl Guide {
             asks: ASKS.to_vec(),
             seen: table,
             named: None,
+            stuck: false,
         }
     }
 
@@ -338,6 +342,20 @@ impl Guide {
             Phase::Opening | Phase::Won => None,
         };
         say(ctx, line);
+    }
+
+    /// Whether a key works yet: only the keys the guide has taught act in
+    /// the tutorial, and the rest stay silent.
+    pub fn allows(&self, did: Did) -> bool {
+        match did {
+            Did::Place => true,
+            Did::Turn => self.taught.contains(&Topic::Stock) || self.taught.contains(&Topic::Refill),
+            Did::Undo if self.stuck => true,
+            Did::Undo | Did::Table | Did::Hint => match asked_by(did) {
+                Some(ask) => !self.asks.contains(&ask) || self.phase == Phase::Asking(ask),
+                None => true,
+            },
+        }
     }
 
     /// Whether every rule of the opening and every key has been taught.
@@ -415,8 +433,10 @@ impl Guide {
     /// keeps a move already named from being named again, as in a run of
     /// turns of the stock; otherwise it is said whatever came before.
     fn next_move(&mut self, table: &Table, fresh: bool) -> Option<String> {
+        self.stuck = false;
         if !self.follow(table) {
             self.named = None;
+            self.stuck = true;
             return Some("You cannot win from here. Backspace undoes a move.".to_string());
         }
         let words = self.move_words(table)?;

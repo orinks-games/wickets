@@ -22,7 +22,7 @@ Different teas want different water temperatures. Green and white teas like arou
 
 ## Steeping
 
-Once you pour, the leaves start steeping, and Space lifts them out. Most teas steep best between 5 and 15 seconds, with green teas on the shorter side and herbs on the longer side. Tab checks whether the brew is still pale, taking colour, rich and ready, getting strong, or very strong. S gives the seconds elapsed so far. After 40 seconds, the leaves come out on their own.
+Once you pour, the leaves start steeping, and Space lifts them out. Most teas steep best between 5 and 15 seconds, with green teas on the shorter side and herbs on the longer side. Tab checks whether the brew is still pale, taking color, rich and ready, getting strong, or very strong. S gives the seconds elapsed so far. After 40 seconds, the leaves come out on their own.
 
 ## How the cup went
 

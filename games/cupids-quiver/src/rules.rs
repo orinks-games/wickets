@@ -316,7 +316,7 @@ pub const ROOFTOPS: [(&str, &str); 6] = [
         "The great clock ticks behind you, slow and steady.",
     ),
     (
-        "The old theatre",
+        "The old theater",
         "Music drifts up through the skylight from the evening show.",
     ),
     (

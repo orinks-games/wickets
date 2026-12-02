@@ -662,8 +662,8 @@ mod tests {
     #[test]
     fn dry_braking_from_8_ms_within_6_m() {
         let d = stopping_distance(&ROAD_BIKE, 8.0, Tyre::Slick25.mu_dry());
-        assert!(d <= 6.0, "stopped in {d} metres");
-        assert!(d > 3.0, "stopped in only {d} metres");
+        assert!(d <= 6.0, "stopped in {d} meters");
+        assert!(d > 3.0, "stopped in only {d} meters");
     }
 
     #[test]

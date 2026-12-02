@@ -30,29 +30,29 @@ The pad beacon helps you judge how close the ground is getting. Sound check on t
 
 ## Call-outs on a touch screen
 
-Mission control calls your altitude as you pass each mark, along with your falling speed in metres a second. Marks start at every 50 metres. Flick up to space call-outs farther apart and flick down to make them more frequent, cycling between 100, 50, and 10 metres. Your choice is saved everywhere except the practice pad. A triple tap requests an immediate call-out with height, speed, and fuel, and a two-finger flick left repeats the last call-out.
+Mission control calls your altitude as you pass each mark, along with your falling speed in meters a second. Marks start at every 50 meters. Flick up to space call-outs farther apart and flick down to make them more frequent, cycling between 100, 50, and 10 meters. Your choice is saved everywhere except the practice pad. A triple tap requests an immediate call-out with height, speed, and fuel, and a two-finger flick left repeats the last call-out.
 
 ## Call-outs
 
-Mission control calls your altitude as you pass each mark, along with your falling speed in metres a second. Marks start at every 50 metres. Up arrow spaces call-outs farther apart and Down arrow makes them more frequent, cycling between 100, 50, and 10 metres. Your choice is saved everywhere except the practice pad. Tab requests an immediate call-out with height, speed, and fuel, and R repeats the last call-out.
+Mission control calls your altitude as you pass each mark, along with your falling speed in meters a second. Marks start at every 50 meters. Up arrow spaces call-outs farther apart and Down arrow makes them more frequent, cycling between 100, 50, and 10 meters. Your choice is saved everywhere except the practice pad. Tab requests an immediate call-out with height, speed, and fuel, and R repeats the last call-out.
 
 ## Status and hints on a touch screen
 
-A tap reads your height, falling speed in metres a second, and remaining fuel. Tap again right away for the moon, its safe speed, and a hint. The pad is always straight below you. A two-finger flick right calculates what to do next, such as falling for about 10 seconds before burning, or burning now for about 3 seconds. Hints never recommend a burn longer than the fuel you have left.
+A tap reads your height, falling speed in meters a second, and remaining fuel. Tap again right away for the moon, its safe speed, and a hint. The pad is always straight below you. A two-finger flick right calculates what to do next, such as falling for about 10 seconds before burning, or burning now for about 3 seconds. Hints never recommend a burn longer than the fuel you have left.
 
 ## Status and hints
 
-S reads your height, falling speed in metres a second, and remaining fuel. Press S again right away for the moon, its safe speed, and a hint. The pad is always straight below you. H calculates what to do next, such as falling for about 10 seconds before burning, or burning now for about 3 seconds. Hints never recommend a burn longer than the fuel you have left.
+S reads your height, falling speed in meters a second, and remaining fuel. Press S again right away for the moon, its safe speed, and a hint. The pad is always straight below you. H calculates what to do next, such as falling for about 10 seconds before burning, or burning now for about 3 seconds. Hints never recommend a burn longer than the fuel you have left.
 
 ## The moons
 
 The survey covers three moons, unlocked one after another as you land on each one.
 
-Moon 1, Thistle: light gravity, 300 metres up, safe speed 3 metres a second.
+Moon 1, Thistle: light gravity, 300 meters up, safe speed 3 meters a second.
 
-Moon 2, Marrow: medium gravity, 450 metres up, safe speed 3 metres a second, with a faster starting drop.
+Moon 2, Marrow: medium gravity, 450 meters up, safe speed 3 meters a second, with a faster starting drop.
 
-Moon 3, Ember: heavy gravity, 600 metres up, safe speed 2.5 metres a second, and a tighter fuel tank.
+Moon 3, Ember: heavy gravity, 600 meters up, safe speed 2.5 meters a second, and a tighter fuel tank.
 
 Moon select flies any moon you have already unlocked.
 
@@ -80,7 +80,7 @@ The tutorial walks you through four short lessons on the practice pad with endle
 
 ## The practice pad
 
-The practice pad flies the first moon with endless fuel and call-outs every 10 metres once you slow down. Only your count of practice landings is saved, and each touchdown resets you at the top for another run.
+The practice pad flies the first moon with endless fuel and call-outs every 10 meters once you slow down. Only your count of practice landings is saved, and each touchdown resets you at the top for another run.
 
 ## Challenges
 
@@ -90,14 +90,14 @@ Today's landing is the daily challenge: one seeded moon with a tank holding twic
 
 The weekly survey is the weekly challenge: three moons in a row sharing one fuel tank. Fuel you spend on an earlier moon is gone for the next, and the fuel bonus is awarded once at the end. A new survey arrives every Monday.
 
-The deep moon is the monthly challenge: one heavy-gravity moon with very little spare fuel, a safe speed of 2.5 metres a second, and no hints. A new moon arrives on the first of every month.
+The deep moon is the monthly challenge: one heavy-gravity moon with very little spare fuel, a safe speed of 2.5 meters a second, and no hints. A new moon arrives on the first of every month.
 
 Choosing Leave the challenge from the pause menu stops the run without counting it, so you can come back and try again later.
 
 ## Special nights
 
 - Full moon pad opens on every full moon night with its own row on the title. It builds a single moon from that full moon's date so every player flies the same descent, named for the full moon such as Harvest Moon or Hunter's Moon, with a tank holding twice the best burn.
-- Tranquility pad opens from 19 to 21 July, around the anniversary of the first moon landing, with its own row on the title. You land at Tranquility Base in light gravity from 400 metres up with a roomy tank, and mission control confirms that the Eagle has landed when you touch down safely.
+- Tranquility pad opens from 19 to 21 July, around the anniversary of the first moon landing, with its own row on the title. You land at Tranquility Base in light gravity from 400 meters up with a roomy tank, and mission control confirms that the Eagle has landed when you touch down safely.
 
 Each special night keeps its own best score without unlocking survey moons or changing your softest touchdown. Once its window closes, Play again lets you know and returns you to the title.
 

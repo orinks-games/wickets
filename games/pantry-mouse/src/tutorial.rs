@@ -10,7 +10,12 @@ use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
 use crate::play::{frozen_words, Mode, Play};
 use crate::rules::CRUMB_POINTS;
-use crate::ID;
+use crate::{sound, ID};
+
+/// About how long a line takes to say.
+fn speech_secs(text: &str) -> f64 {
+    0.4 + text.chars().count() as f64 / 15.0
+}
 
 /// Crumbs the lesson eats before it moves on to the cat.
 const CRUMBS: u32 = 3;
@@ -89,17 +94,52 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
         },
     );
 
+    let freeze_prompt = format!(
+        "A cat is near. A short rising meow means it is within 2 steps. {freeze_now} to freeze, and the cat loses your scent. Freeze now."
+    );
+    // The meow plays from the cat once the line is read, and again when
+    // the step is heard again.
+    let meow_in = Rc::new(Cell::new(None::<f64>));
+    let meow_wait = speech_secs(&freeze_prompt);
     let freeze = pantry.step(
-        format!(
-            "A cat is near. A short rising meow means it is within 2 steps. {freeze_now} to freeze, and the cat loses your scent. Freeze now."
-        ),
-        move |p: &Play, _| {
-            // The game keeps quiet on this step, so the line is said once.
-            (p.run.freezes < at_start.get()).then(|| frozen_words(p.run.freezes))
+        freeze_prompt,
+        {
+            let mut at = None;
+            let not_yet = format!("Not a step now. {freeze_now} to freeze.");
+            move |p: &Play, ctx: &mut Ctx<Parlor>| {
+                // The game keeps quiet on this step, so the line is said once.
+                if p.run.freezes < at_start.get() {
+                    return Some(frozen_words(p.run.freezes));
+                }
+                // A step in place of the freeze: say what to press.
+                if at.replace(p.run.mouse).is_some_and(|was| was != p.run.mouse) {
+                    ctx.say_queued(not_yet.clone());
+                }
+                None
+            }
         },
     );
     let watch = pantry.clone();
+    let cat_at = pantry.clone();
+    let (meow_start, meow_tick) = (Rc::clone(&meow_in), meow_in);
+    let freeze = freeze
+        .tick(move |ctx, dt| {
+            let left = meow_tick.get()? - dt;
+            if left > 0.0 {
+                meow_tick.set(Some(left));
+                return None;
+            }
+            meow_tick.set(None);
+            // From the cat's side, as near as a real warning: 2 steps.
+            let at = cat_at.with(|p| p.run.cats.first().map(|c| (p.run.mouse, c.pos)));
+            if let Some((m, c)) = at {
+                let (x, y) = (m.x + (c.x - m.x).clamp(-2, 2), m.y + (c.y - m.y).clamp(-2, 2));
+                sound::play_at(ctx, sound::CAT_CLOSE, x, y);
+            }
+            None
+        });
     let freeze = freeze.teaches(&[ParlorAction::Secondary]).start(move |_| {
+        meow_start.set(Some(meow_wait));
         watch.with_mut(|p| {
             p.lesson_says_freeze = true;
             // Freezes spent while eating would leave nothing to practise.

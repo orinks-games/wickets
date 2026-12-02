@@ -211,6 +211,12 @@ impl PlayScreen {
         self.guide.as_ref()
     }
 
+    /// Whether a key acts: in the tutorial, only once the guide has
+    /// taught it.
+    fn guide_allows(&self, did: Did) -> bool {
+        self.guide.as_ref().is_none_or(|g| g.allows(did))
+    }
+
     /// Lets the guide hear what the player just did.
     fn guide_after(&mut self, ctx: &mut Ctx<Parlor>, did: Did) {
         if let Some(guide) = self.guide.as_mut() {
@@ -1212,6 +1218,7 @@ impl State<Parlor> for PlayScreen {
                 self.primary(ctx);
                 self.guide_after(ctx, Did::Place);
             }
+            Some(ParlorAction::Secondary) if !self.guide_allows(Did::Turn) => {}
             Some(ParlorAction::Secondary) => {
                 self.turn(ctx);
                 self.guide_after(ctx, Did::Turn);
@@ -1220,11 +1227,13 @@ impl State<Parlor> for PlayScreen {
                 let layers = self.status_layers();
                 self.status_key.speak(ctx, layers);
             }
+            Some(ParlorAction::Repeat) if !self.guide_allows(Did::Table) => {}
             Some(ParlorAction::Repeat) => {
                 let text = self.table_words();
                 ctx.say(text);
                 self.guide_after(ctx, Did::Table);
             }
+            Some(ParlorAction::Hint) if !self.guide_allows(Did::Hint) => {}
             Some(ParlorAction::Hint) => {
                 let text = touch_words(ctx, self.hint_words(ctx));
                 ctx.say(text);
@@ -1232,7 +1241,7 @@ impl State<Parlor> for PlayScreen {
             }
             None => {
                 match event.as_gesture() {
-                    Some(UNDO_GESTURE) => self.undo(ctx),
+                    Some(UNDO_GESTURE) if self.guide_allows(Did::Undo) => self.undo(ctx),
                     Some(FIRST_GESTURE) => self.jump(ctx, 0),
                     Some(LAST_GESTURE) => self.jump(ctx, PLACES - 1),
                     _ => {}
@@ -1242,8 +1251,10 @@ impl State<Parlor> for PlayScreen {
                 } = event
                 {
                     if *key == UNDO_KEY {
-                        self.undo(ctx);
-                        self.guide_after(ctx, Did::Undo);
+                        if self.guide_allows(Did::Undo) {
+                            self.undo(ctx);
+                            self.guide_after(ctx, Did::Undo);
+                        }
                     } else if *key == Key::Home {
                         self.jump(ctx, 0);
                     } else if *key == Key::End {

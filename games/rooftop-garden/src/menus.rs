@@ -237,14 +237,14 @@ impl Menu for SeedShed {
         items.push(
             MenuItem::new(label, move |_m: &mut Self, ctx: &mut Ctx<Parlor>| {
                 if requests.is_empty() {
-                    ctx.say("No requests. Neighbours ask as the days go by.")
+                    ctx.say("No requests. Neighbors ask as the days go by.")
                 } else {
                     ctx.say(requests.clone())
                 }
             })
             .select_sound(None)
             .help(
-                "What your neighbours would like from your harvests. Each one filled earns a star.",
+                "What your neighbors would like from your harvests. Each one filled earns a star.",
             ),
         );
         items.push(
@@ -336,10 +336,10 @@ impl Menu for Catalogue {
         if items.is_empty() {
             items.push(
                 MenuItem::new("None yet", |_m: &mut Self, ctx: &mut Ctx<Parlor>| {
-                    ctx.say("Grow two different plants side by side. Harvest a ripe plant while its neighbour is in bloom or ripe, and they may cross.")
+                    ctx.say("Grow two different plants side by side. Harvest a ripe plant while its neighbor is in bloom or ripe, and they may cross.")
                 })
                 .select_sound(None)
-                .help("Grow two different plants side by side. Harvest a ripe plant while its neighbour is in bloom or ripe, and they may cross."),
+                .help("Grow two different plants side by side. Harvest a ripe plant while its neighbor is in bloom or ripe, and they may cross."),
             );
         }
         items.push(

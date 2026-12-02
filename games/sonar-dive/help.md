@@ -4,7 +4,7 @@
 
 You are at the helm of a salvage submarine, dropping from your boat into dark water to hunt for sunken treasure. Send out a sonar ping to locate chests and shipwrecks, weave past mines and strong currents, and make it back to the boat's bell before your air tank runs dry. Each dive takes you deeper, where the water grows harsher and the air shorter, but every haul is worth far more.
 
-This guide gives distances and depths in metres. If you switch Units to US in Settings, the game reports feet instead.
+This guide gives distances and depths in meters. If you switch Units to US in Settings, the game reports feet instead.
 
 Your score is the total treasure you bank. An expedition ends when you decide to stop at the boat, when your air runs out, or when mines breach your hull. If you are lost at sea, anything still aboard goes down with you, though every coin you already banked stays yours.
 
@@ -36,13 +36,13 @@ Sound check on the title menu lets you play each of these cues and hear a demons
 
 Swim straight into a treasure chest to grab it. Its coins go straight into your hold.
 
-A wreck pays out much more, though it takes a steady hand. Pull up within a few metres of it, set your throttle to all stop, and hold still for 3 seconds while the grab arm works. If you move off or get pushed by a current, salvage breaks off and you have to start over.
+A wreck pays out much more, though it takes a steady hand. Pull up within a few meters of it, set your throttle to all stop, and hold still for 3 seconds while the grab arm works. If you move off or get pushed by a current, salvage breaks off and you have to start over.
 
 The deeper you dive, the richer the haul: every dive past the first adds a quarter more to what treasure is worth.
 
 ## Dangers
 
-Mines start warning you once you come within about 16 metres. Touching one costs a hull point. You start with 3 hull points, and losing the last one ends the expedition, though surfacing repairs one.
+Mines start warning you once you come within about 16 meters. Touching one costs a hull point. You start with 3 hull points, and losing the last one ends the expedition, though surfacing repairs one.
 
 Rocks and the cliff wall around the site scrape your sub, cut your engine to all stop, and cost 3 seconds of air. Turn away and throttle back up to get moving again. If a current pins you against rock, point away from it and throttle up, and the engine keeps running while you pull clear.
 
@@ -54,11 +54,11 @@ Your tank holds 150 seconds of air on the first dive, and less on every deeper d
 
 You can press H at any time for a hint. When your remaining air is getting tight for the trip home, H warns you to head back to the bell.
 
-A friendly whale circles somewhere on most dive sites. Swim within a few metres of it and it shares a breath of 25 extra seconds of air, once per dive. If your tank is still nearly full, it holds onto its gift so you can swing back later.
+A friendly whale circles somewhere on most dive sites. Swim within a few meters of it and it shares a breath of 25 extra seconds of air, once per dive. If your tank is still nearly full, it holds onto its gift so you can swing back later.
 
 ## Buoys and the bell
 
-The boat's bell hangs right where you started the dive. Swim back within a few metres of it to surface and bank your treasure.
+The boat's bell hangs right where you started the dive. Swim back within a few meters of it to surface and bank your treasure.
 
 Tab drops a marker buoy right where you are. You can keep up to 3 out at once, and dropping a fourth replaces the oldest. Use them to mark a rich wreck for later or lay a safe path home past the mines.
 
