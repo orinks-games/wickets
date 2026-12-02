@@ -44,6 +44,10 @@ pub const HOLD_S: f64 = 1.5;
 /// The least time between two turns, in seconds.
 pub const GAP_S: f64 = 18.0;
 
+/// The least time between two turns in the tutorial, whose steps are
+/// short: each step's mood still turns the song.
+pub const LESSON_GAP_S: f64 = 12.0;
+
 /// After this long without a turn, the song turns anyway, in the same
 /// mood: a new key and lead.
 pub const DRIFT_S: f64 = 30.0;
@@ -92,6 +96,8 @@ pub struct Director {
     since_turn: f64,
     /// The sector the song was in, to turn as a new one begins.
     sector: Option<usize>,
+    /// The least time between two mood turns.
+    gap: f64,
 }
 
 impl Director {
@@ -109,6 +115,16 @@ impl Director {
             pending: None,
             since_turn: 0.0,
             sector: None,
+            gap: GAP_S,
+        }
+    }
+
+    /// A director for the tutorial's song, started in the mood `shown`:
+    /// its turns may come [`LESSON_GAP_S`] apart.
+    pub fn lesson(shown: Bands) -> Director {
+        Director {
+            gap: LESSON_GAP_S,
+            ..Director::at(shown)
         }
     }
 
@@ -157,7 +173,7 @@ impl Director {
             _ => 0.0,
         };
         self.pending = Some((now, held));
-        if held >= HOLD_S && self.since_turn >= GAP_S {
+        if held >= HOLD_S && self.since_turn >= self.gap {
             return Some(self.turn_now(now));
         }
         None
@@ -249,7 +265,7 @@ impl LessonMusic {
                 .live()
                 .for_lesson();
             self.score.start_song(ctx, &cues::SCORE, now.mood(), Some(plan));
-            self.director = Director::at(now.bands);
+            self.director = Director::lesson(now.bands);
             self.step = step;
         }
         if step != self.step {
