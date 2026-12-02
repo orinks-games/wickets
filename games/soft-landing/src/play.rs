@@ -1055,7 +1055,11 @@ impl State<Parlor> for Descent {
     /// held still until they close.
     fn help_pressed(&mut self, ctx: &mut Ctx<Parlor>) {
         let help = self.help(ctx);
-        parlor_core::explain(ctx, help);
+        if self.flight.started() {
+            parlor_core::explain_holding(ctx, help);
+        } else {
+            parlor_core::explain(ctx, help);
+        }
     }
 }
 

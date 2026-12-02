@@ -7,6 +7,12 @@ and seasonal specials. You can drop in for a quick daily challenge, unwind
 with a calm round, or follow Story mode as the parlor wakes up through the
 day. Every game plays with a keyboard or controller.
 
+## Getting started
+
+Story picks a few games for you each part of the day, and it is the easiest
+place to start. Play holds every game. Each game starts with a short
+tutorial. Controls, the last topic, lists every key.
+
 ## Moving around on a touch screen
 
 Gestures work anywhere on the screen.
@@ -31,6 +37,10 @@ a screen. F1 reads help for wherever you are, and F2 stops speech right away.
 Pressing Escape in the lobby asks whether to quit, with the cursor starting
 on No so you never leave by accident. Every game's pause menu ends with Back
 to the lobby, keeping you inside the parlor.
+
+Help works in pages too. Press Enter to open a topic, Up and Down to move
+through its pages, Left and Right to switch topics, Enter to read the rest of
+the topic, and Escape to return to the topic list.
 
 ## Continue
 
@@ -66,6 +76,19 @@ categories, so you can launch it whenever you like. Lamplighter opens on
 opening night, and The Echo opens in act 4 once every lamp is lit. Story
 games do not have lamps of their own in the Long Hall.
 
+## Happening today
+
+Happening today sits right below Play in the lobby and shows how many game
+events are live. Inside, you find every game event on today, the story's
+Happening, and your daily, weekly, and monthly challenge progress in one
+list.
+
+Press Enter on a game event to open that game's title screen, Enter on the
+story row to jump straight to the Happening in Story mode, or Enter on a
+challenge row to open that period's list. On a quiet day with no events, the
+top row names which game has the next one and when. In the lobby, H moves
+between Happening today and Help.
+
 ## Challenges
 
 Every game offers a daily, weekly, and monthly challenge with the same setup
@@ -78,6 +101,55 @@ the first of the month.
 A challenge counts once the run ends. If you leave from the pause menu, the
 run does not count and you can try again. Challenge runs never overwrite your
 regular best scores.
+
+## Holidays and events
+
+Wicket's follows the real calendar. Seasonal games build up in the days
+leading to their holiday and run a special event on the day itself. Other
+games hold events for full moons, meteor showers, Friday the 13th, and
+occasions like king tides in Tide Pools. When the lobby opens, it announces
+what is on today, Happening today lists everything in one place, and F1 on
+any game describes its event.
+
+Holidays run from the day before through the day after so players in every
+time zone get the full window. Wicket's checks an internet time server for
+the date, so changing your system clock does not unlock events early. When
+you are offline, it falls back to your computer's clock.
+
+## Holiday specials
+
+Holiday specials appear in Seasonal games around their holiday and stay for
+two extra weeks so you have time to catch up. Start playing one, even in
+practice mode, and its regular game stays in your collection all year. You do
+not need a star or a high score, and earlier play counts too.
+
+Discovering a new holiday special requires checking the date online. If you
+are offline, Seasonal games shows a Check for holiday specials row so you can
+try again later. Specials you have already played still open offline.
+
+Once its season wraps up, any special you kept moves to its usual category,
+while its holiday finale still follows the calendar. Specials you have not
+played stay hidden until their next season. Press F1 on a listed game to see
+what you can keep.
+
+## Story and event games
+
+Story and event games, under Games in the lobby's Settings, choose which
+categories and games appear in Story mode and daily events. Use Left and
+Right on a category to toggle the whole group, or press Enter to open it and
+toggle individual games.
+
+Turning a game off removes it from story sittings, the Long Hall's lamps,
+Happening today, and the lobby's event announcement. You can still play it
+and its event modes anytime from Play. Everything starts turned on, and at
+least one game stays on.
+
+## Stories, tutorials and results
+
+Stories, tutorials, and results read one page at a time, and the game's clock
+pauses while you read. Press Enter to move on, Up and Down to step back or
+forward a page, R to repeat the current page, and Escape to skip to the end.
+On a results menu, S repeats the summary.
 
 ## Soundtrack
 
@@ -110,61 +182,6 @@ Once you have unlocked every track in an album, Export album saves the whole
 set as sound files. Shift and Enter on a single track exports that track
 alone. Files go into the Music folder inside your Wicket's folder, sorted by
 album name, and Escape cancels an export partway.
-
-## Holidays and events
-
-Wicket's follows the real calendar. Seasonal games build up in the days
-leading to their holiday and run a special event on the day itself. Other
-games hold events for full moons, meteor showers, Friday the 13th, and
-occasions like king tides in Tide Pools. When the lobby opens, it announces
-what is on today, Happening today lists everything in one place, and F1 on
-any game describes its event.
-
-Holidays run from the day before through the day after so players in every
-time zone get the full window. Wicket's checks an internet time server for
-the date, so changing your system clock does not unlock events early. When
-you are offline, it falls back to your computer's clock.
-
-## Holiday specials
-
-Holiday specials appear in Seasonal games around their holiday and stay for
-two extra weeks so you have time to catch up. Start playing one, even in
-practice mode, and its regular game stays in your collection all year. You do
-not need a star or a high score, and earlier play counts too.
-
-Discovering a new holiday special requires checking the date online. If you
-are offline, Seasonal games shows a Check for holiday specials row so you can
-try again later. Specials you have already played still open offline.
-
-Once its season wraps up, any special you kept moves to its usual category,
-while its holiday finale still follows the calendar. Specials you have not
-played stay hidden until their next season. Press F1 on a listed game to see
-what you can keep.
-
-## Happening today
-
-Happening today sits right below Play in the lobby and shows how many game
-events are live. Inside, you find every game event on today, the story's
-Happening, and your daily, weekly, and monthly challenge progress in one
-list.
-
-Press Enter on a game event to open that game's title screen, Enter on the
-story row to jump straight to the Happening in Story mode, or Enter on a
-challenge row to open that period's list. On a quiet day with no events, the
-top row names which game has the next one and when. In the lobby, H moves
-between Happening today and Help.
-
-## Story and event games
-
-Story and event games, under Games in the lobby's Settings, choose which
-categories and games appear in Story mode and daily events. Use Left and
-Right on a category to toggle the whole group, or press Enter to open it and
-toggle individual games.
-
-Turning a game off removes it from story sittings, the Long Hall's lamps,
-Happening today, and the lobby's event announcement. You can still play it
-and its event modes anytime from Play. Everything starts turned on, and at
-least one game stays on.
 
 ## Speech voice
 
@@ -207,17 +224,6 @@ launch whether to send a report. Yes opens the form with that run's log.
 Don't ask again turns the prompt off, and you can turn it back on anytime in
 Settings.
 
-## Stories, tutorials and results
-
-Stories, tutorials, and results read one page at a time, and the game's clock
-pauses while you read. Press Enter to move on, Up and Down to step back or
-forward a page, R to repeat the current page, and Escape to skip to the end.
-On a results menu, S repeats the summary.
-
-Help works in pages too. Press Enter to open a topic, Up and Down to move
-through its pages, Left and Right to switch topics, Enter to read the rest of
-the topic, and Escape to return to the topic list.
-
 ## Sounds
 
 The game's sounds are made with genny. You can replace any sound by placing
@@ -259,6 +265,10 @@ Tab: second action.
 S: report your status, such as score and lives.
 R: repeat the last prompt or pattern.
 H: ask for a hint, when the game offers one.
+Escape: pause, or go back a screen.
+F1: help for this screen.
+F2: stop speech.
+Press S again for more status.
 
 Some games add a few extra keys of their own, listed in each game's help.
 

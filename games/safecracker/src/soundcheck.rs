@@ -31,7 +31,7 @@ impl SoundCheck {
     pub fn new() -> Self {
         SoundCheck {
             menu: MenuCore::new("Sound check")
-                .with_intro_help("Up and Down choose a sound, Enter plays it, Escape goes back."),
+                .with_intro_help("Up and Down choose a sound, Enter plays it, F1 explains it, Escape goes back."),
             playing: Vec::new(),
         }
     }
@@ -87,7 +87,8 @@ impl Menu for SoundCheck {
                 let b = sound::play(ctx, sound::CLUNK);
                 s.hear(ctx, &[a, b]);
             })
-            .select_sound(None),
+            .select_sound(None)
+            .help("Dial click together with the tumbler dropping into place on the right number."),
         );
         items.push(
             MenuItem::new("Quiet clunk", |s: &mut Self, ctx: &mut Ctx<Parlor>| {
@@ -95,7 +96,8 @@ impl Menu for SoundCheck {
                 let a = sound::play_vol(ctx, sound::CLUNK, safe_spec(SAFES).clunk);
                 s.hear(ctx, &[a]);
             })
-            .select_sound(None),
+            .select_sound(None)
+            .help("The quieter tumbler drop on the hardest safes."),
         );
         for (key, meaning) in sound::catalog() {
             items.push(
@@ -116,7 +118,8 @@ impl Menu for SoundCheck {
                         s.hear(ctx, &[a]);
                     },
                 )
-                .select_sound(None),
+                .select_sound(None)
+                .help(meaning),
             );
         }
         items.push(MenuItem::new(

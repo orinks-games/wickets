@@ -495,11 +495,23 @@ impl State<Parlor> for NightScreen {
         if event.is_repeat() && !stepping {
             return;
         }
+        let coarse = matches!(event, InputEvent::KeyDown { mods, .. } if mods.shift);
+        let step_dir = |night: &mut Night, dir: Dir| {
+            if coarse {
+                let mut cues = Vec::new();
+                for _ in 0..6 {
+                    cues = night.step(dir);
+                }
+                cues
+            } else {
+                night.step(dir)
+            }
+        };
         let cues = match action {
-            Some(ParlorAction::Left) => self.night.step(Dir::Left),
-            Some(ParlorAction::Right) => self.night.step(Dir::Right),
-            Some(ParlorAction::Up) => self.night.step(Dir::Up),
-            Some(ParlorAction::Down) => self.night.step(Dir::Down),
+            Some(ParlorAction::Left) => step_dir(&mut self.night, Dir::Left),
+            Some(ParlorAction::Right) => step_dir(&mut self.night, Dir::Right),
+            Some(ParlorAction::Up) => step_dir(&mut self.night, Dir::Up),
+            Some(ParlorAction::Down) => step_dir(&mut self.night, Dir::Down),
             Some(ParlorAction::Primary) => self.night.primary(),
             Some(ParlorAction::Secondary) => self.night.toggle_guide(),
             Some(ParlorAction::Hint) => self.night.hint(),

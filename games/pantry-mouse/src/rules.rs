@@ -1192,14 +1192,11 @@ pub fn ways_words(dirs: &[Dir]) -> String {
     }
 }
 
-/// Seconds, in words: "3 seconds", "1.5 seconds", "1 second".
+/// Whole seconds, in words: "3 seconds", "2 seconds", "1 second".
 pub fn seconds_words(ms: u32) -> String {
-    let tenths = ms.div_ceil(100);
-    let (whole, part) = (tenths / 10, tenths % 10);
-    match (whole, part) {
-        (1, 0) => "1 second".to_string(),
-        (w, 0) => format!("{w} seconds"),
-        (w, p) => format!("{w}.{p} seconds"),
+    match ms.div_ceil(1000).max(1) {
+        1 => "1 second".to_string(),
+        w => format!("{w} seconds"),
     }
 }
 

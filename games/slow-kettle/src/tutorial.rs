@@ -86,8 +86,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         format!(
             "{} puts the kettle on. It rumbles as it warms, then hisses from about {}. Sencha wants water around {}, before the whistle: press {p} again to pour then. {} checks the temperature.",
             sentence_start(&p),
-            degrees(80.0),
-            degrees(sencha.heat as f64),
+            parlor_core::units::degrees(80.0),
+            parlor_core::units::degrees(sencha.heat as f64),
             sentence_start(&s)
         ),
         move |ctx, a| {
@@ -95,8 +95,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             let heating = b.song.playing();
             match a {
                 ParlorAction::Status => Reply::say(format!(
-                    "{} degrees, {}.",
-                    b.service.kettle.degrees(),
+                    "{}, {}.",
+                    b.service.kettle.temp_words(),
                     b.service.kettle.stage().words()
                 )),
                 ParlorAction::Primary if !heating => {
@@ -112,7 +112,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                     ctx.rumble(hearken::rumble::Effect::bump(0.2));
                     b.song.stop(ctx);
                     let heat = b.service.pour();
-                    let deg = degrees(heat);
+                    let deg = parlor_core::units::degrees(heat);
                     let want = sencha.heat as f64;
                     if (heat - want).abs() <= NEAR {
                         // Close enough to go on, but only a near pour is right.
@@ -258,9 +258,4 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     .step(steep)
     .step(hint)
     .on_exit(move |ctx| b.borrow_mut().song.stop(ctx))
-}
-
-/// "75 degrees": the lesson speaks Celsius, like the rest of the game.
-fn degrees(d: f64) -> String {
-    format!("{} degrees", d.round() as i64)
 }

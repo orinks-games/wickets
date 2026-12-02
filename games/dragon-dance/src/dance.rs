@@ -19,6 +19,10 @@ use crate::{HELP, ID, TITLE_NAME};
 /// The play screen's `State::name`.
 pub const DANCE_NAME: &str = "dragon_dance_street";
 
+/// How loud a cheer or clap is when it lands with a gong, so the gong
+/// strike stays the loudest sound at its moment.
+const GONG_CROWD: f32 = 0.4;
+
 /// What is being danced.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mode {
@@ -116,6 +120,9 @@ pub struct DanceScreen {
     pub steps: u32,
     /// A shop's cheer has been said in words; later cheers are sound only.
     cheer_said: bool,
+    /// A gong strikes on the beat being handled: it stands in for that
+    /// beat's drum, and the crowd steps back so the gong is heard.
+    gong_now: bool,
 }
 
 impl DanceScreen {
@@ -125,6 +132,7 @@ impl DanceScreen {
             lesson: false,
             steps: 0,
             cheer_said: false,
+            gong_now: false,
             dance: Dance::new(launch.mode.street(), launch.seed),
             launch,
             challenge: None,
@@ -375,6 +383,25 @@ impl DanceScreen {
         sound::listen_from(ctx, self.dance.lane, lanes);
     }
 
+    /// Handles the dance's new events, noting first whether a gong
+    /// strikes among them.
+    fn on_events(&mut self, ctx: &mut Ctx<Parlor>) {
+        let events = self.dance.take_events();
+        self.gong_now = events.iter().any(|e| matches!(e, Event::Gong { .. }));
+        for e in events {
+            self.on_event(ctx, e);
+        }
+        self.gong_now = false;
+    }
+
+    /// Plays a crowd sound by a shop, stepped back under a gong.
+    fn crowd_at(&mut self, ctx: &mut Ctx<Parlor>, key: &str, pos: hearken::Vec3) {
+        let s = sound::play_at(ctx, key, pos);
+        if self.gong_now {
+            ctx.audio.set_volume(s, GONG_CROWD);
+        }
+    }
+
     fn on_event(&mut self, ctx: &mut Ctx<Parlor>, event: Event) {
         let lanes = self.lanes();
         match event {
@@ -396,7 +423,11 @@ impl DanceScreen {
                 }
             }
             Event::Beat { beat, down } => {
-                sound::play(ctx, if down { sound::DRUM_DOWN } else { sound::DRUM });
+                // On a gong's beat the gong is the beat, so its strike is
+                // heard clear of the drum.
+                if !self.gong_now {
+                    sound::play(ctx, if down { sound::DRUM_DOWN } else { sound::DRUM });
+                }
                 if self.dance.run_up && beat % 2 == 1 {
                     ctx.audio.play(sound::LION, Bus::EFFECTS);
                     ctx.rumble(hearken::rumble::Effect::bump(0.4));
@@ -577,10 +608,10 @@ impl DanceScreen {
                 side, name, cheer, ..
             } => {
                 let pos = shop_pos(side == rules::Side::Left, lanes);
-                sound::play_at(ctx, if cheer { sound::CHEER } else { sound::CLAP }, pos);
+                self.crowd_at(ctx, if cheer { sound::CHEER } else { sound::CLAP }, pos);
                 ctx.rumble(hearken::rumble::Effect::tap());
                 if self.dance.run_up {
-                    sound::play_at(ctx, sound::LANTERNS_UP, pos);
+                    self.crowd_at(ctx, sound::LANTERNS_UP, pos);
                     ctx.rumble(hearken::rumble::Effect::sweep_right());
                 }
                 if self.callouts && cheer && !self.cheer_said {
@@ -598,7 +629,10 @@ impl DanceScreen {
                 }
             }
             Event::Combo { combo, bonus } => {
-                sound::play(ctx, sound::COMBO);
+                let s = sound::play(ctx, sound::COMBO);
+                if self.gong_now {
+                    ctx.audio.set_volume(s, GONG_CROWD);
+                }
                 ctx.rumble(hearken::rumble::Effect::bump(0.4));
                 self.tell_queued(ctx, format!("Combo {combo}, {bonus} points."));
             }
@@ -959,9 +993,7 @@ impl State<Parlor> for DanceScreen {
             }
             Some(ParlorAction::Primary) => {
                 self.dance.rear_late(reported_late(event));
-                for e in self.dance.take_events() {
-                    self.on_event(ctx, e);
-                }
+                self.on_events(ctx);
             }
             Some(ParlorAction::Secondary) => {
                 sound::play_at(ctx, sound::PEARL_MOVE, pearl_pos(self.dance.pearl, lanes));
@@ -1008,9 +1040,7 @@ impl State<Parlor> for DanceScreen {
             0.0
         };
         self.dance.update(dt);
-        for e in self.dance.take_events() {
-            self.on_event(ctx, e);
-        }
+        self.on_events(ctx);
         if self.dance.finished && self.lesson {
             self.dance = Dance::new(self.dance.street, self.launch.seed);
             ctx.say("Back to the start of the street.");

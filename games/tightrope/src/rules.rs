@@ -1420,10 +1420,10 @@ impl Run {
             self.notes.push(Note::Music(cues::MUSIC_CROSSED));
         }
         let clean_text = if clean > 0 { " No falls." } else { "" };
+        let secs = plural(self.t.round() as u32, "second");
         self.say(format!(
-            "Across. You step onto {}. {:.1} seconds, par {:.0}.{clean_text} Bonus {bonus}. Score {}.",
+            "Across. You step onto {}. {secs}, par {:.0}.{clean_text} Bonus {bonus}. Score {}.",
             level.to,
-            self.t,
             level.par(),
             self.score
         ));
@@ -1545,6 +1545,13 @@ impl Run {
             };
             if g.blowing() {
                 return format!("Wind pushing you {}: press {into}.", g.side.other().name());
+            }
+            if self.crouched {
+                return format!(
+                    "Crouching. Wind {} in {}. Hold steady or lean into it with {into}.",
+                    g.side.from_words(),
+                    plural(g.warn_left.ceil() as u32, "second"),
+                );
             }
             return format!(
                 "Wind {} in {}. Lean into it with {into}, or crouch with {}.",

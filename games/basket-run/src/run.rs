@@ -1170,7 +1170,11 @@ impl State<Parlor> for RunScreen {
     /// held still until they close.
     fn help_pressed(&mut self, ctx: &mut Ctx<Parlor>) {
         let help = self.help(ctx);
-        parlor_core::explain(ctx, help);
+        if self.run.phase == Phase::Playing {
+            parlor_core::explain_holding(ctx, help);
+        } else {
+            parlor_core::explain(ctx, help);
+        }
     }
 }
 
@@ -1186,7 +1190,7 @@ pub struct PlayPage {
 impl PlayPage {
     pub fn new(text: impl Into<String>) -> PlayPage {
         PlayPage {
-            inner: Pages::new([text.into()]),
+            inner: Pages::new([text.into()]).holding(),
         }
     }
 }
@@ -1198,6 +1202,10 @@ impl State<Parlor> for PlayPage {
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
         self.inner.enter(ctx);
+    }
+
+    fn exit(&mut self, ctx: &mut Ctx<Parlor>) {
+        self.inner.exit(ctx);
     }
 
     fn resume(&mut self, ctx: &mut Ctx<Parlor>) {

@@ -28,6 +28,7 @@ fn rail() -> Headless<Parlor> {
     h.app.ctx.game.today = Some(TODAY);
     h.app.ctx.set_uses_touch(true);
     Profile {
+        met: neon_rail::rules::all_met(),
         tutorial_complete: true,
         runs_completed: 1,
         ..Profile::default()

@@ -166,18 +166,32 @@ impl TitleGame for Belfry {
                 .help(help)
             })
             .collect();
-        let mut rows = vec![
-            MenuItem::new(
-                format!("{}, Village", labels::PLAY),
-                |_s: &mut Title, ctx: &mut Ctx<Parlor>| briefing::open(ctx, Mode::Village),
-            )
-            .help(village),
-            MenuItem::new(
-                format!("{}, the easier peal", Mode::Plain.name()),
-                |_s: &mut Title, ctx: &mut Ctx<Parlor>| briefing::open(ctx, Mode::Plain),
-            )
-            .help(plain),
-        ];
+        let village = MenuItem::new(
+            format!("{}, Village", labels::PLAY),
+            |_s: &mut Title, ctx: &mut Ctx<Parlor>| briefing::open(ctx, Mode::Village),
+        )
+        .help(village);
+        // Until a Plain peal is solved, Play starts the easier peal, as the
+        // tutorial suggests.
+        let mut rows = if Progress::load(ctx).board(Mode::Plain).solved == 0 {
+            vec![
+                MenuItem::new(
+                    format!("{}, {}, the easier peal", labels::PLAY, Mode::Plain.name()),
+                    |_s: &mut Title, ctx: &mut Ctx<Parlor>| briefing::open(ctx, Mode::Plain),
+                )
+                .help(plain),
+                village,
+            ]
+        } else {
+            vec![
+                village,
+                MenuItem::new(
+                    format!("{}, the easier peal", Mode::Plain.name()),
+                    |_s: &mut Title, ctx: &mut Ctx<Parlor>| briefing::open(ctx, Mode::Plain),
+                )
+                .help(plain),
+            ]
+        };
         rows.extend(events);
         if !events::PRACTICE.is_open(today) {
             // Closed today: the row keeps its place and says when it opens.

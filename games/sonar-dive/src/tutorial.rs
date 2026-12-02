@@ -1,4 +1,5 @@
-//! The tutorial: one chest on a practice dive, found by sonar and taken.
+//! The tutorial: on a practice dive, one chest found by sonar and taken,
+//! then one wreck salvaged.
 
 use hearken::text::sentence_start;
 use hearken::Ctx;
@@ -16,6 +17,9 @@ pub const CHEST: V2 = V2 { x: 14.0, y: 0.0 };
 /// Where the mine lies: south of the chest, beyond ticking range of the
 /// way out and the way back.
 pub const MINE: V2 = V2 { x: 14.0, y: -18.0 };
+/// Where the wreck lies: north of the chest, so the mine is south of a
+/// sub that has just salvaged it.
+pub const WRECK: V2 = V2 { x: 14.0, y: 16.0 };
 
 /// A practice dive with one chest, east of the bell.
 pub fn sea() -> Live<DiveScreen> {
@@ -90,6 +94,32 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Left, ParlorAction::Right]);
 
+    // The wreck arrives with its step, so the first pings answer with the
+    // chest alone.
+    let site = sea.clone();
+    let wreck = sea
+        .step(
+            "Ping to find a wreck: it echoes back with a hollow metal clang. Swim to it, slow to all stop, and hold still while the grab arm works.",
+            |s: &DiveScreen, _| {
+                // The dive says what the wreck gave, so the step adds nothing.
+                dive(s)?
+                    .objects
+                    .iter()
+                    .any(|o| o.kind == Kind::Wreck && o.loot == 0)
+                    .then(String::new)
+            },
+        )
+        .start(move |_| {
+            site.with_mut(|s| {
+                let Some(exp) = s.expedition_mut() else {
+                    return;
+                };
+                if !exp.dive.objects.iter().any(|o| o.kind == Kind::Wreck) {
+                    exp.dive.place(Kind::Wreck, WRECK, 150);
+                }
+            })
+        });
+
     let mut since = None;
     let mine = sea.step(
         "A mine is south of you. It echoes with a harsh buzzing ring, and ticks faster as you get close. Ping to find it.",
@@ -105,7 +135,9 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
             (heard && d.returns.iter().any(|r| r.kind == Kind::Mine))
                 .then(|| "That harsh buzzing ring was the mine. Steer around mines.".to_string())
         },
-    );
+    )
+    // After what the wreck gave, which the dive is saying.
+    .after_screen();
 
     let bell = sea.step(
         format!(
@@ -153,6 +185,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
     .step(ping)
     .step(turn)
     .step(swim)
+    .step(wreck)
     .step(mine)
     .step(bell)
 }

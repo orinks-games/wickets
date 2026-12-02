@@ -16,7 +16,8 @@ type Open = fn(Date) -> bool;
 const SEASONS: &[(&str, Open)] = &[];
 
 /// The update stages a mark can name, as `channel::shows` opens them.
-const STAGES: [(&str, crate::channel::Stage); 2] = [
+const STAGES: [(&str, crate::channel::Stage); 3] = [
+    ("testers", crate::channel::Stage::Testers),
     ("alpha", crate::channel::Stage::Alpha),
     ("beta", crate::channel::Stage::Beta),
 ];

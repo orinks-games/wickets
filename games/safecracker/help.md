@@ -24,9 +24,9 @@ If the tumbler drops during a spin of ten, the secret number is somewhere in the
 
 ## Finding a wheel's number
 
-Every safe has between two and five wheels, and each wheel has its own secret number. Turn the dial and pay attention to the tumbler-clunk cue, which marks the right number right after the dial click. When you land on it, Space sets the wheel and moves you to the next one.
+Every safe has between two and five wheels, and each wheel has its own secret number. Turn the dial until the tumbler drops into place right after the dial click. When you land on it, Space sets the wheel and moves you to the next one.
 
-If the tumbler drops during a spin of ten, the secret number is somewhere in the ten numbers you just passed. Step back one number at a time until it drops again, then set it. Under the direction rule, from the jeweller's safe on, spin back ten instead and step forward in the required direction.
+If the tumbler drops during a spin of ten, the secret number is either the number you landed on or one of the nine you just passed. Step back one number at a time until it drops again, then set it. Under the direction rule, from the jeweller's safe on, spin back ten instead and step forward in the required direction.
 
 ## Wrong sets and strikes
 
@@ -46,7 +46,7 @@ From the hotel strongbox on, pipes knock and floors creak off to your left and r
 
 ## False gates
 
-From the pawnbroker's safe on, wheels include false gates at wrong numbers. Ignore the false-gate cue and only set the wheel on the real tumbler-clunk cue. If you want to get used to telling them apart, Sound check plays both cues.
+From the pawnbroker's safe on, wheels include false gates at wrong numbers. Ignore a false gate and only set the wheel when the real tumbler drops into place. If you want to get used to telling them apart, Sound check plays both cues.
 
 ## The direction rule on a touch screen
 

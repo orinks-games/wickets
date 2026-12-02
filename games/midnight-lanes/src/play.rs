@@ -144,7 +144,7 @@ impl Bowl {
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
         format!(
-            "{} and {} step one board left or right. {} turns the aim right and {} turns it left. {} starts the swing, and again lets go at the top of the swing. {} speaks the frame, pins and your line, twice for the score, {} repeats the last result, {} suggests a line, and {}.",
+            "{} and {} step one board left or right. {} turns the aim right and {} turns it left. {} starts the swing, and pressing it again throws the ball at the top of the swing. {} speaks the frame, pins and your line, twice for the score, {} repeats the last result, {} suggests a line, and {}.",
             sentence_start(&k(ParlorAction::Left)),
             k(ParlorAction::Right),
             sentence_start(&k(ParlorAction::Up)),
@@ -370,7 +370,7 @@ impl Bowl {
                         Busy::Rolling => "The ball is rolling.".to_string(),
                         Busy::Sweeping => "Ball returning.".to_string(),
                         Busy::Swinging => format!(
-                            "Mid swing. {} lets go.",
+                            "Mid swing. {} throws the ball.",
                             sentence_start(&Self::key(ctx, ParlorAction::Primary))
                         ),
                         Busy::Over => "The last ball is bowled.".to_string(),
@@ -760,7 +760,7 @@ impl State<Parlor> for Bowl {
             self.rack_line()
         } else if s.swing_time().is_some() {
             format!(
-                "Mid swing. {} lets go at the top of the swing.",
+                "Mid swing. {} throws the ball at the top of the swing.",
                 sentence_start(&Self::key(ctx, ParlorAction::Primary))
             )
         } else {

@@ -567,3 +567,27 @@ fn a_stable_copy_shows_the_briefing() {
     assert!(row);
     assert_eq!(top, parlor_core::briefing::NAME);
 }
+
+#[test]
+fn a_gong_strikes_clear_of_the_drum() {
+    let mut h = dance(Mode::Street(1));
+    let mut gongs = 0;
+    let mut drums = 0;
+    for _ in 0..(120 * 60) {
+        h.clear();
+        h.frame(1.0 / 60.0);
+        if played(&h, sound::DRUM) || played(&h, sound::DRUM_DOWN) {
+            drums += 1;
+        }
+        if played(&h, sound::GONG) {
+            gongs += 1;
+            assert!(!played(&h, sound::DRUM), "{:?}", h.played());
+            assert!(!played(&h, sound::DRUM_DOWN), "{:?}", h.played());
+            if gongs == 3 {
+                break;
+            }
+        }
+    }
+    assert_eq!(gongs, 3);
+    assert!(drums > 8, "the drums still beat between gongs");
+}

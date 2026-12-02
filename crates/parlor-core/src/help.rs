@@ -273,6 +273,9 @@ impl Menu for Help {
     }
 }
 
+/// Said with the first topic of a session that has more than one page.
+pub const PAGING: &str = "Down for the next page, Enter for the rest.";
+
 /// One topic, a page at a time.
 pub struct Reader {
     topics: Rc<Vec<Topic>>,
@@ -310,6 +313,11 @@ impl Reader {
         let topic = self.current();
         let count = match topic.pages.len() {
             0 | 1 => String::new(),
+            n if !ctx.game.help_paging_told => {
+                // The first long topic of a session says how to page.
+                ctx.game.help_paging_told = true;
+                format!(" {n} pages. {PAGING}")
+            }
             n => format!(" {n} pages."),
         };
         let heading = if numbered {
@@ -366,12 +374,22 @@ impl State<Parlor> for Reader {
         let last = self.current().pages.len().saturating_sub(1);
         match key {
             Key::Down => {
-                self.page = (self.page + 1).min(last);
-                self.speak_page(ctx);
+                if self.page >= last {
+                    ctx.play_ui(UiSound::Back);
+                    ctx.say(self.page_text());
+                } else {
+                    self.page += 1;
+                    self.speak_page(ctx);
+                }
             }
             Key::Up => {
-                self.page = self.page.saturating_sub(1);
-                self.speak_page(ctx);
+                if self.page == 0 {
+                    ctx.play_ui(UiSound::Back);
+                    ctx.say(self.page_text());
+                } else {
+                    self.page -= 1;
+                    self.speak_page(ctx);
+                }
             }
             Key::Home => {
                 self.page = 0;
@@ -515,7 +533,7 @@ mod tests {
         let said = heard(&mut h).join(" | ");
         assert_eq!(
             said,
-            "Moving. 2 pages. | The arrows move you. Hold one to keep going."
+            "Moving. 2 pages. Down for the next page, Enter for the rest. | The arrows move you. Hold one to keep going."
         );
         h.press(Key::Down);
         assert_eq!(heard(&mut h).join(" | "), "Walls thud.");

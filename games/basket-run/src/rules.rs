@@ -1476,11 +1476,11 @@ impl Run {
         falling.sort_by(|a, b| a.left.total_cmp(&b.left));
         for f in falling.iter().take(2) {
             first.push(format!(
-                "{} in lane {}, {}, lands in {:.1} seconds.",
+                "{} in lane {}, {}, lands {}.",
                 hearken::text::sentence_start(f.kind.name()),
                 f.lane + 1,
                 self.relative(f.lane),
-                f.left.max(0.0)
+                soon_words(f.left)
             ));
         }
         let mut round = Vec::new();
@@ -1538,9 +1538,9 @@ impl Run {
         if let (Some(egg), Some(h)) = (first_here, hazard_here) {
             if egg.kind.is_egg() && !self.basket_full() {
                 return format!(
-                    "Stay here: {} lands in your lane in {:.1} seconds. Then step aside: {} follows it.",
+                    "Stay here: {} lands in your lane {}. Then step aside: {} follows it.",
                     egg.kind.with_article(),
-                    egg.left.max(0.0),
+                    soon_words(egg.left),
                     h.kind.with_article()
                 );
             }
@@ -1578,9 +1578,9 @@ impl Run {
                 n => format!("Step {n} lanes {way}, to lane {}.", to + 1),
             };
             return format!(
-                "{} is coming down in your lane in {:.1} seconds. {step}",
+                "{} is coming down in your lane {}. {step}",
                 hearken::text::sentence_start(f.kind.with_article()),
-                f.left.max(0.0)
+                soon_words(f.left)
             );
         }
         let cart = self.cart_lane();
@@ -1598,18 +1598,18 @@ impl Run {
         if let Some(f) = falling.iter().find(|f| f.kind.is_egg()) {
             if f.lane == self.lane {
                 return format!(
-                    "Stay here: {} lands in your lane in {:.1} seconds.",
+                    "Stay here: {} lands in your lane {}.",
                     f.kind.with_article(),
-                    f.left.max(0.0)
+                    soon_words(f.left)
                 );
             }
             let way = if f.lane > self.lane { "right" } else { "left" };
             return format!(
-                "Move {way}: {} lands in lane {}, {}, in {:.1} seconds.",
+                "Move {way}: {} lands in lane {}, {}, {}.",
                 f.kind.with_article(),
                 f.lane + 1,
                 self.relative(f.lane),
-                f.left.max(0.0)
+                soon_words(f.left)
             );
         }
         if !self.basket.is_empty() && !self.at_cart() {
@@ -1649,5 +1649,17 @@ pub fn eggs_phrase(n: usize) -> String {
         "1 egg".to_string()
     } else {
         format!("{n} eggs")
+    }
+}
+
+/// "right away", "in 1 second", "in 3 seconds".
+fn soon_words(left: f64) -> String {
+    if left <= 0.5 {
+        "right away".to_string()
+    } else {
+        match left.round().max(1.0) as u32 {
+            1 => "in 1 second".to_string(),
+            n => format!("in {n} seconds"),
+        }
     }
 }

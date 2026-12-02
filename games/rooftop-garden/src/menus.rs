@@ -455,7 +455,7 @@ impl SoundCheck {
     pub fn new() -> SoundCheck {
         SoundCheck {
             menu: MenuCore::new(labels::SOUND_CHECK).with_intro_help(
-                "Up and Down move through the sounds you need in play. Enter plays the selected sound. Escape goes back.",
+                "Up and Down move through the sounds you need in play. Enter plays the selected sound. F1 explains it. Escape goes back.",
             ),
             preview: Preview::None,
         }

@@ -12,6 +12,7 @@ pub mod challenge;
 pub mod cues;
 pub mod events;
 pub mod menus;
+pub mod music;
 pub mod profile;
 pub mod rules;
 pub mod screens;

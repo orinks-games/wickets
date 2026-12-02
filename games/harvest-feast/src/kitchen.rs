@@ -876,8 +876,9 @@ impl State<Parlor> for Kitchen {
             Some(ParlorAction::Primary) => match self.phase {
                 Phase::Ready => self.begin(ctx),
                 // Lesson speech holds the meal clock; ignore Space so early
-                // presses do not stack fumbles over the prompt.
-                _ if self.hold > 0.0 => {}
+                // presses do not stack fumbles over the prompt. The lesson
+                // never fumbles, so there it says the dish is not called.
+                _ if self.hold > 0.0 && !self.lesson => {}
                 _ => self.act(ctx),
             },
             Some(ParlorAction::Left) => self.step_focus(ctx, -1),

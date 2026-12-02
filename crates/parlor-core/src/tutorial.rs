@@ -200,7 +200,10 @@ impl Step {
     }
 
     /// Runs as the step begins, and again when the player asks to hear it
-    /// again: play the sound the step is about.
+    /// again: play the sound the step is about. In a drill it runs once
+    /// the step's line has been spoken, or at the player's first key if
+    /// that comes sooner, so the sound is heard after the words about it.
+    /// On a live step it runs at once, to set the screen up.
     pub fn start(mut self, f: impl FnMut(&mut Ctx<Parlor>) + 'static) -> Step {
         self.on_start = Some(Box::new(f));
         self
@@ -495,9 +498,25 @@ impl<S: State<Parlor> + 'static> Live<S> {
     }
 }
 
+/// The longest a drill's own sound waits for its step's line, in seconds:
+/// as long as Hearken's own speech hold lasts (`hearken::SpeechHold`).
+pub const START_WAIT_S: f64 = 20.0;
+
+/// What [`Lesson::every_frame`] runs: the step the player is on, and the
+/// frame's time.
+type OnFrame = Box<dyn FnMut(&mut Ctx<Parlor>, usize, f64)>;
+
+/// How long a drill's own sound waits to learn whether the voice says when
+/// it stops speaking (`Ctx::speech_reports`), in seconds. A voice that can
+/// answers within a tenth of a second. One that can't (JAWS, NVDA before
+/// 2026.3) would leave the wait to Hearken's estimate of the line, which
+/// is too long at a fast speech rate, so the sound plays then instead.
+pub const REPORT_WAIT_S: f64 = 0.3;
+
 /// A game's interactive tutorial. See the module docs.
 pub struct Lesson {
     id: &'static str,
+    frame: Option<OnFrame>,
     name: String,
     lead: Option<String>,
     intro: String,
@@ -508,6 +527,13 @@ pub struct Lesson {
     /// The opening line is still playing: the live game waits for it, so
     /// nothing the game says cuts it off. A key ends the wait.
     opening: bool,
+    /// A drill's own sound ([`Step::start`]) has yet to play: it waits for
+    /// the step's line, so the player hears what to do and then the sound,
+    /// not the sound under the words. A key ends the wait.
+    start_due: bool,
+    /// How long the sound has waited, so a voice that never reports it is
+    /// done cannot hold the step for good.
+    waited_s: f64,
     done: Option<Done>,
     cleanup: Option<Done>,
     /// Every step is done and the closing line said: Enter goes on.
@@ -521,6 +547,7 @@ impl Lesson {
     pub fn new(id: &'static str, name: &str, intro: impl Into<String>) -> Lesson {
         Lesson {
             id,
+            frame: None,
             name: name.to_string(),
             lead: None,
             intro: intro.into(),
@@ -529,6 +556,8 @@ impl Lesson {
             at: 0,
             begun: false,
             opening: false,
+            start_due: false,
+            waited_s: 0.0,
             done: None,
             cleanup: None,
             closed: None,
@@ -537,6 +566,15 @@ impl Lesson {
 
     pub fn step(mut self, step: Step) -> Lesson {
         self.steps.push(step);
+        self
+    }
+
+    /// Runs every frame the lesson is open, from its opening line to its
+    /// last, with the step the player is on ([`Lesson::len`] once every
+    /// step is done) and the frame's time: for what lasts longer than a
+    /// step, such as the lesson's own music. [`Lesson::on_exit`] stops it.
+    pub fn every_frame(mut self, f: impl FnMut(&mut Ctx<Parlor>, usize, f64) + 'static) -> Lesson {
+        self.frame = Some(Box::new(f));
         self
     }
 
@@ -588,14 +626,39 @@ impl Lesson {
         self.steps.iter().map(Step::prompt).collect()
     }
 
+    /// Begins the step the lesson is on, as its line is said. A live
+    /// step's screen is set up and entered now. A drill's own sound waits
+    /// for the line (see [`Lesson::play_start`]).
     fn start_step(&mut self, ctx: &mut Ctx<Parlor>) {
-        if let Some(step) = self.steps.get_mut(self.at) {
-            if let Some(start) = step.on_start.as_mut() {
-                start(ctx);
-            }
-            if let Some((live, _)) = &step.live {
+        let Some(step) = self.steps.get_mut(self.at) else {
+            return;
+        };
+        let due = match &step.live {
+            Some((live, _)) => {
+                if let Some(start) = step.on_start.as_mut() {
+                    start(ctx);
+                }
                 live.begin(ctx);
+                false
             }
+            None => step.on_start.is_some(),
+        };
+        self.start_due = due;
+        self.waited_s = 0.0;
+    }
+
+    /// Plays a drill's own sound, once: its line has played out, or the
+    /// player pressed on.
+    fn play_start(&mut self, ctx: &mut Ctx<Parlor>) {
+        if !std::mem::take(&mut self.start_due) {
+            return;
+        }
+        let start = self
+            .steps
+            .get_mut(self.at)
+            .and_then(|s| s.on_start.as_mut());
+        if let Some(start) = start {
+            start(ctx);
         }
     }
 
@@ -678,6 +741,7 @@ impl Lesson {
     /// mid-line.
     fn finish(&mut self, ctx: &mut Ctx<Parlor>, said: String, queued: bool) {
         mark_tutorial_done(ctx, self.id);
+        self.start_due = false;
         ctx.play_ui(UiSound::Notify);
         let go_on = ctx.keys_or_touch("Enter to continue.", "Double tap to continue.");
         let outro = if self.outro.trim().is_empty() {
@@ -904,6 +968,16 @@ impl State<Parlor> for Lesson {
         if event.is_repeat() {
             return;
         }
+        if event.pressed().is_some() || event.as_gesture().is_some() {
+            // The player pressed on before the line was over: the step's
+            // sound plays now. Not for a key that leaves, nor for one that
+            // says the step again, whose sound still comes after the line.
+            if event.pressed() == Some(Key::Escape) {
+                self.start_due = false;
+            } else if !drill_repeat {
+                self.play_start(ctx);
+            }
+        }
         if let Some(made) = event.as_gesture() {
             if let Some((gesture, react)) = self.steps[self.at].on_gesture.as_mut() {
                 let reply = if *gesture == made {
@@ -942,6 +1016,21 @@ impl State<Parlor> for Lesson {
     }
 
     fn update(&mut self, ctx: &mut Ctx<Parlor>, dt: f64) {
+        if let Some(frame) = self.frame.as_mut() {
+            frame(ctx, self.at, dt);
+        }
+        if self.start_due {
+            // A drill's sound comes once its line has played out, and its
+            // timing starts with the sound. Only a voice that says when it
+            // stops is waited for: with one that can't, the sound plays
+            // under the line, as it did before.
+            self.waited_s += dt;
+            let follows_voice = self.waited_s < REPORT_WAIT_S || ctx.speech_reports();
+            if ctx.speech_busy() && follows_voice && self.waited_s < START_WAIT_S {
+                return;
+            }
+            self.play_start(ctx);
+        }
         if self.opening {
             if ctx.speech_busy() {
                 // The game's clock stands still, but it still sees the
@@ -1241,6 +1330,128 @@ mod tests {
         h.press(Key::Escape);
         assert_eq!(h.app.top_name(), "base");
         assert!(!tutorial_done(&mut h.app.ctx, "dummy"));
+    }
+
+    /// A lesson of two drills that each have a sound of their own, and the
+    /// count of times a sound has played.
+    fn sounded() -> (Lesson, Rc<Cell<u32>>) {
+        let played = Rc::new(Cell::new(0));
+        let step = |prompt: &str, action| {
+            let p = Rc::clone(&played);
+            Step::press(prompt, action, |_| String::new()).start(move |_| p.set(p.get() + 1))
+        };
+        let lesson = Lesson::new("dummy", "Dummy", "Welcome to Dummy")
+            .step(step("That bell is the door. Press Left.", ParlorAction::Left))
+            .step(step("That horn is the boat. Press Right.", ParlorAction::Right));
+        (lesson, played)
+    }
+
+    /// Opens `lesson` with a voice that says whether it is speaking, and
+    /// is speaking now.
+    fn open_reporting(lesson: Lesson) -> Headless<Parlor> {
+        let mut h = Headless::new(Default::default(), Base);
+        h.speech.borrow_mut().set_voice_speaking(Some(true));
+        h.app.ctx.push(lesson);
+        h.frame(0.0);
+        h
+    }
+
+    /// The reporting voice finishes its line: runs frames until it reads
+    /// quiet, then has it speaking again for the next line.
+    fn hear_out(h: &mut Headless<Parlor>) {
+        h.speech.borrow_mut().set_voice_speaking(Some(false));
+        for _ in 0..600 {
+            if !h.app.ctx.speech_busy() {
+                break;
+            }
+            h.frame(0.1);
+        }
+        h.frame(0.1);
+        h.speech.borrow_mut().set_voice_speaking(Some(true));
+    }
+
+    #[test]
+    fn a_drills_sound_plays_after_its_line() {
+        let (lesson, played) = sounded();
+        let mut h = open_reporting(lesson);
+        assert!(h.app.ctx.speech_busy(), "the opening is being said");
+        for _ in 0..20 {
+            h.frame(0.1);
+        }
+        assert_eq!(played.get(), 0, "not under the line");
+        hear_out(&mut h);
+        assert_eq!(played.get(), 1, "once the line is over");
+        h.frame(1.0);
+        assert_eq!(played.get(), 1, "and only once");
+        // The next step's sound waits for its line too.
+        press_action(&mut h, ParlorAction::Left);
+        for _ in 0..20 {
+            h.frame(0.1);
+        }
+        assert_eq!(played.get(), 1);
+        hear_out(&mut h);
+        assert_eq!(played.get(), 2);
+    }
+
+    #[test]
+    fn a_drills_sound_plays_under_its_line_when_the_voice_cannot_say() {
+        // The voice never says whether it is speaking (JAWS, older NVDA):
+        // waiting would follow an estimate, so the sound plays at once.
+        let (lesson, played) = sounded();
+        let mut h = open(lesson);
+        h.frame(0.1);
+        assert_eq!(played.get(), 0, "while the voice may yet answer");
+        for _ in 0..3 {
+            h.frame(0.1);
+        }
+        assert!(h.app.ctx.speech_busy(), "the line is still going");
+        assert_eq!(played.get(), 1, "but the sound has played");
+    }
+
+    #[test]
+    fn a_key_before_the_line_is_over_plays_the_drills_sound_at_once() {
+        let (lesson, played) = sounded();
+        let mut h = open_reporting(lesson);
+        // Not what the step asks for: the sound, then the step's nudge.
+        press_action(&mut h, ParlorAction::Up);
+        assert_eq!(played.get(), 1);
+        hear_out(&mut h);
+        assert_eq!(played.get(), 1, "not a second time");
+        // Repeat says the step again, and its sound comes after the line.
+        press_action(&mut h, ParlorAction::Repeat);
+        for _ in 0..20 {
+            h.frame(0.1);
+        }
+        assert_eq!(played.get(), 1);
+        hear_out(&mut h);
+        assert_eq!(played.get(), 2);
+    }
+
+    #[test]
+    fn a_drills_sound_does_not_wait_for_a_voice_that_never_stops() {
+        let (lesson, played) = sounded();
+        // A voice that always says it is speaking.
+        let mut h = open_reporting(lesson);
+        for _ in 0..((START_WAIT_S / 0.5) as usize - 2) {
+            h.frame(0.5);
+        }
+        assert_eq!(played.get(), 0, "it waits while the voice speaks");
+        for _ in 0..4 {
+            h.frame(0.5);
+        }
+        assert_eq!(played.get(), 1, "but no longer than the cap");
+    }
+
+    #[test]
+    fn every_frame_runs_with_the_step_the_player_is_on() {
+        let seen = Rc::new(std::cell::RefCell::new(Vec::new()));
+        let s = Rc::clone(&seen);
+        let mut h = open(lesson().every_frame(move |_ctx, at, _dt| s.borrow_mut().push(at)));
+        assert_eq!(seen.borrow().last(), Some(&0), "it runs from the opening line");
+        press_action(&mut h, ParlorAction::Left);
+        press_action(&mut h, ParlorAction::Left);
+        h.frame(0.1);
+        assert_eq!(seen.borrow().last(), Some(&1));
     }
 
     #[test]
