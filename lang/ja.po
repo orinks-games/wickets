@@ -518,6 +518,9 @@ msgstr "安定版"
 msgid "dev"
 msgstr "開発版"
 
+msgid "testers"
+msgstr ""
+
 msgid " on a touch screen"
 msgstr ""
 
@@ -1491,6 +1494,10 @@ msgstr "プレイ"
 
 #. placeholders: {label}, {screen}
 msgid "{label} on {screen}"
+msgstr ""
+
+#. placeholders: {label}, {screen}
+msgid "{label} on the controller on {screen}"
 msgstr ""
 
 msgid "Press it now."
@@ -49422,6 +49429,129 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Hunter drone: from the third sector, and on ambush corridors, some drones "
+"hunt. A hunter follows your lane, with a chirp from each lane it moves to. "
+"Just before it arrives it sounds a lock tone and stops. Shift out after the "
+"tone, ram it with boost, or shoot it. A shot after the lock tone always "
+"hits. Some hunters dodge a shot fired before the tone, moving one lane over "
+"with a thruster burst, and keep hunting. Hard lock stops the dodge."
+msgstr ""
+
+msgid ""
+"Hunter drone: from the third sector, and on ambush corridors, some drones "
+"hunt."
+msgstr ""
+
+msgid "A hunter follows your lane, with a chirp from each lane it moves to."
+msgstr ""
+
+msgid "Shift out after the tone, ram it with boost, or shoot it."
+msgstr ""
+
+msgid "A shot after the lock tone always hits."
+msgstr ""
+
+msgid ""
+"Some hunters dodge a shot fired before the tone, moving one lane over with "
+"a thruster burst, and keep hunting."
+msgstr ""
+
+msgid "Hard lock stops the dodge."
+msgstr ""
+
+msgid ""
+"Crossing traffic: from the third sector, traffic sweeps across all three "
+"lanes, one after another, gliding from its side. It only hits you in the "
+"lane it is passing, so be out of each lane as it passes, or step in behind "
+"it once it has passed yours. A slowdown pulse lets it clear the rail. Boost "
+"does not help."
+msgstr ""
+
+msgid ""
+"Crossing traffic: from the third sector, traffic sweeps across all three "
+"lanes, one after another, gliding from its side."
+msgstr ""
+
+msgid ""
+"It only hits you in the lane it is passing, so be out of each lane as it "
+"passes, or step in behind it once it has passed yours."
+msgstr ""
+
+msgid "A slowdown pulse lets it clear the rail."
+msgstr ""
+
+msgid ""
+"The Interceptor: Security's chase craft ends every Security intercept "
+"sector, a cold start's last sector, and every fifth sector of the endless "
+"rail. It sits behind you in a lane, its engine muffled, and follows your "
+"shifts a beat late. When it locks your lane, rising beeps play: shift out "
+"before they end. When its engine surges, shift out of its lane and it "
+"shoots past you. Once it is ahead, its engine turns clear and the rail gun "
+"always locks on it. Two hits bring it down. A slowdown pulse forces it "
+"ahead at any time. If the sector ends first, it breaks off."
+msgstr ""
+
+msgid ""
+"The Interceptor: Security's chase craft ends every Security intercept "
+"sector, a cold start's last sector, and every fifth sector of the endless "
+"rail."
+msgstr ""
+
+msgid ""
+"It sits behind you in a lane, its engine muffled, and follows your shifts a "
+"beat late."
+msgstr ""
+
+msgid ""
+"Once it is ahead, its engine turns clear and the rail gun always locks on "
+"it."
+msgstr ""
+
+msgid "Two hits bring it down."
+msgstr ""
+
+msgid "A slowdown pulse forces it ahead at any time."
+msgstr ""
+
+msgid "If the sector ends first, it breaks off."
+msgstr ""
+
+msgid ""
+"Bends: from the second sector of a built route, the rail bends left or "
+"right. A tone from the bend's side and a call-out warn of each one. Halfway "
+"round, your skimmer slides one lane to the outside, and in the outside lane "
+"already you scrape the wall, which counts as a hit. Move to the inside "
+"first, or boost at the bend's middle to hold your lane. While the rail "
+"bends, arrivals far ahead sound from the inside, then swing into their "
+"lanes. The challenge corridor and the guided run stay straight."
+msgstr ""
+
+msgid ""
+"Bends: from the second sector of a built route, the rail bends left or "
+"right."
+msgstr ""
+
+msgid "A tone from the bend's side and a call-out warn of each one."
+msgstr ""
+
+msgid ""
+"Halfway round, your skimmer slides one lane to the outside, and in the "
+"outside lane already you scrape the wall, which counts as a hit."
+msgstr ""
+
+msgid ""
+"Move to the inside first, or boost at the bend's middle to hold your lane."
+msgstr ""
+
+msgid ""
+"While the rail bends, arrivals far ahead sound from the inside, then swing "
+"into their lanes."
+msgstr ""
+
+msgid "The challenge corridor and the guided run stay straight."
+msgstr ""
+
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -50094,17 +50224,33 @@ msgid "Unlock it in the workshop from rank 3."
 msgstr ""
 
 msgid ""
+"Security intercept: no flow traffic and no pickups, hunter drones in pairs, "
+"heavy blockers two abreast, and the Interceptor at the end, paying two and "
+"a half times the bonus. It opens with Security's last log, and every cold "
+"start offers it."
+msgstr ""
+
+msgid ""
+"Security intercept: no flow traffic and no pickups, hunter drones in pairs, "
+"heavy blockers two abreast, and the Interceptor at the end, paying two and "
+"a half times the bonus."
+msgstr ""
+
+msgid "It opens with Security's last log, and every cold start offers it."
+msgstr ""
+
+msgid ""
 "Upgrades stay fitted for the rest of the run: shield plating, boost coils, "
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
 "unlock four extra upgrades for every run's pool. Reach sector 4 for Hard "
-"lock, which extends your rail gun lock window. Reach sector 7 for Scrap "
-"mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold "
-"start for the Dead man's switch, which saves you from one hull breach per "
-"run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 "
-"clean plays instead of 4. Pilot progress lists them all. Tap during an "
-"intermission to check your skimmer, or flick right with two fingers for "
-"advice."
+"lock, which extends your rail gun lock window and stops hunter drones "
+"dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and "
+"salvage mends 2 hull. Finish a cold start for the Dead man's switch, which "
+"saves you from one hull breach per run at 20 hull. Finish three for Hot "
+"chain, raising your multiplier every 3 clean plays instead of 4. Pilot "
+"progress lists them all. Tap during an intermission to check your skimmer, "
+"or flick right with two fingers for advice."
 msgstr ""
 
 msgid ""
@@ -50117,7 +50263,8 @@ msgid "Cold starts unlock four extra upgrades for every run's pool."
 msgstr ""
 
 msgid ""
-"Reach sector 4 for Hard lock, which extends your rail gun lock window."
+"Reach sector 4 for Hard lock, which extends your rail gun lock window and "
+"stops hunter drones dodging."
 msgstr ""
 
 msgid ""
@@ -50151,12 +50298,13 @@ msgid ""
 "heavy rounds for the rail gun, a hull patch, extra pulse or override cells, "
 "a near-miss amplifier, a stress damper, and a pickup magnet. Cold starts "
 "unlock four extra upgrades for every run's pool. Reach sector 4 for Hard "
-"lock, which extends your rail gun lock window. Reach sector 7 for Scrap "
-"mesh, so repairs ease more stress and salvage mends 2 hull. Finish a cold "
-"start for the Dead man's switch, which saves you from one hull breach per "
-"run at 20 hull. Finish three for Hot chain, raising your multiplier every 3 "
-"clean plays instead of 4. Pilot progress lists them all. Press S during an "
-"intermission to check your skimmer, or H for advice."
+"lock, which extends your rail gun lock window and stops hunter drones "
+"dodging. Reach sector 7 for Scrap mesh, so repairs ease more stress and "
+"salvage mends 2 hull. Finish a cold start for the Dead man's switch, which "
+"saves you from one hull breach per run at 20 hull. Finish three for Hot "
+"chain, raising your multiplier every 3 clean plays instead of 4. Pilot "
+"progress lists them all. Press S during an intermission to check your "
+"skimmer, or H for advice."
 msgstr ""
 
 msgid ""
@@ -50260,13 +50408,14 @@ msgid ""
 "reach extraction, while later ones open one per run as you gather intel "
 "fragments. Each side strand unlocks one log per run from a specific style "
 "of play: the unions from salvage stretches, the hunters from standard "
-"rushes, security from ambush corridors, the weather service from the storm "
-"rail, the signal from data relays, the Black box from lost runs, the deep "
-"rail from endless rail depth, the hangar from your own record, and Origin "
-"from extractions after finishing the data core. The Blackout Convoy event "
-"log opens once you complete a monthly Black Sky event. Logs found mid-run "
-"pause the rail while they play; the rest appear at the debrief and in the "
-"archive on the title menu, where every strand explains how it unlocks."
+"rushes, security from ambush corridors, the intercept from Security "
+"intercept and the Interceptor, the weather service from the storm rail, the "
+"signal from data relays, the Black box from lost runs, the deep rail from "
+"endless rail depth, the hangar from your own record, and Origin from "
+"extractions after finishing the data core. The Blackout Convoy event log "
+"opens once you complete a monthly Black Sky event. Logs found mid-run pause "
+"the rail while they play; the rest appear at the debrief and in the archive "
+"on the title menu, where every strand explains how it unlocks."
 msgstr ""
 
 msgid "The story archive is grouped into strands."
@@ -50281,10 +50430,11 @@ msgstr ""
 msgid ""
 "Each side strand unlocks one log per run from a specific style of play: the "
 "unions from salvage stretches, the hunters from standard rushes, security "
-"from ambush corridors, the weather service from the storm rail, the signal "
-"from data relays, the Black box from lost runs, the deep rail from endless "
-"rail depth, the hangar from your own record, and Origin from extractions "
-"after finishing the data core."
+"from ambush corridors, the intercept from Security intercept and the "
+"Interceptor, the weather service from the storm rail, the signal from data "
+"relays, the Black box from lost runs, the deep rail from endless rail "
+"depth, the hangar from your own record, and Origin from extractions after "
+"finishing the data core."
 msgstr ""
 
 msgid ""
@@ -50538,6 +50688,13 @@ msgid ""
 "the controls a page at a time. F2 stops speech."
 msgstr "F1：今の画面のヘルプ。プレイ中はレールを止めて、操作を一ページずつ読みます。F2で音声を止めます。"
 
+#. placeholders: {side}
+msgid "Bend {side}."
+msgstr ""
+
+msgid "Wall scrape."
+msgstr ""
+
 msgid "Blackout Convoy"
 msgstr "Blackout Convoy"
 
@@ -50646,6 +50803,25 @@ msgstr ""
 msgid "Opening the Neon Rail challenge."
 msgstr "Neon Railのチャレンジを開きます。"
 
+msgid "behind"
+msgstr ""
+
+#. placeholders: {place}, {name}
+msgid "Interceptor {place}, {name}."
+msgstr ""
+
+msgid "Hit by the Interceptor."
+msgstr ""
+
+msgid "Rammed."
+msgstr ""
+
+msgid "Interceptor down."
+msgstr ""
+
+msgid "Armor hit."
+msgstr ""
+
 msgid "Lane shift"
 msgstr "レーン移動"
 
@@ -50709,6 +50885,119 @@ msgstr "敵のドローンです。移るか、ブーストで突っ切るか、
 
 msgid "Drone"
 msgstr "ドローン"
+
+msgid ""
+"A drone that follows your lane, then locks on just before it arrives. Shift "
+"out after its lock tone, boost through it, or fire the rail gun."
+msgstr ""
+
+msgid "Hunter drone"
+msgstr ""
+
+msgid "A hunter drone moved one lane, toward you."
+msgstr ""
+
+msgid "Hunter shift"
+msgstr ""
+
+msgid ""
+"A hunter drone locked on and stops following. Shift out now, or fire: a "
+"shot after the lock tone always hits."
+msgstr ""
+
+msgid "Lock tone"
+msgstr ""
+
+msgid ""
+"A hunter drone dodged your shot and moved one lane over. It keeps hunting."
+msgstr ""
+
+msgid "Hunter sidestep"
+msgstr ""
+
+msgid "Crossing traffic"
+msgstr ""
+
+msgid ""
+"Traffic sweeping across all three lanes, one after another. Be out of each "
+"lane as it passes, or step in behind it. A slowdown pulse lets it clear the "
+"rail."
+msgstr ""
+
+msgid "Interceptor behind"
+msgstr ""
+
+msgid ""
+"Security's chase craft, behind you in a lane. It follows your shifts a beat "
+"late."
+msgstr ""
+
+msgid "Interceptor lock"
+msgstr ""
+
+msgid "The Interceptor locks on your lane. Shift out before the beeps end."
+msgstr ""
+
+msgid "Interceptor surge"
+msgstr ""
+
+msgid ""
+"The Interceptor surges to ram you. Shift out of its lane and it shoots past."
+msgstr ""
+
+msgid "Interceptor ahead"
+msgstr ""
+
+msgid ""
+"The Interceptor is ahead of you. Fire now: the rail gun always locks on it."
+msgstr ""
+
+msgid "Interceptor armor hit"
+msgstr ""
+
+msgid "Your shot hit the Interceptor. It drops back behind you."
+msgstr ""
+
+msgid "Interceptor down"
+msgstr ""
+
+msgid "The Interceptor is destroyed."
+msgstr ""
+
+msgid "Interceptor gone"
+msgstr ""
+
+msgid "The sector ended and the Interceptor broke off."
+msgstr ""
+
+msgid "Bend ahead"
+msgstr ""
+
+msgid ""
+"The rail bends soon, toward the side this tone comes from. Move to the "
+"inside lane, or boost at the bend's middle."
+msgstr ""
+
+msgid "Outside rail"
+msgstr ""
+
+msgid ""
+"You are in a bend. The rail sings on the outside, the side you slide toward."
+msgstr ""
+
+msgid "Bend slide"
+msgstr ""
+
+msgid "Halfway round the bend, your skimmer slid one lane outward."
+msgstr ""
+
+msgid "Wall scrape"
+msgstr ""
+
+msgid ""
+"You were in the outside lane at the bend's middle and scraped the wall. It "
+"counts as a hit."
+msgstr ""
 
 msgid ""
 "A barrier across all three lanes. Boost on the bright chime to breach it."
@@ -50884,6 +51173,12 @@ msgstr "シールド"
 
 msgid "Shield plating absorbed a hit."
 msgstr "シールド装甲が一撃を吸収しました。"
+
+msgid "Strained engine"
+msgstr ""
+
+msgid "Your hull is under a third. The engine rattles until you repair it."
+msgstr ""
 
 msgid "Four clean plays in a row raised the score multiplier."
 msgstr "きれいなプレイが四回続き、スコアの倍率が上がりました。"
@@ -51900,6 +52195,12 @@ msgstr "残骸"
 msgid "drone"
 msgstr "ドローン"
 
+msgid "hunter drone"
+msgstr ""
+
+msgid "crossing traffic"
+msgstr ""
+
 msgid "full blockade"
 msgstr "完全封鎖"
 
@@ -51931,6 +52232,14 @@ msgstr "残骸、{l}。"
 #. placeholders: {l}
 msgid "Drone {l}."
 msgstr "ドローン、{l}。"
+
+#. placeholders: {l}
+msgid "Hunter {l}."
+msgstr ""
+
+#. placeholders: {l}
+msgid "Crossing from {l}."
+msgstr ""
 
 msgid "Full blockade. Boost just before it hits."
 msgstr "完全封鎖。当たる直前にブースト。"
@@ -51990,6 +52299,158 @@ msgstr "不安定車両、{l}。"
 msgid "Unstable vehicle {l}. Clear the lane."
 msgstr "不安定車両、{l}。レーンを空けて。"
 
+#. one sentence of a longer line
+msgid "A shot after the tone always hits."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Hunter drone."
+msgstr ""
+
+#. placeholders: {fire}
+msgid ""
+"Hunter drone. It follows your lane: a chirp from each lane it moves to. "
+"Just before it arrives it sounds a lock tone and stops. Shift out after the "
+"tone, boost through it, or fire with {fire}. A shot after the tone always "
+"hits. Some hunters dodge a shot fired before it."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It follows your lane: a chirp from each lane it moves to."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Just before it arrives it sounds a lock tone and stops."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out after the tone, boost through it, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Some hunters dodge a shot fired before it."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Be out of each lane as it passes, or step in behind it once it has passed "
+"yours."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Boost does not help."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Crossing traffic."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid ""
+"Crossing traffic. It sweeps across all three lanes, one after another, and "
+"you hear it glide across. Be out of each lane as it passes, or step in "
+"behind it once it has passed yours. {sentence_start} lets it clear the "
+"rail. Boost does not help."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"It sweeps across all three lanes, one after another, and you hear it glide "
+"across."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} lets it clear the rail."
+msgstr ""
+
+msgid "Interceptor"
+msgstr ""
+
+msgid "Bend"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A bend."
+msgstr ""
+
+#. placeholders: {boost}
+msgid ""
+"A bend. A tone and a call-out warn of it from its side. Halfway round, your "
+"skimmer slides one lane to the outside. In the outside lane already, you "
+"scrape the wall, which counts as a hit. Move to the inside before the bend, "
+"or boost with {boost} at its middle to hold your lane. While it bends, "
+"arrivals far ahead sound from the inside, then swing into their lanes."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "A tone and a call-out warn of it from its side."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Halfway round, your skimmer slides one lane to the outside."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"In the outside lane already, you scrape the wall, which counts as a hit."
+msgstr ""
+
+#. placeholders: {boost}
+#. one sentence of a longer line
+msgid ""
+"Move to the inside before the bend, or boost with {boost} at its middle to "
+"hold your lane."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"While it bends, arrivals far ahead sound from the inside, then swing into "
+"their lanes."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It sits behind you in a lane, and you hear its muffled engine there."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It takes 2 hits."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Once it is ahead, its engine turns clear: fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The Interceptor."
+msgstr ""
+
+#. placeholders: {fire}, {sentence_start}
+msgid ""
+"The Interceptor. It sits behind you in a lane, and you hear its muffled "
+"engine there. When it locks your lane, rising beeps play: shift out before "
+"they end. When its engine surges, shift out of its lane and it shoots past "
+"you. Once it is ahead, its engine turns clear: fire with {fire}. It takes 2 "
+"hits. {sentence_start} forces it ahead at any time."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"When it locks your lane, rising beeps play: shift out before they end."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"When its engine surges, shift out of its lane and it shoots past you."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} forces it ahead at any time."
+msgstr ""
+
 msgid "Run abandoned."
 msgstr "プレイを中止しました。"
 
@@ -52023,6 +52484,9 @@ msgstr "脱出のスプリント"
 msgid "Evacuation convoy"
 msgstr "避難車列"
 
+msgid "Security intercept"
+msgstr ""
+
 msgid "scripted"
 msgstr ""
 
@@ -52042,6 +52506,9 @@ msgid "extraction"
 msgstr ""
 
 msgid "convoy"
+msgstr ""
+
+msgid "intercept"
 msgstr ""
 
 msgid "The fixed corridor."
@@ -52080,6 +52547,11 @@ msgid ""
 "Evacuation trains run as priority traffic among hunters and debris. Sector "
 "bonus one and a quarter times."
 msgstr "ハンターと残骸の間を、避難列車が優先車両として走ります。セクターボーナスは一倍と四分の一。"
+
+msgid ""
+"No flow and no pickups. Hunters in pairs, then the Interceptor. Sector "
+"bonus two and a half times."
+msgstr ""
 
 msgid ""
 "Lighter traffic, mostly flow and priority. Recovers a radio fragment."
@@ -52210,8 +52682,8 @@ msgstr "危険物の回避が二倍の得点になります。"
 msgid "Every stress gain is a quarter smaller."
 msgstr "ストレスの上がり方がすべて四分の一小さくなります。"
 
-msgid "The rail gun locks half a second sooner."
-msgstr "レールガンのロックが半秒早くなります。"
+msgid "The rail gun locks half a second sooner, and hunters cannot dodge."
+msgstr ""
 
 msgid "Repairs also ease 10 stress. Salvage also restores 2 hull."
 msgstr "修理でストレスも10和らぎます。サルベージで機体も2回復します。"
@@ -52276,6 +52748,9 @@ msgstr "中継から情報のかけらを回収しました。"
 msgid " 2 intel fragments recovered from the relay."
 msgstr "中継から情報のかけらを2つ回収しました。"
 
+msgid "Crossing traffic hit."
+msgstr ""
+
 #. placeholders: {name}
 #. one sentence of a longer line
 msgid "Evacuation train {name}."
@@ -52304,6 +52779,12 @@ msgstr "ブーストで体当たり。"
 
 msgid "Drone hit."
 msgstr "ドローンに当たりました。"
+
+msgid "Hunter hit."
+msgstr ""
+
+msgid "Crossing eased past."
+msgstr ""
 
 msgid "Blockade breached."
 msgstr "封鎖を突破。"
@@ -52520,6 +53001,9 @@ msgstr "ロックなし。迫ってきたら撃ちましょう。"
 msgid "No lock."
 msgstr "ロックなし。"
 
+msgid "Hunter dodged."
+msgstr ""
+
 #. placeholders: {name}
 msgid "Threat cleared {name}."
 msgstr "脅威を排除、{name}。"
@@ -52580,6 +53064,10 @@ msgid ""
 "{MAX_STRESS}, {text}."
 msgstr ""
 "{sentence}のレーン。機体の耐久{hull}、最大{max_hull}。ストレス{stress}、最大{MAX_STRESS}、{text}。"
+
+#. placeholders: {side}, {first}
+msgid "Bend {side}. {first}"
+msgstr ""
 
 msgid "Boost offline."
 msgstr "ブースト停止中。"
@@ -52646,6 +53134,59 @@ msgstr "セクターの終わりまで{seconds}。"
 msgid "Score {score}, multiplier {multiplier}."
 msgstr "スコア{score}、倍率{multiplier}。"
 
+#. placeholders: {side}, {out}
+#. one sentence of a longer line
+msgid "Bend {side}: you slide {out} at its middle."
+msgstr ""
+
+#. placeholders: {side}, {out}, {sentence_start}
+msgid ""
+"Bend {side}: you slide {out} at its middle. {sentence_start} holds your "
+"lane."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} holds your lane."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Fire now with {fire}."
+msgstr ""
+
+#. placeholders: {status}, {fire}
+msgid "{status} Fire now with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Shift out of its lane."
+msgstr ""
+
+#. placeholders: {status}
+msgid "{status} Shift out of its lane."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Shift out when it locks or surges."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} forces it ahead."
+msgstr ""
+
+#. placeholders: {status}
+#. one sentence of a longer line
+msgid "{status} Shift out when it locks or surges."
+msgstr ""
+
+#. placeholders: {status}, {sentence_start}
+msgid ""
+"{status} Shift out when it locks or surges. {sentence_start} forces it "
+"ahead."
+msgstr ""
+
 msgid "Corridor clear for now."
 msgstr "今のところ回廊は空いています。"
 
@@ -52663,6 +53204,14 @@ msgstr "回廊は空いています。"
 
 msgid "Evacuation train"
 msgstr "避難列車"
+
+#. placeholders: {else}
+msgid "from the {else}"
+msgstr ""
+
+#. placeholders: {name}
+msgid "passing the {name} lane"
+msgstr ""
 
 msgid "across all lanes"
 msgstr "全レーンに"
@@ -52699,6 +53248,39 @@ msgstr "{left}か{right}でレーンを出ましょう。ブーストは使え�
 #. placeholders: {fire}
 msgid "Shift out, or fire the rail gun with {fire} inside its last second."
 msgstr "レーンを出るか、最後の一秒のうちに{fire}でレールガンを撃ちましょう。"
+
+#. one sentence of a longer line
+msgid "Locked on."
+msgstr ""
+
+#. placeholders: {fire}
+msgid "Locked on. Shift out now, or fire with {fire}."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out now, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It follows your lane."
+msgstr ""
+
+#. placeholders: {fire}
+msgid ""
+"It follows your lane. Shift out after its lock tone, or fire with {fire} "
+"once it locks."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Shift out after its lock tone, or fire with {fire} once it locks."
+msgstr ""
+
+#. placeholders: {slowdown}
+msgid ""
+"Step in behind it once it passes your lane, or pulse with {slowdown}."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "You cannot dodge it."
@@ -53531,6 +54113,13 @@ msgid ""
 "The partition gates are open for ninety seconds. Get the trains through."
 msgstr "区画ゲートが九十秒間開いています。列車を通しましょう。"
 
+msgid "Security has cleared the rail for you. Hunters in pairs."
+msgstr ""
+
+msgid ""
+"Operator Nine's own sector. The traffic is gone, and the drones are not."
+msgstr ""
+
 msgid "The corridor."
 msgstr "回廊。"
 
@@ -53542,6 +54131,9 @@ msgstr "セクター{index}。"
 #. placeholders: {index}, {name}
 msgid "Sector {index}. {name}"
 msgstr "セクター{index}。{name}"
+
+msgid " The Interceptor waits at the end."
+msgstr ""
 
 msgid "Stolen Skimmer"
 msgstr "盗まれたスキマー"
@@ -53718,9 +54310,16 @@ msgid ""
 "Clear the storm rail once. Needs Storm charts, except in a cold start."
 msgstr "嵐のレールを一回クリアする。コールドスタート以外ではストームチャートが必要。"
 
+msgid "Clear Security intercept once. It opens with Security's last report."
+msgstr ""
+
 #. placeholders: {name}
 msgid "Clear the {name} once."
 msgstr "{name}を一回クリアする。"
+
+#. placeholders: {n}
+msgid "Clear Security intercept {n} times."
+msgstr ""
 
 #. placeholders: {name}, {n}
 msgid "Clear the {name} {n} times."
@@ -53761,6 +54360,13 @@ msgstr "データコアのログ12個をすべて回収し、もう一度脱出�
 #. placeholders: {n}
 msgid "Recover all 12 data core logs, then reach extraction {n} more times."
 msgstr "データコアのログ12個をすべて回収し、さらに{n}回脱出する。"
+
+msgid "Shoot down the Interceptor."
+msgstr ""
+
+#. placeholders: {n}
+msgid "Shoot down the Interceptor {n} times."
+msgstr ""
 
 msgid ""
 "Story. You are a rogue courier-pilot in a stolen combat skimmer. Black Sky "
@@ -54092,6 +54698,79 @@ msgid ""
 "was filed before sortie 42, and no answer has been received."
 msgstr ""
 "再発行された命令の署名を、この部署が毎月処理する避難の時刻表と照合した。すべて一致した。出撃42の前に確認の要請を出したが、返答はまだない。"
+
+msgid "Intercept"
+msgstr ""
+
+msgid ""
+"Operator Nine's reports from Security intercept, where the desk flies its "
+"own craft."
+msgstr ""
+
+msgid "Rail Cleared"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 43: The eastern artery was emptied of traffic for "
+"this sortie, at this desk's request. No hauler and no commuter was within 2 "
+"kilometres of the core. The Interceptor was flown from this desk, not from "
+"the rack."
+msgstr ""
+
+msgid ""
+"The request for confirmation filed before sortie 42 has still not been "
+"answered. Until it is, no round from this desk lands near a carriage of "
+"people. The rail was cleared so that nothing on it could be called a "
+"mistake."
+msgstr ""
+
+msgid "Craft Lost"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 44: The Interceptor was lost to the skimmer's rail "
+"gun at the end of the cleared artery. For 2 seconds before the round, its "
+"camera held the skimmer's cockpit. 1 pilot, no transit code, hands steady "
+"on the stick."
+msgstr ""
+
+msgid ""
+"A replacement craft was on the rack within the hour, signed out to this "
+"desk before this desk asked for one. The signature on the order is the one "
+"from the evacuation schedule. Whoever signs both expects this desk to keep "
+"flying."
+msgstr ""
+
+msgid "This Desk's Code"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 47: The evacuation schedules this desk clears each "
+"month were pulled for the last 2 years. Every one carries this desk's code "
+"beside the signature. This desk has never cleared a schedule it was shown."
+msgstr ""
+
+msgid ""
+"So the record says Operator Nine approved every train that left the eastern "
+"districts, and every pardon that came with it. If the core is destroyed, "
+"that record is the only one left. Sortie 48 is scheduled for tonight."
+msgstr ""
+
+msgid "Sortie 50"
+msgstr ""
+
+msgid ""
+"Operator Nine, sortie 50: The artery is cleared as usual, and the "
+"Interceptor stays on its rack. This report goes out on the hunt channel "
+"instead of the desk line, unsigned. Sable will know whose it is."
+msgstr ""
+
+msgid ""
+"This desk's code is now on a schedule for a train out of the eastern "
+"districts, departing at the next stand down. No other operator has been "
+"named for this desk. The core keeps the only copy of the truth, so do not "
+"let them take it."
+msgstr ""
 
 msgid "Weather service"
 msgstr "気象局"
@@ -85947,6 +86626,24 @@ msgstr "右スティック左"
 msgid "right stick right"
 msgstr "右スティック右"
 
+msgid "left stick up"
+msgstr ""
+
+msgid "left stick down"
+msgstr ""
+
+msgid "left stick left"
+msgstr ""
+
+msgid "left stick right"
+msgstr ""
+
+msgid "the left trigger"
+msgstr ""
+
+msgid "the right trigger"
+msgstr ""
+
 msgid "unknown"
 msgstr "unknown"
 
@@ -86148,6 +86845,9 @@ msgid ""
 "The built-in voice speaks English only. For another language, use a screen "
 "reader."
 msgstr "内蔵の声は英語しか話せません。ほかの言語にはスクリーンリーダーを使いましょう。"
+
+msgid "Play online"
+msgstr ""
 
 msgid "all"
 msgstr ""
@@ -86385,6 +87085,18 @@ msgstr ""
 msgid "interval"
 msgstr "interval"
 
+msgid "A chooses"
+msgstr ""
+
+msgid "B goes back"
+msgstr ""
+
+msgid "the D-pad moves"
+msgstr ""
+
+msgid "a modifier key cannot be used"
+msgstr ""
+
 msgid "this game takes no reports"
 msgstr "このゲームは報告を受け付けていません"
 
@@ -86620,8 +87332,8 @@ msgstr ""
 msgid "{name} reported and muted."
 msgstr ""
 
-msgid "Play online: connect an account or play as a guest"
-msgstr "オンラインで遊ぶ：アカウントを接続するか、ゲストとして遊びます"
+msgid "Connect an account or play as a guest"
+msgstr ""
 
 #. placeholders: {article}, {site}
 msgid "Connect {article} {site} account to play online"
@@ -86633,9 +87345,6 @@ msgstr "オンラインプレイにはアカウントが必要です。誰と遊
 
 #. placeholders: {what}
 msgid "{what}, none"
-msgstr ""
-
-msgid "Play online"
 msgstr ""
 
 msgid "Chat with everyone online. Enter opens it."
@@ -86834,10 +87543,12 @@ msgstr ""
 msgid "Later"
 msgstr ""
 
-msgid "Keeps it in Play online, under Notices."
+#. placeholders: {G}
+msgid "Keeps it in {G}, under Notices."
 msgstr ""
 
-msgid "Go there opens it. Later keeps it in Play online. No clears it."
+#. placeholders: {G}
+msgid "Go there opens it. Later keeps it in {G}. No clears it."
 msgstr ""
 
 msgid "connected"
@@ -86986,6 +87697,78 @@ msgid ""
 "Enter repeats the code, Escape stops connecting."
 msgstr ""
 "{site}にサインインし、ゲームを接続するページを開いて、コードを入力しましょう。Enterでコードをくり返し、Escapeで接続をやめます。"
+
+#. placeholders: {input_name}, {action}
+msgid "{input_name} is used for {action}."
+msgstr ""
+
+msgid "Controller keys"
+msgstr ""
+
+msgid ""
+"Up and Down pick a controller button, Left and Right choose the key it "
+"presses, Escape goes back."
+msgstr ""
+
+#. placeholders: {spoken}, {input_value}
+msgid "Press the key for {spoken}. Escape keeps {input_value}."
+msgstr ""
+
+msgid ""
+"Press a controller button. Hold the right bumper for the second layer. B "
+"stops."
+msgstr ""
+
+#. placeholders: {sentence_start}, {input_value}
+msgid "{sentence_start}. Press another, or keep {input_value} with Escape."
+msgstr ""
+
+#. placeholders: {input_name}, {key_spoken_name}
+msgid "{input_name} is now {key_spoken_name}."
+msgstr ""
+
+#. placeholders: {spoken}, {label}
+msgid "{spoken} is used for {label}"
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start}. Press another, or B to stop."
+msgstr ""
+
+#. placeholders: {input_name}
+msgid "{input_name} added. Left and Right choose its key."
+msgstr ""
+
+msgid "Nothing added."
+msgstr ""
+
+#. placeholders: {input_value}
+msgid "Kept {input_value}."
+msgstr ""
+
+msgid "Every controller key is back to its default."
+msgstr ""
+
+msgid ""
+"Left and Right choose the key this presses. Enter, then press a key on the "
+"keyboard."
+msgstr ""
+
+msgid "Add a controller button"
+msgstr ""
+
+msgid "Enter, then press a free controller button to give it a key."
+msgstr ""
+
+msgid "Reset every controller key"
+msgstr ""
+
+msgid "Puts every controller key back where it started."
+msgstr ""
+
+#. placeholders: {input_value}
+msgid "Press a key on the keyboard, or B to keep {input_value}."
+msgstr ""
 
 msgid "Up and Down move, Enter chooses, Escape goes back to the game."
 msgstr "UpとDownで移動、Enterで決定、Escapeでゲームに戻ります。"
@@ -87271,6 +88054,9 @@ msgstr "ゲームを探しています"
 
 msgid "Joining"
 msgstr "参加中"
+
+msgid "Play online: connect an account or play as a guest"
+msgstr "オンラインで遊ぶ：アカウントを接続するか、ゲストとして遊びます"
 
 msgid "Create a game"
 msgstr "ゲームを作る"
@@ -87636,6 +88422,9 @@ msgstr "どの操作も別のキーに割り当てられます。"
 msgid "Move any control to another controller button."
 msgstr "どの操作も別のコントローラーのボタンに割り当てられます。"
 
+msgid "Put keyboard keys on free controller buttons, sticks and triggers."
+msgstr ""
+
 #. placeholders: {else}
 msgid "Controller: {else}"
 msgstr "コントローラー：{else}"
@@ -87718,10 +88507,11 @@ msgstr ""
 msgid "Online notices: {spoken}"
 msgstr ""
 
+#. placeholders: {G}
 msgid ""
 "Which online news reaches you in a game: all of it, only your games and "
-"friends, or none. Play online lists everything either way. Enter, Left or "
-"Right changes it."
+"friends, or none. {G} lists everything either way. Enter, Left or Right "
+"changes it."
 msgstr ""
 
 #. placeholders: {spoken}
@@ -89601,6 +90391,9 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "The rail gun locks half a second sooner."
+#~ msgstr "レールガンのロックが半秒早くなります。"
 
 #~ msgid "The bow faces straight ahead again."
 #~ msgstr "弓がまた正面を向きました。"
