@@ -174,6 +174,9 @@ pub struct Score {
     game: Option<&'static str>,
     /// How many times the band's song has turned this run.
     turns: u64,
+    /// The section the song started on, so a game that starts its song
+    /// again each stage (a sector, a level) turns it a new way each time.
+    section: usize,
 }
 
 /// A band at work, behind a `Debug` of its own.
@@ -241,6 +244,7 @@ impl Score {
         self.keys = stems.iter().map(|s| s.key).collect();
         let mut band = Band::new(song, crate::band::bank().clone());
         band.set_speed(plan.speed);
+        self.section = plan.section;
         band.start_at(&mut ctx.audio, feel(mood), plan.section);
         self.band = Some(Playing(Box::new(band)));
     }
@@ -254,7 +258,8 @@ impl Score {
             return false;
         };
         self.turns += 1;
-        let song = band.0.song().turned(crate::band::bank(), turn, self.turns);
+        let salt = self.section as u64 * 1_000 + self.turns;
+        let song = band.0.song().turned(crate::band::bank(), turn, salt);
         band.0.turn(&ctx.audio, song);
         true
     }

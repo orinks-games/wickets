@@ -42,7 +42,7 @@ use crate::rules::Run;
 pub const HOLD_S: f64 = 1.5;
 
 /// The least time between two turns, in seconds.
-pub const GAP_S: f64 = 12.0;
+pub const GAP_S: f64 = 18.0;
 
 /// After this long without a turn, the song turns anyway, in the same
 /// mood: a new key and lead.
