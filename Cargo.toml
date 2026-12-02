@@ -22,9 +22,9 @@ log = "0.4"
 # against a local checkout, add to .cargo/config.toml (or ~/.cargo/config.toml):
 #   [patch."https://github.com/orinks-games/hearken"]
 #   hearken = { path = "../hearken/crates/hearken" }
-hearken = { git = "https://github.com/orinks-games/hearken", rev = "f322d41314218c1f53e86675e09718d262ee5127", features = ["visuals", "online", "report"] }
-hearken-l10n-tools = { git = "https://github.com/orinks-games/hearken", rev = "f322d41314218c1f53e86675e09718d262ee5127" }
-hearken-replay = { git = "https://github.com/orinks-games/hearken", rev = "f322d41314218c1f53e86675e09718d262ee5127" }
+hearken = { git = "https://github.com/orinks-games/hearken", rev = "63e5638ea991ab2cc544643b3a1a7845d7228e4c", features = ["visuals", "online", "report"] }
+hearken-l10n-tools = { git = "https://github.com/orinks-games/hearken", rev = "63e5638ea991ab2cc544643b3a1a7845d7228e4c" }
+hearken-replay = { git = "https://github.com/orinks-games/hearken", rev = "63e5638ea991ab2cc544643b3a1a7845d7228e4c" }
 parlor-core = { path = "crates/parlor-core" }
 wickets-rules = { path = "crates/wickets-rules" }
 
