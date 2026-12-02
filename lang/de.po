@@ -28372,8 +28372,8 @@ msgid "That was a stumble. Listen for the monster, then dance its move."
 msgstr ""
 
 msgid ""
-"Now the music keeps going. Dance the next move right on its beat. A small "
-"spooky chime means spot on."
+"Now dance one in time: hit the next move right on its beat. A small spooky "
+"chime means spot on."
 msgstr ""
 
 #. one sentence of a longer line
@@ -89868,6 +89868,12 @@ msgstr "touchpad"
 
 msgid "the touchpad"
 msgstr "das Touchpad"
+
+msgid "the left trigger"
+msgstr ""
+
+msgid "the right trigger"
+msgstr ""
 
 msgid "right stick up"
 msgstr "rechter Stick nach oben"

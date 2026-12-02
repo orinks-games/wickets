@@ -34018,8 +34018,8 @@ msgstr ""
 
 #: games/graveyard-shuffle/src/tutorial.rs
 msgid ""
-"Now the music keeps going. Dance the next move right on its beat. A small "
-"spooky chime means spot on."
+"Now dance one in time: hit the next move right on its beat. A small spooky "
+"chime means spot on."
 msgstr ""
 
 #. one sentence of a longer line
@@ -106494,6 +106494,14 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/bindings/names.rs
 msgid "the touchpad"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings/names.rs
+msgid "the left trigger"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings/names.rs
+msgid "the right trigger"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/bindings/names.rs
