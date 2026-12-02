@@ -350,11 +350,14 @@ impl Guide {
         match did {
             Did::Place => true,
             Did::Turn => self.taught.contains(&Topic::Stock) || self.taught.contains(&Topic::Refill),
-            Did::Undo if self.stuck => true,
-            Did::Undo | Did::Table | Did::Hint => match asked_by(did) {
-                Some(ask) => !self.asks.contains(&ask) || self.phase == Phase::Asking(ask),
-                None => true,
-            },
+            // Reading the table and the hint only speak, so they work
+            // from the start, and pressed early they are not asked for.
+            Did::Table | Did::Hint => true,
+            Did::Undo => {
+                self.stuck
+                    || !self.asks.contains(&Ask::Undo)
+                    || self.phase == Phase::Asking(Ask::Undo)
+            }
         }
     }
 

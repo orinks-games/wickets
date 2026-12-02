@@ -111,8 +111,14 @@ fn the_tutorial_teaches_in_the_practice_room() {
     assert!(spoke(&h, "spot on, for 3 points."));
     assert!(spoke(&h, "Now dance one in time"));
     assert!(spoke(&h, "In time. Tutorial done."));
+    // The wait names each move, so its call does not; only the moving
+    // song's first zombie call names the key, as in a real dance.
     assert!(
-        !spoke(&h, "Zombie, the Down arrow."),
+        h.spoken()
+            .iter()
+            .filter(|l| l.contains("Zombie, the Down arrow."))
+            .count()
+            <= 1,
         "the wait names each move, so the call does not"
     );
     // The lesson waits on its closing line for Enter.

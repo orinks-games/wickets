@@ -84,7 +84,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     // The song keeps going from here, as in a real dance. Moves danced
     // before this step began do not count toward it.
     let before = Rc::new(Cell::new(None::<(u32, u32)>));
-    let in_time_prompt = "Now the music keeps going. Dance the next move right on its beat. A small spooky chime means spot on.";
+    let in_time_prompt = "Now dance one in time: hit the next move right on its beat. A small spooky chime means spot on.";
     let again = format!(
         "The song is over. No move in time yet. {} starts it again.",
         sentence_start(&p)
