@@ -61267,6 +61267,19 @@ msgstr ""
 msgid "Swing."
 msgstr ""
 
+#. placeholders: {primary}
+#. one sentence of a longer line
+#: games/midnight-lanes/src/tutorial.rs
+msgid "Swing again, and press {primary} right as the hum stops rising."
+msgstr ""
+
+#. placeholders: {release_words}, {primary}
+#: games/midnight-lanes/src/tutorial.rs
+msgid ""
+"{release_words} Swing again, and press {primary} right as the hum stops "
+"rising."
+msgstr ""
+
 #. one sentence of a longer line
 #: games/midnight-lanes/src/tutorial.rs
 msgid "The swing ran out."

@@ -1043,6 +1043,7 @@ impl State<Parlor> for RunScreen {
             }
             self.run_clock.game_dt(ctx, dt)
         };
+        self.run.endless = self.in_lesson;
         self.run.update(game_dt);
         for event in self.run.take_events() {
             self.on_rule_event(ctx, event);

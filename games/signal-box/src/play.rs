@@ -367,6 +367,7 @@ impl Signal {
                     // The tutorial's timed run starts over instead of
                     // ending, so the clock can be learned.
                     sound::play(ctx, sound::BRAKE);
+                    ctx.rumble(hearken::rumble::Effect::thump(0.6));
                     let open = sentence_start(&Self::key(ctx, ParlorAction::Primary));
                     ctx.say(format!(
                         "Derailed. {} Try again: {open} opens the line.",

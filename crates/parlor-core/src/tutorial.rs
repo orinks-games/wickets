@@ -849,6 +849,10 @@ impl State<Parlor> for Lesson {
         }
         self.begun = true;
         crate::songs::lesson_opened(ctx);
+        // The title's music stops as the lesson opens, as it does for a
+        // run: a game that plays music of its own starts it with the step.
+        // The title starts its music again when the lesson closes.
+        ctx.audio.play_music(None, false);
         ctx.audio.play(PAGE_SOUND, Bus::UI);
         let intro = match &self.lead {
             Some(lead) => format!("{} {}", end_sentence(lead), end_sentence(&self.intro)),
