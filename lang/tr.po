@@ -4651,141 +4651,6 @@ msgid "Easter {year}: {best_word} {best}, {golden} in one hunt."
 msgstr "{year} Paskalyası: {best_word} {best}, tek avda {golden}."
 
 msgid ""
-"Run the Easter meadow lanes to catch falling eggs, bank them at the cart, "
-"and dodge mud clods and bees."
-msgstr ""
-
-msgid "meadow"
-msgstr ""
-
-#. placeholders: {best_line}
-msgid "Endless meadow: {best_line}."
-msgstr "Sonsuz çayır: {best_line}."
-
-msgid "endless"
-msgstr ""
-
-msgid "Endless meadow: locked until the meadow is cleared."
-msgstr "Sonsuz çayır: çayır geçilene kadar kilitli."
-
-#. one sentence of a longer line
-msgid "Records."
-msgstr "Kayıtlar."
-
-#. placeholders: {meadow}, {cleared}, {ROUNDS}, {endless}
-msgid ""
-"Records. The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared. "
-"{endless}"
-msgstr ""
-"Kayıtlar. Çayır: {meadow}, {cleared} bölüm geçildi, toplam {ROUNDS}. "
-"{endless}"
-
-#. placeholders: {meadow}, {cleared}, {ROUNDS}
-#. one sentence of a longer line
-msgid "The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared."
-msgstr "Çayır: {meadow}, {cleared} bölüm geçildi, toplam {ROUNDS}."
-
-#. one sentence of a longer line
-msgid "Challenges."
-msgstr "Görevler."
-
-#. placeholders: {join}
-msgid "Challenges. {join}"
-msgstr "Görevler. {join}"
-
-msgid "easter morning"
-msgstr ""
-
-#. placeholders: {best}
-msgid "Endless meadow, {best}"
-msgstr "Sonsuz çayır, {best}"
-
-msgid ""
-"Endless rounds that get faster each time, with no egg target. Every fifth "
-"cracked egg breaks a basket, so play until your baskets run out."
-msgstr ""
-
-msgid "Endless meadow"
-msgstr "Sonsuz çayır"
-
-#. placeholders: {ROUNDS}
-msgid "Clear all {ROUNDS} rounds of the meadow to open the endless meadow."
-msgstr ""
-
-#. placeholders: {ROUNDS}
-msgid "Clear all {ROUNDS} rounds of the meadow to unlock endless play."
-msgstr ""
-
-#. placeholders: {PLAY}, {meadow_best}
-msgid "{PLAY}, the meadow, {meadow_best}"
-msgstr "{PLAY}, çayır, {meadow_best}"
-
-#. placeholders: {ROUNDS}
-#. one sentence of a longer line
-msgid ""
-"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
-"enough eggs before the bell."
-msgstr ""
-
-#. placeholders: {ROUNDS}, {cleared}
-msgid ""
-"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
-"enough eggs before the bell. You have cleared {cleared} of {ROUNDS} rounds "
-"so far."
-msgstr ""
-
-#. placeholders: {cleared}, {ROUNDS}
-#. one sentence of a longer line
-msgid "You have cleared {cleared} of {ROUNDS} rounds so far."
-msgstr ""
-
-msgid "Practice lanes"
-msgstr "Alıştırma şeritleri"
-
-msgid ""
-"Practice across three slow lanes with every kind of drop introduced as it "
-"first falls. Nothing costs a basket and no score is saved."
-msgstr ""
-
-msgid ""
-"Check your best scores, cleared rounds, Easter keepsakes, and challenge "
-"results. Enter turns the page."
-msgstr ""
-
-msgid "Preview every gameplay sound in the meadow by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
-"the same drops for every player."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
-"the same drops for every player. {resets}"
-msgstr ""
-
-msgid "Spoken call-outs: on. Each drop is called with its lane."
-msgstr "Sesli bildirimler: açık. Her düşüş şeridiyle söylenir."
-
-msgid ""
-"Spoken call-outs: off. From your next run, everything you bank scores a "
-"tenth more."
-msgstr ""
-
-msgid ""
-"When on, a voice announces each drop and its lane as it starts to fall. "
-"Leave it off for a whole run to earn a tenth more on everything you bank."
-msgstr ""
-
-msgid ""
-"Up and Down move through the menu, Enter chooses, and Escape returns to the "
-"parlor."
-msgstr ""
-
-msgid ""
 "Up and Down choose a sound, Enter plays it from its place in play, Escape "
 "goes back. Falling sounds fall from high to low and land."
 msgstr ""
@@ -5007,6 +4872,141 @@ msgstr "Basket Run başlangıç ekranına döner."
 
 msgid "no score yet"
 msgstr "henüz puan yok"
+
+msgid ""
+"Run the Easter meadow lanes to catch falling eggs, bank them at the cart, "
+"and dodge mud clods and bees."
+msgstr ""
+
+msgid "meadow"
+msgstr ""
+
+#. placeholders: {best_line}
+msgid "Endless meadow: {best_line}."
+msgstr "Sonsuz çayır: {best_line}."
+
+msgid "endless"
+msgstr ""
+
+msgid "Endless meadow: locked until the meadow is cleared."
+msgstr "Sonsuz çayır: çayır geçilene kadar kilitli."
+
+#. one sentence of a longer line
+msgid "Records."
+msgstr "Kayıtlar."
+
+#. placeholders: {meadow}, {cleared}, {ROUNDS}, {endless}
+msgid ""
+"Records. The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared. "
+"{endless}"
+msgstr ""
+"Kayıtlar. Çayır: {meadow}, {cleared} bölüm geçildi, toplam {ROUNDS}. "
+"{endless}"
+
+#. placeholders: {meadow}, {cleared}, {ROUNDS}
+#. one sentence of a longer line
+msgid "The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared."
+msgstr "Çayır: {meadow}, {cleared} bölüm geçildi, toplam {ROUNDS}."
+
+#. one sentence of a longer line
+msgid "Challenges."
+msgstr "Görevler."
+
+#. placeholders: {join}
+msgid "Challenges. {join}"
+msgstr "Görevler. {join}"
+
+msgid "easter morning"
+msgstr ""
+
+#. placeholders: {best}
+msgid "Endless meadow, {best}"
+msgstr "Sonsuz çayır, {best}"
+
+msgid ""
+"Endless rounds that get faster each time, with no egg target. Every fifth "
+"cracked egg breaks a basket, so play until your baskets run out."
+msgstr ""
+
+msgid "Endless meadow"
+msgstr "Sonsuz çayır"
+
+#. placeholders: {ROUNDS}
+msgid "Clear all {ROUNDS} rounds of the meadow to open the endless meadow."
+msgstr ""
+
+#. placeholders: {ROUNDS}
+msgid "Clear all {ROUNDS} rounds of the meadow to unlock endless play."
+msgstr ""
+
+#. placeholders: {PLAY}, {meadow_best}
+msgid "{PLAY}, the meadow, {meadow_best}"
+msgstr "{PLAY}, çayır, {meadow_best}"
+
+#. placeholders: {ROUNDS}
+#. one sentence of a longer line
+msgid ""
+"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
+"enough eggs before the bell."
+msgstr ""
+
+#. placeholders: {ROUNDS}, {cleared}
+msgid ""
+"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
+"enough eggs before the bell. You have cleared {cleared} of {ROUNDS} rounds "
+"so far."
+msgstr ""
+
+#. placeholders: {cleared}, {ROUNDS}
+#. one sentence of a longer line
+msgid "You have cleared {cleared} of {ROUNDS} rounds so far."
+msgstr ""
+
+msgid "Practice lanes"
+msgstr "Alıştırma şeritleri"
+
+msgid ""
+"Practice across three slow lanes with every kind of drop introduced as it "
+"first falls. Nothing costs a basket and no score is saved."
+msgstr ""
+
+msgid ""
+"Check your best scores, cleared rounds, Easter keepsakes, and challenge "
+"results. Enter turns the page."
+msgstr ""
+
+msgid "Preview every gameplay sound in the meadow by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
+"the same drops for every player."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
+"the same drops for every player. {resets}"
+msgstr ""
+
+msgid "Spoken call-outs: on. Each drop is called with its lane."
+msgstr "Sesli bildirimler: açık. Her düşüş şeridiyle söylenir."
+
+msgid ""
+"Spoken call-outs: off. From your next run, everything you bank scores a "
+"tenth more."
+msgstr ""
+
+msgid ""
+"When on, a voice announces each drop and its lane as it starts to fall. "
+"Leave it off for a whole run to earn a tenth more on everything you bank."
+msgstr ""
+
+msgid ""
+"Up and Down move through the menu, Enter chooses, and Escape returns to the "
+"parlor."
+msgstr ""
 
 msgid "egg"
 msgstr "yumurta"

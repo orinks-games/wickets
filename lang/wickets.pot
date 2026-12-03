@@ -770,7 +770,7 @@ msgid ""
 msgstr ""
 
 #. placeholders: {NAME}
-#: crates/parlor-core/src/menus/challenges.rs crates/parlor-core/src/unlocks.rs games/haunted-hallways/src/lib.rs games/haunted-hallways/src/soundcheck.rs
+#: crates/parlor-core/src/menus/challenges.rs crates/parlor-core/src/unlocks.rs games/haunted-hallways/src/public.rs games/haunted-hallways/src/soundcheck.rs
 msgid "Return to the {NAME} title."
 msgstr ""
 
@@ -1053,7 +1053,7 @@ msgstr ""
 msgid "relaxed best"
 msgstr ""
 
-#: crates/parlor-core/src/pace.rs games/basket-run/src/progress.rs games/freewheel/src/public.rs games/haunted-hallways/src/lib.rs
+#: crates/parlor-core/src/pace.rs games/basket-run/src/progress.rs games/freewheel/src/public.rs games/haunted-hallways/src/public.rs
 msgid "best"
 msgstr ""
 
@@ -1074,7 +1074,7 @@ msgstr ""
 msgid "best {value}"
 msgstr ""
 
-#: crates/parlor-core/src/pace.rs games/haunted-hallways/src/lib.rs games/pantry-mouse/src/public.rs games/safecracker/src/public.rs
+#: crates/parlor-core/src/pace.rs games/haunted-hallways/src/public.rs games/pantry-mouse/src/public.rs games/safecracker/src/public.rs
 msgid "best score"
 msgstr ""
 
@@ -1893,7 +1893,7 @@ msgstr ""
 msgid "afternoon"
 msgstr ""
 
-#: crates/parlor-core/src/story.rs games/cupids-quiver/src/public.rs games/larkfield/src/rules.rs games/rooftop-garden/src/rules.rs
+#: crates/parlor-core/src/story.rs games/cupids-quiver/src/lib.rs games/larkfield/src/rules.rs games/rooftop-garden/src/rules.rs
 msgid "evening"
 msgstr ""
 
@@ -3539,11 +3539,11 @@ msgstr ""
 msgid "Sep"
 msgstr ""
 
-#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/liberty-lights/src/public.rs games/liberty-lights/src/sound.rs
+#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/liberty-lights/src/lib.rs games/liberty-lights/src/sound.rs
 msgid "liberty-lights"
 msgstr ""
 
-#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/haunted-hallways/src/lib.rs games/haunted-hallways/src/sound.rs
+#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/haunted-hallways/src/public.rs games/haunted-hallways/src/sound.rs
 msgid "haunted-hallways"
 msgstr ""
 
@@ -3555,11 +3555,11 @@ msgstr ""
 msgid "winter-wonderland"
 msgstr ""
 
-#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/basket-run/src/lib.rs games/basket-run/src/sound.rs
+#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/basket-run/src/public.rs games/basket-run/src/sound.rs
 msgid "basket-run"
 msgstr ""
 
-#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/cupids-quiver/src/public.rs
+#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/cupids-quiver/src/lib.rs
 msgid "cupids-quiver"
 msgstr ""
 
@@ -3567,7 +3567,7 @@ msgstr ""
 msgid "clover-jig"
 msgstr ""
 
-#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/dragon-dance/src/public.rs
+#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/dragon-dance/src/lib.rs
 msgid "dragon-dance"
 msgstr ""
 
@@ -3737,7 +3737,7 @@ msgstr ""
 msgid "Peanut Butter Day"
 msgstr ""
 
-#: crates/wickets/src/lobby.rs games/cupids-quiver/src/public.rs
+#: crates/wickets/src/lobby.rs games/cupids-quiver/src/lib.rs
 msgid "not played yet"
 msgstr ""
 
@@ -5641,7 +5641,7 @@ msgid ""
 "Catch a pattern cleanly to earn {PATTERN_BONUS} bonus points."
 msgstr ""
 
-#: games/basket-run/src/challenge.rs games/basket-run/src/lib.rs games/basket-run/src/tutorial.rs lang/names.txt
+#: games/basket-run/src/challenge.rs games/basket-run/src/public.rs games/basket-run/src/tutorial.rs lang/names.txt
 msgid "Basket Run"
 msgstr ""
 
@@ -5791,169 +5791,6 @@ msgstr ""
 #. placeholders: {year}, {best_word}, {best}, {golden}
 #: games/basket-run/src/easter.rs
 msgid "Easter {year}: {best_word} {best}, {golden} in one hunt."
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid ""
-"Run the Easter meadow lanes to catch falling eggs, bank them at the cart, "
-"and dodge mud clods and bees."
-msgstr ""
-
-#: games/basket-run/src/lib.rs games/basket-run/src/rules.rs games/birdsong-trail/src/trails.rs
-msgid "meadow"
-msgstr ""
-
-#. placeholders: {best_line}
-#: games/basket-run/src/lib.rs
-msgid "Endless meadow: {best_line}."
-msgstr ""
-
-#: games/basket-run/src/lib.rs games/basket-run/src/rules.rs games/haunted-hallways/src/lib.rs games/haunted-hallways/src/rules.rs
-msgid "endless"
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid "Endless meadow: locked until the meadow is cleared."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/basket-run/src/lib.rs
-msgid "Records."
-msgstr ""
-
-#. placeholders: {meadow}, {cleared}, {ROUNDS}, {endless}
-#: games/basket-run/src/lib.rs
-msgid ""
-"Records. The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared. "
-"{endless}"
-msgstr ""
-
-#. placeholders: {meadow}, {cleared}, {ROUNDS}
-#. one sentence of a longer line
-#: games/basket-run/src/lib.rs
-msgid "The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/basket-run/src/lib.rs
-msgid "Challenges."
-msgstr ""
-
-#. placeholders: {join}
-#: games/basket-run/src/lib.rs games/belfry/src/public.rs games/birdsong-trail/src/public.rs games/clover-jig/src/public.rs
-msgid "Challenges. {join}"
-msgstr ""
-
-#: games/basket-run/src/lib.rs games/basket-run/src/rules.rs
-msgid "easter morning"
-msgstr ""
-
-#. placeholders: {best}
-#: games/basket-run/src/lib.rs
-msgid "Endless meadow, {best}"
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid ""
-"Endless rounds that get faster each time, with no egg target. Every fifth "
-"cracked egg breaks a basket, so play until your baskets run out."
-msgstr ""
-
-#: games/basket-run/src/lib.rs games/basket-run/src/rules.rs games/basket-run/help.md
-msgid "Endless meadow"
-msgstr ""
-
-#. placeholders: {ROUNDS}
-#: games/basket-run/src/lib.rs
-msgid "Clear all {ROUNDS} rounds of the meadow to open the endless meadow."
-msgstr ""
-
-#. placeholders: {ROUNDS}
-#: games/basket-run/src/lib.rs
-msgid "Clear all {ROUNDS} rounds of the meadow to unlock endless play."
-msgstr ""
-
-#. placeholders: {PLAY}, {meadow_best}
-#: games/basket-run/src/lib.rs
-msgid "{PLAY}, the meadow, {meadow_best}"
-msgstr ""
-
-#. placeholders: {ROUNDS}
-#. one sentence of a longer line
-#: games/basket-run/src/lib.rs
-msgid ""
-"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
-"enough eggs before the bell."
-msgstr ""
-
-#. placeholders: {ROUNDS}, {cleared}
-#: games/basket-run/src/lib.rs
-msgid ""
-"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
-"enough eggs before the bell. You have cleared {cleared} of {ROUNDS} rounds "
-"so far."
-msgstr ""
-
-#. placeholders: {cleared}, {ROUNDS}
-#. one sentence of a longer line
-#: games/basket-run/src/lib.rs
-msgid "You have cleared {cleared} of {ROUNDS} rounds so far."
-msgstr ""
-
-#: games/basket-run/src/lib.rs games/basket-run/src/rules.rs games/basket-run/help.md
-msgid "Practice lanes"
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid ""
-"Practice across three slow lanes with every kind of drop introduced as it "
-"first falls. Nothing costs a basket and no score is saved."
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid ""
-"Check your best scores, cleared rounds, Easter keepsakes, and challenge "
-"results. Enter turns the page."
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid "Preview every gameplay sound in the meadow by name."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/basket-run/src/lib.rs
-msgid ""
-"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
-"the same drops for every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/basket-run/src/lib.rs
-msgid ""
-"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
-"the same drops for every player. {resets}"
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid "Spoken call-outs: on. Each drop is called with its lane."
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid ""
-"Spoken call-outs: off. From your next run, everything you bank scores a "
-"tenth more."
-msgstr ""
-
-#: games/basket-run/src/lib.rs
-msgid ""
-"When on, a voice announces each drop and its lane as it starts to fall. "
-"Leave it off for a whole run to earn a tenth more on everything you bank."
-msgstr ""
-
-#: games/basket-run/src/lib.rs games/clover-jig/src/public.rs games/dragon-dance/src/public.rs games/graveyard-shuffle/src/public.rs
-msgid ""
-"Up and Down move through the menu, Enter chooses, and Escape returns to the "
-"parlor."
 msgstr ""
 
 #: games/basket-run/src/practice.rs
@@ -6219,8 +6056,171 @@ msgstr ""
 msgid "Return to the Basket Run title."
 msgstr ""
 
-#: games/basket-run/src/progress.rs games/harvest-feast/src/public.rs games/harvest-feast/src/thanksgiving.rs games/haunted-hallways/src/lib.rs
+#: games/basket-run/src/progress.rs games/harvest-feast/src/public.rs games/harvest-feast/src/thanksgiving.rs games/haunted-hallways/src/public.rs
 msgid "no score yet"
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid ""
+"Run the Easter meadow lanes to catch falling eggs, bank them at the cart, "
+"and dodge mud clods and bees."
+msgstr ""
+
+#: games/basket-run/src/public.rs games/basket-run/src/rules.rs games/birdsong-trail/src/trails.rs
+msgid "meadow"
+msgstr ""
+
+#. placeholders: {best_line}
+#: games/basket-run/src/public.rs
+msgid "Endless meadow: {best_line}."
+msgstr ""
+
+#: games/basket-run/src/public.rs games/basket-run/src/rules.rs games/haunted-hallways/src/public.rs games/haunted-hallways/src/rules.rs
+msgid "endless"
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid "Endless meadow: locked until the meadow is cleared."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/basket-run/src/public.rs
+msgid "Records."
+msgstr ""
+
+#. placeholders: {meadow}, {cleared}, {ROUNDS}, {endless}
+#: games/basket-run/src/public.rs
+msgid ""
+"Records. The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared. "
+"{endless}"
+msgstr ""
+
+#. placeholders: {meadow}, {cleared}, {ROUNDS}
+#. one sentence of a longer line
+#: games/basket-run/src/public.rs
+msgid "The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/basket-run/src/public.rs
+msgid "Challenges."
+msgstr ""
+
+#. placeholders: {join}
+#: games/basket-run/src/public.rs games/belfry/src/public.rs games/birdsong-trail/src/public.rs games/clover-jig/src/public.rs
+msgid "Challenges. {join}"
+msgstr ""
+
+#: games/basket-run/src/public.rs games/basket-run/src/rules.rs
+msgid "easter morning"
+msgstr ""
+
+#. placeholders: {best}
+#: games/basket-run/src/public.rs
+msgid "Endless meadow, {best}"
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid ""
+"Endless rounds that get faster each time, with no egg target. Every fifth "
+"cracked egg breaks a basket, so play until your baskets run out."
+msgstr ""
+
+#: games/basket-run/src/public.rs games/basket-run/src/rules.rs games/basket-run/help.md
+msgid "Endless meadow"
+msgstr ""
+
+#. placeholders: {ROUNDS}
+#: games/basket-run/src/public.rs
+msgid "Clear all {ROUNDS} rounds of the meadow to open the endless meadow."
+msgstr ""
+
+#. placeholders: {ROUNDS}
+#: games/basket-run/src/public.rs
+msgid "Clear all {ROUNDS} rounds of the meadow to unlock endless play."
+msgstr ""
+
+#. placeholders: {PLAY}, {meadow_best}
+#: games/basket-run/src/public.rs
+msgid "{PLAY}, the meadow, {meadow_best}"
+msgstr ""
+
+#. placeholders: {ROUNDS}
+#. one sentence of a longer line
+#: games/basket-run/src/public.rs
+msgid ""
+"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
+"enough eggs before the bell."
+msgstr ""
+
+#. placeholders: {ROUNDS}, {cleared}
+#: games/basket-run/src/public.rs
+msgid ""
+"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
+"enough eggs before the bell. You have cleared {cleared} of {ROUNDS} rounds "
+"so far."
+msgstr ""
+
+#. placeholders: {cleared}, {ROUNDS}
+#. one sentence of a longer line
+#: games/basket-run/src/public.rs
+msgid "You have cleared {cleared} of {ROUNDS} rounds so far."
+msgstr ""
+
+#: games/basket-run/src/public.rs games/basket-run/src/rules.rs games/basket-run/help.md
+msgid "Practice lanes"
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid ""
+"Practice across three slow lanes with every kind of drop introduced as it "
+"first falls. Nothing costs a basket and no score is saved."
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid ""
+"Check your best scores, cleared rounds, Easter keepsakes, and challenge "
+"results. Enter turns the page."
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid "Preview every gameplay sound in the meadow by name."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/basket-run/src/public.rs
+msgid ""
+"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
+"the same drops for every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/basket-run/src/public.rs
+msgid ""
+"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
+"the same drops for every player. {resets}"
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid "Spoken call-outs: on. Each drop is called with its lane."
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid ""
+"Spoken call-outs: off. From your next run, everything you bank scores a "
+"tenth more."
+msgstr ""
+
+#: games/basket-run/src/public.rs
+msgid ""
+"When on, a voice announces each drop and its lane as it starts to fall. "
+"Leave it off for a whole run to earn a tenth more on everything you bank."
+msgstr ""
+
+#: games/basket-run/src/public.rs games/clover-jig/src/public.rs games/dragon-dance/src/lib.rs games/graveyard-shuffle/src/public.rs
+msgid ""
+"Up and Down move through the menu, Enter chooses, and Escape returns to the "
+"parlor."
 msgstr ""
 
 #: games/basket-run/src/rules.rs
@@ -8648,7 +8648,7 @@ msgid "best streak {best_streak}."
 msgstr ""
 
 #. placeholders: {join}
-#: games/belfry/src/public.rs games/cupids-quiver/src/public.rs
+#: games/belfry/src/public.rs games/cupids-quiver/src/lib.rs
 msgid "Records. {join}"
 msgstr ""
 
@@ -15261,7 +15261,7 @@ msgid ""
 msgstr ""
 
 #. placeholders: {b}
-#: games/clover-jig/src/public.rs games/graveyard-shuffle/src/public.rs games/liberty-lights/src/public.rs games/little-rapids/src/progress.rs
+#: games/clover-jig/src/public.rs games/graveyard-shuffle/src/public.rs games/liberty-lights/src/lib.rs games/little-rapids/src/progress.rs
 msgid "best {b}"
 msgstr ""
 
@@ -15468,7 +15468,7 @@ msgid ""
 "challenge results."
 msgstr ""
 
-#: games/clover-jig/src/public.rs games/dragon-dance/src/public.rs games/rooftop-garden/src/menus.rs games/slow-kettle/src/public.rs games/dragon-dance/help.md
+#: games/clover-jig/src/public.rs games/dragon-dance/src/lib.rs games/rooftop-garden/src/menus.rs games/slow-kettle/src/public.rs games/dragon-dance/help.md
 msgid "Keepsakes"
 msgstr ""
 
@@ -16870,7 +16870,7 @@ msgid ""
 "25 extra points. Every round plays out."
 msgstr ""
 
-#: games/cupids-quiver/src/challenge.rs games/cupids-quiver/src/public.rs games/cupids-quiver/src/tutorial.rs lang/names.txt
+#: games/cupids-quiver/src/challenge.rs games/cupids-quiver/src/lib.rs games/cupids-quiver/src/tutorial.rs lang/names.txt
 msgid "Cupid's Quiver"
 msgstr ""
 
@@ -16918,7 +16918,7 @@ msgstr ""
 msgid "full"
 msgstr ""
 
-#: games/cupids-quiver/src/field.rs games/cupids-quiver/src/public.rs
+#: games/cupids-quiver/src/field.rs games/cupids-quiver/src/lib.rs
 msgid "heart"
 msgstr ""
 
@@ -16942,7 +16942,7 @@ msgstr ""
 msgid "pair"
 msgstr ""
 
-#: games/cupids-quiver/src/field.rs games/cupids-quiver/src/public.rs games/cupids-quiver/src/rules.rs games/rooftop-garden/src/rules.rs
+#: games/cupids-quiver/src/field.rs games/cupids-quiver/src/lib.rs games/cupids-quiver/src/rules.rs games/rooftop-garden/src/rules.rs
 msgid "rose"
 msgstr ""
 
@@ -17655,6 +17655,318 @@ msgstr ""
 msgid "This is the {challenge_title}."
 msgstr ""
 
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Stand on the rooftops at dusk with Cupid's bow, shooting drifting paper "
+"hearts in sweetheart pairs for Valentine's Day."
+msgstr ""
+
+#. placeholders: {best}
+#: games/cupids-quiver/src/lib.rs
+msgid "best {best}"
+msgstr ""
+
+#. placeholders: {best_roofs}, {ROOFTOPS}
+#: games/cupids-quiver/src/lib.rs
+msgid "Furthest on the rooftops: {best_roofs} of {ROOFTOPS}."
+msgstr ""
+
+#. placeholders: {moon_round}
+#: games/cupids-quiver/src/lib.rs
+msgid "Furthest moonlight round: {moon_round}."
+msgstr ""
+
+#. placeholders: {counted}, {counted2}, {counted3}, {counted4}, {counted5}
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"In all: {counted}, {counted2}, {counted3} and {counted4}, over {counted5}."
+msgstr ""
+
+#. placeholders: {counted}, {counted2}, {counted3}, {counted4}, {counted5}, {notes_found}, {NOTES}
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"In all: {counted}, {counted2}, {counted3} and {counted4}, over {counted5}. "
+"{notes_found} of {NOTES} love notes kept."
+msgstr ""
+
+#. placeholders: {notes_found}, {NOTES}
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid "{notes_found} of {NOTES} love notes kept."
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs games/fireside-patience/src/rules.rs
+msgid "hearts"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "sweetheart pair"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "sweetheart pairs"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs games/rooftop-garden/src/rules.rs
+msgid "roses"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs games/cupids-quiver/src/rules.rs
+msgid "golden heart"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "golden hearts"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "evenings"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid "A folded note drifts slowly over the rooftops now and then."
+msgstr ""
+
+#. placeholders: {total}
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid "Love notes: none kept yet, of {total}."
+msgstr ""
+
+#. placeholders: {total}
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Love notes: none kept yet, of {total}. A folded note drifts slowly over the "
+"rooftops now and then. Hit it to keep it."
+msgstr ""
+
+#. placeholders: {n}, {total}
+#: games/cupids-quiver/src/lib.rs
+msgid "Love notes: {n} of {total} kept, in the order found."
+msgstr ""
+
+#. placeholders: {i}
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid "Note {i}."
+msgstr ""
+
+#. placeholders: {i}, {at}
+#: games/cupids-quiver/src/lib.rs
+msgid "Note {i}. {at}"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Play Valentine's night or the game for two on Valentine's Day, and a "
+"keepsake for that year goes in the box."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid "The keepsake box is empty."
+msgstr ""
+
+#. placeholders: {countdown}
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"The keepsake box is empty. Play Valentine's night or the game for two on "
+"Valentine's Day, and a keepsake for that year goes in the box. {countdown}"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "The keepsake box: 1 Valentine's Day."
+msgstr ""
+
+#. placeholders: {keepsakes}
+#: games/cupids-quiver/src/lib.rs
+msgid "The keepsake box: {keepsakes} Valentine's Days."
+msgstr ""
+
+#. placeholders: {best}
+#: games/cupids-quiver/src/lib.rs
+msgid "Valentine's night best {best}"
+msgstr ""
+
+#. placeholders: {best}
+#: games/cupids-quiver/src/lib.rs
+msgid "for two best {best}"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "played once"
+msgstr ""
+
+#. placeholders: {n}
+#: games/cupids-quiver/src/lib.rs
+msgid "played {n} times"
+msgstr ""
+
+#. placeholders: {pairs}
+#: games/cupids-quiver/src/lib.rs
+msgid "{pairs} sweetheart pairs"
+msgstr ""
+
+#. placeholders: {golden}
+#: games/cupids-quiver/src/lib.rs
+msgid "{golden} golden hearts"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "Spoken aim"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "Spoken targets"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "Spoken aim: on"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "Spoken aim: off"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "Spoken targets: on"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "Spoken targets: off"
+msgstr ""
+
+#. placeholders: {name}
+#: games/cupids-quiver/src/lib.rs
+msgid "{name}: on"
+msgstr ""
+
+#. placeholders: {name}
+#: games/cupids-quiver/src/lib.rs
+msgid "{name}: off"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Four rooftops under a full moon, with golden hearts and roses, and a "
+"keepsake for this year"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Two players take turns with one bow and share the score, with golden hearts "
+"and a keepsake"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid " Roses drift in the sky this week."
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid " It is Valentine's Day: roses drift in the sky."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Climb six rooftops at dusk, each busier than the last, hitting enough "
+"hearts to advance."
+msgstr ""
+
+#. placeholders: {sentence_start}, {best_roofs}, {ROOFTOPS}, {season}
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Climb six rooftops at dusk, each busier than the last, hitting enough "
+"hearts to advance. {sentence_start}, furthest {best_roofs} of "
+"{ROOFTOPS}.{season}"
+msgstr ""
+
+#. placeholders: {sentence_start}, {best_roofs}, {ROOFTOPS}, {season}
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid "{sentence_start}, furthest {best_roofs} of {ROOFTOPS}.{season}"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid "Endless rounds under the moon, growing faster each time."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Endless rounds under the moon, growing faster each time. {sentence_start}."
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Clear all six rooftops in one evening to unlock Moonlight, endless rounds "
+"under the moon."
+msgstr ""
+
+#. placeholders: {PLAY}
+#: games/cupids-quiver/src/lib.rs
+msgid "{PLAY}, the rooftops"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Practice with one slow heart at a time and endless arrows. Nothing is "
+"saved, and Escape pauses."
+msgstr ""
+
+#. placeholders: {notes_found}, {NOTES}
+#: games/cupids-quiver/src/lib.rs
+msgid "Love notes, {notes_found} of {NOTES}"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Read the love notes your arrows have brought down, one page at a time."
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "Keepsake box"
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Browse the keepsakes saved from each Valentine's Day you played Valentine's "
+"night."
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid "When on, turning the bow speaks its aim, such as 15 degrees right."
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"When on, each arriving target is named, such as pink heart, from the left."
+msgstr ""
+
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Check your best scores, furthest rooftop, lifetime totals, love notes, and "
+"challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Take on a daily sky with a twist, three rooftops each week, and a monthly "
+"full moon, shared by every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/cupids-quiver/src/lib.rs
+msgid ""
+"Take on a daily sky with a twist, three rooftops each week, and a monthly "
+"full moon, shared by every player. {resets}"
+msgstr ""
+
 #: games/cupids-quiver/src/notes.rs
 msgid "In neat pencil: Meet me where the pigeons sleep."
 msgstr ""
@@ -17756,318 +18068,6 @@ msgstr ""
 
 #: games/cupids-quiver/src/notes.rs
 msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Stand on the rooftops at dusk with Cupid's bow, shooting drifting paper "
-"hearts in sweetheart pairs for Valentine's Day."
-msgstr ""
-
-#. placeholders: {best}
-#: games/cupids-quiver/src/public.rs
-msgid "best {best}"
-msgstr ""
-
-#. placeholders: {best_roofs}, {ROOFTOPS}
-#: games/cupids-quiver/src/public.rs
-msgid "Furthest on the rooftops: {best_roofs} of {ROOFTOPS}."
-msgstr ""
-
-#. placeholders: {moon_round}
-#: games/cupids-quiver/src/public.rs
-msgid "Furthest moonlight round: {moon_round}."
-msgstr ""
-
-#. placeholders: {counted}, {counted2}, {counted3}, {counted4}, {counted5}
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"In all: {counted}, {counted2}, {counted3} and {counted4}, over {counted5}."
-msgstr ""
-
-#. placeholders: {counted}, {counted2}, {counted3}, {counted4}, {counted5}, {notes_found}, {NOTES}
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"In all: {counted}, {counted2}, {counted3} and {counted4}, over {counted5}. "
-"{notes_found} of {NOTES} love notes kept."
-msgstr ""
-
-#. placeholders: {notes_found}, {NOTES}
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid "{notes_found} of {NOTES} love notes kept."
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs games/fireside-patience/src/rules.rs
-msgid "hearts"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "sweetheart pair"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "sweetheart pairs"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs games/rooftop-garden/src/rules.rs
-msgid "roses"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs games/cupids-quiver/src/rules.rs
-msgid "golden heart"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "golden hearts"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "evenings"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid "A folded note drifts slowly over the rooftops now and then."
-msgstr ""
-
-#. placeholders: {total}
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid "Love notes: none kept yet, of {total}."
-msgstr ""
-
-#. placeholders: {total}
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Love notes: none kept yet, of {total}. A folded note drifts slowly over the "
-"rooftops now and then. Hit it to keep it."
-msgstr ""
-
-#. placeholders: {n}, {total}
-#: games/cupids-quiver/src/public.rs
-msgid "Love notes: {n} of {total} kept, in the order found."
-msgstr ""
-
-#. placeholders: {i}
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid "Note {i}."
-msgstr ""
-
-#. placeholders: {i}, {at}
-#: games/cupids-quiver/src/public.rs
-msgid "Note {i}. {at}"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Play Valentine's night or the game for two on Valentine's Day, and a "
-"keepsake for that year goes in the box."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid "The keepsake box is empty."
-msgstr ""
-
-#. placeholders: {countdown}
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"The keepsake box is empty. Play Valentine's night or the game for two on "
-"Valentine's Day, and a keepsake for that year goes in the box. {countdown}"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "The keepsake box: 1 Valentine's Day."
-msgstr ""
-
-#. placeholders: {keepsakes}
-#: games/cupids-quiver/src/public.rs
-msgid "The keepsake box: {keepsakes} Valentine's Days."
-msgstr ""
-
-#. placeholders: {best}
-#: games/cupids-quiver/src/public.rs
-msgid "Valentine's night best {best}"
-msgstr ""
-
-#. placeholders: {best}
-#: games/cupids-quiver/src/public.rs
-msgid "for two best {best}"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "played once"
-msgstr ""
-
-#. placeholders: {n}
-#: games/cupids-quiver/src/public.rs
-msgid "played {n} times"
-msgstr ""
-
-#. placeholders: {pairs}
-#: games/cupids-quiver/src/public.rs
-msgid "{pairs} sweetheart pairs"
-msgstr ""
-
-#. placeholders: {golden}
-#: games/cupids-quiver/src/public.rs
-msgid "{golden} golden hearts"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "Spoken aim"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "Spoken targets"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "Spoken aim: on"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "Spoken aim: off"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "Spoken targets: on"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "Spoken targets: off"
-msgstr ""
-
-#. placeholders: {name}
-#: games/cupids-quiver/src/public.rs
-msgid "{name}: on"
-msgstr ""
-
-#. placeholders: {name}
-#: games/cupids-quiver/src/public.rs
-msgid "{name}: off"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Four rooftops under a full moon, with golden hearts and roses, and a "
-"keepsake for this year"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Two players take turns with one bow and share the score, with golden hearts "
-"and a keepsake"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid " Roses drift in the sky this week."
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid " It is Valentine's Day: roses drift in the sky."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Climb six rooftops at dusk, each busier than the last, hitting enough "
-"hearts to advance."
-msgstr ""
-
-#. placeholders: {sentence_start}, {best_roofs}, {ROOFTOPS}, {season}
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Climb six rooftops at dusk, each busier than the last, hitting enough "
-"hearts to advance. {sentence_start}, furthest {best_roofs} of "
-"{ROOFTOPS}.{season}"
-msgstr ""
-
-#. placeholders: {sentence_start}, {best_roofs}, {ROOFTOPS}, {season}
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid "{sentence_start}, furthest {best_roofs} of {ROOFTOPS}.{season}"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid "Endless rounds under the moon, growing faster each time."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Endless rounds under the moon, growing faster each time. {sentence_start}."
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Clear all six rooftops in one evening to unlock Moonlight, endless rounds "
-"under the moon."
-msgstr ""
-
-#. placeholders: {PLAY}
-#: games/cupids-quiver/src/public.rs
-msgid "{PLAY}, the rooftops"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Practice with one slow heart at a time and endless arrows. Nothing is "
-"saved, and Escape pauses."
-msgstr ""
-
-#. placeholders: {notes_found}, {NOTES}
-#: games/cupids-quiver/src/public.rs
-msgid "Love notes, {notes_found} of {NOTES}"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Read the love notes your arrows have brought down, one page at a time."
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "Keepsake box"
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Browse the keepsakes saved from each Valentine's Day you played Valentine's "
-"night."
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid "When on, turning the bow speaks its aim, such as 15 degrees right."
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"When on, each arriving target is named, such as pink heart, from the left."
-msgstr ""
-
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Check your best scores, furthest rooftop, lifetime totals, love notes, and "
-"challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Take on a daily sky with a twist, three rooftops each week, and a monthly "
-"full moon, shared by every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/cupids-quiver/src/public.rs
-msgid ""
-"Take on a daily sky with a twist, three rooftops each week, and a monthly "
-"full moon, shared by every player. {resets}"
 msgstr ""
 
 #: games/cupids-quiver/src/rules.rs games/fireside-patience/src/rules.rs
@@ -19695,7 +19695,7 @@ msgstr ""
 msgid "One street: {describe}."
 msgstr ""
 
-#: games/dragon-dance/src/challenge.rs games/dragon-dance/src/public.rs games/dragon-dance/src/tutorial.rs lang/names.txt
+#: games/dragon-dance/src/challenge.rs games/dragon-dance/src/lib.rs games/dragon-dance/src/tutorial.rs lang/names.txt
 msgid "Dragon Dance"
 msgstr ""
 
@@ -19712,11 +19712,11 @@ msgid "Opening the Dragon Dance challenge: {sentence_start}."
 msgstr ""
 
 #. placeholders: {n}
-#: games/dragon-dance/src/dance.rs games/dragon-dance/src/public.rs games/dragon-dance/src/select.rs
+#: games/dragon-dance/src/dance.rs games/dragon-dance/src/lib.rs games/dragon-dance/src/select.rs
 msgid "street {n}"
 msgstr ""
 
-#: games/dragon-dance/src/dance.rs games/dragon-dance/src/public.rs
+#: games/dragon-dance/src/dance.rs games/dragon-dance/src/lib.rs
 msgid "new year"
 msgstr ""
 
@@ -20476,7 +20476,7 @@ msgstr ""
 msgid "Pearl"
 msgstr ""
 
-#: games/dragon-dance/src/festival.rs games/dragon-dance/src/public.rs
+#: games/dragon-dance/src/festival.rs games/dragon-dance/src/lib.rs
 msgid "New Year parade"
 msgstr ""
 
@@ -20487,7 +20487,7 @@ msgid ""
 "with a keepsake for the year."
 msgstr ""
 
-#: games/dragon-dance/src/festival.rs games/dragon-dance/src/public.rs
+#: games/dragon-dance/src/festival.rs games/dragon-dance/src/lib.rs
 msgid "Lantern walk"
 msgstr ""
 
@@ -20732,6 +20732,204 @@ msgstr ""
 msgid "the Year of the {animal}"
 msgstr ""
 
+#: games/dragon-dance/src/lib.rs games/dragon-dance/help.md
+msgid "Practice street"
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Lead a paper dragon through a bustling Lunar New Year parade, chasing the "
+"pearl to the drum, rearing on the gong, and catching red envelopes."
+msgstr ""
+
+#. placeholders: {n}, {name}, {stars_words}, {best}
+#: games/dragon-dance/src/lib.rs
+msgid "Street {n}, {name}: {stars_words}, best {best}."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid "Records. No streets danced yet."
+msgstr ""
+
+#. placeholders: {total_stars}, {STREETS}, {join}
+#: games/dragon-dance/src/lib.rs
+msgid "Records. {total_stars} of {STREETS} stars. {join}"
+msgstr ""
+
+#. placeholders: {total_stars}, {STREETS}
+#. one sentence of a longer line
+#: games/dragon-dance/src/lib.rs
+msgid "{total_stars} of {STREETS} stars."
+msgstr ""
+
+#. placeholders: {longest}
+#. one sentence of a longer line
+#: games/dragon-dance/src/lib.rs
+msgid "Longest dragon: {longest} segments."
+msgstr ""
+
+#. placeholders: {longest}, {envelopes}
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Longest dragon: {longest} segments. Red envelopes caught: {envelopes}."
+msgstr ""
+
+#. placeholders: {envelopes}
+#. one sentence of a longer line
+#: games/dragon-dance/src/lib.rs
+msgid "Red envelopes caught: {envelopes}."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid "No New Year parades yet."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid "New Year parade danced in 1 year."
+msgstr ""
+
+#. placeholders: {n}
+#: games/dragon-dance/src/lib.rs
+msgid "New Year parade danced in {n} years."
+msgstr ""
+
+#. placeholders: {best}
+#: games/dragon-dance/src/lib.rs
+msgid "Best New Year parade: {best}."
+msgstr ""
+
+#. placeholders: {keepsakes}
+#: games/dragon-dance/src/lib.rs
+msgid "Keepsakes: {keepsakes} of 12."
+msgstr ""
+
+#. placeholders: {lanterns}, {LANTERNS}
+#: games/dragon-dance/src/lib.rs
+msgid "Lanterns found: {lanterns} of {LANTERNS}."
+msgstr ""
+
+#. placeholders: {best}
+#: games/dragon-dance/src/lib.rs
+msgid " Best {best}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/dragon-dance/src/lib.rs
+msgid "The next street of the parade."
+msgstr ""
+
+#. placeholders: {sentence_start}, {best}, {season}
+#: games/dragon-dance/src/lib.rs
+msgid "The next street of the parade. {sentence_start}.{best}{season}"
+msgstr ""
+
+#. placeholders: {PLAY}, {n}, {name}
+#: games/dragon-dance/src/lib.rs
+msgid "{PLAY}, street {n}: {name}"
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs games/dragon-dance/src/select.rs
+msgid "Street select"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/dragon-dance/src/lib.rs
+msgid "Browse every street of the parade and check your stars."
+msgstr ""
+
+#. placeholders: {opened}, {STREETS}
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Browse every street of the parade and check your stars. {opened} of "
+"{STREETS} open."
+msgstr ""
+
+#. placeholders: {opened}, {STREETS}
+#. one sentence of a longer line
+#: games/dragon-dance/src/lib.rs
+msgid "{opened} of {STREETS} open."
+msgstr ""
+
+#. placeholders: {sentence_start}, {keepsake}
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"{sentence_start} parade: a long festive street ending at midnight "
+"firecrackers, with a keepsake for the year: {keepsake}."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"It ends at midnight firecrackers and awards a keepsake for the year's "
+"animal."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"A relaxed evening walk for the Lantern Festival with no firecrackers, no "
+"gongs to miss, and lanterns to collect."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/dragon-dance/src/lib.rs
+msgid "A relaxed evening walk with lanterns to collect."
+msgstr ""
+
+#. placeholders: {lantern_locked}
+#: games/dragon-dance/src/lib.rs
+msgid "{lantern_locked} A relaxed evening walk with lanterns to collect."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Warm up on a short, slow street with every call spoken aloud. Stumbles cost "
+"nothing and no score is saved."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Check your stars and best scores on every street, your longest dragon, "
+"festival days, and challenge results."
+msgstr ""
+
+#. placeholders: {keepsakes}, {lanterns}, {LANTERNS}
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"View your zodiac keepsakes, {keepsakes} of 12, and the lanterns you have "
+"collected, {lanterns} of {LANTERNS}."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Spoken call-outs: on. The pearl, envelopes, and firecrackers are announced "
+"with their lanes."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Spoken call-outs: off. Follow the pearl and dodge firecrackers without "
+"spoken call-outs."
+msgstr ""
+
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"When on, a voice announces the pearl's lane as it moves, plus every "
+"envelope and firecracker string as it approaches."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Take on a daily street, a weekly long parade, and a monthly grand festival, "
+"shared by every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/dragon-dance/src/lib.rs
+msgid ""
+"Take on a daily street, a weekly long parade, and a monthly grand festival, "
+"shared by every player. {resets}"
+msgstr ""
+
 #: games/dragon-dance/src/progress.rs
 msgid ""
 "Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
@@ -20762,204 +20960,6 @@ msgstr ""
 #. placeholders: {n}, {LANTERNS}, {join}
 #: games/dragon-dance/src/progress.rs
 msgid "Lanterns, {n} of {LANTERNS}: {join}."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs games/dragon-dance/help.md
-msgid "Practice street"
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Lead a paper dragon through a bustling Lunar New Year parade, chasing the "
-"pearl to the drum, rearing on the gong, and catching red envelopes."
-msgstr ""
-
-#. placeholders: {n}, {name}, {stars_words}, {best}
-#: games/dragon-dance/src/public.rs
-msgid "Street {n}, {name}: {stars_words}, best {best}."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid "Records. No streets danced yet."
-msgstr ""
-
-#. placeholders: {total_stars}, {STREETS}, {join}
-#: games/dragon-dance/src/public.rs
-msgid "Records. {total_stars} of {STREETS} stars. {join}"
-msgstr ""
-
-#. placeholders: {total_stars}, {STREETS}
-#. one sentence of a longer line
-#: games/dragon-dance/src/public.rs
-msgid "{total_stars} of {STREETS} stars."
-msgstr ""
-
-#. placeholders: {longest}
-#. one sentence of a longer line
-#: games/dragon-dance/src/public.rs
-msgid "Longest dragon: {longest} segments."
-msgstr ""
-
-#. placeholders: {longest}, {envelopes}
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Longest dragon: {longest} segments. Red envelopes caught: {envelopes}."
-msgstr ""
-
-#. placeholders: {envelopes}
-#. one sentence of a longer line
-#: games/dragon-dance/src/public.rs
-msgid "Red envelopes caught: {envelopes}."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid "No New Year parades yet."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid "New Year parade danced in 1 year."
-msgstr ""
-
-#. placeholders: {n}
-#: games/dragon-dance/src/public.rs
-msgid "New Year parade danced in {n} years."
-msgstr ""
-
-#. placeholders: {best}
-#: games/dragon-dance/src/public.rs
-msgid "Best New Year parade: {best}."
-msgstr ""
-
-#. placeholders: {keepsakes}
-#: games/dragon-dance/src/public.rs
-msgid "Keepsakes: {keepsakes} of 12."
-msgstr ""
-
-#. placeholders: {lanterns}, {LANTERNS}
-#: games/dragon-dance/src/public.rs
-msgid "Lanterns found: {lanterns} of {LANTERNS}."
-msgstr ""
-
-#. placeholders: {best}
-#: games/dragon-dance/src/public.rs
-msgid " Best {best}."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/dragon-dance/src/public.rs
-msgid "The next street of the parade."
-msgstr ""
-
-#. placeholders: {sentence_start}, {best}, {season}
-#: games/dragon-dance/src/public.rs
-msgid "The next street of the parade. {sentence_start}.{best}{season}"
-msgstr ""
-
-#. placeholders: {PLAY}, {n}, {name}
-#: games/dragon-dance/src/public.rs
-msgid "{PLAY}, street {n}: {name}"
-msgstr ""
-
-#: games/dragon-dance/src/public.rs games/dragon-dance/src/select.rs
-msgid "Street select"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/dragon-dance/src/public.rs
-msgid "Browse every street of the parade and check your stars."
-msgstr ""
-
-#. placeholders: {opened}, {STREETS}
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Browse every street of the parade and check your stars. {opened} of "
-"{STREETS} open."
-msgstr ""
-
-#. placeholders: {opened}, {STREETS}
-#. one sentence of a longer line
-#: games/dragon-dance/src/public.rs
-msgid "{opened} of {STREETS} open."
-msgstr ""
-
-#. placeholders: {sentence_start}, {keepsake}
-#: games/dragon-dance/src/public.rs
-msgid ""
-"{sentence_start} parade: a long festive street ending at midnight "
-"firecrackers, with a keepsake for the year: {keepsake}."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid ""
-"It ends at midnight firecrackers and awards a keepsake for the year's "
-"animal."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid ""
-"A relaxed evening walk for the Lantern Festival with no firecrackers, no "
-"gongs to miss, and lanterns to collect."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/dragon-dance/src/public.rs
-msgid "A relaxed evening walk with lanterns to collect."
-msgstr ""
-
-#. placeholders: {lantern_locked}
-#: games/dragon-dance/src/public.rs
-msgid "{lantern_locked} A relaxed evening walk with lanterns to collect."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Warm up on a short, slow street with every call spoken aloud. Stumbles cost "
-"nothing and no score is saved."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Check your stars and best scores on every street, your longest dragon, "
-"festival days, and challenge results."
-msgstr ""
-
-#. placeholders: {keepsakes}, {lanterns}, {LANTERNS}
-#: games/dragon-dance/src/public.rs
-msgid ""
-"View your zodiac keepsakes, {keepsakes} of 12, and the lanterns you have "
-"collected, {lanterns} of {LANTERNS}."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Spoken call-outs: on. The pearl, envelopes, and firecrackers are announced "
-"with their lanes."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Spoken call-outs: off. Follow the pearl and dodge firecrackers without "
-"spoken call-outs."
-msgstr ""
-
-#: games/dragon-dance/src/public.rs
-msgid ""
-"When on, a voice announces the pearl's lane as it moves, plus every "
-"envelope and firecracker string as it approaches."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Take on a daily street, a weekly long parade, and a monthly grand festival, "
-"shared by every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/dragon-dance/src/public.rs
-msgid ""
-"Take on a daily street, a weekly long parade, and a monthly grand festival, "
-"shared by every player. {resets}"
 msgstr ""
 
 #. placeholders: {lanes}
@@ -30014,7 +30014,7 @@ msgstr ""
 msgid "Now."
 msgstr ""
 
-#: games/freewheel/src/ride.rs games/liberty-lights/src/public.rs games/liberty-lights/src/results.rs
+#: games/freewheel/src/ride.rs games/liberty-lights/src/lib.rs games/liberty-lights/src/results.rs
 msgid "cleared"
 msgstr ""
 
@@ -40309,7 +40309,7 @@ msgid "Room {index} of {of}: {name}.{hazards} {puzzle}{door}"
 msgstr ""
 
 #. placeholders: {n}
-#: games/haunted-hallways/src/haunt.rs games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/haunt.rs games/haunted-hallways/src/public.rs
 msgid "Floor {n}"
 msgstr ""
 
@@ -41762,65 +41762,65 @@ msgstr ""
 msgid "tap again"
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs games/haunted-hallways/src/tutorial.rs lang/names.txt
+#: games/haunted-hallways/src/public.rs games/haunted-hallways/src/tutorial.rs lang/names.txt
 msgid "Nevermore Manor"
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "Descend a hundred haunted floors of Nevermore Manor, solving each room's "
 "puzzle while freezing when ghosts drift past."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs games/haunted-hallways/src/rules.rs
+#: games/haunted-hallways/src/public.rs games/haunted-hallways/src/rules.rs
 msgid "climb"
 msgstr ""
 
 #. placeholders: {nightmare_deepest}, {best_score}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Nightmare: deepest floor cleared {nightmare_deepest}, {best_score}."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs games/haunted-hallways/src/rules.rs
+#: games/haunted-hallways/src/public.rs games/haunted-hallways/src/rules.rs
 msgid "nightmare"
 msgstr ""
 
 #. placeholders: {NIGHTMARE_AT}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Nightmare: locked until you clear floor {NIGHTMARE_AT}."
 msgstr ""
 
 #. placeholders: {endless_deepest}, {best_score}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "Endless night: deepest floor cleared {endless_deepest}, {best_score}."
 msgstr ""
 
 #. placeholders: {FLOORS}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Endless night: locked until you clear floor {FLOORS}."
 msgstr ""
 
 #. placeholders: {ghosts_evaded}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Ghosts evaded in all: {ghosts_evaded}."
 msgstr ""
 
 #. placeholders: {cleared}, {FLOORS}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Highest floor cleared: {cleared} of {FLOORS}."
 msgstr ""
 
 #. placeholders: {climb}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Play, {climb}."
 msgstr ""
 
 #. placeholders: {cleared}, {FLOORS}, {climb}, {nightmare}, {endless}, {floors_cleared}, {ghosts_evaded}, {earned}, {unlocks}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "Records. Highest floor cleared: {cleared} of {FLOORS}. Play, {climb}. "
 "{nightmare} {endless} Floors cleared in all: {floors_cleared}. Ghosts "
@@ -41829,53 +41829,53 @@ msgstr ""
 
 #. placeholders: {earned}, {unlocks}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Unlocks: {earned} of {unlocks}."
 msgstr ""
 
 #. placeholders: {nightmare}, {endless}, {floors_cleared}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "{nightmare} {endless} Floors cleared in all: {floors_cleared}."
 msgstr ""
 
 #. placeholders: {first}, {last}, {name}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Floors {first} to {last}, {name}: locked."
 msgstr ""
 
 #. placeholders: {n}, {t}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "floor {n}, {t}"
 msgstr ""
 
 #. placeholders: {n}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "floor {n}, not yet cleared"
 msgstr ""
 
 #. placeholders: {first}, {last}, {name}, {join}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Floors {first} to {last}, {name}: {join}."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid " 1 curse on."
 msgstr ""
 
 #. placeholders: {n}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid " {n} curses on."
 msgstr ""
 
 #. placeholders: {from}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Climb from floor {from}, your highest open floor, as far as you can."
 msgstr ""
 
 #. placeholders: {from}, {sentence_start}, {cursed}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "Climb from floor {from}, your highest open floor, as far as you can. "
 "{sentence_start}.{cursed}"
@@ -41883,87 +41883,87 @@ msgstr ""
 
 #. placeholders: {nightmare_deepest}, {best_score}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Deepest floor cleared {nightmare_deepest}, {best_score}."
 msgstr ""
 
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "The whole house from floor 1 with less time, faster ghosts and courage that "
 "lasts the run."
 msgstr ""
 
 #. placeholders: {nightmare_deepest}, {best_score}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "The whole house from floor 1 with less time, faster ghosts and courage that "
 "lasts the run. Deepest floor cleared {nightmare_deepest}, {best_score}."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs games/haunted-hallways/src/unlocks.rs
+#: games/haunted-hallways/src/public.rs games/haunted-hallways/src/unlocks.rs
 msgid "Nightmare"
 msgstr ""
 
 #. placeholders: {NIGHTMARE_AT}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Nightmare opens once you clear floor {NIGHTMARE_AT}."
 msgstr ""
 
 #. placeholders: {NIGHTMARE_AT}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Clear floor {NIGHTMARE_AT} to open Nightmare."
 msgstr ""
 
 #. placeholders: {endless_deepest}, {best_score}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Deepest floor cleared {endless_deepest}, {best_score}."
 msgstr ""
 
 #. placeholders: {FLOORS}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "The floors below floor {FLOORS}, without end."
 msgstr ""
 
 #. placeholders: {FLOORS}, {endless_deepest}, {best_score}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "The floors below floor {FLOORS}, without end. Deepest floor cleared "
 "{endless_deepest}, {best_score}."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs games/haunted-hallways/src/unlocks.rs
+#: games/haunted-hallways/src/public.rs games/haunted-hallways/src/unlocks.rs
 msgid "Endless night"
 msgstr ""
 
 #. placeholders: {FLOORS}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Endless night opens once you clear floor {FLOORS}."
 msgstr ""
 
 #. placeholders: {FLOORS}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Clear floor {FLOORS} to open Endless night."
 msgstr ""
 
 #. placeholders: {PLAY}, {from}, {name}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "{PLAY}, floor {from}: {name}"
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Floor select"
 msgstr ""
 
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Replay any floor you have reached for its best time."
 msgstr ""
 
 #. placeholders: {open_floors}, {FLOORS}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "Replay any floor you have reached for its best time. {open_floors} of "
 "{FLOORS} open."
@@ -41971,92 +41971,92 @@ msgstr ""
 
 #. placeholders: {open_floors}, {FLOORS}
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "{open_floors} of {FLOORS} open."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "How deep you have gone, your best times and scores, and your challenge "
 "results."
 msgstr ""
 
 #. one sentence of a longer line
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "A daily floor, a weekly climb and a monthly masked ball, the same haunted "
 "house for every player."
 msgstr ""
 
 #. placeholders: {resets}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "A daily floor, a weekly climb and a monthly masked ball, the same haunted "
 "house for every player. {resets}"
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "Up and Down choose a wing of ten floors, Enter lists its floors, Escape "
 "goes back."
 msgstr ""
 
 #. placeholders: {first}, {last}, {name}, {cleared}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Floors {first} to {last}, {name}, {cleared} of 10 cleared"
 msgstr ""
 
 #. placeholders: {WING_FLOORS}, {name}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "The {WING_FLOORS} floors of {name}."
 msgstr ""
 
 #. placeholders: {first}, {last}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Floors {first} to {last}"
 msgstr ""
 
 #. placeholders: {first}, {first2}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Clear floor {first} to open floor {first2}."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "Up and Down choose a floor, Enter plays it on its own, Escape goes back."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs games/liberty-lights/src/public.rs games/liberty-lights/src/results.rs
+#: games/haunted-hallways/src/public.rs games/liberty-lights/src/lib.rs games/liberty-lights/src/results.rs
 msgid "not cleared"
 msgstr ""
 
 #. placeholders: {join}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid " Twists: {join}."
 msgstr ""
 
 #. placeholders: {rooms}, {clock_words}, {twists}, {sentence_start}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid ""
 "{rooms} rooms, {clock_words} on the haunt clock.{twists} {sentence_start}."
 msgstr ""
 
 #. placeholders: {n}
-#: games/haunted-hallways/src/lib.rs games/haunted-hallways/src/rules.rs
+#: games/haunted-hallways/src/public.rs games/haunted-hallways/src/rules.rs
 msgid "floor {n}"
 msgstr ""
 
 #. placeholders: {n}, {time}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Floor {n}, {time}"
 msgstr ""
 
 #. placeholders: {n}, {n2}
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Clear floor {n} to open floor {n2}."
 msgstr ""
 
-#: games/haunted-hallways/src/lib.rs
+#: games/haunted-hallways/src/public.rs
 msgid "Return to the list of wings."
 msgstr ""
 
@@ -54780,7 +54780,7 @@ msgid ""
 "challenges."
 msgstr ""
 
-#: games/liberty-lights/src/challenge_menu.rs games/liberty-lights/src/public.rs games/liberty-lights/src/tutorial.rs lang/names.txt
+#: games/liberty-lights/src/challenge_menu.rs games/liberty-lights/src/lib.rs games/liberty-lights/src/tutorial.rs lang/names.txt
 msgid "Liberty Lights"
 msgstr ""
 
@@ -55174,7 +55174,7 @@ msgstr ""
 msgid "show {stage} of {acts}"
 msgstr ""
 
-#: games/liberty-lights/src/freestyle.rs games/liberty-lights/src/public.rs
+#: games/liberty-lights/src/freestyle.rs games/liberty-lights/src/lib.rs
 msgid "Freestyle show"
 msgstr ""
 
@@ -55220,7 +55220,7 @@ msgid ""
 "level.{best}"
 msgstr ""
 
-#: games/liberty-lights/src/freestyle.rs games/liberty-lights/src/practice.rs games/liberty-lights/src/public.rs
+#: games/liberty-lights/src/freestyle.rs games/liberty-lights/src/lib.rs games/liberty-lights/src/practice.rs
 msgid "Return to the Liberty Lights title."
 msgstr ""
 
@@ -55529,6 +55529,176 @@ msgid ""
 "{ACTS} acts cleared."
 msgstr ""
 
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"Direct a Fourth of July fireworks show, matching each pattern of booms, "
+"crackles, whistles and sparkles across the sky."
+msgstr ""
+
+#. placeholders: {best_value}
+#: games/liberty-lights/src/lib.rs
+msgid "Grand finale: {best_value}."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid "Grand finale: locked until level 20 is cleared."
+msgstr ""
+
+#. placeholders: {cleared}, {TOTAL_LEVELS}
+#. one sentence of a longer line
+#: games/liberty-lights/src/lib.rs
+msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr ""
+
+#. placeholders: {best_combo}
+#. one sentence of a longer line
+#: games/liberty-lights/src/lib.rs
+msgid "Longest combo: {best_combo}."
+msgstr ""
+
+#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
+"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr ""
+
+#. placeholders: {total}
+#. one sentence of a longer line
+#: games/liberty-lights/src/lib.rs
+msgid "Run total: {total}."
+msgstr ""
+
+#. placeholders: {finale}, {my_show}
+#. one sentence of a longer line
+#: games/liberty-lights/src/lib.rs
+msgid "{finale} Your saved show: {my_show}."
+msgstr ""
+
+#. placeholders: {level}, {cleared}, {best}
+#: games/liberty-lights/src/lib.rs
+msgid "Level {level}: {cleared}, {best}."
+msgstr ""
+
+#. placeholders: {NAME}
+#: games/liberty-lights/src/lib.rs
+msgid "{NAME}, rehearsal"
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid "Rehearsal: the opening salute of Independence night."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs games/liberty-lights/help.md
+msgid "Grand finale"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent. {sentence_start}."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid "The grand finale opens once you clear level 20."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid "Clear level 20 to open an endless run of ever faster shows."
+msgstr ""
+
+#. placeholders: {PLAY}, {next}
+#: games/liberty-lights/src/lib.rs
+msgid "{PLAY}, level {next}"
+msgstr ""
+
+#. placeholders: {format}
+#. one sentence of a longer line
+#: games/liberty-lights/src/lib.rs
+msgid "{format} to match."
+msgstr ""
+
+#. placeholders: {format}, {tier_description}, {sentence_start}
+#: games/liberty-lights/src/lib.rs
+msgid "{format} to match. {tier_description} {sentence_start}."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs games/liberty-lights/src/rules.rs
+msgid "One firework"
+msgstr ""
+
+#. placeholders: {n}
+#: games/liberty-lights/src/lib.rs games/liberty-lights/src/replay.rs games/liberty-lights/src/rules.rs games/liberty-lights/src/show.rs
+msgid "{n} fireworks"
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"Compose your own fireworks show without scoring, save it, then try matching "
+"it back like a level."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid "Level select"
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid "Play any of the 20 levels."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"An unscored launch range where you can fire freely and learn each firework "
+"by name."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"Your best show points for every level, the best run, the grand finale, your "
+"Independence night keepsakes and your challenge results."
+msgstr ""
+
+#: games/liberty-lights/src/lib.rs
+msgid "Play every firework, direction and cue in the game by name."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/liberty-lights/src/lib.rs
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player. {resets}"
+msgstr ""
+
+#. placeholders: {best_line}
+#: games/liberty-lights/src/lib.rs
+msgid ", cleared, {best_line}"
+msgstr ""
+
+#. placeholders: {level}, {cleared}
+#: games/liberty-lights/src/lib.rs
+msgid "Level {level}{cleared}"
+msgstr ""
+
+#. placeholders: {tier_description}
+#: games/liberty-lights/src/lib.rs
+msgid "{tier_description} 1 firework."
+msgstr ""
+
 #: games/liberty-lights/src/practice.rs
 msgid ""
 "Enter plays the chosen sound. On a firework row, Left and Right play it on "
@@ -55735,176 +55905,6 @@ msgstr ""
 
 #: games/liberty-lights/src/progress.rs
 msgid "my show"
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid ""
-"Direct a Fourth of July fireworks show, matching each pattern of booms, "
-"crackles, whistles and sparkles across the sky."
-msgstr ""
-
-#. placeholders: {best_value}
-#: games/liberty-lights/src/public.rs
-msgid "Grand finale: {best_value}."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid "Grand finale: locked until level 20 is cleared."
-msgstr ""
-
-#. placeholders: {cleared}, {TOTAL_LEVELS}
-#. one sentence of a longer line
-#: games/liberty-lights/src/public.rs
-msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr ""
-
-#. placeholders: {best_combo}
-#. one sentence of a longer line
-#: games/liberty-lights/src/public.rs
-msgid "Longest combo: {best_combo}."
-msgstr ""
-
-#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
-#: games/liberty-lights/src/public.rs
-msgid ""
-"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
-"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr ""
-
-#. placeholders: {total}
-#. one sentence of a longer line
-#: games/liberty-lights/src/public.rs
-msgid "Run total: {total}."
-msgstr ""
-
-#. placeholders: {finale}, {my_show}
-#. one sentence of a longer line
-#: games/liberty-lights/src/public.rs
-msgid "{finale} Your saved show: {my_show}."
-msgstr ""
-
-#. placeholders: {level}, {cleared}, {best}
-#: games/liberty-lights/src/public.rs
-msgid "Level {level}: {cleared}, {best}."
-msgstr ""
-
-#. placeholders: {NAME}
-#: games/liberty-lights/src/public.rs
-msgid "{NAME}, rehearsal"
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid "Rehearsal: the opening salute of Independence night."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs games/liberty-lights/help.md
-msgid "Grand finale"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/liberty-lights/src/public.rs
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent."
-msgstr ""
-
-#. placeholders: {sentence_start}
-#: games/liberty-lights/src/public.rs
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent. {sentence_start}."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid "The grand finale opens once you clear level 20."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid "Clear level 20 to open an endless run of ever faster shows."
-msgstr ""
-
-#. placeholders: {PLAY}, {next}
-#: games/liberty-lights/src/public.rs
-msgid "{PLAY}, level {next}"
-msgstr ""
-
-#. placeholders: {format}
-#. one sentence of a longer line
-#: games/liberty-lights/src/public.rs
-msgid "{format} to match."
-msgstr ""
-
-#. placeholders: {format}, {tier_description}, {sentence_start}
-#: games/liberty-lights/src/public.rs
-msgid "{format} to match. {tier_description} {sentence_start}."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs games/liberty-lights/src/rules.rs
-msgid "One firework"
-msgstr ""
-
-#. placeholders: {n}
-#: games/liberty-lights/src/public.rs games/liberty-lights/src/replay.rs games/liberty-lights/src/rules.rs games/liberty-lights/src/show.rs
-msgid "{n} fireworks"
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid ""
-"Compose your own fireworks show without scoring, save it, then try matching "
-"it back like a level."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid "Level select"
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid "Play any of the 20 levels."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid ""
-"An unscored launch range where you can fire freely and learn each firework "
-"by name."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid ""
-"Your best show points for every level, the best run, the grand finale, your "
-"Independence night keepsakes and your challenge results."
-msgstr ""
-
-#: games/liberty-lights/src/public.rs
-msgid "Play every firework, direction and cue in the game by name."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/liberty-lights/src/public.rs
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/liberty-lights/src/public.rs
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player. {resets}"
-msgstr ""
-
-#. placeholders: {best_line}
-#: games/liberty-lights/src/public.rs
-msgid ", cleared, {best_line}"
-msgstr ""
-
-#. placeholders: {level}, {cleared}
-#: games/liberty-lights/src/public.rs
-msgid "Level {level}{cleared}"
-msgstr ""
-
-#. placeholders: {tier_description}
-#: games/liberty-lights/src/public.rs
-msgid "{tier_description} 1 firework."
 msgstr ""
 
 #: games/liberty-lights/src/replay.rs
