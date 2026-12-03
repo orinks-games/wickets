@@ -42007,229 +42007,6 @@ msgid ""
 msgstr ""
 "Oggi una banda del villaggio vicino suona sul prato di Larkfield dopo cena."
 
-msgid "larkfield"
-msgstr ""
-
-msgid ""
-"Turn an empty river hamlet into a lively home, farming the fields, raising "
-"buildings and helping every settler achieve their dream."
-msgstr ""
-
-#. placeholders: {STORIES}
-#. one sentence of a longer line
-msgid ""
-"Each settler who sees their dream come true leaves something here: "
-"{STORIES} to find."
-msgstr ""
-"Ogni abitante che vede avverarsi il suo sogno lascia qui qualcosa: "
-"{STORIES} da trovare."
-
-#. one sentence of a longer line
-msgid "The keepsake shelf is empty."
-msgstr "La mensola dei ricordi è vuota."
-
-#. placeholders: {STORIES}
-msgid ""
-"The keepsake shelf is empty. Each settler who sees their dream come true "
-"leaves something here: {STORIES} to find."
-msgstr ""
-"La mensola dei ricordi è vuota. Ogni abitante che vede avverarsi il suo "
-"sogno lascia qui qualcosa: {STORIES} da trovare."
-
-#. placeholders: {kept}, {STORIES}
-msgid "The keepsake shelf: {kept} of {STORIES}."
-msgstr "La mensola dei ricordi: {kept} su {STORIES}."
-
-#. placeholders: {day_of_season}, {name}, {year}
-#. one sentence of a longer line
-msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
-msgstr "Il tuo borgo: giorno {day_of_season} di {name}, anno {year}."
-
-#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
-msgid ""
-"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
-"buildings, {n2}, {n3}."
-msgstr ""
-"Il tuo borgo: giorno {day_of_season} di {name}, anno {year}. {n}, {built} "
-"edifici su 8, {n2}, {n3}."
-
-#. placeholders: {n}, {built}, {n2}, {n3}
-#. one sentence of a longer line
-msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
-msgstr "{n}, {built} edifici su 8, {n2}, {n3}."
-
-msgid "settler"
-msgstr "abitante"
-
-msgid "settlers"
-msgstr "abitanti"
-
-msgid "keepsake"
-msgstr "ricordo"
-
-msgid "keepsakes"
-msgstr "ricordi"
-
-msgid "festival held"
-msgstr "festa tenuta"
-
-msgid "festivals held"
-msgstr "feste tenute"
-
-msgid "No hamlet yet."
-msgstr "Ancora nessun borgo."
-
-msgid "No full years yet."
-msgstr "Ancora nessun anno intero."
-
-msgid "1 full year in Larkfield."
-msgstr "1 anno intero a Larkfield."
-
-#. placeholders: {n}
-msgid "{n} full years in Larkfield."
-msgstr "{n} anni interi a Larkfield."
-
-#. placeholders: {hamlet}, {years}
-msgid "Records. {hamlet} {years}"
-msgstr "Primati. {hamlet} {years}"
-
-#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
-msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
-msgstr "{PLAY}, giorno {day_of_season} di {name}, anno {year}"
-
-msgid "Back to your hamlet. 1 settler lives there."
-msgstr "Torni al tuo borgo. Ci vive 1 abitante."
-
-#. one sentence of a longer line
-msgid "Back to your hamlet."
-msgstr "Torni al tuo borgo."
-
-#. placeholders: {settlers}
-msgid "Back to your hamlet. {settlers} settlers live there."
-msgstr "Torni al tuo borgo. Ci vivono {settlers} abitanti."
-
-#. placeholders: {settlers}
-#. one sentence of a longer line
-msgid "{settlers} settlers live there."
-msgstr "Ci vivono {settlers} abitanti."
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, a new hamlet"
-msgstr "{PLAY}, un nuovo borgo"
-
-msgid ""
-"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
-"Your hamlet is saved between visits."
-msgstr ""
-
-msgid ""
-"Your hamlet so far, the years you have kept it, and your challenge results."
-msgstr ""
-"Il tuo borgo finora, gli anni in cui l'hai curato e i risultati delle sfide."
-
-#. one sentence of a longer line
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal. {resets}"
-msgstr ""
-
-#. placeholders: {kept}, {STORIES}
-msgid "Keepsake shelf, {kept} of {STORIES}"
-msgstr "Mensola dei ricordi, {kept} su {STORIES}"
-
-msgid "What each settler left you when their dream came true."
-msgstr ""
-"Cosa ti ha lasciato ogni abitante quando il suo sogno si è avverato."
-
-#. placeholders: {name}
-msgid "Pace: {name}"
-msgstr "Ritmo: {name}"
-
-#. placeholders: {name}
-#. one sentence of a longer line
-msgid "Pace: {name}."
-msgstr "Ritmo: {name}."
-
-#. placeholders: {name}, {about}
-msgid "Pace: {name}. {about}"
-msgstr "Ritmo: {name}. {about}"
-
-msgid ""
-"How often visitors, troubles and storms come to your hamlet. Challenges are "
-"not changed."
-msgstr ""
-"Quanto spesso arrivano visitatori, guai e tempeste nel borgo. Le sfide non "
-"cambiano."
-
-#. placeholders: {name}
-msgid "Day length: {name}"
-msgstr "Durata del giorno: {name}"
-
-msgid ""
-"How long a day lasts from the morning to the supper bell. Longer days leave "
-"more time to walk and work."
-msgstr ""
-"Quanto dura un giorno, dal mattino alla campana della cena. Giorni più "
-"lunghi danno più tempo per camminare e lavorare."
-
-msgid "Settlers' tune: off"
-msgstr "Musica degli abitanti: no"
-
-msgid "Settlers' tune: on"
-msgstr "Musica degli abitanti: sì"
-
-msgid ""
-"When on, every settler plays their instrument from where they are working. "
-"Off, only the birds and the river."
-msgstr ""
-"Se sì, ogni abitante suona il suo strumento da dove lavora. Se no, solo gli "
-"uccelli e il fiume."
-
-msgid "Work from along the lane: off"
-msgstr "Lavoro lungo il viottolo: no"
-
-msgid "Work from along the lane: on"
-msgstr "Lavoro lungo il viottolo: sì"
-
-msgid ""
-"When on, the sounds of settlers chopping, hammering and fishing play from "
-"wherever they are. Off, only the work where you stand."
-msgstr ""
-"Se sì, i suoni degli abitanti che tagliano, martellano e pescano arrivano "
-"da dove sono. Se no, solo i lavori dove sei tu."
-
-msgid "Start over"
-msgstr "Ricomincia"
-
-msgid ""
-"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
-"shelf go. Settings and challenge results are kept."
-msgstr ""
-"Lasciare il borgo e iniziarne uno nuovo? Abitanti, edifici e mensola dei "
-"ricordi spariscono. Impostazioni e risultati delle sfide restano."
-
-msgid "Started over"
-msgstr "Ricominciato"
-
-msgid "Yes, start a new hamlet"
-msgstr "Sì, inizia un nuovo borgo"
-
-msgid "No, keep my hamlet"
-msgstr "No, tieni il mio borgo"
-
-msgid ""
-"Leaves your hamlet for a new, empty one. Settings and challenge results are "
-"kept."
-msgstr ""
-"Lascia il borgo per uno nuovo e vuoto. Impostazioni e risultati delle sfide "
-"restano."
-
 msgid "Sow which seed?"
 msgstr "Quale seme seminare?"
 
@@ -43027,6 +42804,229 @@ msgstr "violino"
 
 msgid "harp"
 msgstr "arpa"
+
+msgid "larkfield"
+msgstr ""
+
+msgid ""
+"Turn an empty river hamlet into a lively home, farming the fields, raising "
+"buildings and helping every settler achieve their dream."
+msgstr ""
+
+#. placeholders: {STORIES}
+#. one sentence of a longer line
+msgid ""
+"Each settler who sees their dream come true leaves something here: "
+"{STORIES} to find."
+msgstr ""
+"Ogni abitante che vede avverarsi il suo sogno lascia qui qualcosa: "
+"{STORIES} da trovare."
+
+#. one sentence of a longer line
+msgid "The keepsake shelf is empty."
+msgstr "La mensola dei ricordi è vuota."
+
+#. placeholders: {STORIES}
+msgid ""
+"The keepsake shelf is empty. Each settler who sees their dream come true "
+"leaves something here: {STORIES} to find."
+msgstr ""
+"La mensola dei ricordi è vuota. Ogni abitante che vede avverarsi il suo "
+"sogno lascia qui qualcosa: {STORIES} da trovare."
+
+#. placeholders: {kept}, {STORIES}
+msgid "The keepsake shelf: {kept} of {STORIES}."
+msgstr "La mensola dei ricordi: {kept} su {STORIES}."
+
+#. placeholders: {day_of_season}, {name}, {year}
+#. one sentence of a longer line
+msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
+msgstr "Il tuo borgo: giorno {day_of_season} di {name}, anno {year}."
+
+#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
+msgid ""
+"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
+"buildings, {n2}, {n3}."
+msgstr ""
+"Il tuo borgo: giorno {day_of_season} di {name}, anno {year}. {n}, {built} "
+"edifici su 8, {n2}, {n3}."
+
+#. placeholders: {n}, {built}, {n2}, {n3}
+#. one sentence of a longer line
+msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
+msgstr "{n}, {built} edifici su 8, {n2}, {n3}."
+
+msgid "settler"
+msgstr "abitante"
+
+msgid "settlers"
+msgstr "abitanti"
+
+msgid "keepsake"
+msgstr "ricordo"
+
+msgid "keepsakes"
+msgstr "ricordi"
+
+msgid "festival held"
+msgstr "festa tenuta"
+
+msgid "festivals held"
+msgstr "feste tenute"
+
+msgid "No hamlet yet."
+msgstr "Ancora nessun borgo."
+
+msgid "No full years yet."
+msgstr "Ancora nessun anno intero."
+
+msgid "1 full year in Larkfield."
+msgstr "1 anno intero a Larkfield."
+
+#. placeholders: {n}
+msgid "{n} full years in Larkfield."
+msgstr "{n} anni interi a Larkfield."
+
+#. placeholders: {hamlet}, {years}
+msgid "Records. {hamlet} {years}"
+msgstr "Primati. {hamlet} {years}"
+
+#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
+msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
+msgstr "{PLAY}, giorno {day_of_season} di {name}, anno {year}"
+
+msgid "Back to your hamlet. 1 settler lives there."
+msgstr "Torni al tuo borgo. Ci vive 1 abitante."
+
+#. one sentence of a longer line
+msgid "Back to your hamlet."
+msgstr "Torni al tuo borgo."
+
+#. placeholders: {settlers}
+msgid "Back to your hamlet. {settlers} settlers live there."
+msgstr "Torni al tuo borgo. Ci vivono {settlers} abitanti."
+
+#. placeholders: {settlers}
+#. one sentence of a longer line
+msgid "{settlers} settlers live there."
+msgstr "Ci vivono {settlers} abitanti."
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, a new hamlet"
+msgstr "{PLAY}, un nuovo borgo"
+
+msgid ""
+"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
+"Your hamlet is saved between visits."
+msgstr ""
+
+msgid ""
+"Your hamlet so far, the years you have kept it, and your challenge results."
+msgstr ""
+"Il tuo borgo finora, gli anni in cui l'hai curato e i risultati delle sfide."
+
+#. one sentence of a longer line
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal. {resets}"
+msgstr ""
+
+#. placeholders: {kept}, {STORIES}
+msgid "Keepsake shelf, {kept} of {STORIES}"
+msgstr "Mensola dei ricordi, {kept} su {STORIES}"
+
+msgid "What each settler left you when their dream came true."
+msgstr ""
+"Cosa ti ha lasciato ogni abitante quando il suo sogno si è avverato."
+
+#. placeholders: {name}
+msgid "Pace: {name}"
+msgstr "Ritmo: {name}"
+
+#. placeholders: {name}
+#. one sentence of a longer line
+msgid "Pace: {name}."
+msgstr "Ritmo: {name}."
+
+#. placeholders: {name}, {about}
+msgid "Pace: {name}. {about}"
+msgstr "Ritmo: {name}. {about}"
+
+msgid ""
+"How often visitors, troubles and storms come to your hamlet. Challenges are "
+"not changed."
+msgstr ""
+"Quanto spesso arrivano visitatori, guai e tempeste nel borgo. Le sfide non "
+"cambiano."
+
+#. placeholders: {name}
+msgid "Day length: {name}"
+msgstr "Durata del giorno: {name}"
+
+msgid ""
+"How long a day lasts from the morning to the supper bell. Longer days leave "
+"more time to walk and work."
+msgstr ""
+"Quanto dura un giorno, dal mattino alla campana della cena. Giorni più "
+"lunghi danno più tempo per camminare e lavorare."
+
+msgid "Settlers' tune: off"
+msgstr "Musica degli abitanti: no"
+
+msgid "Settlers' tune: on"
+msgstr "Musica degli abitanti: sì"
+
+msgid ""
+"When on, every settler plays their instrument from where they are working. "
+"Off, only the birds and the river."
+msgstr ""
+"Se sì, ogni abitante suona il suo strumento da dove lavora. Se no, solo gli "
+"uccelli e il fiume."
+
+msgid "Work from along the lane: off"
+msgstr "Lavoro lungo il viottolo: no"
+
+msgid "Work from along the lane: on"
+msgstr "Lavoro lungo il viottolo: sì"
+
+msgid ""
+"When on, the sounds of settlers chopping, hammering and fishing play from "
+"wherever they are. Off, only the work where you stand."
+msgstr ""
+"Se sì, i suoni degli abitanti che tagliano, martellano e pescano arrivano "
+"da dove sono. Se no, solo i lavori dove sei tu."
+
+msgid "Start over"
+msgstr "Ricomincia"
+
+msgid ""
+"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
+"shelf go. Settings and challenge results are kept."
+msgstr ""
+"Lasciare il borgo e iniziarne uno nuovo? Abitanti, edifici e mensola dei "
+"ricordi spariscono. Impostazioni e risultati delle sfide restano."
+
+msgid "Started over"
+msgstr "Ricominciato"
+
+msgid "Yes, start a new hamlet"
+msgstr "Sì, inizia un nuovo borgo"
+
+msgid "No, keep my hamlet"
+msgstr "No, tieni il mio borgo"
+
+msgid ""
+"Leaves your hamlet for a new, empty one. Settings and challenge results are "
+"kept."
+msgstr ""
+"Lascia il borgo per uno nuovo e vuoto. Impostazioni e risultati delle sfide "
+"restano."
 
 msgid "the gate"
 msgstr "il cancello"
