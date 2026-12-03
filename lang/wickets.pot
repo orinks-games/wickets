@@ -3563,7 +3563,7 @@ msgstr ""
 msgid "cupids-quiver"
 msgstr ""
 
-#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/clover-jig/src/lib.rs
+#: crates/wickets/src/games.rs crates/wickets/src/soundtrack.rs games/clover-jig/src/public.rs
 msgid "clover-jig"
 msgstr ""
 
@@ -4106,7 +4106,7 @@ msgstr ""
 msgid "fireside-patience"
 msgstr ""
 
-#: crates/wickets/src/soundtrack.rs games/graveyard-shuffle/src/lib.rs
+#: crates/wickets/src/soundtrack.rs games/graveyard-shuffle/src/public.rs
 msgid "graveyard-shuffle"
 msgstr ""
 
@@ -5840,7 +5840,7 @@ msgid "Challenges."
 msgstr ""
 
 #. placeholders: {join}
-#: games/basket-run/src/lib.rs games/belfry/src/public.rs games/birdsong-trail/src/public.rs games/clover-jig/src/lib.rs
+#: games/basket-run/src/lib.rs games/belfry/src/public.rs games/birdsong-trail/src/public.rs games/clover-jig/src/public.rs
 msgid "Challenges. {join}"
 msgstr ""
 
@@ -5950,7 +5950,7 @@ msgid ""
 "Leave it off for a whole run to earn a tenth more on everything you bank."
 msgstr ""
 
-#: games/basket-run/src/lib.rs games/clover-jig/src/lib.rs games/dragon-dance/src/lib.rs games/graveyard-shuffle/src/lib.rs
+#: games/basket-run/src/lib.rs games/clover-jig/src/public.rs games/dragon-dance/src/lib.rs games/graveyard-shuffle/src/public.rs
 msgid ""
 "Up and Down move through the menu, Enter chooses, and Escape returns to the "
 "parlor."
@@ -14584,12 +14584,12 @@ msgstr ""
 msgid "{name}: {format} danced. {join}"
 msgstr ""
 
-#: games/clover-jig/src/challenge.rs games/clover-jig/src/lib.rs games/clover-jig/src/play.rs
+#: games/clover-jig/src/challenge.rs games/clover-jig/src/play.rs games/clover-jig/src/public.rs
 msgid "1 tune"
 msgstr ""
 
 #. placeholders: {n}
-#: games/clover-jig/src/challenge.rs games/clover-jig/src/lib.rs games/clover-jig/src/play.rs
+#: games/clover-jig/src/challenge.rs games/clover-jig/src/play.rs games/clover-jig/src/public.rs
 msgid "{n} tunes"
 msgstr ""
 
@@ -14610,292 +14610,6 @@ msgid ""
 "{title} result: {points_words}. {score_line} {streak_sentence} {resets}"
 msgstr ""
 
-#: games/clover-jig/src/lib.rs games/clover-jig/src/tutorial.rs lang/names.txt
-msgid "Clover Jig"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Step onto the floor at the village ceili and dance jigs and reels on the "
-"beat as the caller shouts each move."
-msgstr ""
-
-#. placeholders: {b}
-#: games/clover-jig/src/lib.rs games/graveyard-shuffle/src/lib.rs games/liberty-lights/src/lib.rs games/little-rapids/src/progress.rs
-msgid "best {b}"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs games/graveyard-shuffle/src/lib.rs
-msgid "not danced yet"
-msgstr ""
-
-#. placeholders: {title}, {best}, {stars}
-#: games/clover-jig/src/lib.rs games/graveyard-shuffle/src/lib.rs
-msgid "{title}: {best}, {stars} of 9 stars."
-msgstr ""
-
-#. placeholders: {b}
-#: games/clover-jig/src/lib.rs
-msgid " Ceili night: best {b}."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid "1 set"
-msgstr ""
-
-#. placeholders: {n}
-#: games/clover-jig/src/lib.rs
-msgid "{n} sets"
-msgstr ""
-
-#. placeholders: {total_stars}, {open}, {SETS}, {ceili}
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Records. Stars: {total_stars} of 36. Sets open: {open} of {SETS}.{ceili}"
-msgstr ""
-
-#. placeholders: {open}, {SETS}, {ceili}
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "Sets open: {open} of {SETS}.{ceili}"
-msgstr ""
-
-#. placeholders: {total_stars}
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "Stars: {total_stars} of 36."
-msgstr ""
-
-#. placeholders: {set_count}, {tunes}, {steps_words}, {spot_on}
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Danced so far: {set_count}, {tunes}, {steps_words} in time, {spot_on} of "
-"them spot on."
-msgstr ""
-
-#. placeholders: {set_count}, {tunes}, {steps_words}, {spot_on}, {steps_words2}, {steps_words3}
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Danced so far: {set_count}, {tunes}, {steps_words} in time, {spot_on} of "
-"them spot on. Longest run in time: {steps_words2}. Practice room: "
-"{steps_words3}."
-msgstr ""
-
-#. placeholders: {steps_words2}
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "Longest run in time: {steps_words2}."
-msgstr ""
-
-#. placeholders: {steps_words3}
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "Practice room: {steps_words3}."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid "no four-leaf clover yet"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid "1 four-leaf clover found"
-msgstr ""
-
-#. placeholders: {n}
-#: games/clover-jig/src/lib.rs
-msgid "{n} four-leaf clovers found"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid "1 shamrock"
-msgstr ""
-
-#. placeholders: {n}
-#: games/clover-jig/src/lib.rs
-msgid "{n} shamrocks"
-msgstr ""
-
-#. placeholders: {sentence_start}, {shamrocks}, {sentence_start2}
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Keepsakes. {sentence_start}, from {shamrocks} in the tunes. "
-"{sentence_start2}."
-msgstr ""
-
-#. placeholders: {sentence_start}, {shamrocks}
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "{sentence_start}, from {shamrocks} in the tunes."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "No ceili keepsakes yet."
-msgstr ""
-
-#. placeholders: {countdown}
-#: games/clover-jig/src/lib.rs
-msgid ""
-"No ceili keepsakes yet. The village ceili opens on Saint Patrick's Day, "
-"March 17. {countdown}"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "The village ceili opens on Saint Patrick's Day, March 17."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs games/clover-jig/src/play.rs
-msgid "danced once"
-msgstr ""
-
-#. placeholders: {n}
-#: games/clover-jig/src/lib.rs games/clover-jig/src/play.rs
-msgid "danced {n} times"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs games/clover-jig/src/play.rs
-msgid "four-leaf clover found"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid "no clover"
-msgstr ""
-
-#. placeholders: {year}, {nights}, {best}, {clover}, {luck_words}
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Saint Patrick's Day {year}: ceili night {nights}, best {best}, {clover}, "
-"{luck_words}."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"A four-leaf clover hides in the third or fourth tune, once a night, on one "
-"of the calls. Dance that step to find it."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"The four-leaf clover has been out once tonight already, so tonight's dances "
-"have shamrocks only."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Ceili night. The village hall is packed for Saint Patrick's Day, and the "
-"full band is on stage: fiddle, whistle, harp, accordion, bass, and bodhran."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"The band plays a four-tune set dance back to back, with the caller naming "
-"each figure between tunes. Every step is called, and shamrocks hide in "
-"every tune."
-msgstr ""
-
-#. placeholders: {year}
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "Every set dance you finish updates your keepsake for {year}."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid "Press Escape here to go back without dancing."
-msgstr ""
-
-#. placeholders: {clover}, {year}
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid ""
-"{clover} Every set dance you finish updates your keepsake for {year}."
-msgstr ""
-
-#. placeholders: {clover}, {year}
-#: games/clover-jig/src/lib.rs
-msgid ""
-"{clover} Every set dance you finish updates your keepsake for {year}. Press "
-"Escape here to go back without dancing."
-msgstr ""
-
-#. placeholders: {join}
-#: games/clover-jig/src/lib.rs
-msgid "Three tunes in a row: {join}."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs games/clover-jig/src/play.rs games/clover-jig/src/season.rs games/clover-jig/help.md
-msgid "Ceili night"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs games/clover-jig/src/picker.rs
-msgid "Set select"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid "Pick any set you have unlocked and check your stars on each."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs games/clover-jig/src/picker.rs games/clover-jig/src/play.rs games/graveyard-shuffle/src/lib.rs games/liberty-lights/help.md
-msgid "Practice room"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Practice any unlocked tune at your own pace. The music holds at each step "
-"until you dance it."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Check your stars, best scores for every set, total steps danced, and "
-"challenge results."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs games/dragon-dance/src/lib.rs games/rooftop-garden/src/menus.rs games/slow-kettle/src/public.rs games/dragon-dance/help.md
-msgid "Keepsakes"
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"View your luck points, four-leaf clovers, and keepsakes from each Saint "
-"Patrick's Day ceili."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid "Spoken call-outs: on. Each call is also spoken aloud."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid "Spoken call-outs: off. Only the caller announces the steps."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"When on, the game also speaks each step aloud as the caller calls it."
-msgstr ""
-
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Preview every call, step, and cue in the game by name, along with the key "
-"for each step."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Take on a daily tune, a weekly set, and a monthly long set, with the same "
-"calls for every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/clover-jig/src/lib.rs
-msgid ""
-"Take on a daily tune, a weekly set, and a monthly long set, with the same "
-"calls for every player. {resets}"
-msgstr ""
-
 #. placeholders: {title}, {stars}
 #: games/clover-jig/src/picker.rs games/graveyard-shuffle/src/picker.rs
 msgid "{title}, {stars} of 9 stars"
@@ -14911,12 +14625,20 @@ msgstr ""
 msgid " Best {b}."
 msgstr ""
 
+#: games/clover-jig/src/picker.rs games/clover-jig/src/public.rs
+msgid "Set select"
+msgstr ""
+
 #: games/clover-jig/src/picker.rs
 msgid "Up and Down choose a set, Enter dances it, Escape goes back."
 msgstr ""
 
 #: games/clover-jig/src/picker.rs games/clover-jig/src/soundcheck.rs
 msgid "Return to the Clover Jig title."
+msgstr ""
+
+#: games/clover-jig/src/picker.rs games/clover-jig/src/play.rs games/clover-jig/src/public.rs games/graveyard-shuffle/src/picker.rs games/liberty-lights/help.md
+msgid "Practice room"
 msgstr ""
 
 #: games/clover-jig/src/picker.rs
@@ -14934,6 +14656,10 @@ msgstr ""
 #: games/clover-jig/src/picker.rs
 msgid ""
 "Earn a star on every tune of set {number} to practice the tunes of {name}."
+msgstr ""
+
+#: games/clover-jig/src/play.rs games/clover-jig/src/public.rs games/clover-jig/src/season.rs games/clover-jig/help.md
+msgid "Ceili night"
 msgstr ""
 
 #. placeholders: {sentence_start2}
@@ -15364,6 +15090,19 @@ msgstr ""
 msgid " You found the four-leaf clover."
 msgstr ""
 
+#: games/clover-jig/src/play.rs games/clover-jig/src/public.rs
+msgid "danced once"
+msgstr ""
+
+#. placeholders: {n}
+#: games/clover-jig/src/play.rs games/clover-jig/src/public.rs
+msgid "danced {n} times"
+msgstr ""
+
+#: games/clover-jig/src/play.rs games/clover-jig/src/public.rs
+msgid "four-leaf clover found"
+msgstr ""
+
 #: games/clover-jig/src/play.rs
 msgid "no clover yet"
 msgstr ""
@@ -15509,6 +15248,267 @@ msgstr ""
 #. placeholders: {number}
 #: games/clover-jig/src/progress.rs
 msgid "set {number}"
+msgstr ""
+
+#: games/clover-jig/src/public.rs games/clover-jig/src/tutorial.rs lang/names.txt
+msgid "Clover Jig"
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"Step onto the floor at the village ceili and dance jigs and reels on the "
+"beat as the caller shouts each move."
+msgstr ""
+
+#. placeholders: {b}
+#: games/clover-jig/src/public.rs games/graveyard-shuffle/src/public.rs games/liberty-lights/src/lib.rs games/little-rapids/src/progress.rs
+msgid "best {b}"
+msgstr ""
+
+#: games/clover-jig/src/public.rs games/graveyard-shuffle/src/public.rs
+msgid "not danced yet"
+msgstr ""
+
+#. placeholders: {title}, {best}, {stars}
+#: games/clover-jig/src/public.rs games/graveyard-shuffle/src/public.rs
+msgid "{title}: {best}, {stars} of 9 stars."
+msgstr ""
+
+#. placeholders: {b}
+#: games/clover-jig/src/public.rs
+msgid " Ceili night: best {b}."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid "1 set"
+msgstr ""
+
+#. placeholders: {n}
+#: games/clover-jig/src/public.rs
+msgid "{n} sets"
+msgstr ""
+
+#. placeholders: {total_stars}, {open}, {SETS}, {ceili}
+#: games/clover-jig/src/public.rs
+msgid ""
+"Records. Stars: {total_stars} of 36. Sets open: {open} of {SETS}.{ceili}"
+msgstr ""
+
+#. placeholders: {open}, {SETS}, {ceili}
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "Sets open: {open} of {SETS}.{ceili}"
+msgstr ""
+
+#. placeholders: {total_stars}
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "Stars: {total_stars} of 36."
+msgstr ""
+
+#. placeholders: {set_count}, {tunes}, {steps_words}, {spot_on}
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid ""
+"Danced so far: {set_count}, {tunes}, {steps_words} in time, {spot_on} of "
+"them spot on."
+msgstr ""
+
+#. placeholders: {set_count}, {tunes}, {steps_words}, {spot_on}, {steps_words2}, {steps_words3}
+#: games/clover-jig/src/public.rs
+msgid ""
+"Danced so far: {set_count}, {tunes}, {steps_words} in time, {spot_on} of "
+"them spot on. Longest run in time: {steps_words2}. Practice room: "
+"{steps_words3}."
+msgstr ""
+
+#. placeholders: {steps_words2}
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "Longest run in time: {steps_words2}."
+msgstr ""
+
+#. placeholders: {steps_words3}
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "Practice room: {steps_words3}."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid "no four-leaf clover yet"
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid "1 four-leaf clover found"
+msgstr ""
+
+#. placeholders: {n}
+#: games/clover-jig/src/public.rs
+msgid "{n} four-leaf clovers found"
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid "1 shamrock"
+msgstr ""
+
+#. placeholders: {n}
+#: games/clover-jig/src/public.rs
+msgid "{n} shamrocks"
+msgstr ""
+
+#. placeholders: {sentence_start}, {shamrocks}, {sentence_start2}
+#: games/clover-jig/src/public.rs
+msgid ""
+"Keepsakes. {sentence_start}, from {shamrocks} in the tunes. "
+"{sentence_start2}."
+msgstr ""
+
+#. placeholders: {sentence_start}, {shamrocks}
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "{sentence_start}, from {shamrocks} in the tunes."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "No ceili keepsakes yet."
+msgstr ""
+
+#. placeholders: {countdown}
+#: games/clover-jig/src/public.rs
+msgid ""
+"No ceili keepsakes yet. The village ceili opens on Saint Patrick's Day, "
+"March 17. {countdown}"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "The village ceili opens on Saint Patrick's Day, March 17."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid "no clover"
+msgstr ""
+
+#. placeholders: {year}, {nights}, {best}, {clover}, {luck_words}
+#: games/clover-jig/src/public.rs
+msgid ""
+"Saint Patrick's Day {year}: ceili night {nights}, best {best}, {clover}, "
+"{luck_words}."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"A four-leaf clover hides in the third or fourth tune, once a night, on one "
+"of the calls. Dance that step to find it."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"The four-leaf clover has been out once tonight already, so tonight's dances "
+"have shamrocks only."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"Ceili night. The village hall is packed for Saint Patrick's Day, and the "
+"full band is on stage: fiddle, whistle, harp, accordion, bass, and bodhran."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"The band plays a four-tune set dance back to back, with the caller naming "
+"each figure between tunes. Every step is called, and shamrocks hide in "
+"every tune."
+msgstr ""
+
+#. placeholders: {year}
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "Every set dance you finish updates your keepsake for {year}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid "Press Escape here to go back without dancing."
+msgstr ""
+
+#. placeholders: {clover}, {year}
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid ""
+"{clover} Every set dance you finish updates your keepsake for {year}."
+msgstr ""
+
+#. placeholders: {clover}, {year}
+#: games/clover-jig/src/public.rs
+msgid ""
+"{clover} Every set dance you finish updates your keepsake for {year}. Press "
+"Escape here to go back without dancing."
+msgstr ""
+
+#. placeholders: {join}
+#: games/clover-jig/src/public.rs
+msgid "Three tunes in a row: {join}."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid "Pick any set you have unlocked and check your stars on each."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"Practice any unlocked tune at your own pace. The music holds at each step "
+"until you dance it."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"Check your stars, best scores for every set, total steps danced, and "
+"challenge results."
+msgstr ""
+
+#: games/clover-jig/src/public.rs games/dragon-dance/src/lib.rs games/rooftop-garden/src/menus.rs games/slow-kettle/src/public.rs games/dragon-dance/help.md
+msgid "Keepsakes"
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"View your luck points, four-leaf clovers, and keepsakes from each Saint "
+"Patrick's Day ceili."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid "Spoken call-outs: on. Each call is also spoken aloud."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid "Spoken call-outs: off. Only the caller announces the steps."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"When on, the game also speaks each step aloud as the caller calls it."
+msgstr ""
+
+#: games/clover-jig/src/public.rs
+msgid ""
+"Preview every call, step, and cue in the game by name, along with the key "
+"for each step."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/clover-jig/src/public.rs
+msgid ""
+"Take on a daily tune, a weekly set, and a monthly long set, with the same "
+"calls for every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/clover-jig/src/public.rs
+msgid ""
+"Take on a daily tune, a weekly set, and a monthly long set, with the same "
+"calls for every player. {resets}"
 msgstr ""
 
 #: games/clover-jig/src/rules.rs games/graveyard-shuffle/src/rules.rs
@@ -33212,173 +33212,18 @@ msgstr ""
 msgid "Opening the Graveyard Shuffle challenge."
 msgstr ""
 
-#: games/graveyard-shuffle/src/challenge.rs games/graveyard-shuffle/src/lib.rs games/graveyard-shuffle/src/play.rs
+#: games/graveyard-shuffle/src/challenge.rs games/graveyard-shuffle/src/play.rs games/graveyard-shuffle/src/public.rs
 msgid "1 song"
 msgstr ""
 
 #. placeholders: {n}
-#: games/graveyard-shuffle/src/challenge.rs games/graveyard-shuffle/src/lib.rs games/graveyard-shuffle/src/play.rs
+#: games/graveyard-shuffle/src/challenge.rs games/graveyard-shuffle/src/play.rs games/graveyard-shuffle/src/public.rs
 msgid "{n} songs"
 msgstr ""
 
 #. placeholders: {words}
 #: games/graveyard-shuffle/src/challenge.rs games/graveyard-shuffle/src/play.rs
 msgid "Moves: {words}."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs games/graveyard-shuffle/src/tutorial.rs lang/names.txt
-msgid "Graveyard Shuffle"
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"A Halloween special. Lead the monsters' new dance craze: dance each "
-"monster's move on the beat. Play once, even in practice, to keep it all "
-"year."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"The monsters' dance craze, all year: dance each monster's move on the beat. "
-"Doctor Volt's laboratory opens at Halloween."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Graveyard Shuffle is yours to keep. After Halloween, it moves to the Action "
-"games."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Graveyard Shuffle is yours to keep, in the Action games. Doctor Volt's "
-"laboratory opens at Halloween."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"A Halloween special. Lead the monsters' new dance craze: dance each "
-"monster's move on the beat."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"The Halloween dance is on. The graveyard goes quiet after 1 November."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"The graveyard dances until the night after Halloween, then it closes for "
-"the year."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid "The Halloween special"
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid "1 night"
-msgstr ""
-
-#. placeholders: {n}
-#: games/graveyard-shuffle/src/lib.rs
-msgid "{n} nights"
-msgstr ""
-
-#. placeholders: {open}, {NIGHTS}
-#. one sentence of a longer line
-#: games/graveyard-shuffle/src/lib.rs
-msgid "Nights open: {open} of {NIGHTS}."
-msgstr ""
-
-#. placeholders: {total_stars}, {open}, {NIGHTS}
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Records. Stars: {total_stars} of 36. Nights open: {open} of {NIGHTS}."
-msgstr ""
-
-#. placeholders: {night_count}, {tunes}, {moves_words}, {spot_on}
-#. one sentence of a longer line
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Danced so far: {night_count}, {tunes}, {moves_words} in time, {spot_on} of "
-"them spot on."
-msgstr ""
-
-#. placeholders: {night_count}, {tunes}, {moves_words}, {spot_on}, {moves_words2}, {moves_words3}
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Danced so far: {night_count}, {tunes}, {moves_words} in time, {spot_on} of "
-"them spot on. Longest streak: {moves_words2}. Practice room: {moves_words3}."
-msgstr ""
-
-#. placeholders: {moves_words2}
-#. one sentence of a longer line
-#: games/graveyard-shuffle/src/lib.rs
-msgid "Longest streak: {moves_words2}."
-msgstr ""
-
-#. placeholders: {moves_words3}
-#. one sentence of a longer line
-#: games/graveyard-shuffle/src/lib.rs
-msgid "Practice room: {moves_words3}."
-msgstr ""
-
-#. placeholders: {join}
-#: games/graveyard-shuffle/src/lib.rs
-msgid "Three songs in a row: {join}."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs games/graveyard-shuffle/src/picker.rs
-msgid "Night select"
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid "Pick any night you have unlocked and check your stars on each."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Practice any unlocked song at your own pace. The music holds for each "
-"monster until you dance its move."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Check your stars, best scores for every night, total moves danced, and "
-"challenge results."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid "Spoken call-outs: on. Each monster is also named aloud."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid "Spoken call-outs: off. Monsters are not named aloud."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid "When on, the game also announces each monster's name as it steps up."
-msgstr ""
-
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Preview every monster, move, and cue in the game by name, along with the "
-"key for each move."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Take on a daily song, a weekly haunt, and a monthly long night, with the "
-"same monsters for every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/graveyard-shuffle/src/lib.rs
-msgid ""
-"Take on a daily song, a weekly haunt, and a monthly long night, with the "
-"same monsters for every player. {resets}"
 msgstr ""
 
 #. placeholders: {title}
@@ -33391,6 +33236,10 @@ msgstr ""
 #. placeholders: {number}, {name}
 #: games/graveyard-shuffle/src/picker.rs
 msgid "Earn a star on every song of night {number} to open {name}."
+msgstr ""
+
+#: games/graveyard-shuffle/src/picker.rs games/graveyard-shuffle/src/public.rs
+msgid "Night select"
 msgstr ""
 
 #: games/graveyard-shuffle/src/picker.rs
@@ -33673,6 +33522,157 @@ msgstr ""
 #. placeholders: {number}
 #: games/graveyard-shuffle/src/progress.rs games/tightrope/src/progress.rs
 msgid "night {number}"
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs games/graveyard-shuffle/src/tutorial.rs lang/names.txt
+msgid "Graveyard Shuffle"
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"A Halloween special. Lead the monsters' new dance craze: dance each "
+"monster's move on the beat. Play once, even in practice, to keep it all "
+"year."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"The monsters' dance craze, all year: dance each monster's move on the beat. "
+"Doctor Volt's laboratory opens at Halloween."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Graveyard Shuffle is yours to keep. After Halloween, it moves to the Action "
+"games."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Graveyard Shuffle is yours to keep, in the Action games. Doctor Volt's "
+"laboratory opens at Halloween."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"A Halloween special. Lead the monsters' new dance craze: dance each "
+"monster's move on the beat."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"The Halloween dance is on. The graveyard goes quiet after 1 November."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"The graveyard dances until the night after Halloween, then it closes for "
+"the year."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid "The Halloween special"
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid "1 night"
+msgstr ""
+
+#. placeholders: {n}
+#: games/graveyard-shuffle/src/public.rs
+msgid "{n} nights"
+msgstr ""
+
+#. placeholders: {open}, {NIGHTS}
+#. one sentence of a longer line
+#: games/graveyard-shuffle/src/public.rs
+msgid "Nights open: {open} of {NIGHTS}."
+msgstr ""
+
+#. placeholders: {total_stars}, {open}, {NIGHTS}
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Records. Stars: {total_stars} of 36. Nights open: {open} of {NIGHTS}."
+msgstr ""
+
+#. placeholders: {night_count}, {tunes}, {moves_words}, {spot_on}
+#. one sentence of a longer line
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Danced so far: {night_count}, {tunes}, {moves_words} in time, {spot_on} of "
+"them spot on."
+msgstr ""
+
+#. placeholders: {night_count}, {tunes}, {moves_words}, {spot_on}, {moves_words2}, {moves_words3}
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Danced so far: {night_count}, {tunes}, {moves_words} in time, {spot_on} of "
+"them spot on. Longest streak: {moves_words2}. Practice room: {moves_words3}."
+msgstr ""
+
+#. placeholders: {moves_words2}
+#. one sentence of a longer line
+#: games/graveyard-shuffle/src/public.rs
+msgid "Longest streak: {moves_words2}."
+msgstr ""
+
+#. placeholders: {moves_words3}
+#. one sentence of a longer line
+#: games/graveyard-shuffle/src/public.rs
+msgid "Practice room: {moves_words3}."
+msgstr ""
+
+#. placeholders: {join}
+#: games/graveyard-shuffle/src/public.rs
+msgid "Three songs in a row: {join}."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid "Pick any night you have unlocked and check your stars on each."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Practice any unlocked song at your own pace. The music holds for each "
+"monster until you dance its move."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Check your stars, best scores for every night, total moves danced, and "
+"challenge results."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid "Spoken call-outs: on. Each monster is also named aloud."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid "Spoken call-outs: off. Monsters are not named aloud."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid "When on, the game also announces each monster's name as it steps up."
+msgstr ""
+
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Preview every monster, move, and cue in the game by name, along with the "
+"key for each move."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Take on a daily song, a weekly haunt, and a monthly long night, with the "
+"same monsters for every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/graveyard-shuffle/src/public.rs
+msgid ""
+"Take on a daily song, a weekly haunt, and a monthly long night, with the "
+"same monsters for every player. {resets}"
 msgstr ""
 
 #: games/graveyard-shuffle/src/rules.rs
