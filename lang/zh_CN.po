@@ -14101,6 +14101,85 @@ msgstr "这是{challenge_title}。从暂停菜单离开不计入。"
 msgid "This is the {challenge_title}."
 msgstr "这是{challenge_title}。"
 
+msgid "In neat pencil: Meet me where the pigeons sleep."
+msgstr "整齐的铅笔字：在鸽子睡觉的地方等我。"
+
+msgid "In blue ink, smudged: I saved you the last cherry bun."
+msgstr "蓝墨水，有点晕开了：最后一个樱桃面包我给你留着。"
+
+msgid "On the back of a bus ticket: Same seat tomorrow?"
+msgstr "写在公交车票背面：明天还是那个座位？"
+
+msgid "In a careful hand: Your laugh carries all the way up here."
+msgstr "一笔一画写得很用心：你的笑声一直传到这上面来了。"
+
+msgid ""
+"Folded into a tiny square: I wrote your name in the frost on my window."
+msgstr "折成一个小方块：我在窗户的霜上写了你的名字。"
+
+msgid "In red crayon: You are my favorite person in this whole town."
+msgstr "红蜡笔写的：你是全镇我最喜欢的人。"
+
+msgid "On the corner of a map: Every road here leads back to you."
+msgstr "写在地图的一角：这里每条路都通回你身边。"
+
+msgid ""
+"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
+msgstr "打字机打的，有一个字母被划掉：八点吃晚饭。戴那条绿围巾。"
+
+msgid "In silver ink: The stars are out. So am I. Look up."
+msgstr "银色墨水：星星出来了。我也出来了。抬头看。"
+
+msgid ""
+"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
+msgstr "写在食谱卡上：两杯面粉，一杯糖，还有我全部的心。"
+
+msgid "In shaky letters: I practiced saying this for a week. I like you."
+msgstr "字歪歪扭扭：这句话我练了一个星期。我喜欢你。"
+
+msgid "On sheet music: This one is yours. I play it every evening at six."
+msgstr "写在乐谱上：这首是你的。我每天傍晚六点都弹它。"
+
+msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
+msgstr "工整的大写字母，写到最后变得柔和：谢谢你的伞。"
+
+msgid "On a seed packet: Plant these with me in spring."
+msgstr "写在种子袋上：春天和我一起种下它们吧。"
+
+msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
+msgstr "钢笔写的：五十年了，明天我还愿意再娶你一次。"
+
+msgid "On a ticket stub: Second row. Save the aisle seat for me."
+msgstr "写在票根上：第二排。把靠过道的座位留给我。"
+
+msgid ""
+"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
+msgstr "铅笔字，擦掉过两次：你星期天还走河边那条小路吗？"
+
+msgid "In green ink: The bakery cat likes you. So do I."
+msgstr "绿墨水：面包店的猫喜欢你。我也是。"
+
+msgid ""
+"On a paper napkin: You looked up just as I did. I keep thinking about it."
+msgstr "写在纸巾上：你抬头的那一刻我也正好抬头。我一直在想那一刻。"
+
+msgid ""
+"On a library card: I borrowed your favorite book so I could talk to you."
+msgstr "写在借书卡上：我借了你最喜欢的书，这样就能找你说话了。"
+
+msgid ""
+"In a child's big letters: Mum, you are the best. Love from both of us."
+msgstr "孩子的大字：妈妈，你是最棒的。我们俩都爱你。"
+
+msgid "On brown paper: The kettle is on. Come home soon."
+msgstr "写在牛皮纸上：水壶烧上了。早点回家。"
+
+msgid "In faded ink, very old: I kept every one of your letters."
+msgstr "褪色的墨水，很旧了：你的每一封信我都留着。"
+
+msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
+msgstr "沿着边缘绕成螺旋写的：愿意。愿意。永远愿意。"
+
 msgid ""
 "Stand on the rooftops at dusk with Cupid's bow, shooting drifting paper "
 "hearts in sweetheart pairs for Valentine's Day."
@@ -14354,85 +14433,6 @@ msgid ""
 "Take on a daily sky with a twist, three rooftops each week, and a monthly "
 "full moon, shared by every player. {resets}"
 msgstr ""
-
-msgid "In neat pencil: Meet me where the pigeons sleep."
-msgstr "整齐的铅笔字：在鸽子睡觉的地方等我。"
-
-msgid "In blue ink, smudged: I saved you the last cherry bun."
-msgstr "蓝墨水，有点晕开了：最后一个樱桃面包我给你留着。"
-
-msgid "On the back of a bus ticket: Same seat tomorrow?"
-msgstr "写在公交车票背面：明天还是那个座位？"
-
-msgid "In a careful hand: Your laugh carries all the way up here."
-msgstr "一笔一画写得很用心：你的笑声一直传到这上面来了。"
-
-msgid ""
-"Folded into a tiny square: I wrote your name in the frost on my window."
-msgstr "折成一个小方块：我在窗户的霜上写了你的名字。"
-
-msgid "In red crayon: You are my favorite person in this whole town."
-msgstr "红蜡笔写的：你是全镇我最喜欢的人。"
-
-msgid "On the corner of a map: Every road here leads back to you."
-msgstr "写在地图的一角：这里每条路都通回你身边。"
-
-msgid ""
-"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
-msgstr "打字机打的，有一个字母被划掉：八点吃晚饭。戴那条绿围巾。"
-
-msgid "In silver ink: The stars are out. So am I. Look up."
-msgstr "银色墨水：星星出来了。我也出来了。抬头看。"
-
-msgid ""
-"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
-msgstr "写在食谱卡上：两杯面粉，一杯糖，还有我全部的心。"
-
-msgid "In shaky letters: I practiced saying this for a week. I like you."
-msgstr "字歪歪扭扭：这句话我练了一个星期。我喜欢你。"
-
-msgid "On sheet music: This one is yours. I play it every evening at six."
-msgstr "写在乐谱上：这首是你的。我每天傍晚六点都弹它。"
-
-msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
-msgstr "工整的大写字母，写到最后变得柔和：谢谢你的伞。"
-
-msgid "On a seed packet: Plant these with me in spring."
-msgstr "写在种子袋上：春天和我一起种下它们吧。"
-
-msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
-msgstr "钢笔写的：五十年了，明天我还愿意再娶你一次。"
-
-msgid "On a ticket stub: Second row. Save the aisle seat for me."
-msgstr "写在票根上：第二排。把靠过道的座位留给我。"
-
-msgid ""
-"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
-msgstr "铅笔字，擦掉过两次：你星期天还走河边那条小路吗？"
-
-msgid "In green ink: The bakery cat likes you. So do I."
-msgstr "绿墨水：面包店的猫喜欢你。我也是。"
-
-msgid ""
-"On a paper napkin: You looked up just as I did. I keep thinking about it."
-msgstr "写在纸巾上：你抬头的那一刻我也正好抬头。我一直在想那一刻。"
-
-msgid ""
-"On a library card: I borrowed your favorite book so I could talk to you."
-msgstr "写在借书卡上：我借了你最喜欢的书，这样就能找你说话了。"
-
-msgid ""
-"In a child's big letters: Mum, you are the best. Love from both of us."
-msgstr "孩子的大字：妈妈，你是最棒的。我们俩都爱你。"
-
-msgid "On brown paper: The kettle is on. Come home soon."
-msgstr "写在牛皮纸上：水壶烧上了。早点回家。"
-
-msgid "In faded ink, very old: I kept every one of your letters."
-msgstr "褪色的墨水，很旧了：你的每一封信我都留着。"
-
-msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
-msgstr "沿着边缘绕成螺旋写的：愿意。愿意。永远愿意。"
 
 msgid "red"
 msgstr "红色"
@@ -16566,6 +16566,32 @@ msgstr "龙灯"
 msgid "the Year of the {animal}"
 msgstr "{animal}年"
 
+msgid ""
+"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
+"the year's animal keepsake, one for each of the twelve animals."
+msgstr "纪念品，还没有。在农历新年跳新年游行，就能得到当年生肖的纪念品，十二生肖每个一件。"
+
+#. placeholders: {n}
+msgid "Keepsakes, {n} of 12."
+msgstr "纪念品，{n}个，共12个。"
+
+#. one sentence of a longer line
+msgid "Each Lunar New Year brings the next animal."
+msgstr "每个农历新年都会带来下一个生肖。"
+
+#. placeholders: {join}
+msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
+msgstr "还没到的：{join}。每个农历新年都会带来下一个生肖。"
+
+msgid ""
+"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
+"after Lunar New Year."
+msgstr "灯笼，还没有。提灯游行在元宵节开放，农历新年后14天。"
+
+#. placeholders: {n}, {LANTERNS}, {join}
+msgid "Lanterns, {n} of {LANTERNS}: {join}."
+msgstr "灯笼，{n}个，共{LANTERNS}个：{join}。"
+
 msgid "Practice street"
 msgstr "练习街"
 
@@ -16727,32 +16753,6 @@ msgid ""
 "Take on a daily street, a weekly long parade, and a monthly grand festival, "
 "shared by every player. {resets}"
 msgstr ""
-
-msgid ""
-"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
-"the year's animal keepsake, one for each of the twelve animals."
-msgstr "纪念品，还没有。在农历新年跳新年游行，就能得到当年生肖的纪念品，十二生肖每个一件。"
-
-#. placeholders: {n}
-msgid "Keepsakes, {n} of 12."
-msgstr "纪念品，{n}个，共12个。"
-
-#. one sentence of a longer line
-msgid "Each Lunar New Year brings the next animal."
-msgstr "每个农历新年都会带来下一个生肖。"
-
-#. placeholders: {join}
-msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
-msgstr "还没到的：{join}。每个农历新年都会带来下一个生肖。"
-
-msgid ""
-"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
-"after Lunar New Year."
-msgstr "灯笼，还没有。提灯游行在元宵节开放，农历新年后14天。"
-
-#. placeholders: {n}, {LANTERNS}, {join}
-msgid "Lanterns, {n} of {LANTERNS}: {join}."
-msgstr "灯笼，{n}个，共{LANTERNS}个：{join}。"
 
 #. placeholders: {lanes}
 msgid "{lanes} lanes"
@@ -44466,146 +44466,6 @@ msgid ""
 msgstr "{year}年独立之夜：最高{best}表演分，{ACTS}幕中通关{acts_cleared}幕。"
 
 msgid ""
-"Direct a Fourth of July fireworks show, matching each pattern of booms, "
-"crackles, whistles and sparkles across the sky."
-msgstr ""
-
-#. placeholders: {best_value}
-msgid "Grand finale: {best_value}."
-msgstr "压轴大秀：{best_value}。"
-
-msgid "Grand finale: locked until level 20 is cleared."
-msgstr "压轴大秀：通过第20关后解锁。"
-
-#. placeholders: {cleared}, {TOTAL_LEVELS}
-#. one sentence of a longer line
-msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr "已通关：{TOTAL_LEVELS}关中的{cleared}关。"
-
-#. placeholders: {best_combo}
-#. one sentence of a longer line
-msgid "Longest combo: {best_combo}."
-msgstr "最长连击：{best_combo}。"
-
-#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
-msgid ""
-"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
-"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr ""
-"纪录。一局总分：{total}。{finale}你保存的表演：{my_show}。最长连击：{best_combo}。已通关：{TOTAL_LEVELS"
-"}关中的{cleared}关。"
-
-#. placeholders: {total}
-#. one sentence of a longer line
-msgid "Run total: {total}."
-msgstr "一局总分：{total}。"
-
-#. placeholders: {finale}, {my_show}
-#. one sentence of a longer line
-msgid "{finale} Your saved show: {my_show}."
-msgstr "{finale}你保存的表演：{my_show}。"
-
-#. placeholders: {level}, {cleared}, {best}
-msgid "Level {level}: {cleared}, {best}."
-msgstr "第{level}关：{cleared}，{best}。"
-
-#. placeholders: {NAME}
-msgid "{NAME}, rehearsal"
-msgstr "{NAME}，彩排"
-
-msgid "Rehearsal: the opening salute of Independence night."
-msgstr "彩排：独立之夜的开场礼炮。"
-
-msgid "Grand finale"
-msgstr "压轴大秀"
-
-#. one sentence of a longer line
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent."
-msgstr "一场接一场没有尽头的表演，越来越长、越来越快、相互叠加，直到有一场低于百分之60。"
-
-#. placeholders: {sentence_start}
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent. {sentence_start}."
-msgstr "一场接一场没有尽头的表演，越来越长、越来越快、相互叠加，直到有一场低于百分之60。{sentence_start}。"
-
-msgid "The grand finale opens once you clear level 20."
-msgstr "通过第20关后，压轴大秀就会开放。"
-
-msgid "Clear level 20 to open an endless run of ever faster shows."
-msgstr "通过第20关，开启一场没有尽头、越来越快的表演。"
-
-#. placeholders: {PLAY}, {next}
-msgid "{PLAY}, level {next}"
-msgstr "{PLAY}，第{next}关"
-
-#. placeholders: {format}
-#. one sentence of a longer line
-msgid "{format} to match."
-msgstr "要对上{format}。"
-
-#. placeholders: {format}, {tier_description}, {sentence_start}
-msgid "{format} to match. {tier_description} {sentence_start}."
-msgstr "要对上{format}。{tier_description}{sentence_start}。"
-
-msgid "One firework"
-msgstr "一枚烟花"
-
-#. placeholders: {n}
-msgid "{n} fireworks"
-msgstr "{n}枚烟花"
-
-msgid ""
-"Compose your own fireworks show without scoring, save it, then try matching "
-"it back like a level."
-msgstr ""
-
-msgid "Level select"
-msgstr "选关"
-
-msgid "Play any of the 20 levels."
-msgstr "玩20关中的任意一关。"
-
-msgid ""
-"An unscored launch range where you can fire freely and learn each firework "
-"by name."
-msgstr ""
-
-msgid ""
-"Your best show points for every level, the best run, the grand finale, your "
-"Independence night keepsakes and your challenge results."
-msgstr "你每一关的最高表演分、最好的一局、压轴大秀、你的独立之夜纪念品和挑战成绩。"
-
-msgid "Play every firework, direction and cue in the game by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player."
-msgstr "带变化的每日表演、每周五场连闯和每月节庆，每位玩家都一样。"
-
-#. placeholders: {resets}
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player. {resets}"
-msgstr "带变化的每日表演、每周五场连闯和每月节庆，每位玩家都一样。{resets}"
-
-#. placeholders: {best_line}
-msgid ", cleared, {best_line}"
-msgstr "，已通关，{best_line}"
-
-#. placeholders: {level}, {cleared}
-msgid "Level {level}{cleared}"
-msgstr "第{level}关{cleared}"
-
-#. placeholders: {tier_description}
-msgid "{tier_description} 1 firework."
-msgstr "{tier_description}1枚烟花。"
-
-msgid ""
 "Enter plays the chosen sound. On a firework row, Left and Right play it on "
 "that side. Escape goes back."
 msgstr "Enter播放选中的声音。在烟花行上，Left和Right在那一侧播放。Escape返回。"
@@ -44769,6 +44629,146 @@ msgstr "压轴"
 
 msgid "my show"
 msgstr "我的表演"
+
+msgid ""
+"Direct a Fourth of July fireworks show, matching each pattern of booms, "
+"crackles, whistles and sparkles across the sky."
+msgstr ""
+
+#. placeholders: {best_value}
+msgid "Grand finale: {best_value}."
+msgstr "压轴大秀：{best_value}。"
+
+msgid "Grand finale: locked until level 20 is cleared."
+msgstr "压轴大秀：通过第20关后解锁。"
+
+#. placeholders: {cleared}, {TOTAL_LEVELS}
+#. one sentence of a longer line
+msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr "已通关：{TOTAL_LEVELS}关中的{cleared}关。"
+
+#. placeholders: {best_combo}
+#. one sentence of a longer line
+msgid "Longest combo: {best_combo}."
+msgstr "最长连击：{best_combo}。"
+
+#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
+msgid ""
+"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
+"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr ""
+"纪录。一局总分：{total}。{finale}你保存的表演：{my_show}。最长连击：{best_combo}。已通关：{TOTAL_LEVELS"
+"}关中的{cleared}关。"
+
+#. placeholders: {total}
+#. one sentence of a longer line
+msgid "Run total: {total}."
+msgstr "一局总分：{total}。"
+
+#. placeholders: {finale}, {my_show}
+#. one sentence of a longer line
+msgid "{finale} Your saved show: {my_show}."
+msgstr "{finale}你保存的表演：{my_show}。"
+
+#. placeholders: {level}, {cleared}, {best}
+msgid "Level {level}: {cleared}, {best}."
+msgstr "第{level}关：{cleared}，{best}。"
+
+#. placeholders: {NAME}
+msgid "{NAME}, rehearsal"
+msgstr "{NAME}，彩排"
+
+msgid "Rehearsal: the opening salute of Independence night."
+msgstr "彩排：独立之夜的开场礼炮。"
+
+msgid "Grand finale"
+msgstr "压轴大秀"
+
+#. one sentence of a longer line
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent."
+msgstr "一场接一场没有尽头的表演，越来越长、越来越快、相互叠加，直到有一场低于百分之60。"
+
+#. placeholders: {sentence_start}
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent. {sentence_start}."
+msgstr "一场接一场没有尽头的表演，越来越长、越来越快、相互叠加，直到有一场低于百分之60。{sentence_start}。"
+
+msgid "The grand finale opens once you clear level 20."
+msgstr "通过第20关后，压轴大秀就会开放。"
+
+msgid "Clear level 20 to open an endless run of ever faster shows."
+msgstr "通过第20关，开启一场没有尽头、越来越快的表演。"
+
+#. placeholders: {PLAY}, {next}
+msgid "{PLAY}, level {next}"
+msgstr "{PLAY}，第{next}关"
+
+#. placeholders: {format}
+#. one sentence of a longer line
+msgid "{format} to match."
+msgstr "要对上{format}。"
+
+#. placeholders: {format}, {tier_description}, {sentence_start}
+msgid "{format} to match. {tier_description} {sentence_start}."
+msgstr "要对上{format}。{tier_description}{sentence_start}。"
+
+msgid "One firework"
+msgstr "一枚烟花"
+
+#. placeholders: {n}
+msgid "{n} fireworks"
+msgstr "{n}枚烟花"
+
+msgid ""
+"Compose your own fireworks show without scoring, save it, then try matching "
+"it back like a level."
+msgstr ""
+
+msgid "Level select"
+msgstr "选关"
+
+msgid "Play any of the 20 levels."
+msgstr "玩20关中的任意一关。"
+
+msgid ""
+"An unscored launch range where you can fire freely and learn each firework "
+"by name."
+msgstr ""
+
+msgid ""
+"Your best show points for every level, the best run, the grand finale, your "
+"Independence night keepsakes and your challenge results."
+msgstr "你每一关的最高表演分、最好的一局、压轴大秀、你的独立之夜纪念品和挑战成绩。"
+
+msgid "Play every firework, direction and cue in the game by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player."
+msgstr "带变化的每日表演、每周五场连闯和每月节庆，每位玩家都一样。"
+
+#. placeholders: {resets}
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player. {resets}"
+msgstr "带变化的每日表演、每周五场连闯和每月节庆，每位玩家都一样。{resets}"
+
+#. placeholders: {best_line}
+msgid ", cleared, {best_line}"
+msgstr "，已通关，{best_line}"
+
+#. placeholders: {level}, {cleared}
+msgid "Level {level}{cleared}"
+msgstr "第{level}关{cleared}"
+
+#. placeholders: {tier_description}
+msgid "{tier_description} 1 firework."
+msgstr "{tier_description}1枚烟花。"
 
 msgid "The show."
 msgstr "表演。"

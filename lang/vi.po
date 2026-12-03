@@ -14444,6 +14444,92 @@ msgstr ""
 msgid "This is the {challenge_title}."
 msgstr "Đây là {challenge_title}."
 
+msgid "In neat pencil: Meet me where the pigeons sleep."
+msgstr "Bằng bút chì nắn nót: Gặp em ở chỗ lũ bồ câu ngủ nhé."
+
+msgid "In blue ink, smudged: I saved you the last cherry bun."
+msgstr "Mực xanh, nhòe nhòe: Anh để dành cho em cái bánh anh đào cuối cùng."
+
+msgid "On the back of a bus ticket: Same seat tomorrow?"
+msgstr "Trên mặt sau vé xe buýt: Mai ngồi ghế cũ nhé?"
+
+msgid "In a careful hand: Your laugh carries all the way up here."
+msgstr "Nét chữ cẩn thận: Tiếng cười của bạn vang lên tận đây."
+
+msgid ""
+"Folded into a tiny square: I wrote your name in the frost on my window."
+msgstr ""
+"Gấp thành ô vuông tí xíu: Tớ viết tên cậu lên lớp sương giá trên cửa sổ."
+
+msgid "In red crayon: You are my favorite person in this whole town."
+msgstr "Bằng bút sáp đỏ: Mẹ là người con thương nhất cả thị trấn này."
+
+msgid "On the corner of a map: Every road here leads back to you."
+msgstr "Ở góc một tấm bản đồ: Mọi con đường ở đây đều dẫn về em."
+
+msgid ""
+"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
+msgstr ""
+"Đánh máy, có một chữ bị gạch: Ăn tối lúc tám giờ. Quàng khăn xanh nhé."
+
+msgid "In silver ink: The stars are out. So am I. Look up."
+msgstr "Mực bạc: Sao đã lên. Anh cũng ra rồi. Ngước lên đi."
+
+msgid ""
+"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
+msgstr ""
+"Trên thẻ công thức: Hai chén bột, một chén đường, và cả trái tim anh."
+
+msgid "In shaky letters: I practiced saying this for a week. I like you."
+msgstr "Chữ run run: Tớ tập nói câu này cả tuần rồi. Tớ thích cậu."
+
+msgid "On sheet music: This one is yours. I play it every evening at six."
+msgstr ""
+"Trên bản nhạc: Bài này là của em. Tối nào anh cũng chơi lúc sáu giờ."
+
+msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
+msgstr "Chữ in hoa ngay ngắn, mềm dần về cuối: Cảm ơn vì cái ô."
+
+msgid "On a seed packet: Plant these with me in spring."
+msgstr "Trên gói hạt giống: Mùa xuân mình cùng gieo nhé."
+
+msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
+msgstr "Bút máy: Năm mươi năm rồi, mai anh vẫn sẽ cưới em lần nữa."
+
+msgid "On a ticket stub: Second row. Save the aisle seat for me."
+msgstr "Trên cuống vé: Hàng ghế thứ hai. Giữ ghế cạnh lối đi cho anh."
+
+msgid ""
+"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
+msgstr "Bút chì, tẩy đi hai lần: Chủ nhật em vẫn đi dạo đường ven sông chứ?"
+
+msgid "In green ink: The bakery cat likes you. So do I."
+msgstr "Mực xanh lá: Con mèo tiệm bánh thích anh. Em cũng vậy."
+
+msgid ""
+"On a paper napkin: You looked up just as I did. I keep thinking about it."
+msgstr ""
+"Trên khăn giấy: Em ngước lên đúng lúc anh ngước lên. Anh cứ nghĩ mãi."
+
+msgid ""
+"On a library card: I borrowed your favorite book so I could talk to you."
+msgstr ""
+"Trên thẻ thư viện: Em mượn cuốn sách anh thích nhất để có cớ nói chuyện với "
+"anh."
+
+msgid ""
+"In a child's big letters: Mum, you are the best. Love from both of us."
+msgstr "Chữ to của trẻ con: Mẹ ơi, mẹ là nhất. Thương mẹ, cả hai đứa con."
+
+msgid "On brown paper: The kettle is on. Come home soon."
+msgstr "Trên giấy gói nâu: Ấm nước đang sôi. Về sớm nhé."
+
+msgid "In faded ink, very old: I kept every one of your letters."
+msgstr "Mực phai, rất cũ: Anh giữ từng lá thư của em."
+
+msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
+msgstr "Viết vòng xoắn quanh mép: Có. Có. Mãi mãi là có."
+
 msgid ""
 "Stand on the rooftops at dusk with Cupid's bow, shooting drifting paper "
 "hearts in sweetheart pairs for Valentine's Day."
@@ -14709,92 +14795,6 @@ msgid ""
 "Take on a daily sky with a twist, three rooftops each week, and a monthly "
 "full moon, shared by every player. {resets}"
 msgstr ""
-
-msgid "In neat pencil: Meet me where the pigeons sleep."
-msgstr "Bằng bút chì nắn nót: Gặp em ở chỗ lũ bồ câu ngủ nhé."
-
-msgid "In blue ink, smudged: I saved you the last cherry bun."
-msgstr "Mực xanh, nhòe nhòe: Anh để dành cho em cái bánh anh đào cuối cùng."
-
-msgid "On the back of a bus ticket: Same seat tomorrow?"
-msgstr "Trên mặt sau vé xe buýt: Mai ngồi ghế cũ nhé?"
-
-msgid "In a careful hand: Your laugh carries all the way up here."
-msgstr "Nét chữ cẩn thận: Tiếng cười của bạn vang lên tận đây."
-
-msgid ""
-"Folded into a tiny square: I wrote your name in the frost on my window."
-msgstr ""
-"Gấp thành ô vuông tí xíu: Tớ viết tên cậu lên lớp sương giá trên cửa sổ."
-
-msgid "In red crayon: You are my favorite person in this whole town."
-msgstr "Bằng bút sáp đỏ: Mẹ là người con thương nhất cả thị trấn này."
-
-msgid "On the corner of a map: Every road here leads back to you."
-msgstr "Ở góc một tấm bản đồ: Mọi con đường ở đây đều dẫn về em."
-
-msgid ""
-"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
-msgstr ""
-"Đánh máy, có một chữ bị gạch: Ăn tối lúc tám giờ. Quàng khăn xanh nhé."
-
-msgid "In silver ink: The stars are out. So am I. Look up."
-msgstr "Mực bạc: Sao đã lên. Anh cũng ra rồi. Ngước lên đi."
-
-msgid ""
-"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
-msgstr ""
-"Trên thẻ công thức: Hai chén bột, một chén đường, và cả trái tim anh."
-
-msgid "In shaky letters: I practiced saying this for a week. I like you."
-msgstr "Chữ run run: Tớ tập nói câu này cả tuần rồi. Tớ thích cậu."
-
-msgid "On sheet music: This one is yours. I play it every evening at six."
-msgstr ""
-"Trên bản nhạc: Bài này là của em. Tối nào anh cũng chơi lúc sáu giờ."
-
-msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
-msgstr "Chữ in hoa ngay ngắn, mềm dần về cuối: Cảm ơn vì cái ô."
-
-msgid "On a seed packet: Plant these with me in spring."
-msgstr "Trên gói hạt giống: Mùa xuân mình cùng gieo nhé."
-
-msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
-msgstr "Bút máy: Năm mươi năm rồi, mai anh vẫn sẽ cưới em lần nữa."
-
-msgid "On a ticket stub: Second row. Save the aisle seat for me."
-msgstr "Trên cuống vé: Hàng ghế thứ hai. Giữ ghế cạnh lối đi cho anh."
-
-msgid ""
-"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
-msgstr "Bút chì, tẩy đi hai lần: Chủ nhật em vẫn đi dạo đường ven sông chứ?"
-
-msgid "In green ink: The bakery cat likes you. So do I."
-msgstr "Mực xanh lá: Con mèo tiệm bánh thích anh. Em cũng vậy."
-
-msgid ""
-"On a paper napkin: You looked up just as I did. I keep thinking about it."
-msgstr ""
-"Trên khăn giấy: Em ngước lên đúng lúc anh ngước lên. Anh cứ nghĩ mãi."
-
-msgid ""
-"On a library card: I borrowed your favorite book so I could talk to you."
-msgstr ""
-"Trên thẻ thư viện: Em mượn cuốn sách anh thích nhất để có cớ nói chuyện với "
-"anh."
-
-msgid ""
-"In a child's big letters: Mum, you are the best. Love from both of us."
-msgstr "Chữ to của trẻ con: Mẹ ơi, mẹ là nhất. Thương mẹ, cả hai đứa con."
-
-msgid "On brown paper: The kettle is on. Come home soon."
-msgstr "Trên giấy gói nâu: Ấm nước đang sôi. Về sớm nhé."
-
-msgid "In faded ink, very old: I kept every one of your letters."
-msgstr "Mực phai, rất cũ: Anh giữ từng lá thư của em."
-
-msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
-msgstr "Viết vòng xoắn quanh mép: Có. Có. Mãi mãi là có."
 
 msgid "red"
 msgstr "đỏ"
@@ -16988,6 +16988,36 @@ msgstr "đèn lồng rồng"
 msgid "the Year of the {animal}"
 msgstr "năm {animal}"
 
+msgid ""
+"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
+"the year's animal keepsake, one for each of the twelve animals."
+msgstr ""
+"Kỷ vật, chưa có. Múa Diễu hành năm mới vào Tết Nguyên đán để được kỷ vật "
+"con giáp của năm, mỗi con giáp một cái."
+
+#. placeholders: {n}
+msgid "Keepsakes, {n} of 12."
+msgstr "Kỷ vật, {n} trên 12."
+
+#. one sentence of a longer line
+msgid "Each Lunar New Year brings the next animal."
+msgstr "Mỗi Tết Nguyên đán mang đến con giáp kế tiếp."
+
+#. placeholders: {join}
+msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
+msgstr "Còn chờ: {join}. Mỗi Tết Nguyên đán mang đến con giáp kế tiếp."
+
+msgid ""
+"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
+"after Lunar New Year."
+msgstr ""
+"Đèn lồng, chưa có. Rước đèn lồng mở vào Tết Nguyên Tiêu, 14 ngày sau Tết "
+"Nguyên đán."
+
+#. placeholders: {n}, {LANTERNS}, {join}
+msgid "Lanterns, {n} of {LANTERNS}: {join}."
+msgstr "Đèn lồng, {n} trên {LANTERNS}: {join}."
+
 msgid "Practice street"
 msgstr "Phố luyện tập"
 
@@ -17149,36 +17179,6 @@ msgid ""
 "Take on a daily street, a weekly long parade, and a monthly grand festival, "
 "shared by every player. {resets}"
 msgstr ""
-
-msgid ""
-"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
-"the year's animal keepsake, one for each of the twelve animals."
-msgstr ""
-"Kỷ vật, chưa có. Múa Diễu hành năm mới vào Tết Nguyên đán để được kỷ vật "
-"con giáp của năm, mỗi con giáp một cái."
-
-#. placeholders: {n}
-msgid "Keepsakes, {n} of 12."
-msgstr "Kỷ vật, {n} trên 12."
-
-#. one sentence of a longer line
-msgid "Each Lunar New Year brings the next animal."
-msgstr "Mỗi Tết Nguyên đán mang đến con giáp kế tiếp."
-
-#. placeholders: {join}
-msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
-msgstr "Còn chờ: {join}. Mỗi Tết Nguyên đán mang đến con giáp kế tiếp."
-
-msgid ""
-"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
-"after Lunar New Year."
-msgstr ""
-"Đèn lồng, chưa có. Rước đèn lồng mở vào Tết Nguyên Tiêu, 14 ngày sau Tết "
-"Nguyên đán."
-
-#. placeholders: {n}, {LANTERNS}, {join}
-msgid "Lanterns, {n} of {LANTERNS}: {join}."
-msgstr "Đèn lồng, {n} trên {LANTERNS}: {join}."
 
 #. placeholders: {lanes}
 msgid "{lanes} lanes"
@@ -45697,156 +45697,6 @@ msgstr ""
 "{ACTS} hồi."
 
 msgid ""
-"Direct a Fourth of July fireworks show, matching each pattern of booms, "
-"crackles, whistles and sparkles across the sky."
-msgstr ""
-
-#. placeholders: {best_value}
-msgid "Grand finale: {best_value}."
-msgstr "Màn kết lớn: {best_value}."
-
-msgid "Grand finale: locked until level 20 is cleared."
-msgstr "Màn kết lớn: khóa tới khi qua màn 20."
-
-#. placeholders: {cleared}, {TOTAL_LEVELS}
-#. one sentence of a longer line
-msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr "Số màn đã qua: {cleared} trên {TOTAL_LEVELS}."
-
-#. placeholders: {best_combo}
-#. one sentence of a longer line
-msgid "Longest combo: {best_combo}."
-msgstr "Combo dài nhất: {best_combo}."
-
-#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
-msgid ""
-"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
-"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr ""
-"Thành tích. Tổng lượt: {total}. {finale} Màn đã lưu của bạn: {my_show}. "
-"Combo dài nhất: {best_combo}. Số màn đã qua: {cleared} trên {TOTAL_LEVELS}."
-
-#. placeholders: {total}
-#. one sentence of a longer line
-msgid "Run total: {total}."
-msgstr "Tổng lượt: {total}."
-
-#. placeholders: {finale}, {my_show}
-#. one sentence of a longer line
-msgid "{finale} Your saved show: {my_show}."
-msgstr "{finale} Màn đã lưu của bạn: {my_show}."
-
-#. placeholders: {level}, {cleared}, {best}
-msgid "Level {level}: {cleared}, {best}."
-msgstr "Màn {level}: {cleared}, {best}."
-
-#. placeholders: {NAME}
-msgid "{NAME}, rehearsal"
-msgstr "{NAME}, diễn tập"
-
-msgid "Rehearsal: the opening salute of Independence night."
-msgstr "Diễn tập: loạt chào mở màn của Đêm Độc lập."
-
-msgid "Grand finale"
-msgstr "Màn kết lớn"
-
-#. one sentence of a longer line
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent."
-msgstr ""
-"Một chuỗi màn không dứt, dài hơn, nhanh hơn và chồng lên nhau, tới khi một "
-"màn dưới 60 phần trăm."
-
-#. placeholders: {sentence_start}
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent. {sentence_start}."
-msgstr ""
-"Một chuỗi màn không dứt, dài hơn, nhanh hơn và chồng lên nhau, tới khi một "
-"màn dưới 60 phần trăm. {sentence_start}."
-
-msgid "The grand finale opens once you clear level 20."
-msgstr "Màn kết lớn mở khi bạn qua màn 20."
-
-msgid "Clear level 20 to open an endless run of ever faster shows."
-msgstr "Qua màn 20 để mở một chuỗi màn không dứt, ngày càng nhanh."
-
-#. placeholders: {PLAY}, {next}
-msgid "{PLAY}, level {next}"
-msgstr "{PLAY}, màn {next}"
-
-#. placeholders: {format}
-#. one sentence of a longer line
-msgid "{format} to match."
-msgstr "{format} để khớp."
-
-#. placeholders: {format}, {tier_description}, {sentence_start}
-msgid "{format} to match. {tier_description} {sentence_start}."
-msgstr "{format} để khớp. {tier_description} {sentence_start}."
-
-msgid "One firework"
-msgstr "Một quả pháo"
-
-#. placeholders: {n}
-msgid "{n} fireworks"
-msgstr "{n} quả pháo"
-
-msgid ""
-"Compose your own fireworks show without scoring, save it, then try matching "
-"it back like a level."
-msgstr ""
-
-msgid "Level select"
-msgstr "Chọn màn"
-
-msgid "Play any of the 20 levels."
-msgstr "Chơi bất kỳ màn nào trong 20 màn."
-
-msgid ""
-"An unscored launch range where you can fire freely and learn each firework "
-"by name."
-msgstr ""
-
-msgid ""
-"Your best show points for every level, the best run, the grand finale, your "
-"Independence night keepsakes and your challenge results."
-msgstr ""
-"Điểm trình diễn cao nhất của mọi màn, lượt tốt nhất, màn kết lớn, kỷ vật "
-"Đêm Độc lập và kết quả thử thách của bạn."
-
-msgid "Play every firework, direction and cue in the game by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player."
-msgstr ""
-"Màn hằng ngày có điểm khác lạ, năm màn liên hoàn hằng tuần và lễ hội hằng "
-"tháng, giống nhau cho mọi người chơi."
-
-#. placeholders: {resets}
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player. {resets}"
-msgstr ""
-"Màn hằng ngày có điểm khác lạ, năm màn liên hoàn hằng tuần và lễ hội hằng "
-"tháng, giống nhau cho mọi người chơi. {resets}"
-
-#. placeholders: {best_line}
-msgid ", cleared, {best_line}"
-msgstr ", đã qua, {best_line}"
-
-#. placeholders: {level}, {cleared}
-msgid "Level {level}{cleared}"
-msgstr "Màn {level}{cleared}"
-
-#. placeholders: {tier_description}
-msgid "{tier_description} 1 firework."
-msgstr "{tier_description} 1 quả pháo."
-
-msgid ""
 "Enter plays the chosen sound. On a firework row, Left and Right play it on "
 "that side. Escape goes back."
 msgstr ""
@@ -46025,6 +45875,156 @@ msgstr ""
 
 msgid "my show"
 msgstr "màn trình diễn của tôi"
+
+msgid ""
+"Direct a Fourth of July fireworks show, matching each pattern of booms, "
+"crackles, whistles and sparkles across the sky."
+msgstr ""
+
+#. placeholders: {best_value}
+msgid "Grand finale: {best_value}."
+msgstr "Màn kết lớn: {best_value}."
+
+msgid "Grand finale: locked until level 20 is cleared."
+msgstr "Màn kết lớn: khóa tới khi qua màn 20."
+
+#. placeholders: {cleared}, {TOTAL_LEVELS}
+#. one sentence of a longer line
+msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr "Số màn đã qua: {cleared} trên {TOTAL_LEVELS}."
+
+#. placeholders: {best_combo}
+#. one sentence of a longer line
+msgid "Longest combo: {best_combo}."
+msgstr "Combo dài nhất: {best_combo}."
+
+#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
+msgid ""
+"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
+"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr ""
+"Thành tích. Tổng lượt: {total}. {finale} Màn đã lưu của bạn: {my_show}. "
+"Combo dài nhất: {best_combo}. Số màn đã qua: {cleared} trên {TOTAL_LEVELS}."
+
+#. placeholders: {total}
+#. one sentence of a longer line
+msgid "Run total: {total}."
+msgstr "Tổng lượt: {total}."
+
+#. placeholders: {finale}, {my_show}
+#. one sentence of a longer line
+msgid "{finale} Your saved show: {my_show}."
+msgstr "{finale} Màn đã lưu của bạn: {my_show}."
+
+#. placeholders: {level}, {cleared}, {best}
+msgid "Level {level}: {cleared}, {best}."
+msgstr "Màn {level}: {cleared}, {best}."
+
+#. placeholders: {NAME}
+msgid "{NAME}, rehearsal"
+msgstr "{NAME}, diễn tập"
+
+msgid "Rehearsal: the opening salute of Independence night."
+msgstr "Diễn tập: loạt chào mở màn của Đêm Độc lập."
+
+msgid "Grand finale"
+msgstr "Màn kết lớn"
+
+#. one sentence of a longer line
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent."
+msgstr ""
+"Một chuỗi màn không dứt, dài hơn, nhanh hơn và chồng lên nhau, tới khi một "
+"màn dưới 60 phần trăm."
+
+#. placeholders: {sentence_start}
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent. {sentence_start}."
+msgstr ""
+"Một chuỗi màn không dứt, dài hơn, nhanh hơn và chồng lên nhau, tới khi một "
+"màn dưới 60 phần trăm. {sentence_start}."
+
+msgid "The grand finale opens once you clear level 20."
+msgstr "Màn kết lớn mở khi bạn qua màn 20."
+
+msgid "Clear level 20 to open an endless run of ever faster shows."
+msgstr "Qua màn 20 để mở một chuỗi màn không dứt, ngày càng nhanh."
+
+#. placeholders: {PLAY}, {next}
+msgid "{PLAY}, level {next}"
+msgstr "{PLAY}, màn {next}"
+
+#. placeholders: {format}
+#. one sentence of a longer line
+msgid "{format} to match."
+msgstr "{format} để khớp."
+
+#. placeholders: {format}, {tier_description}, {sentence_start}
+msgid "{format} to match. {tier_description} {sentence_start}."
+msgstr "{format} để khớp. {tier_description} {sentence_start}."
+
+msgid "One firework"
+msgstr "Một quả pháo"
+
+#. placeholders: {n}
+msgid "{n} fireworks"
+msgstr "{n} quả pháo"
+
+msgid ""
+"Compose your own fireworks show without scoring, save it, then try matching "
+"it back like a level."
+msgstr ""
+
+msgid "Level select"
+msgstr "Chọn màn"
+
+msgid "Play any of the 20 levels."
+msgstr "Chơi bất kỳ màn nào trong 20 màn."
+
+msgid ""
+"An unscored launch range where you can fire freely and learn each firework "
+"by name."
+msgstr ""
+
+msgid ""
+"Your best show points for every level, the best run, the grand finale, your "
+"Independence night keepsakes and your challenge results."
+msgstr ""
+"Điểm trình diễn cao nhất của mọi màn, lượt tốt nhất, màn kết lớn, kỷ vật "
+"Đêm Độc lập và kết quả thử thách của bạn."
+
+msgid "Play every firework, direction and cue in the game by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player."
+msgstr ""
+"Màn hằng ngày có điểm khác lạ, năm màn liên hoàn hằng tuần và lễ hội hằng "
+"tháng, giống nhau cho mọi người chơi."
+
+#. placeholders: {resets}
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player. {resets}"
+msgstr ""
+"Màn hằng ngày có điểm khác lạ, năm màn liên hoàn hằng tuần và lễ hội hằng "
+"tháng, giống nhau cho mọi người chơi. {resets}"
+
+#. placeholders: {best_line}
+msgid ", cleared, {best_line}"
+msgstr ", đã qua, {best_line}"
+
+#. placeholders: {level}, {cleared}
+msgid "Level {level}{cleared}"
+msgstr "Màn {level}{cleared}"
+
+#. placeholders: {tier_description}
+msgid "{tier_description} 1 firework."
+msgstr "{tier_description} 1 quả pháo."
 
 msgid "The show."
 msgstr "Màn trình diễn."

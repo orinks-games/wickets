@@ -14498,6 +14498,94 @@ msgstr " Bu {challenge_title}. Duraklatma menüsünden çıkarsanız sayılmaz."
 msgid "This is the {challenge_title}."
 msgstr "Bu {challenge_title}."
 
+msgid "In neat pencil: Meet me where the pigeons sleep."
+msgstr "Düzgün bir kurşun kalemle: Güvercinlerin uyuduğu yerde buluşalım."
+
+msgid "In blue ink, smudged: I saved you the last cherry bun."
+msgstr "Mavi mürekkeple, dağılmış: Son vişneli çöreği sana ayırdım."
+
+msgid "On the back of a bus ticket: Same seat tomorrow?"
+msgstr "Bir otobüs biletinin arkasına: Yarın aynı koltuk?"
+
+msgid "In a careful hand: Your laugh carries all the way up here."
+msgstr "Özenli bir el yazısıyla: Kahkahan ta buraya kadar geliyor."
+
+msgid ""
+"Folded into a tiny square: I wrote your name in the frost on my window."
+msgstr "Minicik bir kare halinde katlanmış: Penceremin buzuna adını yazdım."
+
+msgid "In red crayon: You are my favorite person in this whole town."
+msgstr "Kırmızı pastel boyayla: Bu koca kasabada en sevdiğim kişi sensin."
+
+msgid "On the corner of a map: Every road here leads back to you."
+msgstr "Bir haritanın köşesine: Buradaki her yol sana çıkıyor."
+
+msgid ""
+"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
+msgstr ""
+"Daktiloyla, bir harfi üstü çizili: Akşam sekizde yemek. Yeşil atkını tak."
+
+msgid "In silver ink: The stars are out. So am I. Look up."
+msgstr "Gümüş mürekkeple: Yıldızlar çıktı. Ben de çıktım. Yukarı bak."
+
+msgid ""
+"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
+msgstr "Bir tarif kartına: İki su bardağı un, bir şeker ve bütün kalbim."
+
+msgid "In shaky letters: I practiced saying this for a week. I like you."
+msgstr ""
+"Titrek harflerle: Bunu söylemeyi bir hafta çalıştım. Senden hoşlanıyorum."
+
+msgid "On sheet music: This one is yours. I play it every evening at six."
+msgstr "Bir nota kâğıdına: Bu senin. Her akşam altıda çalıyorum."
+
+msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
+msgstr "Sonunda yumuşayan düzgün büyük harflerle: Şemsiye için teşekkürler."
+
+msgid "On a seed packet: Plant these with me in spring."
+msgstr "Bir tohum paketine: Bunları ilkbaharda benimle ek."
+
+msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
+msgstr "Dolma kalemle: Elli yıl geçti, yarın yine seninle evlenirdim."
+
+msgid "On a ticket stub: Second row. Save the aisle seat for me."
+msgstr "Bir bilet koçanına: İkinci sıra. Koridor tarafını bana ayır."
+
+msgid ""
+"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
+msgstr ""
+"Kurşun kalemle, iki kez silinmiş: Pazarları hâlâ nehir yolunda yürüyor "
+"musun?"
+
+msgid "In green ink: The bakery cat likes you. So do I."
+msgstr "Yeşil mürekkeple: Fırının kedisi seni seviyor. Ben de."
+
+msgid ""
+"On a paper napkin: You looked up just as I did. I keep thinking about it."
+msgstr ""
+"Bir kâğıt peçeteye: Tam ben bakarken sen de başını kaldırdın. Hep bunu "
+"düşünüyorum."
+
+msgid ""
+"On a library card: I borrowed your favorite book so I could talk to you."
+msgstr ""
+"Bir kütüphane kartına: Seninle konuşabilmek için en sevdiğin kitabı ödünç "
+"aldım."
+
+msgid ""
+"In a child's big letters: Mum, you are the best. Love from both of us."
+msgstr ""
+"Bir çocuğun kocaman harfleriyle: Anne, sen en iyisisin. İkimizden sevgiler."
+
+msgid "On brown paper: The kettle is on. Come home soon."
+msgstr "Kahverengi kâğıda: Çaydanlık ocakta. Çabuk eve gel."
+
+msgid "In faded ink, very old: I kept every one of your letters."
+msgstr "Solmuş mürekkeple, çok eski: Mektuplarının her birini sakladım."
+
+msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
+msgstr "Kenarına sarmal halinde yazılmış: Evet. Evet. Hep evet."
+
 msgid ""
 "Stand on the rooftops at dusk with Cupid's bow, shooting drifting paper "
 "hearts in sweetheart pairs for Valentine's Day."
@@ -14762,94 +14850,6 @@ msgid ""
 "Take on a daily sky with a twist, three rooftops each week, and a monthly "
 "full moon, shared by every player. {resets}"
 msgstr ""
-
-msgid "In neat pencil: Meet me where the pigeons sleep."
-msgstr "Düzgün bir kurşun kalemle: Güvercinlerin uyuduğu yerde buluşalım."
-
-msgid "In blue ink, smudged: I saved you the last cherry bun."
-msgstr "Mavi mürekkeple, dağılmış: Son vişneli çöreği sana ayırdım."
-
-msgid "On the back of a bus ticket: Same seat tomorrow?"
-msgstr "Bir otobüs biletinin arkasına: Yarın aynı koltuk?"
-
-msgid "In a careful hand: Your laugh carries all the way up here."
-msgstr "Özenli bir el yazısıyla: Kahkahan ta buraya kadar geliyor."
-
-msgid ""
-"Folded into a tiny square: I wrote your name in the frost on my window."
-msgstr "Minicik bir kare halinde katlanmış: Penceremin buzuna adını yazdım."
-
-msgid "In red crayon: You are my favorite person in this whole town."
-msgstr "Kırmızı pastel boyayla: Bu koca kasabada en sevdiğim kişi sensin."
-
-msgid "On the corner of a map: Every road here leads back to you."
-msgstr "Bir haritanın köşesine: Buradaki her yol sana çıkıyor."
-
-msgid ""
-"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
-msgstr ""
-"Daktiloyla, bir harfi üstü çizili: Akşam sekizde yemek. Yeşil atkını tak."
-
-msgid "In silver ink: The stars are out. So am I. Look up."
-msgstr "Gümüş mürekkeple: Yıldızlar çıktı. Ben de çıktım. Yukarı bak."
-
-msgid ""
-"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
-msgstr "Bir tarif kartına: İki su bardağı un, bir şeker ve bütün kalbim."
-
-msgid "In shaky letters: I practiced saying this for a week. I like you."
-msgstr ""
-"Titrek harflerle: Bunu söylemeyi bir hafta çalıştım. Senden hoşlanıyorum."
-
-msgid "On sheet music: This one is yours. I play it every evening at six."
-msgstr "Bir nota kâğıdına: Bu senin. Her akşam altıda çalıyorum."
-
-msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
-msgstr "Sonunda yumuşayan düzgün büyük harflerle: Şemsiye için teşekkürler."
-
-msgid "On a seed packet: Plant these with me in spring."
-msgstr "Bir tohum paketine: Bunları ilkbaharda benimle ek."
-
-msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
-msgstr "Dolma kalemle: Elli yıl geçti, yarın yine seninle evlenirdim."
-
-msgid "On a ticket stub: Second row. Save the aisle seat for me."
-msgstr "Bir bilet koçanına: İkinci sıra. Koridor tarafını bana ayır."
-
-msgid ""
-"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
-msgstr ""
-"Kurşun kalemle, iki kez silinmiş: Pazarları hâlâ nehir yolunda yürüyor "
-"musun?"
-
-msgid "In green ink: The bakery cat likes you. So do I."
-msgstr "Yeşil mürekkeple: Fırının kedisi seni seviyor. Ben de."
-
-msgid ""
-"On a paper napkin: You looked up just as I did. I keep thinking about it."
-msgstr ""
-"Bir kâğıt peçeteye: Tam ben bakarken sen de başını kaldırdın. Hep bunu "
-"düşünüyorum."
-
-msgid ""
-"On a library card: I borrowed your favorite book so I could talk to you."
-msgstr ""
-"Bir kütüphane kartına: Seninle konuşabilmek için en sevdiğin kitabı ödünç "
-"aldım."
-
-msgid ""
-"In a child's big letters: Mum, you are the best. Love from both of us."
-msgstr ""
-"Bir çocuğun kocaman harfleriyle: Anne, sen en iyisisin. İkimizden sevgiler."
-
-msgid "On brown paper: The kettle is on. Come home soon."
-msgstr "Kahverengi kâğıda: Çaydanlık ocakta. Çabuk eve gel."
-
-msgid "In faded ink, very old: I kept every one of your letters."
-msgstr "Solmuş mürekkeple, çok eski: Mektuplarının her birini sakladım."
-
-msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
-msgstr "Kenarına sarmal halinde yazılmış: Evet. Evet. Hep evet."
 
 msgid "red"
 msgstr "kırmızı"
@@ -17053,6 +17053,37 @@ msgstr "ejderha feneri"
 msgid "the Year of the {animal}"
 msgstr "{animal} Yılı"
 
+msgid ""
+"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
+"the year's animal keepsake, one for each of the twelve animals."
+msgstr ""
+"Hatıralar, henüz yok. Yılın hayvan hatırasını kazanmak için Ay Yeni "
+"Yılı'nda Yeni Yıl alayını dans edin, on iki hayvanın her biri için bir tane."
+
+#. placeholders: {n}
+msgid "Keepsakes, {n} of 12."
+msgstr "Hatıralar, 12 hatıradan {n}."
+
+#. one sentence of a longer line
+msgid "Each Lunar New Year brings the next animal."
+msgstr "Her Ay Yeni Yılı sıradaki hayvanı getirir."
+
+#. placeholders: {join}
+msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
+msgstr ""
+"Henüz gelecekler: {join}. Her Ay Yeni Yılı sıradaki hayvanı getirir."
+
+msgid ""
+"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
+"after Lunar New Year."
+msgstr ""
+"Fenerler, henüz yok. Fener alayı Fener Festivali'nde, Ay Yeni Yılı'ndan 14 "
+"gün sonra açılır."
+
+#. placeholders: {n}, {LANTERNS}, {join}
+msgid "Lanterns, {n} of {LANTERNS}: {join}."
+msgstr "Fenerler, {LANTERNS} fenerden {n}: {join}."
+
 msgid "Practice street"
 msgstr "Alıştırma sokağı"
 
@@ -17215,37 +17246,6 @@ msgid ""
 "Take on a daily street, a weekly long parade, and a monthly grand festival, "
 "shared by every player. {resets}"
 msgstr ""
-
-msgid ""
-"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
-"the year's animal keepsake, one for each of the twelve animals."
-msgstr ""
-"Hatıralar, henüz yok. Yılın hayvan hatırasını kazanmak için Ay Yeni "
-"Yılı'nda Yeni Yıl alayını dans edin, on iki hayvanın her biri için bir tane."
-
-#. placeholders: {n}
-msgid "Keepsakes, {n} of 12."
-msgstr "Hatıralar, 12 hatıradan {n}."
-
-#. one sentence of a longer line
-msgid "Each Lunar New Year brings the next animal."
-msgstr "Her Ay Yeni Yılı sıradaki hayvanı getirir."
-
-#. placeholders: {join}
-msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
-msgstr ""
-"Henüz gelecekler: {join}. Her Ay Yeni Yılı sıradaki hayvanı getirir."
-
-msgid ""
-"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
-"after Lunar New Year."
-msgstr ""
-"Fenerler, henüz yok. Fener alayı Fener Festivali'nde, Ay Yeni Yılı'ndan 14 "
-"gün sonra açılır."
-
-#. placeholders: {n}, {LANTERNS}, {join}
-msgid "Lanterns, {n} of {LANTERNS}: {join}."
-msgstr "Fenerler, {LANTERNS} fenerden {n}: {join}."
 
 #. placeholders: {lanes}
 msgid "{lanes} lanes"
@@ -45885,158 +45885,6 @@ msgstr ""
 "{acts_cleared} tanesi geçildi."
 
 msgid ""
-"Direct a Fourth of July fireworks show, matching each pattern of booms, "
-"crackles, whistles and sparkles across the sky."
-msgstr ""
-
-#. placeholders: {best_value}
-msgid "Grand finale: {best_value}."
-msgstr "Büyük final: {best_value}."
-
-msgid "Grand finale: locked until level 20 is cleared."
-msgstr "Büyük final: seviye 20 geçilene dek kilitli."
-
-#. placeholders: {cleared}, {TOTAL_LEVELS}
-#. one sentence of a longer line
-msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr "Geçilen seviyeler: {cleared}, toplam {TOTAL_LEVELS}."
-
-#. placeholders: {best_combo}
-#. one sentence of a longer line
-msgid "Longest combo: {best_combo}."
-msgstr "En uzun kombo: {best_combo}."
-
-#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
-msgid ""
-"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
-"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr ""
-"Kayıtlar. Tur toplamı: {total}. {finale} Kayıtlı gösteriniz: {my_show}. En "
-"uzun kombo: {best_combo}. Geçilen seviyeler: {cleared}, toplam "
-"{TOTAL_LEVELS}."
-
-#. placeholders: {total}
-#. one sentence of a longer line
-msgid "Run total: {total}."
-msgstr "Tur toplamı: {total}."
-
-#. placeholders: {finale}, {my_show}
-#. one sentence of a longer line
-msgid "{finale} Your saved show: {my_show}."
-msgstr "{finale} Kayıtlı gösteriniz: {my_show}."
-
-#. placeholders: {level}, {cleared}, {best}
-msgid "Level {level}: {cleared}, {best}."
-msgstr "Seviye {level}: {cleared}, {best}."
-
-#. placeholders: {NAME}
-msgid "{NAME}, rehearsal"
-msgstr "{NAME}, prova"
-
-msgid "Rehearsal: the opening salute of Independence night."
-msgstr "Prova: Bağımsızlık gecesinin açılış selamı."
-
-msgid "Grand finale"
-msgstr "Büyük final"
-
-#. one sentence of a longer line
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent."
-msgstr ""
-"Biri yüzde 60'ın altında puan alana dek süren, giderek uzayan, hızlanan ve "
-"iç içe geçen sonsuz bir gösteri dizisi."
-
-#. placeholders: {sentence_start}
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent. {sentence_start}."
-msgstr ""
-"Biri yüzde 60'ın altında puan alana dek süren, giderek uzayan, hızlanan ve "
-"iç içe geçen sonsuz bir gösteri dizisi. {sentence_start}."
-
-msgid "The grand finale opens once you clear level 20."
-msgstr "Büyük final seviye 20'yi geçince açılır."
-
-msgid "Clear level 20 to open an endless run of ever faster shows."
-msgstr ""
-"Giderek hızlanan sonsuz bir gösteri dizisini açmak için seviye 20'yi geçin."
-
-#. placeholders: {PLAY}, {next}
-msgid "{PLAY}, level {next}"
-msgstr "{PLAY}, seviye {next}"
-
-#. placeholders: {format}
-#. one sentence of a longer line
-msgid "{format} to match."
-msgstr "Eşleştirilecek: {format}."
-
-#. placeholders: {format}, {tier_description}, {sentence_start}
-msgid "{format} to match. {tier_description} {sentence_start}."
-msgstr "Eşleştirilecek: {format}. {tier_description} {sentence_start}."
-
-msgid "One firework"
-msgstr "Tek havai fişek"
-
-#. placeholders: {n}
-msgid "{n} fireworks"
-msgstr "{n} havai fişek"
-
-msgid ""
-"Compose your own fireworks show without scoring, save it, then try matching "
-"it back like a level."
-msgstr ""
-
-msgid "Level select"
-msgstr "Seviye seçimi"
-
-msgid "Play any of the 20 levels."
-msgstr "20 seviyeden herhangi birini oynayın."
-
-msgid ""
-"An unscored launch range where you can fire freely and learn each firework "
-"by name."
-msgstr ""
-
-msgid ""
-"Your best show points for every level, the best run, the grand finale, your "
-"Independence night keepsakes and your challenge results."
-msgstr ""
-"Her seviye için en iyi gösteri puanınız, en iyi tur, büyük final, "
-"Bağımsızlık gecesi hatıralarınız ve görev sonuçlarınız."
-
-msgid "Play every firework, direction and cue in the game by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player."
-msgstr ""
-"Sürpriz kurallı günlük bir gösteri, haftalık beş gösterilik bir meydan "
-"okuma ve aylık bir festival, her oyuncu için aynı."
-
-#. placeholders: {resets}
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player. {resets}"
-msgstr ""
-"Sürpriz kurallı günlük bir gösteri, haftalık beş gösterilik bir meydan "
-"okuma ve aylık bir festival, her oyuncu için aynı. {resets}"
-
-#. placeholders: {best_line}
-msgid ", cleared, {best_line}"
-msgstr ", geçildi, {best_line}"
-
-#. placeholders: {level}, {cleared}
-msgid "Level {level}{cleared}"
-msgstr "Seviye {level}{cleared}"
-
-#. placeholders: {tier_description}
-msgid "{tier_description} 1 firework."
-msgstr "{tier_description} 1 havai fişek."
-
-msgid ""
 "Enter plays the chosen sound. On a firework row, Left and Right play it on "
 "that side. Escape goes back."
 msgstr ""
@@ -46219,6 +46067,158 @@ msgstr "final"
 
 msgid "my show"
 msgstr "gösterim"
+
+msgid ""
+"Direct a Fourth of July fireworks show, matching each pattern of booms, "
+"crackles, whistles and sparkles across the sky."
+msgstr ""
+
+#. placeholders: {best_value}
+msgid "Grand finale: {best_value}."
+msgstr "Büyük final: {best_value}."
+
+msgid "Grand finale: locked until level 20 is cleared."
+msgstr "Büyük final: seviye 20 geçilene dek kilitli."
+
+#. placeholders: {cleared}, {TOTAL_LEVELS}
+#. one sentence of a longer line
+msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr "Geçilen seviyeler: {cleared}, toplam {TOTAL_LEVELS}."
+
+#. placeholders: {best_combo}
+#. one sentence of a longer line
+msgid "Longest combo: {best_combo}."
+msgstr "En uzun kombo: {best_combo}."
+
+#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
+msgid ""
+"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
+"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr ""
+"Kayıtlar. Tur toplamı: {total}. {finale} Kayıtlı gösteriniz: {my_show}. En "
+"uzun kombo: {best_combo}. Geçilen seviyeler: {cleared}, toplam "
+"{TOTAL_LEVELS}."
+
+#. placeholders: {total}
+#. one sentence of a longer line
+msgid "Run total: {total}."
+msgstr "Tur toplamı: {total}."
+
+#. placeholders: {finale}, {my_show}
+#. one sentence of a longer line
+msgid "{finale} Your saved show: {my_show}."
+msgstr "{finale} Kayıtlı gösteriniz: {my_show}."
+
+#. placeholders: {level}, {cleared}, {best}
+msgid "Level {level}: {cleared}, {best}."
+msgstr "Seviye {level}: {cleared}, {best}."
+
+#. placeholders: {NAME}
+msgid "{NAME}, rehearsal"
+msgstr "{NAME}, prova"
+
+msgid "Rehearsal: the opening salute of Independence night."
+msgstr "Prova: Bağımsızlık gecesinin açılış selamı."
+
+msgid "Grand finale"
+msgstr "Büyük final"
+
+#. one sentence of a longer line
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent."
+msgstr ""
+"Biri yüzde 60'ın altında puan alana dek süren, giderek uzayan, hızlanan ve "
+"iç içe geçen sonsuz bir gösteri dizisi."
+
+#. placeholders: {sentence_start}
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent. {sentence_start}."
+msgstr ""
+"Biri yüzde 60'ın altında puan alana dek süren, giderek uzayan, hızlanan ve "
+"iç içe geçen sonsuz bir gösteri dizisi. {sentence_start}."
+
+msgid "The grand finale opens once you clear level 20."
+msgstr "Büyük final seviye 20'yi geçince açılır."
+
+msgid "Clear level 20 to open an endless run of ever faster shows."
+msgstr ""
+"Giderek hızlanan sonsuz bir gösteri dizisini açmak için seviye 20'yi geçin."
+
+#. placeholders: {PLAY}, {next}
+msgid "{PLAY}, level {next}"
+msgstr "{PLAY}, seviye {next}"
+
+#. placeholders: {format}
+#. one sentence of a longer line
+msgid "{format} to match."
+msgstr "Eşleştirilecek: {format}."
+
+#. placeholders: {format}, {tier_description}, {sentence_start}
+msgid "{format} to match. {tier_description} {sentence_start}."
+msgstr "Eşleştirilecek: {format}. {tier_description} {sentence_start}."
+
+msgid "One firework"
+msgstr "Tek havai fişek"
+
+#. placeholders: {n}
+msgid "{n} fireworks"
+msgstr "{n} havai fişek"
+
+msgid ""
+"Compose your own fireworks show without scoring, save it, then try matching "
+"it back like a level."
+msgstr ""
+
+msgid "Level select"
+msgstr "Seviye seçimi"
+
+msgid "Play any of the 20 levels."
+msgstr "20 seviyeden herhangi birini oynayın."
+
+msgid ""
+"An unscored launch range where you can fire freely and learn each firework "
+"by name."
+msgstr ""
+
+msgid ""
+"Your best show points for every level, the best run, the grand finale, your "
+"Independence night keepsakes and your challenge results."
+msgstr ""
+"Her seviye için en iyi gösteri puanınız, en iyi tur, büyük final, "
+"Bağımsızlık gecesi hatıralarınız ve görev sonuçlarınız."
+
+msgid "Play every firework, direction and cue in the game by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player."
+msgstr ""
+"Sürpriz kurallı günlük bir gösteri, haftalık beş gösterilik bir meydan "
+"okuma ve aylık bir festival, her oyuncu için aynı."
+
+#. placeholders: {resets}
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player. {resets}"
+msgstr ""
+"Sürpriz kurallı günlük bir gösteri, haftalık beş gösterilik bir meydan "
+"okuma ve aylık bir festival, her oyuncu için aynı. {resets}"
+
+#. placeholders: {best_line}
+msgid ", cleared, {best_line}"
+msgstr ", geçildi, {best_line}"
+
+#. placeholders: {level}, {cleared}
+msgid "Level {level}{cleared}"
+msgstr "Seviye {level}{cleared}"
+
+#. placeholders: {tier_description}
+msgid "{tier_description} 1 firework."
+msgstr "{tier_description} 1 havai fişek."
 
 msgid "The show."
 msgstr "Gösteri."
