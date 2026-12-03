@@ -51302,6 +51302,24 @@ msgid "The challenge corridor and the guided run stay straight."
 msgstr ""
 
 msgid ""
+"Pairs: from the third sector, two arrivals sometimes land at the same "
+"moment in different lanes, each with its own call-out, such as a fast "
+"passer to join while a drone comes. One lane is always safe. H names both."
+msgstr ""
+
+msgid ""
+"Pairs: from the third sector, two arrivals sometimes land at the same "
+"moment in different lanes, each with its own call-out, such as a fast "
+"passer to join while a drone comes."
+msgstr ""
+
+msgid "One lane is always safe."
+msgstr ""
+
+msgid "H names both."
+msgstr ""
+
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -55098,6 +55116,15 @@ msgid ""
 "ahead."
 msgstr ""
 
+#. placeholders: {where_is}
+#. one sentence of a longer line
+msgid "Also {where_is}."
+msgstr ""
+
+#. placeholders: {hint_for}, {where_is}
+msgid "{hint_for} Also {where_is}."
+msgstr ""
+
 msgid "Corridor clear for now."
 msgstr "Corredor livre por enquanto."
 
@@ -55112,6 +55139,18 @@ msgstr "O setor termina em {seconds}."
 
 msgid "Corridor clear."
 msgstr "Corredor livre."
+
+#. placeholders: {name}
+msgid "{name} across all lanes"
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} in your lane"
+msgstr ""
+
+#. placeholders: {name}, {name2}
+msgid "{name} in the {name2} lane"
+msgstr ""
 
 msgid "Evacuation train"
 msgstr "Trem de evacuação"
@@ -57662,7 +57701,17 @@ msgstr ""
 msgid "Boost held your lane"
 msgstr ""
 
-msgid "Wall scrape. Move to the inside before the middle, or boost. Again."
+msgid ""
+"Wall scrape. Move to the inside before the middle, or boost just before it. "
+"Again."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Clear of the wall"
+msgstr ""
+
+#. placeholders: {to}
+msgid "{to}. Clear of the wall"
 msgstr ""
 
 msgid ""
@@ -57687,7 +57736,12 @@ msgstr ""
 #. placeholders: {sentence_start}
 msgid ""
 "When its engine surges, it rams your lane. Shift out, and it shoots past "
-"you. {sentence_start} forces it ahead at any time."
+"you. {sentence_start} also forces it ahead."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} also forces it ahead."
 msgstr ""
 
 msgid "Rammed. Shift out as its engine surges. Again."

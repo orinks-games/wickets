@@ -15,9 +15,10 @@
 //!   the tempo and busyness a step toward the run's mood, perhaps a new
 //!   sound for one harmony voice. No fill: it slips in.
 //! - A **turn**, a new key, scale and lead with a fill, at least [`GAP_S`]
-//!   after the last turn, and only after a nudge has led toward it: when
+//!   after the last turn and [`TURN_AFTER_S`] after the last nudge: when
 //!   [`NUDGES_PER_TURN`] nudges have built up, or when a new pair of bands
-//!   has held for [`HOLD_S`].
+//!   has held long enough for [`NUDGES_BEFORE_TURN`] nudges toward it.
+//!   While a new mood is still on trial, no turn comes at all.
 //!
 //! So a calm, steady stretch keeps its song, a run that builds grows into
 //! something bigger step by step, and a hit or a single hunter does not
@@ -71,7 +72,11 @@ pub const LESSON_GAP_S: f64 = 12.0;
 pub const NUDGE_AT: f32 = 0.18;
 
 /// The least time between two changes of any kind, in seconds.
-pub const NUDGE_GAP_S: f64 = 8.0;
+pub const NUDGE_GAP_S: f64 = 12.0;
+
+/// The least time from the last change to a turn, in seconds: a turn never
+/// follows a nudge at once.
+pub const TURN_AFTER_S: f64 = 16.0;
 
 /// After this many nudges the song turns: small steps have added up.
 pub const NUDGES_PER_TURN: u32 = 3;
@@ -91,8 +96,9 @@ const EASE_FALL_S: f64 = 12.0;
 /// counts toward a nudge: steady good play moves the song on, slowly.
 pub const PLAY_MOVE: f32 = 0.015;
 
-/// Nudges a held change of mood needs before it turns the song: the
-/// small steps come first.
+/// Nudges toward a held change of mood, made while it held, that it needs
+/// before it turns the song: the small steps come first. Nudges from
+/// earlier play do not count toward it.
 pub const NUDGES_BEFORE_TURN: u32 = 2;
 
 /// The run's song and its director, carried from one sector to the next
@@ -166,6 +172,8 @@ pub struct Director {
     since_change: f64,
     /// Nudges since the last turn.
     nudges: u32,
+    /// Nudges made toward the pending mood while it held.
+    toward: u32,
     /// Things met well so far in the run.
     played: Option<u32>,
 }
@@ -205,6 +213,7 @@ impl Director {
             moved: 0.0,
             since_change: 0.0,
             nudges: 0,
+            toward: 0,
             played: None,
         }
     }
@@ -255,21 +264,32 @@ impl Director {
         }
         let now = Bands::of(et, ee);
         // A new mood that holds: a nudge toward it first, then the turn.
+        // A mood dropped while still on trial takes its nudges with it,
+        // so they cannot build toward a turn after all.
         let held = if now == self.shown {
             self.pending = None;
+            self.drop_trial();
             false
         } else {
             let held = match self.pending {
                 Some((b, h)) if b == now => h + dt,
-                _ => 0.0,
+                _ => {
+                    self.drop_trial();
+                    0.0
+                }
             };
             self.pending = Some((now, held));
             held >= HOLD_S
         };
         let built = self.nudges >= NUDGES_PER_TURN;
-        if (built || (held && self.nudges >= NUDGES_BEFORE_TURN))
+        // A mood change still on trial holds back even a built-up turn, so
+        // a hit cannot cash in nudges that good play earned.
+        let confirmed = self.toward >= NUDGES_BEFORE_TURN;
+        let settled = self.pending.is_none() || confirmed;
+        if (built || (held && confirmed))
+            && settled
             && self.since_turn >= self.gap
-            && self.since_change >= NUDGE_GAP_S
+            && self.since_change >= TURN_AFTER_S
         {
             return Some(Change::Turn(self.turn_now(now)));
         }
@@ -277,12 +297,21 @@ impl Director {
             self.moved = 0.0;
             self.since_change = 0.0;
             self.nudges += 1;
+            if held {
+                self.toward += 1;
+            }
             return Some(Change::Nudge(Turn {
                 tension: et,
                 energy: ee,
             }));
         }
         None
+    }
+
+    /// Forgets the nudges made toward a mood that did not hold.
+    fn drop_trial(&mut self) {
+        self.nudges = self.nudges.saturating_sub(self.toward);
+        self.toward = 0;
     }
 
     /// Turns the song to `now` at once.
@@ -293,6 +322,7 @@ impl Director {
         self.since_change = 0.0;
         self.moved = 0.0;
         self.nudges = 0;
+        self.toward = 0;
         now.turn()
     }
 

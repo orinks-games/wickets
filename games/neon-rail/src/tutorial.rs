@@ -544,9 +544,9 @@ fn bend_step(lane: &Rc<Cell<usize>>, engine: &Shared<Engine>) -> Step {
         });
         let side = if dir < 0 { 0 } else { 2 };
         ctx.audio
-            .play_at(cues::BEND_TONE, heard(side, 1, 2.0), Bus::EFFECTS);
+            .play_at(cues::BEND_TONE, heard(side, at, 2.0), Bus::EFFECTS);
         // The outside rail sings, beside the outside lane.
-        let x = -(dir as f32) * 1.5 * crate::screens::LANE_SPACING;
+        let x = -(dir as f32) * 1.5 * crate::screens::LANE_SPACING - lane_x(at);
         rail.borrow_mut()
             .run(ctx, cues::BEND_RAIL, Vec3::new(x, 1.0, 0.0));
         ctx.say(if dir < 0 { "Bend left." } else { "Bend right." });
@@ -606,14 +606,14 @@ fn bend_step(lane: &Rc<Cell<usize>>, engine: &Shared<Engine>) -> Step {
             ctx.audio.play(cues::BEND_SCRAPE, Bus::EFFECTS);
             ctx.rumble(hearken::rumble::Effect::thump(0.5));
             return Some(Reply::say(
-                "Wall scrape. Move to the inside before the middle, or boost. Again.",
+                "Wall scrape. Move to the inside before the middle, or boost just before it. Again.",
             ));
         }
         let to = if c.dir < 0 { now + 1 } else { now - 1 };
         ln2.set(to);
         ctx.audio.play(cues::BEND_SLIDE, Bus::EFFECTS);
         ctx.rumble(hearken::rumble::Effect::tap());
-        Some(Reply::done(LANES[to]))
+        Some(Reply::done(format!("{}. Clear of the wall", LANES[to])))
     })
 }
 
@@ -648,7 +648,7 @@ fn interceptor_steps(
     let ram = mover(
         Mover {
             prompt: format!(
-                "When its engine surges, it rams your lane. Shift out, and it shoots past you. {} forces it ahead at any time.",
+                "When its engine surges, it rams your lane. Shift out, and it shoots past you. {} also forces it ahead.",
                 sentence_start(slow)
             ),
             cue: cues::INTERCEPTOR_RAM,

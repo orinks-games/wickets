@@ -2548,6 +2548,16 @@ impl Run {
             .iter()
             .filter(|e| e.announced && !e.resolved)
             .min_by(|a, b| a.resolve.total_cmp(&b.resolve));
+        // A pair lands together: the one to act on first, then the other.
+        let pair = next.and_then(|n| {
+            self.events
+                .iter()
+                .find(|e| e.announced && !e.resolved && e.id != n.id && (e.resolve - n.resolve).abs() < 1e-6)
+        });
+        if let (Some(a), Some(b)) = (next, pair) {
+            let (first, second) = if self.urgency(b) < self.urgency(a) { (b, a) } else { (a, b) };
+            return format!("{} Also {}.", self.hint_for(first, keys), self.where_is(second));
+        }
         let Some(e) = next else {
             let upcoming = self.events.iter().any(|e| !e.announced);
             return if upcoming {
@@ -2561,6 +2571,32 @@ impl Run {
                 "Corridor clear.".to_string()
             };
         };
+        self.hint_for(e, keys)
+    }
+
+    /// How soon `e` asks for something of the player, lowest first: a
+    /// threat in their lane, then something to join, then the rest.
+    fn urgency(&self, e: &Event) -> u8 {
+        let here = e.lane.index() == Some(self.lane);
+        match e.kind.handling() {
+            Handling::Avoid if here => 0,
+            Handling::Join if !here => 1,
+            _ => 2,
+        }
+    }
+
+    /// "Debris in the left lane": what `e` is and where, for a hint.
+    fn where_is(&self, e: &Event) -> String {
+        let name = self.kind_name(e.kind);
+        match e.lane {
+            Lane::All => format!("{name} across all lanes"),
+            l if l.index() == Some(self.lane) => format!("{name} in your lane"),
+            l => format!("{name} in the {} lane", l.name()),
+        }
+    }
+
+    /// The hint for one arrival, `e`: what, where, when, and what to do.
+    fn hint_for(&self, e: &Event, keys: &Keys) -> String {
         let when = seconds_short(e.resolve - self.t);
         let here = e.lane.index() == Some(self.lane);
         let name = if self.convoy && e.kind == Kind::Priority {

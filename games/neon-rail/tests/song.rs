@@ -97,7 +97,7 @@ fn a_held_change_of_mood_nudges_first_and_a_blip_does_nothing() {
     run.stress = neon_rail::rules::MAX_STRESS;
     run.hull = run.loadout.max_hull / 3;
     let mut got = Vec::new();
-    for _ in 0..((GAP_S + 20.0) * 10.0) as usize {
+    for _ in 0..((GAP_S + 40.0) * 10.0) as usize {
         if let Some(c) = director.update(&run, 0.1) {
             got.push(c);
         }
@@ -158,6 +158,41 @@ fn one_hit_does_not_swing_the_song_down_and_back() {
     let mut got = Vec::new();
     for i in 0..300 {
         if i == 120 {
+            run.multiplier = 5;
+        }
+        if let Some(c) = director.update(&run, 0.1) {
+            got.push(c);
+        }
+    }
+    assert!(!got.iter().any(|c| matches!(c, Change::Turn(_))), "{got:?}");
+}
+
+#[test]
+fn a_hit_cannot_cash_in_nudges_that_good_play_earned() {
+    use neon_rail::music::{Change, Director};
+    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    run.multiplier = 5;
+    let mut director = Director::new(&run);
+    // Good play builds two nudges.
+    let mut nudges = 0;
+    let mut t = 0.0;
+    while nudges < 2 {
+        if (t % 2.5) < 0.1 {
+            run.stats.threaded += 1;
+        }
+        if let Some(c) = director.update(&run, 0.1) {
+            assert!(matches!(c, Change::Nudge(_)), "{c:?}");
+            nudges += 1;
+        }
+        t += 0.1;
+        assert!(t < 200.0);
+    }
+    // A hit drops the multiplier for 20 seconds: at most a nudge, no turn.
+    run.multiplier = 1;
+    run.hull -= 12;
+    let mut got = Vec::new();
+    for i in 0..400 {
+        if i == 200 {
             run.multiplier = 5;
         }
         if let Some(c) = director.update(&run, 0.1) {
