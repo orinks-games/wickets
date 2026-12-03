@@ -61775,6 +61775,28 @@ msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
+"Pairs: from the third sector, two arrivals sometimes land at the same "
+"moment in different lanes, each with its own call-out, such as a fast "
+"passer to join while a drone comes. One lane is always safe. H names both."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"Pairs: from the third sector, two arrivals sometimes land at the same "
+"moment in different lanes, each with its own call-out, such as a fast "
+"passer to join while a drone comes."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "One lane is always safe."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid "H names both."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -63480,7 +63502,7 @@ msgstr ""
 msgid "Your shot hit the Interceptor. It drops back behind you."
 msgstr ""
 
-#: games/neon-rail/src/cues.rs
+#: games/neon-rail/src/cues.rs games/neon-rail/src/tutorial.rs
 msgid "Interceptor down"
 msgstr ""
 
@@ -66268,6 +66290,17 @@ msgid ""
 "ahead."
 msgstr ""
 
+#. placeholders: {where_is}
+#. one sentence of a longer line
+#: games/neon-rail/src/rules.rs
+msgid "Also {where_is}."
+msgstr ""
+
+#. placeholders: {hint_for}, {where_is}
+#: games/neon-rail/src/rules.rs
+msgid "{hint_for} Also {where_is}."
+msgstr ""
+
 #: games/neon-rail/src/rules.rs
 msgid "Corridor clear for now."
 msgstr ""
@@ -66285,6 +66318,21 @@ msgstr ""
 
 #: games/neon-rail/src/rules.rs
 msgid "Corridor clear."
+msgstr ""
+
+#. placeholders: {name}
+#: games/neon-rail/src/rules.rs
+msgid "{name} across all lanes"
+msgstr ""
+
+#. placeholders: {name}
+#: games/neon-rail/src/rules.rs
+msgid "{name} in your lane"
+msgstr ""
+
+#. placeholders: {name}, {name2}
+#: games/neon-rail/src/rules.rs
+msgid "{name} in the {name2} lane"
 msgstr ""
 
 #: games/neon-rail/src/rules.rs
@@ -68785,6 +68833,214 @@ msgstr ""
 msgid ""
 "You are piloting a stolen combat skimmer through the dead transit lines of "
 "Black Sky City"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "Dodged: it locked the lane you left"
+msgstr ""
+
+#. placeholders: {line}
+#: games/neon-rail/src/tutorial.rs
+msgid "{line} Dodged: it locked the lane you left"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "It followed you."
+msgstr ""
+
+#. placeholders: {line}
+#: games/neon-rail/src/tutorial.rs
+msgid "{line} It followed you."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Threat cleared"
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Smashed through it"
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Wait for the lock tone."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "After the tone, shift out, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "It follows your lane, then sounds a lock tone and holds."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "That chirp ahead in your lane is a hunter drone."
+msgstr ""
+
+#. placeholders: {fire}
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"That chirp ahead in your lane is a hunter drone. It follows your lane, then "
+"sounds a lock tone and holds. After the tone, shift out, or fire with "
+"{fire}."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Hunter hit. After the lock tone, shift out or fire. Again."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Crossing eased past"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"It sweeps across all three lanes and hits only the lane it is passing."
+msgstr ""
+
+#. placeholders: {slow}
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"Shift into a lane just after it crosses it, or press {slow} to ease it past."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "That is crossing traffic."
+msgstr ""
+
+#. placeholders: {slow}
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"That is crossing traffic. It sweeps across all three lanes and hits only "
+"the lane it is passing. Shift into a lane just after it crosses it, or "
+"press {slow} to ease it past."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Crossing traffic hit. Shift in just after it crosses a lane. Again."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Clean: you stepped in behind it"
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Bend left."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Bend right."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Boost."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"That tone warns of a bend, from the side it bends to. At its middle you "
+"slide one lane to the outside, and in the outside lane you scrape the wall. "
+"Move to the inside, or boost at the middle."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Boost held your lane"
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"Wall scrape. Move to the inside before the middle, or boost just before it. "
+"Again."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "Clear of the wall"
+msgstr ""
+
+#. placeholders: {to}
+#: games/neon-rail/src/tutorial.rs
+msgid "{to}. Clear of the wall"
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"That muffled engine behind you is the Interceptor. When rising beeps play, "
+"it has locked your lane. Shift out before they end."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Locked on. Shift out as the beeps start. Again."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Clear of its lock"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "Shift out, and it shoots past you."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "When its engine surges, it rams your lane."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"When its engine surges, it rams your lane. Shift out, and it shoots past "
+"you. {sentence_start} also forces it ahead."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "{sentence_start} also forces it ahead."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Rammed. Shift out as its engine surges. Again."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "It shot past you"
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "Fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/neon-rail/src/tutorial.rs
+msgid "Now it is ahead, and its engine sounds clear."
+msgstr ""
+
+#. placeholders: {fire}
+#: games/neon-rail/src/tutorial.rs
+msgid ""
+"Now it is ahead, and its engine sounds clear. Fire with {fire}. It takes 2 "
+"hits."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Hit. Once more."
+msgstr ""
+
+#: games/neon-rail/src/tutorial.rs
+msgid "Forced ahead"
 msgstr ""
 
 #: games/pantry-mouse/help.md

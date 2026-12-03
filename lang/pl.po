@@ -51216,6 +51216,24 @@ msgid "The challenge corridor and the guided run stay straight."
 msgstr ""
 
 msgid ""
+"Pairs: from the third sector, two arrivals sometimes land at the same "
+"moment in different lanes, each with its own call-out, such as a fast "
+"passer to join while a drone comes. One lane is always safe. H names both."
+msgstr ""
+
+msgid ""
+"Pairs: from the third sector, two arrivals sometimes land at the same "
+"moment in different lanes, each with its own call-out, such as a fast "
+"passer to join while a drone comes."
+msgstr ""
+
+msgid "One lane is always safe."
+msgstr ""
+
+msgid "H names both."
+msgstr ""
+
+msgid ""
 "Heavy blocker: dodge past it, or boost into it to force it open for big "
 "points."
 msgstr ""
@@ -55020,6 +55038,15 @@ msgid ""
 "ahead."
 msgstr ""
 
+#. placeholders: {where_is}
+#. one sentence of a longer line
+msgid "Also {where_is}."
+msgstr ""
+
+#. placeholders: {hint_for}, {where_is}
+msgid "{hint_for} Also {where_is}."
+msgstr ""
+
 msgid "Corridor clear for now."
 msgstr "Korytarz na razie czysty."
 
@@ -55034,6 +55061,18 @@ msgstr "Sektor kończy się za {seconds}."
 
 msgid "Corridor clear."
 msgstr "Korytarz czysty."
+
+#. placeholders: {name}
+msgid "{name} across all lanes"
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name} in your lane"
+msgstr ""
+
+#. placeholders: {name}, {name2}
+msgid "{name} in the {name2} lane"
+msgstr ""
 
 msgid "Evacuation train"
 msgstr "Pociąg ewakuacyjny"
@@ -57469,6 +57508,173 @@ msgstr "Żaden pas nie jest wolny. Przebij się dopalaczem."
 msgid ""
 "You are piloting a stolen combat skimmer through the dead transit lines of "
 "Black Sky City"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Dodged: it locked the lane you left"
+msgstr ""
+
+#. placeholders: {line}
+msgid "{line} Dodged: it locked the lane you left"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It followed you."
+msgstr ""
+
+#. placeholders: {line}
+msgid "{line} It followed you."
+msgstr ""
+
+msgid "Threat cleared"
+msgstr ""
+
+msgid "Smashed through it"
+msgstr ""
+
+msgid "Wait for the lock tone."
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "After the tone, shift out, or fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "It follows your lane, then sounds a lock tone and holds."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "That chirp ahead in your lane is a hunter drone."
+msgstr ""
+
+#. placeholders: {fire}
+msgid ""
+"That chirp ahead in your lane is a hunter drone. It follows your lane, then "
+"sounds a lock tone and holds. After the tone, shift out, or fire with "
+"{fire}."
+msgstr ""
+
+msgid "Hunter hit. After the lock tone, shift out or fire. Again."
+msgstr ""
+
+msgid "Crossing eased past"
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"It sweeps across all three lanes and hits only the lane it is passing."
+msgstr ""
+
+#. placeholders: {slow}
+#. one sentence of a longer line
+msgid ""
+"Shift into a lane just after it crosses it, or press {slow} to ease it past."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "That is crossing traffic."
+msgstr ""
+
+#. placeholders: {slow}
+msgid ""
+"That is crossing traffic. It sweeps across all three lanes and hits only "
+"the lane it is passing. Shift into a lane just after it crosses it, or "
+"press {slow} to ease it past."
+msgstr ""
+
+msgid "Crossing traffic hit. Shift in just after it crosses a lane. Again."
+msgstr ""
+
+msgid "Clean: you stepped in behind it"
+msgstr ""
+
+msgid "Bend left."
+msgstr ""
+
+msgid "Bend right."
+msgstr ""
+
+msgid "Boost."
+msgstr ""
+
+msgid ""
+"That tone warns of a bend, from the side it bends to. At its middle you "
+"slide one lane to the outside, and in the outside lane you scrape the wall. "
+"Move to the inside, or boost at the middle."
+msgstr ""
+
+msgid "Boost held your lane"
+msgstr ""
+
+msgid ""
+"Wall scrape. Move to the inside before the middle, or boost just before it. "
+"Again."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Clear of the wall"
+msgstr ""
+
+#. placeholders: {to}
+msgid "{to}. Clear of the wall"
+msgstr ""
+
+msgid ""
+"That muffled engine behind you is the Interceptor. When rising beeps play, "
+"it has locked your lane. Shift out before they end."
+msgstr ""
+
+msgid "Locked on. Shift out as the beeps start. Again."
+msgstr ""
+
+msgid "Clear of its lock"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Shift out, and it shoots past you."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "When its engine surges, it rams your lane."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid ""
+"When its engine surges, it rams your lane. Shift out, and it shoots past "
+"you. {sentence_start} also forces it ahead."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} also forces it ahead."
+msgstr ""
+
+msgid "Rammed. Shift out as its engine surges. Again."
+msgstr ""
+
+msgid "It shot past you"
+msgstr ""
+
+#. placeholders: {fire}
+#. one sentence of a longer line
+msgid "Fire with {fire}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Now it is ahead, and its engine sounds clear."
+msgstr ""
+
+#. placeholders: {fire}
+msgid ""
+"Now it is ahead, and its engine sounds clear. Fire with {fire}. It takes 2 "
+"hits."
+msgstr ""
+
+msgid "Hit. Once more."
+msgstr ""
+
+msgid "Forced ahead"
 msgstr ""
 
 msgid ""

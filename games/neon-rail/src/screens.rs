@@ -306,6 +306,8 @@ pub struct RunScreen {
     chase_sound: Option<(Sound, &'static str)>,
     /// The outside rail singing through a bend.
     bend_sound: Option<Sound>,
+    /// The run's song and its director, carried on from the sector before.
+    music: Option<crate::music::Carry>,
 }
 
 /// The skimmer's engine sound, following [`Engine`].
@@ -448,6 +450,7 @@ impl RunScreen {
             engine: EngineSound::default(),
             chase_sound: None,
             bend_sound: None,
+            music: None,
         }
     }
 
@@ -476,7 +479,14 @@ impl RunScreen {
             engine: EngineSound::default(),
             chase_sound: None,
             bend_sound: None,
+            music: None,
         }
+    }
+
+    /// The run's song as the sector before left it, to carry on from.
+    pub fn with_music(mut self, music: Option<crate::music::Carry>) -> RunScreen {
+        self.music = music;
+        self
     }
 
     /// The rules, for tests.
@@ -931,8 +941,17 @@ impl State<Parlor> for RunScreen {
         } else {
             &cues::SCORE
         };
-        self.score.start_song(ctx, stems, mood(run), song_plan(run));
-        self.director = Some(crate::music::Director::new(run));
+        // The song goes on from the sector before, as it was left.
+        let carried = self.music.take();
+        let Some(run) = &self.run else {
+            return;
+        };
+        let (song, director) = match carried {
+            Some(c) => (Some(c.song), c.director),
+            None => (None, crate::music::Director::new(run)),
+        };
+        self.score.start_song_from(ctx, stems, mood(run), song_plan(run), song);
+        self.director = Some(director);
         let lane = crate::rules::sentence(Lane::from_index(run.lane).name());
         if self.fresh {
             if run.mode == Mode::Tutorial {
@@ -1080,9 +1099,14 @@ impl State<Parlor> for RunScreen {
             if self.engine.follow(ctx, run) == Some(Engine::Boosting) {
                 self.score.fill(ctx);
             }
-            let turn = self.director.as_mut().and_then(|d| d.update(run, dt));
-            if let Some(turn) = turn {
-                self.score.turn(ctx, turn);
+            match self.director.as_mut().and_then(|d| d.update(run, dt)) {
+                Some(crate::music::Change::Turn(turn)) => {
+                    self.score.turn(ctx, turn);
+                }
+                Some(crate::music::Change::Nudge(turn)) => {
+                    self.score.nudge(turn);
+                }
+                None => {}
             }
         }
         self.play_notes(ctx);
@@ -1094,13 +1118,18 @@ impl State<Parlor> for RunScreen {
                 for (_, sound) in self.sounds.drain() {
                     ctx.audio.stop(sound, 60);
                 }
+                let song = self.score.song();
                 self.score.stop_for_break(ctx, &BREAK_SCREENS);
+                let music = song
+                    .zip(self.director.take())
+                    .map(|(song, director)| crate::music::Carry { song, director });
                 if let Some(run) = self.run.take() {
                     let launch = self.launch;
                     ctx.replace(
                         UpgradeMenu::new(run, launch)
                             .at_pace(self.clock.pace())
-                            .waiting(self.clock.waits()),
+                            .waiting(self.clock.waits())
+                        .carrying(music),
                     );
                 }
             }
@@ -1301,6 +1330,8 @@ pub struct UpgradeMenu {
     pace: Pace,
     /// Whether the run waits for speech, carried the same way.
     waits: bool,
+    /// The run's song, carried the same way.
+    music: Option<crate::music::Carry>,
 }
 
 impl UpgradeMenu {
@@ -1313,6 +1344,12 @@ impl UpgradeMenu {
     /// The menu of a run that waits for speech, or not.
     pub fn waiting(mut self, waits: bool) -> UpgradeMenu {
         self.waits = waits;
+        self
+    }
+
+    /// The menu of a run whose song goes on in the next sector.
+    pub fn carrying(mut self, music: Option<crate::music::Carry>) -> UpgradeMenu {
+        self.music = music;
         self
     }
 
@@ -1331,6 +1368,7 @@ impl UpgradeMenu {
             fragment: None,
             pace: Pace::Normal,
             waits: true,
+            music: None,
         }
     }
 }
@@ -1432,6 +1470,7 @@ impl Menu for UpgradeMenu {
                         ctx.audio.play(cues::UPGRADE, Bus::UI);
                         let launch = s.launch;
                         let mut menu = RouteMenu::new(run, launch, u.name());
+                        menu.music = s.music.take();
                         menu.pace = s.pace;
                         s.onward = true;
                         menu.waits = s.waits;
@@ -1488,6 +1527,8 @@ pub struct RouteMenu {
     pace: Pace,
     /// Whether the run waits for speech, carried the same way.
     waits: bool,
+    /// The run's song, carried the same way.
+    music: Option<crate::music::Carry>,
 }
 
 impl RouteMenu {
@@ -1507,6 +1548,7 @@ impl RouteMenu {
             launch,
             pace: Pace::Normal,
             waits: true,
+            music: None,
         }
     }
 }
@@ -1580,7 +1622,9 @@ impl Menu for RouteMenu {
                         run.choose_route(r);
                         let launch = s.launch;
                         s.onward = true;
-                        ctx.replace(RunScreen::continuing(run, launch, r, s.pace, s.waits));
+                        ctx.replace(
+                            RunScreen::continuing(run, launch, r, s.pace, s.waits).with_music(s.music.take()),
+                        );
                     },
                 )
                 .help(blurb(r))

@@ -18,7 +18,9 @@ mod bends;
 #[path = "chase.rs"]
 mod chase;
 pub use bends::{Bend, BendState, BEND_CLEAR, BEND_WARN, SCRAPE_DAMAGE};
-pub use chase::{Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, KILL_END_S, LOCK_S, RAM_S, SHADOW_S};
+pub use chase::{
+    Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, KILL_END_S, LOCK_S, RAM_S, SHADOW_REACT, SHADOW_S,
+};
 
 /// How long a boost lasts, in seconds.
 pub const BOOST_DURATION: f64 = 0.9;
@@ -2474,18 +2476,25 @@ impl Run {
     /// the run is, and how busy the rail is. The music adds parts with it,
     /// so a hit that resets the multiplier drops some out.
     pub fn energy(&self) -> f32 {
-        let along = match self.total_sectors() {
-            Some(total) => self.sectors_cleared as f32 / total.max(1) as f32,
-            None => (self.sectors_cleared as f32 / 10.0).min(1.0),
-        };
         let busy = self
             .events
             .iter()
             .filter(|e| e.announced && !e.resolved)
             .count()
             .min(3) as f32;
+        (self.drive() + 0.06 * busy).clamp(0.0, 1.0)
+    }
+
+    /// The run's energy from how it is played, without the moment to
+    /// moment traffic: the multiplier and how far along the run is. The
+    /// music grows with this.
+    pub fn drive(&self) -> f32 {
+        let along = match self.total_sectors() {
+            Some(total) => self.sectors_cleared as f32 / total.max(1) as f32,
+            None => (self.sectors_cleared as f32 / 10.0).min(1.0),
+        };
         let multiplier = (self.multiplier - 1).clamp(0, 4) as f32;
-        (0.15 + 0.12 * multiplier + 0.2 * along.min(1.0) + 0.06 * busy).clamp(0.0, 1.0)
+        (0.15 + 0.12 * multiplier + 0.2 * along.min(1.0)).clamp(0.0, 1.0)
     }
 
     /// How threatened the skimmer is, 0 to 1: stress, a damaged hull, and
@@ -2535,6 +2544,16 @@ impl Run {
             .iter()
             .filter(|e| e.announced && !e.resolved)
             .min_by(|a, b| a.resolve.total_cmp(&b.resolve));
+        // A pair lands together: the one to act on first, then the other.
+        let pair = next.and_then(|n| {
+            self.events
+                .iter()
+                .find(|e| e.announced && !e.resolved && e.id != n.id && (e.resolve - n.resolve).abs() < 1e-6)
+        });
+        if let (Some(a), Some(b)) = (next, pair) {
+            let (first, second) = if self.urgency(b) < self.urgency(a) { (b, a) } else { (a, b) };
+            return format!("{} Also {}.", self.hint_for(first, keys), self.where_is(second));
+        }
         let Some(e) = next else {
             let upcoming = self.events.iter().any(|e| !e.announced);
             return if upcoming {
@@ -2548,6 +2567,32 @@ impl Run {
                 "Corridor clear.".to_string()
             };
         };
+        self.hint_for(e, keys)
+    }
+
+    /// How soon `e` asks for something of the player, lowest first: a
+    /// threat in their lane, then something to join, then the rest.
+    fn urgency(&self, e: &Event) -> u8 {
+        let here = e.lane.index() == Some(self.lane);
+        match e.kind.handling() {
+            Handling::Avoid if here => 0,
+            Handling::Join if !here => 1,
+            _ => 2,
+        }
+    }
+
+    /// "Debris in the left lane": what `e` is and where, for a hint.
+    fn where_is(&self, e: &Event) -> String {
+        let name = self.kind_name(e.kind);
+        match e.lane {
+            Lane::All => format!("{name} across all lanes"),
+            l if l.index() == Some(self.lane) => format!("{name} in your lane"),
+            l => format!("{name} in the {} lane", l.name()),
+        }
+    }
+
+    /// The hint for one arrival, `e`: what, where, when, and what to do.
+    fn hint_for(&self, e: &Event, keys: &Keys) -> String {
         let when = seconds_short(e.resolve - self.t);
         let here = e.lane.index() == Some(self.lane);
         let name = if self.convoy && e.kind == Kind::Priority {
