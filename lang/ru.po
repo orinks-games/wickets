@@ -14492,6 +14492,94 @@ msgstr " Это {challenge_title}. Выход через меню паузы е�
 msgid "This is the {challenge_title}."
 msgstr "Это {challenge_title}."
 
+msgid "In neat pencil: Meet me where the pigeons sleep."
+msgstr "Аккуратным карандашом: Встретимся там, где спят голуби."
+
+msgid "In blue ink, smudged: I saved you the last cherry bun."
+msgstr ""
+"Синими чернилами, смазано: Я оставил тебе последнюю вишнёвую булочку."
+
+msgid "On the back of a bus ticket: Same seat tomorrow?"
+msgstr "На обороте автобусного билета: Завтра на том же месте?"
+
+msgid "In a careful hand: Your laugh carries all the way up here."
+msgstr "Старательным почерком: Твой смех слышно даже здесь, наверху."
+
+msgid ""
+"Folded into a tiny square: I wrote your name in the frost on my window."
+msgstr "Сложено в крошечный квадратик: Я написал твоё имя на морозном окне."
+
+msgid "In red crayon: You are my favorite person in this whole town."
+msgstr "Красным мелком: Ты мой самый любимый человек во всём городе."
+
+msgid "On the corner of a map: Every road here leads back to you."
+msgstr "На уголке карты: Все дороги здесь ведут к тебе."
+
+msgid ""
+"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
+msgstr ""
+"На машинке, одна буква зачёркнута: Ужин в восемь. Надень зелёный шарф."
+
+msgid "In silver ink: The stars are out. So am I. Look up."
+msgstr "Серебряными чернилами: Звёзды вышли. И я тоже. Посмотри вверх."
+
+msgid ""
+"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
+msgstr ""
+"На карточке с рецептом: Два стакана муки, один сахара и всё моё сердце."
+
+msgid "In shaky letters: I practiced saying this for a week. I like you."
+msgstr ""
+"Дрожащими буквами: Я неделю репетировал, как это сказать. Ты мне нравишься."
+
+msgid "On sheet music: This one is yours. I play it every evening at six."
+msgstr "На нотном листе: Эта мелодия твоя. Я играю её каждый вечер в шесть."
+
+msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
+msgstr "Аккуратными заглавными, мягчеющими к концу: Спасибо за зонтик."
+
+msgid "On a seed packet: Plant these with me in spring."
+msgstr "На пакетике семян: Посади их со мной весной."
+
+msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
+msgstr ""
+"Перьевой ручкой: Пятьдесят лет, и я бы снова женился на тебе завтра."
+
+msgid "On a ticket stub: Second row. Save the aisle seat for me."
+msgstr "На корешке билета: Второй ряд. Займи мне место у прохода."
+
+msgid ""
+"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
+msgstr ""
+"Карандашом, дважды стёрто: Ты всё ещё гуляешь по воскресеньям у реки?"
+
+msgid "In green ink: The bakery cat likes you. So do I."
+msgstr "Зелёными чернилами: Ты нравишься коту из пекарни. И мне тоже."
+
+msgid ""
+"On a paper napkin: You looked up just as I did. I keep thinking about it."
+msgstr ""
+"На бумажной салфетке: Ты подняла глаза в тот же миг, что и я. Не могу "
+"перестать об этом думать."
+
+msgid ""
+"On a library card: I borrowed your favorite book so I could talk to you."
+msgstr ""
+"На читательском билете: Я взял твою любимую книгу, чтобы с тобой заговорить."
+
+msgid ""
+"In a child's big letters: Mum, you are the best. Love from both of us."
+msgstr "Большими детскими буквами: Мама, ты лучше всех. Любим, мы оба."
+
+msgid "On brown paper: The kettle is on. Come home soon."
+msgstr "На обёрточной бумаге: Чайник на плите. Приходи скорее домой."
+
+msgid "In faded ink, very old: I kept every one of your letters."
+msgstr "Выцветшими чернилами, очень старая: Я сохранил все твои письма."
+
+msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
+msgstr "По краю, спиралью: Да. Да. Всегда да."
+
 msgid ""
 "Stand on the rooftops at dusk with Cupid's bow, shooting drifting paper "
 "hearts in sweetheart pairs for Valentine's Day."
@@ -14761,94 +14849,6 @@ msgid ""
 "Take on a daily sky with a twist, three rooftops each week, and a monthly "
 "full moon, shared by every player. {resets}"
 msgstr ""
-
-msgid "In neat pencil: Meet me where the pigeons sleep."
-msgstr "Аккуратным карандашом: Встретимся там, где спят голуби."
-
-msgid "In blue ink, smudged: I saved you the last cherry bun."
-msgstr ""
-"Синими чернилами, смазано: Я оставил тебе последнюю вишнёвую булочку."
-
-msgid "On the back of a bus ticket: Same seat tomorrow?"
-msgstr "На обороте автобусного билета: Завтра на том же месте?"
-
-msgid "In a careful hand: Your laugh carries all the way up here."
-msgstr "Старательным почерком: Твой смех слышно даже здесь, наверху."
-
-msgid ""
-"Folded into a tiny square: I wrote your name in the frost on my window."
-msgstr "Сложено в крошечный квадратик: Я написал твоё имя на морозном окне."
-
-msgid "In red crayon: You are my favorite person in this whole town."
-msgstr "Красным мелком: Ты мой самый любимый человек во всём городе."
-
-msgid "On the corner of a map: Every road here leads back to you."
-msgstr "На уголке карты: Все дороги здесь ведут к тебе."
-
-msgid ""
-"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
-msgstr ""
-"На машинке, одна буква зачёркнута: Ужин в восемь. Надень зелёный шарф."
-
-msgid "In silver ink: The stars are out. So am I. Look up."
-msgstr "Серебряными чернилами: Звёзды вышли. И я тоже. Посмотри вверх."
-
-msgid ""
-"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
-msgstr ""
-"На карточке с рецептом: Два стакана муки, один сахара и всё моё сердце."
-
-msgid "In shaky letters: I practiced saying this for a week. I like you."
-msgstr ""
-"Дрожащими буквами: Я неделю репетировал, как это сказать. Ты мне нравишься."
-
-msgid "On sheet music: This one is yours. I play it every evening at six."
-msgstr "На нотном листе: Эта мелодия твоя. Я играю её каждый вечер в шесть."
-
-msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
-msgstr "Аккуратными заглавными, мягчеющими к концу: Спасибо за зонтик."
-
-msgid "On a seed packet: Plant these with me in spring."
-msgstr "На пакетике семян: Посади их со мной весной."
-
-msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
-msgstr ""
-"Перьевой ручкой: Пятьдесят лет, и я бы снова женился на тебе завтра."
-
-msgid "On a ticket stub: Second row. Save the aisle seat for me."
-msgstr "На корешке билета: Второй ряд. Займи мне место у прохода."
-
-msgid ""
-"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
-msgstr ""
-"Карандашом, дважды стёрто: Ты всё ещё гуляешь по воскресеньям у реки?"
-
-msgid "In green ink: The bakery cat likes you. So do I."
-msgstr "Зелёными чернилами: Ты нравишься коту из пекарни. И мне тоже."
-
-msgid ""
-"On a paper napkin: You looked up just as I did. I keep thinking about it."
-msgstr ""
-"На бумажной салфетке: Ты подняла глаза в тот же миг, что и я. Не могу "
-"перестать об этом думать."
-
-msgid ""
-"On a library card: I borrowed your favorite book so I could talk to you."
-msgstr ""
-"На читательском билете: Я взял твою любимую книгу, чтобы с тобой заговорить."
-
-msgid ""
-"In a child's big letters: Mum, you are the best. Love from both of us."
-msgstr "Большими детскими буквами: Мама, ты лучше всех. Любим, мы оба."
-
-msgid "On brown paper: The kettle is on. Come home soon."
-msgstr "На обёрточной бумаге: Чайник на плите. Приходи скорее домой."
-
-msgid "In faded ink, very old: I kept every one of your letters."
-msgstr "Выцветшими чернилами, очень старая: Я сохранил все твои письма."
-
-msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
-msgstr "По краю, спиралью: Да. Да. Всегда да."
 
 msgid "red"
 msgstr "красное"
@@ -17052,6 +17052,37 @@ msgstr "фонарик-дракон"
 msgid "the Year of the {animal}"
 msgstr "знак года: {animal}"
 
+msgid ""
+"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
+"the year's animal keepsake, one for each of the twelve animals."
+msgstr ""
+"Сувениров пока нет. Станцуйте Новогодний парад на Лунный Новый год, чтобы "
+"получить сувенир животного года, по одному на каждое из двенадцати животных."
+
+#. placeholders: {n}
+msgid "Keepsakes, {n} of 12."
+msgstr "Сувениры, {n} из 12."
+
+#. one sentence of a longer line
+msgid "Each Lunar New Year brings the next animal."
+msgstr "Каждый Лунный Новый год приносит следующее животное."
+
+#. placeholders: {join}
+msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
+msgstr ""
+"Ещё впереди: {join}. Каждый Лунный Новый год приносит следующее животное."
+
+msgid ""
+"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
+"after Lunar New Year."
+msgstr ""
+"Фонариков пока нет. Шествие с фонариками открывается на Праздник фонарей, "
+"через 14 дней после Лунного Нового года."
+
+#. placeholders: {n}, {LANTERNS}, {join}
+msgid "Lanterns, {n} of {LANTERNS}: {join}."
+msgstr "Фонарики, {n} из {LANTERNS}: {join}."
+
 msgid "Practice street"
 msgstr "Тренировочная улица"
 
@@ -17215,37 +17246,6 @@ msgid ""
 "Take on a daily street, a weekly long parade, and a monthly grand festival, "
 "shared by every player. {resets}"
 msgstr ""
-
-msgid ""
-"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
-"the year's animal keepsake, one for each of the twelve animals."
-msgstr ""
-"Сувениров пока нет. Станцуйте Новогодний парад на Лунный Новый год, чтобы "
-"получить сувенир животного года, по одному на каждое из двенадцати животных."
-
-#. placeholders: {n}
-msgid "Keepsakes, {n} of 12."
-msgstr "Сувениры, {n} из 12."
-
-#. one sentence of a longer line
-msgid "Each Lunar New Year brings the next animal."
-msgstr "Каждый Лунный Новый год приносит следующее животное."
-
-#. placeholders: {join}
-msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
-msgstr ""
-"Ещё впереди: {join}. Каждый Лунный Новый год приносит следующее животное."
-
-msgid ""
-"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
-"after Lunar New Year."
-msgstr ""
-"Фонариков пока нет. Шествие с фонариками открывается на Праздник фонарей, "
-"через 14 дней после Лунного Нового года."
-
-#. placeholders: {n}, {LANTERNS}, {join}
-msgid "Lanterns, {n} of {LANTERNS}: {join}."
-msgstr "Фонарики, {n} из {LANTERNS}: {join}."
 
 #. placeholders: {lanes}
 msgid "{lanes} lanes"
@@ -45975,158 +45975,6 @@ msgstr ""
 "пройдено актов: {acts_cleared} из {ACTS}."
 
 msgid ""
-"Direct a Fourth of July fireworks show, matching each pattern of booms, "
-"crackles, whistles and sparkles across the sky."
-msgstr ""
-
-#. placeholders: {best_value}
-msgid "Grand finale: {best_value}."
-msgstr "Большой финал: {best_value}."
-
-msgid "Grand finale: locked until level 20 is cleared."
-msgstr "Большой финал: закрыт, пока не пройден уровень 20."
-
-#. placeholders: {cleared}, {TOTAL_LEVELS}
-#. one sentence of a longer line
-msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr "Пройдено уровней: {cleared} из {TOTAL_LEVELS}."
-
-#. placeholders: {best_combo}
-#. one sentence of a longer line
-msgid "Longest combo: {best_combo}."
-msgstr "Самое длинное комбо: {best_combo}."
-
-#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
-msgid ""
-"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
-"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr ""
-"Статистика. Сумма партии: {total}. {finale} Ваше сохранённое шоу: "
-"{my_show}. Самое длинное комбо: {best_combo}. Пройдено уровней: {cleared} "
-"из {TOTAL_LEVELS}."
-
-#. placeholders: {total}
-#. one sentence of a longer line
-msgid "Run total: {total}."
-msgstr "Сумма партии: {total}."
-
-#. placeholders: {finale}, {my_show}
-#. one sentence of a longer line
-msgid "{finale} Your saved show: {my_show}."
-msgstr "{finale} Ваше сохранённое шоу: {my_show}."
-
-#. placeholders: {level}, {cleared}, {best}
-msgid "Level {level}: {cleared}, {best}."
-msgstr "Уровень {level}: {cleared}, {best}."
-
-#. placeholders: {NAME}
-msgid "{NAME}, rehearsal"
-msgstr "{NAME}, репетиция"
-
-msgid "Rehearsal: the opening salute of Independence night."
-msgstr "Репетиция: открывающий салют Ночи независимости."
-
-msgid "Grand finale"
-msgstr "Большой финал"
-
-#. one sentence of a longer line
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent."
-msgstr ""
-"Бесконечная череда шоу, всё длиннее, быстрее и плотнее, пока одно не "
-"наберёт меньше 60 процентов."
-
-#. placeholders: {sentence_start}
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent. {sentence_start}."
-msgstr ""
-"Бесконечная череда шоу, всё длиннее, быстрее и плотнее, пока одно не "
-"наберёт меньше 60 процентов. {sentence_start}."
-
-msgid "The grand finale opens once you clear level 20."
-msgstr "Большой финал откроется, когда вы пройдёте уровень 20."
-
-msgid "Clear level 20 to open an endless run of ever faster shows."
-msgstr ""
-"Пройдите уровень 20, чтобы открыть бесконечную череду всё более быстрых шоу."
-
-#. placeholders: {PLAY}, {next}
-msgid "{PLAY}, level {next}"
-msgstr "{PLAY}, уровень {next}"
-
-#. placeholders: {format}
-#. one sentence of a longer line
-msgid "{format} to match."
-msgstr "Повторить: {format}."
-
-#. placeholders: {format}, {tier_description}, {sentence_start}
-msgid "{format} to match. {tier_description} {sentence_start}."
-msgstr "Повторить: {format}. {tier_description} {sentence_start}."
-
-msgid "One firework"
-msgstr "Один фейерверк"
-
-#. placeholders: {n}
-msgid "{n} fireworks"
-msgstr "{n} {n:фейерверк|фейерверка|фейерверков}"
-
-msgid ""
-"Compose your own fireworks show without scoring, save it, then try matching "
-"it back like a level."
-msgstr ""
-
-msgid "Level select"
-msgstr "Выбор уровня"
-
-msgid "Play any of the 20 levels."
-msgstr "Играйте любой из 20 уровней."
-
-msgid ""
-"An unscored launch range where you can fire freely and learn each firework "
-"by name."
-msgstr ""
-
-msgid ""
-"Your best show points for every level, the best run, the grand finale, your "
-"Independence night keepsakes and your challenge results."
-msgstr ""
-"Ваши рекорды очков шоу на каждом уровне, лучшая партия, большой финал, "
-"сувениры Ночи независимости и итоги испытаний."
-
-msgid "Play every firework, direction and cue in the game by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player."
-msgstr ""
-"Ежедневное шоу с особенностью, еженедельный марафон из пяти шоу и "
-"ежемесячный фестиваль, одни для всех игроков."
-
-#. placeholders: {resets}
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player. {resets}"
-msgstr ""
-"Ежедневное шоу с особенностью, еженедельный марафон из пяти шоу и "
-"ежемесячный фестиваль, одни для всех игроков. {resets}"
-
-#. placeholders: {best_line}
-msgid ", cleared, {best_line}"
-msgstr ", пройден, {best_line}"
-
-#. placeholders: {level}, {cleared}
-msgid "Level {level}{cleared}"
-msgstr "Уровень {level}{cleared}"
-
-#. placeholders: {tier_description}
-msgid "{tier_description} 1 firework."
-msgstr "{tier_description} 1 фейерверк."
-
-msgid ""
 "Enter plays the chosen sound. On a firework row, Left and Right play it on "
 "that side. Escape goes back."
 msgstr ""
@@ -46305,6 +46153,158 @@ msgstr "финал"
 
 msgid "my show"
 msgstr "моё шоу"
+
+msgid ""
+"Direct a Fourth of July fireworks show, matching each pattern of booms, "
+"crackles, whistles and sparkles across the sky."
+msgstr ""
+
+#. placeholders: {best_value}
+msgid "Grand finale: {best_value}."
+msgstr "Большой финал: {best_value}."
+
+msgid "Grand finale: locked until level 20 is cleared."
+msgstr "Большой финал: закрыт, пока не пройден уровень 20."
+
+#. placeholders: {cleared}, {TOTAL_LEVELS}
+#. one sentence of a longer line
+msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr "Пройдено уровней: {cleared} из {TOTAL_LEVELS}."
+
+#. placeholders: {best_combo}
+#. one sentence of a longer line
+msgid "Longest combo: {best_combo}."
+msgstr "Самое длинное комбо: {best_combo}."
+
+#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
+msgid ""
+"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
+"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr ""
+"Статистика. Сумма партии: {total}. {finale} Ваше сохранённое шоу: "
+"{my_show}. Самое длинное комбо: {best_combo}. Пройдено уровней: {cleared} "
+"из {TOTAL_LEVELS}."
+
+#. placeholders: {total}
+#. one sentence of a longer line
+msgid "Run total: {total}."
+msgstr "Сумма партии: {total}."
+
+#. placeholders: {finale}, {my_show}
+#. one sentence of a longer line
+msgid "{finale} Your saved show: {my_show}."
+msgstr "{finale} Ваше сохранённое шоу: {my_show}."
+
+#. placeholders: {level}, {cleared}, {best}
+msgid "Level {level}: {cleared}, {best}."
+msgstr "Уровень {level}: {cleared}, {best}."
+
+#. placeholders: {NAME}
+msgid "{NAME}, rehearsal"
+msgstr "{NAME}, репетиция"
+
+msgid "Rehearsal: the opening salute of Independence night."
+msgstr "Репетиция: открывающий салют Ночи независимости."
+
+msgid "Grand finale"
+msgstr "Большой финал"
+
+#. one sentence of a longer line
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent."
+msgstr ""
+"Бесконечная череда шоу, всё длиннее, быстрее и плотнее, пока одно не "
+"наберёт меньше 60 процентов."
+
+#. placeholders: {sentence_start}
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent. {sentence_start}."
+msgstr ""
+"Бесконечная череда шоу, всё длиннее, быстрее и плотнее, пока одно не "
+"наберёт меньше 60 процентов. {sentence_start}."
+
+msgid "The grand finale opens once you clear level 20."
+msgstr "Большой финал откроется, когда вы пройдёте уровень 20."
+
+msgid "Clear level 20 to open an endless run of ever faster shows."
+msgstr ""
+"Пройдите уровень 20, чтобы открыть бесконечную череду всё более быстрых шоу."
+
+#. placeholders: {PLAY}, {next}
+msgid "{PLAY}, level {next}"
+msgstr "{PLAY}, уровень {next}"
+
+#. placeholders: {format}
+#. one sentence of a longer line
+msgid "{format} to match."
+msgstr "Повторить: {format}."
+
+#. placeholders: {format}, {tier_description}, {sentence_start}
+msgid "{format} to match. {tier_description} {sentence_start}."
+msgstr "Повторить: {format}. {tier_description} {sentence_start}."
+
+msgid "One firework"
+msgstr "Один фейерверк"
+
+#. placeholders: {n}
+msgid "{n} fireworks"
+msgstr "{n} {n:фейерверк|фейерверка|фейерверков}"
+
+msgid ""
+"Compose your own fireworks show without scoring, save it, then try matching "
+"it back like a level."
+msgstr ""
+
+msgid "Level select"
+msgstr "Выбор уровня"
+
+msgid "Play any of the 20 levels."
+msgstr "Играйте любой из 20 уровней."
+
+msgid ""
+"An unscored launch range where you can fire freely and learn each firework "
+"by name."
+msgstr ""
+
+msgid ""
+"Your best show points for every level, the best run, the grand finale, your "
+"Independence night keepsakes and your challenge results."
+msgstr ""
+"Ваши рекорды очков шоу на каждом уровне, лучшая партия, большой финал, "
+"сувениры Ночи независимости и итоги испытаний."
+
+msgid "Play every firework, direction and cue in the game by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player."
+msgstr ""
+"Ежедневное шоу с особенностью, еженедельный марафон из пяти шоу и "
+"ежемесячный фестиваль, одни для всех игроков."
+
+#. placeholders: {resets}
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player. {resets}"
+msgstr ""
+"Ежедневное шоу с особенностью, еженедельный марафон из пяти шоу и "
+"ежемесячный фестиваль, одни для всех игроков. {resets}"
+
+#. placeholders: {best_line}
+msgid ", cleared, {best_line}"
+msgstr ", пройден, {best_line}"
+
+#. placeholders: {level}, {cleared}
+msgid "Level {level}{cleared}"
+msgstr "Уровень {level}{cleared}"
+
+#. placeholders: {tier_description}
+msgid "{tier_description} 1 firework."
+msgstr "{tier_description} 1 фейерверк."
 
 msgid "The show."
 msgstr "Шоу."

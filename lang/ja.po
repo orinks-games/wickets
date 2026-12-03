@@ -14121,6 +14121,85 @@ msgstr "これは{challenge_title}です。一時停止メニューからやめ�
 msgid "This is the {challenge_title}."
 msgstr "これは{challenge_title}です。"
 
+msgid "In neat pencil: Meet me where the pigeons sleep."
+msgstr "きれいな鉛筆の字で：ハトが眠るところで会いましょう。"
+
+msgid "In blue ink, smudged: I saved you the last cherry bun."
+msgstr "にじんだ青いインクで：最後のさくらんぼパン、取っておいたよ。"
+
+msgid "On the back of a bus ticket: Same seat tomorrow?"
+msgstr "バスの切符の裏に：明日も同じ席で？"
+
+msgid "In a careful hand: Your laugh carries all the way up here."
+msgstr "ていねいな字で：あなたの笑い声、ここまで届いてるよ。"
+
+msgid ""
+"Folded into a tiny square: I wrote your name in the frost on my window."
+msgstr "小さく四角にたたんで：窓の霜に、あなたの名前を書きました。"
+
+msgid "In red crayon: You are my favorite person in this whole town."
+msgstr "赤いクレヨンで：この町でいちばん好きな人はあなたです。"
+
+msgid "On the corner of a map: Every road here leads back to you."
+msgstr "地図のすみに：ここの道はどれも、あなたのところへ帰ってくる。"
+
+msgid ""
+"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
+msgstr "タイプ打ちで、一文字消してあります：夕食は八時。緑のマフラーをしてきて。"
+
+msgid "In silver ink: The stars are out. So am I. Look up."
+msgstr "銀のインクで：星が出てる。わたしも外にいるよ。見上げて。"
+
+msgid ""
+"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
+msgstr "レシピカードに：小麦粉二カップ、砂糖一カップ、それとわたしの心をぜんぶ。"
+
+msgid "In shaky letters: I practiced saying this for a week. I like you."
+msgstr "ふるえる字で：一週間、言う練習をしました。あなたが好きです。"
+
+msgid "On sheet music: This one is yours. I play it every evening at six."
+msgstr "楽譜に：この曲はあなたのもの。毎晩六時に弾いています。"
+
+msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
+msgstr "きちんとした大文字が、最後にやわらかくなって：傘をありがとう。"
+
+msgid "On a seed packet: Plant these with me in spring."
+msgstr "種の袋に：春になったら、いっしょにまこう。"
+
+msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
+msgstr "万年筆で：五十年たっても、明日またあなたと結婚したい。"
+
+msgid "On a ticket stub: Second row. Save the aisle seat for me."
+msgstr "チケットの半券に：二列目。通路側の席を取っておいて。"
+
+msgid ""
+"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
+msgstr "二度消した鉛筆で：日曜日は今も川沿いの道を歩いていますか？"
+
+msgid "In green ink: The bakery cat likes you. So do I."
+msgstr "緑のインクで：パン屋の猫はあなたが好き。わたしもです。"
+
+msgid ""
+"On a paper napkin: You looked up just as I did. I keep thinking about it."
+msgstr "紙ナプキンに：わたしが顔を上げたら、あなたも上げた。ずっとそのことを考えています。"
+
+msgid ""
+"On a library card: I borrowed your favorite book so I could talk to you."
+msgstr "図書館のカードに：話しかけたくて、あなたの好きな本を借りました。"
+
+msgid ""
+"In a child's big letters: Mum, you are the best. Love from both of us."
+msgstr "子どもの大きな字で：ママ、ママがいちばん。ふたりより、だいすき。"
+
+msgid "On brown paper: The kettle is on. Come home soon."
+msgstr "茶色い紙に：やかんをかけたよ。早く帰ってきて。"
+
+msgid "In faded ink, very old: I kept every one of your letters."
+msgstr "色あせた、とても古いインクで：あなたの手紙はぜんぶ取ってあります。"
+
+msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
+msgstr "ふちをぐるりとうずまきに：はい。はい。いつだって、はい。"
+
 msgid ""
 "Stand on the rooftops at dusk with Cupid's bow, shooting drifting paper "
 "hearts in sweetheart pairs for Valentine's Day."
@@ -14374,85 +14453,6 @@ msgid ""
 "Take on a daily sky with a twist, three rooftops each week, and a monthly "
 "full moon, shared by every player. {resets}"
 msgstr ""
-
-msgid "In neat pencil: Meet me where the pigeons sleep."
-msgstr "きれいな鉛筆の字で：ハトが眠るところで会いましょう。"
-
-msgid "In blue ink, smudged: I saved you the last cherry bun."
-msgstr "にじんだ青いインクで：最後のさくらんぼパン、取っておいたよ。"
-
-msgid "On the back of a bus ticket: Same seat tomorrow?"
-msgstr "バスの切符の裏に：明日も同じ席で？"
-
-msgid "In a careful hand: Your laugh carries all the way up here."
-msgstr "ていねいな字で：あなたの笑い声、ここまで届いてるよ。"
-
-msgid ""
-"Folded into a tiny square: I wrote your name in the frost on my window."
-msgstr "小さく四角にたたんで：窓の霜に、あなたの名前を書きました。"
-
-msgid "In red crayon: You are my favorite person in this whole town."
-msgstr "赤いクレヨンで：この町でいちばん好きな人はあなたです。"
-
-msgid "On the corner of a map: Every road here leads back to you."
-msgstr "地図のすみに：ここの道はどれも、あなたのところへ帰ってくる。"
-
-msgid ""
-"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
-msgstr "タイプ打ちで、一文字消してあります：夕食は八時。緑のマフラーをしてきて。"
-
-msgid "In silver ink: The stars are out. So am I. Look up."
-msgstr "銀のインクで：星が出てる。わたしも外にいるよ。見上げて。"
-
-msgid ""
-"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
-msgstr "レシピカードに：小麦粉二カップ、砂糖一カップ、それとわたしの心をぜんぶ。"
-
-msgid "In shaky letters: I practiced saying this for a week. I like you."
-msgstr "ふるえる字で：一週間、言う練習をしました。あなたが好きです。"
-
-msgid "On sheet music: This one is yours. I play it every evening at six."
-msgstr "楽譜に：この曲はあなたのもの。毎晩六時に弾いています。"
-
-msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
-msgstr "きちんとした大文字が、最後にやわらかくなって：傘をありがとう。"
-
-msgid "On a seed packet: Plant these with me in spring."
-msgstr "種の袋に：春になったら、いっしょにまこう。"
-
-msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
-msgstr "万年筆で：五十年たっても、明日またあなたと結婚したい。"
-
-msgid "On a ticket stub: Second row. Save the aisle seat for me."
-msgstr "チケットの半券に：二列目。通路側の席を取っておいて。"
-
-msgid ""
-"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
-msgstr "二度消した鉛筆で：日曜日は今も川沿いの道を歩いていますか？"
-
-msgid "In green ink: The bakery cat likes you. So do I."
-msgstr "緑のインクで：パン屋の猫はあなたが好き。わたしもです。"
-
-msgid ""
-"On a paper napkin: You looked up just as I did. I keep thinking about it."
-msgstr "紙ナプキンに：わたしが顔を上げたら、あなたも上げた。ずっとそのことを考えています。"
-
-msgid ""
-"On a library card: I borrowed your favorite book so I could talk to you."
-msgstr "図書館のカードに：話しかけたくて、あなたの好きな本を借りました。"
-
-msgid ""
-"In a child's big letters: Mum, you are the best. Love from both of us."
-msgstr "子どもの大きな字で：ママ、ママがいちばん。ふたりより、だいすき。"
-
-msgid "On brown paper: The kettle is on. Come home soon."
-msgstr "茶色い紙に：やかんをかけたよ。早く帰ってきて。"
-
-msgid "In faded ink, very old: I kept every one of your letters."
-msgstr "色あせた、とても古いインクで：あなたの手紙はぜんぶ取ってあります。"
-
-msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
-msgstr "ふちをぐるりとうずまきに：はい。はい。いつだって、はい。"
 
 msgid "red"
 msgstr "赤"
@@ -16586,6 +16586,32 @@ msgstr "竜のランタン"
 msgid "the Year of the {animal}"
 msgstr "{animal}年"
 
+msgid ""
+"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
+"the year's animal keepsake, one for each of the twelve animals."
+msgstr "記念品はまだありません。旧正月に新年のパレードを踊ると、その年の干支の記念品がもらえます。十二の動物それぞれにひとつです。"
+
+#. placeholders: {n}
+msgid "Keepsakes, {n} of 12."
+msgstr "記念品、12中{n}。"
+
+#. one sentence of a longer line
+msgid "Each Lunar New Year brings the next animal."
+msgstr "旧正月ごとに次の動物がやって来ます。"
+
+#. placeholders: {join}
+msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
+msgstr "まだ来ていない動物：{join}。旧正月ごとに次の動物がやって来ます。"
+
+msgid ""
+"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
+"after Lunar New Year."
+msgstr "ランタンはまだありません。ランタンの行列は、旧正月の14日後の元宵節に開きます。"
+
+#. placeholders: {n}, {LANTERNS}, {join}
+msgid "Lanterns, {n} of {LANTERNS}: {join}."
+msgstr "ランタン、{LANTERNS}中{n}：{join}。"
+
 msgid "Practice street"
 msgstr "練習の通り"
 
@@ -16747,32 +16773,6 @@ msgid ""
 "Take on a daily street, a weekly long parade, and a monthly grand festival, "
 "shared by every player. {resets}"
 msgstr ""
-
-msgid ""
-"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
-"the year's animal keepsake, one for each of the twelve animals."
-msgstr "記念品はまだありません。旧正月に新年のパレードを踊ると、その年の干支の記念品がもらえます。十二の動物それぞれにひとつです。"
-
-#. placeholders: {n}
-msgid "Keepsakes, {n} of 12."
-msgstr "記念品、12中{n}。"
-
-#. one sentence of a longer line
-msgid "Each Lunar New Year brings the next animal."
-msgstr "旧正月ごとに次の動物がやって来ます。"
-
-#. placeholders: {join}
-msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
-msgstr "まだ来ていない動物：{join}。旧正月ごとに次の動物がやって来ます。"
-
-msgid ""
-"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
-"after Lunar New Year."
-msgstr "ランタンはまだありません。ランタンの行列は、旧正月の14日後の元宵節に開きます。"
-
-#. placeholders: {n}, {LANTERNS}, {join}
-msgid "Lanterns, {n} of {LANTERNS}: {join}."
-msgstr "ランタン、{LANTERNS}中{n}：{join}。"
 
 #. placeholders: {lanes}
 msgid "{lanes} lanes"
@@ -44555,146 +44555,6 @@ msgid ""
 msgstr "独立記念日の夜{year}：ベスト{best}ショーポイント、{ACTS}幕中{acts_cleared}幕クリア。"
 
 msgid ""
-"Direct a Fourth of July fireworks show, matching each pattern of booms, "
-"crackles, whistles and sparkles across the sky."
-msgstr ""
-
-#. placeholders: {best_value}
-msgid "Grand finale: {best_value}."
-msgstr "グランドフィナーレ：{best_value}。"
-
-msgid "Grand finale: locked until level 20 is cleared."
-msgstr "グランドフィナーレ：レベル20をクリアするまでロック中。"
-
-#. placeholders: {cleared}, {TOTAL_LEVELS}
-#. one sentence of a longer line
-msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr "クリアしたレベル：{TOTAL_LEVELS}中{cleared}。"
-
-#. placeholders: {best_combo}
-#. one sentence of a longer line
-msgid "Longest combo: {best_combo}."
-msgstr "最長コンボ：{best_combo}。"
-
-#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
-msgid ""
-"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
-"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr ""
-"記録。プレイの合計：{total}。{finale}保存したショー：{my_show}。最長コンボ：{best_combo}。クリアしたレベル：{TOT"
-"AL_LEVELS}中{cleared}。"
-
-#. placeholders: {total}
-#. one sentence of a longer line
-msgid "Run total: {total}."
-msgstr "プレイの合計：{total}。"
-
-#. placeholders: {finale}, {my_show}
-#. one sentence of a longer line
-msgid "{finale} Your saved show: {my_show}."
-msgstr "{finale}保存したショー：{my_show}。"
-
-#. placeholders: {level}, {cleared}, {best}
-msgid "Level {level}: {cleared}, {best}."
-msgstr "レベル{level}：{cleared}、{best}。"
-
-#. placeholders: {NAME}
-msgid "{NAME}, rehearsal"
-msgstr "{NAME}、リハーサル"
-
-msgid "Rehearsal: the opening salute of Independence night."
-msgstr "リハーサル：独立記念日の夜の開幕の礼砲です。"
-
-msgid "Grand finale"
-msgstr "グランドフィナーレ"
-
-#. one sentence of a longer line
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent."
-msgstr "だんだん長く速く、重なり合うショーが、60パーセント未満になるまで終わりなく続きます。"
-
-#. placeholders: {sentence_start}
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent. {sentence_start}."
-msgstr "だんだん長く速く、重なり合うショーが、60パーセント未満になるまで終わりなく続きます。{sentence_start}。"
-
-msgid "The grand finale opens once you clear level 20."
-msgstr "グランドフィナーレは、レベル20をクリアすると開きます。"
-
-msgid "Clear level 20 to open an endless run of ever faster shows."
-msgstr "レベル20をクリアすると、どんどん速くなるショーが終わりなく続くモードが開きます。"
-
-#. placeholders: {PLAY}, {next}
-msgid "{PLAY}, level {next}"
-msgstr "{PLAY}、レベル{next}"
-
-#. placeholders: {format}
-#. one sentence of a longer line
-msgid "{format} to match."
-msgstr "合わせるのは{format}。"
-
-#. placeholders: {format}, {tier_description}, {sentence_start}
-msgid "{format} to match. {tier_description} {sentence_start}."
-msgstr "合わせるのは{format}。{tier_description}{sentence_start}。"
-
-msgid "One firework"
-msgstr "花火一発"
-
-#. placeholders: {n}
-msgid "{n} fireworks"
-msgstr "花火{n}発"
-
-msgid ""
-"Compose your own fireworks show without scoring, save it, then try matching "
-"it back like a level."
-msgstr ""
-
-msgid "Level select"
-msgstr "レベル選択"
-
-msgid "Play any of the 20 levels."
-msgstr "20のレベルのどれでもプレイできます。"
-
-msgid ""
-"An unscored launch range where you can fire freely and learn each firework "
-"by name."
-msgstr ""
-
-msgid ""
-"Your best show points for every level, the best run, the grand finale, your "
-"Independence night keepsakes and your challenge results."
-msgstr "各レベルのショーポイントのベスト、ベストのプレイ、グランドフィナーレ、独立記念日の夜の記念品、チャレンジの結果です。"
-
-msgid "Play every firework, direction and cue in the game by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player."
-msgstr "変化つきのデイリーのショー、ウィークリーの五連続ショー、マンスリーの祭り。全員に同じ内容です。"
-
-#. placeholders: {resets}
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player. {resets}"
-msgstr "変化つきのデイリーのショー、ウィークリーの五連続ショー、マンスリーの祭り。全員に同じ内容です。{resets}"
-
-#. placeholders: {best_line}
-msgid ", cleared, {best_line}"
-msgstr "、クリア済み、{best_line}"
-
-#. placeholders: {level}, {cleared}
-msgid "Level {level}{cleared}"
-msgstr "レベル{level}{cleared}"
-
-#. placeholders: {tier_description}
-msgid "{tier_description} 1 firework."
-msgstr "{tier_description}花火1発。"
-
-msgid ""
 "Enter plays the chosen sound. On a firework row, Left and Right play it on "
 "that side. Escape goes back."
 msgstr "Enterで選んだ音を鳴らします。花火の行では、LeftとRightでその側で鳴ります。Escapeで戻ります。"
@@ -44861,6 +44721,146 @@ msgstr "フィナーレ"
 
 msgid "my show"
 msgstr "自分のショー"
+
+msgid ""
+"Direct a Fourth of July fireworks show, matching each pattern of booms, "
+"crackles, whistles and sparkles across the sky."
+msgstr ""
+
+#. placeholders: {best_value}
+msgid "Grand finale: {best_value}."
+msgstr "グランドフィナーレ：{best_value}。"
+
+msgid "Grand finale: locked until level 20 is cleared."
+msgstr "グランドフィナーレ：レベル20をクリアするまでロック中。"
+
+#. placeholders: {cleared}, {TOTAL_LEVELS}
+#. one sentence of a longer line
+msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr "クリアしたレベル：{TOTAL_LEVELS}中{cleared}。"
+
+#. placeholders: {best_combo}
+#. one sentence of a longer line
+msgid "Longest combo: {best_combo}."
+msgstr "最長コンボ：{best_combo}。"
+
+#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
+msgid ""
+"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
+"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr ""
+"記録。プレイの合計：{total}。{finale}保存したショー：{my_show}。最長コンボ：{best_combo}。クリアしたレベル：{TOT"
+"AL_LEVELS}中{cleared}。"
+
+#. placeholders: {total}
+#. one sentence of a longer line
+msgid "Run total: {total}."
+msgstr "プレイの合計：{total}。"
+
+#. placeholders: {finale}, {my_show}
+#. one sentence of a longer line
+msgid "{finale} Your saved show: {my_show}."
+msgstr "{finale}保存したショー：{my_show}。"
+
+#. placeholders: {level}, {cleared}, {best}
+msgid "Level {level}: {cleared}, {best}."
+msgstr "レベル{level}：{cleared}、{best}。"
+
+#. placeholders: {NAME}
+msgid "{NAME}, rehearsal"
+msgstr "{NAME}、リハーサル"
+
+msgid "Rehearsal: the opening salute of Independence night."
+msgstr "リハーサル：独立記念日の夜の開幕の礼砲です。"
+
+msgid "Grand finale"
+msgstr "グランドフィナーレ"
+
+#. one sentence of a longer line
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent."
+msgstr "だんだん長く速く、重なり合うショーが、60パーセント未満になるまで終わりなく続きます。"
+
+#. placeholders: {sentence_start}
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent. {sentence_start}."
+msgstr "だんだん長く速く、重なり合うショーが、60パーセント未満になるまで終わりなく続きます。{sentence_start}。"
+
+msgid "The grand finale opens once you clear level 20."
+msgstr "グランドフィナーレは、レベル20をクリアすると開きます。"
+
+msgid "Clear level 20 to open an endless run of ever faster shows."
+msgstr "レベル20をクリアすると、どんどん速くなるショーが終わりなく続くモードが開きます。"
+
+#. placeholders: {PLAY}, {next}
+msgid "{PLAY}, level {next}"
+msgstr "{PLAY}、レベル{next}"
+
+#. placeholders: {format}
+#. one sentence of a longer line
+msgid "{format} to match."
+msgstr "合わせるのは{format}。"
+
+#. placeholders: {format}, {tier_description}, {sentence_start}
+msgid "{format} to match. {tier_description} {sentence_start}."
+msgstr "合わせるのは{format}。{tier_description}{sentence_start}。"
+
+msgid "One firework"
+msgstr "花火一発"
+
+#. placeholders: {n}
+msgid "{n} fireworks"
+msgstr "花火{n}発"
+
+msgid ""
+"Compose your own fireworks show without scoring, save it, then try matching "
+"it back like a level."
+msgstr ""
+
+msgid "Level select"
+msgstr "レベル選択"
+
+msgid "Play any of the 20 levels."
+msgstr "20のレベルのどれでもプレイできます。"
+
+msgid ""
+"An unscored launch range where you can fire freely and learn each firework "
+"by name."
+msgstr ""
+
+msgid ""
+"Your best show points for every level, the best run, the grand finale, your "
+"Independence night keepsakes and your challenge results."
+msgstr "各レベルのショーポイントのベスト、ベストのプレイ、グランドフィナーレ、独立記念日の夜の記念品、チャレンジの結果です。"
+
+msgid "Play every firework, direction and cue in the game by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player."
+msgstr "変化つきのデイリーのショー、ウィークリーの五連続ショー、マンスリーの祭り。全員に同じ内容です。"
+
+#. placeholders: {resets}
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player. {resets}"
+msgstr "変化つきのデイリーのショー、ウィークリーの五連続ショー、マンスリーの祭り。全員に同じ内容です。{resets}"
+
+#. placeholders: {best_line}
+msgid ", cleared, {best_line}"
+msgstr "、クリア済み、{best_line}"
+
+#. placeholders: {level}, {cleared}
+msgid "Level {level}{cleared}"
+msgstr "レベル{level}{cleared}"
+
+#. placeholders: {tier_description}
+msgid "{tier_description} 1 firework."
+msgstr "{tier_description}花火1発。"
 
 msgid "The show."
 msgstr "ショーです。"
