@@ -36,7 +36,11 @@ fn the_corridor_quickens_each_sector_and_other_runs_keep_their_speed() {
 fn every_run_but_the_tutorial_writes_its_song_live() {
     let run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
     assert!(song_plan(&run).unwrap().live);
-    assert!(song_plan(&Run::challenge(Loadout::default(), 0)).unwrap().live);
+    assert!(
+        song_plan(&Run::challenge(Loadout::default(), 0))
+            .unwrap()
+            .live
+    );
 }
 
 #[test]
@@ -107,6 +111,105 @@ fn a_held_change_of_mood_nudges_first_and_a_blip_does_nothing() {
     let _ = HOLD_S;
 }
 
+#[test]
+fn steady_good_play_moves_the_song_on_slowly() {
+    use neon_rail::music::{Change, Director, NUDGE_GAP_S};
+    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    run.multiplier = 5;
+    let mut director = Director::new(&run);
+    let mut changes = Vec::new();
+    let mut t = 0.0;
+    // The mood holds still, but something is met well every 2.5 seconds.
+    while t < 240.0 {
+        if (t % 2.5) < 0.1 {
+            run.stats.threaded += 1;
+        }
+        if let Some(c) = director.update(&run, 0.1) {
+            changes.push((t, c));
+        }
+        t += 0.1;
+    }
+    assert!(changes.len() >= 3, "{changes:?}");
+    assert!(
+        changes[0].0 >= NUDGE_GAP_S && changes[0].0 < 60.0,
+        "{changes:?}"
+    );
+    assert!(
+        matches!(changes[0].1, Change::Nudge(_)),
+        "small steps first"
+    );
+    assert!(
+        changes.iter().any(|(_, c)| matches!(c, Change::Turn(_))),
+        "{changes:?}"
+    );
+}
+
+#[test]
+fn one_hit_does_not_swing_the_song_down_and_back() {
+    use neon_rail::music::{Change, Director};
+    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    run.multiplier = 5;
+    let mut director = Director::new(&run);
+    for _ in 0..600 {
+        director.update(&run, 0.1);
+    }
+    // A hit drops the multiplier; it is built back up 12 seconds later.
+    run.multiplier = 2;
+    let mut got = Vec::new();
+    for i in 0..300 {
+        if i == 120 {
+            run.multiplier = 5;
+        }
+        if let Some(c) = director.update(&run, 0.1) {
+            got.push(c);
+        }
+    }
+    assert!(!got.iter().any(|c| matches!(c, Change::Turn(_))), "{got:?}");
+}
+
+#[test]
+fn the_song_carries_on_into_the_next_sector() {
+    use parlor_core::band::Turn;
+    let mut h = hearken::Headless::new(Default::default(), Under);
+    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    // A seed whose song is written live.
+    run.song_seed = 12_345;
+    let mut score = parlor_core::Score::new();
+    let mood = parlor_core::Mood::new(0.5);
+    score.start_song(
+        &mut h.app.ctx,
+        &neon_rail::cues::SCORE,
+        mood,
+        song_plan(&run),
+    );
+    let first = score.song().expect("a live song");
+    score.turn(
+        &mut h.app.ctx,
+        Turn {
+            tension: 0.9,
+            energy: 0.9,
+        },
+    );
+    for _ in 0..200 {
+        h.frame(0.05);
+        score.follow(&mut h.app.ctx, mood, 0.05);
+    }
+    let left = score.song().unwrap();
+    assert_ne!(left, first, "the song turned");
+    score.stop(&mut h.app.ctx);
+    // The next sector picks it up where it was left, not from the start.
+    let mut next = parlor_core::Score::new();
+    next.start_song_from(
+        &mut h.app.ctx,
+        &neon_rail::cues::SCORE,
+        mood,
+        song_plan(&run),
+        Some(left.clone()),
+    );
+    assert_eq!(next.song(), Some(left));
+    next.stop(&mut h.app.ctx);
+}
+
 struct Under;
 
 impl hearken::State<parlor_core::Parlor> for Under {
@@ -121,7 +224,9 @@ impl hearken::State<parlor_core::Parlor> for Under {
 /// The keys of the sounds live on the music bus.
 fn music(h: &hearken::Headless<parlor_core::Parlor>) -> Vec<String> {
     let live = h.app.ctx.audio.live().into_iter();
-    live.filter(|l| l.bus == hearken::Bus::MUSIC).map(|l| l.key).collect()
+    live.filter(|l| l.bus == hearken::Bus::MUSIC)
+        .map(|l| l.key)
+        .collect()
 }
 
 #[test]
@@ -136,7 +241,10 @@ fn the_tutorial_plays_its_own_song_in_place_of_the_title_music() {
     }
     let playing = music(&h);
     assert!(!playing.iter().any(|k| k == MUSIC_TITLE), "{playing:?}");
-    assert!(playing.iter().any(|k| k.starts_with("band/")), "{playing:?}");
+    assert!(
+        playing.iter().any(|k| k.starts_with("band/")),
+        "{playing:?}"
+    );
     // Leaving the tutorial stops its song.
     h.press(hearken::Key::Escape);
     for _ in 0..80 {
@@ -144,7 +252,10 @@ fn the_tutorial_plays_its_own_song_in_place_of_the_title_music() {
     }
     assert_eq!(h.app.top_name(), "under");
     let playing = music(&h);
-    assert!(!playing.iter().any(|k| k.starts_with("band/")), "{playing:?}");
+    assert!(
+        !playing.iter().any(|k| k.starts_with("band/")),
+        "{playing:?}"
+    );
 }
 
 #[test]
@@ -152,10 +263,17 @@ fn each_tutorial_step_has_its_mood_and_the_song_turns_to_it() {
     use neon_rail::music::{LessonMood, LessonMusic, GAP_S, HOLD_S, LESSON_MOODS};
     let mut h = hearken::Headless::new(Default::default(), Under);
     let steps = neon_rail::tutorial::lesson(&mut h.app.ctx).len();
-    assert_eq!(LESSON_MOODS.len(), steps + 1, "a mood a step, and one for the close");
+    assert_eq!(
+        LESSON_MOODS.len(),
+        steps + 1,
+        "a mood a step, and one for the close"
+    );
     // The traffic steps tighten up to the blockade, and the close eases.
     let tension: Vec<u8> = LESSON_MOODS.iter().map(|m| m.bands.tension).collect();
-    assert!(tension[..steps].windows(2).all(|w| w[0] <= w[1]), "{tension:?}");
+    assert!(
+        tension[..steps].windows(2).all(|w| w[0] <= w[1]),
+        "{tension:?}"
+    );
     assert_eq!(tension[steps], 0);
 
     // A tutorial is open, as it is whenever this music plays.

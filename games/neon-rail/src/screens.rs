@@ -931,8 +931,17 @@ impl State<Parlor> for RunScreen {
         } else {
             &cues::SCORE
         };
-        self.score.start_song(ctx, stems, mood(run), song_plan(run));
-        self.director = Some(crate::music::Director::new(run));
+        // The song goes on from the sector before, as it was left.
+        let carried = self.run.as_mut().and_then(|r| r.music.take());
+        let Some(run) = &self.run else {
+            return;
+        };
+        let (song, director) = match carried {
+            Some(c) => (Some(c.song), c.director),
+            None => (None, crate::music::Director::new(run)),
+        };
+        self.score.start_song_from(ctx, stems, mood(run), song_plan(run), song);
+        self.director = Some(director);
         let lane = crate::rules::sentence(Lane::from_index(run.lane).name());
         if self.fresh {
             if run.mode == Mode::Tutorial {
@@ -1099,8 +1108,12 @@ impl State<Parlor> for RunScreen {
                 for (_, sound) in self.sounds.drain() {
                     ctx.audio.stop(sound, 60);
                 }
+                let song = self.score.song();
                 self.score.stop_for_break(ctx, &BREAK_SCREENS);
-                if let Some(run) = self.run.take() {
+                if let Some(mut run) = self.run.take() {
+                    run.music = song
+                        .zip(self.director.take())
+                        .map(|(song, director)| crate::music::Carry { song, director });
                     let launch = self.launch;
                     ctx.replace(
                         UpgradeMenu::new(run, launch)

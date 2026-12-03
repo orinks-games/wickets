@@ -79,8 +79,29 @@ pub const NUDGES_PER_TURN: u32 = 3;
 /// How much a new sector counts toward a nudge.
 pub const SECTOR_MOVE: f32 = 0.08;
 
-/// How long the run's tension and energy take to ease, in seconds.
+/// How long the run's tension and energy take to ease as they rise, in
+/// seconds.
 const EASE_S: f64 = 3.0;
+
+/// How long they take to ease as they fall: slower, so one hit does not
+/// swing the song down and straight back up.
+const EASE_FALL_S: f64 = 12.0;
+
+/// How much each thing met well (a clean pass, a dodge, a kill, a pickup)
+/// counts toward a nudge: steady good play moves the song on, slowly.
+pub const PLAY_MOVE: f32 = 0.015;
+
+/// Nudges a held change of mood needs before it turns the song: the
+/// small steps come first.
+pub const NUDGES_BEFORE_TURN: u32 = 2;
+
+/// The run's song and its director, carried from one sector to the next
+/// so the music goes on growing instead of starting over.
+#[derive(Clone, Debug)]
+pub struct Carry {
+    pub song: parlor_core::band::Song,
+    pub director: Director,
+}
 
 /// What the director asks of the song.
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -145,6 +166,22 @@ pub struct Director {
     since_change: f64,
     /// Nudges since the last turn.
     nudges: u32,
+    /// Things met well so far in the run.
+    played: Option<u32>,
+}
+
+/// `from` eased toward `to` over `dt` seconds: quickly as it rises,
+/// slowly as it falls.
+fn ease(from: f32, to: f32, dt: f64) -> f32 {
+    let s = if to > from { EASE_S } else { EASE_FALL_S };
+    from + (to - from) * (dt / s).min(1.0) as f32
+}
+
+/// Things met well in `run` so far: clean passes, dodges, kills, pickups
+/// and priority traffic cleared.
+fn met_well(run: &Run) -> u32 {
+    let s = &run.stats;
+    s.kills + s.pickups + s.dodges + s.threaded + s.priority_cleared
 }
 
 impl Director {
@@ -168,6 +205,7 @@ impl Director {
             moved: 0.0,
             since_change: 0.0,
             nudges: 0,
+            played: None,
         }
     }
 
@@ -198,15 +236,17 @@ impl Director {
         let (t, e) = (run.tension(), run.drive());
         let (et, ee) = match self.eased {
             None => (t, e),
-            Some((et, ee)) => {
-                let k = (dt / EASE_S).min(1.0) as f32;
-                (et + (t - et) * k, ee + (e - ee) * k)
-            }
+            Some((et, ee)) => (ease(et, t, dt), ease(ee, e, dt)),
         };
         if let Some((pt, pe)) = self.eased {
             self.moved += (et - pt).abs() + (ee - pe).abs();
         }
         self.eased = Some((et, ee));
+        let played = met_well(run);
+        if let Some(before) = self.played {
+            self.moved += PLAY_MOVE * played.saturating_sub(before) as f32;
+        }
+        self.played = Some(played);
         if run.current_sector.is_some() && run.current_sector != self.sector {
             if self.sector.is_some() {
                 self.moved += SECTOR_MOVE;
@@ -227,8 +267,7 @@ impl Director {
             held >= HOLD_S
         };
         let built = self.nudges >= NUDGES_PER_TURN;
-        if (held || built)
-            && self.nudges > 0
+        if (built || (held && self.nudges >= NUDGES_BEFORE_TURN))
             && self.since_turn >= self.gap
             && self.since_change >= NUDGE_GAP_S
         {
