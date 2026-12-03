@@ -1534,6 +1534,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2170,10 +2171,12 @@ name = "rooftop-garden"
 version = "1.10.0"
 dependencies = [
  "hearken",
+ "log",
  "parlor-core",
  "serde",
  "serde_json",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
