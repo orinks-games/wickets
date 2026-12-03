@@ -2474,18 +2474,25 @@ impl Run {
     /// the run is, and how busy the rail is. The music adds parts with it,
     /// so a hit that resets the multiplier drops some out.
     pub fn energy(&self) -> f32 {
-        let along = match self.total_sectors() {
-            Some(total) => self.sectors_cleared as f32 / total.max(1) as f32,
-            None => (self.sectors_cleared as f32 / 10.0).min(1.0),
-        };
         let busy = self
             .events
             .iter()
             .filter(|e| e.announced && !e.resolved)
             .count()
             .min(3) as f32;
+        (self.drive() + 0.06 * busy).clamp(0.0, 1.0)
+    }
+
+    /// The run's energy from how it is played, without the moment to
+    /// moment traffic: the multiplier and how far along the run is. The
+    /// music grows with this.
+    pub fn drive(&self) -> f32 {
+        let along = match self.total_sectors() {
+            Some(total) => self.sectors_cleared as f32 / total.max(1) as f32,
+            None => (self.sectors_cleared as f32 / 10.0).min(1.0),
+        };
         let multiplier = (self.multiplier - 1).clamp(0, 4) as f32;
-        (0.15 + 0.12 * multiplier + 0.2 * along.min(1.0) + 0.06 * busy).clamp(0.0, 1.0)
+        (0.15 + 0.12 * multiplier + 0.2 * along.min(1.0)).clamp(0.0, 1.0)
     }
 
     /// How threatened the skimmer is, 0 to 1: stress, a damaged hull, and

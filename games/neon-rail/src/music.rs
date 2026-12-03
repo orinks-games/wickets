@@ -1,17 +1,29 @@
-//! Where the rail's music goes: the run's song writes itself live, and
-//! turns to a new key, scale, tempo and lead when the run's mood changes
-//! for good. A [`Director`] decides when.
+//! Where the rail's music goes: the run's song writes itself live and
+//! grows with how the run is played, never on a timer. A [`Director`]
+//! decides when, and how much.
 //!
 //! # States
 //!
 //! The director holds the mood the song was last turned to, as a pair of
 //! bands ([`Bands`]): tension (at ease, tense, dire) and energy (low, mid,
-//! high). Each frame it reads the run's bands. A new pair that holds for
-//! [`HOLD_S`] turns the song, but never sooner than [`GAP_S`] after the
-//! last turn, so a hit or a single hunter does not swing the music back
-//! and forth. The song also turns as each new sector begins, and after
-//! [`DRIFT_S`] without a turn, so a steady run still moves on. Moments go to the layers and fills instead: a boost asks for
-//! a fill, a slowdown pulse slows the band, danger brings in its layer.
+//! high). Each frame it reads the run's tension and energy, eased over a
+//! few seconds, and adds up how far they have moved; a new sector adds a
+//! little. Two kinds of change come of it ([`Change`]):
+//!
+//! - A **nudge**, once play has moved [`NUDGE_AT`] and at least
+//!   [`NUDGE_GAP_S`] after the last change: the same key, lead and hook,
+//!   the tempo and busyness a step toward the run's mood, perhaps a new
+//!   sound for one harmony voice. No fill: it slips in.
+//! - A **turn**, a new key, scale and lead with a fill, at least [`GAP_S`]
+//!   after the last turn, and only after a nudge has led toward it: when
+//!   [`NUDGES_PER_TURN`] nudges have built up, or when a new pair of bands
+//!   has held for [`HOLD_S`].
+//!
+//! So a calm, steady stretch keeps its song, a run that builds grows into
+//! something bigger step by step, and a hit or a single hunter does not
+//! swing the music back and forth. Moments go to the layers and fills
+//! instead: a boost asks for a fill, a slowdown pulse slows the band,
+//! danger brings in its layer.
 //!
 //! # The tutorial
 //!
@@ -48,9 +60,30 @@ pub const GAP_S: f64 = 18.0;
 /// short: each step's mood still turns the song.
 pub const LESSON_GAP_S: f64 = 12.0;
 
-/// After this long without a turn, the song turns anyway, in the same
-/// mood: a new key and lead.
-pub const DRIFT_S: f64 = 30.0;
+/// How far the run's eased tension and energy must move, added up,
+/// before the song is nudged.
+pub const NUDGE_AT: f32 = 0.18;
+
+/// The least time between two changes of any kind, in seconds.
+pub const NUDGE_GAP_S: f64 = 8.0;
+
+/// After this many nudges the song turns: small steps have added up.
+pub const NUDGES_PER_TURN: u32 = 3;
+
+/// How much a new sector counts toward a nudge.
+pub const SECTOR_MOVE: f32 = 0.08;
+
+/// How long the run's tension and energy take to ease, in seconds.
+const EASE_S: f64 = 3.0;
+
+/// What the director asks of the song.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum Change {
+    /// A small step toward the mood: same key, lead and hook.
+    Nudge(Turn),
+    /// A new key, scale and lead, with a fill.
+    Turn(Turn),
+}
 
 /// A mood as bands: tension 0 at ease to 2 dire, energy 0 low to 2 high.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -94,10 +127,18 @@ pub struct Director {
     pending: Option<(Bands, f64)>,
     /// Time since the last turn.
     since_turn: f64,
-    /// The sector the song was in, to turn as a new one begins.
+    /// The sector the song was in.
     sector: Option<usize>,
     /// The least time between two mood turns.
     gap: f64,
+    /// The run's tension and energy, eased.
+    eased: Option<(f32, f32)>,
+    /// How far they have moved since the last change.
+    moved: f32,
+    /// Time since the last change of any kind.
+    since_change: f64,
+    /// Nudges since the last turn.
+    nudges: u32,
 }
 
 impl Director {
@@ -105,6 +146,7 @@ impl Director {
     pub fn new(run: &Run) -> Director {
         let mut d = Director::at(Bands::of(run.tension(), run.energy()));
         d.sector = run.current_sector;
+        d.eased = Some((run.tension(), run.drive()));
         d
     }
 
@@ -116,6 +158,10 @@ impl Director {
             since_turn: 0.0,
             sector: None,
             gap: GAP_S,
+            eased: None,
+            moved: 0.0,
+            since_change: 0.0,
+            nudges: 0,
         }
     }
 
@@ -133,19 +179,61 @@ impl Director {
         self.shown
     }
 
-    /// One frame of `dt` seconds of real time: the turn to make now, if
-    /// the run's mood has changed and held.
-    pub fn update(&mut self, run: &Run, dt: f64) -> Option<Turn> {
-        let now = Bands::of(run.tension(), run.energy());
-        if run.current_sector.is_some() && run.current_sector != self.sector {
-            // A new sector: the song turns as it begins.
-            let first = self.sector.is_none();
-            self.sector = run.current_sector;
-            if !first {
-                return Some(self.turn_now(now));
+    /// Nudges since the last turn.
+    pub fn nudges(&self) -> u32 {
+        self.nudges
+    }
+
+    /// One frame of `dt` seconds of real time: the change to make now,
+    /// from how the run is going.
+    pub fn update(&mut self, run: &Run, dt: f64) -> Option<Change> {
+        self.since_turn += dt;
+        self.since_change += dt;
+        let (t, e) = (run.tension(), run.drive());
+        let (et, ee) = match self.eased {
+            None => (t, e),
+            Some((et, ee)) => {
+                let k = (dt / EASE_S).min(1.0) as f32;
+                (et + (t - et) * k, ee + (e - ee) * k)
             }
+        };
+        if let Some((pt, pe)) = self.eased {
+            self.moved += (et - pt).abs() + (ee - pe).abs();
         }
-        self.turn_to(now, dt)
+        self.eased = Some((et, ee));
+        if run.current_sector.is_some() && run.current_sector != self.sector {
+            if self.sector.is_some() {
+                self.moved += SECTOR_MOVE;
+            }
+            self.sector = run.current_sector;
+        }
+        let now = Bands::of(et, ee);
+        // A new mood that holds: a nudge toward it first, then the turn.
+        let held = if now == self.shown {
+            self.pending = None;
+            false
+        } else {
+            let held = match self.pending {
+                Some((b, h)) if b == now => h + dt,
+                _ => 0.0,
+            };
+            self.pending = Some((now, held));
+            held >= HOLD_S
+        };
+        let built = self.nudges >= NUDGES_PER_TURN;
+        if (held || built) && self.nudges > 0 && self.since_turn >= self.gap && self.since_change >= NUDGE_GAP_S {
+            return Some(Change::Turn(self.turn_now(now)));
+        }
+        if (self.moved >= NUDGE_AT || held) && self.since_change >= NUDGE_GAP_S && !built {
+            self.moved = 0.0;
+            self.since_change = 0.0;
+            self.nudges += 1;
+            return Some(Change::Nudge(Turn {
+                tension: et,
+                energy: ee,
+            }));
+        }
+        None
     }
 
     /// Turns the song to `now` at once.
@@ -153,19 +241,20 @@ impl Director {
         self.shown = now;
         self.pending = None;
         self.since_turn = 0.0;
+        self.since_change = 0.0;
+        self.moved = 0.0;
+        self.nudges = 0;
         now.turn()
     }
 
-    /// One frame of `dt` seconds of real time in the mood `now`: the turn
-    /// to make, if the mood has changed and held.
+    /// One frame of `dt` seconds of real time in the mood `now`, for the
+    /// tutorial, whose steps set the mood outright: the turn to make, if
+    /// the mood has changed and held.
     pub fn turn_to(&mut self, now: Bands, dt: f64) -> Option<Turn> {
         self.since_turn += dt;
+        self.since_change += dt;
         if now == self.shown {
             self.pending = None;
-            if self.since_turn >= DRIFT_S {
-                // Steady for a long while: the song moves on anyway.
-                return Some(self.turn_now(now));
-            }
             return None;
         }
         let held = match self.pending {

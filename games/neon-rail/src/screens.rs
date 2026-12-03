@@ -1080,9 +1080,14 @@ impl State<Parlor> for RunScreen {
             if self.engine.follow(ctx, run) == Some(Engine::Boosting) {
                 self.score.fill(ctx);
             }
-            let turn = self.director.as_mut().and_then(|d| d.update(run, dt));
-            if let Some(turn) = turn {
-                self.score.turn(ctx, turn);
+            match self.director.as_mut().and_then(|d| d.update(run, dt)) {
+                Some(crate::music::Change::Turn(turn)) => {
+                    self.score.turn(ctx, turn);
+                }
+                Some(crate::music::Change::Nudge(turn)) => {
+                    self.score.nudge(turn);
+                }
+                None => {}
             }
         }
         self.play_notes(ctx);

@@ -264,6 +264,21 @@ impl Score {
         true
     }
 
+    /// Nudges the band's song a little toward `turn` at the next bar line,
+    /// without a fill: the same key, scale, lead and hook, the tempo and
+    /// busyness a step closer, perhaps one harmony voice's sound (see
+    /// [`hearken::band::Song::nudged`]). False for the written stems.
+    pub fn nudge(&mut self, turn: Turn) -> bool {
+        let Some(band) = &mut self.band else {
+            return false;
+        };
+        self.turns += 1;
+        let salt = self.section as u64 * 1_000 + self.turns;
+        let song = band.0.song().nudged(crate::band::bank(), turn, salt);
+        band.0.nudge(song);
+        true
+    }
+
     /// A drum fill over the end of the bar playing: a lift for a moment
     /// such as a boost. Nothing for the written stems.
     pub fn fill(&mut self, ctx: &mut Ctx<Parlor>) {

@@ -40,46 +40,71 @@ fn every_run_but_the_tutorial_writes_its_song_live() {
 }
 
 #[test]
-fn the_song_turns_only_when_the_mood_holds() {
-    use neon_rail::music::{Director, GAP_S, HOLD_S};
-    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+fn a_calm_steady_run_keeps_its_song() {
+    use neon_rail::music::Director;
+    let run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
     let mut director = Director::new(&run);
-    let calm = director.shown();
-    // Past the gap since the song started.
-    assert!(director.update(&run, GAP_S + 1.0).is_none(), "nothing changed");
-    // A blip of stress, gone before it holds: no turn.
-    run.stress = neon_rail::rules::MAX_STRESS;
-    assert!(director.update(&run, HOLD_S / 2.0).is_none());
-    run.stress = 0;
-    assert!(director.update(&run, 0.1).is_none());
-    // Stress that holds turns the song darker.
-    run.stress = neon_rail::rules::MAX_STRESS;
-    assert!(director.update(&run, 0.1).is_none());
-    let turn = director.update(&run, HOLD_S).expect("a held mood turns the song");
-    assert!(turn.tension >= 0.5, "{turn:?}");
-    assert_ne!(director.shown(), calm);
-    // Easing at once does not turn it back inside the gap.
-    run.stress = 0;
-    assert!(director.update(&run, HOLD_S + 1.0).is_none());
-    assert!(director.update(&run, GAP_S).is_some(), "after the gap it does");
+    // Nothing changes in play, so nothing changes in the music, however long.
+    for _ in 0..1200 {
+        assert!(director.update(&run, 0.1).is_none());
+    }
 }
 
 #[test]
-fn a_steady_run_still_turns_its_song() {
-    use neon_rail::music::{Director, DRIFT_S};
+fn play_that_builds_nudges_the_song_then_turns_it() {
+    use neon_rail::music::{Change, Director, GAP_S, NUDGES_PER_TURN, NUDGE_GAP_S};
     let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
-    run.current_sector = Some(0);
     let mut director = Director::new(&run);
-    let calm = director.shown();
-    // The same mood for a long while: it turns anyway, in that mood.
-    assert!(director.update(&run, DRIFT_S - 1.0).is_none());
-    assert!(director.update(&run, 1.0).is_some(), "a steady mood still moves on");
-    assert_eq!(director.shown(), calm);
-    // A new sector turns it as it begins, gap or no gap.
-    assert!(director.update(&run, 1.0).is_none());
-    run.current_sector = Some(1);
-    assert!(director.update(&run, 0.1).is_some(), "a new sector turns the song");
-    assert!(director.update(&run, 0.1).is_none());
+    let mut changes = Vec::new();
+    let mut t = 0.0;
+    // The multiplier climbs a step every 10 seconds, as clean play does.
+    while t < 120.0 {
+        run.multiplier = 1 + (t / 10.0) as i32;
+        if let Some(c) = director.update(&run, 0.1) {
+            changes.push((t, c));
+        }
+        t += 0.1;
+    }
+    let first_turn = changes
+        .iter()
+        .position(|(_, c)| matches!(c, Change::Turn(_)))
+        .expect("building play turns the song in the end");
+    assert!(first_turn as u32 >= 1, "a nudge leads the way: {changes:?}");
+    assert!(first_turn as u32 <= NUDGES_PER_TURN, "{changes:?}");
+    assert!(changes[first_turn].0 >= GAP_S - 0.2);
+    for w in changes.windows(2) {
+        assert!(w[1].0 - w[0].0 >= NUDGE_GAP_S - 0.2, "{changes:?}");
+    }
+}
+
+#[test]
+fn a_held_change_of_mood_nudges_first_and_a_blip_does_nothing() {
+    use neon_rail::music::{Change, Director, GAP_S, HOLD_S};
+    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    let mut director = Director::new(&run);
+    // A moment of stress, gone at once: eased away, nothing changes.
+    run.stress = neon_rail::rules::MAX_STRESS;
+    assert!(director.update(&run, 0.3).is_none());
+    run.stress = 0;
+    for _ in 0..100 {
+        assert!(director.update(&run, 0.1).is_none());
+    }
+    // Stress that holds: a nudge toward it first, then a turn.
+    run.stress = neon_rail::rules::MAX_STRESS;
+    run.hull = run.loadout.max_hull / 3;
+    let mut got = Vec::new();
+    for _ in 0..((GAP_S + 20.0) * 10.0) as usize {
+        if let Some(c) = director.update(&run, 0.1) {
+            got.push(c);
+        }
+    }
+    assert!(matches!(got.first(), Some(Change::Nudge(_))), "{got:?}");
+    let turn = got.iter().find_map(|c| match c {
+        Change::Turn(t) => Some(*t),
+        _ => None,
+    });
+    assert!(turn.expect("then it turns").tension >= 0.5);
+    let _ = HOLD_S;
 }
 
 struct Under;
