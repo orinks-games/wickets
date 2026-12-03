@@ -10,7 +10,7 @@ Make it to extraction to finish the run. If your hull drops to 0 or network stre
 
 Every approaching arrival is placed relative to your current lane. Straight ahead means your lane, while left or right means one or two lanes over. As you shift lanes, those positions shift around you.
 
-Spoken call-outs are on by default, so each arrival is named as it appears, like "Debris left." You can turn Spoken call-outs off in Settings from the title or the pause menu if you want to fly without them. The hint key always tells you what is coming next.
+Spoken call-outs are on by default, so each arrival is named as it appears, like "Debris left." A call-out names the lane itself, so "left" is always the left lane. You can turn Spoken call-outs off in Settings from the title or the pause menu if you want to fly without them. The hint key always tells you what is coming next.
 
 Use Sound check from the title to practise recognising each lane position and gameplay cue.
 

@@ -49312,15 +49312,21 @@ msgstr ""
 
 msgid ""
 "Spoken call-outs are on by default, so each arrival is named as it appears, "
-"like \"Debris left.\" You can turn Spoken call-outs off in Settings from the "
-"title or the pause menu if you want to fly without them. The hint key "
-"always tells you what is coming next."
+"like \"Debris left.\" A call-out names the lane itself, so \"left\" is always "
+"the left lane. You can turn Spoken call-outs off in Settings from the title "
+"or the pause menu if you want to fly without them. The hint key always "
+"tells you what is coming next."
 msgstr ""
 
 msgid ""
 "Spoken call-outs are on by default, so each arrival is named as it appears, "
-"like \"Debris left.\" You can turn Spoken call-outs off in Settings from the "
-"title or the pause menu if you want to fly without them."
+"like \"Debris left.\" A call-out names the lane itself, so \"left\" is always "
+"the left lane."
+msgstr ""
+
+msgid ""
+"You can turn Spoken call-outs off in Settings from the title or the pause "
+"menu if you want to fly without them."
 msgstr ""
 
 msgid "The hint key always tells you what is coming next."
@@ -49331,9 +49337,7 @@ msgid ""
 "like \"Debris left.\""
 msgstr ""
 
-msgid ""
-"You can turn Spoken call-outs off in Settings from the title or the pause "
-"menu if you want to fly without them."
+msgid "A call-out names the lane itself, so \"left\" is always the left lane."
 msgstr ""
 
 msgid ""
@@ -82470,23 +82474,6 @@ msgstr "今週のプレイ"
 msgid "Opening the Tightrope challenge."
 msgstr "Tightropeのチャレンジを開いています。"
 
-#. placeholders: {secs}
-msgid " {secs}, par "
-msgstr ""
-
-#. placeholders: {old_score}
-msgid ". Score {old_score}."
-msgstr "。スコア{old_score}。"
-
-#. placeholders: {old_score}
-#. one sentence of a longer line
-msgid "Score {old_score}."
-msgstr "スコア{old_score}。"
-
-#. placeholders: {score}
-msgid ". Score {score}."
-msgstr "。スコア{score}。"
-
 msgid " Your first relaxed score on this one."
 msgstr "このチャレンジでのゆったりの初スコアです。"
 
@@ -90395,6 +90382,15 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ". Score {old_score}."
+#~ msgstr "。スコア{old_score}。"
+
+#~ msgid "Score {old_score}."
+#~ msgstr "スコア{old_score}。"
+
+#~ msgid ". Score {score}."
+#~ msgstr "。スコア{score}。"
 
 #~ msgid "The rail gun locks half a second sooner."
 #~ msgstr "レールガンのロックが半秒早くなります。"

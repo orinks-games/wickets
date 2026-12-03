@@ -49210,15 +49210,21 @@ msgstr ""
 
 msgid ""
 "Spoken call-outs are on by default, so each arrival is named as it appears, "
-"like \"Debris left.\" You can turn Spoken call-outs off in Settings from the "
-"title or the pause menu if you want to fly without them. The hint key "
-"always tells you what is coming next."
+"like \"Debris left.\" A call-out names the lane itself, so \"left\" is always "
+"the left lane. You can turn Spoken call-outs off in Settings from the title "
+"or the pause menu if you want to fly without them. The hint key always "
+"tells you what is coming next."
 msgstr ""
 
 msgid ""
 "Spoken call-outs are on by default, so each arrival is named as it appears, "
-"like \"Debris left.\" You can turn Spoken call-outs off in Settings from the "
-"title or the pause menu if you want to fly without them."
+"like \"Debris left.\" A call-out names the lane itself, so \"left\" is always "
+"the left lane."
+msgstr ""
+
+msgid ""
+"You can turn Spoken call-outs off in Settings from the title or the pause "
+"menu if you want to fly without them."
 msgstr ""
 
 msgid "The hint key always tells you what is coming next."
@@ -49229,9 +49235,7 @@ msgid ""
 "like \"Debris left.\""
 msgstr ""
 
-msgid ""
-"You can turn Spoken call-outs off in Settings from the title or the pause "
-"menu if you want to fly without them."
+msgid "A call-out names the lane itself, so \"left\" is always the left lane."
 msgstr ""
 
 msgid ""
@@ -82204,23 +82208,6 @@ msgstr "本周之旅"
 msgid "Opening the Tightrope challenge."
 msgstr "正在打开Tightrope挑战。"
 
-#. placeholders: {secs}
-msgid " {secs}, par "
-msgstr ""
-
-#. placeholders: {old_score}
-msgid ". Score {old_score}."
-msgstr "。得分{old_score}。"
-
-#. placeholders: {old_score}
-#. one sentence of a longer line
-msgid "Score {old_score}."
-msgstr "得分{old_score}。"
-
-#. placeholders: {score}
-msgid ". Score {score}."
-msgstr "。得分{score}。"
-
 msgid " Your first relaxed score on this one."
 msgstr "这是你在这里的第一个轻松节奏得分。"
 
@@ -90090,6 +90077,15 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ". Score {old_score}."
+#~ msgstr "。得分{old_score}。"
+
+#~ msgid "Score {old_score}."
+#~ msgstr "得分{old_score}。"
+
+#~ msgid ". Score {score}."
+#~ msgstr "。得分{score}。"
 
 #~ msgid "The rail gun locks half a second sooner."
 #~ msgstr "轨道炮提前半秒锁定。"
