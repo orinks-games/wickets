@@ -445,18 +445,6 @@ msgstr "{holiday} yarın."
 msgid "{holiday} is in {days} days."
 msgstr "{holiday} için {days} gün var."
 
-msgid "spring"
-msgstr "ilkbahar"
-
-msgid "summer"
-msgstr "yaz"
-
-msgid "autumn"
-msgstr "sonbahar"
-
-msgid "winter"
-msgstr "kış"
-
 msgid "Dragon"
 msgstr "Ejderha"
 
@@ -1839,6 +1827,18 @@ msgstr "hafta"
 
 msgid "month"
 msgstr "ay"
+
+msgid "spring"
+msgstr "ilkbahar"
+
+msgid "summer"
+msgstr "yaz"
+
+msgid "autumn"
+msgstr "sonbahar"
+
+msgid "winter"
+msgstr "kış"
 
 msgid "About the parlor"
 msgstr "Salon hakkında"

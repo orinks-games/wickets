@@ -446,18 +446,6 @@ msgstr "Завтра {holiday}."
 msgid "{holiday} is in {days} days."
 msgstr "{holiday} через {days} {days:день|дня|дней}."
 
-msgid "spring"
-msgstr "весна"
-
-msgid "summer"
-msgstr "лето"
-
-msgid "autumn"
-msgstr "осень"
-
-msgid "winter"
-msgstr "зима"
-
 msgid "Dragon"
 msgstr "Дракон"
 
@@ -1839,6 +1827,18 @@ msgstr "неделя"
 
 msgid "month"
 msgstr "месяц"
+
+msgid "spring"
+msgstr "весна"
+
+msgid "summer"
+msgstr "лето"
+
+msgid "autumn"
+msgstr "осень"
+
+msgid "winter"
+msgstr "зима"
 
 msgid "About the parlor"
 msgstr "О салоне"

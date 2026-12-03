@@ -177,41 +177,19 @@ pub fn countdown(holiday: Holiday, today: Date) -> Option<String> {
     })
 }
 
-/// The four seasons, by the meteorological calendar of the northern
-/// hemisphere.
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
-pub enum Season {
-    Spring,
-    Summer,
-    Autumn,
-    Winter,
+/// The four seasons: the rules crate's, so a challenge's season can be
+/// part of what a server replays.
+pub use wickets_rules::Season;
+
+impl wickets_rules::MonthOfYear for Date {
+    fn month_of_year(&self) -> u32 {
+        self.month
+    }
 }
 
-impl Season {
-    pub const ALL: [Season; 4] = [
-        Season::Spring,
-        Season::Summer,
-        Season::Autumn,
-        Season::Winter,
-    ];
-
-    pub fn of(date: Date) -> Season {
-        match date.month {
-            3..=5 => Season::Spring,
-            6..=8 => Season::Summer,
-            9..=11 => Season::Autumn,
-            _ => Season::Winter,
-        }
-    }
-
-    /// "spring", "summer", "autumn", "winter".
-    pub fn name(self) -> &'static str {
-        match self {
-            Season::Spring => "spring",
-            Season::Summer => "summer",
-            Season::Autumn => "autumn",
-            Season::Winter => "winter",
-        }
+impl wickets_rules::MonthOfYear for &Date {
+    fn month_of_year(&self) -> u32 {
+        self.month
     }
 }
 
