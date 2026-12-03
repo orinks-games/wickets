@@ -80371,88 +80371,11 @@ msgstr ""
 msgid "Opening the challenge of The Echo."
 msgstr "The Echo görevi açılıyor."
 
-msgid "The Echo"
-msgstr "The Echo"
-
-msgid ""
-"Tune the pipes of the cellar's Echo one by one until every wobble settles "
-"still."
-msgstr ""
-
-msgid "1 rank"
-msgstr "1 sıra"
-
-#. placeholders: {n}
-msgid "{n} ranks"
-msgstr "{n} sıra"
-
-msgid "1 practice rank"
-msgstr "1 alıştırma sırası"
-
-#. placeholders: {n}
-msgid "{n} practice ranks"
-msgstr "{n} alıştırma sırası"
-
-#. placeholders: {best}, {ranks}
-#. one sentence of a longer line
-msgid "Evening tuning: {best}, {ranks} tuned."
-msgstr "Akşam akordu: {best}, akort edilen: {ranks}."
-
-#. placeholders: {best}, {ranks}
-msgid "Records. Evening tuning: {best}, {ranks} tuned."
-msgstr "Kayıtlar. Akşam akordu: {best}, akort edilen: {ranks}."
-
-#. placeholders: {pipes_words}, {perfect}, {practice}
-msgid ""
-"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
-"hint, and {practice}."
-msgstr ""
-"Şimdiye kadar akort edilen: toplam {pipes_words}, ilk denemede ipucusuz "
-"{perfect} ve {practice}."
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening tuning, best {b}"
-msgstr "{PLAY}, akşam akordu, rekor {b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening tuning"
-msgstr "{PLAY}, akşam akordu"
-
-#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
-msgid ""
-"Tune a rank of {pipes_words}, each starting between {steps_words} and "
-"{steps_words2} out of tune."
-msgstr ""
+msgid "Evening tuning"
+msgstr "Akşam akordu"
 
 msgid "Practice rank"
 msgstr "Alıştırma sırası"
-
-msgid ""
-"Tune four pipes with free hints and no score to get a feel for the wobble."
-msgstr ""
-
-msgid ""
-"Review your best score, the ranks and pipes you have tuned, and your "
-"challenge results."
-msgstr ""
-
-msgid "Preview the cellar tuning cues one by one."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player."
-msgstr "Günlük, haftalık ve aylık bir sıra, her oyuncu için aynı borular."
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player. "
-"{resets}"
-msgstr ""
-"Günlük, haftalık ve aylık bir sıra, her oyuncu için aynı borular. {resets}"
-
-msgid "Evening tuning"
-msgstr "Akşam akordu"
 
 #. placeholders: {sentence_start3}, {k2}
 #. one sentence of a longer line
@@ -80687,6 +80610,83 @@ msgstr "Duraklatma menüsünden çıkmak sırayı saydırmaz."
 
 msgid "rank"
 msgstr ""
+
+msgid "The Echo"
+msgstr "The Echo"
+
+msgid ""
+"Tune the pipes of the cellar's Echo one by one until every wobble settles "
+"still."
+msgstr ""
+
+msgid "1 rank"
+msgstr "1 sıra"
+
+#. placeholders: {n}
+msgid "{n} ranks"
+msgstr "{n} sıra"
+
+msgid "1 practice rank"
+msgstr "1 alıştırma sırası"
+
+#. placeholders: {n}
+msgid "{n} practice ranks"
+msgstr "{n} alıştırma sırası"
+
+#. placeholders: {best}, {ranks}
+#. one sentence of a longer line
+msgid "Evening tuning: {best}, {ranks} tuned."
+msgstr "Akşam akordu: {best}, akort edilen: {ranks}."
+
+#. placeholders: {best}, {ranks}
+msgid "Records. Evening tuning: {best}, {ranks} tuned."
+msgstr "Kayıtlar. Akşam akordu: {best}, akort edilen: {ranks}."
+
+#. placeholders: {pipes_words}, {perfect}, {practice}
+msgid ""
+"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
+"hint, and {practice}."
+msgstr ""
+"Şimdiye kadar akort edilen: toplam {pipes_words}, ilk denemede ipucusuz "
+"{perfect} ve {practice}."
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening tuning, best {b}"
+msgstr "{PLAY}, akşam akordu, rekor {b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening tuning"
+msgstr "{PLAY}, akşam akordu"
+
+#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
+msgid ""
+"Tune a rank of {pipes_words}, each starting between {steps_words} and "
+"{steps_words2} out of tune."
+msgstr ""
+
+msgid ""
+"Tune four pipes with free hints and no score to get a feel for the wobble."
+msgstr ""
+
+msgid ""
+"Review your best score, the ranks and pipes you have tuned, and your "
+"challenge results."
+msgstr ""
+
+msgid "Preview the cellar tuning cues one by one."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player."
+msgstr "Günlük, haftalık ve aylık bir sıra, her oyuncu için aynı borular."
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player. "
+"{resets}"
+msgstr ""
+"Günlük, haftalık ve aylık bir sıra, her oyuncu için aynı borular. {resets}"
 
 msgid "1 pipe"
 msgstr "1 boru"

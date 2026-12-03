@@ -81210,91 +81210,11 @@ msgstr ""
 msgid "Opening the challenge of The Echo."
 msgstr "Apertura della sfida di The Echo."
 
-msgid "The Echo"
-msgstr "The Echo"
-
-msgid ""
-"Tune the pipes of the cellar's Echo one by one until every wobble settles "
-"still."
-msgstr ""
-
-msgid "1 rank"
-msgstr "1 fila"
-
-#. placeholders: {n}
-msgid "{n} ranks"
-msgstr "{n} file"
-
-msgid "1 practice rank"
-msgstr "1 fila di allenamento"
-
-#. placeholders: {n}
-msgid "{n} practice ranks"
-msgstr "{n} file di allenamento"
-
-#. placeholders: {best}, {ranks}
-#. one sentence of a longer line
-msgid "Evening tuning: {best}, {ranks} tuned."
-msgstr "Accordatura serale: {best}, {ranks} accordate."
-
-#. placeholders: {best}, {ranks}
-msgid "Records. Evening tuning: {best}, {ranks} tuned."
-msgstr "Primati. Accordatura serale: {best}, {ranks} accordate."
-
-#. placeholders: {pipes_words}, {perfect}, {practice}
-msgid ""
-"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
-"hint, and {practice}."
-msgstr ""
-"Accordate finora: {pipes_words} in tutto, {perfect} al primo tentativo "
-"senza suggerimenti, e {practice}."
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening tuning, best {b}"
-msgstr "{PLAY}, accordatura serale, record {b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening tuning"
-msgstr "{PLAY}, accordatura serale"
-
-#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
-msgid ""
-"Tune a rank of {pipes_words}, each starting between {steps_words} and "
-"{steps_words2} out of tune."
-msgstr ""
+msgid "Evening tuning"
+msgstr "Accordatura serale"
 
 msgid "Practice rank"
 msgstr "Fila di allenamento"
-
-msgid ""
-"Tune four pipes with free hints and no score to get a feel for the wobble."
-msgstr ""
-
-msgid ""
-"Review your best score, the ranks and pipes you have tuned, and your "
-"challenge results."
-msgstr ""
-
-msgid "Preview the cellar tuning cues one by one."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player."
-msgstr ""
-"Una fila giornaliera, una settimanale e una mensile, con le stesse canne "
-"per tutti."
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player. "
-"{resets}"
-msgstr ""
-"Una fila giornaliera, una settimanale e una mensile, con le stesse canne "
-"per tutti. {resets}"
-
-msgid "Evening tuning"
-msgstr "Accordatura serale"
 
 #. placeholders: {sentence_start3}, {k2}
 #. one sentence of a longer line
@@ -81531,6 +81451,86 @@ msgstr "Uscire dal menu di pausa non fa contare la fila."
 
 msgid "rank"
 msgstr ""
+
+msgid "The Echo"
+msgstr "The Echo"
+
+msgid ""
+"Tune the pipes of the cellar's Echo one by one until every wobble settles "
+"still."
+msgstr ""
+
+msgid "1 rank"
+msgstr "1 fila"
+
+#. placeholders: {n}
+msgid "{n} ranks"
+msgstr "{n} file"
+
+msgid "1 practice rank"
+msgstr "1 fila di allenamento"
+
+#. placeholders: {n}
+msgid "{n} practice ranks"
+msgstr "{n} file di allenamento"
+
+#. placeholders: {best}, {ranks}
+#. one sentence of a longer line
+msgid "Evening tuning: {best}, {ranks} tuned."
+msgstr "Accordatura serale: {best}, {ranks} accordate."
+
+#. placeholders: {best}, {ranks}
+msgid "Records. Evening tuning: {best}, {ranks} tuned."
+msgstr "Primati. Accordatura serale: {best}, {ranks} accordate."
+
+#. placeholders: {pipes_words}, {perfect}, {practice}
+msgid ""
+"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
+"hint, and {practice}."
+msgstr ""
+"Accordate finora: {pipes_words} in tutto, {perfect} al primo tentativo "
+"senza suggerimenti, e {practice}."
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening tuning, best {b}"
+msgstr "{PLAY}, accordatura serale, record {b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening tuning"
+msgstr "{PLAY}, accordatura serale"
+
+#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
+msgid ""
+"Tune a rank of {pipes_words}, each starting between {steps_words} and "
+"{steps_words2} out of tune."
+msgstr ""
+
+msgid ""
+"Tune four pipes with free hints and no score to get a feel for the wobble."
+msgstr ""
+
+msgid ""
+"Review your best score, the ranks and pipes you have tuned, and your "
+"challenge results."
+msgstr ""
+
+msgid "Preview the cellar tuning cues one by one."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player."
+msgstr ""
+"Una fila giornaliera, una settimanale e una mensile, con le stesse canne "
+"per tutti."
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player. "
+"{resets}"
+msgstr ""
+"Una fila giornaliera, una settimanale e una mensile, con le stesse canne "
+"per tutti. {resets}"
 
 msgid "1 pipe"
 msgstr "1 canna"
