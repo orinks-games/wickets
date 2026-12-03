@@ -12074,256 +12074,6 @@ msgstr ""
 "Resultado de {title}: {points_words}. {score_line} {streak_sentence} "
 "{resets}"
 
-msgid "Clover Jig"
-msgstr "Clover Jig"
-
-msgid ""
-"Step onto the floor at the village ceili and dance jigs and reels on the "
-"beat as the caller shouts each move."
-msgstr ""
-
-#. placeholders: {b}
-msgid "best {b}"
-msgstr "récord {b}"
-
-msgid "not danced yet"
-msgstr "sin bailar todavía"
-
-#. placeholders: {title}, {best}, {stars}
-msgid "{title}: {best}, {stars} of 9 stars."
-msgstr "{title}: {best}, {stars} de 9 estrellas."
-
-#. placeholders: {b}
-msgid " Ceili night: best {b}."
-msgstr " Noche de ceili: récord {b}."
-
-msgid "1 set"
-msgstr "1 tanda"
-
-#. placeholders: {n}
-msgid "{n} sets"
-msgstr "{n} tandas"
-
-#. placeholders: {total_stars}, {open}, {SETS}, {ceili}
-msgid ""
-"Records. Stars: {total_stars} of 36. Sets open: {open} of {SETS}.{ceili}"
-msgstr ""
-"Récords. Estrellas: {total_stars} de 36. Tandas abiertas: {open} de "
-"{SETS}.{ceili}"
-
-#. placeholders: {open}, {SETS}, {ceili}
-#. one sentence of a longer line
-msgid "Sets open: {open} of {SETS}.{ceili}"
-msgstr "Tandas abiertas: {open} de {SETS}.{ceili}"
-
-#. placeholders: {total_stars}
-#. one sentence of a longer line
-msgid "Stars: {total_stars} of 36."
-msgstr "Estrellas: {total_stars} de 36."
-
-#. placeholders: {set_count}, {tunes}, {steps_words}, {spot_on}
-#. one sentence of a longer line
-msgid ""
-"Danced so far: {set_count}, {tunes}, {steps_words} in time, {spot_on} of "
-"them spot on."
-msgstr ""
-"Bailado hasta ahora: {set_count}, {tunes}, {steps_words} a tiempo, "
-"{spot_on} de ellos perfectos."
-
-#. placeholders: {set_count}, {tunes}, {steps_words}, {spot_on}, {steps_words2}, {steps_words3}
-msgid ""
-"Danced so far: {set_count}, {tunes}, {steps_words} in time, {spot_on} of "
-"them spot on. Longest run in time: {steps_words2}. Practice room: "
-"{steps_words3}."
-msgstr ""
-"Bailado hasta ahora: {set_count}, {tunes}, {steps_words} a tiempo, "
-"{spot_on} de ellos perfectos. Racha más larga a tiempo: {steps_words2}. "
-"Sala de práctica: {steps_words3}."
-
-#. placeholders: {steps_words2}
-#. one sentence of a longer line
-msgid "Longest run in time: {steps_words2}."
-msgstr "Racha más larga a tiempo: {steps_words2}."
-
-#. placeholders: {steps_words3}
-#. one sentence of a longer line
-msgid "Practice room: {steps_words3}."
-msgstr "Sala de práctica: {steps_words3}."
-
-msgid "no four-leaf clover yet"
-msgstr "sin trébol de cuatro hojas todavía"
-
-msgid "1 four-leaf clover found"
-msgstr "1 trébol de cuatro hojas encontrado"
-
-#. placeholders: {n}
-msgid "{n} four-leaf clovers found"
-msgstr "{n} tréboles de cuatro hojas encontrados"
-
-msgid "1 shamrock"
-msgstr "1 trébol"
-
-#. placeholders: {n}
-msgid "{n} shamrocks"
-msgstr "{n} tréboles"
-
-#. placeholders: {sentence_start}, {shamrocks}, {sentence_start2}
-msgid ""
-"Keepsakes. {sentence_start}, from {shamrocks} in the tunes. "
-"{sentence_start2}."
-msgstr ""
-"Recuerdos. {sentence_start}, de {shamrocks} en las melodías. "
-"{sentence_start2}."
-
-#. placeholders: {sentence_start}, {shamrocks}
-#. one sentence of a longer line
-msgid "{sentence_start}, from {shamrocks} in the tunes."
-msgstr "{sentence_start}, de {shamrocks} en las melodías."
-
-#. one sentence of a longer line
-msgid "No ceili keepsakes yet."
-msgstr "Aún no hay recuerdos del ceili."
-
-#. placeholders: {countdown}
-msgid ""
-"No ceili keepsakes yet. The village ceili opens on Saint Patrick's Day, "
-"March 17. {countdown}"
-msgstr ""
-"Aún no hay recuerdos del ceili. El ceili del pueblo se abre en San "
-"Patricio, el 17 de marzo. {countdown}"
-
-#. one sentence of a longer line
-msgid "The village ceili opens on Saint Patrick's Day, March 17."
-msgstr "El ceili del pueblo se abre en San Patricio, el 17 de marzo."
-
-msgid "danced once"
-msgstr "bailada una vez"
-
-#. placeholders: {n}
-msgid "danced {n} times"
-msgstr "bailada {n} veces"
-
-msgid "four-leaf clover found"
-msgstr "trébol de cuatro hojas encontrado"
-
-msgid "no clover"
-msgstr "sin trébol"
-
-#. placeholders: {year}, {nights}, {best}, {clover}, {luck_words}
-msgid ""
-"Saint Patrick's Day {year}: ceili night {nights}, best {best}, {clover}, "
-"{luck_words}."
-msgstr ""
-"San Patricio de {year}: noche de ceili {nights}, récord {best}, {clover}, "
-"{luck_words}."
-
-msgid ""
-"A four-leaf clover hides in the third or fourth tune, once a night, on one "
-"of the calls. Dance that step to find it."
-msgstr ""
-"Un trébol de cuatro hojas se esconde en la tercera o cuarta melodía, una "
-"vez por noche, en una de las llamadas. Baila ese paso para encontrarlo."
-
-msgid ""
-"The four-leaf clover has been out once tonight already, so tonight's dances "
-"have shamrocks only."
-msgstr ""
-"El trébol de cuatro hojas ya salió una vez esta noche, así que los bailes "
-"de esta noche solo tienen tréboles normales."
-
-msgid ""
-"Ceili night. The village hall is packed for Saint Patrick's Day, and the "
-"full band is on stage: fiddle, whistle, harp, accordion, bass, and bodhran."
-msgstr ""
-
-msgid ""
-"The band plays a four-tune set dance back to back, with the caller naming "
-"each figure between tunes. Every step is called, and shamrocks hide in "
-"every tune."
-msgstr ""
-
-#. placeholders: {year}
-#. one sentence of a longer line
-msgid "Every set dance you finish updates your keepsake for {year}."
-msgstr ""
-
-#. one sentence of a longer line
-msgid "Press Escape here to go back without dancing."
-msgstr ""
-
-#. placeholders: {clover}, {year}
-#. one sentence of a longer line
-msgid ""
-"{clover} Every set dance you finish updates your keepsake for {year}."
-msgstr ""
-
-#. placeholders: {clover}, {year}
-msgid ""
-"{clover} Every set dance you finish updates your keepsake for {year}. Press "
-"Escape here to go back without dancing."
-msgstr ""
-
-#. placeholders: {join}
-msgid "Three tunes in a row: {join}."
-msgstr "Tres melodías seguidas: {join}."
-
-msgid "Ceili night"
-msgstr "Noche de ceili"
-
-msgid "Set select"
-msgstr "Elegir tanda"
-
-msgid "Pick any set you have unlocked and check your stars on each."
-msgstr ""
-
-msgid "Practice room"
-msgstr "Sala de práctica"
-
-msgid ""
-"Practice any unlocked tune at your own pace. The music holds at each step "
-"until you dance it."
-msgstr ""
-
-msgid ""
-"Check your stars, best scores for every set, total steps danced, and "
-"challenge results."
-msgstr ""
-
-msgid "Keepsakes"
-msgstr "Recuerdos"
-
-msgid ""
-"View your luck points, four-leaf clovers, and keepsakes from each Saint "
-"Patrick's Day ceili."
-msgstr ""
-
-msgid "Spoken call-outs: on. Each call is also spoken aloud."
-msgstr ""
-
-msgid "Spoken call-outs: off. Only the caller announces the steps."
-msgstr ""
-
-msgid ""
-"When on, the game also speaks each step aloud as the caller calls it."
-msgstr ""
-
-msgid ""
-"Preview every call, step, and cue in the game by name, along with the key "
-"for each step."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Take on a daily tune, a weekly set, and a monthly long set, with the same "
-"calls for every player."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on a daily tune, a weekly set, and a monthly long set, with the same "
-"calls for every player. {resets}"
-msgstr ""
-
 #. placeholders: {title}, {stars}
 msgid "{title}, {stars} of 9 stars"
 msgstr "{title}, {stars} de 9 estrellas"
@@ -12337,11 +12087,17 @@ msgstr ""
 msgid " Best {b}."
 msgstr " Récord {b}."
 
+msgid "Set select"
+msgstr "Elegir tanda"
+
 msgid "Up and Down choose a set, Enter dances it, Escape goes back."
 msgstr "Up y Down eligen una tanda, Enter la baila, Escape vuelve."
 
 msgid "Return to the Clover Jig title."
 msgstr "Volver al menú principal de Clover Jig."
+
+msgid "Practice room"
+msgstr "Sala de práctica"
 
 msgid ""
 "Up and Down choose a tune, Enter practises it, Escape goes back. The music "
@@ -12360,6 +12116,9 @@ msgid ""
 msgstr ""
 "Gana una estrella en cada melodía de la tanda {number} para practicar las "
 "melodías de {name}."
+
+msgid "Ceili night"
+msgstr "Noche de ceili"
 
 #. placeholders: {sentence_start2}
 #. one sentence of a longer line
@@ -12712,6 +12471,16 @@ msgstr ""
 msgid " You found the four-leaf clover."
 msgstr " Encontraste el trébol de cuatro hojas."
 
+msgid "danced once"
+msgstr "bailada una vez"
+
+#. placeholders: {n}
+msgid "danced {n} times"
+msgstr "bailada {n} veces"
+
+msgid "four-leaf clover found"
+msgstr "trébol de cuatro hojas encontrado"
+
 msgid "no clover yet"
 msgstr "sin trébol todavía"
 
@@ -12836,6 +12605,237 @@ msgstr "ceili"
 #. placeholders: {number}
 msgid "set {number}"
 msgstr "tanda {number}"
+
+msgid "Clover Jig"
+msgstr "Clover Jig"
+
+msgid ""
+"Step onto the floor at the village ceili and dance jigs and reels on the "
+"beat as the caller shouts each move."
+msgstr ""
+
+#. placeholders: {b}
+msgid "best {b}"
+msgstr "récord {b}"
+
+msgid "not danced yet"
+msgstr "sin bailar todavía"
+
+#. placeholders: {title}, {best}, {stars}
+msgid "{title}: {best}, {stars} of 9 stars."
+msgstr "{title}: {best}, {stars} de 9 estrellas."
+
+#. placeholders: {b}
+msgid " Ceili night: best {b}."
+msgstr " Noche de ceili: récord {b}."
+
+msgid "1 set"
+msgstr "1 tanda"
+
+#. placeholders: {n}
+msgid "{n} sets"
+msgstr "{n} tandas"
+
+#. placeholders: {total_stars}, {open}, {SETS}, {ceili}
+msgid ""
+"Records. Stars: {total_stars} of 36. Sets open: {open} of {SETS}.{ceili}"
+msgstr ""
+"Récords. Estrellas: {total_stars} de 36. Tandas abiertas: {open} de "
+"{SETS}.{ceili}"
+
+#. placeholders: {open}, {SETS}, {ceili}
+#. one sentence of a longer line
+msgid "Sets open: {open} of {SETS}.{ceili}"
+msgstr "Tandas abiertas: {open} de {SETS}.{ceili}"
+
+#. placeholders: {total_stars}
+#. one sentence of a longer line
+msgid "Stars: {total_stars} of 36."
+msgstr "Estrellas: {total_stars} de 36."
+
+#. placeholders: {set_count}, {tunes}, {steps_words}, {spot_on}
+#. one sentence of a longer line
+msgid ""
+"Danced so far: {set_count}, {tunes}, {steps_words} in time, {spot_on} of "
+"them spot on."
+msgstr ""
+"Bailado hasta ahora: {set_count}, {tunes}, {steps_words} a tiempo, "
+"{spot_on} de ellos perfectos."
+
+#. placeholders: {set_count}, {tunes}, {steps_words}, {spot_on}, {steps_words2}, {steps_words3}
+msgid ""
+"Danced so far: {set_count}, {tunes}, {steps_words} in time, {spot_on} of "
+"them spot on. Longest run in time: {steps_words2}. Practice room: "
+"{steps_words3}."
+msgstr ""
+"Bailado hasta ahora: {set_count}, {tunes}, {steps_words} a tiempo, "
+"{spot_on} de ellos perfectos. Racha más larga a tiempo: {steps_words2}. "
+"Sala de práctica: {steps_words3}."
+
+#. placeholders: {steps_words2}
+#. one sentence of a longer line
+msgid "Longest run in time: {steps_words2}."
+msgstr "Racha más larga a tiempo: {steps_words2}."
+
+#. placeholders: {steps_words3}
+#. one sentence of a longer line
+msgid "Practice room: {steps_words3}."
+msgstr "Sala de práctica: {steps_words3}."
+
+msgid "no four-leaf clover yet"
+msgstr "sin trébol de cuatro hojas todavía"
+
+msgid "1 four-leaf clover found"
+msgstr "1 trébol de cuatro hojas encontrado"
+
+#. placeholders: {n}
+msgid "{n} four-leaf clovers found"
+msgstr "{n} tréboles de cuatro hojas encontrados"
+
+msgid "1 shamrock"
+msgstr "1 trébol"
+
+#. placeholders: {n}
+msgid "{n} shamrocks"
+msgstr "{n} tréboles"
+
+#. placeholders: {sentence_start}, {shamrocks}, {sentence_start2}
+msgid ""
+"Keepsakes. {sentence_start}, from {shamrocks} in the tunes. "
+"{sentence_start2}."
+msgstr ""
+"Recuerdos. {sentence_start}, de {shamrocks} en las melodías. "
+"{sentence_start2}."
+
+#. placeholders: {sentence_start}, {shamrocks}
+#. one sentence of a longer line
+msgid "{sentence_start}, from {shamrocks} in the tunes."
+msgstr "{sentence_start}, de {shamrocks} en las melodías."
+
+#. one sentence of a longer line
+msgid "No ceili keepsakes yet."
+msgstr "Aún no hay recuerdos del ceili."
+
+#. placeholders: {countdown}
+msgid ""
+"No ceili keepsakes yet. The village ceili opens on Saint Patrick's Day, "
+"March 17. {countdown}"
+msgstr ""
+"Aún no hay recuerdos del ceili. El ceili del pueblo se abre en San "
+"Patricio, el 17 de marzo. {countdown}"
+
+#. one sentence of a longer line
+msgid "The village ceili opens on Saint Patrick's Day, March 17."
+msgstr "El ceili del pueblo se abre en San Patricio, el 17 de marzo."
+
+msgid "no clover"
+msgstr "sin trébol"
+
+#. placeholders: {year}, {nights}, {best}, {clover}, {luck_words}
+msgid ""
+"Saint Patrick's Day {year}: ceili night {nights}, best {best}, {clover}, "
+"{luck_words}."
+msgstr ""
+"San Patricio de {year}: noche de ceili {nights}, récord {best}, {clover}, "
+"{luck_words}."
+
+msgid ""
+"A four-leaf clover hides in the third or fourth tune, once a night, on one "
+"of the calls. Dance that step to find it."
+msgstr ""
+"Un trébol de cuatro hojas se esconde en la tercera o cuarta melodía, una "
+"vez por noche, en una de las llamadas. Baila ese paso para encontrarlo."
+
+msgid ""
+"The four-leaf clover has been out once tonight already, so tonight's dances "
+"have shamrocks only."
+msgstr ""
+"El trébol de cuatro hojas ya salió una vez esta noche, así que los bailes "
+"de esta noche solo tienen tréboles normales."
+
+msgid ""
+"Ceili night. The village hall is packed for Saint Patrick's Day, and the "
+"full band is on stage: fiddle, whistle, harp, accordion, bass, and bodhran."
+msgstr ""
+
+msgid ""
+"The band plays a four-tune set dance back to back, with the caller naming "
+"each figure between tunes. Every step is called, and shamrocks hide in "
+"every tune."
+msgstr ""
+
+#. placeholders: {year}
+#. one sentence of a longer line
+msgid "Every set dance you finish updates your keepsake for {year}."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Press Escape here to go back without dancing."
+msgstr ""
+
+#. placeholders: {clover}, {year}
+#. one sentence of a longer line
+msgid ""
+"{clover} Every set dance you finish updates your keepsake for {year}."
+msgstr ""
+
+#. placeholders: {clover}, {year}
+msgid ""
+"{clover} Every set dance you finish updates your keepsake for {year}. Press "
+"Escape here to go back without dancing."
+msgstr ""
+
+#. placeholders: {join}
+msgid "Three tunes in a row: {join}."
+msgstr "Tres melodías seguidas: {join}."
+
+msgid "Pick any set you have unlocked and check your stars on each."
+msgstr ""
+
+msgid ""
+"Practice any unlocked tune at your own pace. The music holds at each step "
+"until you dance it."
+msgstr ""
+
+msgid ""
+"Check your stars, best scores for every set, total steps danced, and "
+"challenge results."
+msgstr ""
+
+msgid "Keepsakes"
+msgstr "Recuerdos"
+
+msgid ""
+"View your luck points, four-leaf clovers, and keepsakes from each Saint "
+"Patrick's Day ceili."
+msgstr ""
+
+msgid "Spoken call-outs: on. Each call is also spoken aloud."
+msgstr ""
+
+msgid "Spoken call-outs: off. Only the caller announces the steps."
+msgstr ""
+
+msgid ""
+"When on, the game also speaks each step aloud as the caller calls it."
+msgstr ""
+
+msgid ""
+"Preview every call, step, and cue in the game by name, along with the key "
+"for each step."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Take on a daily tune, a weekly set, and a monthly long set, with the same "
+"calls for every player."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on a daily tune, a weekly set, and a monthly long set, with the same "
+"calls for every player. {resets}"
+msgstr ""
 
 msgid "Spot on."
 msgstr "Perfecto."
@@ -27639,155 +27639,6 @@ msgstr "{n} canciones"
 msgid "Moves: {words}."
 msgstr "Pasos: {words}."
 
-msgid "Graveyard Shuffle"
-msgstr "Graveyard Shuffle"
-
-msgid ""
-"A Halloween special. Lead the monsters' new dance craze: dance each "
-"monster's move on the beat. Play once, even in practice, to keep it all "
-"year."
-msgstr ""
-"Un especial de Halloween. Dirige la nueva moda de baile de los monstruos: "
-"baila el paso de cada monstruo a tiempo. Juega una vez, aunque sea en "
-"práctica, para tenerlo todo el año."
-
-msgid ""
-"The monsters' dance craze, all year: dance each monster's move on the beat. "
-"Doctor Volt's laboratory opens at Halloween."
-msgstr ""
-"La moda de baile de los monstruos, todo el año: baila el paso de cada "
-"monstruo a tiempo. El laboratorio de Doctor Volt abre en Halloween."
-
-msgid ""
-"Graveyard Shuffle is yours to keep. After Halloween, it moves to the Action "
-"games."
-msgstr ""
-"Graveyard Shuffle es tuyo para siempre. Después de Halloween, pasa a los "
-"juegos de Acción."
-
-msgid ""
-"Graveyard Shuffle is yours to keep, in the Action games. Doctor Volt's "
-"laboratory opens at Halloween."
-msgstr ""
-"Graveyard Shuffle es tuyo para siempre, en los juegos de Acción. El "
-"laboratorio de Doctor Volt abre en Halloween."
-
-msgid ""
-"A Halloween special. Lead the monsters' new dance craze: dance each "
-"monster's move on the beat."
-msgstr ""
-"Un especial de Halloween. Dirige la nueva moda de baile de los monstruos: "
-"baila el paso de cada monstruo a tiempo."
-
-msgid ""
-"The Halloween dance is on. The graveyard goes quiet after 1 November."
-msgstr ""
-"El baile de Halloween está en marcha. El cementerio se calla después del 1 "
-"de noviembre."
-
-msgid ""
-"The graveyard dances until the night after Halloween, then it closes for "
-"the year."
-msgstr ""
-"El cementerio baila hasta la noche después de Halloween, luego cierra hasta "
-"el año que viene."
-
-msgid "The Halloween special"
-msgstr "El especial de Halloween"
-
-msgid "1 night"
-msgstr "1 noche"
-
-#. placeholders: {n}
-msgid "{n} nights"
-msgstr "{n} noches"
-
-#. placeholders: {open}, {NIGHTS}
-#. one sentence of a longer line
-msgid "Nights open: {open} of {NIGHTS}."
-msgstr "Noches abiertas: {open} de {NIGHTS}."
-
-#. placeholders: {total_stars}, {open}, {NIGHTS}
-msgid ""
-"Records. Stars: {total_stars} of 36. Nights open: {open} of {NIGHTS}."
-msgstr ""
-"Récords. Estrellas: {total_stars} de 36. Noches abiertas: {open} de "
-"{NIGHTS}."
-
-#. placeholders: {night_count}, {tunes}, {moves_words}, {spot_on}
-#. one sentence of a longer line
-msgid ""
-"Danced so far: {night_count}, {tunes}, {moves_words} in time, {spot_on} of "
-"them spot on."
-msgstr ""
-"Bailado hasta ahora: {night_count}, {tunes}, {moves_words} a tiempo, "
-"{spot_on} de ellos perfectos."
-
-#. placeholders: {night_count}, {tunes}, {moves_words}, {spot_on}, {moves_words2}, {moves_words3}
-msgid ""
-"Danced so far: {night_count}, {tunes}, {moves_words} in time, {spot_on} of "
-"them spot on. Longest streak: {moves_words2}. Practice room: {moves_words3}."
-msgstr ""
-"Bailado hasta ahora: {night_count}, {tunes}, {moves_words} a tiempo, "
-"{spot_on} de ellos perfectos. Racha más larga: {moves_words2}. Sala de "
-"práctica: {moves_words3}."
-
-#. placeholders: {moves_words2}
-#. one sentence of a longer line
-msgid "Longest streak: {moves_words2}."
-msgstr "Racha más larga: {moves_words2}."
-
-#. placeholders: {moves_words3}
-#. one sentence of a longer line
-msgid "Practice room: {moves_words3}."
-msgstr "Sala de práctica: {moves_words3}."
-
-#. placeholders: {join}
-msgid "Three songs in a row: {join}."
-msgstr "Tres canciones seguidas: {join}."
-
-msgid "Night select"
-msgstr "Elegir noche"
-
-msgid "Pick any night you have unlocked and check your stars on each."
-msgstr ""
-
-msgid ""
-"Practice any unlocked song at your own pace. The music holds for each "
-"monster until you dance its move."
-msgstr ""
-
-msgid ""
-"Check your stars, best scores for every night, total moves danced, and "
-"challenge results."
-msgstr ""
-
-msgid "Spoken call-outs: on. Each monster is also named aloud."
-msgstr ""
-
-msgid "Spoken call-outs: off. Monsters are not named aloud."
-msgstr ""
-
-msgid "When on, the game also announces each monster's name as it steps up."
-msgstr ""
-
-msgid ""
-"Preview every monster, move, and cue in the game by name, along with the "
-"key for each move."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Take on a daily song, a weekly haunt, and a monthly long night, with the "
-"same monsters for every player."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on a daily song, a weekly haunt, and a monthly long night, with the "
-"same monsters for every player. {resets}"
-msgstr ""
-
 #. placeholders: {title}
 msgid ""
 "{title} opens only around Halloween, from the 17th of October to the 1st of "
@@ -27799,6 +27650,9 @@ msgstr ""
 msgid "Earn a star on every song of night {number} to open {name}."
 msgstr ""
 "Gana una estrella en cada canción de la noche {number} para abrir {name}."
+
+msgid "Night select"
+msgstr "Elegir noche"
 
 msgid "Up and Down choose a night, Enter dances it, Escape goes back."
 msgstr "Up y Down eligen una noche, Enter la baila, Escape vuelve."
@@ -28038,6 +27892,152 @@ msgstr "La música espera a {lower}, {dance}: {step_key}. {controls}"
 #. placeholders: {number}
 msgid "night {number}"
 msgstr "noche {number}"
+
+msgid "Graveyard Shuffle"
+msgstr "Graveyard Shuffle"
+
+msgid ""
+"A Halloween special. Lead the monsters' new dance craze: dance each "
+"monster's move on the beat. Play once, even in practice, to keep it all "
+"year."
+msgstr ""
+"Un especial de Halloween. Dirige la nueva moda de baile de los monstruos: "
+"baila el paso de cada monstruo a tiempo. Juega una vez, aunque sea en "
+"práctica, para tenerlo todo el año."
+
+msgid ""
+"The monsters' dance craze, all year: dance each monster's move on the beat. "
+"Doctor Volt's laboratory opens at Halloween."
+msgstr ""
+"La moda de baile de los monstruos, todo el año: baila el paso de cada "
+"monstruo a tiempo. El laboratorio de Doctor Volt abre en Halloween."
+
+msgid ""
+"Graveyard Shuffle is yours to keep. After Halloween, it moves to the Action "
+"games."
+msgstr ""
+"Graveyard Shuffle es tuyo para siempre. Después de Halloween, pasa a los "
+"juegos de Acción."
+
+msgid ""
+"Graveyard Shuffle is yours to keep, in the Action games. Doctor Volt's "
+"laboratory opens at Halloween."
+msgstr ""
+"Graveyard Shuffle es tuyo para siempre, en los juegos de Acción. El "
+"laboratorio de Doctor Volt abre en Halloween."
+
+msgid ""
+"A Halloween special. Lead the monsters' new dance craze: dance each "
+"monster's move on the beat."
+msgstr ""
+"Un especial de Halloween. Dirige la nueva moda de baile de los monstruos: "
+"baila el paso de cada monstruo a tiempo."
+
+msgid ""
+"The Halloween dance is on. The graveyard goes quiet after 1 November."
+msgstr ""
+"El baile de Halloween está en marcha. El cementerio se calla después del 1 "
+"de noviembre."
+
+msgid ""
+"The graveyard dances until the night after Halloween, then it closes for "
+"the year."
+msgstr ""
+"El cementerio baila hasta la noche después de Halloween, luego cierra hasta "
+"el año que viene."
+
+msgid "The Halloween special"
+msgstr "El especial de Halloween"
+
+msgid "1 night"
+msgstr "1 noche"
+
+#. placeholders: {n}
+msgid "{n} nights"
+msgstr "{n} noches"
+
+#. placeholders: {open}, {NIGHTS}
+#. one sentence of a longer line
+msgid "Nights open: {open} of {NIGHTS}."
+msgstr "Noches abiertas: {open} de {NIGHTS}."
+
+#. placeholders: {total_stars}, {open}, {NIGHTS}
+msgid ""
+"Records. Stars: {total_stars} of 36. Nights open: {open} of {NIGHTS}."
+msgstr ""
+"Récords. Estrellas: {total_stars} de 36. Noches abiertas: {open} de "
+"{NIGHTS}."
+
+#. placeholders: {night_count}, {tunes}, {moves_words}, {spot_on}
+#. one sentence of a longer line
+msgid ""
+"Danced so far: {night_count}, {tunes}, {moves_words} in time, {spot_on} of "
+"them spot on."
+msgstr ""
+"Bailado hasta ahora: {night_count}, {tunes}, {moves_words} a tiempo, "
+"{spot_on} de ellos perfectos."
+
+#. placeholders: {night_count}, {tunes}, {moves_words}, {spot_on}, {moves_words2}, {moves_words3}
+msgid ""
+"Danced so far: {night_count}, {tunes}, {moves_words} in time, {spot_on} of "
+"them spot on. Longest streak: {moves_words2}. Practice room: {moves_words3}."
+msgstr ""
+"Bailado hasta ahora: {night_count}, {tunes}, {moves_words} a tiempo, "
+"{spot_on} de ellos perfectos. Racha más larga: {moves_words2}. Sala de "
+"práctica: {moves_words3}."
+
+#. placeholders: {moves_words2}
+#. one sentence of a longer line
+msgid "Longest streak: {moves_words2}."
+msgstr "Racha más larga: {moves_words2}."
+
+#. placeholders: {moves_words3}
+#. one sentence of a longer line
+msgid "Practice room: {moves_words3}."
+msgstr "Sala de práctica: {moves_words3}."
+
+#. placeholders: {join}
+msgid "Three songs in a row: {join}."
+msgstr "Tres canciones seguidas: {join}."
+
+msgid "Pick any night you have unlocked and check your stars on each."
+msgstr ""
+
+msgid ""
+"Practice any unlocked song at your own pace. The music holds for each "
+"monster until you dance its move."
+msgstr ""
+
+msgid ""
+"Check your stars, best scores for every night, total moves danced, and "
+"challenge results."
+msgstr ""
+
+msgid "Spoken call-outs: on. Each monster is also named aloud."
+msgstr ""
+
+msgid "Spoken call-outs: off. Monsters are not named aloud."
+msgstr ""
+
+msgid "When on, the game also announces each monster's name as it steps up."
+msgstr ""
+
+msgid ""
+"Preview every monster, move, and cue in the game by name, along with the "
+"key for each move."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Take on a daily song, a weekly haunt, and a monthly long night, with the "
+"same monsters for every player."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on a daily song, a weekly haunt, and a monthly long night, with the "
+"same monsters for every player. {resets}"
+msgstr ""
 
 msgid "Wrong move."
 msgstr "Paso equivocado."
