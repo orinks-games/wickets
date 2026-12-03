@@ -40337,209 +40337,6 @@ msgid ""
 "A band from the next village plays on Larkfield's green after supper today."
 msgstr "今天晚饭后，邻村的乐队会在Larkfield的草地上演奏。"
 
-msgid "larkfield"
-msgstr ""
-
-msgid ""
-"Turn an empty river hamlet into a lively home, farming the fields, raising "
-"buildings and helping every settler achieve their dream."
-msgstr ""
-
-#. placeholders: {STORIES}
-#. one sentence of a longer line
-msgid ""
-"Each settler who sees their dream come true leaves something here: "
-"{STORIES} to find."
-msgstr "每位圆了梦的村民都会在这里留下一样东西：共有{STORIES}样等你发现。"
-
-#. one sentence of a longer line
-msgid "The keepsake shelf is empty."
-msgstr "纪念品架是空的。"
-
-#. placeholders: {STORIES}
-msgid ""
-"The keepsake shelf is empty. Each settler who sees their dream come true "
-"leaves something here: {STORIES} to find."
-msgstr "纪念品架是空的。每位圆了梦的村民都会在这里留下一样东西：共有{STORIES}样等你发现。"
-
-#. placeholders: {kept}, {STORIES}
-msgid "The keepsake shelf: {kept} of {STORIES}."
-msgstr "纪念品架：{kept}，共{STORIES}。"
-
-#. placeholders: {day_of_season}, {name}, {year}
-#. one sentence of a longer line
-msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
-msgstr "你的小村：{year}年{name}第{day_of_season}天。"
-
-#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
-msgid ""
-"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
-"buildings, {n2}, {n3}."
-msgstr "你的小村：{year}年{name}第{day_of_season}天。{n}，8座建筑已建{built}座，{n2}，{n3}。"
-
-#. placeholders: {n}, {built}, {n2}, {n3}
-#. one sentence of a longer line
-msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
-msgstr "{n}，8座建筑已建{built}座，{n2}，{n3}。"
-
-msgid "settler"
-msgstr "村民"
-
-msgid "settlers"
-msgstr "村民"
-
-msgid "keepsake"
-msgstr "纪念品"
-
-msgid "keepsakes"
-msgstr "纪念品"
-
-msgid "festival held"
-msgstr "次节庆"
-
-msgid "festivals held"
-msgstr "次节庆"
-
-msgid "No hamlet yet."
-msgstr "还没有小村。"
-
-msgid "No full years yet."
-msgstr "还没有满一年。"
-
-msgid "1 full year in Larkfield."
-msgstr "在Larkfield满1年了。"
-
-#. placeholders: {n}
-msgid "{n} full years in Larkfield."
-msgstr "在Larkfield满{n}年了。"
-
-#. placeholders: {hamlet}, {years}
-msgid "Records. {hamlet} {years}"
-msgstr "纪录。{hamlet}{years}"
-
-#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
-msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
-msgstr "{PLAY}，{year}年{name}第{day_of_season}天"
-
-msgid "Back to your hamlet. 1 settler lives there."
-msgstr "回到你的小村。村里住着1个村民。"
-
-#. one sentence of a longer line
-msgid "Back to your hamlet."
-msgstr "回到你的小村。"
-
-#. placeholders: {settlers}
-msgid "Back to your hamlet. {settlers} settlers live there."
-msgstr "回到你的小村。村里住着{settlers}个村民。"
-
-#. placeholders: {settlers}
-#. one sentence of a longer line
-msgid "{settlers} settlers live there."
-msgstr "村里住着{settlers}个村民。"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, a new hamlet"
-msgstr "{PLAY}，新建小村"
-
-msgid ""
-"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
-"Your hamlet is saved between visits."
-msgstr ""
-
-msgid ""
-"Your hamlet so far, the years you have kept it, and your challenge results."
-msgstr "你目前的小村、你经营的年数和挑战成绩。"
-
-#. one sentence of a longer line
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal. {resets}"
-msgstr ""
-
-#. placeholders: {kept}, {STORIES}
-msgid "Keepsake shelf, {kept} of {STORIES}"
-msgstr "纪念品架，{kept}，共{STORIES}"
-
-msgid "What each settler left you when their dream came true."
-msgstr "每位村民圆梦时留给你的东西。"
-
-#. placeholders: {name}
-msgid "Pace: {name}"
-msgstr "节奏：{name}"
-
-#. placeholders: {name}
-#. one sentence of a longer line
-msgid "Pace: {name}."
-msgstr "节奏：{name}。"
-
-#. placeholders: {name}, {about}
-msgid "Pace: {name}. {about}"
-msgstr "节奏：{name}。{about}"
-
-msgid ""
-"How often visitors, troubles and storms come to your hamlet. Challenges are "
-"not changed."
-msgstr "来客、麻烦和暴风雨多久来一次你的小村。挑战不受影响。"
-
-#. placeholders: {name}
-msgid "Day length: {name}"
-msgstr "白天长度：{name}"
-
-msgid ""
-"How long a day lasts from the morning to the supper bell. Longer days leave "
-"more time to walk and work."
-msgstr "从清晨到晚饭铃响，一天有多长。白天越长，走动干活的时间越多。"
-
-msgid "Settlers' tune: off"
-msgstr "村民的曲子：关"
-
-msgid "Settlers' tune: on"
-msgstr "村民的曲子：开"
-
-msgid ""
-"When on, every settler plays their instrument from where they are working. "
-"Off, only the birds and the river."
-msgstr "开启时，每位村民都在干活的地方演奏自己的乐器。关闭时，只有鸟声和河水声。"
-
-msgid "Work from along the lane: off"
-msgstr "小路上的干活声：关"
-
-msgid "Work from along the lane: on"
-msgstr "小路上的干活声：开"
-
-msgid ""
-"When on, the sounds of settlers chopping, hammering and fishing play from "
-"wherever they are. Off, only the work where you stand."
-msgstr "开启时，村民砍柴、敲打和钓鱼的声音从他们所在的地方传来。关闭时，只能听到你身边的活计。"
-
-msgid "Start over"
-msgstr "重新开始"
-
-msgid ""
-"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
-"shelf go. Settings and challenge results are kept."
-msgstr "离开你的小村，重新建一个？村民、建筑和纪念品架都会消失。设置和挑战成绩会保留。"
-
-msgid "Started over"
-msgstr "已重新开始"
-
-msgid "Yes, start a new hamlet"
-msgstr "好，重建小村"
-
-msgid "No, keep my hamlet"
-msgstr "不，保留我的小村"
-
-msgid ""
-"Leaves your hamlet for a new, empty one. Settings and challenge results are "
-"kept."
-msgstr "离开你的小村，换一个空的新村。设置和挑战成绩会保留。"
-
 msgid "Sow which seed?"
 msgstr "播哪种种子？"
 
@@ -41294,6 +41091,209 @@ msgstr "小提琴"
 
 msgid "harp"
 msgstr "竖琴"
+
+msgid "larkfield"
+msgstr ""
+
+msgid ""
+"Turn an empty river hamlet into a lively home, farming the fields, raising "
+"buildings and helping every settler achieve their dream."
+msgstr ""
+
+#. placeholders: {STORIES}
+#. one sentence of a longer line
+msgid ""
+"Each settler who sees their dream come true leaves something here: "
+"{STORIES} to find."
+msgstr "每位圆了梦的村民都会在这里留下一样东西：共有{STORIES}样等你发现。"
+
+#. one sentence of a longer line
+msgid "The keepsake shelf is empty."
+msgstr "纪念品架是空的。"
+
+#. placeholders: {STORIES}
+msgid ""
+"The keepsake shelf is empty. Each settler who sees their dream come true "
+"leaves something here: {STORIES} to find."
+msgstr "纪念品架是空的。每位圆了梦的村民都会在这里留下一样东西：共有{STORIES}样等你发现。"
+
+#. placeholders: {kept}, {STORIES}
+msgid "The keepsake shelf: {kept} of {STORIES}."
+msgstr "纪念品架：{kept}，共{STORIES}。"
+
+#. placeholders: {day_of_season}, {name}, {year}
+#. one sentence of a longer line
+msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
+msgstr "你的小村：{year}年{name}第{day_of_season}天。"
+
+#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
+msgid ""
+"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
+"buildings, {n2}, {n3}."
+msgstr "你的小村：{year}年{name}第{day_of_season}天。{n}，8座建筑已建{built}座，{n2}，{n3}。"
+
+#. placeholders: {n}, {built}, {n2}, {n3}
+#. one sentence of a longer line
+msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
+msgstr "{n}，8座建筑已建{built}座，{n2}，{n3}。"
+
+msgid "settler"
+msgstr "村民"
+
+msgid "settlers"
+msgstr "村民"
+
+msgid "keepsake"
+msgstr "纪念品"
+
+msgid "keepsakes"
+msgstr "纪念品"
+
+msgid "festival held"
+msgstr "次节庆"
+
+msgid "festivals held"
+msgstr "次节庆"
+
+msgid "No hamlet yet."
+msgstr "还没有小村。"
+
+msgid "No full years yet."
+msgstr "还没有满一年。"
+
+msgid "1 full year in Larkfield."
+msgstr "在Larkfield满1年了。"
+
+#. placeholders: {n}
+msgid "{n} full years in Larkfield."
+msgstr "在Larkfield满{n}年了。"
+
+#. placeholders: {hamlet}, {years}
+msgid "Records. {hamlet} {years}"
+msgstr "纪录。{hamlet}{years}"
+
+#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
+msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
+msgstr "{PLAY}，{year}年{name}第{day_of_season}天"
+
+msgid "Back to your hamlet. 1 settler lives there."
+msgstr "回到你的小村。村里住着1个村民。"
+
+#. one sentence of a longer line
+msgid "Back to your hamlet."
+msgstr "回到你的小村。"
+
+#. placeholders: {settlers}
+msgid "Back to your hamlet. {settlers} settlers live there."
+msgstr "回到你的小村。村里住着{settlers}个村民。"
+
+#. placeholders: {settlers}
+#. one sentence of a longer line
+msgid "{settlers} settlers live there."
+msgstr "村里住着{settlers}个村民。"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, a new hamlet"
+msgstr "{PLAY}，新建小村"
+
+msgid ""
+"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
+"Your hamlet is saved between visits."
+msgstr ""
+
+msgid ""
+"Your hamlet so far, the years you have kept it, and your challenge results."
+msgstr "你目前的小村、你经营的年数和挑战成绩。"
+
+#. one sentence of a longer line
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal. {resets}"
+msgstr ""
+
+#. placeholders: {kept}, {STORIES}
+msgid "Keepsake shelf, {kept} of {STORIES}"
+msgstr "纪念品架，{kept}，共{STORIES}"
+
+msgid "What each settler left you when their dream came true."
+msgstr "每位村民圆梦时留给你的东西。"
+
+#. placeholders: {name}
+msgid "Pace: {name}"
+msgstr "节奏：{name}"
+
+#. placeholders: {name}
+#. one sentence of a longer line
+msgid "Pace: {name}."
+msgstr "节奏：{name}。"
+
+#. placeholders: {name}, {about}
+msgid "Pace: {name}. {about}"
+msgstr "节奏：{name}。{about}"
+
+msgid ""
+"How often visitors, troubles and storms come to your hamlet. Challenges are "
+"not changed."
+msgstr "来客、麻烦和暴风雨多久来一次你的小村。挑战不受影响。"
+
+#. placeholders: {name}
+msgid "Day length: {name}"
+msgstr "白天长度：{name}"
+
+msgid ""
+"How long a day lasts from the morning to the supper bell. Longer days leave "
+"more time to walk and work."
+msgstr "从清晨到晚饭铃响，一天有多长。白天越长，走动干活的时间越多。"
+
+msgid "Settlers' tune: off"
+msgstr "村民的曲子：关"
+
+msgid "Settlers' tune: on"
+msgstr "村民的曲子：开"
+
+msgid ""
+"When on, every settler plays their instrument from where they are working. "
+"Off, only the birds and the river."
+msgstr "开启时，每位村民都在干活的地方演奏自己的乐器。关闭时，只有鸟声和河水声。"
+
+msgid "Work from along the lane: off"
+msgstr "小路上的干活声：关"
+
+msgid "Work from along the lane: on"
+msgstr "小路上的干活声：开"
+
+msgid ""
+"When on, the sounds of settlers chopping, hammering and fishing play from "
+"wherever they are. Off, only the work where you stand."
+msgstr "开启时，村民砍柴、敲打和钓鱼的声音从他们所在的地方传来。关闭时，只能听到你身边的活计。"
+
+msgid "Start over"
+msgstr "重新开始"
+
+msgid ""
+"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
+"shelf go. Settings and challenge results are kept."
+msgstr "离开你的小村，重新建一个？村民、建筑和纪念品架都会消失。设置和挑战成绩会保留。"
+
+msgid "Started over"
+msgstr "已重新开始"
+
+msgid "Yes, start a new hamlet"
+msgstr "好，重建小村"
+
+msgid "No, keep my hamlet"
+msgstr "不，保留我的小村"
+
+msgid ""
+"Leaves your hamlet for a new, empty one. Settings and challenge results are "
+"kept."
+msgstr "离开你的小村，换一个空的新村。设置和挑战成绩会保留。"
 
 msgid "the gate"
 msgstr "大门"
