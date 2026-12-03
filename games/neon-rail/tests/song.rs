@@ -203,6 +203,38 @@ fn a_hit_cannot_cash_in_nudges_that_good_play_earned() {
 }
 
 #[test]
+fn a_mood_that_holds_after_a_build_still_gets_its_turn() {
+    use neon_rail::music::{Change, Director};
+    let mut run = Run::roguelite(Mode::BlackSky, Loadout::default(), 0, Rng::seeded(2));
+    run.multiplier = 5;
+    let mut director = Director::new(&run);
+    // Good play builds three nudges, short of the turn's gap.
+    let mut nudges = 0;
+    let mut t = 0.0;
+    while nudges < 3 {
+        if (t % 1.0) < 0.1 {
+            run.stats.threaded += 1;
+        }
+        if let Some(Change::Nudge(_)) = director.update(&run, 0.1) {
+            nudges += 1;
+        }
+        t += 0.1;
+        assert!(t < 200.0);
+    }
+    // Then the run turns tense and stays so: the music must not freeze.
+    run.stress = neon_rail::rules::MAX_STRESS;
+    run.hull = run.loadout.max_hull / 3;
+    let mut turned = false;
+    for _ in 0..900 {
+        if let Some(Change::Turn(turn)) = director.update(&run, 0.1) {
+            turned = turn.tension >= 0.5;
+            break;
+        }
+    }
+    assert!(turned, "a held mood turns the song within 90 seconds");
+}
+
+#[test]
 fn the_song_carries_on_into_the_next_sector() {
     use parlor_core::band::Turn;
     let mut h = hearken::Headless::new(Default::default(), Under);

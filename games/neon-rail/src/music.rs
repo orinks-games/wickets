@@ -285,7 +285,7 @@ impl Director {
         // A mood change still on trial holds back even a built-up turn, so
         // a hit cannot cash in nudges that good play earned.
         let confirmed = self.toward >= NUDGES_BEFORE_TURN;
-        let settled = self.pending.is_none() || confirmed;
+        let settled = !held || confirmed;
         if (built || (held && confirmed))
             && settled
             && self.since_turn >= self.gap
@@ -293,7 +293,13 @@ impl Director {
         {
             return Some(Change::Turn(self.turn_now(now)));
         }
-        if (self.moved >= NUDGE_AT || held) && self.since_change >= NUDGE_GAP_S && !built {
+        // Built up, only a held mood still nudges, toward its confirmation;
+        // once confirmed, the turn waits its gap with no more nudges.
+        if (self.moved >= NUDGE_AT || held)
+            && self.since_change >= NUDGE_GAP_S
+            && !confirmed
+            && (!built || held)
+        {
             self.moved = 0.0;
             self.since_change = 0.0;
             self.nudges += 1;
