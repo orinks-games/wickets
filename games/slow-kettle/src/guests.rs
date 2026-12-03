@@ -30,7 +30,7 @@ pub const REGULARS: [Regular; 6] = [
         taste: Taste::Strong,
         joins_after: 0,
         story: [
-            "I walked my old round today, just for the walk. Number 9 still has the dog that used to chase me. He has gone grey, and so have I.",
+            "I walked my old round today, just for the walk. Number 9 still has the dog that used to chase me. He has gone gray, and so have I.",
             "The lady at number 14 kept every postcard her son ever sent. She read me three of them. He writes from the sea.",
             "A woman at the end of Elm Row asked me to carry a letter one more time, by hand, to her sister two streets over. They have not spoken in years.",
             "The sisters had tea together on Sunday. I was invited. I took biscuits, and nobody mentioned the years at all.",
@@ -55,8 +55,8 @@ pub const REGULARS: [Regular; 6] = [
             "The tomato plant has flowers. I talk to it when I get home at dawn. It is a very good listener.",
             "A pigeon has been eyeing my tomato plant. I have named him Gerald. We have come to an agreement.",
             "First tomato. Just one. I ate it on the balcony in my coat at six in the morning, and it was perfect.",
-            "My neighbour saw the plant and asked for seeds. Now there are tomatoes on three balconies.",
-            "The neighbours from all three balconies had a tomato party on the stairs. Gerald came too. I am on day shifts next month, but I will still come here.",
+            "My neighbor saw the plant and asked for seeds. Now there are tomatoes on three balconies.",
+            "The neighbors from all three balconies had a tomato party on the stairs. Gerald came too. I am on day shifts next month, but I will still come here.",
         ],
         after: [
             "Day shifts suit me. I see the sun now, and so does the tomato.",
@@ -72,7 +72,7 @@ pub const REGULARS: [Regular; 6] = [
         taste: Taste::Bright,
         joins_after: 1,
         story: [
-            "Biscuit and I practised scales for an hour. He howled on every high note. I think he was being supportive.",
+            "Biscuit and I practiced scales for an hour. He howled on every high note. I think he was being supportive.",
             "My teacher says I play too carefully. She says to play it like I am telling a friend a secret.",
             "I played in the park for the first time. Four people stopped. One of them was a toddler, who danced.",
             "I have a recital in the spring hall next month. I am terrified. Biscuit is not allowed in.",
@@ -206,7 +206,7 @@ pub const WALK_INS: [WalkIn; 16] = [
         asks: "Something bright to wake me up?",
     },
     WalkIn {
-        who: "A fisherman smelling of the harbour comes in.",
+        who: "A fisherman smelling of the harbor comes in.",
         short: "The fisherman",
         taste: Taste::Smoky,
         asks: "Something smoky and strong.",
@@ -242,10 +242,10 @@ pub const WALK_INS: [WalkIn; 16] = [
         asks: "Something clean and fresh, to clear my head.",
     },
     WalkIn {
-        who: "A traveller with a heavy rucksack comes in.",
-        short: "The traveller",
+        who: "A traveler with a heavy rucksack comes in.",
+        short: "The traveler",
         taste: Taste::Warming,
-        asks: "Something cosy, please. I have walked since dawn.",
+        asks: "Something cozy, please. I have walked since dawn.",
     },
     WalkIn {
         who: "A florist with petals in her hair comes in.",

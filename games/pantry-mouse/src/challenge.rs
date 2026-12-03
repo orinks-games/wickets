@@ -130,7 +130,7 @@ pub fn rule(period: Period) -> String {
             "Five 9 by 9 mazes in a row with the ginger cat and the tabby cat, quicker in each."
         }
         Period::Monthly => {
-            "One 13 by 13 maze with the ginger, tabby and grey cats. Hint does not work here."
+            "One 13 by 13 maze with the ginger, tabby and gray cats. Hint does not work here."
         }
     };
     format!("{what} You have {WHISKERS} whiskers.")

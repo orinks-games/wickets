@@ -170,7 +170,7 @@ pub const TUNES: [Tune; 12] = [
     tune("market-cart", "The Market Cart", Kind::Reel, 106),
     tune("tinkers-purse", "The Tinker's Purse", Kind::Jig, 108),
     tune("fair-day", "The Fair Day", Kind::Reel, 112),
-    tune("harbour-lights", "The Harbour Lights", Kind::Jig, 114),
+    tune("harbour-lights", "The Harbor Lights", Kind::Jig, 114),
     tune("fishermans-lilt", "The Fisherman's Lilt", Kind::Reel, 118),
     tune("salt-spray", "The Salt Spray", Kind::Jig, 124),
 ];
@@ -285,8 +285,8 @@ pub const SETS: [Set; 4] = [
     },
     Set {
         number: 4,
-        name: "the harbour hall",
-        scene: "The big hall by the harbour, the sea outside and the fastest band in the county.",
+        name: "the harbor hall",
+        scene: "The big hall by the harbor, the sea outside and the fastest band in the county.",
         place: Place::Harbour,
         level: Level {
             steps: EVERY_STEP,

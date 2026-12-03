@@ -226,7 +226,7 @@ impl TitleGame for PantryMouse {
                 "Practice pantry",
                 |_s: &mut Title, ctx: &mut Ctx<Parlor>| ctx.push(Play::new(Mode::Practice)),
             )
-            .help("Practise the maze with one slow cat, where getting caught costs no whiskers."),
+            .help("Practice the maze with one slow cat, where getting caught costs no whiskers."),
         )
     }
 

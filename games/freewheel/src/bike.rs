@@ -295,10 +295,10 @@ impl Bike {
                 parlor_core::units::per_hour(31.0)
             ),
             Bike::Mountain => {
-                "Knobbly tyres for cobbles, potholes and rain. Its hop clears curbs.".to_string()
+                "Knobbly tires for cobbles, potholes and rain. Its hop clears curbs.".to_string()
             }
             Bike::Electric => format!(
-                "A motor helps you up to {}. Its hop cannot clear a curb, and potholes flatten its tyres.",
+                "A motor helps you up to {}. Its hop cannot clear a curb, and potholes flatten its tires.",
                 parlor_core::units::per_hour(25.0)
             ),
             Bike::Moped => format!(
@@ -662,8 +662,8 @@ mod tests {
     #[test]
     fn dry_braking_from_8_ms_within_6_m() {
         let d = stopping_distance(&ROAD_BIKE, 8.0, Tyre::Slick25.mu_dry());
-        assert!(d <= 6.0, "stopped in {d} metres");
-        assert!(d > 3.0, "stopped in only {d} metres");
+        assert!(d <= 6.0, "stopped in {d} meters");
+        assert!(d > 3.0, "stopped in only {d} meters");
     }
 
     #[test]

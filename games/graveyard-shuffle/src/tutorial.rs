@@ -1,6 +1,9 @@
 //! The tutorial: the real practice room, where the song waits for each
 //! monster's move.
 
+use std::cell::Cell;
+use std::rc::Rc;
+
 use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
@@ -10,6 +13,11 @@ use crate::ID;
 
 /// Brings up the zombie, the skeleton and the mummy, in that order, first.
 pub const SEED: u64 = 12;
+/// About how long a line takes to say.
+fn speech_secs(text: &str) -> f64 {
+    0.4 + text.chars().count() as f64 / 15.0
+}
+
 /// Steps the lesson asks for while the song waits.
 pub const STEPS: u32 = 4;
 
@@ -73,22 +81,47 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     )
     .teaches(&[ParlorAction::Down, ParlorAction::Up]);
 
-    let mut before = None;
-    let in_time = room.step(
-        "Now dance one in time: hit the next move right on its beat. A small spooky chime means spot on.",
-        move |f: &Floor, _| {
-            let t = f.run.dance.tally();
-            let on_beat = t.hits() - t.waited;
-            let start = *before.get_or_insert(on_beat);
-            if on_beat > start {
-                Some("In time.".to_string())
-            } else {
-                f.run
-                    .finished()
-                    .then(|| "That was the last move.".to_string())
-            }
-        },
+    // The song keeps going from here, as in a real dance. Moves danced
+    // before this step began do not count toward it.
+    let before = Rc::new(Cell::new(None::<(u32, u32)>));
+    let in_time_prompt = "Now dance one in time: hit the next move right on its beat. A small spooky chime means spot on.";
+    let again = format!(
+        "The song is over. No move in time yet. {} starts it again.",
+        sentence_start(&p)
     );
+    let (live_room, at_start) = (room.clone(), Rc::clone(&before));
+    let in_time = room
+        .step_mut(
+            in_time_prompt,
+            move |f: &mut Floor, ctx: &mut Ctx<Parlor>| {
+                let t = f.run.dance.tally();
+                let on_beat = t.hits() - t.waited;
+                let (start, missed) = before.get().unwrap_or((on_beat, t.missed));
+                before.set(Some((start, missed)));
+                if on_beat > start {
+                    return Some("In time.".to_string());
+                }
+                if f.run.finished() {
+                    f.song_again(ctx);
+                    before.set(Some((0, 0)));
+                    ctx.say_queued(again.clone());
+                    return None;
+                }
+                if t.missed > missed {
+                    before.set(Some((start, t.missed)));
+                    ctx.say_queued("Dance the next move right on its beat, after its call.");
+                }
+                None
+            },
+        )
+        .start(move |ctx| {
+            live_room.with_mut(|f| {
+                f.run.dance.practice = false;
+                let t = f.run.dance.tally();
+                at_start.set(Some((t.hits() - t.waited, t.missed)));
+                f.count_in_after(ctx, speech_secs(in_time_prompt));
+            })
+        });
 
     Lesson::new(
         ID,

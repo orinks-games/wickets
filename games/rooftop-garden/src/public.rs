@@ -216,7 +216,7 @@ impl TitleGame for RooftopGarden {
             },
             |_s: &mut Title, ctx: &mut Ctx<Parlor>| ctx.push(menus::SeedShed::new()),
         )
-        .help("Browse every seed and variety you have found, check your keepsakes, and read your neighbours' requests.")]
+        .help("Browse every seed and variety you have found, check your keepsakes, and read your neighbors' requests.")]
     }
 
     fn destructive(&mut self, ctx: &mut Ctx<Parlor>) -> Vec<TitleRow<Self>> {

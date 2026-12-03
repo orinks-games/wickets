@@ -572,7 +572,7 @@ pub fn dist(a: P2, b: P2) -> f64 {
 }
 
 /// Where `to` is from `from`, in words, with north ahead:
-/// "4 metres ahead and to the left", or "right here".
+/// "4 meters ahead and to the left", or "right here".
 pub fn direction_words(from: P2, to: P2) -> String {
     let (dx, dy) = (to.0 - from.0, to.1 - from.1);
     let d = (dx * dx + dy * dy).sqrt();
@@ -609,7 +609,7 @@ pub fn direction_words(from: P2, to: P2) -> String {
     }
 }
 
-/// "1 metre", "4 metres"; "3 feet", "13 feet" with US units.
+/// "1 meter", "4 meters"; "3 feet", "13 feet" with US units.
 pub fn metres(d: f64) -> String {
     parlor_core::units::count(parlor_core::units::from_metres(d).round().max(1.0) as i64)
 }

@@ -403,6 +403,24 @@ impl Floor {
         ctx.say("Here we go. Four beats in.");
     }
 
+    /// Stops the song for `secs`, then counts it back in, so a line said
+    /// now is heard before the next call.
+    pub fn count_in_after(&mut self, ctx: &mut Ctx<Parlor>, secs: f64) {
+        self.run.count_in_after((secs * 1000.0).round() as i64);
+        if self.run.dance.counting_in() {
+            self.hold_parts(ctx);
+        }
+    }
+
+    /// Sets the song up again from the top, waiting for the start key, as
+    /// the tutorial does when its last step ran out of moves.
+    pub fn song_again(&mut self, ctx: &mut Ctx<Parlor>) {
+        self.stop_parts(ctx);
+        self.delayed.clear();
+        self.ending = None;
+        self.run = Run::new(self.run.plans.clone(), false);
+    }
+
     fn hold_parts(&mut self, ctx: &mut Ctx<Parlor>) {
         for s in &self.parts {
             ctx.audio.pause(*s);
@@ -770,7 +788,7 @@ pub fn after_set(n: u32, summary: String, pages: Vec<String>, saved: &SetSaved) 
 /// The results menu after practice.
 pub fn after_practice(i: usize, summary: String, pages: Vec<String>) -> Results {
     Results::new(summary, pages, Back::Title(TITLE_NAME)).again(
-        "Practise again",
+        "Practice again",
         "The same song again, holding for each move.",
         move |ctx| {
             let f = Floor::open(ctx, Mode::Practice(i));

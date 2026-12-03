@@ -227,7 +227,7 @@ impl District {
             District::Riverside => {
                 "Rain on the river road. Wet brakes need more room, and potholes are everywhere."
             }
-            District::OldTown => "Cobbled lanes. Thin tyres crawl, and café doors open often.",
+            District::OldTown => "Cobbled lanes. Thin tires crawl, and café doors open often.",
         }
     }
 
@@ -315,7 +315,7 @@ pub struct CourseInfo {
 }
 
 impl CourseInfo {
-    /// "600 metres from the station to the post office.", in the player's units.
+    /// "600 meters from the station to the post office.", in the player's units.
     pub fn about(&self) -> String {
         let length = parlor_core::units::route(self.length);
         match self.id {

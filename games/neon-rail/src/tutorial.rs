@@ -184,7 +184,7 @@ fn steps(ctx: &mut Ctx<Parlor>, engine: &Shared<Engine>) -> Lesson {
                 ctx.rumble(hearken::rumble::Effect::tap());
                 Reply::done(format!("{line} Clean pass: you met it in its lane"))
             } else {
-                Reply::say(line)
+                Reply::say(format!("{line} Its lane is the left lane."))
             }
         },
     )

@@ -318,7 +318,7 @@ impl TitleGame for Safecracker {
             MenuItem::new("Practice dial", |_s: &mut Title, ctx: &mut Ctx<Parlor>| {
                 ctx.push(Crack::new(Mode::Practice))
             })
-            .help("Endless single wheels with no strikes and no clock, for practising the tumbler."),
+            .help("Endless single wheels with no strikes and no clock, for practicing the tumbler."),
         )
     }
 

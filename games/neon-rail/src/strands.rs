@@ -56,7 +56,7 @@ pub const STRANDS: &[Strand] = &[
                 title: "Where I Stopped",
                 pages: &[
                     "Sable, hunt channel: 3 clean nights through the mixed traffic, and the craft gives up my last cockpit entry. It stops at the partition wall. The Authority will tell you I was caught there.",
-                    "Cockpit log, Sable. Partition wall at 400 metres, and the gate is standing open with no traffic listed for it. I am cutting the engine, because something is coming through anyway and I want to see it.",
+                    "Cockpit log, Sable. Partition wall at 400 meters, and the gate is standing open with no traffic listed for it. I am cutting the engine, because something is coming through anyway and I want to see it.",
                 ],
                 unlock: Unlock::RouteClears(Route::Standard, 3),
             },
@@ -109,7 +109,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Rail Cleared",
                 pages: &[
-                    "Operator Nine, sortie 43: The eastern artery was emptied of traffic for this sortie, at this desk's request. No hauler and no commuter was within 2 kilometres of the core. The Interceptor was flown from this desk, not from the rack.",
+                    "Operator Nine, sortie 43: The eastern artery was emptied of traffic for this sortie, at this desk's request. No hauler and no commuter was within 2 kilometers of the core. The Interceptor was flown from this desk, not from the rack.",
                     "The request for confirmation filed before sortie 42 has still not been answered. Until it is, no round from this desk lands near a carriage of people. The rail was cleared so that nothing on it could be called a mistake.",
                 ],
                 unlock: Unlock::RouteClears(Route::Intercept, 1),
@@ -148,7 +148,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Evening Bulletin",
                 pages: &[
-                    "Eastern weather service, evening bulletin. Gusts from the east at 60 kilometres an hour, rain on the storm rail by midnight. The receiver count on this frequency has shown 0 for 26 weeks.",
+                    "Eastern weather service, evening bulletin. Gusts from the east at 60 kilometers an hour, rain on the storm rail by midnight. The receiver count on this frequency has shown 0 for 26 weeks.",
                     "One skimmer took the storm rail under this station tonight, full speed, no lights. Nothing else has run that rail at night in months. From tonight the bulletin goes out when the skimmer passes.",
                 ],
                 unlock: Unlock::RouteClears(Route::Storm, 1),
@@ -165,7 +165,7 @@ pub const STRANDS: &[Strand] = &[
                 title: "Gate Forecast",
                 pages: &[
                     "Gate forecast, from the eastern weather service, for the skimmer on the storm rail. Pressure on this rail falls hard 40 minutes before the orbital grid stands down, 14 times out of 14. Weather does not keep a schedule, so whatever stands the grid down moves the air on this rail first.",
-                    "Partition gates open while the grid is down, so the pressure drop gives you 40 minutes of warning. Next drop is due in 9 days by my count, and this frequency will call it. The roof light is on, 200 metres east of the second relay, and nothing on any schedule stops there.",
+                    "Partition gates open while the grid is down, so the pressure drop gives you 40 minutes of warning. Next drop is due in 9 days by my count, and this frequency will call it. The roof light is on, 200 meters east of the second relay, and nothing on any schedule stops there.",
                 ],
                 unlock: Unlock::RouteClears(Route::Storm, 6),
             },
@@ -210,7 +210,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Nobody Touched It",
                 pages: &[
-                    "Transit Authority recovery crew, first tag on this craft. Stolen combat skimmer, found 300 metres past a dead gate, nose down in the ballast. Hull torn open on the port side, 3 drone hits, pilot not at the site.",
+                    "Transit Authority recovery crew, first tag on this craft. Stolen combat skimmer, found 300 meters past a dead gate, nose down in the ballast. Hull torn open on the port side, 3 drone hits, pilot not at the site.",
                     "Core intact, housing scorched, warm through the glove. At 31 minutes of a 40 minute crane wait, the dead gate took power and the craft ran. Crew chief: filed as gone from the site, and nobody on this crew touched it.",
                 ],
                 unlock: Unlock::Failures(1),
@@ -288,7 +288,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Same Wall",
                 pages: &[
-                    "10 runs now on a craft nobody handed me, and 2 rail pins swapped tonight. My own route was 14 years on the same 6 stations, parcels and parts. The partition cut it at the wall, and the licence went with it on the same form.",
+                    "10 runs now on a craft nobody handed me, and 2 rail pins swapped tonight. My own route was 14 years on the same 6 stations, parcels and parts. The partition cut it at the wall, and the license went with it on the same form.",
                     "Stealing is the word the Transit Authority uses, and it is the right one. The hangar had stood unlocked since the partition, and the craft inside still had fuel. Its cockpit log keeps the last route before mine, and that route also ends at the partition wall.",
                 ],
                 unlock: Unlock::RunsFinished(10),
@@ -304,7 +304,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Sortie Numbers",
                 pages: &[
-                    "50 drones down, and the hunt channel calls that count an ace. The last licence I held was for parcels. I pulled a shard of the fiftieth from my own plating with pliers, and it carried a sortie number.",
+                    "50 drones down, and the hunt channel calls that count an ace. The last license I held was for parcels. I pulled a shard of the fiftieth from my own plating with pliers, and it carried a sortie number.",
                     "Operator Nine is the mark beside the sortie number, stamped before the drone left its rack. Every hit this craft has taken landed on the core bay and left the cabin alone. 50 drones is 50 sorties somebody wrote up with the target named, then went home for the night.",
                 ],
                 unlock: Unlock::Kills(50),
@@ -313,7 +313,7 @@ pub const STRANDS: &[Strand] = &[
                 title: "Build Number",
                 pages: &[
                     "Build 41 is what the hunt channel calls this craft now. They say it the way they say sleet or a blocked junction, a condition on the rail. The tank was full again this morning, and I have stopped checking the door.",
-                    "Next run is mine to choose, the first choice since the licence went. Nobody has run a skimmer back into the origin depot since the partition, and this one was built there. I am going to see whether a full tank reaches it, and who has been filling the tank.",
+                    "Next run is mine to choose, the first choice since the license went. Nobody has run a skimmer back into the origin depot since the partition, and this one was built there. I am going to see whether a full tank reaches it, and who has been filling the tank.",
                 ],
                 unlock: Unlock::Rank(5),
             },
