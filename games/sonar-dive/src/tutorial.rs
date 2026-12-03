@@ -81,15 +81,30 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sea: Live<DiveScreen>) -> Lesson {
                 format!("Hold {l} or {r} to turn the sub.")
             }
         ),
-        |s: &DiveScreen, ctx| {
-            let turning = ctx.action_held(ParlorAction::Left)
-                || ctx.action_held(ParlorAction::Right)
-                || s.touch_turning();
-            // Ahead means toward the chest from wherever the sub has got to.
-            let d = dive(s)?;
-            let want = (CHEST - d.pos).heading();
-            let off = (wrap(d.heading - want + 180.0) - 180.0).abs();
-            (!turning && off <= NEAR).then(|| "The chest is ahead of you.".to_string())
+        {
+            let mut pings = None;
+            move |s: &DiveScreen, ctx: &mut Ctx<Parlor>| {
+                let turning = ctx.action_held(ParlorAction::Left)
+                    || ctx.action_held(ParlorAction::Right)
+                    || s.touch_turning();
+                // Ahead means toward the chest from wherever the sub has got to.
+                let d = dive(s)?;
+                let want = (CHEST - d.pos).heading();
+                let off = wrap(want - d.heading + 180.0) - 180.0;
+                if !turning && off.abs() <= NEAR {
+                    return Some("The chest is ahead of you.".to_string());
+                }
+                // A ping before the chest is ahead: say which way to turn.
+                let before = pings.replace(d.pings).unwrap_or(d.pings);
+                if d.pings > before && !turning {
+                    ctx.say_queued(if off > 0.0 {
+                        "Not ahead yet. The chest is to your right."
+                    } else {
+                        "Not ahead yet. The chest is to your left."
+                    });
+                }
+                None
+            }
         },
     )
     .teaches(&[ParlorAction::Left, ParlorAction::Right]);

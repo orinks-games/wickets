@@ -1460,7 +1460,7 @@ impl Run {
         }
         match self.progress() {
             Some(p) => second.push(format!("{}, {}.", self.course.mode.label(), way_down(p))),
-            None => second.push(format!("{} metres down the river.", self.metres())),
+            None => second.push(format!("{} meters down the river.", self.metres())),
         }
         if let Some(best) = self.best {
             second.push(format!("Best {best}."));

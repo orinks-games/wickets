@@ -1,5 +1,5 @@
 //! The tutorial: two gifts sorted on the first shift's belt, then one
-//! letter answered at the Wish Desk.
+//! letter answered at the Wish Desk, which ends it.
 
 use hearken::text::sentence_start;
 use hearken::Ctx;
@@ -129,7 +129,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
                 .then(|| "That is the one.".to_string())
         },
     )
-    .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Repeat]);
+    .teaches(&[ParlorAction::Left, ParlorAction::Right, ParlorAction::Repeat])
+    .skip_when(wrapped_one(&desk));
     let wrap = desk
         .step(
             crate::touch::words(
@@ -140,7 +141,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
                 (s.stack().answered() >= 1).then(|| "Wrapped and stamped.".to_string())
             },
         )
-        .teaches(&[ParlorAction::Primary]);
+        .teaches(&[ParlorAction::Primary])
+        .skip_when(wrapped_one(&desk));
 
     let status = desk.step_press(
         format!("{} reports your status. Press it now.", sentence_start(&s)),
@@ -159,9 +161,19 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     .step(brief)
     .step(shake)
     .step(sort)
+    // Wrapping the first letter is the last step, so the tutorial ends on
+    // it: S and H come while the letter is open.
     .step(open)
-    .step(find)
-    .step(wrap)
     .step(status)
     .step(hint)
+    .step(find)
+    .step(wrap)
+}
+
+/// Whether the first letter is already wrapped, as it can be while S and H
+/// are asked for: then nothing is left to find or wrap, and the tutorial
+/// ends.
+fn wrapped_one(desk: &Live<DeskRun>) -> impl FnMut(&mut Ctx<Parlor>) -> bool + 'static {
+    let desk = desk.clone();
+    move |_| desk.with(|s| s.stack().answered() >= 1)
 }

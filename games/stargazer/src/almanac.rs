@@ -128,7 +128,7 @@ impl Shower {
             Shower::Lyrids => "The Lyrids are one of the oldest showers on record. Watchers in China wrote of stars falling like rain from this part of the sky over two and a half thousand years ago.",
             Shower::EtaAquariids => "The Eta Aquariids are crumbs of Halley's Comet, which the Earth passes through every May. They are fast, and best in the hours before dawn.",
             Shower::Perseids if parlor_core::units::us() => "The Perseids are dust from the comet Swift Tuttle, burning up about 60 miles overhead. On warm August nights they are the most watched shower of the year.",
-            Shower::Perseids => "The Perseids are dust from the comet Swift Tuttle, burning up about 100 kilometres overhead. On warm August nights they are the most watched shower of the year.",
+            Shower::Perseids => "The Perseids are dust from the comet Swift Tuttle, burning up about 100 kilometers overhead. On warm August nights they are the most watched shower of the year.",
             Shower::Orionids => "The Orionids are more crumbs of Halley's Comet, met again on the other side of the Earth's orbit. They are swift, and some leave glowing trails.",
             Shower::Leonids => "The Leonids come from the comet Tempel Tuttle. Some years they have fallen as a storm, thousands an hour, as in 1833 and 1966.",
         }

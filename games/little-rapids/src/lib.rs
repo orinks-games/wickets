@@ -97,7 +97,7 @@ pub fn records_pages(ctx: &mut Ctx<Parlor>) -> Vec<String> {
         }
     }
     let endless = match Records::best(ctx, ID, "endless") {
-        Some(m) => format!("The endless river: {m} metres at best."),
+        Some(m) => format!("The endless river: {m} meters at best."),
         None => "The endless river: not sailed yet.".to_string(),
     };
     let challenges: Vec<String> = Period::ALL
@@ -141,7 +141,7 @@ impl TitleGame for LittleRapids {
         let open = p.open_streams().len();
         let endless = if p.endless_open() {
             let best = match Records::best(ctx, ID, "endless") {
-                Some(m) => format!("best {m} metres"),
+                Some(m) => format!("best {m} meters"),
                 None => "not sailed yet".to_string(),
             };
             MenuItem::new(
@@ -256,7 +256,7 @@ impl TitleGame for LittleRapids {
                     p.save(ctx);
                     None
                 },
-                "How close to dead centre a catch must be for a clean catch and double points.",
+                "How close to dead center a catch must be for a clean catch and double points.",
             ),
             pm::settings::toggle(
                 "little_rapids_gentle",

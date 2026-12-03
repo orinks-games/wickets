@@ -2,7 +2,7 @@
 
 ## About the game
 
-Climb onto the rooftops at dusk with Cupid's bow and shoot down paper hearts drifting across the evening sky. Turn to track each target, draw the string, lead the drift, and match hearts of the same colour back to back for sweetheart pair bonuses. Each rooftop gives you a quiver of arrows and a target count to clear, and falling short ends the evening.
+Climb onto the rooftops at dusk with Cupid's bow and shoot down paper hearts drifting across the evening sky. Turn to track each target, draw the string, lead the drift, and match hearts of the same color back to back for sweetheart pair bonuses. Each rooftop gives you a quiver of arrows and a target count to clear, and falling short ends the evening.
 
 ## Aiming
 
@@ -32,15 +32,15 @@ Aim a little ahead of a heart in the direction it is drifting. Your sights cue m
 
 ## Sweetheart pairs on a touch screen
 
-Hearts drift across the sky in pairs of matching colour: red, pink, peach, violet, or white. The second heart of a pair arrives a moment after the first from either side.
+Hearts drift across the sky in pairs of matching color: red, pink, peach, violet, or white. The second heart of a pair arrives a moment after the first from either side.
 
-Hit both hearts of a pair one after the other to score a sweetheart pair for 50 bonus points. A miss, or hitting a different target in between, breaks the pair. Tap, triple tap and the two-finger flick right always name every heart's colour.
+Hit both hearts of a pair one after the other to score a sweetheart pair for 50 bonus points. A miss, or hitting a different target in between, breaks the pair. Tap, triple tap and the two-finger flick right always name every heart's color.
 
 ## Sweetheart pairs
 
-Hearts drift across the sky in pairs of matching colour: red, pink, peach, violet, or white. The second heart of a pair arrives a moment after the first from either side.
+Hearts drift across the sky in pairs of matching color: red, pink, peach, violet, or white. The second heart of a pair arrives a moment after the first from either side.
 
-Hit both hearts of a pair one after the other to score a sweetheart pair for 50 bonus points. A miss, or hitting a different target in between, breaks the pair. S, Tab, and H always name every heart's colour.
+Hit both hearts of a pair one after the other to score a sweetheart pair for 50 bonus points. A miss, or hitting a different target in between, breaks the pair. S, Tab, and H always name every heart's color.
 
 ## Scoring
 

@@ -267,7 +267,7 @@ impl TitleGame for SoftLanding {
                 ctx.push(Descent::new(Mode::Practice))
             })
             .help(format!(
-                "Endless fuel and call-outs every {} when slow, so you can practise landings with nothing at stake.",
+                "Endless fuel and call-outs every {} when slow, so you can practice landings with nothing at stake.",
                 parlor_core::units::count(
                     rules::shown_call_every(rules::PRACTICE_CALL_EVERY, parlor_core::units::us())
                         .into()

@@ -158,14 +158,14 @@ fn every_mode_holds_for_speech_and_runs_at_its_pace() {
 fn the_lander_holds_while_a_call_out_is_spoken() {
     let (mut h, s) = flying(Mode::Moon(1), Pace::Quick);
     for _ in 0..3000 {
-        if h.spoken().iter().any(|l| l.contains(" metres, falling ")) {
+        if h.spoken().iter().any(|l| l.contains(" meters, falling ")) {
             break;
         }
         quiet(&mut h);
         tick(&mut h, &s, DT);
     }
     assert!(
-        h.spoken().iter().any(|l| l.contains(" metres, falling ")),
+        h.spoken().iter().any(|l| l.contains(" meters, falling ")),
         "{:?}",
         h.spoken()
     );
@@ -419,7 +419,7 @@ fn records_and_the_title_name_both_boards() {
     let all = soft_landing::records_pages(&mut h.app.ctx).join(" ");
     assert!(
         all.contains(
-            "softest touchdown 1.2 metres a second, relaxed softest touchdown 0.8 metres a second."
+            "softest touchdown 1.2 meters a second, relaxed softest touchdown 0.8 meters a second."
         ),
         "{all}"
     );

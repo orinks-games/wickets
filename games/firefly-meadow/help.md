@@ -4,13 +4,13 @@
 
 Wander a dusk meadow as fireflies blink all around you. Walk up to a firefly and double tap while it glows to catch it in your jar. When you set your jar free, the fireflies light up the meadow and ring their notes together as a chord.
 
-Nothing can go wrong, and outside challenges there is no clock. Touch and hold whenever you are ready to head home. Distances here are in metres; set Units to US in Settings for feet instead.
+Nothing can go wrong, and outside challenges there is no clock. Touch and hold whenever you are ready to head home. Distances here are in meters; set Units to US in Settings for feet instead.
 
 ## About the game
 
 Wander a dusk meadow as fireflies blink all around you. Walk up to a firefly and press Space while it glows to catch it in your jar. When you set your jar free, the fireflies light up the meadow and ring their notes together as a chord.
 
-Nothing can go wrong, and outside challenges there is no clock. Press Enter whenever you are ready to head home. Distances here are in metres; set Units to US in Settings for feet instead.
+Nothing can go wrong, and outside challenges there is no clock. Press Enter whenever you are ready to head home. Distances here are in meters; set Units to US in Settings for feet instead.
 
 ## Walking the meadow on a touch screen
 
@@ -28,13 +28,13 @@ When you reach an edge of the meadow, you are told which edge it is, such as "th
 
 Every firefly signals each blink from its spot in the meadow, getting closer as you walk toward it. The in-reach cue tells you when a firefly is close enough to catch.
 
-A two-finger flick right gives the direction and distance to the nearest firefly, such as "5 metres ahead and to the left", and marks its spot.
+A two-finger flick right gives the direction and distance to the nearest firefly, such as "5 meters ahead and to the left", and marks its spot.
 
 ## Finding fireflies
 
 Every firefly signals each blink from its spot in the meadow, getting closer as you walk toward it. The in-reach cue tells you when a firefly is close enough to catch.
 
-H gives the direction and distance to the nearest firefly, such as "5 metres ahead and to the left", and marks its spot.
+H gives the direction and distance to the nearest firefly, such as "5 meters ahead and to the left", and marks its spot.
 
 ## Catching a firefly on a touch screen
 
