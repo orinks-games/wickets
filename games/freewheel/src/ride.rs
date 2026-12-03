@@ -80,6 +80,9 @@ pub const DANGER_AHEAD: f64 = 60.0;
 /// A hazard or oncoming car this many seconds away comes first in the
 /// hint, even before a flat tyre.
 pub const URGENT_S: f64 = 2.0;
+/// The longest wait the hint gives in seconds; further off, or with the
+/// rider crawling, it gives the distance.
+pub const HINT_SECS_MAX: f64 = 10.0;
 /// The freewheel's loudness while muffled.
 pub const MUFFLED: f32 = 0.35;
 
@@ -753,9 +756,13 @@ impl Ride {
         if c.metres > 60.0 && !w.hazards[i].warned {
             return None;
         }
+        // Seconds only while they mean something: crawling or stopped,
+        // the count runs to minutes, so the distance is given instead.
         let when = match c.secs {
-            Some(s) => format!("in {}", secs_words(s)),
-            None => format!("{} ahead", metres_words(c.metres)),
+            Some(s) if r.v >= crate::bike::MIN_MOVING && s <= HINT_SECS_MAX => {
+                format!("in {}", secs_words(s))
+            }
+            _ => format!("{} ahead", metres_words(c.metres)),
         };
         let side = self.hazard_side_words(i);
         let away = if h.x() > r.x { "right" } else { "left" };

@@ -480,3 +480,42 @@ fn status_from_the_first_frame_holds_only_for_the_budget() {
     let t = t.expect("the danger never moved");
     assert!(t <= parlor_core::testkit::SPAM_BOUND_S, "{t}");
 }
+
+/// Eats toward the nearest crumb, voice quiet, until the pantry is clear.
+fn clear_pantry(h: &mut Headless<Parlor>, s: &Screen) {
+    s.borrow_mut().run.cats.clear();
+    for _ in 0..2_000 {
+        if s.borrow().run.between() {
+            return;
+        }
+        let way = {
+            let run = &s.borrow().run;
+            let (target, _) = run.nearest_crumbs(1)[0];
+            run.maze.toward(run.mouse, target).expect("a way")
+        };
+        h.press(key_for(way));
+        h.send(InputEvent::key_up(key_for(way)));
+        quiet(h);
+        h.frame(0.05);
+    }
+    panic!("the pantry was never cleared");
+}
+
+#[test]
+fn arrows_in_the_gap_between_pantries_do_not_stretch_it() {
+    let (mut h, s) = open(Mode::Pantry, Pace::Normal);
+    clear_pantry(&mut h, &s);
+    quiet(&mut h);
+    // An arrow every frame, the voice never quiet: each says "Next pantry
+    // opening." The gap still ends in about its own length.
+    let gap = pantry_mouse::rules::NEXT_PANTRY_MS as f64 / 1000.0;
+    let mut t = 0.0;
+    while s.borrow().run.between() {
+        assert!(t < gap + 1.0, "the gap stretched past {t} seconds");
+        h.press(Key::Left);
+        h.send(InputEvent::key_up(Key::Left));
+        h.frame(0.1);
+        t += 0.1;
+    }
+    assert_eq!(s.borrow().run.pantry, 2);
+}

@@ -61473,16 +61473,23 @@ msgstr ""
 #: games/neon-rail/help.md
 msgid ""
 "Spoken call-outs are on by default, so each arrival is named as it appears, "
-"like \"Debris left.\" You can turn Spoken call-outs off in Settings from the "
-"title or the pause menu if you want to fly without them. The hint key "
-"always tells you what is coming next."
+"like \"Debris left.\" A call-out names the lane itself, so \"left\" is always "
+"the left lane. You can turn Spoken call-outs off in Settings from the title "
+"or the pause menu if you want to fly without them. The hint key always "
+"tells you what is coming next."
 msgstr ""
 
 #: games/neon-rail/help.md
 msgid ""
 "Spoken call-outs are on by default, so each arrival is named as it appears, "
-"like \"Debris left.\" You can turn Spoken call-outs off in Settings from the "
-"title or the pause menu if you want to fly without them."
+"like \"Debris left.\" A call-out names the lane itself, so \"left\" is always "
+"the left lane."
+msgstr ""
+
+#: games/neon-rail/help.md
+msgid ""
+"You can turn Spoken call-outs off in Settings from the title or the pause "
+"menu if you want to fly without them."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -61496,9 +61503,7 @@ msgid ""
 msgstr ""
 
 #: games/neon-rail/help.md
-msgid ""
-"You can turn Spoken call-outs off in Settings from the title or the pause "
-"menu if you want to fly without them."
+msgid "A call-out names the lane itself, so \"left\" is always the left lane."
 msgstr ""
 
 #: games/neon-rail/help.md
@@ -102714,27 +102719,6 @@ msgstr ""
 
 #: games/tightrope/src/screens.rs
 msgid "Opening the Tightrope challenge."
-msgstr ""
-
-#. placeholders: {secs}
-#: games/tightrope/src/screens.rs
-msgid " {secs}, par "
-msgstr ""
-
-#. placeholders: {old_score}
-#: games/tightrope/src/screens.rs
-msgid ". Score {old_score}."
-msgstr ""
-
-#. placeholders: {old_score}
-#. one sentence of a longer line
-#: games/tightrope/src/screens.rs
-msgid "Score {old_score}."
-msgstr ""
-
-#. placeholders: {score}
-#: games/tightrope/src/screens.rs
-msgid ". Score {score}."
 msgstr ""
 
 #: games/tightrope/src/screens.rs

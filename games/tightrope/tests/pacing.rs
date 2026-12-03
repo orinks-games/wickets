@@ -540,6 +540,27 @@ fn info_keys_never_improve_a_crossing_time_or_its_par_bonus() {
 }
 
 #[test]
+fn the_status_counts_held_time_as_the_crossing_does() {
+    // Speech holds the wire for 3 seconds before the first step: S then
+    // gives the wire's time with the hold counted, as the arrival does.
+    let (mut h, s) = on_level(Mode::Single(1), still_level(4, None, None), Pace::Quick);
+    for _ in 0..30 {
+        h.app.ctx.say("Step 1 of 4.");
+        tick(&mut h, &s, 0.1);
+    }
+    quiet(&mut h);
+    tick(&mut h, &s, 0.1);
+    let run = s.borrow();
+    let wire = run.run().wire_time();
+    assert!(run.run().held_t >= 2.9, "{}", run.run().held_t);
+    let status = run.run().status();
+    assert!(
+        status.contains(&format!("{} seconds on this wire", wire.round() as u32)),
+        "{status}"
+    );
+}
+
+#[test]
 fn status_from_the_first_frame_holds_only_for_the_budget() {
     // The status key every second from the first frame, the voice never
     // quiet: the danger moves once the information budget is spent.

@@ -50830,15 +50830,21 @@ msgstr ""
 
 msgid ""
 "Spoken call-outs are on by default, so each arrival is named as it appears, "
-"like \"Debris left.\" You can turn Spoken call-outs off in Settings from the "
-"title or the pause menu if you want to fly without them. The hint key "
-"always tells you what is coming next."
+"like \"Debris left.\" A call-out names the lane itself, so \"left\" is always "
+"the left lane. You can turn Spoken call-outs off in Settings from the title "
+"or the pause menu if you want to fly without them. The hint key always "
+"tells you what is coming next."
 msgstr ""
 
 msgid ""
 "Spoken call-outs are on by default, so each arrival is named as it appears, "
-"like \"Debris left.\" You can turn Spoken call-outs off in Settings from the "
-"title or the pause menu if you want to fly without them."
+"like \"Debris left.\" A call-out names the lane itself, so \"left\" is always "
+"the left lane."
+msgstr ""
+
+msgid ""
+"You can turn Spoken call-outs off in Settings from the title or the pause "
+"menu if you want to fly without them."
 msgstr ""
 
 msgid "The hint key always tells you what is coming next."
@@ -50849,9 +50855,7 @@ msgid ""
 "like \"Debris left.\""
 msgstr ""
 
-msgid ""
-"You can turn Spoken call-outs off in Settings from the title or the pause "
-"menu if you want to fly without them."
+msgid "A call-out names the lane itself, so \"left\" is always the left lane."
 msgstr ""
 
 msgid ""
@@ -85538,23 +85542,6 @@ msgstr "Bu haftanın turu"
 msgid "Opening the Tightrope challenge."
 msgstr "Tightrope görevi açılıyor."
 
-#. placeholders: {secs}
-msgid " {secs}, par "
-msgstr ""
-
-#. placeholders: {old_score}
-msgid ". Score {old_score}."
-msgstr ". Puan {old_score}."
-
-#. placeholders: {old_score}
-#. one sentence of a longer line
-msgid "Score {old_score}."
-msgstr "Puan {old_score}."
-
-#. placeholders: {score}
-msgid ". Score {score}."
-msgstr ". Puan {score}."
-
 msgid " Your first relaxed score on this one."
 msgstr " Bunda ilk rahat tempo puanınız."
 
@@ -93727,6 +93714,15 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ". Score {old_score}."
+#~ msgstr ". Puan {old_score}."
+
+#~ msgid "Score {old_score}."
+#~ msgstr "Puan {old_score}."
+
+#~ msgid ". Score {score}."
+#~ msgstr ". Puan {score}."
 
 #~ msgid "Right on the beat scores 3 points."
 #~ msgstr "Tam vuruşta atılan adım 3 puan getirir."
