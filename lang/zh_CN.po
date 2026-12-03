@@ -443,18 +443,6 @@ msgstr "明天是{holiday}。"
 msgid "{holiday} is in {days} days."
 msgstr "还有{days}天就是{holiday}。"
 
-msgid "spring"
-msgstr "春天"
-
-msgid "summer"
-msgstr "夏天"
-
-msgid "autumn"
-msgstr "秋天"
-
-msgid "winter"
-msgstr "冬天"
-
 msgid "Dragon"
 msgstr "龙"
 
@@ -1815,6 +1803,18 @@ msgstr "周"
 
 msgid "month"
 msgstr "月"
+
+msgid "spring"
+msgstr "春天"
+
+msgid "summer"
+msgstr "夏天"
+
+msgid "autumn"
+msgstr "秋天"
+
+msgid "winter"
+msgstr "冬天"
 
 msgid "About the parlor"
 msgstr "关于游艺馆"

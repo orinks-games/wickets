@@ -445,18 +445,6 @@ msgstr "Ngày mai là {holiday}."
 msgid "{holiday} is in {days} days."
 msgstr "Còn {days} ngày nữa là đến {holiday}."
 
-msgid "spring"
-msgstr "mùa xuân"
-
-msgid "summer"
-msgstr "mùa hè"
-
-msgid "autumn"
-msgstr "mùa thu"
-
-msgid "winter"
-msgstr "mùa đông"
-
 msgid "Dragon"
 msgstr "Rồng"
 
@@ -1831,6 +1819,18 @@ msgstr "tuần"
 
 msgid "month"
 msgstr "tháng"
+
+msgid "spring"
+msgstr "mùa xuân"
+
+msgid "summer"
+msgstr "mùa hè"
+
+msgid "autumn"
+msgstr "mùa thu"
+
+msgid "winter"
+msgstr "mùa đông"
 
 msgid "About the parlor"
 msgstr "Về tiệm"
