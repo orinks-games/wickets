@@ -434,11 +434,21 @@ impl WalkScreen {
                         ));
                     }
                 }
-                Ev::Missed { bird, .. } => {
+                Ev::Missed { bird, wrong, .. } => {
                     sound::play(ctx, sound::AGAIN);
                     ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.haptic(Haptic::Warning);
-                    lines.push(self.key_lines(ctx, bird, true));
+                    let mut line = self.key_lines(ctx, bird, true);
+                    // In practice, say which note to change.
+                    if self.walk.practice {
+                        let (n, note) = wrong;
+                        line = line.replacen(
+                            "Not quite.",
+                            &format!("Not quite: note {} is {}.", n + 1, note.word()),
+                            1,
+                        );
+                    }
+                    lines.push(line);
                 }
                 Ev::Busy { bird } => {
                     lines.push(format!(

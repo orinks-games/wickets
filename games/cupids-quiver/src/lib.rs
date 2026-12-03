@@ -365,7 +365,7 @@ impl TitleGame for Cupid {
                 Mode::Practice.name(),
                 |_s: &mut Title, ctx: &mut Ctx<Parlor>| ctx.push(Field::mode(Mode::Practice)),
             )
-            .help("Practise with one slow heart at a time and endless arrows. Nothing is saved, and Escape pauses."),
+            .help("Practice with one slow heart at a time and endless arrows. Nothing is saved, and Escape pauses."),
         )
     }
 

@@ -85,7 +85,7 @@ fn metres(d: f32) -> String {
     parlor_core::units::count(n as i64)
 }
 
-/// A dive's depth: "30 metres", or "100 feet" with US units.
+/// A dive's depth: "30 meters", or "100 feet" with US units.
 pub fn depth(m: f64) -> String {
     parlor_core::units::length_rounded(m, 20.0)
 }

@@ -919,7 +919,7 @@ impl Haunt {
                     sound::play(ctx, sound::DOOR_UNLOCK);
                     self.clue.clear();
                     let follow = if !self.run.practice && self.first("draft") {
-                        " Follow the cold draught."
+                        " Follow the cold draft."
                     } else {
                         ""
                     };
@@ -2034,7 +2034,7 @@ impl State<Parlor> for Haunt {
         };
         let room = self.run.current();
         let now = if room.solved {
-            "This room is solved: follow the cold draught to the open door and walk through it."
+            "This room is solved: follow the cold draft to the open door and walk through it."
                 .to_string()
         } else {
             self.puzzle_prompt(ctx, true)

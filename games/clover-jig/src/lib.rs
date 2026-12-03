@@ -291,7 +291,7 @@ impl TitleGame for CloverJig {
             MenuItem::new("Practice room", |_s: &mut Title, ctx: &mut Ctx<Parlor>| {
                 ctx.push(picker::TuneSelect::new())
             })
-            .help("Practise any unlocked tune at your own pace. The music holds at each step until you dance it."),
+            .help("Practice any unlocked tune at your own pace. The music holds at each step until you dance it."),
         )
     }
 

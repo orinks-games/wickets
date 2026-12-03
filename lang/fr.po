@@ -1604,11 +1604,11 @@ msgstr ""
 msgid "{from_celsius} degrees"
 msgstr ""
 
-msgid "1 metre"
+msgid "1 meter"
 msgstr "1 mètre"
 
 #. placeholders: {n}
-msgid "{n} metres"
+msgid "{n} meters"
 msgstr "{n} {n:mètre|mètres}"
 
 msgid "1 foot"
@@ -1621,14 +1621,14 @@ msgstr "{n} {n:pied|pieds}"
 msgid "feet"
 msgstr "pieds"
 
-msgid "metres"
+msgid "meters"
 msgstr "mètres"
 
-msgid "1 kilometre"
+msgid "1 kilometer"
 msgstr "1 kilomètre"
 
 #. placeholders: {km}
-msgid "{km} kilometres"
+msgid "{km} kilometers"
 msgstr "{km} kilomètres"
 
 msgid "1 mile"
@@ -1641,14 +1641,14 @@ msgstr "{mi} miles"
 msgid "miles an hour"
 msgstr "miles à l'heure"
 
-msgid "kilometres an hour"
+msgid "kilometers an hour"
 msgstr "kilomètres à l'heure"
 
-msgid "1 kilometre an hour"
+msgid "1 kilometer an hour"
 msgstr "1 kilomètre à l'heure"
 
 #. placeholders: {n}
-msgid "{n} kilometres an hour"
+msgid "{n} kilometers an hour"
 msgstr "{n} kilomètres à l'heure"
 
 msgid "1 mile an hour"
@@ -1658,11 +1658,11 @@ msgstr "1 mile à l'heure"
 msgid "{n} miles an hour"
 msgstr "{n} miles à l'heure"
 
-msgid "1 metre a second"
+msgid "1 meter a second"
 msgstr "1 mètre par seconde"
 
 #. placeholders: {n}
-msgid "{n} metres a second"
+msgid "{n} meters a second"
 msgstr "{n} mètres par seconde"
 
 msgid "1 foot a second"
@@ -1672,7 +1672,7 @@ msgstr "1 pied par seconde"
 msgid "{n} feet a second"
 msgstr "{n} pieds par seconde"
 
-msgid "Units: metric. Metres, kilometres and kilometres an hour."
+msgid "Units: metric. Meters, kilometers and kilometers an hour."
 msgstr "Unités : métriques. Mètres, kilomètres et kilomètres à l'heure."
 
 msgid "Units: US. Feet, miles and miles an hour."
@@ -2639,7 +2639,7 @@ msgid ""
 "Sound synthesis powered by Klang. Parts of genny, the procedural sound "
 "generator that made the game's sounds, are derived from the Klang "
 "procedural sound library, Copyright 2025 Chris Nash, under the Klang Open "
-"License 1.0. That licence is the Apache License 2.0 with an attribution "
+"License 1.0. That license is the Apache License 2.0 with an attribution "
 "requirement."
 msgstr ""
 
@@ -2653,7 +2653,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"That licence is the Apache License 2.0 with an attribution requirement."
+"That license is the Apache License 2.0 with an attribution requirement."
 msgstr ""
 "Cette licence est l'Apache License 2.0 avec une obligation d'attribution."
 
@@ -8876,7 +8876,7 @@ msgstr ""
 "chaque phrase chantée deux ou trois fois, comme pour être sûre que tu l'as "
 "entendue"
 
-msgid "A song thrush cracks snail shells open on a favourite stone."
+msgid "A song thrush cracks snail shells open on a favorite stone."
 msgstr ""
 "La grive musicienne casse les coquilles d'escargot sur sa pierre préférée."
 
@@ -9020,7 +9020,7 @@ msgid "a thin, high seep, then a short, scratchy run"
 msgstr "un tsii fin et aigu, puis une courte suite grinçante"
 
 msgid ""
-"Redwings come from the far north for the winter, travelling in loose, "
+"Redwings come from the far north for the winter, traveling in loose, "
 "chattering flocks."
 msgstr ""
 "Les grives mauvis viennent du grand nord pour l'hiver, en vols lâches et "
@@ -9163,8 +9163,7 @@ msgstr ""
 "trois ou quatre notes claires pour commencer, puis un trille joyeux et "
 "embrouillé"
 
-msgid ""
-"A young song sparrow learns its tunes by listening to its neighbours."
+msgid "A young song sparrow learns its tunes by listening to its neighbors."
 msgstr "Un jeune bruant chanteur apprend ses airs en écoutant ses voisins."
 
 msgid "mourning-dove"
@@ -9353,13 +9352,13 @@ msgstr ""
 msgid "grey-wagtail"
 msgstr ""
 
-msgid "grey wagtail"
+msgid "gray wagtail"
 msgstr "bergeronnette des ruisseaux"
 
 msgid "a sharp, metallic call, two notes quick together"
 msgstr "un cri sec et métallique, deux notes rapides ensemble"
 
-msgid "A grey wagtail bobs its long tail all the time, from rock to rock."
+msgid "A gray wagtail bobs its long tail all the time, from rock to rock."
 msgstr ""
 "La bergeronnette des ruisseaux hoche sans cesse sa longue queue, de rocher "
 "en rocher."
@@ -9607,7 +9606,7 @@ msgstr "un martin-pêcheur"
 msgid "a dipper"
 msgstr "un cincle"
 
-msgid "a grey wagtail"
+msgid "a gray wagtail"
 msgstr "une bergeronnette des ruisseaux"
 
 msgid "a sand martin"
@@ -11285,10 +11284,6 @@ msgstr "ton ami {name}"
 msgid "Nearby: {lines}."
 msgstr "Tout près : {lines}."
 
-#. one sentence of a longer line
-msgid "Not quite."
-msgstr "Pas tout à fait."
-
 #. placeholders: {name}
 msgid "Not quite. The {name} sings again."
 msgstr "Pas tout à fait. {name} chante encore."
@@ -11356,6 +11351,13 @@ msgstr "Tous les oiseaux ici sont tes amis. Continue jusqu'à {end_name}."
 #. one sentence of a longer line
 msgid "Walk on to {end_name}."
 msgstr "Continue jusqu'à {end_name}."
+
+msgid "Not quite."
+msgstr "Pas tout à fait."
+
+#. placeholders: {n}, {word}
+msgid "Not quite: note {n} is {word}."
+msgstr ""
 
 #. placeholders: {bird_name}
 #. one sentence of a longer line
@@ -11763,7 +11765,7 @@ msgstr ""
 "entre les temps."
 
 msgid ""
-"Set 4, the harbour hall: every step in the book, paired with the fastest "
+"Set 4, the harbor hall: every step in the book, paired with the fastest "
 "tunes."
 msgstr ""
 
@@ -12343,7 +12345,7 @@ msgid "Practice room"
 msgstr "Salle d'entraînement"
 
 msgid ""
-"Practise any unlocked tune at your own pace. The music holds at each step "
+"Practice any unlocked tune at your own pace. The music holds at each step "
 "until you dance it."
 msgstr ""
 
@@ -12419,7 +12421,7 @@ msgstr "De {title}, {bpm} temps par minute."
 
 #. placeholders: {number}, {name}
 msgid ""
-"Earn a star on every tune of set {number} to practise the tunes of {name}."
+"Earn a star on every tune of set {number} to practice the tunes of {name}."
 msgstr ""
 "Gagne une étoile sur chaque air du set {number} pour t'entraîner sur les "
 "airs de {name}."
@@ -12791,7 +12793,7 @@ msgstr "Set suivant : {title}"
 msgid "The same set again, with new calls."
 msgstr "Le même set à nouveau, avec de nouvelles annonces."
 
-msgid "Practise again"
+msgid "Practice again"
 msgstr "Te réentraîner"
 
 msgid "The same tune again, holding at each step."
@@ -13292,7 +13294,7 @@ msgstr "Le jour de foire"
 msgid "fair-day"
 msgstr ""
 
-msgid "The Harbour Lights"
+msgid "The Harbor Lights"
 msgstr "Les lumières du port"
 
 msgid "harbour-lights"
@@ -13376,11 +13378,11 @@ msgstr ""
 "Jour de foire sur la place, avec des étals tout autour et une foule pour "
 "regarder."
 
-msgid "the harbour hall"
+msgid "the harbor hall"
 msgstr "la salle du port"
 
 msgid ""
-"The big hall by the harbour, the sea outside and the fastest band in the "
+"The big hall by the harbor, the sea outside and the fastest band in the "
 "county."
 msgstr ""
 "La grande salle près du port, la mer dehors et l'orchestre le plus rapide "
@@ -13459,11 +13461,25 @@ msgstr ""
 msgid "{STEPS} steps danced. {live_prompt}"
 msgstr "{STEPS} pas dansés. {live_prompt}"
 
-msgid "Spot on: 3 points."
+#. one sentence of a longer line
+msgid "No spot on yet."
 msgstr ""
 
-msgid "Right on the beat scores 3 points."
-msgstr "Pile sur le temps rapporte 3 points."
+#. one sentence of a longer line
+msgid "The tune is over."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "The tune is over. No spot on yet. {sentence_start} starts it again."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} starts it again."
+msgstr ""
+
+msgid "Spot on: 3 points."
+msgstr ""
 
 msgid "Not spot on yet. Dance each step right on the beat after the call."
 msgstr ""
@@ -13474,9 +13490,9 @@ msgstr ""
 msgid ""
 "Climb onto the rooftops at dusk with Cupid's bow and shoot down paper "
 "hearts drifting across the evening sky. Turn to track each target, draw the "
-"string, lead the drift, and match hearts of the same colour back to back "
-"for sweetheart pair bonuses. Each rooftop gives you a quiver of arrows and "
-"a target count to clear, and falling short ends the evening."
+"string, lead the drift, and match hearts of the same color back to back for "
+"sweetheart pair bonuses. Each rooftop gives you a quiver of arrows and a "
+"target count to clear, and falling short ends the evening."
 msgstr ""
 
 msgid ""
@@ -13486,7 +13502,7 @@ msgstr ""
 
 msgid ""
 "Turn to track each target, draw the string, lead the drift, and match "
-"hearts of the same colour back to back for sweetheart pair bonuses."
+"hearts of the same color back to back for sweetheart pair bonuses."
 msgstr ""
 
 msgid ""
@@ -13623,13 +13639,13 @@ msgid "Sweetheart pairs on a touch screen"
 msgstr ""
 
 msgid ""
-"Hearts drift across the sky in pairs of matching colour: red, pink, peach, "
+"Hearts drift across the sky in pairs of matching color: red, pink, peach, "
 "violet, or white. The second heart of a pair arrives a moment after the "
 "first from either side."
 msgstr ""
 
 msgid ""
-"Hearts drift across the sky in pairs of matching colour: red, pink, peach, "
+"Hearts drift across the sky in pairs of matching color: red, pink, peach, "
 "violet, or white."
 msgstr ""
 
@@ -13642,7 +13658,7 @@ msgid ""
 "Hit both hearts of a pair one after the other to score a sweetheart pair "
 "for 50 bonus points. A miss, or hitting a different target in between, "
 "breaks the pair. Tap, triple tap and the two-finger flick right always name "
-"every heart's colour."
+"every heart's color."
 msgstr ""
 
 msgid ""
@@ -13655,7 +13671,7 @@ msgstr ""
 
 msgid ""
 "Tap, triple tap and the two-finger flick right always name every heart's "
-"colour."
+"color."
 msgstr ""
 
 msgid "Sweetheart pairs"
@@ -13664,10 +13680,10 @@ msgstr "Paires d'amoureux"
 msgid ""
 "Hit both hearts of a pair one after the other to score a sweetheart pair "
 "for 50 bonus points. A miss, or hitting a different target in between, "
-"breaks the pair. S, Tab, and H always name every heart's colour."
+"breaks the pair. S, Tab, and H always name every heart's color."
 msgstr ""
 
-msgid "S, Tab, and H always name every heart's colour."
+msgid "S, Tab, and H always name every heart's color."
 msgstr ""
 
 msgid "Scoring"
@@ -14900,7 +14916,7 @@ msgid "{PLAY}, the rooftops"
 msgstr "{PLAY}, les toits"
 
 msgid ""
-"Practise with one slow heart at a time and endless arrows. Nothing is "
+"Practice with one slow heart at a time and endless arrows. Nothing is "
 "saved, and Escape pauses."
 msgstr ""
 
@@ -14967,7 +14983,7 @@ msgstr ""
 "Plié en un tout petit carré : J'ai écrit ton nom dans le givre de ma "
 "fenêtre."
 
-msgid "In red crayon: You are my favourite person in this whole town."
+msgid "In red crayon: You are my favorite person in this whole town."
 msgstr "Au crayon rouge : Tu es ma personne préférée de toute la ville."
 
 msgid "On the corner of a map: Every road here leads back to you."
@@ -14989,7 +15005,7 @@ msgstr ""
 "Sur une fiche recette : Deux tasses de farine, une de sucre, et tout mon "
 "cœur."
 
-msgid "In shaky letters: I practised saying this for a week. I like you."
+msgid "In shaky letters: I practiced saying this for a week. I like you."
 msgstr ""
 "En lettres tremblantes : J'ai répété ça pendant une semaine. Tu me plais."
 
@@ -15027,7 +15043,7 @@ msgstr ""
 "J'y pense sans arrêt."
 
 msgid ""
-"On a library card: I borrowed your favourite book so I could talk to you."
+"On a library card: I borrowed your favorite book so I could talk to you."
 msgstr ""
 "Sur une carte de bibliothèque : J'ai emprunté ton livre préféré pour "
 "pouvoir te parler."
@@ -15145,7 +15161,7 @@ msgstr "La tour de l'horloge"
 msgid "The great clock ticks behind you, slow and steady."
 msgstr "La grande horloge fait tic-tac derrière toi, lente et régulière."
 
-msgid "The old theatre"
+msgid "The old theater"
 msgstr "Le vieux théâtre"
 
 msgid "Music drifts up through the skylight from the evening show."
@@ -18147,7 +18163,7 @@ msgstr "Pont des Lanternes"
 msgid "Temple Road"
 msgstr "Route du Temple"
 
-msgid "Harbour Front"
+msgid "Harbor Front"
 msgstr "Front du Port"
 
 msgid "Jade Gate"
@@ -18289,7 +18305,7 @@ msgstr ""
 
 msgid ""
 "Nothing can go wrong, and outside challenges there is no clock. Touch and "
-"hold whenever you are ready to head home. Distances here are in metres; set "
+"hold whenever you are ready to head home. Distances here are in meters; set "
 "Units to US in Settings for feet instead."
 msgstr ""
 
@@ -18300,7 +18316,7 @@ msgid "Touch and hold whenever you are ready to head home."
 msgstr ""
 
 msgid ""
-"Distances here are in metres; set Units to US in Settings for feet instead."
+"Distances here are in meters; set Units to US in Settings for feet instead."
 msgstr ""
 
 msgid ""
@@ -18316,7 +18332,7 @@ msgstr ""
 
 msgid ""
 "Nothing can go wrong, and outside challenges there is no clock. Press Enter "
-"whenever you are ready to head home. Distances here are in metres; set "
+"whenever you are ready to head home. Distances here are in meters; set "
 "Units to US in Settings for feet instead."
 msgstr ""
 
@@ -18388,7 +18404,7 @@ msgstr ""
 
 msgid ""
 "A two-finger flick right gives the direction and distance to the nearest "
-"firefly, such as \"5 metres ahead and to the left\", and marks its spot."
+"firefly, such as \"5 meters ahead and to the left\", and marks its spot."
 msgstr ""
 
 msgid "Finding fireflies"
@@ -18396,7 +18412,7 @@ msgstr "Trouver les lucioles"
 
 msgid ""
 "H gives the direction and distance to the nearest firefly, such as \"5 "
-"metres ahead and to the left\", and marks its spot."
+"meters ahead and to the left\", and marks its spot."
 msgstr ""
 
 msgid "Catching a firefly on a touch screen"
@@ -20821,7 +20837,7 @@ msgstr "Colonnes"
 
 msgid ""
 "Each pile starts with face-down cards underneath one face-up card on top. "
-"Piles build down in alternating colours: a black 7 goes on a red 8, and a "
+"Piles build down in alternating colors: a black 7 goes on a red 8, and a "
 "red queen goes on a black king. Only a king can move onto an empty pile."
 msgstr ""
 
@@ -20830,7 +20846,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Piles build down in alternating colours: a black 7 goes on a red 8, and a "
+"Piles build down in alternating colors: a black 7 goes on a red 8, and a "
 "red queen goes on a black king."
 msgstr ""
 
@@ -22768,7 +22784,7 @@ msgstr ""
 
 msgid ""
 "Every ride runs down a single city street. Parked cars line the curb on "
-"your right, with the bike lane beside them. The first metre of the bike "
+"your right, with the bike lane beside them. The first meter of the bike "
 "lane is the door zone, where a parked car door can swing open in front of "
 "you."
 msgstr ""
@@ -22781,23 +22797,23 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The first metre of the bike lane is the door zone, where a parked car door "
+"The first meter of the bike lane is the door zone, where a parked car door "
 "can swing open in front of you."
 msgstr ""
 
 msgid ""
 "A painted line separates the bike lane from the traffic lane, which "
-"stretches out to the centre line. You can steer anywhere between the parked "
-"cars and the centre line, and you cannot cross either edge."
+"stretches out to the center line. You can steer anywhere between the parked "
+"cars and the center line, and you cannot cross either edge."
 msgstr ""
 
 msgid ""
 "A painted line separates the bike lane from the traffic lane, which "
-"stretches out to the centre line."
+"stretches out to the center line."
 msgstr ""
 
 msgid ""
-"You can steer anywhere between the parked cars and the centre line, and you "
+"You can steer anywhere between the parked cars and the center line, and you "
 "cannot cross either edge."
 msgstr ""
 
@@ -22936,7 +22952,7 @@ msgstr ""
 
 msgid ""
 "A pothole's warning speeds up as you close in. Hitting one gives the road "
-"bike or e-bike a flat tyre, slowing you down until you stop and stand still "
+"bike or e-bike a flat tire, slowing you down until you stop and stand still "
 "for 3 seconds to swap the tube. The BMX rolls right through potholes, only "
 "losing a bit of speed."
 msgstr ""
@@ -22945,7 +22961,7 @@ msgid "A pothole's warning speeds up as you close in."
 msgstr ""
 
 msgid ""
-"Hitting one gives the road bike or e-bike a flat tyre, slowing you down "
+"Hitting one gives the road bike or e-bike a flat tire, slowing you down "
 "until you stop and stand still for 3 seconds to swap the tube."
 msgstr ""
 
@@ -23002,8 +23018,8 @@ msgstr "Virages aux carrefours"
 
 msgid ""
 "Each junction turn is called out ahead of time with its distance. Move into "
-"the bike lane for a right turn, or out near the centre line for a left "
-"turn. Either way, slow down to 22 kilometres an hour or less before the "
+"the bike lane for a right turn, or out near the center line for a left "
+"turn. Either way, slow down to 22 kilometers an hour or less before the "
 "junction line, or you will run wide and lose speed."
 msgstr ""
 
@@ -23011,12 +23027,12 @@ msgid "Each junction turn is called out ahead of time with its distance."
 msgstr ""
 
 msgid ""
-"Move into the bike lane for a right turn, or out near the centre line for a "
+"Move into the bike lane for a right turn, or out near the center line for a "
 "left turn."
 msgstr ""
 
 msgid ""
-"Either way, slow down to 22 kilometres an hour or less before the junction "
+"Either way, slow down to 22 kilometers an hour or less before the junction "
 "line, or you will run wide and lose speed."
 msgstr ""
 
@@ -23061,16 +23077,16 @@ msgstr ""
 
 msgid ""
 "Parcels sit along the route, and you grab them by riding over them at 20 "
-"kilometres an hour or less. Go any faster and you sail right past. Shop "
+"kilometers an hour or less. Go any faster and you sail right past. Shop "
 "doorway parcels sit in the door zone and pay 3 dollars, while parcel "
-"lockers on the traffic island by the centre line sit out in traffic and pay "
+"lockers on the traffic island by the center line sit out in traffic and pay "
 "6 dollars. You keep all the cash you pick up, even if you end the ride "
 "early."
 msgstr ""
 
 msgid ""
 "Parcels sit along the route, and you grab them by riding over them at 20 "
-"kilometres an hour or less."
+"kilometers an hour or less."
 msgstr ""
 
 msgid "Go any faster and you sail right past."
@@ -23078,7 +23094,7 @@ msgstr ""
 
 msgid ""
 "Shop doorway parcels sit in the door zone and pay 3 dollars, while parcel "
-"lockers on the traffic island by the centre line sit out in traffic and pay "
+"lockers on the traffic island by the center line sit out in traffic and pay "
 "6 dollars."
 msgstr ""
 
@@ -23128,22 +23144,22 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Drops work like parcels in the endless ride: roll over one at 20 kilometres "
+"Drops work like parcels in the endless ride: roll over one at 20 kilometers "
 "an hour or less to complete it. A shop doorway drop in the door zone adds "
-"14 seconds and pays 3 dollars, while a parcel locker by the centre line "
+"14 seconds and pays 3 dollars, while a parcel locker by the center line "
 "adds 18 seconds and pays 6 dollars. Make a drop within 30 seconds of the "
 "last one for a quick drop bonus of 4 extra seconds. The clock caps at 90 "
 "seconds."
 msgstr ""
 
 msgid ""
-"Drops work like parcels in the endless ride: roll over one at 20 kilometres "
+"Drops work like parcels in the endless ride: roll over one at 20 kilometers "
 "an hour or less to complete it."
 msgstr ""
 
 msgid ""
 "A shop doorway drop in the door zone adds 14 seconds and pays 3 dollars, "
-"while a parcel locker by the centre line adds 18 seconds and pays 6 dollars."
+"while a parcel locker by the center line adds 18 seconds and pays 6 dollars."
 msgstr ""
 
 msgid ""
@@ -23239,28 +23255,28 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The mountain bike rides on knobbly tyres that roll through potholes, hop "
+"The mountain bike rides on knobbly tires that roll through potholes, hop "
 "curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 "
-"kilometres an hour. The moped trades pedals for an engine that reaches 50 "
-"kilometres an hour, though it cannot hop or sprint."
+"kilometers an hour. The moped trades pedals for an engine that reaches 50 "
+"kilometers an hour, though it cannot hop or sprint."
 msgstr ""
 
 msgid ""
-"The mountain bike rides on knobbly tyres that roll through potholes, hop "
+"The mountain bike rides on knobbly tires that roll through potholes, hop "
 "curbs and hold speed over cobbles."
 msgstr ""
 
-msgid "The e-bike adds motor assist up to 25 kilometres an hour."
+msgid "The e-bike adds motor assist up to 25 kilometers an hour."
 msgstr ""
 
 msgid ""
-"The moped trades pedals for an engine that reaches 50 kilometres an hour, "
+"The moped trades pedals for an engine that reaches 50 kilometers an hour, "
 "though it cannot hop or sprint."
 msgstr ""
 
 msgid ""
 "Riverside's wet streets give your brakes less grip, so you need more room "
-"to stop. Old Town's cobbles slow down bikes with thin road tyres."
+"to stop. Old Town's cobbles slow down bikes with thin road tires."
 msgstr ""
 
 msgid ""
@@ -23268,7 +23284,7 @@ msgid ""
 "to stop."
 msgstr ""
 
-msgid "Old Town's cobbles slow down bikes with thin road tyres."
+msgid "Old Town's cobbles slow down bikes with thin road tires."
 msgstr ""
 
 msgid "Status, hint and call-outs on a touch screen"
@@ -23276,21 +23292,21 @@ msgstr ""
 
 msgid ""
 "Tap for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane. Tap a second time soon "
+"oncoming car, a flat tire, then your speed and lane. Tap a second time soon "
 "after for the rest, including what else is ahead, your distance from the "
-"parked cars or centre line, the clock, your stamina, and in the endless "
+"parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
 "press leads with time left and the second gives your drops and cash."
 msgstr ""
 
 msgid ""
 "Tap for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane."
+"oncoming car, a flat tire, then your speed and lane."
 msgstr ""
 
 msgid ""
 "Tap a second time soon after for the rest, including what else is ahead, "
-"your distance from the parked cars or centre line, the clock, your stamina, "
+"your distance from the parked cars or center line, the clock, your stamina, "
 "and in the endless ride your distance, cash and crashes left."
 msgstr ""
 
@@ -23341,21 +23357,21 @@ msgstr "État, indice et annonces"
 
 msgid ""
 "Press S for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane. Press S a second time "
+"oncoming car, a flat tire, then your speed and lane. Press S a second time "
 "right away for the rest, including what else is ahead, your distance from "
-"the parked cars or centre line, the clock, your stamina, and in the endless "
+"the parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
 "press leads with time left and the second gives your drops and cash."
 msgstr ""
 
 msgid ""
 "Press S for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane."
+"oncoming car, a flat tire, then your speed and lane."
 msgstr ""
 
 msgid ""
 "Press S a second time right away for the rest, including what else is "
-"ahead, your distance from the parked cars or centre line, the clock, your "
+"ahead, your distance from the parked cars or center line, the clock, your "
 "stamina, and in the endless ride your distance, cash and crashes left."
 msgstr ""
 
@@ -23536,7 +23552,7 @@ msgid "Job board: timed courier deliveries for cash."
 msgstr ""
 
 msgid ""
-"Free ride: 3 kilometres of Downtown with no clock, ideal for getting a feel "
+"Free ride: 3 kilometers of Downtown with no clock, ideal for getting a feel "
 "for the street."
 msgstr ""
 
@@ -23568,9 +23584,9 @@ msgstr ""
 
 msgid ""
 "Every player rides the exact same challenge courses. Morning run is a new "
-"700 metre course each day, alternating between the road bike and the BMX by "
-"weekday. Rush hour is a new 1200 metre course every Monday in heavy "
-"traffic. Cross-town ride is a new 2200 metre course every month with 3 "
+"700 meter course each day, alternating between the road bike and the BMX by "
+"weekday. Rush hour is a new 1200 meter course every Monday in heavy "
+"traffic. Cross-town ride is a new 2200 meter course every month with 3 "
 "junction turns. Your best ride points count, and finishing a ride keeps "
 "your streak alive. Choosing Leave the challenge from the pause menu does "
 "not count."
@@ -23580,15 +23596,15 @@ msgid "Every player rides the exact same challenge courses."
 msgstr ""
 
 msgid ""
-"Morning run is a new 700 metre course each day, alternating between the "
+"Morning run is a new 700 meter course each day, alternating between the "
 "road bike and the BMX by weekday."
 msgstr ""
 
-msgid "Rush hour is a new 1200 metre course every Monday in heavy traffic."
+msgid "Rush hour is a new 1200 meter course every Monday in heavy traffic."
 msgstr ""
 
 msgid ""
-"Cross-town ride is a new 2200 metre course every month with 3 junction "
+"Cross-town ride is a new 2200 meter course every month with 3 junction "
 "turns."
 msgstr ""
 
@@ -23626,7 +23642,7 @@ msgstr ""
 
 msgid ""
 "Leaf season ride runs from 17 October to the end of November, and stays "
-"locked under Events the rest of the year. It is 1000 metres of autumn "
+"locked under Events the rest of the year. It is 1000 meters of autumn "
 "Downtown, identical all season for every rider, with leaf piles sitting in "
 "the middle of the bike lane. Each pile signals its spot once the hazards "
 "ahead of it are behind you. Ride through a pile for 1000 ride points; leaf "
@@ -23640,7 +23656,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"It is 1000 metres of autumn Downtown, identical all season for every rider, "
+"It is 1000 meters of autumn Downtown, identical all season for every rider, "
 "with leaf piles sitting in the middle of the bike lane."
 msgstr ""
 
@@ -23659,14 +23675,14 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Car-free Sunday opens on the third Sunday of every month with a 1200 metre "
+"Car-free Sunday opens on the third Sunday of every month with a 1200 meter "
 "course seeded from that day's date, shared by every rider, on streets "
 "closed to cars. On other days it stays locked under Events and shows when "
 "it opens next."
 msgstr ""
 
 msgid ""
-"Car-free Sunday opens on the third Sunday of every month with a 1200 metre "
+"Car-free Sunday opens on the third Sunday of every month with a 1200 meter "
 "course seeded from that day's date, shared by every rider, on streets "
 "closed to cars."
 msgstr ""
@@ -23680,7 +23696,7 @@ msgstr "Courses spéciales"
 
 msgid ""
 "Leaf season ride runs from 17 October to the end of November, and stays "
-"locked under Events the rest of the year. It is 1000 metres of autumn "
+"locked under Events the rest of the year. It is 1000 meters of autumn "
 "Downtown, identical all season for every rider, with leaf piles sitting in "
 "the middle of the bike lane. Each pile signals its spot once the hazards "
 "ahead of it are behind you. Ride through a pile for 1000 ride points; leaf "
@@ -23843,7 +23859,7 @@ msgstr ""
 "Vif au départ, il plafonne vers {per_hour}. Son grand saut passe les "
 "trottoirs."
 
-msgid "Knobbly tyres for cobbles, potholes and rain. Its hop clears curbs."
+msgid "Knobbly tires for cobbles, potholes and rain. Its hop clears curbs."
 msgstr ""
 "Des pneus à crampons pour les pavés, les nids-de-poule et la pluie. Son "
 "saut passe les trottoirs."
@@ -23856,13 +23872,13 @@ msgstr "Un moteur t'aide jusqu'à {per_hour}."
 #. placeholders: {per_hour}
 msgid ""
 "A motor helps you up to {per_hour}. Its hop cannot clear a curb, and "
-"potholes flatten its tyres."
+"potholes flatten its tires."
 msgstr ""
 "Un moteur t'aide jusqu'à {per_hour}. Son saut ne passe pas un trottoir, et "
 "les nids-de-poule crèvent ses pneus."
 
 #. one sentence of a longer line
-msgid "Its hop cannot clear a curb, and potholes flatten its tyres."
+msgid "Its hop cannot clear a curb, and potholes flatten its tires."
 msgstr ""
 "Son saut ne passe pas un trottoir, et les nids-de-poule crèvent ses pneus."
 
@@ -23962,7 +23978,7 @@ msgstr ""
 "La pluie sur la route du fleuve. Les freins mouillés ont besoin de plus de "
 "place, et les nids-de-poule sont partout."
 
-msgid "Cobbled lanes. Thin tyres crawl, and café doors open often."
+msgid "Cobbled lanes. Thin tires crawl, and café doors open often."
 msgstr ""
 "Ruelles pavées. Les pneus fins se traînent, et les portes des cafés "
 "s'ouvrent souvent."
@@ -24210,18 +24226,18 @@ msgstr "{m} minutes {secs}"
 msgid "under 1 foot"
 msgstr "moins d'1 pied"
 
-msgid "under half a metre"
+msgid "under half a meter"
 msgstr "moins d'un demi-mètre"
 
-msgid "half a metre"
+msgid "half a meter"
 msgstr "un demi-mètre"
 
 #. placeholders: {h}
-msgid "{h} metres"
+msgid "{h} meters"
 msgstr "{h} mètres"
 
 #. placeholders: {h}
-msgid "{h}.5 metres"
+msgid "{h}.5 meters"
 msgstr "{h},5 mètres"
 
 msgid "freewheel"
@@ -24591,7 +24607,7 @@ msgid "Starting in {secs_words}."
 msgstr "Départ dans {secs_words}."
 
 msgid "Flat tire."
-msgstr ""
+msgstr "Pneu crevé."
 
 #. placeholders: {secs_words}
 msgid "Down, up in {secs_words}"
@@ -24614,7 +24630,7 @@ msgid "traffic lane"
 msgstr "voie de circulation"
 
 #. placeholders: {near_words}
-msgid "{near_words} from the centre line"
+msgid "{near_words} from the center line"
 msgstr "{near_words} de la ligne centrale"
 
 #. placeholders: {speed}
@@ -25053,6 +25069,8 @@ msgstr ""
 #. placeholders: {secs_words}
 msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
 msgstr ""
+"Pneu crevé. Arrête-toi et attends {secs_words} pour changer la chambre à "
+"air."
 
 #. placeholders: {secs_words}
 #. one sentence of a longer line
@@ -25060,7 +25078,7 @@ msgid "Stop and wait {secs_words} to swap the tube."
 msgstr "Arrête-toi et attends {secs_words} pour changer la chambre à air."
 
 msgid "Pothole. Flat tire."
-msgstr ""
+msgstr "Nid-de-poule. Pneu crevé."
 
 msgid "bump"
 msgstr ""
@@ -25188,7 +25206,7 @@ msgstr "Sous {speed_words} pour les virages."
 
 msgid ""
 "Ran wide, wrong side for a left turn. Be in the left of the traffic lane, "
-"near the centre line."
+"near the center line."
 msgstr ""
 "Trop large, mauvais côté pour tourner à gauche. Sois à gauche de la voie de "
 "circulation, près de la ligne centrale."
@@ -25375,7 +25393,7 @@ msgstr ""
 msgid "Edge: parked cars on your right."
 msgstr "Bord : voitures garées à ta droite."
 
-msgid "Edge: centre line on your left."
+msgid "Edge: center line on your left."
 msgstr "Bord : ligne centrale à ta gauche."
 
 msgid "Edge."
@@ -25387,12 +25405,12 @@ msgstr ""
 msgid "Now let go and coast."
 msgstr "Maintenant, lâche et roule en roue libre."
 
+msgid "Faster first."
+msgstr "D'abord plus vite."
+
 #. placeholders: {mid}
 msgid "Now {mid} to brake to a stop."
 msgstr ""
-
-msgid "Faster first."
-msgstr "D'abord plus vite."
 
 #. one sentence of a longer line
 msgid "In the traffic lane."
@@ -25740,7 +25758,7 @@ msgstr "Sois sur la piste cyclable, sous {limit}."
 
 #. placeholders: {limit}
 msgid ""
-"Be in the left of the traffic lane, near the centre line, under {limit}."
+"Be in the left of the traffic lane, near the center line, under {limit}."
 msgstr ""
 "Sois à gauche de la voie de circulation, près de la ligne centrale, sous "
 "{limit}."
@@ -26022,10 +26040,11 @@ msgstr "Course sans fin à {name}"
 
 #. the name or the meaning of a longer line
 msgid "Road bike tires"
-msgstr ""
+msgstr "Pneus du vélo de route"
 
 msgid "Road bike tires: a thin hiss that rises with your speed."
 msgstr ""
+"Pneus du vélo de route : un sifflement fin qui monte avec ta vitesse."
 
 #. the name or the meaning of a longer line
 msgid "a thin hiss that rises with your speed."
@@ -26062,10 +26081,10 @@ msgstr "un ronronnement fin et doux quand tu pédales."
 
 #. the name or the meaning of a longer line
 msgid "BMX tires"
-msgstr ""
+msgstr "Pneus du BMX"
 
 msgid "BMX tires: a chunky buzz that rises with your speed."
-msgstr ""
+msgstr "Pneus du BMX : un bourdonnement épais qui monte avec ta vitesse."
 
 #. the name or the meaning of a longer line
 msgid "a chunky buzz that rises with your speed."
@@ -26097,10 +26116,10 @@ msgstr "un cliquetis épais quand tu pédales."
 
 #. the name or the meaning of a longer line
 msgid "Mountain bike tires"
-msgstr ""
+msgstr "Pneus du VTT"
 
 msgid "Mountain bike tires: a knobbly hum that rises with your speed."
-msgstr ""
+msgstr "Pneus du VTT : un ronflement à crampons qui monte avec ta vitesse."
 
 #. the name or the meaning of a longer line
 msgid "a knobbly hum that rises with your speed."
@@ -26136,10 +26155,11 @@ msgstr "un ronronnement granuleux quand tu pédales."
 
 #. the name or the meaning of a longer line
 msgid "E-bike tires"
-msgstr ""
+msgstr "Pneus du vélo électrique"
 
 msgid "E-bike tires: a soft hiss that rises with your speed."
 msgstr ""
+"Pneus du vélo électrique : un doux sifflement qui monte avec ta vitesse."
 
 #. the name or the meaning of a longer line
 msgid "a soft hiss that rises with your speed."
@@ -26163,24 +26183,25 @@ msgstr "Moteur du vélo électrique"
 
 msgid ""
 "E-bike motor: a high electric whine while you pedal. It fades above 25 "
-"kilometres an hour."
+"kilometers an hour."
 msgstr ""
 "Moteur du vélo électrique : un sifflement électrique aigu quand tu pédales. "
 "Il s'efface au-dessus de 25 kilomètres à l'heure."
 
 #. the name or the meaning of a longer line
 msgid ""
-"a high electric whine while you pedal. It fades above 25 kilometres an hour."
+"a high electric whine while you pedal. It fades above 25 kilometers an hour."
 msgstr ""
 "un sifflement électrique aigu quand tu pédales. Il s'efface au-dessus de 25 "
 "kilomètres à l'heure."
 
 #. the name or the meaning of a longer line
 msgid "Moped tires"
-msgstr ""
+msgstr "Pneus du scooter"
 
 msgid "Moped tires: a low road roar that rises with your speed."
 msgstr ""
+"Pneus du scooter : un grondement grave de route qui monte avec ta vitesse."
 
 #. the name or the meaning of a longer line
 msgid "a low road roar that rises with your speed."
@@ -26305,19 +26326,24 @@ msgstr "Secousse de nid-de-poule"
 
 msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
 msgstr ""
+"Secousse de nid-de-poule : un bruit sourd profond quand un pneu large passe "
+"dans un nid-de-poule."
 
 #. the name or the meaning of a longer line
 msgid "a deep thud as a wide tire drops through a pothole."
 msgstr ""
+"un bruit sourd profond quand un pneu large passe dans un nid-de-poule."
 
 #. the name or the meaning of a longer line
 msgid "Flat tire"
-msgstr ""
+msgstr "Pneu crevé"
 
 msgid ""
 "Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
 msgstr ""
+"Pneu crevé : un pop et un sifflement. Arrête-toi et reste immobile 3 "
+"secondes pour changer la chambre à air."
 
 #. the name or the meaning of a longer line
 msgid ""
@@ -26331,11 +26357,11 @@ msgid "Tube swapped"
 msgstr "Chambre à air changée"
 
 msgid "Tube swapped: a pump and a click. The tire is fixed."
-msgstr ""
+msgstr "Chambre à air changée : une pompe et un clic. Le pneu est réparé."
 
 #. the name or the meaning of a longer line
 msgid "a pump and a click. The tire is fixed."
-msgstr ""
+msgstr "une pompe et un clic. Le pneu est réparé."
 
 #. the name or the meaning of a longer line
 msgid "Curb strike"
@@ -26378,10 +26404,11 @@ msgstr "Trop large"
 
 msgid "Running wide: a long tire skid at a turn taken too fast."
 msgstr ""
+"Trop large : un long dérapage de pneu dans un virage pris trop vite."
 
 #. the name or the meaning of a longer line
 msgid "a long tire skid at a turn taken too fast."
-msgstr ""
+msgstr "un long dérapage de pneu dans un virage pris trop vite."
 
 #. the name or the meaning of a longer line
 msgid "Edge rumble"
@@ -26389,7 +26416,7 @@ msgstr "Grondement de bord"
 
 msgid ""
 "Edge rumble: a low rumble from the edge you are pressed against, the parked "
-"cars or the centre line."
+"cars or the center line."
 msgstr ""
 "Grondement de bord : un grondement grave du bord contre lequel tu es, les "
 "voitures garées ou la ligne centrale."
@@ -26397,7 +26424,7 @@ msgstr ""
 #. the name or the meaning of a longer line
 msgid ""
 "a low rumble from the edge you are pressed against, the parked cars or the "
-"centre line."
+"center line."
 msgstr ""
 "un grondement grave du bord contre lequel tu es, les voitures garées ou la "
 "ligne centrale."
@@ -27868,7 +27895,7 @@ msgid "Pick any night you have unlocked and check your stars on each."
 msgstr ""
 
 msgid ""
-"Practise any unlocked song at your own pace. The music holds for each "
+"Practice any unlocked song at your own pace. The music holds for each "
 "monster until you dance its move."
 msgstr ""
 
@@ -27934,7 +27961,7 @@ msgstr "Tiré de {title_in_sentence}, {bpm} battements par minute."
 
 #. placeholders: {number}, {name}
 msgid ""
-"Earn a star on every song of night {number} to practise the songs of {name}."
+"Earn a star on every song of night {number} to practice the songs of {name}."
 msgstr ""
 "Gagne une étoile sur chaque morceau de la nuit {number} pour travailler les "
 "morceaux de {name}."
@@ -28539,11 +28566,24 @@ msgid ""
 "chime means spot on."
 msgstr ""
 
+#. one sentence of a longer line
+msgid "No move in time yet."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "The song is over."
+msgstr ""
+
+#. placeholders: {sentence_start}
+msgid ""
+"The song is over. No move in time yet. {sentence_start} starts it again."
+msgstr ""
+
 msgid "In time."
 msgstr "En rythme."
 
-msgid "That was the last move."
-msgstr "C'était le dernier pas."
+msgid "Dance the next move right on its beat, after its call."
+msgstr ""
 
 msgid ""
 "Doctor Volt's monster has sparked a midnight dance craze, and you are "
@@ -29189,7 +29229,7 @@ msgstr "Tarte aux noix de pécan, au four : tourne la plaque, puis sors-la."
 
 msgid ""
 "Each year a different relative visits and asks for one of those five "
-"dishes, named in the intro. That favourite dish scores double, counting its "
+"dishes, named in the intro. That favorite dish scores double, counting its "
 "quality twice in your points."
 msgstr ""
 
@@ -29199,8 +29239,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"That favourite dish scores double, counting its quality twice in your "
-"points."
+"That favorite dish scores double, counting its quality twice in your points."
 msgstr ""
 
 msgid ""
@@ -29210,13 +29249,13 @@ msgstr ""
 
 msgid ""
 "Once you serve the dinner, it is saved as that year's keepsake with your "
-"best points, most stars and how well you cooked the favourite. You can "
+"best points, most stars and how well you cooked the favorite. You can "
 "browse every year's keepsake in Records."
 msgstr ""
 
 msgid ""
 "Once you serve the dinner, it is saved as that year's keepsake with your "
-"best points, most stars and how well you cooked the favourite."
+"best points, most stars and how well you cooked the favorite."
 msgstr ""
 
 msgid "You can browse every year's keepsake in Records."
@@ -34026,7 +34065,7 @@ msgstr "{penalty_words} de perdu."
 msgid "draft"
 msgstr ""
 
-msgid " Follow the cold draught."
+msgid " Follow the cold draft."
 msgstr " Suis le courant d'air froid."
 
 #. placeholders: {prompt_door}, {follow}
@@ -34752,7 +34791,7 @@ msgstr ""
 "qu'il soit passé. "
 
 msgid ""
-"This room is solved: follow the cold draught to the open door and walk "
+"This room is solved: follow the cold draft to the open door and walk "
 "through it."
 msgstr ""
 "Cette pièce est résolue : suis le courant d'air froid jusqu'à la porte "
@@ -35322,7 +35361,7 @@ msgstr "le vestibule"
 msgid "the dining hall"
 msgstr "la salle à manger"
 
-msgid "the parlour"
+msgid "the parlor"
 msgstr "le petit salon"
 
 msgid "the cloakroom"
@@ -35878,10 +35917,10 @@ msgid "the room is solved and its exit door unlocks."
 msgstr "la pièce est résolue et sa porte de sortie se déverrouille."
 
 #. the name or the meaning of a longer line
-msgid "Cold draught"
+msgid "Cold draft"
 msgstr "Courant d'air froid"
 
-msgid "Cold draught: an open exit door. Follow it to leave the room."
+msgid "Cold draft: an open exit door. Follow it to leave the room."
 msgstr ""
 "Courant d'air froid : une porte de sortie ouverte. Suis-le pour quitter la "
 "pièce."
@@ -36445,7 +36484,7 @@ msgstr ""
 msgid "named thing"
 msgstr ""
 
-msgid "Follow the cold draught to the open door, and walk through it."
+msgid "Follow the cold draft to the open door, and walk through it."
 msgstr "Suis le courant d'air froid jusqu'à la porte ouverte, et passe-la."
 
 #. one sentence of a longer line
@@ -37571,36 +37610,36 @@ msgid ""
 "bearings from the doorway, but you cannot walk down the hall."
 msgstr ""
 
-msgid "Draughts"
+msgid "Drafts"
 msgstr "Courants d'air"
 
 msgid ""
-"Every 4 lamps you light, a draught sweeps through a doorway and blows a "
-"lamp out somewhere in the hall. The game tells you where that lamp is from "
-"your step. The evening round has 1 draught, and the challenges have 1 to 3."
+"Every 4 lamps you light, a draft sweeps through a doorway and blows a lamp "
+"out somewhere in the hall. The game tells you where that lamp is from your "
+"step. The evening round has 1 draft, and the challenges have 1 to 3."
 msgstr ""
 
 msgid ""
-"Every 4 lamps you light, a draught sweeps through a doorway and blows a "
-"lamp out somewhere in the hall."
+"Every 4 lamps you light, a draft sweeps through a doorway and blows a lamp "
+"out somewhere in the hall."
 msgstr ""
 
 msgid "The game tells you where that lamp is from your step."
 msgstr ""
 
-msgid "The evening round has 1 draught, and the challenges have 1 to 3."
+msgid "The evening round has 1 draft, and the challenges have 1 to 3."
 msgstr "La tournée du soir a 1 courant d'air, et les défis en ont 1 à 3."
 
 msgid ""
 "Every lamp you light scores 10 points, including any lamp blown out by a "
-"draught. If you light the whole hall on your first taper, every second left "
+"draft. If you light the whole hall on your first taper, every second left "
 "on it adds 1 bonus point. Records tracks your best score, your fastest "
 "hall, total lamps lit and your challenge results."
 msgstr ""
 
 msgid ""
 "Every lamp you light scores 10 points, including any lamp blown out by a "
-"draught."
+"draft."
 msgstr ""
 
 msgid ""
@@ -37623,17 +37662,17 @@ msgstr ""
 
 msgid ""
 "Every player gets the exact same hall for each challenge period, with the "
-"same lamps and draughts."
+"same lamps and drafts."
 msgstr ""
 
 msgid ""
 "Tonight's hall, the daily challenge: 16 steps, 8 lamps out, a taper of 1 "
-"minute 40 seconds and 1 draught. A new hall arrives every day."
+"minute 40 seconds and 1 draft. A new hall arrives every day."
 msgstr ""
 
 msgid ""
 "Tonight's hall, the daily challenge: 16 steps, 8 lamps out, a taper of 1 "
-"minute 40 seconds and 1 draught."
+"minute 40 seconds and 1 draft."
 msgstr ""
 
 msgid "A new hall arrives every day."
@@ -37641,12 +37680,12 @@ msgstr ""
 
 msgid ""
 "The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 "
-"minutes 30 seconds and 2 draughts. A new hall arrives every Monday."
+"minutes 30 seconds and 2 drafts. A new hall arrives every Monday."
 msgstr ""
 
 msgid ""
 "The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 "
-"minutes 30 seconds and 2 draughts."
+"minutes 30 seconds and 2 drafts."
 msgstr ""
 
 msgid "A new hall arrives every Monday."
@@ -37654,13 +37693,13 @@ msgstr ""
 
 msgid ""
 "The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper "
-"of 3 minutes 30 seconds and 3 draughts. A new hall arrives on the first of "
+"of 3 minutes 30 seconds and 3 drafts. A new hall arrives on the first of "
 "every month."
 msgstr ""
 
 msgid ""
 "The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper "
-"of 3 minutes 30 seconds and 3 draughts."
+"of 3 minutes 30 seconds and 3 drafts."
 msgstr ""
 
 msgid "A new hall arrives on the first of every month."
@@ -37778,11 +37817,11 @@ msgstr "La grande galerie"
 msgid "{lamps_words} out along {length} steps"
 msgstr "{lamps_words} éteintes sur {length} pas"
 
-msgid " One draught blows a lamp out on the way."
+msgid " One draft blows a lamp out on the way."
 msgstr " Un courant d'air éteint une lampe en chemin."
 
 #. placeholders: {n}
-msgid " {n} draughts blow lamps out on the way."
+msgid " {n} drafts blow lamps out on the way."
 msgstr " {n} courants d'air éteignent des lampes en chemin."
 
 #. placeholders: {steps}, {lamps}
@@ -38076,11 +38115,11 @@ msgid " {out} to go."
 msgstr " Encore {out}."
 
 #. one sentence of a longer line
-msgid "A draught."
+msgid "A draft."
 msgstr "Un courant d'air."
 
 #. placeholders: {where_words}, {count}
-msgid "A draught. A lamp went out, {where_words}.{count}"
+msgid "A draft. A lamp went out, {where_words}.{count}"
 msgstr "Un courant d'air. Une lampe s'est éteinte, {where_words}.{count}"
 
 #. placeholders: {where_words}, {count}
@@ -38255,7 +38294,7 @@ msgid "Lamp out"
 msgstr "Lampe éteinte"
 
 msgid ""
-"Lamp out: a thin whistle of draught across empty glass. It pulses from the "
+"Lamp out: a thin whistle of draft across empty glass. It pulses from the "
 "wall where a lamp needs lighting, louder as you come near."
 msgstr ""
 "Lampe éteinte : un mince sifflement de courant d'air sur du verre vide. Il "
@@ -38263,8 +38302,8 @@ msgstr ""
 
 #. the name or the meaning of a longer line
 msgid ""
-"a thin whistle of draught across empty glass. It pulses from the wall where "
-"a lamp needs lighting, louder as you come near."
+"a thin whistle of draft across empty glass. It pulses from the wall where a "
+"lamp needs lighting, louder as you come near."
 msgstr ""
 "un mince sifflement de courant d'air sur du verre vide. Il pulse depuis le "
 "mur où une lampe attend, plus fort quand tu approches."
@@ -38409,11 +38448,11 @@ msgstr ""
 "continuer."
 
 #. the name or the meaning of a longer line
-msgid "Draught"
+msgid "Draft"
 msgstr "Courant d'air"
 
 msgid ""
-"Draught: a long gust through a doorway. It blew a lamp out somewhere in the "
+"Draft: a long gust through a doorway. It blew a lamp out somewhere in the "
 "hall."
 msgstr ""
 "Courant d'air : un long souffle par une porte. Il a éteint une lampe "
@@ -40852,7 +40891,7 @@ msgstr "Rêves et souvenirs"
 msgid ""
 "Every settler carries a three-step dream, such as a proper oven or a boat "
 "on the river. Each step calls for something specific: a building, stocked "
-"goods in the larder, enough neighbours, a festival or a cheerful day. "
+"goods in the larder, enough neighbors, a festival or a cheerful day. "
 "Completed steps appear in the bedtime news, and finishing all three earns a "
 "keepsake on your shelf, which you can browse from the title menu."
 msgstr ""
@@ -40864,7 +40903,7 @@ msgstr ""
 
 msgid ""
 "Each step calls for something specific: a building, stocked goods in the "
-"larder, enough neighbours, a festival or a cheerful day."
+"larder, enough neighbors, a festival or a cheerful day."
 msgstr ""
 
 msgid ""
@@ -43355,7 +43394,7 @@ msgstr "soigne les malades"
 msgid "keeping people company"
 msgstr "tient compagnie aux autres"
 
-msgid "practising music"
+msgid "practicing music"
 msgstr "répète sa musique"
 
 msgid "in bed"
@@ -43436,7 +43475,7 @@ msgstr "midi"
 msgid "new in Larkfield"
 msgstr "nouveau à Larkfield"
 
-msgid "a new neighbour"
+msgid "a new neighbor"
 msgstr "un nouveau voisin"
 
 msgid "Less than a day of food."
@@ -47847,14 +47886,14 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Catching something near the dead centre of your boat counts as a clean "
+"Catching something near the dead center of your boat counts as a clean "
 "catch and scores double points. If clean catches feel too strict or too "
 "generous, you can adjust Clean catch width in Settings between Narrow, "
 "Normal, and Wide."
 msgstr ""
 
 msgid ""
-"Catching something near the dead centre of your boat counts as a clean "
+"Catching something near the dead center of your boat counts as a clean "
 "catch and scores double points."
 msgstr ""
 
@@ -48185,7 +48224,7 @@ msgstr ""
 msgid ""
 "The endless river opens as soon as you earn your first star on Garden "
 "brook. It stitches together every stream you have unlocked and grows busier "
-"the farther you travel, scoring your run in metres."
+"the farther you travel, scoring your run in meters."
 msgstr ""
 
 msgid ""
@@ -48194,7 +48233,7 @@ msgstr ""
 
 msgid ""
 "It stitches together every stream you have unlocked and grows busier the "
-"farther you travel, scoring your run in metres."
+"farther you travel, scoring your run in meters."
 msgstr ""
 
 msgid ""
@@ -48270,7 +48309,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Clean catch width: choose Narrow, Normal, or Wide for how close to centre a "
+"Clean catch width: choose Narrow, Normal, or Wide for how close to center a "
 "clean catch must be."
 msgstr ""
 
@@ -48486,7 +48525,7 @@ msgid "{name}: locked."
 msgstr "{name} : verrouillé."
 
 #. placeholders: {m}
-msgid "The endless river: {m} metres at best."
+msgid "The endless river: {m} meters at best."
 msgstr "La rivière sans fin : record de {m} mètres."
 
 msgid "The endless river: not sailed yet."
@@ -48530,7 +48569,7 @@ msgstr ""
 "l'étagère : {trinkets} sur {TRINKETS}. Rubans : {ribbons} sur {RIBBONS}."
 
 #. placeholders: {m}
-msgid "best {m} metres"
+msgid "best {m} meters"
 msgstr "record {m} mètres"
 
 msgid "not sailed yet"
@@ -48619,7 +48658,7 @@ msgid "Clean catch width: {name}"
 msgstr "Largeur de prise nette : {name}"
 
 msgid ""
-"How close to dead centre a catch must be for a clean catch and double "
+"How close to dead center a catch must be for a clean catch and double "
 "points."
 msgstr ""
 "À quel point une prise doit être pile au centre pour être nette et compter "
@@ -48936,7 +48975,7 @@ msgid "A hard stroke"
 msgstr "Un grand coup de pagaie"
 
 msgid ""
-"A bright ring on top of the note: you caught it dead centre, for double "
+"A bright ring on top of the note: you caught it dead center, for double "
 "points."
 msgstr ""
 "Un tintement vif sur la note : tu l'as attrapé pile au centre, pour des "
@@ -49133,7 +49172,7 @@ msgid "{count} caught."
 msgstr "Tu attrapes {count}."
 
 #. placeholders: {metres}
-msgid "{metres} metres down the river."
+msgid "{metres} meters down the river."
 msgstr "{metres} mètres en aval."
 
 msgid "Riding the current."
@@ -49259,7 +49298,7 @@ msgid "The boat sank."
 msgstr "Le bateau a coulé."
 
 #. placeholders: {metres}
-msgid "The boat sank at {metres} metres."
+msgid "The boat sank at {metres} meters."
 msgstr "Le bateau a coulé à {metres} mètres."
 
 #. placeholders: {best_combo}
@@ -49287,7 +49326,7 @@ msgid " A new best."
 msgstr " Nouveau record."
 
 #. placeholders: {best}
-msgid " Best {best} metres."
+msgid " Best {best} meters."
 msgstr " Record {best} mètres."
 
 #. placeholders: {score}
@@ -49945,13 +49984,13 @@ msgid "The pocket"
 msgstr "La poche"
 
 msgid ""
-"Stand off centre and angle your shot into the pocket beside the head pin, "
+"Stand off center and angle your shot into the pocket beside the head pin, "
 "around board 17 or board 23. Rolling straight into the head pin often "
 "leaves a tough split like the 4, 6, 7 and 10."
 msgstr ""
 
 msgid ""
-"Stand off centre and angle your shot into the pocket beside the head pin, "
+"Stand off center and angle your shot into the pocket beside the head pin, "
 "around board 17 or board 23."
 msgstr ""
 
@@ -50971,15 +51010,15 @@ msgid "none"
 msgstr "none"
 
 #. placeholders: {board}
-msgid "Board {board}, left of centre."
+msgid "Board {board}, left of center."
 msgstr "Latte {board}, à gauche du centre."
 
 #. placeholders: {board}
-msgid "Board {board}, centre."
+msgid "Board {board}, center."
 msgstr "Latte {board}, centre."
 
 #. placeholders: {board}
-msgid "Board {board}, right of centre."
+msgid "Board {board}, right of center."
 msgstr "Latte {board}, à droite du centre."
 
 msgid "aim straight"
@@ -51522,7 +51561,7 @@ msgid "A call-out names the lane itself, so \"left\" is always the left lane."
 msgstr ""
 
 msgid ""
-"Use Sound check from the title to practise recognising each lane position "
+"Use Sound check from the title to practice recognizing each lane position "
 "and gameplay cue."
 msgstr ""
 
@@ -52540,9 +52579,9 @@ msgstr ""
 msgid ""
 "The workshop trades credits and parts for permanent upgrades: a reinforced "
 "frame, spare charges, boost tuning, storm charts, a pickup magnet, and "
-"stress dampers. Higher ranks unlock more gear. Rank 2 opens an armoured "
-"nose to halve blockade damage and long-range sensors to announce repairs "
-"and salvage half a second sooner. Rank 3 opens a capacitor bank for longer "
+"stress dampers. Higher ranks unlock more gear. Rank 2 opens an armored nose "
+"to halve blockade damage and long-range sensors to announce repairs and "
+"salvage half a second sooner. Rank 3 opens a capacitor bank for longer "
 "boost and a heat sink for a faster rail gun. Rank 4 opens a shield emitter "
 "for one shield charge per run. Rank 5 opens a chain governor so hits halve "
 "your multiplier instead of resetting it. Two more parts unlock through the "
@@ -52550,7 +52589,7 @@ msgid ""
 "opens with the signal's first log at rank 4, and the Hunter jammer, "
 "announcing drones and unstable vehicles half a second sooner, opens with "
 "Security's last log. Clear the storm rail in a cold start to get Storm "
-"charts fitted free. Fifty rail gun kills earn the Ace gunner licence."
+"charts fitted free. Fifty rail gun kills earn the Ace gunner license."
 msgstr ""
 
 msgid ""
@@ -52563,7 +52602,7 @@ msgid "Higher ranks unlock more gear."
 msgstr ""
 
 msgid ""
-"Rank 2 opens an armoured nose to halve blockade damage and long-range "
+"Rank 2 opens an armored nose to halve blockade damage and long-range "
 "sensors to announce repairs and salvage half a second sooner."
 msgstr ""
 
@@ -52591,7 +52630,7 @@ msgid ""
 "Clear the storm rail in a cold start to get Storm charts fitted free."
 msgstr ""
 
-msgid "Fifty rail gun kills earn the Ace gunner licence."
+msgid "Fifty rail gun kills earn the Ace gunner license."
 msgstr ""
 "Cinquante destructions au canon à rail donnent la Licence d'as du canon."
 
@@ -53751,7 +53790,7 @@ msgstr "Une charge d'impulsion de ralentissement en plus à chaque partie."
 msgid "override"
 msgstr ""
 
-msgid "Override licence"
+msgid "Override license"
 msgstr "Licence de priorité"
 
 msgid "One more priority override charge on every run."
@@ -53797,7 +53836,7 @@ msgstr "Chaque hausse de stress est un dixième plus faible."
 msgid "nose"
 msgstr ""
 
-msgid "Armoured nose"
+msgid "Armored nose"
 msgstr "Nez blindé"
 
 msgid "Blockade collisions do half damage."
@@ -53969,13 +54008,13 @@ msgstr "Charge de priorité forcée en plus. "
 msgid "Extra slowdown pulse charge. "
 msgstr "Charge d'impulsion de ralentissement en plus. "
 
-msgid "Elite courier licence active. "
+msgid "Elite courier license active. "
 msgstr "Licence de coursier d'élite active. "
 
 msgid "No rank bonuses unlocked yet."
 msgstr "Pas encore de bonus de grade débloqué."
 
-msgid "Ace gunner licence"
+msgid "Ace gunner license"
 msgstr "Licence d'as du canon"
 
 msgid "No workshop parts fitted yet."
@@ -54092,7 +54131,7 @@ msgstr "Bonus de grade. {rank_bonuses}"
 
 #. placeholders: {kills}, {ACE_KILLS}
 #. one sentence of a longer line
-msgid "Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence."
+msgid "Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license."
 msgstr ""
 "Destructions au canon à rail {kills} sur {ACE_KILLS} pour la Licence d'as "
 "du canon."
@@ -54100,14 +54139,14 @@ msgstr ""
 #. placeholders: {fitted}, {kills}, {ACE_KILLS}
 #. one sentence of a longer line
 msgid ""
-"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence."
+"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license."
 msgstr ""
 "{fitted} Destructions au canon à rail {kills} sur {ACE_KILLS} pour la "
 "Licence d'as du canon."
 
 #. placeholders: {fitted}, {kills}, {ACE_KILLS}, {modes}
 msgid ""
-"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence. "
+"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license. "
 "{modes}"
 msgstr ""
 "{fitted} Destructions au canon à rail {kills} sur {ACE_KILLS} pour la "
@@ -54173,7 +54212,7 @@ msgstr "Nouveau record personnel."
 msgid "Tutorial complete."
 msgstr "Tutoriel terminé."
 
-msgid "Ace gunner licence earned: the rail gun cools faster."
+msgid "Ace gunner license earned: the rail gun cools faster."
 msgstr "Licence d'as du canon gagnée : le canon à rail refroidit plus vite."
 
 #. placeholders: {rank}
@@ -57183,7 +57222,7 @@ msgstr ""
 "L'Autorité te dira que j'y ai été prise."
 
 msgid ""
-"Cockpit log, Sable. Partition wall at 400 metres, and the gate is standing "
+"Cockpit log, Sable. Partition wall at 400 meters, and the gate is standing "
 "open with no traffic listed for it. I am cutting the engine, because "
 "something is coming through anyway and I want to see it."
 msgstr ""
@@ -57297,7 +57336,7 @@ msgstr ""
 msgid ""
 "Operator Nine, sortie 43: The eastern artery was emptied of traffic for "
 "this sortie, at this desk's request. No hauler and no commuter was within 2 "
-"kilometres of the core. The Interceptor was flown from this desk, not from "
+"kilometers of the core. The Interceptor was flown from this desk, not from "
 "the rack."
 msgstr ""
 
@@ -57371,7 +57410,7 @@ msgstr "Bulletin du soir"
 
 msgid ""
 "Eastern weather service, evening bulletin. Gusts from the east at 60 "
-"kilometres an hour, rain on the storm rail by midnight. The receiver count "
+"kilometers an hour, rain on the storm rail by midnight. The receiver count "
 "on this frequency has shown 0 for 26 weeks."
 msgstr ""
 "Service météo de l'est, bulletin du soir. Rafales d'est à 60 kilomètres à "
@@ -57428,7 +57467,7 @@ msgstr ""
 msgid ""
 "Partition gates open while the grid is down, so the pressure drop gives you "
 "40 minutes of warning. Next drop is due in 9 days by my count, and this "
-"frequency will call it. The roof light is on, 200 metres east of the second "
+"frequency will call it. The roof light is on, 200 meters east of the second "
 "relay, and nothing on any schedule stops there."
 msgstr ""
 "Les portes de partition s'ouvrent pendant l'arrêt du réseau, donc la chute "
@@ -57533,7 +57572,7 @@ msgstr "Personne n'y a touché"
 
 msgid ""
 "Transit Authority recovery crew, first tag on this craft. Stolen combat "
-"skimmer, found 300 metres past a dead gate, nose down in the ballast. Hull "
+"skimmer, found 300 meters past a dead gate, nose down in the ballast. Hull "
 "torn open on the port side, 3 drone hits, pilot not at the site."
 msgstr ""
 "Équipe de récupération de l'Autorité du transit, première fiche sur cet "
@@ -57735,7 +57774,7 @@ msgstr "Le même mur"
 msgid ""
 "10 runs now on a craft nobody handed me, and 2 rail pins swapped tonight. "
 "My own route was 14 years on the same 6 stations, parcels and parts. The "
-"partition cut it at the wall, and the licence went with it on the same form."
+"partition cut it at the wall, and the license went with it on the same form."
 msgstr ""
 "10 parties maintenant sur un engin que personne ne m'a confié, et 2 "
 "goupilles de rail changées ce soir. Ma propre route, c'était 14 ans sur les "
@@ -57782,7 +57821,7 @@ msgstr "Numéros de sortie"
 
 msgid ""
 "50 drones down, and the hunt channel calls that count an ace. The last "
-"licence I held was for parcels. I pulled a shard of the fiftieth from my "
+"license I held was for parcels. I pulled a shard of the fiftieth from my "
 "own plating with pliers, and it carried a sortie number."
 msgstr ""
 "50 drones abattus, et le canal de traque appelle ça un as. Ma dernière "
@@ -57815,7 +57854,7 @@ msgstr ""
 "porte."
 
 msgid ""
-"Next run is mine to choose, the first choice since the licence went. Nobody "
+"Next run is mine to choose, the first choice since the license went. Nobody "
 "has run a skimmer back into the origin depot since the partition, and this "
 "one was built there. I am going to see whether a full tank reaches it, and "
 "who has been filling the tank."
@@ -58000,6 +58039,14 @@ msgstr "Passage propre : tu l'as croisé dans son couloir"
 #. placeholders: {line}
 msgid "{line} Clean pass: you met it in its lane"
 msgstr "{line} Passage propre : tu l'as croisé dans son couloir"
+
+#. one sentence of a longer line
+msgid "Its lane is the left lane."
+msgstr ""
+
+#. placeholders: {line}
+msgid "{line} Its lane is the left lane."
+msgstr ""
 
 #. placeholders: {slow}
 #. one sentence of a longer line
@@ -58221,7 +58268,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The grey cat wanders just like the tabby cat and appears only in the "
+"The gray cat wanders just like the tabby cat and appears only in the "
 "monthly challenge."
 msgstr ""
 
@@ -58499,13 +58546,13 @@ msgstr ""
 
 msgid ""
 "The big larder is the monthly challenge: one 13 by 13 maze with the ginger, "
-"tabby, and grey cats, with hints turned off. A new maze arrives on the "
+"tabby, and gray cats, with hints turned off. A new maze arrives on the "
 "first of every month."
 msgstr ""
 
 msgid ""
 "The big larder is the monthly challenge: one 13 by 13 maze with the ginger, "
-"tabby, and grey cats, with hints turned off."
+"tabby, and gray cats, with hints turned off."
 msgstr ""
 
 msgid "A new maze arrives on the first of every month."
@@ -58665,7 +58712,7 @@ msgstr ""
 "plus vifs à chaque fois."
 
 msgid ""
-"One 13 by 13 maze with the ginger, tabby and grey cats. Hint does not work "
+"One 13 by 13 maze with the ginger, tabby and gray cats. Hint does not work "
 "here."
 msgstr ""
 "Un labyrinthe de 13 sur 13 avec les chats roux, tigré et gris. L'indice ne "
@@ -59305,7 +59352,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Practise the maze with one slow cat, where getting caught costs no whiskers."
+"Practice the maze with one slow cat, where getting caught costs no whiskers."
 msgstr ""
 
 msgid ""
@@ -59339,7 +59386,7 @@ msgstr "chat roux"
 msgid "tabby cat"
 msgstr "chat tigré"
 
-msgid "grey cat"
+msgid "gray cat"
 msgstr "chat gris"
 
 msgid "turkey scrap"
@@ -59511,7 +59558,7 @@ msgstr ""
 "Un ronronnement grave. Il erre comme le chat tigré, et participe au défi du "
 "mois."
 
-msgid "Grey cat"
+msgid "Gray cat"
 msgstr "Chat gris"
 
 msgid ""
@@ -59656,6 +59703,14 @@ msgstr "Fige-toi maintenant."
 #. placeholders: {freeze_now}
 #. one sentence of a longer line
 msgid "{freeze_now} to freeze, and the cat loses your scent."
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Freeze instead."
+msgstr ""
+
+#. placeholders: {freeze_now}
+msgid "Freeze instead. {freeze_now}."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -61471,26 +61526,26 @@ msgstr ""
 
 msgid ""
 "Strawberry: while in bloom, it occasionally roots a runner of the same "
-"variety in an empty neighbouring planter. Unlocked at 12 harvests."
+"variety in an empty neighboring planter. Unlocked at 12 harvests."
 msgstr ""
 
 msgid ""
 "Strawberry: while in bloom, it occasionally roots a runner of the same "
-"variety in an empty neighbouring planter."
+"variety in an empty neighboring planter."
 msgstr ""
 
 msgid "Unlocked at 12 harvests."
 msgstr "Débloqué à 12 récoltes."
 
 msgid ""
-"Chilli: thirsty, quick in sunshine and slow under cloud or rain. A "
-"neighbour leaves you chilli seeds after you fill 5 requests."
+"Chilli: thirsty, quick in sunshine and slow under cloud or rain. A neighbor "
+"leaves you chilli seeds after you fill 5 requests."
 msgstr ""
 
 msgid "Chilli: thirsty, quick in sunshine and slow under cloud or rain."
 msgstr ""
 
-msgid "A neighbour leaves you chilli seeds after you fill 5 requests."
+msgid "A neighbor leaves you chilli seeds after you fill 5 requests."
 msgstr ""
 
 msgid ""
@@ -61699,9 +61754,9 @@ msgstr "Variétés et croisements"
 msgid ""
 "In your own garden, two different plants sitting side by side can cross. "
 "When you harvest a ripe plant next to a different plant that is blooming or "
-"ripe, they may cross and leave a packet of new seeds. Neighbours count "
+"ripe, they may cross and leave a packet of new seeds. Neighbors count "
 "ahead, behind, left, or right, and can be another species or another "
-"variety of the same species. Even a plant with no different neighbour "
+"variety of the same species. Even a plant with no different neighbor "
 "occasionally throws new seeds on its own."
 msgstr ""
 
@@ -61715,12 +61770,12 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Neighbours count ahead, behind, left, or right, and can be another species "
+"Neighbors count ahead, behind, left, or right, and can be another species "
 "or another variety of the same species."
 msgstr ""
 
 msgid ""
-"Even a plant with no different neighbour occasionally throws new seeds on "
+"Even a plant with no different neighbor occasionally throws new seeds on "
 "its own."
 msgstr ""
 
@@ -61856,13 +61911,13 @@ msgstr "Étoiles et souvenirs"
 
 msgid ""
 "You earn a star for every new variety you discover, every heirloom you "
-"raise, and every neighbour's request you fill. Stars unlock keepsakes for "
+"raise, and every neighbor's request you fill. Stars unlock keepsakes for "
 "your rooftop, each announced as it arrives:"
 msgstr ""
 
 msgid ""
 "You earn a star for every new variety you discover, every heirloom you "
-"raise, and every neighbour's request you fill."
+"raise, and every neighbor's request you fill."
 msgstr ""
 
 msgid ""
@@ -61910,7 +61965,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Swap board, at 140 stars: neighbours can post up to 3 requests at once, and "
+"Swap board, at 140 stars: neighbors can post up to 3 requests at once, and "
 "every request you fill brings gift seeds."
 msgstr ""
 
@@ -61933,30 +61988,30 @@ msgstr ""
 msgid "Keepsakes stay even if you start your garden over."
 msgstr ""
 
-msgid "Neighbours' requests"
+msgid "Neighbors' requests"
 msgstr "Les demandes des voisins"
 
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\" Fresh requests arrive on new garden days, "
 "up to 2 at once, or 3 with the swap board. Harvest a matching plant and "
-"your neighbour thanks you with a star, and sometimes leaves seeds of a "
+"your neighbor thanks you with a star, and sometimes leaves seeds of a "
 "variety you have not found yet."
 msgstr ""
 
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\" Fresh requests arrive on new garden days, "
 "up to 2 at once, or 3 with the swap board."
 msgstr ""
 
 msgid ""
-"Harvest a matching plant and your neighbour thanks you with a star, and "
+"Harvest a matching plant and your neighbor thanks you with a star, and "
 "sometimes leaves seeds of a variety you have not found yet."
 msgstr ""
 
 msgid ""
-"Neighbours in your building send up requests for your crops, such as \"Rosa "
+"Neighbors in your building send up requests for your crops, such as \"Rosa "
 "wants beans from a hardy plant.\""
 msgstr ""
 
@@ -62010,9 +62065,9 @@ msgstr "Agrandir ton jardin"
 
 msgid ""
 "Your rooftop starts with two rows of three planters, a squash already "
-"growing, and a tomato seed freshly sown. At 4 harvests a neighbour lends "
-"you a third row nearest you, and at 9 harvests a fourth planter joins the "
-"right of every row. New seeds unlock as you go."
+"growing, and a tomato seed freshly sown. At 4 harvests a neighbor lends you "
+"a third row nearest you, and at 9 harvests a fourth planter joins the right "
+"of every row. New seeds unlock as you go."
 msgstr ""
 
 msgid ""
@@ -62021,7 +62076,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"At 4 harvests a neighbour lends you a third row nearest you, and at 9 "
+"At 4 harvests a neighbor lends you a third row nearest you, and at 9 "
 "harvests a fourth planter joins the right of every row."
 msgstr ""
 
@@ -62273,7 +62328,7 @@ msgstr ""
 msgid "Three-finger tap: list every planter, row by row."
 msgstr ""
 
-msgid "Three-finger flick up: read open neighbours' requests."
+msgid "Three-finger flick up: read open neighbors' requests."
 msgstr ""
 
 msgid ""
@@ -62368,7 +62423,7 @@ msgstr ""
 msgid "L: list every planter, row by row."
 msgstr "L : lister chaque jardinière, rang par rang."
 
-msgid "N: read open neighbours' requests."
+msgid "N: read open neighbors' requests."
 msgstr ""
 
 msgid ""
@@ -62614,7 +62669,7 @@ msgid "C sets it over a planter. The soil under it never dries out."
 msgstr "C le pose sur une jardinière. La terre dessous ne sèche jamais."
 
 msgid ""
-"Neighbours can ask for 3 things at once, and every filled request brings "
+"Neighbors can ask for 3 things at once, and every filled request brings "
 "gift seeds."
 msgstr ""
 "Les voisins peuvent demander 3 choses à la fois, et chaque demande remplie "
@@ -63094,11 +63149,11 @@ msgstr "Demandes, aucune"
 msgid "Requests, {n}"
 msgstr "Demandes, {n}"
 
-msgid "No requests. Neighbours ask as the days go by."
+msgid "No requests. Neighbors ask as the days go by."
 msgstr "Aucune demande. Les voisins demandent au fil des jours."
 
 msgid ""
-"What your neighbours would like from your harvests. Each one filled earns a "
+"What your neighbors would like from your harvests. Each one filled earns a "
 "star."
 msgstr ""
 "Ce que tes voisins aimeraient de tes récoltes. Chaque demande remplie "
@@ -63137,7 +63192,7 @@ msgstr "Aucune pour l'instant"
 
 msgid ""
 "Grow two different plants side by side. Harvest a ripe plant while its "
-"neighbour is in bloom or ripe, and they may cross."
+"neighbor is in bloom or ripe, and they may cross."
 msgstr ""
 "Fais pousser deux plantes différentes côte à côte. Récolte une plante mûre "
 "quand sa voisine est en fleur ou mûre, et elles peuvent se croiser."
@@ -63326,7 +63381,7 @@ msgstr "{seeds}, {n} variétés"
 
 msgid ""
 "Browse every seed and variety you have found, check your keepsakes, and "
-"read your neighbours' requests."
+"read your neighbors' requests."
 msgstr ""
 
 msgid "Start the garden over, nothing to clear"
@@ -63596,7 +63651,7 @@ msgstr ""
 "vite. Aucune averse."
 
 msgid ""
-"A rain shower comes every day, but the grey skies slow growing a little."
+"A rain shower comes every day, but the gray skies slow growing a little."
 msgstr ""
 "Une averse tombe chaque jour, mais le ciel gris ralentit un peu la "
 "croissance."
@@ -64298,7 +64353,7 @@ msgid ""
 "{sentence2} waters, or plants in empty soil; watering moist soil waterlogs "
 "it. {sentence3} picks aphids, harvests or prunes. {sentence4} composts a "
 "plant. {sentence5} sits on the bench to pass time faster. {sentence6} lists "
-"every planter. {sentence7} reads the neighbours' requests. With those "
+"every planter. {sentence7} reads the neighbors' requests. With those "
 "keepsakes, {cold} sets the cold frame and {pot} uses the potting bench. "
 "{sentence8} says what needs you; do it twice for the day, weather and "
 "harmony. {sentence9} repeats. {sentence10} points to the nearest job. "
@@ -64348,7 +64403,7 @@ msgstr ""
 
 #. placeholders: {sentence7}
 #. one sentence of a longer line
-msgid "{sentence7} reads the neighbours' requests."
+msgid "{sentence7} reads the neighbors' requests."
 msgstr ""
 
 #. placeholders: {sentence8}
@@ -64682,6 +64737,9 @@ msgstr ""
 #. placeholders: {press_w}
 msgid ""
 "{press_w} on a planted planter to water it. Give your new seed a drink."
+msgstr ""
+
+msgid "That plant was already here. Water the seed you just planted."
 msgstr ""
 
 #. one sentence of a longer line
@@ -65787,7 +65845,7 @@ msgstr "le coffre de la salle des ventes"
 msgid "the shipping office safe"
 msgstr "le coffre de la compagnie maritime"
 
-msgid "the theatre box office safe"
+msgid "the theater box office safe"
 msgstr "le coffre de la billetterie du théâtre"
 
 msgid "the observatory safe"
@@ -66860,7 +66918,7 @@ msgid "Practice dial"
 msgstr "Cadran d'entraînement"
 
 msgid ""
-"Endless single wheels with no strikes and no clock, for practising the "
+"Endless single wheels with no strikes and no clock, for practicing the "
 "tumbler."
 msgstr ""
 
@@ -67546,6 +67604,23 @@ msgstr "La voilà."
 #. placeholders: {n}
 msgid "{n}. There it is. The number is {n}."
 msgstr "{n}. Le voilà. Le numéro est {n}."
+
+#. one sentence of a longer line
+msgid "Too far."
+msgstr ""
+
+#. placeholders: {n}, {sentence_start}
+msgid "{n}. Too far. {sentence_start} steps back."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} steps back."
+msgstr ""
+
+#. placeholders: {n}, {sentence_start}
+msgid "{n}. Wrong way. {sentence_start} steps back."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Set it now."
@@ -69049,9 +69124,9 @@ msgid ""
 "Once you pour, the leaves start steeping, and Space lifts them out. Most "
 "teas steep best between 5 and 15 seconds, with green teas on the shorter "
 "side and herbs on the longer side. Tab checks whether the brew is still "
-"pale, taking colour, rich and ready, getting strong, or very strong. S "
-"gives the seconds elapsed so far. After 40 seconds, the leaves come out on "
-"their own."
+"pale, taking color, rich and ready, getting strong, or very strong. S gives "
+"the seconds elapsed so far. After 40 seconds, the leaves come out on their "
+"own."
 msgstr ""
 
 msgid "Once you pour, the leaves start steeping, and Space lifts them out."
@@ -69063,7 +69138,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Tab checks whether the brew is still pale, taking colour, rich and ready, "
+"Tab checks whether the brew is still pale, taking color, rich and ready, "
 "getting strong, or very strong."
 msgstr ""
 
@@ -69669,7 +69744,7 @@ msgstr ""
 "cape prend le thé quelque part en ville à Halloween."
 
 msgid ""
-"My neighbour is baking pies already, for Thanksgiving. The whole stairwell "
+"My neighbor is baking pies already, for Thanksgiving. The whole stairwell "
 "smells of apples."
 msgstr ""
 "Ma voisine fait déjà des tartes, pour Thanksgiving. Toute la cage "
@@ -69690,7 +69765,7 @@ msgstr "un facteur retraité avec une canne"
 
 msgid ""
 "I walked my old round today, just for the walk. Number 9 still has the dog "
-"that used to chase me. He has gone grey, and so have I."
+"that used to chase me. He has gone gray, and so have I."
 msgstr ""
 "J'ai refait ma vieille tournée aujourd'hui, juste pour marcher. Au numéro "
 "9, il y a toujours le chien qui me courait après. Il a blanchi, et moi "
@@ -69779,14 +69854,14 @@ msgstr ""
 "heures du matin, et elle était parfaite."
 
 msgid ""
-"My neighbour saw the plant and asked for seeds. Now there are tomatoes on "
+"My neighbor saw the plant and asked for seeds. Now there are tomatoes on "
 "three balconies."
 msgstr ""
 "Ma voisine a vu le plant et m'a demandé des graines. Maintenant il y a des "
 "tomates sur trois balcons."
 
 msgid ""
-"The neighbours from all three balconies had a tomato party on the stairs. "
+"The neighbors from all three balconies had a tomato party on the stairs. "
 "Gerald came too. I am on day shifts next month, but I will still come here."
 msgstr ""
 "Les voisins des trois balcons ont fait une fête de la tomate dans "
@@ -69814,7 +69889,7 @@ msgid "a cello student, with her dog Biscuit at her heels"
 msgstr "une étudiante en violoncelle, avec son chien Biscuit sur les talons"
 
 msgid ""
-"Biscuit and I practised scales for an hour. He howled on every high note. I "
+"Biscuit and I practiced scales for an hour. He howled on every high note. I "
 "think he was being supportive."
 msgstr ""
 "Biscuit et moi avons travaillé les gammes pendant une heure. Il hurlait à "
@@ -70122,7 +70197,7 @@ msgstr "L'adolescente"
 msgid "Something bright to wake me up?"
 msgstr "Quelque chose de vif pour me réveiller ?"
 
-msgid "A fisherman smelling of the harbour comes in."
+msgid "A fisherman smelling of the harbor comes in."
 msgstr "Un pêcheur qui sent le port entre."
 
 msgid "The fisherman"
@@ -70178,13 +70253,13 @@ msgstr "La peintre"
 msgid "Something clean and fresh, to clear my head."
 msgstr "Quelque chose de net et frais, pour m'éclaircir les idées."
 
-msgid "A traveller with a heavy rucksack comes in."
+msgid "A traveler with a heavy rucksack comes in."
 msgstr "Un voyageur avec un lourd sac à dos entre."
 
-msgid "The traveller"
+msgid "The traveler"
 msgstr "Le voyageur"
 
-msgid "Something cosy, please. I have walked since dawn."
+msgid "Something cozy, please. I have walked since dawn."
 msgstr ""
 "Quelque chose de réconfortant, s'il te plaît. Je marche depuis l'aube."
 
@@ -71113,7 +71188,7 @@ msgstr "L'ébullition. La bouilloire siffle."
 msgid "still pale"
 msgstr "encore pâle"
 
-msgid "taking colour"
+msgid "taking color"
 msgstr "prend de la couleur"
 
 msgid "rich and ready"
@@ -71982,7 +72057,7 @@ msgstr ""
 msgid "Something with blossom in it, if you have it."
 msgstr "Quelque chose avec des fleurs dedans, si tu as."
 
-msgid "Something cosy. It is cold out there."
+msgid "Something cozy. It is cold out there."
 msgstr "Quelque chose de réconfortant. Il fait froid dehors."
 
 msgid "Something toasty, please, like a fireside."
@@ -74364,8 +74439,14 @@ msgid ""
 "around the next drift you meet."
 msgstr ""
 
+msgid "Into the drift. Lean out of its lane next time."
+msgstr ""
+
 msgid "Clear of the drift."
 msgstr "La congère est évitée."
+
+msgid "That drift was in another lane. Lean around the next one."
+msgstr ""
 
 msgid ""
 "Your partner skates just ahead in the safe lane: another pair of blades, a "
@@ -74607,9 +74688,9 @@ msgstr ""
 
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second. Marks start at every 50 metres. Flick up "
+"falling speed in meters a second. Marks start at every 50 meters. Flick up "
 "to space call-outs farther apart and flick down to make them more frequent, "
-"cycling between 100, 50, and 10 metres. Your choice is saved everywhere "
+"cycling between 100, 50, and 10 meters. Your choice is saved everywhere "
 "except the practice pad. A triple tap requests an immediate call-out with "
 "height, speed, and fuel, and a two-finger flick left repeats the last "
 "call-out."
@@ -74617,15 +74698,15 @@ msgstr ""
 
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second."
+"falling speed in meters a second."
 msgstr ""
 
-msgid "Marks start at every 50 metres."
+msgid "Marks start at every 50 meters."
 msgstr ""
 
 msgid ""
 "Flick up to space call-outs farther apart and flick down to make them more "
-"frequent, cycling between 100, 50, and 10 metres."
+"frequent, cycling between 100, 50, and 10 meters."
 msgstr ""
 
 msgid "Your choice is saved everywhere except the practice pad."
@@ -74641,16 +74722,16 @@ msgstr "Annonces"
 
 msgid ""
 "Mission control calls your altitude as you pass each mark, along with your "
-"falling speed in metres a second. Marks start at every 50 metres. Up arrow "
+"falling speed in meters a second. Marks start at every 50 meters. Up arrow "
 "spaces call-outs farther apart and Down arrow makes them more frequent, "
-"cycling between 100, 50, and 10 metres. Your choice is saved everywhere "
+"cycling between 100, 50, and 10 meters. Your choice is saved everywhere "
 "except the practice pad. Tab requests an immediate call-out with height, "
 "speed, and fuel, and R repeats the last call-out."
 msgstr ""
 
 msgid ""
 "Up arrow spaces call-outs farther apart and Down arrow makes them more "
-"frequent, cycling between 100, 50, and 10 metres."
+"frequent, cycling between 100, 50, and 10 meters."
 msgstr ""
 
 msgid ""
@@ -74659,7 +74740,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"A tap reads your height, falling speed in metres a second, and remaining "
+"A tap reads your height, falling speed in meters a second, and remaining "
 "fuel. Tap again right away for the moon, its safe speed, and a hint. The "
 "pad is always straight below you. A two-finger flick right calculates what "
 "to do next, such as falling for about 10 seconds before burning, or burning "
@@ -74668,7 +74749,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"A tap reads your height, falling speed in metres a second, and remaining "
+"A tap reads your height, falling speed in meters a second, and remaining "
 "fuel."
 msgstr ""
 
@@ -74687,7 +74768,7 @@ msgid "Hints never recommend a burn longer than the fuel you have left."
 msgstr ""
 
 msgid ""
-"S reads your height, falling speed in metres a second, and remaining fuel. "
+"S reads your height, falling speed in meters a second, and remaining fuel. "
 "Press S again right away for the moon, its safe speed, and a hint. The pad "
 "is always straight below you. H calculates what to do next, such as falling "
 "for about 10 seconds before burning, or burning now for about 3 seconds. "
@@ -74695,7 +74776,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"S reads your height, falling speed in metres a second, and remaining fuel."
+"S reads your height, falling speed in meters a second, and remaining fuel."
 msgstr ""
 
 msgid "Press S again right away for the moon, its safe speed, and a hint."
@@ -74715,18 +74796,18 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Moon 1, Thistle: light gravity, 300 metres up, safe speed 3 metres a second."
+"Moon 1, Thistle: light gravity, 300 meters up, safe speed 3 meters a second."
 msgstr ""
 "Lune 1, Thistle : gravité faible, 300 mètres de haut, vitesse sûre 3 mètres "
 "par seconde."
 
 msgid ""
-"Moon 2, Marrow: medium gravity, 450 metres up, safe speed 3 metres a "
+"Moon 2, Marrow: medium gravity, 450 meters up, safe speed 3 meters a "
 "second, with a faster starting drop."
 msgstr ""
 
 msgid ""
-"Moon 3, Ember: heavy gravity, 600 metres up, safe speed 2.5 metres a "
+"Moon 3, Ember: heavy gravity, 600 meters up, safe speed 2.5 meters a "
 "second, and a tighter fuel tank."
 msgstr ""
 
@@ -74860,13 +74941,13 @@ msgstr "La plateforme d'entraînement"
 
 msgid ""
 "The practice pad flies the first moon with endless fuel and call-outs every "
-"10 metres once you slow down. Only your count of practice landings is "
+"10 meters once you slow down. Only your count of practice landings is "
 "saved, and each touchdown resets you at the top for another run."
 msgstr ""
 
 msgid ""
 "The practice pad flies the first moon with endless fuel and call-outs every "
-"10 metres once you slow down."
+"10 meters once you slow down."
 msgstr ""
 
 msgid ""
@@ -74920,13 +75001,13 @@ msgstr ""
 
 msgid ""
 "The deep moon is the monthly challenge: one heavy-gravity moon with very "
-"little spare fuel, a safe speed of 2.5 metres a second, and no hints. A new "
+"little spare fuel, a safe speed of 2.5 meters a second, and no hints. A new "
 "moon arrives on the first of every month."
 msgstr ""
 
 msgid ""
 "The deep moon is the monthly challenge: one heavy-gravity moon with very "
-"little spare fuel, a safe speed of 2.5 metres a second, and no hints."
+"little spare fuel, a safe speed of 2.5 meters a second, and no hints."
 msgstr ""
 
 msgid "A new moon arrives on the first of every month."
@@ -74952,7 +75033,7 @@ msgstr ""
 msgid ""
 "Tranquility pad opens from 19 to 21 July, around the anniversary of the "
 "first moon landing, with its own row on the title. You land at Tranquility "
-"Base in light gravity from 400 metres up with a roomy tank, and mission "
+"Base in light gravity from 400 meters up with a roomy tank, and mission "
 "control confirms that the Eagle has landed when you touch down safely."
 msgstr ""
 
@@ -74962,7 +75043,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"You land at Tranquility Base in light gravity from 400 metres up with a "
+"You land at Tranquility Base in light gravity from 400 meters up with a "
 "roomy tank, and mission control confirms that the Eagle has landed when you "
 "touch down safely."
 msgstr ""
@@ -75777,7 +75858,7 @@ msgstr "Plateforme d'entraînement"
 
 #. placeholders: {count}
 msgid ""
-"Endless fuel and call-outs every {count} when slow, so you can practise "
+"Endless fuel and call-outs every {count} when slow, so you can practice "
 "landings with nothing at stake."
 msgstr ""
 
@@ -75865,7 +75946,7 @@ msgstr "gravité forte"
 msgid "foot"
 msgstr "pied"
 
-msgid "metre"
+msgid "meter"
 msgstr "mètre"
 
 #. placeholders: {one}
@@ -76208,11 +76289,11 @@ msgid ""
 msgstr ""
 
 msgid ""
-"This guide gives distances and depths in metres. If you switch Units to US "
+"This guide gives distances and depths in meters. If you switch Units to US "
 "in Settings, the game reports feet instead."
 msgstr ""
 
-msgid "This guide gives distances and depths in metres."
+msgid "This guide gives distances and depths in meters."
 msgstr ""
 
 msgid ""
@@ -76341,7 +76422,7 @@ msgstr ""
 
 msgid ""
 "A wreck pays out much more, though it takes a steady hand. Pull up within a "
-"few metres of it, set your throttle to all stop, and hold still for 3 "
+"few meters of it, set your throttle to all stop, and hold still for 3 "
 "seconds while the grab arm works. If you move off or get pushed by a "
 "current, salvage breaks off and you have to start over."
 msgstr ""
@@ -76350,7 +76431,7 @@ msgid "A wreck pays out much more, though it takes a steady hand."
 msgstr ""
 
 msgid ""
-"Pull up within a few metres of it, set your throttle to all stop, and hold "
+"Pull up within a few meters of it, set your throttle to all stop, and hold "
 "still for 3 seconds while the grab arm works."
 msgstr ""
 
@@ -76365,12 +76446,12 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Mines start warning you once you come within about 16 metres. Touching one "
+"Mines start warning you once you come within about 16 meters. Touching one "
 "costs a hull point. You start with 3 hull points, and losing the last one "
 "ends the expedition, though surfacing repairs one."
 msgstr ""
 
-msgid "Mines start warning you once you come within about 16 metres."
+msgid "Mines start warning you once you come within about 16 meters."
 msgstr ""
 
 msgid "Touching one costs a hull point."
@@ -76453,7 +76534,7 @@ msgstr ""
 
 msgid ""
 "A friendly whale circles somewhere on most dive sites. Swim within a few "
-"metres of it and it shares a breath of 25 extra seconds of air, once per "
+"meters of it and it shares a breath of 25 extra seconds of air, once per "
 "dive. If your tank is still nearly full, it holds onto its gift so you can "
 "swing back later."
 msgstr ""
@@ -76462,7 +76543,7 @@ msgid "A friendly whale circles somewhere on most dive sites."
 msgstr ""
 
 msgid ""
-"Swim within a few metres of it and it shares a breath of 25 extra seconds "
+"Swim within a few meters of it and it shares a breath of 25 extra seconds "
 "of air, once per dive."
 msgstr ""
 
@@ -76476,14 +76557,14 @@ msgstr "Bouées et cloche"
 
 msgid ""
 "The boat's bell hangs right where you started the dive. Swim back within a "
-"few metres of it to surface and bank your treasure."
+"few meters of it to surface and bank your treasure."
 msgstr ""
 
 msgid "The boat's bell hangs right where you started the dive."
 msgstr ""
 
 msgid ""
-"Swim back within a few metres of it to surface and bank your treasure."
+"Swim back within a few meters of it to surface and bank your treasure."
 msgstr ""
 
 msgid ""
@@ -78216,6 +78297,12 @@ msgstr ""
 msgid "The chest is ahead of you."
 msgstr "Le coffre est devant toi."
 
+msgid "Not ahead yet. The chest is to your right."
+msgstr ""
+
+msgid "Not ahead yet. The chest is to your left."
+msgstr ""
+
 msgid ""
 "Ping to find a wreck: it echoes back with a hollow metal clang. Swim to it, "
 "slow to all stop, and hold still while the grab arm works."
@@ -78953,7 +79040,7 @@ msgstr ""
 
 msgid ""
 "The Perseids are dust from the comet Swift Tuttle, burning up about 100 "
-"kilometres overhead. On warm August nights they are the most watched shower "
+"kilometers overhead. On warm August nights they are the most watched shower "
 "of the year."
 msgstr ""
 "Les Perséides sont la poussière de la comète Swift Tuttle, qui brûle à "
@@ -80691,7 +80778,7 @@ msgid "Nunki"
 msgstr ""
 
 msgid ""
-"Its brightest stars make the shape of a teapot. The centre of our galaxy "
+"Its brightest stars make the shape of a teapot. The center of our galaxy "
 "lies just beyond its spout, behind thick clouds of dust."
 msgstr ""
 "Ses étoiles les plus brillantes dessinent une théière. Le centre de notre "
@@ -80747,7 +80834,7 @@ msgstr ""
 
 msgid ""
 "She stretches from a corner of the Great Square. Near Mirach glows the "
-"Andromeda Galaxy, our great neighbour in space."
+"Andromeda Galaxy, our great neighbor in space."
 msgstr ""
 "Elle s'étire depuis un coin du Grand Carré. Près de Mirach brille la "
 "galaxie d'Andromède, notre grande voisine dans l'espace."
@@ -81673,6 +81760,14 @@ msgstr "Pas encore. Le tuyau bat encore."
 #. placeholders: {points_words}
 msgid " That try cost {points_words}."
 msgstr " Cet essai a coûté {points_words}."
+
+#. placeholders: {key}
+msgid " It is sharp: {key} lowers it."
+msgstr ""
+
+#. placeholders: {key}
+msgid " It is flat: {key} raises it."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "This pipe is in tune."
@@ -88404,7 +88499,7 @@ msgstr "une boîte qui joue une chanson quand on l'ouvre"
 msgid "a box for Mum's rings that plays a tune"
 msgstr "une boîte pour les bagues de Maman qui joue un petit air"
 
-msgid "a musical jewellery box"
+msgid "a musical jewelry box"
 msgstr "une boîte à bijoux musicale"
 
 msgid "a tiny carousel"
@@ -94779,6 +94874,12 @@ msgstr "Theo"
 #~ msgid ". Score {score}."
 #~ msgstr ". Score {score}."
 
+#~ msgid "Right on the beat scores 3 points."
+#~ msgstr "Pile sur le temps rapporte 3 points."
+
+#~ msgid "That was the last move."
+#~ msgstr "C'était le dernier pas."
+
 #~ msgid "The rail gun locks half a second sooner."
 #~ msgstr "Le canon à rail verrouille une demi-seconde plus tôt."
 
@@ -94838,82 +94939,6 @@ msgstr "Theo"
 
 #~ msgid "Let go early and nothing is wrapped."
 #~ msgstr "Lâche trop tôt et rien n'est emballé."
-
-#~ msgid "Flat tyre."
-#~ msgstr "Pneu crevé."
-
-#~ msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
-#~ msgstr ""
-#~ "Pneu crevé. Arrête-toi et attends {secs_words} pour changer la chambre à "
-#~ "air."
-
-#~ msgid "Pothole. Flat tyre."
-#~ msgstr "Nid-de-poule. Pneu crevé."
-
-#~ msgid "Road bike tyres"
-#~ msgstr "Pneus du vélo de route"
-
-#~ msgid "Road bike tyres: a thin hiss that rises with your speed."
-#~ msgstr ""
-#~ "Pneus du vélo de route : un sifflement fin qui monte avec ta vitesse."
-
-#~ msgid "BMX tyres"
-#~ msgstr "Pneus du BMX"
-
-#~ msgid "BMX tyres: a chunky buzz that rises with your speed."
-#~ msgstr "Pneus du BMX : un bourdonnement épais qui monte avec ta vitesse."
-
-#~ msgid "Mountain bike tyres"
-#~ msgstr "Pneus du VTT"
-
-#~ msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
-#~ msgstr "Pneus du VTT : un ronflement à crampons qui monte avec ta vitesse."
-
-#~ msgid "E-bike tyres"
-#~ msgstr "Pneus du vélo électrique"
-
-#~ msgid "E-bike tyres: a soft hiss that rises with your speed."
-#~ msgstr ""
-#~ "Pneus du vélo électrique : un doux sifflement qui monte avec ta vitesse."
-
-#~ msgid "Moped tyres"
-#~ msgstr "Pneus du scooter"
-
-#~ msgid "Moped tyres: a low road roar that rises with your speed."
-#~ msgstr ""
-#~ "Pneus du scooter : un grondement grave de route qui monte avec ta vitesse."
-
-#~ msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
-#~ msgstr ""
-#~ "Secousse de nid-de-poule : un bruit sourd profond quand un pneu large passe "
-#~ "dans un nid-de-poule."
-
-#~ msgid "a deep thud as a wide tyre drops through a pothole."
-#~ msgstr ""
-#~ "un bruit sourd profond quand un pneu large passe dans un nid-de-poule."
-
-#~ msgid "Flat tyre"
-#~ msgstr "Pneu crevé"
-
-#~ msgid ""
-#~ "Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
-#~ "tube."
-#~ msgstr ""
-#~ "Pneu crevé : un pop et un sifflement. Arrête-toi et reste immobile 3 "
-#~ "secondes pour changer la chambre à air."
-
-#~ msgid "Tube swapped: a pump and a click. The tyre is fixed."
-#~ msgstr "Chambre à air changée : une pompe et un clic. Le pneu est réparé."
-
-#~ msgid "a pump and a click. The tyre is fixed."
-#~ msgstr "une pompe et un clic. Le pneu est réparé."
-
-#~ msgid "Running wide: a long tyre skid at a turn taken too fast."
-#~ msgstr ""
-#~ "Trop large : un long dérapage de pneu dans un virage pris trop vite."
-
-#~ msgid "a long tyre skid at a turn taken too fast."
-#~ msgstr "un long dérapage de pneu dans un virage pris trop vite."
 
 #~ msgid "In a game, your second ball goes at the pins left."
 #~ msgstr "En partie, ta deuxième boule vise les quilles restantes."

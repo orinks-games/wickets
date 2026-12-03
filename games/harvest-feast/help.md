@@ -157,11 +157,11 @@ This is the biggest meal in the game: twelve dishes in three waves across all fi
 - The carved turkey, on the cutting board: eight strokes, once the celery is chopped.
 - Pecan pie, in the oven: turn the tray, then pull it out.
 
-Each year a different relative visits and asks for one of those five dishes, named in the intro. That favourite dish scores double, counting its quality twice in your points.
+Each year a different relative visits and asks for one of those five dishes, named in the intro. That favorite dish scores double, counting its quality twice in your points.
 
 During the ten days leading up to Thanksgiving, a double tap on the row reads the countdown, who is visiting this year, and the full menu.
 
-Once you serve the dinner, it is saved as that year's keepsake with your best points, most stars and how well you cooked the favourite. You can browse every year's keepsake in Records.
+Once you serve the dinner, it is saved as that year's keepsake with your best points, most stars and how well you cooked the favorite. You can browse every year's keepsake in Records.
 
 ## Thanksgiving dinner
 
@@ -175,11 +175,11 @@ This is the biggest meal in the game: twelve dishes in three waves across all fi
 - The carved turkey, on the cutting board: eight strokes, once the celery is chopped.
 - Pecan pie, in the oven: turn the tray, then pull it out.
 
-Each year a different relative visits and asks for one of those five dishes, named in the intro. That favourite dish scores double, counting its quality twice in your points.
+Each year a different relative visits and asks for one of those five dishes, named in the intro. That favorite dish scores double, counting its quality twice in your points.
 
 During the ten days leading up to Thanksgiving, pressing Enter on the row reads the countdown, who is visiting this year, and the full menu.
 
-Once you serve the dinner, it is saved as that year's keepsake with your best points, most stars and how well you cooked the favourite. You can browse every year's keepsake in Records.
+Once you serve the dinner, it is saved as that year's keepsake with your best points, most stars and how well you cooked the favorite. You can browse every year's keepsake in Records.
 
 ## Tips on a touch screen
 

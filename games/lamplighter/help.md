@@ -26,13 +26,13 @@ In the evening round and the challenges, your taper burns down while you work. D
 
 In the evening round and the challenges, your taper burns down while you work. Press Space to light it and start the clock; until then you can take your bearings from the doorway, but you cannot walk down the hall. A warning marks when 20 seconds remain. If the taper burns out, Mabel hands you a fresh one so you can finish the hall, and only the taper bonus is lost. The practice hall has no taper.
 
-## Draughts
+## Drafts
 
-Every 4 lamps you light, a draught sweeps through a doorway and blows a lamp out somewhere in the hall. The game tells you where that lamp is from your step. The evening round has 1 draught, and the challenges have 1 to 3.
+Every 4 lamps you light, a draft sweeps through a doorway and blows a lamp out somewhere in the hall. The game tells you where that lamp is from your step. The evening round has 1 draft, and the challenges have 1 to 3.
 
 ## Scoring and records
 
-Every lamp you light scores 10 points, including any lamp blown out by a draught. If you light the whole hall on your first taper, every second left on it adds 1 bonus point. Records tracks your best score, your fastest hall, total lamps lit and your challenge results.
+Every lamp you light scores 10 points, including any lamp blown out by a draft. If you light the whole hall on your first taper, every second left on it adds 1 bonus point. Records tracks your best score, your fastest hall, total lamps lit and your challenge results.
 
 ## The practice hall
 
@@ -40,13 +40,13 @@ The practice hall is 8 steps long with 4 lamps out, with no taper and no score s
 
 ## Challenges
 
-Every player gets the exact same hall for each challenge period, with the same lamps and draughts.
+Every player gets the exact same hall for each challenge period, with the same lamps and drafts.
 
-Tonight's hall, the daily challenge: 16 steps, 8 lamps out, a taper of 1 minute 40 seconds and 1 draught. A new hall arrives every day.
+Tonight's hall, the daily challenge: 16 steps, 8 lamps out, a taper of 1 minute 40 seconds and 1 draft. A new hall arrives every day.
 
-The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 minutes 30 seconds and 2 draughts. A new hall arrives every Monday.
+The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 minutes 30 seconds and 2 drafts. A new hall arrives every Monday.
 
-The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper of 3 minutes 30 seconds and 3 draughts. A new hall arrives on the first of every month.
+The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper of 3 minutes 30 seconds and 3 drafts. A new hall arrives on the first of every month.
 
 Choosing Leave the challenge from the pause menu stops without counting the run, so you can come back and try again later.
 

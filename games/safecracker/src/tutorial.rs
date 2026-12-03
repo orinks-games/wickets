@@ -124,6 +124,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
     let dl = Rc::clone(&dial);
+    let (bl, br) = (l.clone(), r.clone());
     let back = Step::new(
         format!("Now step back one number at a time with {l} until the clunk comes again."),
         move |ctx, a| {
@@ -143,6 +144,11 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
             };
             if n == SECRET {
                 Reply::done(format!("{n}. There it is. The number is {n}."))
+            } else if n < SECRET && n + 10 > SECRET {
+                // Stepped past it: back the other way.
+                Reply::say(format!("{n}. Too far. {} steps back.", sentence_start(&br)))
+            } else if a == ParlorAction::Right {
+                Reply::say(format!("{n}. Wrong way. {} steps back.", sentence_start(&bl)))
             } else {
                 Reply::say(n.to_string())
             }

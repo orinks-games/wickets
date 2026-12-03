@@ -12,7 +12,7 @@ The table is laid out as a single row of 12 places: piles 1 to 7, then the stock
 
 ## Piles
 
-Each pile starts with face-down cards underneath one face-up card on top. Piles build down in alternating colours: a black 7 goes on a red 8, and a red queen goes on a black king. Only a king can move onto an empty pile.
+Each pile starts with face-down cards underneath one face-up card on top. Piles build down in alternating colors: a black 7 goes on a red 8, and a red queen goes on a black king. Only a king can move onto an empty pile.
 
 When you move the last face-up card off a pile, the card beneath it flips face up and is named. Up steps deeper into a pile's face-up run, and Down steps back toward the top card.
 
