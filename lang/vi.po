@@ -80163,90 +80163,11 @@ msgstr ""
 msgid "Opening the challenge of The Echo."
 msgstr "Đang mở thử thách của The Echo."
 
-msgid "The Echo"
-msgstr "The Echo"
-
-msgid ""
-"Tune the pipes of the cellar's Echo one by one until every wobble settles "
-"still."
-msgstr ""
-
-msgid "1 rank"
-msgstr "1 hàng ống"
-
-#. placeholders: {n}
-msgid "{n} ranks"
-msgstr "{n} hàng ống"
-
-msgid "1 practice rank"
-msgstr "1 hàng luyện tập"
-
-#. placeholders: {n}
-msgid "{n} practice ranks"
-msgstr "{n} hàng luyện tập"
-
-#. placeholders: {best}, {ranks}
-#. one sentence of a longer line
-msgid "Evening tuning: {best}, {ranks} tuned."
-msgstr "Chỉnh âm buổi tối: {best}, đã chỉnh {ranks}."
-
-#. placeholders: {best}, {ranks}
-msgid "Records. Evening tuning: {best}, {ranks} tuned."
-msgstr "Thành tích. Chỉnh âm buổi tối: {best}, đã chỉnh {ranks}."
-
-#. placeholders: {pipes_words}, {perfect}, {practice}
-msgid ""
-"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
-"hint, and {practice}."
-msgstr ""
-"Đã chỉnh đến nay: tổng cộng {pipes_words}, {perfect} ống trúng ngay lần đầu "
-"không cần gợi ý, và {practice}."
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening tuning, best {b}"
-msgstr "{PLAY}, chỉnh âm buổi tối, kỷ lục {b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening tuning"
-msgstr "{PLAY}, chỉnh âm buổi tối"
-
-#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
-msgid ""
-"Tune a rank of {pipes_words}, each starting between {steps_words} and "
-"{steps_words2} out of tune."
-msgstr ""
+msgid "Evening tuning"
+msgstr "Chỉnh âm buổi tối"
 
 msgid "Practice rank"
 msgstr "Hàng luyện tập"
-
-msgid ""
-"Tune four pipes with free hints and no score to get a feel for the wobble."
-msgstr ""
-
-msgid ""
-"Review your best score, the ranks and pipes you have tuned, and your "
-"challenge results."
-msgstr ""
-
-msgid "Preview the cellar tuning cues one by one."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player."
-msgstr ""
-"Một hàng ống ngày, tuần và tháng, cùng những ống cho mọi người chơi."
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player. "
-"{resets}"
-msgstr ""
-"Một hàng ống ngày, tuần và tháng, cùng những ống cho mọi người chơi. "
-"{resets}"
-
-msgid "Evening tuning"
-msgstr "Chỉnh âm buổi tối"
 
 #. placeholders: {sentence_start3}, {k2}
 #. one sentence of a longer line
@@ -80485,6 +80406,85 @@ msgstr "Rời đi từ menu tạm dừng thì hàng ống không được tính.
 
 msgid "rank"
 msgstr ""
+
+msgid "The Echo"
+msgstr "The Echo"
+
+msgid ""
+"Tune the pipes of the cellar's Echo one by one until every wobble settles "
+"still."
+msgstr ""
+
+msgid "1 rank"
+msgstr "1 hàng ống"
+
+#. placeholders: {n}
+msgid "{n} ranks"
+msgstr "{n} hàng ống"
+
+msgid "1 practice rank"
+msgstr "1 hàng luyện tập"
+
+#. placeholders: {n}
+msgid "{n} practice ranks"
+msgstr "{n} hàng luyện tập"
+
+#. placeholders: {best}, {ranks}
+#. one sentence of a longer line
+msgid "Evening tuning: {best}, {ranks} tuned."
+msgstr "Chỉnh âm buổi tối: {best}, đã chỉnh {ranks}."
+
+#. placeholders: {best}, {ranks}
+msgid "Records. Evening tuning: {best}, {ranks} tuned."
+msgstr "Thành tích. Chỉnh âm buổi tối: {best}, đã chỉnh {ranks}."
+
+#. placeholders: {pipes_words}, {perfect}, {practice}
+msgid ""
+"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
+"hint, and {practice}."
+msgstr ""
+"Đã chỉnh đến nay: tổng cộng {pipes_words}, {perfect} ống trúng ngay lần đầu "
+"không cần gợi ý, và {practice}."
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening tuning, best {b}"
+msgstr "{PLAY}, chỉnh âm buổi tối, kỷ lục {b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening tuning"
+msgstr "{PLAY}, chỉnh âm buổi tối"
+
+#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
+msgid ""
+"Tune a rank of {pipes_words}, each starting between {steps_words} and "
+"{steps_words2} out of tune."
+msgstr ""
+
+msgid ""
+"Tune four pipes with free hints and no score to get a feel for the wobble."
+msgstr ""
+
+msgid ""
+"Review your best score, the ranks and pipes you have tuned, and your "
+"challenge results."
+msgstr ""
+
+msgid "Preview the cellar tuning cues one by one."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player."
+msgstr ""
+"Một hàng ống ngày, tuần và tháng, cùng những ống cho mọi người chơi."
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player. "
+"{resets}"
+msgstr ""
+"Một hàng ống ngày, tuần và tháng, cùng những ống cho mọi người chơi. "
+"{resets}"
 
 msgid "1 pipe"
 msgstr "1 ống"
