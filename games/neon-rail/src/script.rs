@@ -268,6 +268,48 @@ fn base_approach(kind: Kind) -> f64 {
     }
 }
 
+/// What an arrival of `kind` is worth at `level`.
+fn value_of(kind: Kind, level: usize) -> i32 {
+    let step = level as i32;
+    match kind {
+        Flow => 12 + 2 * step,
+        FastPasser => 18 + 2 * step,
+        Salvage => 60 + 15 * step,
+        Repair => 16 + 2 * step,
+        _ => 0,
+    }
+}
+
+/// How often an arrival brings a partner: none in the first two sectors,
+/// then more the deeper the run goes.
+pub fn pair_chance(level: usize) -> f64 {
+    if level < 2 {
+        0.0
+    } else {
+        (0.12 + 0.04 * (level - 2) as f64).min(0.4)
+    }
+}
+
+/// A second arrival to land with one of `kind`, in another lane, needing
+/// a different answer: a fast passer to join while a drone comes, debris
+/// to leave while flow comes. Every pair leaves a lane that is safe. None
+/// on Security intercept, which pairs its own hunters.
+fn partner(run: &mut Run, kind: Kind, level: usize, intercept: bool) -> Option<Kind> {
+    let choices: &[Kind] = match kind {
+        FastPasser => &[Drone, Debris],
+        Flow => &[Debris, Drone],
+        Debris => &[FastPasser, Flow],
+        Drone => &[FastPasser, Flow, Debris],
+        Unstable => &[Flow],
+        Salvage => &[Debris],
+        _ => &[],
+    };
+    if intercept || choices.is_empty() || run.rng().unit() >= pair_chance(level) {
+        return None;
+    }
+    Some(choices[run.rng().below(choices.len() as u32) as usize])
+}
+
 fn briefing(route: Route, pick: u32) -> &'static str {
     let lines: &[&str] = match route {
         Route::Departure => {
@@ -467,14 +509,7 @@ pub fn generate(
             }
             _ => Lane::from_index(run.rng().below(3) as usize),
         };
-        let step = level as i32;
-        let value = match kind {
-            Flow => 12 + 2 * step,
-            FastPasser => 18 + 2 * step,
-            Salvage => 60 + 15 * step,
-            Repair => 16 + 2 * step,
-            _ => 0,
-        };
+        let value = value_of(kind, level);
         if kind == Blockade {
             last_blockade = spawn;
         }
@@ -497,6 +532,17 @@ pub fn generate(
             for l in (0..3).filter(|&l| l != open) {
                 run.push_event(spawn, kind, Lane::from_index(l), value, approach);
             }
+        } else if let Some(partner) = partner(run, kind, level, intercept) {
+            // Two at once, in different lanes, each needing its own answer.
+            // Both are called out together and land together, on the
+            // longer of their warnings, so neither is rushed.
+            let other =
+                Lane::from_index((lane.index().unwrap_or(1) + 1 + run.rng().below(2) as usize) % 3);
+            let theirs = (base_approach(partner) * warn).max(shortest);
+            let both = approach.max(theirs);
+            let spawn = resolve - both;
+            run.push_event(spawn, kind, lane, value, both);
+            run.push_event(spawn, partner, other, value_of(partner, level), both);
         } else {
             run.push_event(spawn, kind, lane, value, approach);
         }

@@ -18,7 +18,9 @@ mod bends;
 #[path = "chase.rs"]
 mod chase;
 pub use bends::{Bend, BendState, BEND_CLEAR, BEND_WARN, SCRAPE_DAMAGE};
-pub use chase::{Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, KILL_END_S, LOCK_S, RAM_S, SHADOW_S};
+pub use chase::{
+    Chase, Interceptor, AHEAD_S, ARMOR, CHASE_S, KILL_END_S, LOCK_S, RAM_S, SHADOW_REACT, SHADOW_S,
+};
 
 /// How long a boost lasts, in seconds.
 pub const BOOST_DURATION: f64 = 0.9;

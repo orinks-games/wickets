@@ -39,7 +39,13 @@
 //! | Friendly traffic | at ease | mid | |
 //! | Fast passer | tense | mid | hurry |
 //! | Debris | tense | high | danger |
+//! | Hunter drone | tense | high | danger |
+//! | Crossing traffic | tense | mid | hurry |
+//! | Bend | tense | mid | hurry |
 //! | Blockade | dire | high | danger |
+//! | Interceptor lock | dire | high | danger |
+//! | Interceptor ram | dire | high | danger |
+//! | Interceptor ahead | dire | high | danger |
 //! | Done | at ease | high | |
 
 use hearken::Ctx;
@@ -221,7 +227,11 @@ impl Director {
             held >= HOLD_S
         };
         let built = self.nudges >= NUDGES_PER_TURN;
-        if (held || built) && self.nudges > 0 && self.since_turn >= self.gap && self.since_change >= NUDGE_GAP_S {
+        if (held || built)
+            && self.nudges > 0
+            && self.since_turn >= self.gap
+            && self.since_change >= NUDGE_GAP_S
+        {
             return Some(Change::Turn(self.turn_now(now)));
         }
         if (self.moved >= NUDGE_AT || held) && self.since_change >= NUDGE_GAP_S && !built {
@@ -283,7 +293,13 @@ pub struct LessonMood {
     pub danger: bool,
 }
 
-const fn lesson_mood(tension: u8, energy: u8, intensity: f32, hurry: bool, danger: bool) -> LessonMood {
+const fn lesson_mood(
+    tension: u8,
+    energy: u8,
+    intensity: f32,
+    hurry: bool,
+    danger: bool,
+) -> LessonMood {
     LessonMood {
         bands: Bands { tension, energy },
         intensity,
@@ -294,13 +310,19 @@ const fn lesson_mood(tension: u8, energy: u8, intensity: f32, hurry: bool, dange
 
 /// The tutorial's moods, one for each step in order and one for its
 /// closing line (see the module docs).
-pub const LESSON_MOODS: [LessonMood; 7] = [
+pub const LESSON_MOODS: [LessonMood; 13] = [
     lesson_mood(0, 0, 0.2, false, false),
     lesson_mood(0, 1, 0.4, false, false),
     lesson_mood(0, 1, 0.5, false, false),
     lesson_mood(1, 1, 0.6, true, false),
     lesson_mood(1, 2, 0.7, false, true),
+    lesson_mood(1, 2, 0.7, false, true),
+    lesson_mood(1, 1, 0.7, true, false),
+    lesson_mood(1, 1, 0.7, true, false),
     lesson_mood(2, 2, 0.9, false, true),
+    lesson_mood(2, 2, 0.9, false, true),
+    lesson_mood(2, 2, 0.95, false, true),
+    lesson_mood(2, 2, 1.0, false, true),
     lesson_mood(0, 2, 1.0, false, false),
 ];
 
@@ -353,7 +375,8 @@ impl LessonMusic {
             let plan = SongPlan::new(LESSON_STYLE, Seed::dated("neon-rail/tutorial"))
                 .live()
                 .for_lesson();
-            self.score.start_song(ctx, &cues::SCORE, now.mood(), Some(plan));
+            self.score
+                .start_song(ctx, &cues::SCORE, now.mood(), Some(plan));
             self.director = Director::lesson(now.bands);
             self.step = step;
         }
