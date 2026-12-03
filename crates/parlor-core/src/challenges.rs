@@ -405,7 +405,7 @@ mod tests {
     #[test]
     fn a_challenge_starts_on_the_first_day_of_its_period() {
         let first = |d, period| Challenge::on(d, "g", period).first_day();
-        // Week 49 of 2026 starts in November and runs into December.
+        // Week 49 of 2026 starts in month 11 and ends in month 12.
         let thu = Date::new(2026, 12, 3);
         assert_eq!(first(thu, Period::Daily), thu);
         assert_eq!(first(thu, Period::Weekly), Date::new(2026, 11, 30));

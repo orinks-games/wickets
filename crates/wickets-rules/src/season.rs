@@ -1,7 +1,7 @@
 use serde::{Deserialize, Serialize};
 
 /// The four seasons, by the meteorological calendar of the northern
-/// hemisphere: winter is December to February.
+/// hemisphere: winter is months 12, 1 and 2.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
 pub enum Season {
