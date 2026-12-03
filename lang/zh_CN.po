@@ -77484,85 +77484,11 @@ msgstr "Up和Down选择音管排，Enter读出简报，Escape返回。每位玩�
 msgid "Opening the challenge of The Echo."
 msgstr "正在打开The Echo的挑战。"
 
-msgid "The Echo"
-msgstr "The Echo"
-
-msgid ""
-"Tune the pipes of the cellar's Echo one by one until every wobble settles "
-"still."
-msgstr ""
-
-msgid "1 rank"
-msgstr "1排音管"
-
-#. placeholders: {n}
-msgid "{n} ranks"
-msgstr "{n}排音管"
-
-msgid "1 practice rank"
-msgstr "1排练习音管"
-
-#. placeholders: {n}
-msgid "{n} practice ranks"
-msgstr "{n}排练习音管"
-
-#. placeholders: {best}, {ranks}
-#. one sentence of a longer line
-msgid "Evening tuning: {best}, {ranks} tuned."
-msgstr "傍晚调音：{best}，调好了{ranks}。"
-
-#. placeholders: {best}, {ranks}
-msgid "Records. Evening tuning: {best}, {ranks} tuned."
-msgstr "纪录。傍晚调音：{best}，调好了{ranks}。"
-
-#. placeholders: {pipes_words}, {perfect}, {practice}
-msgid ""
-"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
-"hint, and {practice}."
-msgstr "到目前为止调好了：总共{pipes_words}，{perfect}根一次成功且没用提示，还有{practice}。"
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening tuning, best {b}"
-msgstr "{PLAY}，傍晚调音，最高分{b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening tuning"
-msgstr "{PLAY}，傍晚调音"
-
-#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
-msgid ""
-"Tune a rank of {pipes_words}, each starting between {steps_words} and "
-"{steps_words2} out of tune."
-msgstr ""
+msgid "Evening tuning"
+msgstr "傍晚调音"
 
 msgid "Practice rank"
 msgstr "练习音管排"
-
-msgid ""
-"Tune four pipes with free hints and no score to get a feel for the wobble."
-msgstr ""
-
-msgid ""
-"Review your best score, the ranks and pipes you have tuned, and your "
-"challenge results."
-msgstr ""
-
-msgid "Preview the cellar tuning cues one by one."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player."
-msgstr "每日、每周和每月的音管排，每位玩家的音管都一样。"
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly rank, the same pipes for every player. "
-"{resets}"
-msgstr "每日、每周和每月的音管排，每位玩家的音管都一样。{resets}"
-
-msgid "Evening tuning"
-msgstr "傍晚调音"
 
 #. placeholders: {sentence_start3}, {k2}
 #. one sentence of a longer line
@@ -77795,6 +77721,80 @@ msgstr "从暂停菜单离开，这排音管不算数。"
 
 msgid "rank"
 msgstr ""
+
+msgid "The Echo"
+msgstr "The Echo"
+
+msgid ""
+"Tune the pipes of the cellar's Echo one by one until every wobble settles "
+"still."
+msgstr ""
+
+msgid "1 rank"
+msgstr "1排音管"
+
+#. placeholders: {n}
+msgid "{n} ranks"
+msgstr "{n}排音管"
+
+msgid "1 practice rank"
+msgstr "1排练习音管"
+
+#. placeholders: {n}
+msgid "{n} practice ranks"
+msgstr "{n}排练习音管"
+
+#. placeholders: {best}, {ranks}
+#. one sentence of a longer line
+msgid "Evening tuning: {best}, {ranks} tuned."
+msgstr "傍晚调音：{best}，调好了{ranks}。"
+
+#. placeholders: {best}, {ranks}
+msgid "Records. Evening tuning: {best}, {ranks} tuned."
+msgstr "纪录。傍晚调音：{best}，调好了{ranks}。"
+
+#. placeholders: {pipes_words}, {perfect}, {practice}
+msgid ""
+"Tuned so far: {pipes_words} in all, {perfect} at the first try without a "
+"hint, and {practice}."
+msgstr "到目前为止调好了：总共{pipes_words}，{perfect}根一次成功且没用提示，还有{practice}。"
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening tuning, best {b}"
+msgstr "{PLAY}，傍晚调音，最高分{b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening tuning"
+msgstr "{PLAY}，傍晚调音"
+
+#. placeholders: {pipes_words}, {steps_words}, {steps_words2}
+msgid ""
+"Tune a rank of {pipes_words}, each starting between {steps_words} and "
+"{steps_words2} out of tune."
+msgstr ""
+
+msgid ""
+"Tune four pipes with free hints and no score to get a feel for the wobble."
+msgstr ""
+
+msgid ""
+"Review your best score, the ranks and pipes you have tuned, and your "
+"challenge results."
+msgstr ""
+
+msgid "Preview the cellar tuning cues one by one."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player."
+msgstr "每日、每周和每月的音管排，每位玩家的音管都一样。"
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly rank, the same pipes for every player. "
+"{resets}"
+msgstr "每日、每周和每月的音管排，每位玩家的音管都一样。{resets}"
 
 msgid "1 pipe"
 msgstr "1根音管"
