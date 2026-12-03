@@ -443,18 +443,6 @@ msgstr "明日は{holiday}です。"
 msgid "{holiday} is in {days} days."
 msgstr "{holiday}まであと{days}日です。"
 
-msgid "spring"
-msgstr "春"
-
-msgid "summer"
-msgstr "夏"
-
-msgid "autumn"
-msgstr "秋"
-
-msgid "winter"
-msgstr "冬"
-
 msgid "Dragon"
 msgstr "竜"
 
@@ -1817,6 +1805,18 @@ msgstr "週"
 
 msgid "month"
 msgstr "月"
+
+msgid "spring"
+msgstr "春"
+
+msgid "summer"
+msgstr "夏"
+
+msgid "autumn"
+msgstr "秋"
+
+msgid "winter"
+msgstr "冬"
 
 msgid "About the parlor"
 msgstr "遊戯館について"
@@ -4599,139 +4599,6 @@ msgid "Easter {year}: {best_word} {best}, {golden} in one hunt."
 msgstr "{year}年のイースター：{best_word}{best}、一回の卵探しで{golden}。"
 
 msgid ""
-"Run the Easter meadow lanes to catch falling eggs, bank them at the cart, "
-"and dodge mud clods and bees."
-msgstr ""
-
-msgid "meadow"
-msgstr "草原"
-
-#. placeholders: {best_line}
-msgid "Endless meadow: {best_line}."
-msgstr "エンドレスの草原：{best_line}。"
-
-msgid "endless"
-msgstr "エンドレス"
-
-msgid "Endless meadow: locked until the meadow is cleared."
-msgstr "エンドレスの草原：草原をクリアするまで未解放。"
-
-#. one sentence of a longer line
-msgid "Records."
-msgstr "記録。"
-
-#. placeholders: {meadow}, {cleared}, {ROUNDS}, {endless}
-msgid ""
-"Records. The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared. "
-"{endless}"
-msgstr "記録。草原：{meadow}、{ROUNDS}ラウンド中{cleared}ラウンドクリア。{endless}"
-
-#. placeholders: {meadow}, {cleared}, {ROUNDS}
-#. one sentence of a longer line
-msgid "The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared."
-msgstr "草原：{meadow}、{ROUNDS}ラウンド中{cleared}ラウンドクリア。"
-
-#. one sentence of a longer line
-msgid "Challenges."
-msgstr "チャレンジ。"
-
-#. placeholders: {join}
-msgid "Challenges. {join}"
-msgstr "チャレンジ。{join}"
-
-msgid "easter morning"
-msgstr "イースターの朝"
-
-#. placeholders: {best}
-msgid "Endless meadow, {best}"
-msgstr "エンドレスの草原、{best}"
-
-msgid ""
-"Endless rounds that get faster each time, with no egg target. Every fifth "
-"cracked egg breaks a basket, so play until your baskets run out."
-msgstr ""
-
-msgid "Endless meadow"
-msgstr "エンドレスの草原"
-
-#. placeholders: {ROUNDS}
-msgid "Clear all {ROUNDS} rounds of the meadow to open the endless meadow."
-msgstr ""
-
-#. placeholders: {ROUNDS}
-msgid "Clear all {ROUNDS} rounds of the meadow to unlock endless play."
-msgstr ""
-
-#. placeholders: {PLAY}, {meadow_best}
-msgid "{PLAY}, the meadow, {meadow_best}"
-msgstr "{PLAY}、草原、{meadow_best}"
-
-#. placeholders: {ROUNDS}
-#. one sentence of a longer line
-msgid ""
-"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
-"enough eggs before the bell."
-msgstr ""
-
-#. placeholders: {ROUNDS}, {cleared}
-msgid ""
-"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
-"enough eggs before the bell. You have cleared {cleared} of {ROUNDS} rounds "
-"so far."
-msgstr ""
-
-#. placeholders: {cleared}, {ROUNDS}
-#. one sentence of a longer line
-msgid "You have cleared {cleared} of {ROUNDS} rounds so far."
-msgstr ""
-
-msgid "Practice lanes"
-msgstr "練習レーン"
-
-msgid ""
-"Practice across three slow lanes with every kind of drop introduced as it "
-"first falls. Nothing costs a basket and no score is saved."
-msgstr ""
-
-msgid ""
-"Check your best scores, cleared rounds, Easter keepsakes, and challenge "
-"results. Enter turns the page."
-msgstr ""
-
-msgid "Preview every gameplay sound in the meadow by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
-"the same drops for every player."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
-"the same drops for every player. {resets}"
-msgstr ""
-
-msgid "Spoken call-outs: on. Each drop is called with its lane."
-msgstr "音声の案内：オン。落ちてくるものをレーンといっしょに伝えます。"
-
-msgid ""
-"Spoken call-outs: off. From your next run, everything you bank scores a "
-"tenth more."
-msgstr ""
-
-msgid ""
-"When on, a voice announces each drop and its lane as it starts to fall. "
-"Leave it off for a whole run to earn a tenth more on everything you bank."
-msgstr ""
-
-msgid ""
-"Up and Down move through the menu, Enter chooses, and Escape returns to the "
-"parlor."
-msgstr ""
-
-msgid ""
 "Up and Down choose a sound, Enter plays it from its place in play, Escape "
 "goes back. Falling sounds fall from high to low and land."
 msgstr ""
@@ -4935,6 +4802,139 @@ msgstr "Basket Runのタイトルに戻ります。"
 
 msgid "no score yet"
 msgstr "まだスコアなし"
+
+msgid ""
+"Run the Easter meadow lanes to catch falling eggs, bank them at the cart, "
+"and dodge mud clods and bees."
+msgstr ""
+
+msgid "meadow"
+msgstr "草原"
+
+#. placeholders: {best_line}
+msgid "Endless meadow: {best_line}."
+msgstr "エンドレスの草原：{best_line}。"
+
+msgid "endless"
+msgstr "エンドレス"
+
+msgid "Endless meadow: locked until the meadow is cleared."
+msgstr "エンドレスの草原：草原をクリアするまで未解放。"
+
+#. one sentence of a longer line
+msgid "Records."
+msgstr "記録。"
+
+#. placeholders: {meadow}, {cleared}, {ROUNDS}, {endless}
+msgid ""
+"Records. The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared. "
+"{endless}"
+msgstr "記録。草原：{meadow}、{ROUNDS}ラウンド中{cleared}ラウンドクリア。{endless}"
+
+#. placeholders: {meadow}, {cleared}, {ROUNDS}
+#. one sentence of a longer line
+msgid "The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared."
+msgstr "草原：{meadow}、{ROUNDS}ラウンド中{cleared}ラウンドクリア。"
+
+#. one sentence of a longer line
+msgid "Challenges."
+msgstr "チャレンジ。"
+
+#. placeholders: {join}
+msgid "Challenges. {join}"
+msgstr "チャレンジ。{join}"
+
+msgid "easter morning"
+msgstr "イースターの朝"
+
+#. placeholders: {best}
+msgid "Endless meadow, {best}"
+msgstr "エンドレスの草原、{best}"
+
+msgid ""
+"Endless rounds that get faster each time, with no egg target. Every fifth "
+"cracked egg breaks a basket, so play until your baskets run out."
+msgstr ""
+
+msgid "Endless meadow"
+msgstr "エンドレスの草原"
+
+#. placeholders: {ROUNDS}
+msgid "Clear all {ROUNDS} rounds of the meadow to open the endless meadow."
+msgstr ""
+
+#. placeholders: {ROUNDS}
+msgid "Clear all {ROUNDS} rounds of the meadow to unlock endless play."
+msgstr ""
+
+#. placeholders: {PLAY}, {meadow_best}
+msgid "{PLAY}, the meadow, {meadow_best}"
+msgstr "{PLAY}、草原、{meadow_best}"
+
+#. placeholders: {ROUNDS}
+#. one sentence of a longer line
+msgid ""
+"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
+"enough eggs before the bell."
+msgstr ""
+
+#. placeholders: {ROUNDS}, {cleared}
+msgid ""
+"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
+"enough eggs before the bell. You have cleared {cleared} of {ROUNDS} rounds "
+"so far."
+msgstr ""
+
+#. placeholders: {cleared}, {ROUNDS}
+#. one sentence of a longer line
+msgid "You have cleared {cleared} of {ROUNDS} rounds so far."
+msgstr ""
+
+msgid "Practice lanes"
+msgstr "練習レーン"
+
+msgid ""
+"Practice across three slow lanes with every kind of drop introduced as it "
+"first falls. Nothing costs a basket and no score is saved."
+msgstr ""
+
+msgid ""
+"Check your best scores, cleared rounds, Easter keepsakes, and challenge "
+"results. Enter turns the page."
+msgstr ""
+
+msgid "Preview every gameplay sound in the meadow by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
+"the same drops for every player."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
+"the same drops for every player. {resets}"
+msgstr ""
+
+msgid "Spoken call-outs: on. Each drop is called with its lane."
+msgstr "音声の案内：オン。落ちてくるものをレーンといっしょに伝えます。"
+
+msgid ""
+"Spoken call-outs: off. From your next run, everything you bank scores a "
+"tenth more."
+msgstr ""
+
+msgid ""
+"When on, a voice announces each drop and its lane as it starts to fall. "
+"Leave it off for a whole run to earn a tenth more on everything you bank."
+msgstr ""
+
+msgid ""
+"Up and Down move through the menu, Enter chooses, and Escape returns to the "
+"parlor."
+msgstr ""
 
 msgid "egg"
 msgstr "卵"
@@ -36249,93 +36249,6 @@ msgstr "最初の火種ですべて灯すとボーナスです。"
 msgid "Opening the Lamplighter challenge."
 msgstr "Lamplighterのチャレンジを開きます。"
 
-msgid "lamplighter"
-msgstr ""
-
-msgid "Lamplighter"
-msgstr "Lamplighter"
-
-msgid ""
-"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
-"walls before it burns down."
-msgstr ""
-
-#. placeholders: {b}
-msgid "best score {b}"
-msgstr "自己ベスト{b}"
-
-#. placeholders: {time_words}
-msgid "fastest hall {time_words}"
-msgstr "最速の廊下{time_words}"
-
-msgid "no hall lit yet"
-msgstr "まだ灯した廊下はありません"
-
-msgid "1 evening round"
-msgstr "夕方のラウンド1回"
-
-#. placeholders: {n}
-msgid "{n} evening rounds"
-msgstr "夕方のラウンド{n}回"
-
-msgid "1 practice hall"
-msgstr "練習の廊下1回"
-
-#. placeholders: {n}
-msgid "{n} practice halls"
-msgstr "練習の廊下{n}回"
-
-#. placeholders: {best}, {fastest}
-#. one sentence of a longer line
-msgid "Evening round: {best}, {fastest}."
-msgstr "夕方のラウンド：{best}、{fastest}。"
-
-#. placeholders: {best}, {fastest}
-msgid "Records. Evening round: {best}, {fastest}."
-msgstr "記録。夕方のラウンド：{best}、{fastest}。"
-
-#. placeholders: {rounds}, {practice}, {lamps_words}
-msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
-msgstr "これまでに灯したもの：{rounds}、{practice}、合計{lamps_words}のランプ。"
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening round, best {b}"
-msgstr "{PLAY}、夕方のラウンド、ベスト{b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening round"
-msgstr "{PLAY}、夕方のラウンド"
-
-#. placeholders: {length}, {lamps_words}, {time_words}
-msgid ""
-"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
-"burns for {time_words}."
-msgstr ""
-
-msgid "Practice hall"
-msgstr "練習の廊下"
-
-msgid "A short hall with no taper and no score so you can learn the ropes."
-msgstr ""
-
-msgid ""
-"Your best score, fastest hall, lamps lit, and your challenge results."
-msgstr "自己ベスト、最速の廊下、灯したランプ、チャレンジの結果。"
-
-msgid "Play the sounds you need in the hall."
-msgstr "廊下で必要な音を鳴らします。"
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player."
-msgstr "デイリー、ウィークリー、マンスリーの廊下。ランプは全員同じです。"
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player. "
-"{resets}"
-msgstr "デイリー、ウィークリー、マンスリーの廊下。ランプは全員同じです。{resets}"
-
 msgid "lit"
 msgstr ""
 
@@ -36347,6 +36260,9 @@ msgstr ""
 
 msgid "Evening round"
 msgstr "夕方のラウンド"
+
+msgid "Practice hall"
+msgstr "練習の廊下"
 
 #. placeholders: {sentence_start}
 msgid "{sentence_start} lights your taper and starts the clock."
@@ -36627,6 +36543,90 @@ msgstr "一時停止メニューからやめると、廊下は記録されませ
 
 msgid "round"
 msgstr ""
+
+msgid "lamplighter"
+msgstr ""
+
+msgid "Lamplighter"
+msgstr "Lamplighter"
+
+msgid ""
+"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
+"walls before it burns down."
+msgstr ""
+
+#. placeholders: {b}
+msgid "best score {b}"
+msgstr "自己ベスト{b}"
+
+#. placeholders: {time_words}
+msgid "fastest hall {time_words}"
+msgstr "最速の廊下{time_words}"
+
+msgid "no hall lit yet"
+msgstr "まだ灯した廊下はありません"
+
+msgid "1 evening round"
+msgstr "夕方のラウンド1回"
+
+#. placeholders: {n}
+msgid "{n} evening rounds"
+msgstr "夕方のラウンド{n}回"
+
+msgid "1 practice hall"
+msgstr "練習の廊下1回"
+
+#. placeholders: {n}
+msgid "{n} practice halls"
+msgstr "練習の廊下{n}回"
+
+#. placeholders: {best}, {fastest}
+#. one sentence of a longer line
+msgid "Evening round: {best}, {fastest}."
+msgstr "夕方のラウンド：{best}、{fastest}。"
+
+#. placeholders: {best}, {fastest}
+msgid "Records. Evening round: {best}, {fastest}."
+msgstr "記録。夕方のラウンド：{best}、{fastest}。"
+
+#. placeholders: {rounds}, {practice}, {lamps_words}
+msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
+msgstr "これまでに灯したもの：{rounds}、{practice}、合計{lamps_words}のランプ。"
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening round, best {b}"
+msgstr "{PLAY}、夕方のラウンド、ベスト{b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening round"
+msgstr "{PLAY}、夕方のラウンド"
+
+#. placeholders: {length}, {lamps_words}, {time_words}
+msgid ""
+"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
+"burns for {time_words}."
+msgstr ""
+
+msgid "A short hall with no taper and no score so you can learn the ropes."
+msgstr ""
+
+msgid ""
+"Your best score, fastest hall, lamps lit, and your challenge results."
+msgstr "自己ベスト、最速の廊下、灯したランプ、チャレンジの結果。"
+
+msgid "Play the sounds you need in the hall."
+msgstr "廊下で必要な音を鳴らします。"
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player."
+msgstr "デイリー、ウィークリー、マンスリーの廊下。ランプは全員同じです。"
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player. "
+"{resets}"
+msgstr "デイリー、ウィークリー、マンスリーの廊下。ランプは全員同じです。{resets}"
 
 msgid "1 lamp"
 msgstr "ランプ1つ"
@@ -40420,211 +40420,6 @@ msgid ""
 "A band from the next village plays on Larkfield's green after supper today."
 msgstr "今日は夕食のあと、隣の村の楽団がLarkfieldの広場で演奏します。"
 
-msgid "larkfield"
-msgstr ""
-
-msgid ""
-"Turn an empty river hamlet into a lively home, farming the fields, raising "
-"buildings and helping every settler achieve their dream."
-msgstr ""
-
-#. placeholders: {STORIES}
-#. one sentence of a longer line
-msgid ""
-"Each settler who sees their dream come true leaves something here: "
-"{STORIES} to find."
-msgstr "夢をかなえた開拓民は、ここに何かを残していきます。見つけられるのは{STORIES}個です。"
-
-#. one sentence of a longer line
-msgid "The keepsake shelf is empty."
-msgstr "記念品の棚は空っぽです。"
-
-#. placeholders: {STORIES}
-msgid ""
-"The keepsake shelf is empty. Each settler who sees their dream come true "
-"leaves something here: {STORIES} to find."
-msgstr "記念品の棚は空っぽです。夢をかなえた開拓民は、ここに何かを残していきます。見つけられるのは{STORIES}個です。"
-
-#. placeholders: {kept}, {STORIES}
-msgid "The keepsake shelf: {kept} of {STORIES}."
-msgstr "記念品の棚、全{STORIES}個中{kept}個。"
-
-#. placeholders: {day_of_season}, {name}, {year}
-#. one sentence of a longer line
-msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
-msgstr "村の様子：{name}の{day_of_season}日目、{year}年目。"
-
-#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
-msgid ""
-"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
-"buildings, {n2}, {n3}."
-msgstr ""
-"村の様子：{name}の{day_of_season}日目、{year}年目。{n}、建物は全8棟中{built}棟、{n2}、{n3}。"
-
-#. placeholders: {n}, {built}, {n2}, {n3}
-#. one sentence of a longer line
-msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
-msgstr "{n}、建物は全8棟中{built}棟、{n2}、{n3}。"
-
-msgid "settler"
-msgstr "開拓民"
-
-msgid "settlers"
-msgstr "開拓民"
-
-msgid "keepsake"
-msgstr "記念品"
-
-msgid "keepsakes"
-msgstr "記念品"
-
-msgid "festival held"
-msgstr "祭りを開催"
-
-msgid "festivals held"
-msgstr "祭りを開催"
-
-msgid "No hamlet yet."
-msgstr "まだ村がありません。"
-
-msgid "No full years yet."
-msgstr "まだ丸一年たっていません。"
-
-msgid "1 full year in Larkfield."
-msgstr "Larkfieldで丸1年。"
-
-#. placeholders: {n}
-msgid "{n} full years in Larkfield."
-msgstr "Larkfieldで丸{n}年。"
-
-#. placeholders: {hamlet}, {years}
-msgid "Records. {hamlet} {years}"
-msgstr "記録。{hamlet}{years}"
-
-#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
-msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
-msgstr "{PLAY}、{name}の{day_of_season}日目、{year}年目"
-
-msgid "Back to your hamlet. 1 settler lives there."
-msgstr "村に戻ります。住人は1人です。"
-
-#. one sentence of a longer line
-msgid "Back to your hamlet."
-msgstr "村に戻ります。"
-
-#. placeholders: {settlers}
-msgid "Back to your hamlet. {settlers} settlers live there."
-msgstr "村に戻ります。住人は{settlers}人です。"
-
-#. placeholders: {settlers}
-#. one sentence of a longer line
-msgid "{settlers} settlers live there."
-msgstr "住人は{settlers}人です。"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, a new hamlet"
-msgstr "{PLAY}、新しい村"
-
-msgid ""
-"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
-"Your hamlet is saved between visits."
-msgstr ""
-
-msgid ""
-"Your hamlet so far, the years you have kept it, and your challenge results."
-msgstr "これまでの村、続けてきた年数、チャレンジの結果です。"
-
-#. one sentence of a longer line
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal. {resets}"
-msgstr ""
-
-#. placeholders: {kept}, {STORIES}
-msgid "Keepsake shelf, {kept} of {STORIES}"
-msgstr "記念品の棚、全{STORIES}個中{kept}個"
-
-msgid "What each settler left you when their dream came true."
-msgstr "夢をかなえた開拓民が残していったものです。"
-
-#. placeholders: {name}
-msgid "Pace: {name}"
-msgstr "ペース：{name}"
-
-#. placeholders: {name}
-#. one sentence of a longer line
-msgid "Pace: {name}."
-msgstr "ペース：{name}。"
-
-#. placeholders: {name}, {about}
-msgid "Pace: {name}. {about}"
-msgstr "ペース：{name}。{about}"
-
-msgid ""
-"How often visitors, troubles and storms come to your hamlet. Challenges are "
-"not changed."
-msgstr "来訪者、困りごと、嵐が村に来る頻度です。チャレンジは変わりません。"
-
-#. placeholders: {name}
-msgid "Day length: {name}"
-msgstr "一日の長さ：{name}"
-
-msgid ""
-"How long a day lasts from the morning to the supper bell. Longer days leave "
-"more time to walk and work."
-msgstr "朝から夕食の鐘までの長さです。一日が長いほど、歩いて働く時間が増えます。"
-
-msgid "Settlers' tune: off"
-msgstr "住人の調べ：オフ"
-
-msgid "Settlers' tune: on"
-msgstr "住人の調べ：オン"
-
-msgid ""
-"When on, every settler plays their instrument from where they are working. "
-"Off, only the birds and the river."
-msgstr "オンなら、開拓民が働いている場所でそれぞれ楽器を演奏します。オフなら、鳥と川の音だけです。"
-
-msgid "Work from along the lane: off"
-msgstr "小道沿いの仕事の音：オフ"
-
-msgid "Work from along the lane: on"
-msgstr "小道沿いの仕事の音：オン"
-
-msgid ""
-"When on, the sounds of settlers chopping, hammering and fishing play from "
-"wherever they are. Off, only the work where you stand."
-msgstr ""
-"オンなら、開拓民が木を切ったり、金づちを打ったり、釣りをしたりする音がその場所から聞こえます。オフなら、自分のいる場所の作業音だけです。"
-
-msgid "Start over"
-msgstr "やり直す"
-
-msgid ""
-"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
-"shelf go. Settings and challenge results are kept."
-msgstr "村を離れて新しい村を始めますか？開拓民、建物、記念品の棚はなくなります。設定とチャレンジの結果は残ります。"
-
-msgid "Started over"
-msgstr "やり直しました"
-
-msgid "Yes, start a new hamlet"
-msgstr "はい、新しい村を始める"
-
-msgid "No, keep my hamlet"
-msgstr "いいえ、村を残す"
-
-msgid ""
-"Leaves your hamlet for a new, empty one. Settings and challenge results are "
-"kept."
-msgstr "今の村を離れ、新しい空っぽの村を始めます。設定とチャレンジの結果は残ります。"
-
 msgid "Sow which seed?"
 msgstr "どの種をまきますか？"
 
@@ -41379,6 +41174,211 @@ msgstr "フィドル"
 
 msgid "harp"
 msgstr "ハープ"
+
+msgid "larkfield"
+msgstr ""
+
+msgid ""
+"Turn an empty river hamlet into a lively home, farming the fields, raising "
+"buildings and helping every settler achieve their dream."
+msgstr ""
+
+#. placeholders: {STORIES}
+#. one sentence of a longer line
+msgid ""
+"Each settler who sees their dream come true leaves something here: "
+"{STORIES} to find."
+msgstr "夢をかなえた開拓民は、ここに何かを残していきます。見つけられるのは{STORIES}個です。"
+
+#. one sentence of a longer line
+msgid "The keepsake shelf is empty."
+msgstr "記念品の棚は空っぽです。"
+
+#. placeholders: {STORIES}
+msgid ""
+"The keepsake shelf is empty. Each settler who sees their dream come true "
+"leaves something here: {STORIES} to find."
+msgstr "記念品の棚は空っぽです。夢をかなえた開拓民は、ここに何かを残していきます。見つけられるのは{STORIES}個です。"
+
+#. placeholders: {kept}, {STORIES}
+msgid "The keepsake shelf: {kept} of {STORIES}."
+msgstr "記念品の棚、全{STORIES}個中{kept}個。"
+
+#. placeholders: {day_of_season}, {name}, {year}
+#. one sentence of a longer line
+msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
+msgstr "村の様子：{name}の{day_of_season}日目、{year}年目。"
+
+#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
+msgid ""
+"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
+"buildings, {n2}, {n3}."
+msgstr ""
+"村の様子：{name}の{day_of_season}日目、{year}年目。{n}、建物は全8棟中{built}棟、{n2}、{n3}。"
+
+#. placeholders: {n}, {built}, {n2}, {n3}
+#. one sentence of a longer line
+msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
+msgstr "{n}、建物は全8棟中{built}棟、{n2}、{n3}。"
+
+msgid "settler"
+msgstr "開拓民"
+
+msgid "settlers"
+msgstr "開拓民"
+
+msgid "keepsake"
+msgstr "記念品"
+
+msgid "keepsakes"
+msgstr "記念品"
+
+msgid "festival held"
+msgstr "祭りを開催"
+
+msgid "festivals held"
+msgstr "祭りを開催"
+
+msgid "No hamlet yet."
+msgstr "まだ村がありません。"
+
+msgid "No full years yet."
+msgstr "まだ丸一年たっていません。"
+
+msgid "1 full year in Larkfield."
+msgstr "Larkfieldで丸1年。"
+
+#. placeholders: {n}
+msgid "{n} full years in Larkfield."
+msgstr "Larkfieldで丸{n}年。"
+
+#. placeholders: {hamlet}, {years}
+msgid "Records. {hamlet} {years}"
+msgstr "記録。{hamlet}{years}"
+
+#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
+msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
+msgstr "{PLAY}、{name}の{day_of_season}日目、{year}年目"
+
+msgid "Back to your hamlet. 1 settler lives there."
+msgstr "村に戻ります。住人は1人です。"
+
+#. one sentence of a longer line
+msgid "Back to your hamlet."
+msgstr "村に戻ります。"
+
+#. placeholders: {settlers}
+msgid "Back to your hamlet. {settlers} settlers live there."
+msgstr "村に戻ります。住人は{settlers}人です。"
+
+#. placeholders: {settlers}
+#. one sentence of a longer line
+msgid "{settlers} settlers live there."
+msgstr "住人は{settlers}人です。"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, a new hamlet"
+msgstr "{PLAY}、新しい村"
+
+msgid ""
+"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
+"Your hamlet is saved between visits."
+msgstr ""
+
+msgid ""
+"Your hamlet so far, the years you have kept it, and your challenge results."
+msgstr "これまでの村、続けてきた年数、チャレンジの結果です。"
+
+#. one sentence of a longer line
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal. {resets}"
+msgstr ""
+
+#. placeholders: {kept}, {STORIES}
+msgid "Keepsake shelf, {kept} of {STORIES}"
+msgstr "記念品の棚、全{STORIES}個中{kept}個"
+
+msgid "What each settler left you when their dream came true."
+msgstr "夢をかなえた開拓民が残していったものです。"
+
+#. placeholders: {name}
+msgid "Pace: {name}"
+msgstr "ペース：{name}"
+
+#. placeholders: {name}
+#. one sentence of a longer line
+msgid "Pace: {name}."
+msgstr "ペース：{name}。"
+
+#. placeholders: {name}, {about}
+msgid "Pace: {name}. {about}"
+msgstr "ペース：{name}。{about}"
+
+msgid ""
+"How often visitors, troubles and storms come to your hamlet. Challenges are "
+"not changed."
+msgstr "来訪者、困りごと、嵐が村に来る頻度です。チャレンジは変わりません。"
+
+#. placeholders: {name}
+msgid "Day length: {name}"
+msgstr "一日の長さ：{name}"
+
+msgid ""
+"How long a day lasts from the morning to the supper bell. Longer days leave "
+"more time to walk and work."
+msgstr "朝から夕食の鐘までの長さです。一日が長いほど、歩いて働く時間が増えます。"
+
+msgid "Settlers' tune: off"
+msgstr "住人の調べ：オフ"
+
+msgid "Settlers' tune: on"
+msgstr "住人の調べ：オン"
+
+msgid ""
+"When on, every settler plays their instrument from where they are working. "
+"Off, only the birds and the river."
+msgstr "オンなら、開拓民が働いている場所でそれぞれ楽器を演奏します。オフなら、鳥と川の音だけです。"
+
+msgid "Work from along the lane: off"
+msgstr "小道沿いの仕事の音：オフ"
+
+msgid "Work from along the lane: on"
+msgstr "小道沿いの仕事の音：オン"
+
+msgid ""
+"When on, the sounds of settlers chopping, hammering and fishing play from "
+"wherever they are. Off, only the work where you stand."
+msgstr ""
+"オンなら、開拓民が木を切ったり、金づちを打ったり、釣りをしたりする音がその場所から聞こえます。オフなら、自分のいる場所の作業音だけです。"
+
+msgid "Start over"
+msgstr "やり直す"
+
+msgid ""
+"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
+"shelf go. Settings and challenge results are kept."
+msgstr "村を離れて新しい村を始めますか？開拓民、建物、記念品の棚はなくなります。設定とチャレンジの結果は残ります。"
+
+msgid "Started over"
+msgstr "やり直しました"
+
+msgid "Yes, start a new hamlet"
+msgstr "はい、新しい村を始める"
+
+msgid "No, keep my hamlet"
+msgstr "いいえ、村を残す"
+
+msgid ""
+"Leaves your hamlet for a new, empty one. Settings and challenge results are "
+"kept."
+msgstr "今の村を離れ、新しい空っぽの村を始めます。設定とチャレンジの結果は残ります。"
 
 msgid "the gate"
 msgstr "門"
@@ -46455,202 +46455,6 @@ msgstr "今日はカモのパレードです。"
 msgid "Lantern float today."
 msgstr "今日は灯籠流しです。"
 
-msgid ""
-"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
-"trinkets on the beat."
-msgstr ""
-
-#. placeholders: {name}
-msgid "{name}: locked."
-msgstr "{name}：ロック中。"
-
-#. placeholders: {m}
-msgid "The endless river: {m} meters at best."
-msgstr "果てしない川：ベストは{m}メートル。"
-
-msgid "The endless river: not sailed yet."
-msgstr "果てしない川：まだ下っていません。"
-
-#. placeholders: {stars_phrase}, {join}, {endless}
-msgid "Records. {stars_phrase} in all. {join} {endless}"
-msgstr "記録。全部で{stars_phrase}。{join}{endless}"
-
-#. placeholders: {stars_phrase}
-#. one sentence of a longer line
-msgid "{stars_phrase} in all."
-msgstr "全部で{stars_phrase}。"
-
-#. placeholders: {scraps}
-#. one sentence of a longer line
-msgid "Paper scraps: {scraps}."
-msgstr "紙くず：{scraps}。"
-
-#. placeholders: {ribbons}, {RIBBONS}
-#. one sentence of a longer line
-msgid "Ribbons: {ribbons} of {RIBBONS}."
-msgstr "リボン：{RIBBONS}中{ribbons}。"
-
-#. placeholders: {trinkets}, {TRINKETS}
-#. one sentence of a longer line
-msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
-msgstr "棚の小物：{TRINKETS}中{trinkets}。"
-
-#. placeholders: {boats}
-#. one sentence of a longer line
-msgid "Your boats: {boats} of 3."
-msgstr "舟：3中{boats}。"
-
-#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
-msgid ""
-"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
-"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
-msgstr ""
-"舟：3中{boats}。紙くず：{scraps}。棚の小物：{TRINKETS}中{trinkets}。リボン：{RIBBONS}中{ribbons}。"
-
-#. placeholders: {m}
-msgid "best {m} meters"
-msgstr "ベスト{m}メートル"
-
-msgid "not sailed yet"
-msgstr "まだ下っていません"
-
-#. placeholders: {best}
-msgid "The endless river, {best}"
-msgstr "果てしない川、{best}"
-
-msgid ""
-"An endless river stitched from every stream you have opened, growing busier "
-"as you go. Five bumps sink the boat."
-msgstr ""
-
-msgid "The endless river"
-msgstr "果てしない川"
-
-msgid "The endless river opens with your first star on Garden brook."
-msgstr "果てしない川は、庭の小川で最初の星を取ると開きます。"
-
-msgid "Reach the river mouth on Garden brook to unlock the endless river."
-msgstr ""
-
-#. placeholders: {name}, {twist}
-msgid "Sails {name}: {twist}."
-msgstr "{name}を下ります：{twist}。"
-
-#. placeholders: {open}, {stars_phrase}
-msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
-msgstr "流れを選ぶ、4中{open}が開放、{stars_phrase}"
-
-msgid ""
-"Pick any open stream to sail and check its stars and best score. Earn stars "
-"to unlock more streams."
-msgstr ""
-
-msgid "Drift"
-msgstr "のんびり"
-
-msgid ""
-"Slow water with the whole band playing from the start. No score, and the "
-"banks only nudge you."
-msgstr ""
-
-msgid ""
-"Your stars and best scores on every stream, plus your boats, scraps, "
-"trinkets, ribbons, and challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player."
-msgstr "今日の流れ、今週の舟、長旅。全員に同じ流れです。"
-
-#. placeholders: {resets}
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player. {resets}"
-msgstr "今日の流れ、今週の舟、長旅。全員に同じ流れです。{resets}"
-
-#. placeholders: {scraps}
-msgid "Boatyard, {scraps} paper scraps"
-msgstr "造船所、紙くず{scraps}枚"
-
-msgid "Fold new boats from paper scraps, and choose which one to sail."
-msgstr "紙くずで新しい舟を折り、乗る舟を選びます。"
-
-#. placeholders: {trinkets}, {TRINKETS}
-msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
-msgstr "記念品の棚、{TRINKETS}中{trinkets}の小物"
-
-msgid ""
-"Browse every trinket you have fished out of the streams, with a short note "
-"about each."
-msgstr ""
-
-#. placeholders: {name}
-msgid "Clean catch width: {name}"
-msgstr "クリーンキャッチの幅：{name}"
-
-msgid ""
-"How close to dead center a catch must be for a clean catch and double "
-"points."
-msgstr "クリーンキャッチで点が倍になるには、どれだけど真ん中で受け止める必要があるか。"
-
-msgid "Gentle streams: off"
-msgstr "おだやかな流れ：オフ"
-
-msgid "Gentle streams: on"
-msgstr "おだやかな流れ：オン"
-
-msgid ""
-"Gentle streams: on. Fewer things float down, and the current swings less."
-msgstr "おだやかな流れ：オン。流れてくるものが減り、流れの筋の揺れが小さくなります。"
-
-msgid "Gentle streams: off."
-msgstr "おだやかな流れ：オフ。"
-
-msgid ""
-"When on, every stream and the endless river stay at their easiest. "
-"Challenges are not changed."
-msgstr "オンなら、すべての流れと果てしない川が一番やさしいままです。チャレンジは変わりません。"
-
-msgid "Say trinket names: off"
-msgstr "小物の名前：オフ"
-
-msgid "Say trinket names: on"
-msgstr "小物の名前：オン"
-
-msgid ""
-"When on, a trinket's name is said as you catch it. Off, the results name "
-"them."
-msgstr "オンなら、小物を受け止めたときに名前を言います。オフなら、結果で名前がわかります。"
-
-msgid "Banks louder up close: off"
-msgstr "近くの岸を大きく：オフ"
-
-msgid "Banks louder up close: on"
-msgstr "近くの岸を大きく：オン"
-
-msgid ""
-"When on, the lapping at each bank gets louder as you near it. Off, both "
-"banks stay soft."
-msgstr "オンなら、岸に近づくほど波の音が大きくなります。オフなら、両岸とも静かなままです。"
-
-msgid ""
-"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
-"over? Best scores and settings are kept."
-msgstr "星、舟、紙くず、リボン、棚を消して、Little Rapidsを最初からやり直しますか？ベストスコアと設定は残ります。"
-
-msgid "Yes, start over"
-msgstr "はい、やり直す"
-
-msgid "No, keep everything"
-msgstr "いいえ、全部残す"
-
-msgid ""
-"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
-"challenges are kept."
-msgstr "星、舟、紙くず、リボン、棚を消します。ベストスコアとチャレンジは残ります。"
-
 msgid "Streams"
 msgstr "流れ"
 
@@ -46946,6 +46750,202 @@ msgstr "一回のプレイで14回クリーンキャッチする"
 
 msgid "Bump no ducks in one run"
 msgstr "一回のプレイでカモに一度もぶつからない"
+
+msgid ""
+"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
+"trinkets on the beat."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}: locked."
+msgstr "{name}：ロック中。"
+
+#. placeholders: {m}
+msgid "The endless river: {m} meters at best."
+msgstr "果てしない川：ベストは{m}メートル。"
+
+msgid "The endless river: not sailed yet."
+msgstr "果てしない川：まだ下っていません。"
+
+#. placeholders: {stars_phrase}, {join}, {endless}
+msgid "Records. {stars_phrase} in all. {join} {endless}"
+msgstr "記録。全部で{stars_phrase}。{join}{endless}"
+
+#. placeholders: {stars_phrase}
+#. one sentence of a longer line
+msgid "{stars_phrase} in all."
+msgstr "全部で{stars_phrase}。"
+
+#. placeholders: {scraps}
+#. one sentence of a longer line
+msgid "Paper scraps: {scraps}."
+msgstr "紙くず：{scraps}。"
+
+#. placeholders: {ribbons}, {RIBBONS}
+#. one sentence of a longer line
+msgid "Ribbons: {ribbons} of {RIBBONS}."
+msgstr "リボン：{RIBBONS}中{ribbons}。"
+
+#. placeholders: {trinkets}, {TRINKETS}
+#. one sentence of a longer line
+msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
+msgstr "棚の小物：{TRINKETS}中{trinkets}。"
+
+#. placeholders: {boats}
+#. one sentence of a longer line
+msgid "Your boats: {boats} of 3."
+msgstr "舟：3中{boats}。"
+
+#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
+msgid ""
+"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
+"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
+msgstr ""
+"舟：3中{boats}。紙くず：{scraps}。棚の小物：{TRINKETS}中{trinkets}。リボン：{RIBBONS}中{ribbons}。"
+
+#. placeholders: {m}
+msgid "best {m} meters"
+msgstr "ベスト{m}メートル"
+
+msgid "not sailed yet"
+msgstr "まだ下っていません"
+
+#. placeholders: {best}
+msgid "The endless river, {best}"
+msgstr "果てしない川、{best}"
+
+msgid ""
+"An endless river stitched from every stream you have opened, growing busier "
+"as you go. Five bumps sink the boat."
+msgstr ""
+
+msgid "The endless river"
+msgstr "果てしない川"
+
+msgid "The endless river opens with your first star on Garden brook."
+msgstr "果てしない川は、庭の小川で最初の星を取ると開きます。"
+
+msgid "Reach the river mouth on Garden brook to unlock the endless river."
+msgstr ""
+
+#. placeholders: {name}, {twist}
+msgid "Sails {name}: {twist}."
+msgstr "{name}を下ります：{twist}。"
+
+#. placeholders: {open}, {stars_phrase}
+msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
+msgstr "流れを選ぶ、4中{open}が開放、{stars_phrase}"
+
+msgid ""
+"Pick any open stream to sail and check its stars and best score. Earn stars "
+"to unlock more streams."
+msgstr ""
+
+msgid "Drift"
+msgstr "のんびり"
+
+msgid ""
+"Slow water with the whole band playing from the start. No score, and the "
+"banks only nudge you."
+msgstr ""
+
+msgid ""
+"Your stars and best scores on every stream, plus your boats, scraps, "
+"trinkets, ribbons, and challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player."
+msgstr "今日の流れ、今週の舟、長旅。全員に同じ流れです。"
+
+#. placeholders: {resets}
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player. {resets}"
+msgstr "今日の流れ、今週の舟、長旅。全員に同じ流れです。{resets}"
+
+#. placeholders: {scraps}
+msgid "Boatyard, {scraps} paper scraps"
+msgstr "造船所、紙くず{scraps}枚"
+
+msgid "Fold new boats from paper scraps, and choose which one to sail."
+msgstr "紙くずで新しい舟を折り、乗る舟を選びます。"
+
+#. placeholders: {trinkets}, {TRINKETS}
+msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
+msgstr "記念品の棚、{TRINKETS}中{trinkets}の小物"
+
+msgid ""
+"Browse every trinket you have fished out of the streams, with a short note "
+"about each."
+msgstr ""
+
+#. placeholders: {name}
+msgid "Clean catch width: {name}"
+msgstr "クリーンキャッチの幅：{name}"
+
+msgid ""
+"How close to dead center a catch must be for a clean catch and double "
+"points."
+msgstr "クリーンキャッチで点が倍になるには、どれだけど真ん中で受け止める必要があるか。"
+
+msgid "Gentle streams: off"
+msgstr "おだやかな流れ：オフ"
+
+msgid "Gentle streams: on"
+msgstr "おだやかな流れ：オン"
+
+msgid ""
+"Gentle streams: on. Fewer things float down, and the current swings less."
+msgstr "おだやかな流れ：オン。流れてくるものが減り、流れの筋の揺れが小さくなります。"
+
+msgid "Gentle streams: off."
+msgstr "おだやかな流れ：オフ。"
+
+msgid ""
+"When on, every stream and the endless river stay at their easiest. "
+"Challenges are not changed."
+msgstr "オンなら、すべての流れと果てしない川が一番やさしいままです。チャレンジは変わりません。"
+
+msgid "Say trinket names: off"
+msgstr "小物の名前：オフ"
+
+msgid "Say trinket names: on"
+msgstr "小物の名前：オン"
+
+msgid ""
+"When on, a trinket's name is said as you catch it. Off, the results name "
+"them."
+msgstr "オンなら、小物を受け止めたときに名前を言います。オフなら、結果で名前がわかります。"
+
+msgid "Banks louder up close: off"
+msgstr "近くの岸を大きく：オフ"
+
+msgid "Banks louder up close: on"
+msgstr "近くの岸を大きく：オン"
+
+msgid ""
+"When on, the lapping at each bank gets louder as you near it. Off, both "
+"banks stay soft."
+msgstr "オンなら、岸に近づくほど波の音が大きくなります。オフなら、両岸とも静かなままです。"
+
+msgid ""
+"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
+"over? Best scores and settings are kept."
+msgstr "星、舟、紙くず、リボン、棚を消して、Little Rapidsを最初からやり直しますか？ベストスコアと設定は残ります。"
+
+msgid "Yes, start over"
+msgstr "はい、やり直す"
+
+msgid "No, keep everything"
+msgstr "いいえ、全部残す"
+
+msgid ""
+"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
+"challenges are kept."
+msgstr "星、舟、紙くず、リボン、棚を消します。ベストスコアとチャレンジは残ります。"
 
 msgid "Garden brook"
 msgstr "庭の小川"
@@ -79408,124 +79408,6 @@ msgid "Tide Pools"
 msgstr "Tide Pools"
 
 msgid ""
-"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
-"own home aquarium."
-msgstr ""
-
-msgid "not visited yet"
-msgstr "まだ行っていません"
-
-#. one sentence of a longer line
-msgid "Left and Right choose the shore."
-msgstr "LeftとRightで浜を選びます。"
-
-#. placeholders: {blurb}
-msgid "{blurb} Left and Right choose the shore."
-msgstr "{blurb}LeftとRightで浜を選びます。"
-
-#. placeholders: {unlock_kinds}, {name}
-#. one sentence of a longer line
-msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
-msgstr "{unlock_kinds}種類の生き物を集めると{name}が開きます。"
-
-#. placeholders: {unlock_kinds}, {name}
-msgid ""
-"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
-"Right choose the shore."
-msgstr "{unlock_kinds}種類の生き物を集めると{name}が開きます。LeftとRightで浜を選びます。"
-
-msgid "1 trip"
-msgstr "1回のお出かけ"
-
-#. placeholders: {n}
-msgid "{n} trips"
-msgstr "{n}回のお出かけ"
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-msgid ""
-"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
-"in all, from {trips}."
-msgstr "記録。水槽には全{ALL}種類のうち{kinds}種類、合わせて{creatures}匹の生き物がいます。{trips}で集めました。"
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-#. one sentence of a longer line
-msgid ""
-"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
-"from {trips}."
-msgstr "水槽には全{ALL}種類のうち{kinds}種類、合わせて{creatures}匹の生き物がいます。{trips}で集めました。"
-
-#. placeholders: {unlock_kinds}
-msgid "opens at {unlock_kinds} kinds"
-msgstr "{unlock_kinds}種類で開く"
-
-#. one sentence of a longer line
-msgid "Shore scores."
-msgstr "浜ごとのスコア。"
-
-#. placeholders: {join}
-msgid "Shore scores. {join}"
-msgstr "浜ごとのスコア。{join}"
-
-#. one sentence of a longer line
-msgid "Event scores."
-msgstr "イベントのスコア。"
-
-#. placeholders: {join}
-msgid "Event scores. {join}"
-msgstr "イベントのスコア。{join}"
-
-#. placeholders: {have}
-#. one sentence of a longer line
-msgid "It holds {have} now."
-msgstr "今は{have}種類です。"
-
-#. placeholders: {sentence_start}, {unlock_kinds}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature."
-msgstr "{sentence_start}は、水槽の生き物が{unlock_kinds}種類になると開きます。"
-
-#. placeholders: {sentence_start}, {unlock_kinds}, {have}
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature. It holds {have} now."
-msgstr "{sentence_start}は、水槽の生き物が{unlock_kinds}種類になると開きます。今は{have}種類です。"
-
-msgid "Practice pools"
-msgstr "練習の潮だまり"
-
-msgid ""
-"Three sheltered pools with no tide, ideal for practicing leaning in and "
-"gathering."
-msgstr ""
-
-#. placeholders: {kinds}, {ALL}
-msgid "Your aquarium, {kinds} of {ALL} kinds"
-msgstr "水槽、全{ALL}種類のうち{kinds}種類"
-
-msgid ""
-"Walk along your home aquarium and visit every creature you have gathered."
-msgstr ""
-
-msgid ""
-"Review your aquarium tally, your best score at each shore, and your "
-"challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal."
-msgstr "デイリー、ウィークリー、マンスリーの浜。全員に同じ浜で、それぞれに目標があります。"
-
-#. placeholders: {resets}
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal. {resets}"
-msgstr "デイリー、ウィークリー、マンスリーの浜。全員に同じ浜で、それぞれに目標があります。{resets}"
-
-msgid ""
 "Up and Down choose a challenge, Enter reads its goal, Escape goes back. "
 "Every player gets the same shore: a new daily each day, a weekly each "
 "Monday and a monthly event each month."
@@ -80309,6 +80191,124 @@ msgstr ""
 #. one sentence of a longer line
 msgid "{sentence_start2} repeats the last message."
 msgstr "{sentence_start2}で最後のメッセージをもう一度。"
+
+msgid ""
+"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
+"own home aquarium."
+msgstr ""
+
+msgid "not visited yet"
+msgstr "まだ行っていません"
+
+#. one sentence of a longer line
+msgid "Left and Right choose the shore."
+msgstr "LeftとRightで浜を選びます。"
+
+#. placeholders: {blurb}
+msgid "{blurb} Left and Right choose the shore."
+msgstr "{blurb}LeftとRightで浜を選びます。"
+
+#. placeholders: {unlock_kinds}, {name}
+#. one sentence of a longer line
+msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
+msgstr "{unlock_kinds}種類の生き物を集めると{name}が開きます。"
+
+#. placeholders: {unlock_kinds}, {name}
+msgid ""
+"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
+"Right choose the shore."
+msgstr "{unlock_kinds}種類の生き物を集めると{name}が開きます。LeftとRightで浜を選びます。"
+
+msgid "1 trip"
+msgstr "1回のお出かけ"
+
+#. placeholders: {n}
+msgid "{n} trips"
+msgstr "{n}回のお出かけ"
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+msgid ""
+"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
+"in all, from {trips}."
+msgstr "記録。水槽には全{ALL}種類のうち{kinds}種類、合わせて{creatures}匹の生き物がいます。{trips}で集めました。"
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+#. one sentence of a longer line
+msgid ""
+"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
+"from {trips}."
+msgstr "水槽には全{ALL}種類のうち{kinds}種類、合わせて{creatures}匹の生き物がいます。{trips}で集めました。"
+
+#. placeholders: {unlock_kinds}
+msgid "opens at {unlock_kinds} kinds"
+msgstr "{unlock_kinds}種類で開く"
+
+#. one sentence of a longer line
+msgid "Shore scores."
+msgstr "浜ごとのスコア。"
+
+#. placeholders: {join}
+msgid "Shore scores. {join}"
+msgstr "浜ごとのスコア。{join}"
+
+#. one sentence of a longer line
+msgid "Event scores."
+msgstr "イベントのスコア。"
+
+#. placeholders: {join}
+msgid "Event scores. {join}"
+msgstr "イベントのスコア。{join}"
+
+#. placeholders: {have}
+#. one sentence of a longer line
+msgid "It holds {have} now."
+msgstr "今は{have}種類です。"
+
+#. placeholders: {sentence_start}, {unlock_kinds}
+#. one sentence of a longer line
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature."
+msgstr "{sentence_start}は、水槽の生き物が{unlock_kinds}種類になると開きます。"
+
+#. placeholders: {sentence_start}, {unlock_kinds}, {have}
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature. It holds {have} now."
+msgstr "{sentence_start}は、水槽の生き物が{unlock_kinds}種類になると開きます。今は{have}種類です。"
+
+msgid "Practice pools"
+msgstr "練習の潮だまり"
+
+msgid ""
+"Three sheltered pools with no tide, ideal for practicing leaning in and "
+"gathering."
+msgstr ""
+
+#. placeholders: {kinds}, {ALL}
+msgid "Your aquarium, {kinds} of {ALL} kinds"
+msgstr "水槽、全{ALL}種類のうち{kinds}種類"
+
+msgid ""
+"Walk along your home aquarium and visit every creature you have gathered."
+msgstr ""
+
+msgid ""
+"Review your aquarium tally, your best score at each shore, and your "
+"challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal."
+msgstr "デイリー、ウィークリー、マンスリーの浜。全員に同じ浜で、それぞれに目標があります。"
+
+#. placeholders: {resets}
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal. {resets}"
+msgstr "デイリー、ウィークリー、マンスリーの浜。全員に同じ浜で、それぞれに目標があります。{resets}"
 
 msgid "crab"
 msgstr ""
