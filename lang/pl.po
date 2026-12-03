@@ -14555,6 +14555,100 @@ msgstr " To {challenge_title}. Wyjście z menu pauzy się nie liczy."
 msgid "This is the {challenge_title}."
 msgstr "To {challenge_title}."
 
+msgid "In neat pencil: Meet me where the pigeons sleep."
+msgstr "Starannym ołówkiem: Spotkajmy się tam, gdzie śpią gołębie."
+
+msgid "In blue ink, smudged: I saved you the last cherry bun."
+msgstr ""
+"Niebieskim atramentem, rozmazane: Zostawiłem ci ostatnią bułeczkę z wiśnią."
+
+msgid "On the back of a bus ticket: Same seat tomorrow?"
+msgstr "Na odwrocie biletu autobusowego: Jutro to samo miejsce?"
+
+msgid "In a careful hand: Your laugh carries all the way up here."
+msgstr "Staranną ręką: Twój śmiech słychać aż tutaj, na górze."
+
+msgid ""
+"Folded into a tiny square: I wrote your name in the frost on my window."
+msgstr ""
+"Złożone w malutki kwadrat: Napisałam twoje imię na oszronionej szybie."
+
+msgid "In red crayon: You are my favorite person in this whole town."
+msgstr "Czerwoną kredką: Jesteś moją ulubioną osobą w całym mieście."
+
+msgid "On the corner of a map: Every road here leads back to you."
+msgstr "Na rogu mapy: Każda droga tutaj prowadzi z powrotem do ciebie."
+
+msgid ""
+"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
+msgstr ""
+"Na maszynie, z jedną przekreśloną literą: Kolacja o ósmej. Załóż zielony "
+"szalik."
+
+msgid "In silver ink: The stars are out. So am I. Look up."
+msgstr "Srebrnym atramentem: Gwiazdy wyszły. Ja też. Spójrz w górę."
+
+msgid ""
+"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
+msgstr ""
+"Na karcie z przepisem: Dwie szklanki mąki, jedna cukru i całe moje serce."
+
+msgid "In shaky letters: I practiced saying this for a week. I like you."
+msgstr "Drżącymi literami: Ćwiczyłem to przez tydzień. Lubię cię."
+
+msgid "On sheet music: This one is yours. I play it every evening at six."
+msgstr "Na nutach: Ta jest twoja. Gram ją co wieczór o szóstej."
+
+msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
+msgstr ""
+"Schludnymi wielkimi literami, łagodniejszymi pod koniec: Dziękuję za "
+"parasol."
+
+msgid "On a seed packet: Plant these with me in spring."
+msgstr "Na torebce nasion: Posadź je ze mną wiosną."
+
+msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
+msgstr ""
+"Piórem wiecznym: Pięćdziesiąt lat, a jutro znów bym się z tobą ożenił."
+
+msgid "On a ticket stub: Second row. Save the aisle seat for me."
+msgstr "Na odcinku biletu: Drugi rząd. Zajmij mi miejsce przy przejściu."
+
+msgid ""
+"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
+msgstr ""
+"Ołówkiem, dwa razy wymazane: Czy nadal chodzisz w niedziele ścieżką nad "
+"rzeką?"
+
+msgid "In green ink: The bakery cat likes you. So do I."
+msgstr "Zielonym atramentem: Kot z piekarni cię lubi. Ja też."
+
+msgid ""
+"On a paper napkin: You looked up just as I did. I keep thinking about it."
+msgstr ""
+"Na papierowej serwetce: Spojrzałeś w górę w tej samej chwili co ja. Ciągle "
+"o tym myślę."
+
+msgid ""
+"On a library card: I borrowed your favorite book so I could talk to you."
+msgstr ""
+"Na karcie bibliotecznej: Wypożyczyłam twoją ulubioną książkę, żeby móc z "
+"tobą porozmawiać."
+
+msgid ""
+"In a child's big letters: Mum, you are the best. Love from both of us."
+msgstr ""
+"Dużymi dziecięcymi literami: Mamo, jesteś najlepsza. Całujemy, my dwoje."
+
+msgid "On brown paper: The kettle is on. Come home soon."
+msgstr "Na szarym papierze: Czajnik już stoi. Wracaj szybko do domu."
+
+msgid "In faded ink, very old: I kept every one of your letters."
+msgstr "Wyblakłym atramentem, bardzo stare: Zachowałam każdy twój list."
+
+msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
+msgstr "Napisane spiralą wokół brzegu: Tak. Tak. Zawsze tak."
+
 msgid ""
 "Stand on the rooftops at dusk with Cupid's bow, shooting drifting paper "
 "hearts in sweetheart pairs for Valentine's Day."
@@ -14824,100 +14918,6 @@ msgid ""
 "Take on a daily sky with a twist, three rooftops each week, and a monthly "
 "full moon, shared by every player. {resets}"
 msgstr ""
-
-msgid "In neat pencil: Meet me where the pigeons sleep."
-msgstr "Starannym ołówkiem: Spotkajmy się tam, gdzie śpią gołębie."
-
-msgid "In blue ink, smudged: I saved you the last cherry bun."
-msgstr ""
-"Niebieskim atramentem, rozmazane: Zostawiłem ci ostatnią bułeczkę z wiśnią."
-
-msgid "On the back of a bus ticket: Same seat tomorrow?"
-msgstr "Na odwrocie biletu autobusowego: Jutro to samo miejsce?"
-
-msgid "In a careful hand: Your laugh carries all the way up here."
-msgstr "Staranną ręką: Twój śmiech słychać aż tutaj, na górze."
-
-msgid ""
-"Folded into a tiny square: I wrote your name in the frost on my window."
-msgstr ""
-"Złożone w malutki kwadrat: Napisałam twoje imię na oszronionej szybie."
-
-msgid "In red crayon: You are my favorite person in this whole town."
-msgstr "Czerwoną kredką: Jesteś moją ulubioną osobą w całym mieście."
-
-msgid "On the corner of a map: Every road here leads back to you."
-msgstr "Na rogu mapy: Każda droga tutaj prowadzi z powrotem do ciebie."
-
-msgid ""
-"Typed, with one letter crossed out: Dinner at eight. Wear the green scarf."
-msgstr ""
-"Na maszynie, z jedną przekreśloną literą: Kolacja o ósmej. Załóż zielony "
-"szalik."
-
-msgid "In silver ink: The stars are out. So am I. Look up."
-msgstr "Srebrnym atramentem: Gwiazdy wyszły. Ja też. Spójrz w górę."
-
-msgid ""
-"On a recipe card: Two cups of flour, one of sugar, and all of my heart."
-msgstr ""
-"Na karcie z przepisem: Dwie szklanki mąki, jedna cukru i całe moje serce."
-
-msgid "In shaky letters: I practiced saying this for a week. I like you."
-msgstr "Drżącymi literami: Ćwiczyłem to przez tydzień. Lubię cię."
-
-msgid "On sheet music: This one is yours. I play it every evening at six."
-msgstr "Na nutach: Ta jest twoja. Gram ją co wieczór o szóstej."
-
-msgid "In tidy capitals that soften at the end: Thank you for the umbrella."
-msgstr ""
-"Schludnymi wielkimi literami, łagodniejszymi pod koniec: Dziękuję za "
-"parasol."
-
-msgid "On a seed packet: Plant these with me in spring."
-msgstr "Na torebce nasion: Posadź je ze mną wiosną."
-
-msgid "In fountain pen: Fifty years, and I would marry you again tomorrow."
-msgstr ""
-"Piórem wiecznym: Pięćdziesiąt lat, a jutro znów bym się z tobą ożenił."
-
-msgid "On a ticket stub: Second row. Save the aisle seat for me."
-msgstr "Na odcinku biletu: Drugi rząd. Zajmij mi miejsce przy przejściu."
-
-msgid ""
-"In pencil, rubbed out twice: Do you still walk the river path on Sundays?"
-msgstr ""
-"Ołówkiem, dwa razy wymazane: Czy nadal chodzisz w niedziele ścieżką nad "
-"rzeką?"
-
-msgid "In green ink: The bakery cat likes you. So do I."
-msgstr "Zielonym atramentem: Kot z piekarni cię lubi. Ja też."
-
-msgid ""
-"On a paper napkin: You looked up just as I did. I keep thinking about it."
-msgstr ""
-"Na papierowej serwetce: Spojrzałeś w górę w tej samej chwili co ja. Ciągle "
-"o tym myślę."
-
-msgid ""
-"On a library card: I borrowed your favorite book so I could talk to you."
-msgstr ""
-"Na karcie bibliotecznej: Wypożyczyłam twoją ulubioną książkę, żeby móc z "
-"tobą porozmawiać."
-
-msgid ""
-"In a child's big letters: Mum, you are the best. Love from both of us."
-msgstr ""
-"Dużymi dziecięcymi literami: Mamo, jesteś najlepsza. Całujemy, my dwoje."
-
-msgid "On brown paper: The kettle is on. Come home soon."
-msgstr "Na szarym papierze: Czajnik już stoi. Wracaj szybko do domu."
-
-msgid "In faded ink, very old: I kept every one of your letters."
-msgstr "Wyblakłym atramentem, bardzo stare: Zachowałam każdy twój list."
-
-msgid "Written round the edge in a spiral: Yes. Yes. Always yes."
-msgstr "Napisane spiralą wokół brzegu: Tak. Tak. Zawsze tak."
 
 msgid "red"
 msgstr "czerwone"
@@ -17124,6 +17124,39 @@ msgstr "lampion smok"
 msgid "the Year of the {animal}"
 msgstr "rok znaku {animal}"
 
+msgid ""
+"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
+"the year's animal keepsake, one for each of the twelve animals."
+msgstr ""
+"Pamiątki, jeszcze żadnej. Przetańcz Paradę noworoczną w Księżycowy Nowy "
+"Rok, by zdobyć pamiątkę ze zwierzęciem roku, po jednej dla każdego z "
+"dwunastu zwierząt."
+
+#. placeholders: {n}
+msgid "Keepsakes, {n} of 12."
+msgstr "Pamiątki, {n} z 12."
+
+#. one sentence of a longer line
+msgid "Each Lunar New Year brings the next animal."
+msgstr "Każdy Księżycowy Nowy Rok przynosi następne zwierzę."
+
+#. placeholders: {join}
+msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
+msgstr ""
+"Jeszcze przed tobą: {join}. Każdy Księżycowy Nowy Rok przynosi następne "
+"zwierzę."
+
+msgid ""
+"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
+"after Lunar New Year."
+msgstr ""
+"Lampiony, jeszcze żadnego. Pochód z lampionami otwiera się w Święto "
+"Lampionów, 14 dni po Księżycowym Nowym Roku."
+
+#. placeholders: {n}, {LANTERNS}, {join}
+msgid "Lanterns, {n} of {LANTERNS}: {join}."
+msgstr "Lampiony, {n} z {LANTERNS}: {join}."
+
 msgid "Practice street"
 msgstr "Ulica treningowa"
 
@@ -17287,39 +17320,6 @@ msgid ""
 "Take on a daily street, a weekly long parade, and a monthly grand festival, "
 "shared by every player. {resets}"
 msgstr ""
-
-msgid ""
-"Keepsakes, none yet. Dance the New Year parade on Lunar New Year to earn "
-"the year's animal keepsake, one for each of the twelve animals."
-msgstr ""
-"Pamiątki, jeszcze żadnej. Przetańcz Paradę noworoczną w Księżycowy Nowy "
-"Rok, by zdobyć pamiątkę ze zwierzęciem roku, po jednej dla każdego z "
-"dwunastu zwierząt."
-
-#. placeholders: {n}
-msgid "Keepsakes, {n} of 12."
-msgstr "Pamiątki, {n} z 12."
-
-#. one sentence of a longer line
-msgid "Each Lunar New Year brings the next animal."
-msgstr "Każdy Księżycowy Nowy Rok przynosi następne zwierzę."
-
-#. placeholders: {join}
-msgid "Still to come: {join}. Each Lunar New Year brings the next animal."
-msgstr ""
-"Jeszcze przed tobą: {join}. Każdy Księżycowy Nowy Rok przynosi następne "
-"zwierzę."
-
-msgid ""
-"Lanterns, none yet. The Lantern walk opens on the Lantern Festival, 14 days "
-"after Lunar New Year."
-msgstr ""
-"Lampiony, jeszcze żadnego. Pochód z lampionami otwiera się w Święto "
-"Lampionów, 14 dni po Księżycowym Nowym Roku."
-
-#. placeholders: {n}, {LANTERNS}, {join}
-msgid "Lanterns, {n} of {LANTERNS}: {join}."
-msgstr "Lampiony, {n} z {LANTERNS}: {join}."
 
 #. placeholders: {lanes}
 msgid "{lanes} lanes"
@@ -46014,158 +46014,6 @@ msgstr ""
 "{acts_cleared} z {ACTS}."
 
 msgid ""
-"Direct a Fourth of July fireworks show, matching each pattern of booms, "
-"crackles, whistles and sparkles across the sky."
-msgstr ""
-
-#. placeholders: {best_value}
-msgid "Grand finale: {best_value}."
-msgstr "Wielki finał: {best_value}."
-
-msgid "Grand finale: locked until level 20 is cleared."
-msgstr "Wielki finał: zablokowany do zaliczenia poziomu 20."
-
-#. placeholders: {cleared}, {TOTAL_LEVELS}
-#. one sentence of a longer line
-msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr "Zaliczone poziomy: {cleared} z {TOTAL_LEVELS}."
-
-#. placeholders: {best_combo}
-#. one sentence of a longer line
-msgid "Longest combo: {best_combo}."
-msgstr "Najdłuższe kombo: {best_combo}."
-
-#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
-msgid ""
-"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
-"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
-msgstr ""
-"Rekordy. Suma rozgrywki: {total}. {finale} Twój zapisany pokaz: {my_show}. "
-"Najdłuższe kombo: {best_combo}. Zaliczone poziomy: {cleared} z "
-"{TOTAL_LEVELS}."
-
-#. placeholders: {total}
-#. one sentence of a longer line
-msgid "Run total: {total}."
-msgstr "Suma rozgrywki: {total}."
-
-#. placeholders: {finale}, {my_show}
-#. one sentence of a longer line
-msgid "{finale} Your saved show: {my_show}."
-msgstr "{finale} Twój zapisany pokaz: {my_show}."
-
-#. placeholders: {level}, {cleared}, {best}
-msgid "Level {level}: {cleared}, {best}."
-msgstr "Poziom {level}: {cleared}, {best}."
-
-#. placeholders: {NAME}
-msgid "{NAME}, rehearsal"
-msgstr "{NAME}, próba"
-
-msgid "Rehearsal: the opening salute of Independence night."
-msgstr "Próba: salwa otwarcia Nocy Niepodległości."
-
-msgid "Grand finale"
-msgstr "Wielki finał"
-
-#. one sentence of a longer line
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent."
-msgstr ""
-"Nieskończony ciąg coraz dłuższych, szybszych, nakładających się pokazów, aż "
-"któryś dostanie poniżej 60 procent."
-
-#. placeholders: {sentence_start}
-msgid ""
-"An endless run of longer, faster, overlapping shows, until one scores under "
-"60 percent. {sentence_start}."
-msgstr ""
-"Nieskończony ciąg coraz dłuższych, szybszych, nakładających się pokazów, aż "
-"któryś dostanie poniżej 60 procent. {sentence_start}."
-
-msgid "The grand finale opens once you clear level 20."
-msgstr "Wielki finał otwiera się po zaliczeniu poziomu 20."
-
-msgid "Clear level 20 to open an endless run of ever faster shows."
-msgstr ""
-"Zalicz poziom 20, żeby otworzyć nieskończony ciąg coraz szybszych pokazów."
-
-#. placeholders: {PLAY}, {next}
-msgid "{PLAY}, level {next}"
-msgstr "{PLAY}, poziom {next}"
-
-#. placeholders: {format}
-#. one sentence of a longer line
-msgid "{format} to match."
-msgstr "Do dopasowania: {format}."
-
-#. placeholders: {format}, {tier_description}, {sentence_start}
-msgid "{format} to match. {tier_description} {sentence_start}."
-msgstr "Do dopasowania: {format}. {tier_description} {sentence_start}."
-
-msgid "One firework"
-msgstr "Jeden fajerwerk"
-
-#. placeholders: {n}
-msgid "{n} fireworks"
-msgstr "{n} {n:fajerwerk|fajerwerki|fajerwerków}"
-
-msgid ""
-"Compose your own fireworks show without scoring, save it, then try matching "
-"it back like a level."
-msgstr ""
-
-msgid "Level select"
-msgstr "Wybór poziomu"
-
-msgid "Play any of the 20 levels."
-msgstr "Zagraj dowolny z 20 poziomów."
-
-msgid ""
-"An unscored launch range where you can fire freely and learn each firework "
-"by name."
-msgstr ""
-
-msgid ""
-"Your best show points for every level, the best run, the grand finale, your "
-"Independence night keepsakes and your challenge results."
-msgstr ""
-"Twoje rekordy punktów pokazu na każdym poziomie, najlepsza rozgrywka, "
-"wielki finał, pamiątki z Nocy Niepodległości i wyniki wyzwań."
-
-msgid "Play every firework, direction and cue in the game by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player."
-msgstr ""
-"Dzienny pokaz z utrudnieniem, tygodniowy maraton pięciu pokazów i "
-"miesięczny festiwal, takie same dla każdego gracza."
-
-#. placeholders: {resets}
-msgid ""
-"A daily show with a twist, a weekly five-show gauntlet and a monthly "
-"festival, the same for every player. {resets}"
-msgstr ""
-"Dzienny pokaz z utrudnieniem, tygodniowy maraton pięciu pokazów i "
-"miesięczny festiwal, takie same dla każdego gracza. {resets}"
-
-#. placeholders: {best_line}
-msgid ", cleared, {best_line}"
-msgstr ", zaliczony, {best_line}"
-
-#. placeholders: {level}, {cleared}
-msgid "Level {level}{cleared}"
-msgstr "Poziom {level}{cleared}"
-
-#. placeholders: {tier_description}
-msgid "{tier_description} 1 firework."
-msgstr "{tier_description} 1 fajerwerk."
-
-msgid ""
 "Enter plays the chosen sound. On a firework row, Left and Right play it on "
 "that side. Escape goes back."
 msgstr ""
@@ -46344,6 +46192,158 @@ msgstr "finał"
 
 msgid "my show"
 msgstr "mój pokaz"
+
+msgid ""
+"Direct a Fourth of July fireworks show, matching each pattern of booms, "
+"crackles, whistles and sparkles across the sky."
+msgstr ""
+
+#. placeholders: {best_value}
+msgid "Grand finale: {best_value}."
+msgstr "Wielki finał: {best_value}."
+
+msgid "Grand finale: locked until level 20 is cleared."
+msgstr "Wielki finał: zablokowany do zaliczenia poziomu 20."
+
+#. placeholders: {cleared}, {TOTAL_LEVELS}
+#. one sentence of a longer line
+msgid "Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr "Zaliczone poziomy: {cleared} z {TOTAL_LEVELS}."
+
+#. placeholders: {best_combo}
+#. one sentence of a longer line
+msgid "Longest combo: {best_combo}."
+msgstr "Najdłuższe kombo: {best_combo}."
+
+#. placeholders: {total}, {finale}, {my_show}, {best_combo}, {cleared}, {TOTAL_LEVELS}
+msgid ""
+"Records. Run total: {total}. {finale} Your saved show: {my_show}. Longest "
+"combo: {best_combo}. Levels cleared: {cleared} of {TOTAL_LEVELS}."
+msgstr ""
+"Rekordy. Suma rozgrywki: {total}. {finale} Twój zapisany pokaz: {my_show}. "
+"Najdłuższe kombo: {best_combo}. Zaliczone poziomy: {cleared} z "
+"{TOTAL_LEVELS}."
+
+#. placeholders: {total}
+#. one sentence of a longer line
+msgid "Run total: {total}."
+msgstr "Suma rozgrywki: {total}."
+
+#. placeholders: {finale}, {my_show}
+#. one sentence of a longer line
+msgid "{finale} Your saved show: {my_show}."
+msgstr "{finale} Twój zapisany pokaz: {my_show}."
+
+#. placeholders: {level}, {cleared}, {best}
+msgid "Level {level}: {cleared}, {best}."
+msgstr "Poziom {level}: {cleared}, {best}."
+
+#. placeholders: {NAME}
+msgid "{NAME}, rehearsal"
+msgstr "{NAME}, próba"
+
+msgid "Rehearsal: the opening salute of Independence night."
+msgstr "Próba: salwa otwarcia Nocy Niepodległości."
+
+msgid "Grand finale"
+msgstr "Wielki finał"
+
+#. one sentence of a longer line
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent."
+msgstr ""
+"Nieskończony ciąg coraz dłuższych, szybszych, nakładających się pokazów, aż "
+"któryś dostanie poniżej 60 procent."
+
+#. placeholders: {sentence_start}
+msgid ""
+"An endless run of longer, faster, overlapping shows, until one scores under "
+"60 percent. {sentence_start}."
+msgstr ""
+"Nieskończony ciąg coraz dłuższych, szybszych, nakładających się pokazów, aż "
+"któryś dostanie poniżej 60 procent. {sentence_start}."
+
+msgid "The grand finale opens once you clear level 20."
+msgstr "Wielki finał otwiera się po zaliczeniu poziomu 20."
+
+msgid "Clear level 20 to open an endless run of ever faster shows."
+msgstr ""
+"Zalicz poziom 20, żeby otworzyć nieskończony ciąg coraz szybszych pokazów."
+
+#. placeholders: {PLAY}, {next}
+msgid "{PLAY}, level {next}"
+msgstr "{PLAY}, poziom {next}"
+
+#. placeholders: {format}
+#. one sentence of a longer line
+msgid "{format} to match."
+msgstr "Do dopasowania: {format}."
+
+#. placeholders: {format}, {tier_description}, {sentence_start}
+msgid "{format} to match. {tier_description} {sentence_start}."
+msgstr "Do dopasowania: {format}. {tier_description} {sentence_start}."
+
+msgid "One firework"
+msgstr "Jeden fajerwerk"
+
+#. placeholders: {n}
+msgid "{n} fireworks"
+msgstr "{n} {n:fajerwerk|fajerwerki|fajerwerków}"
+
+msgid ""
+"Compose your own fireworks show without scoring, save it, then try matching "
+"it back like a level."
+msgstr ""
+
+msgid "Level select"
+msgstr "Wybór poziomu"
+
+msgid "Play any of the 20 levels."
+msgstr "Zagraj dowolny z 20 poziomów."
+
+msgid ""
+"An unscored launch range where you can fire freely and learn each firework "
+"by name."
+msgstr ""
+
+msgid ""
+"Your best show points for every level, the best run, the grand finale, your "
+"Independence night keepsakes and your challenge results."
+msgstr ""
+"Twoje rekordy punktów pokazu na każdym poziomie, najlepsza rozgrywka, "
+"wielki finał, pamiątki z Nocy Niepodległości i wyniki wyzwań."
+
+msgid "Play every firework, direction and cue in the game by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player."
+msgstr ""
+"Dzienny pokaz z utrudnieniem, tygodniowy maraton pięciu pokazów i "
+"miesięczny festiwal, takie same dla każdego gracza."
+
+#. placeholders: {resets}
+msgid ""
+"A daily show with a twist, a weekly five-show gauntlet and a monthly "
+"festival, the same for every player. {resets}"
+msgstr ""
+"Dzienny pokaz z utrudnieniem, tygodniowy maraton pięciu pokazów i "
+"miesięczny festiwal, takie same dla każdego gracza. {resets}"
+
+#. placeholders: {best_line}
+msgid ", cleared, {best_line}"
+msgstr ", zaliczony, {best_line}"
+
+#. placeholders: {level}, {cleared}
+msgid "Level {level}{cleared}"
+msgstr "Poziom {level}{cleared}"
+
+#. placeholders: {tier_description}
+msgid "{tier_description} 1 firework."
+msgstr "{tier_description} 1 fajerwerk."
 
 msgid "The show."
 msgstr "Pokaz."
