@@ -91,26 +91,29 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     );
     let (live_room, at_start) = (room.clone(), Rc::clone(&before));
     let in_time = room
-        .step_mut(in_time_prompt, move |f: &mut Floor, ctx: &mut Ctx<Parlor>| {
-            let t = f.run.dance.tally();
-            let on_beat = t.hits() - t.waited;
-            let (start, missed) = before.get().unwrap_or((on_beat, t.missed));
-            before.set(Some((start, missed)));
-            if on_beat > start {
-                return Some("In time.".to_string());
-            }
-            if f.run.finished() {
-                f.song_again(ctx);
-                before.set(Some((0, 0)));
-                ctx.say_queued(again.clone());
-                return None;
-            }
-            if t.missed > missed {
-                before.set(Some((start, t.missed)));
-                ctx.say_queued("Dance the next move right on its beat, after its call.");
-            }
-            None
-        })
+        .step_mut(
+            in_time_prompt,
+            move |f: &mut Floor, ctx: &mut Ctx<Parlor>| {
+                let t = f.run.dance.tally();
+                let on_beat = t.hits() - t.waited;
+                let (start, missed) = before.get().unwrap_or((on_beat, t.missed));
+                before.set(Some((start, missed)));
+                if on_beat > start {
+                    return Some("In time.".to_string());
+                }
+                if f.run.finished() {
+                    f.song_again(ctx);
+                    before.set(Some((0, 0)));
+                    ctx.say_queued(again.clone());
+                    return None;
+                }
+                if t.missed > missed {
+                    before.set(Some((start, t.missed)));
+                    ctx.say_queued("Dance the next move right on its beat, after its call.");
+                }
+                None
+            },
+        )
         .start(move |ctx| {
             live_room.with_mut(|f| {
                 f.run.dance.practice = false;

@@ -129,14 +129,22 @@ fn the_live_step_starts_the_tune_again_until_a_spot_on() {
         if spoke(&h, "No spot on yet.") {
             break;
         }
-        let due = room.with(|f| f.run.dance.waiting().map(|i| f.run.dance.plan.calls[i].step));
+        let due = room.with(|f| {
+            f.run
+                .dance
+                .waiting()
+                .map(|i| f.run.dance.plan.calls[i].step)
+        });
         h.frame(DT);
         if let Some(step) = due {
             h.press(key_for(step));
         }
     }
     assert!(
-        spoke(&h, "The tune is over. No spot on yet. Space starts it again."),
+        spoke(
+            &h,
+            "The tune is over. No spot on yet. Space starts it again."
+        ),
         "{:?}",
         &h.spoken()[h.spoken().len().saturating_sub(8)..]
     );

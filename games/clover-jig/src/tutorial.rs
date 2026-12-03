@@ -97,7 +97,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
     // The tune waits while this is said, then counts in, so its first
     // call is not lost under the words.
     let page = format!("{STEPS} steps danced. {live_prompt}");
-    let again = format!("The tune is over. No spot on yet. {} starts it again.", sentence_start(&p));
+    let again = format!(
+        "The tune is over. No spot on yet. {} starts it again.",
+        sentence_start(&p)
+    );
     let live = room
         .step_mut(live_prompt, {
             let mut seen = 0;
