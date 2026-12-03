@@ -1006,9 +1006,6 @@ pub struct Run {
     pub bends: Vec<Bend>,
     /// Whether the pilot has never met a bend: the first gets a page.
     pub bend_unmet: bool,
-    /// The run's song and its director, as the last sector left them:
-    /// the next sector carries on from there rather than starting over.
-    pub music: Option<crate::music::Carry>,
     notes: Vec<Note>,
 }
 
@@ -1072,7 +1069,6 @@ impl Run {
             chase_unmet: false,
             bends: Vec::new(),
             bend_unmet: false,
-            music: None,
             notes: Vec::new(),
         }
     }
