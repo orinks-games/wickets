@@ -242,10 +242,10 @@ pub const WALK_INS: [WalkIn; 16] = [
         asks: "Something clean and fresh, to clear my head.",
     },
     WalkIn {
-        who: "A traveller with a heavy rucksack comes in.",
-        short: "The traveller",
+        who: "A traveler with a heavy rucksack comes in.",
+        short: "The traveler",
         taste: Taste::Warming,
-        asks: "Something cosy, please. I have walked since dawn.",
+        asks: "Something cozy, please. I have walked since dawn.",
     },
     WalkIn {
         who: "A florist with petals in her hair comes in.",

@@ -24,7 +24,7 @@ You start with 3 seeds: tomato, squash, and bean, and you can unlock 7 more in y
 - Sunflower: unlocked by your first harvest.
 - Lavender: happy in dry soil, unlocked at 3 harvests.
 - Mint: the thirstiest of all, unlocked at 6 harvests.
-- Strawberry: while in bloom, it occasionally roots a runner of the same variety in an empty neighbouring planter. Unlocked at 12 harvests.
+- Strawberry: while in bloom, it occasionally roots a runner of the same variety in an empty neighboring planter. Unlocked at 12 harvests.
 - Chilli: thirsty, quick in sunshine and slow under cloud or rain. A neighbor leaves you chilli seeds after you fill 5 requests.
 - Rose: slow, gets aphids half as often, and gets leggy more often. Arrives with the trellis keepsake.
 - Jasmine: opens its flowers late in the afternoon and closes at dawn, singing and counting toward harmony only while open. Unlocked by your first chorus of six voices.

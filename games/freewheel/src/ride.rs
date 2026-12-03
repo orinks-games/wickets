@@ -131,6 +131,8 @@ struct Lesson {
     /// before reaching its speed.
     rolling: bool,
     coasted: f64,
+    /// The pedal key is held now, even before the bike answers it.
+    pedal: bool,
     out: bool,
     cleared: bool,
     missed: u32,
@@ -1667,7 +1669,7 @@ impl Ride {
                     );
                 }
                 if !self.lesson.fast {
-                    if r.pedalling {
+                    if self.lesson.pedal {
                         self.lesson.rolling = true;
                     } else if self.lesson.rolling {
                         // Let go short of the lesson's speed: say so.
@@ -2568,6 +2570,7 @@ impl State<Parlor> for Ride {
             return;
         }
         let input = self.input(ctx);
+        self.lesson.pedal = input.pedal;
         // The street runs on game time, at the ride's pace. While a line
         // is spoken it holds, unless a riding key is held: then the bike
         // keeps answering it through speech.

@@ -96,7 +96,7 @@ pub const PARTS: &[Part] = &[
     },
     Part {
         id: "override",
-        name: "Override licence",
+        name: "Override license",
         blurb: "One more priority override charge on every run.",
         credits: 200,
         parts: 1,
@@ -136,7 +136,7 @@ pub const PARTS: &[Part] = &[
     },
     Part {
         id: "nose",
-        name: "Armoured nose",
+        name: "Armored nose",
         blurb: "Blockade collisions do half damage.",
         credits: 300,
         parts: 2,
@@ -441,7 +441,7 @@ impl Profile {
             s += "Extra slowdown pulse charge. ";
         }
         if rank >= 5 {
-            s += "Elite courier licence active. ";
+            s += "Elite courier license active. ";
         }
         if s.is_empty() {
             s = "No rank bonuses unlocked yet.".to_string();
@@ -457,7 +457,7 @@ impl Profile {
             .map(|p| p.name)
             .collect();
         if self.ace_gunner() {
-            owned.push("Ace gunner licence");
+            owned.push("Ace gunner license");
         }
         let fitted = if owned.is_empty() {
             "No workshop parts fitted yet.".to_string()
@@ -506,7 +506,7 @@ impl Profile {
             },
             format!("Rank bonuses. {}", self.rank_bonuses()),
             format!(
-                "{fitted} Rail gun kills {} of {ACE_KILLS} for the Ace gunner licence. {modes}",
+                "{fitted} Rail gun kills {} of {ACE_KILLS} for the Ace gunner license. {modes}",
                 self.kills.min(ACE_KILLS)
             ),
         ];
@@ -746,7 +746,7 @@ pub fn debrief_at(p: &mut Profile, run: &Run, story_before: usize, pace: Pace) -
     let had_ace = p.ace_gunner();
     p.kills += run.stats.kills as u64;
     if !had_ace && p.ace_gunner() {
-        unlocks.push("Ace gunner licence earned: the rail gun cools faster.".to_string());
+        unlocks.push("Ace gunner license earned: the rail gun cools faster.".to_string());
     }
     if run.mode == Mode::BlackSky && won {
         p.extractions += 1;

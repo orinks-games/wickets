@@ -105,7 +105,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pantry: Live<Play>) -> Lesson {
         freeze_prompt,
         {
             let mut at = None;
-            let not_yet = format!("Not a step now. {freeze_now} to freeze.");
+            let not_yet = format!("Freeze instead. {freeze_now}.");
             move |p: &Play, ctx: &mut Ctx<Parlor>| {
                 // The game keeps quiet on this step, so the line is said once.
                 if p.run.freezes < at_start.get() {

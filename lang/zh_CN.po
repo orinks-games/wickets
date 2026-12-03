@@ -2556,7 +2556,7 @@ msgid ""
 "Sound synthesis powered by Klang. Parts of genny, the procedural sound "
 "generator that made the game's sounds, are derived from the Klang "
 "procedural sound library, Copyright 2025 Chris Nash, under the Klang Open "
-"License 1.0. That licence is the Apache License 2.0 with an attribution "
+"License 1.0. That license is the Apache License 2.0 with an attribution "
 "requirement."
 msgstr ""
 
@@ -2570,7 +2570,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"That licence is the Apache License 2.0 with an attribution requirement."
+"That license is the Apache License 2.0 with an attribution requirement."
 msgstr "该许可证是附带署名要求的Apache License 2.0。"
 
 msgid "Controls on a touch screen"
@@ -8649,7 +8649,7 @@ msgid "a thin, high seep, then a short, scratchy run"
 msgstr "一声细高的嘶声，然后是一小串沙哑的音"
 
 msgid ""
-"Redwings come from the far north for the winter, travelling in loose, "
+"Redwings come from the far north for the winter, traveling in loose, "
 "chattering flocks."
 msgstr "白眉歌鸫从遥远的北方来过冬，结成松散又叽叽喳喳的鸟群迁徙。"
 
@@ -21883,7 +21883,7 @@ msgstr ""
 
 msgid ""
 "A pothole's warning speeds up as you close in. Hitting one gives the road "
-"bike or e-bike a flat tyre, slowing you down until you stop and stand still "
+"bike or e-bike a flat tire, slowing you down until you stop and stand still "
 "for 3 seconds to swap the tube. The BMX rolls right through potholes, only "
 "losing a bit of speed."
 msgstr ""
@@ -21892,7 +21892,7 @@ msgid "A pothole's warning speeds up as you close in."
 msgstr ""
 
 msgid ""
-"Hitting one gives the road bike or e-bike a flat tyre, slowing you down "
+"Hitting one gives the road bike or e-bike a flat tire, slowing you down "
 "until you stop and stand still for 3 seconds to swap the tube."
 msgstr ""
 
@@ -22186,14 +22186,14 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The mountain bike rides on knobbly tyres that roll through potholes, hop "
+"The mountain bike rides on knobbly tires that roll through potholes, hop "
 "curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 "
 "kilometers an hour. The moped trades pedals for an engine that reaches 50 "
 "kilometers an hour, though it cannot hop or sprint."
 msgstr ""
 
 msgid ""
-"The mountain bike rides on knobbly tyres that roll through potholes, hop "
+"The mountain bike rides on knobbly tires that roll through potholes, hop "
 "curbs and hold speed over cobbles."
 msgstr ""
 
@@ -22207,7 +22207,7 @@ msgstr ""
 
 msgid ""
 "Riverside's wet streets give your brakes less grip, so you need more room "
-"to stop. Old Town's cobbles slow down bikes with thin road tyres."
+"to stop. Old Town's cobbles slow down bikes with thin road tires."
 msgstr ""
 
 msgid ""
@@ -22215,7 +22215,7 @@ msgid ""
 "to stop."
 msgstr ""
 
-msgid "Old Town's cobbles slow down bikes with thin road tyres."
+msgid "Old Town's cobbles slow down bikes with thin road tires."
 msgstr ""
 
 msgid "Status, hint and call-outs on a touch screen"
@@ -22223,7 +22223,7 @@ msgstr ""
 
 msgid ""
 "Tap for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane. Tap a second time soon "
+"oncoming car, a flat tire, then your speed and lane. Tap a second time soon "
 "after for the rest, including what else is ahead, your distance from the "
 "parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
@@ -22232,7 +22232,7 @@ msgstr ""
 
 msgid ""
 "Tap for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane."
+"oncoming car, a flat tire, then your speed and lane."
 msgstr ""
 
 msgid ""
@@ -22288,7 +22288,7 @@ msgstr "状态、提示和语音播报"
 
 msgid ""
 "Press S for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane. Press S a second time "
+"oncoming car, a flat tire, then your speed and lane. Press S a second time "
 "right away for the rest, including what else is ahead, your distance from "
 "the parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
@@ -22297,7 +22297,7 @@ msgstr ""
 
 msgid ""
 "Press S for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane."
+"oncoming car, a flat tire, then your speed and lane."
 msgstr ""
 
 msgid ""
@@ -22785,7 +22785,7 @@ msgid ""
 "Quick off the line and tops out near {per_hour}. Its big hop clears curbs."
 msgstr "起步快，最高速度接近{per_hour}。它蹦得高，能越过路缘。"
 
-msgid "Knobbly tyres for cobbles, potholes and rain. Its hop clears curbs."
+msgid "Knobbly tires for cobbles, potholes and rain. Its hop clears curbs."
 msgstr "粗纹轮胎，适合石子路、坑洞和雨天。它能蹦过路缘。"
 
 #. placeholders: {per_hour}
@@ -22796,11 +22796,11 @@ msgstr "电机助力，最高{per_hour}。"
 #. placeholders: {per_hour}
 msgid ""
 "A motor helps you up to {per_hour}. Its hop cannot clear a curb, and "
-"potholes flatten its tyres."
+"potholes flatten its tires."
 msgstr "电机助力，最高{per_hour}。它蹦不过路缘，坑洞还会让它爆胎。"
 
 #. one sentence of a longer line
-msgid "Its hop cannot clear a curb, and potholes flatten its tyres."
+msgid "Its hop cannot clear a curb, and potholes flatten its tires."
 msgstr "它蹦不过路缘，坑洞还会让它爆胎。"
 
 #. placeholders: {per_hour}
@@ -22893,7 +22893,7 @@ msgid ""
 "everywhere."
 msgstr "河边路上下着雨。湿刹车需要更长距离，到处都是坑洞。"
 
-msgid "Cobbled lanes. Thin tyres crawl, and café doors open often."
+msgid "Cobbled lanes. Thin tires crawl, and café doors open often."
 msgstr "石子小巷。细轮胎骑得很慢，咖啡馆的门经常打开。"
 
 #. placeholders: {length}
@@ -23492,7 +23492,7 @@ msgid "Starting in {secs_words}."
 msgstr "{secs_words}后开始。"
 
 msgid "Flat tire."
-msgstr ""
+msgstr "爆胎了。"
 
 #. placeholders: {secs_words}
 msgid "Down, up in {secs_words}"
@@ -23946,7 +23946,7 @@ msgstr ""
 
 #. placeholders: {secs_words}
 msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
-msgstr ""
+msgstr "爆胎了。停下等{secs_words}换内胎。"
 
 #. placeholders: {secs_words}
 #. one sentence of a longer line
@@ -23954,7 +23954,7 @@ msgid "Stop and wait {secs_words} to swap the tube."
 msgstr "停下等{secs_words}换内胎。"
 
 msgid "Pothole. Flat tire."
-msgstr ""
+msgstr "坑洞。爆胎了。"
 
 msgid "bump"
 msgstr ""
@@ -24894,10 +24894,10 @@ msgstr "在{name}无尽骑行"
 
 #. the name or the meaning of a longer line
 msgid "Road bike tires"
-msgstr ""
+msgstr "公路车轮胎"
 
 msgid "Road bike tires: a thin hiss that rises with your speed."
-msgstr ""
+msgstr "公路车轮胎：细细的嘶嘶声，随速度升高。"
 
 #. the name or the meaning of a longer line
 msgid "a thin hiss that rises with your speed."
@@ -24929,10 +24929,10 @@ msgstr "蹬车时细软的呼噜声。"
 
 #. the name or the meaning of a longer line
 msgid "BMX tires"
-msgstr ""
+msgstr "BMX轮胎"
 
 msgid "BMX tires: a chunky buzz that rises with your speed."
-msgstr ""
+msgstr "BMX轮胎：粗重的嗡嗡声，随速度升高。"
 
 #. the name or the meaning of a longer line
 msgid "a chunky buzz that rises with your speed."
@@ -24962,10 +24962,10 @@ msgstr "蹬车时粗重的咔啦声。"
 
 #. the name or the meaning of a longer line
 msgid "Mountain bike tires"
-msgstr ""
+msgstr "山地车轮胎"
 
 msgid "Mountain bike tires: a knobbly hum that rises with your speed."
-msgstr ""
+msgstr "山地车轮胎：疙疙瘩瘩的嗡鸣，随速度升高。"
 
 #. the name or the meaning of a longer line
 msgid "a knobbly hum that rises with your speed."
@@ -24997,10 +24997,10 @@ msgstr "蹬车时粗砺的呼噜声。"
 
 #. the name or the meaning of a longer line
 msgid "E-bike tires"
-msgstr ""
+msgstr "电动车轮胎"
 
 msgid "E-bike tires: a soft hiss that rises with your speed."
-msgstr ""
+msgstr "电动车轮胎：轻柔的嘶嘶声，随速度升高。"
 
 #. the name or the meaning of a longer line
 msgid "a soft hiss that rises with your speed."
@@ -25033,10 +25033,10 @@ msgstr "蹬车时尖细的电流声。超过25公里每小时就会消失。"
 
 #. the name or the meaning of a longer line
 msgid "Moped tires"
-msgstr ""
+msgstr "轻便摩托轮胎"
 
 msgid "Moped tires: a low road roar that rises with your speed."
-msgstr ""
+msgstr "轻便摩托轮胎：低沉的路面轰鸣，随速度升高。"
 
 #. the name or the meaning of a longer line
 msgid "a low road roar that rises with your speed."
@@ -25153,20 +25153,20 @@ msgid "Pothole jolt"
 msgstr "坑洞颠簸"
 
 msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
-msgstr ""
+msgstr "坑洞颠簸：宽轮胎掉进坑洞时低沉的砰声。"
 
 #. the name or the meaning of a longer line
 msgid "a deep thud as a wide tire drops through a pothole."
-msgstr ""
+msgstr "宽轮胎掉进坑洞时低沉的砰声。"
 
 #. the name or the meaning of a longer line
 msgid "Flat tire"
-msgstr ""
+msgstr "爆胎"
 
 msgid ""
 "Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
-msgstr ""
+msgstr "爆胎：砰的一声再加嘶嘶漏气声。停下原地站3秒换内胎。"
 
 #. the name or the meaning of a longer line
 msgid ""
@@ -25178,11 +25178,11 @@ msgid "Tube swapped"
 msgstr "内胎换好"
 
 msgid "Tube swapped: a pump and a click. The tire is fixed."
-msgstr ""
+msgstr "内胎换好：打气声和咔哒一声。轮胎修好了。"
 
 #. the name or the meaning of a longer line
 msgid "a pump and a click. The tire is fixed."
-msgstr ""
+msgstr "打气声和咔哒一声。轮胎修好了。"
 
 #. the name or the meaning of a longer line
 msgid "Curb strike"
@@ -25222,11 +25222,11 @@ msgid "Running wide"
 msgstr "转得太大"
 
 msgid "Running wide: a long tire skid at a turn taken too fast."
-msgstr ""
+msgstr "转得太大：转弯太快时长长的轮胎打滑声。"
 
 #. the name or the meaning of a longer line
 msgid "a long tire skid at a turn taken too fast."
-msgstr ""
+msgstr "转弯太快时长长的轮胎打滑声。"
 
 #. the name or the meaning of a longer line
 msgid "Edge rumble"
@@ -32582,7 +32582,7 @@ msgstr "损失{penalty_words}。"
 msgid "draft"
 msgstr ""
 
-msgid " Follow the cold draught."
+msgid " Follow the cold draft."
 msgstr "跟着那股冷风走。"
 
 #. placeholders: {prompt_door}, {follow}
@@ -33275,7 +33275,7 @@ msgid ""
 msgstr "幽灵过来了：它到你身边时，别动，直到它过去。"
 
 msgid ""
-"This room is solved: follow the cold draught to the open door and walk "
+"This room is solved: follow the cold draft to the open door and walk "
 "through it."
 msgstr "这个房间解开了：跟着冷风走到开着的门，穿过去。"
 
@@ -34335,10 +34335,10 @@ msgid "the room is solved and its exit door unlocks."
 msgstr "房间解开了，出口门打开了。"
 
 #. the name or the meaning of a longer line
-msgid "Cold draught"
+msgid "Cold draft"
 msgstr "冷风"
 
-msgid "Cold draught: an open exit door. Follow it to leave the room."
+msgid "Cold draft: an open exit door. Follow it to leave the room."
 msgstr "冷风：一扇开着的出口门。跟着它离开房间。"
 
 #. the name or the meaning of a longer line
@@ -34830,7 +34830,7 @@ msgstr "前方五步一颗水晶，告诉你东西多远时听起来是什么样
 msgid "named thing"
 msgstr ""
 
-msgid "Follow the cold draught to the open door, and walk through it."
+msgid "Follow the cold draft to the open door, and walk through it."
 msgstr "跟着冷风走到开着的门，穿过去。"
 
 #. one sentence of a longer line
@@ -35844,36 +35844,36 @@ msgid ""
 "bearings from the doorway, but you cannot walk down the hall."
 msgstr ""
 
-msgid "Draughts"
+msgid "Drafts"
 msgstr "穿堂风"
 
 msgid ""
-"Every 4 lamps you light, a draught sweeps through a doorway and blows a "
-"lamp out somewhere in the hall. The game tells you where that lamp is from "
-"your step. The evening round has 1 draught, and the challenges have 1 to 3."
+"Every 4 lamps you light, a draft sweeps through a doorway and blows a lamp "
+"out somewhere in the hall. The game tells you where that lamp is from your "
+"step. The evening round has 1 draft, and the challenges have 1 to 3."
 msgstr ""
 
 msgid ""
-"Every 4 lamps you light, a draught sweeps through a doorway and blows a "
-"lamp out somewhere in the hall."
+"Every 4 lamps you light, a draft sweeps through a doorway and blows a lamp "
+"out somewhere in the hall."
 msgstr ""
 
 msgid "The game tells you where that lamp is from your step."
 msgstr ""
 
-msgid "The evening round has 1 draught, and the challenges have 1 to 3."
+msgid "The evening round has 1 draft, and the challenges have 1 to 3."
 msgstr "晚间一轮有1阵穿堂风，挑战有1到3阵。"
 
 msgid ""
 "Every lamp you light scores 10 points, including any lamp blown out by a "
-"draught. If you light the whole hall on your first taper, every second left "
+"draft. If you light the whole hall on your first taper, every second left "
 "on it adds 1 bonus point. Records tracks your best score, your fastest "
 "hall, total lamps lit and your challenge results."
 msgstr ""
 
 msgid ""
 "Every lamp you light scores 10 points, including any lamp blown out by a "
-"draught."
+"draft."
 msgstr ""
 
 msgid ""
@@ -35896,17 +35896,17 @@ msgstr ""
 
 msgid ""
 "Every player gets the exact same hall for each challenge period, with the "
-"same lamps and draughts."
+"same lamps and drafts."
 msgstr ""
 
 msgid ""
 "Tonight's hall, the daily challenge: 16 steps, 8 lamps out, a taper of 1 "
-"minute 40 seconds and 1 draught. A new hall arrives every day."
+"minute 40 seconds and 1 draft. A new hall arrives every day."
 msgstr ""
 
 msgid ""
 "Tonight's hall, the daily challenge: 16 steps, 8 lamps out, a taper of 1 "
-"minute 40 seconds and 1 draught."
+"minute 40 seconds and 1 draft."
 msgstr ""
 
 msgid "A new hall arrives every day."
@@ -35914,12 +35914,12 @@ msgstr ""
 
 msgid ""
 "The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 "
-"minutes 30 seconds and 2 draughts. A new hall arrives every Monday."
+"minutes 30 seconds and 2 drafts. A new hall arrives every Monday."
 msgstr ""
 
 msgid ""
 "The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 "
-"minutes 30 seconds and 2 draughts."
+"minutes 30 seconds and 2 drafts."
 msgstr ""
 
 msgid "A new hall arrives every Monday."
@@ -35927,13 +35927,13 @@ msgstr ""
 
 msgid ""
 "The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper "
-"of 3 minutes 30 seconds and 3 draughts. A new hall arrives on the first of "
+"of 3 minutes 30 seconds and 3 drafts. A new hall arrives on the first of "
 "every month."
 msgstr ""
 
 msgid ""
 "The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper "
-"of 3 minutes 30 seconds and 3 draughts."
+"of 3 minutes 30 seconds and 3 drafts."
 msgstr ""
 
 msgid "A new hall arrives on the first of every month."
@@ -36051,11 +36051,11 @@ msgstr "大画廊"
 msgid "{lamps_words} out along {length} steps"
 msgstr "{length}步长，灭了{lamps_words}"
 
-msgid " One draught blows a lamp out on the way."
+msgid " One draft blows a lamp out on the way."
 msgstr "途中有一阵穿堂风会吹灭一盏灯。"
 
 #. placeholders: {n}
-msgid " {n} draughts blow lamps out on the way."
+msgid " {n} drafts blow lamps out on the way."
 msgstr "途中有{n}阵穿堂风会吹灭灯。"
 
 #. placeholders: {steps}, {lamps}
@@ -36332,11 +36332,11 @@ msgid " {out} to go."
 msgstr "还剩{out}。"
 
 #. one sentence of a longer line
-msgid "A draught."
+msgid "A draft."
 msgstr "一阵穿堂风。"
 
 #. placeholders: {where_words}, {count}
-msgid "A draught. A lamp went out, {where_words}.{count}"
+msgid "A draft. A lamp went out, {where_words}.{count}"
 msgstr "一阵穿堂风。一盏灯灭了，{where_words}。{count}"
 
 #. placeholders: {where_words}, {count}
@@ -36504,14 +36504,14 @@ msgid "Lamp out"
 msgstr "灭了的灯"
 
 msgid ""
-"Lamp out: a thin whistle of draught across empty glass. It pulses from the "
+"Lamp out: a thin whistle of draft across empty glass. It pulses from the "
 "wall where a lamp needs lighting, louder as you come near."
 msgstr "灭了的灯：风吹过空玻璃时细细的哨声。它从需要点灯的那面墙一阵阵传来，越靠近越响。"
 
 #. the name or the meaning of a longer line
 msgid ""
-"a thin whistle of draught across empty glass. It pulses from the wall where "
-"a lamp needs lighting, louder as you come near."
+"a thin whistle of draft across empty glass. It pulses from the wall where a "
+"lamp needs lighting, louder as you come near."
 msgstr "风吹过空玻璃时细细的哨声。它从需要点灯的那面墙一阵阵传来，越靠近越响。"
 
 #. the name or the meaning of a longer line
@@ -36633,11 +36633,11 @@ msgid "a quick match. Mabel lit you a new taper, so you can carry on."
 msgstr "快速划一根火柴。Mabel给你点了一根新的引火烛，你可以继续。"
 
 #. the name or the meaning of a longer line
-msgid "Draught"
+msgid "Draft"
 msgstr "穿堂风"
 
 msgid ""
-"Draught: a long gust through a doorway. It blew a lamp out somewhere in the "
+"Draft: a long gust through a doorway. It blew a lamp out somewhere in the "
 "hall."
 msgstr "穿堂风：一阵长长的风从门口吹进来。它吹灭了长廊里某处的一盏灯。"
 
@@ -49172,7 +49172,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Use Sound check from the title to practice recognising each lane position "
+"Use Sound check from the title to practice recognizing each lane position "
 "and gameplay cue."
 msgstr ""
 
@@ -50035,9 +50035,9 @@ msgstr ""
 msgid ""
 "The workshop trades credits and parts for permanent upgrades: a reinforced "
 "frame, spare charges, boost tuning, storm charts, a pickup magnet, and "
-"stress dampers. Higher ranks unlock more gear. Rank 2 opens an armoured "
-"nose to halve blockade damage and long-range sensors to announce repairs "
-"and salvage half a second sooner. Rank 3 opens a capacitor bank for longer "
+"stress dampers. Higher ranks unlock more gear. Rank 2 opens an armored nose "
+"to halve blockade damage and long-range sensors to announce repairs and "
+"salvage half a second sooner. Rank 3 opens a capacitor bank for longer "
 "boost and a heat sink for a faster rail gun. Rank 4 opens a shield emitter "
 "for one shield charge per run. Rank 5 opens a chain governor so hits halve "
 "your multiplier instead of resetting it. Two more parts unlock through the "
@@ -50045,7 +50045,7 @@ msgid ""
 "opens with the signal's first log at rank 4, and the Hunter jammer, "
 "announcing drones and unstable vehicles half a second sooner, opens with "
 "Security's last log. Clear the storm rail in a cold start to get Storm "
-"charts fitted free. Fifty rail gun kills earn the Ace gunner licence."
+"charts fitted free. Fifty rail gun kills earn the Ace gunner license."
 msgstr ""
 
 msgid ""
@@ -50058,7 +50058,7 @@ msgid "Higher ranks unlock more gear."
 msgstr ""
 
 msgid ""
-"Rank 2 opens an armoured nose to halve blockade damage and long-range "
+"Rank 2 opens an armored nose to halve blockade damage and long-range "
 "sensors to announce repairs and salvage half a second sooner."
 msgstr ""
 
@@ -50086,7 +50086,7 @@ msgid ""
 "Clear the storm rail in a cold start to get Storm charts fitted free."
 msgstr ""
 
-msgid "Fifty rail gun kills earn the Ace gunner licence."
+msgid "Fifty rail gun kills earn the Ace gunner license."
 msgstr "轨道炮击毁五十次，就能获得王牌炮手执照。"
 
 msgid ""
@@ -50991,7 +50991,7 @@ msgstr "每局多一次减速脉冲。"
 msgid "override"
 msgstr ""
 
-msgid "Override licence"
+msgid "Override license"
 msgstr "通行执照"
 
 msgid "One more priority override charge on every run."
@@ -51035,7 +51035,7 @@ msgstr "每次压力增加都少十分之一。"
 msgid "nose"
 msgstr ""
 
-msgid "Armoured nose"
+msgid "Armored nose"
 msgstr "装甲机头"
 
 msgid "Blockade collisions do half damage."
@@ -51201,13 +51201,13 @@ msgstr "额外一次优先通行。"
 msgid "Extra slowdown pulse charge. "
 msgstr "额外一次减速脉冲。"
 
-msgid "Elite courier licence active. "
+msgid "Elite courier license active. "
 msgstr "精英信使执照已生效。"
 
 msgid "No rank bonuses unlocked yet."
 msgstr "还没有解锁等级加成。"
 
-msgid "Ace gunner licence"
+msgid "Ace gunner license"
 msgstr "王牌炮手执照"
 
 msgid "No workshop parts fitted yet."
@@ -51315,18 +51315,18 @@ msgstr "等级加成。{rank_bonuses}"
 
 #. placeholders: {kills}, {ACE_KILLS}
 #. one sentence of a longer line
-msgid "Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence."
+msgid "Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license."
 msgstr "轨道炮击毁{kills}，共{ACE_KILLS}，可得王牌炮手执照。"
 
 #. placeholders: {fitted}, {kills}, {ACE_KILLS}
 #. one sentence of a longer line
 msgid ""
-"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence."
+"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license."
 msgstr "{fitted}轨道炮击毁{kills}，共{ACE_KILLS}，可得王牌炮手执照。"
 
 #. placeholders: {fitted}, {kills}, {ACE_KILLS}, {modes}
 msgid ""
-"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence. "
+"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license. "
 "{modes}"
 msgstr "{fitted}轨道炮击毁{kills}，共{ACE_KILLS}，可得王牌炮手执照。{modes}"
 
@@ -51381,7 +51381,7 @@ msgstr "新的个人最高分。"
 msgid "Tutorial complete."
 msgstr "教程已完成。"
 
-msgid "Ace gunner licence earned: the rail gun cools faster."
+msgid "Ace gunner license earned: the rail gun cools faster."
 msgstr "获得王牌炮手执照：轨道炮冷却更快。"
 
 #. placeholders: {rank}
@@ -54157,7 +54157,7 @@ msgstr "同一堵墙"
 msgid ""
 "10 runs now on a craft nobody handed me, and 2 rail pins swapped tonight. "
 "My own route was 14 years on the same 6 stations, parcels and parts. The "
-"partition cut it at the wall, and the licence went with it on the same form."
+"partition cut it at the wall, and the license went with it on the same form."
 msgstr ""
 "一艘没人交给我的飞行器，现在已经飞了10局，今晚换了2根轨道销。我自己的路线是14年来同样的6个站，送包裹和零件。隔离在墙边切断了它，执照也在同一张表上"
 "一起没了。"
@@ -54195,7 +54195,7 @@ msgstr "出击编号"
 
 msgid ""
 "50 drones down, and the hunt channel calls that count an ace. The last "
-"licence I held was for parcels. I pulled a shard of the fiftieth from my "
+"license I held was for parcels. I pulled a shard of the fiftieth from my "
 "own plating with pliers, and it carried a sortie number."
 msgstr "击落了50架无人机，追捕频道管这个数叫王牌。我上一张执照是送包裹的。我用钳子从自己的装甲上拔出第五十架的一块碎片，上面有个出击编号。"
 
@@ -54218,7 +54218,7 @@ msgid ""
 msgstr "追捕频道现在管这艘飞行器叫41号机。他们说起它，就像说冻雨或堵塞的路口，是轨道上的一种状况。今天早上油箱又满了，我已经不再去查门了。"
 
 msgid ""
-"Next run is mine to choose, the first choice since the licence went. Nobody "
+"Next run is mine to choose, the first choice since the license went. Nobody "
 "has run a skimmer back into the origin depot since the partition, and this "
 "one was built there. I am going to see whether a full tank reaches it, and "
 "who has been filling the tank."
@@ -55986,16 +55986,11 @@ msgid "{freeze_now} to freeze, and the cat loses your scent."
 msgstr ""
 
 #. one sentence of a longer line
-msgid "Not a step now."
+msgid "Freeze instead."
 msgstr ""
 
 #. placeholders: {freeze_now}
-msgid "Not a step now. {freeze_now} to freeze."
-msgstr ""
-
-#. placeholders: {freeze_now}
-#. one sentence of a longer line
-msgid "{freeze_now} to freeze."
+msgid "Freeze instead. {freeze_now}."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -57726,12 +57721,12 @@ msgstr ""
 
 msgid ""
 "Strawberry: while in bloom, it occasionally roots a runner of the same "
-"variety in an empty neighbouring planter. Unlocked at 12 harvests."
+"variety in an empty neighboring planter. Unlocked at 12 harvests."
 msgstr ""
 
 msgid ""
 "Strawberry: while in bloom, it occasionally roots a runner of the same "
-"variety in an empty neighbouring planter."
+"variety in an empty neighboring planter."
 msgstr ""
 
 msgid "Unlocked at 12 harvests."
@@ -65922,13 +65917,13 @@ msgstr "油漆匠"
 msgid "Something clean and fresh, to clear my head."
 msgstr "来点干净清新的，让我清醒一下。"
 
-msgid "A traveller with a heavy rucksack comes in."
+msgid "A traveler with a heavy rucksack comes in."
 msgstr "一位背着沉重背包的旅行者进来了。"
 
-msgid "The traveller"
+msgid "The traveler"
 msgstr "旅行者"
 
-msgid "Something cosy, please. I have walked since dawn."
+msgid "Something cozy, please. I have walked since dawn."
 msgstr "请来点舒服的。我从天亮走到现在了。"
 
 msgid "A florist with petals in her hair comes in."
@@ -67605,7 +67600,7 @@ msgstr "请来点有花香的。我需要一点春天。"
 msgid "Something with blossom in it, if you have it."
 msgstr "有的话，来点带花的。"
 
-msgid "Something cosy. It is cold out there."
+msgid "Something cozy. It is cold out there."
 msgstr "来点舒服的。外面好冷。"
 
 msgid "Something toasty, please, like a fireside."
@@ -83279,7 +83274,7 @@ msgstr "一个打开就会唱歌的盒子"
 msgid "a box for Mum's rings that plays a tune"
 msgstr "一个装妈妈戒指的会放音乐的盒子"
 
-msgid "a musical jewellery box"
+msgid "a musical jewelry box"
 msgstr "一个音乐首饰盒"
 
 msgid "a tiny carousel"
@@ -88704,71 +88699,6 @@ msgstr "Theo"
 
 #~ msgid "Turn it over now."
 #~ msgstr "现在把它翻过来。"
-
-#~ msgid "Flat tyre."
-#~ msgstr "爆胎了。"
-
-#~ msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
-#~ msgstr "爆胎了。停下等{secs_words}换内胎。"
-
-#~ msgid "Pothole. Flat tyre."
-#~ msgstr "坑洞。爆胎了。"
-
-#~ msgid "Road bike tyres"
-#~ msgstr "公路车轮胎"
-
-#~ msgid "Road bike tyres: a thin hiss that rises with your speed."
-#~ msgstr "公路车轮胎：细细的嘶嘶声，随速度升高。"
-
-#~ msgid "BMX tyres"
-#~ msgstr "BMX轮胎"
-
-#~ msgid "BMX tyres: a chunky buzz that rises with your speed."
-#~ msgstr "BMX轮胎：粗重的嗡嗡声，随速度升高。"
-
-#~ msgid "Mountain bike tyres"
-#~ msgstr "山地车轮胎"
-
-#~ msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
-#~ msgstr "山地车轮胎：疙疙瘩瘩的嗡鸣，随速度升高。"
-
-#~ msgid "E-bike tyres"
-#~ msgstr "电动车轮胎"
-
-#~ msgid "E-bike tyres: a soft hiss that rises with your speed."
-#~ msgstr "电动车轮胎：轻柔的嘶嘶声，随速度升高。"
-
-#~ msgid "Moped tyres"
-#~ msgstr "轻便摩托轮胎"
-
-#~ msgid "Moped tyres: a low road roar that rises with your speed."
-#~ msgstr "轻便摩托轮胎：低沉的路面轰鸣，随速度升高。"
-
-#~ msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
-#~ msgstr "坑洞颠簸：宽轮胎掉进坑洞时低沉的砰声。"
-
-#~ msgid "a deep thud as a wide tyre drops through a pothole."
-#~ msgstr "宽轮胎掉进坑洞时低沉的砰声。"
-
-#~ msgid "Flat tyre"
-#~ msgstr "爆胎"
-
-#~ msgid ""
-#~ "Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
-#~ "tube."
-#~ msgstr "爆胎：砰的一声再加嘶嘶漏气声。停下原地站3秒换内胎。"
-
-#~ msgid "Tube swapped: a pump and a click. The tyre is fixed."
-#~ msgstr "内胎换好：打气声和咔哒一声。轮胎修好了。"
-
-#~ msgid "a pump and a click. The tyre is fixed."
-#~ msgstr "打气声和咔哒一声。轮胎修好了。"
-
-#~ msgid "Running wide: a long tyre skid at a turn taken too fast."
-#~ msgstr "转得太大：转弯太快时长长的轮胎打滑声。"
-
-#~ msgid "a long tyre skid at a turn taken too fast."
-#~ msgstr "转弯太快时长长的轮胎打滑声。"
 
 #~ msgid "Start the cranberries on the left burner."
 #~ msgstr "在左灶上开始做蔓越莓。"

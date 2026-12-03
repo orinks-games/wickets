@@ -172,7 +172,7 @@ fn through(house: &Live<Haunt>, to: usize, done: &'static str) -> parlor_core::S
     let open = house.clone();
     house
         .step(
-            "Follow the cold draught to the open door, and walk through it.",
+            "Follow the cold draft to the open door, and walk through it.",
             move |h: &Haunt, _| (h.run.room >= to).then(|| done.to_string()),
         )
         .start(move |ctx| {

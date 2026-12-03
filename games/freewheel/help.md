@@ -40,7 +40,7 @@ Every hazard warns you at least 1.5 seconds before you reach it, scaled to your 
 
 A parked car's door can swing open into the door zone, so steer left out of the door zone before you reach it.
 
-A pothole's warning speeds up as you close in. Hitting one gives the road bike or e-bike a flat tyre, slowing you down until you stop and stand still for 3 seconds to swap the tube. The BMX rolls right through potholes, only losing a bit of speed.
+A pothole's warning speeds up as you close in. Hitting one gives the road bike or e-bike a flat tire, slowing you down until you stop and stand still for 3 seconds to swap the tube. The BMX rolls right through potholes, only losing a bit of speed.
 
 Raised curbs run across the bike lane, and ramps give you a chance to jump. When the urgent warning goes off, a hazard is right in your line, so hop, brake or steer.
 
@@ -88,13 +88,13 @@ The job board lists three courier deliveries across the districts you own, showi
 
 Spend your cash in the bike shop to unlock new bikes and districts. Anything you buy becomes active right away, and you can switch anytime later from Bike select or District select in the garage.
 
-The mountain bike rides on knobbly tyres that roll through potholes, hop curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 kilometers an hour. The moped trades pedals for an engine that reaches 50 kilometers an hour, though it cannot hop or sprint.
+The mountain bike rides on knobbly tires that roll through potholes, hop curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 kilometers an hour. The moped trades pedals for an engine that reaches 50 kilometers an hour, though it cannot hop or sprint.
 
-Riverside's wet streets give your brakes less grip, so you need more room to stop. Old Town's cobbles slow down bikes with thin road tyres.
+Riverside's wet streets give your brakes less grip, so you need more room to stop. Old Town's cobbles slow down bikes with thin road tires.
 
 ## Status, hint and call-outs on a touch screen
 
-Tap for a quick status check with danger first: any close hazard or oncoming car, a flat tyre, then your speed and lane. Tap a second time soon after for the rest, including what else is ahead, your distance from the parked cars or center line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
+Tap for a quick status check with danger first: any close hazard or oncoming car, a flat tire, then your speed and lane. Tap a second time soon after for the rest, including what else is ahead, your distance from the parked cars or center line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
 
 Flick right with two fingers to find out what the next hazard is, how soon you will reach it, and what to do. Flick left with two fingers to repeat the last line.
 
@@ -102,7 +102,7 @@ Spoken call-outs, found in Settings from the title or pause menu, controls how o
 
 ## Status, hint and call-outs
 
-Press S for a quick status check with danger first: any close hazard or oncoming car, a flat tyre, then your speed and lane. Press S a second time right away for the rest, including what else is ahead, your distance from the parked cars or center line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
+Press S for a quick status check with danger first: any close hazard or oncoming car, a flat tire, then your speed and lane. Press S a second time right away for the rest, including what else is ahead, your distance from the parked cars or center line, the clock, your stamina, and in the endless ride your distance, cash and crashes left. Against the clock, the first press leads with time left and the second gives your drops and cash.
 
 Press H to find out what the next hazard is, how soon you will reach it, and what to do. Press R to repeat the last line.
 

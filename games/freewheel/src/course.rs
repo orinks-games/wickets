@@ -227,7 +227,7 @@ impl District {
             District::Riverside => {
                 "Rain on the river road. Wet brakes need more room, and potholes are everywhere."
             }
-            District::OldTown => "Cobbled lanes. Thin tyres crawl, and café doors open often.",
+            District::OldTown => "Cobbled lanes. Thin tires crawl, and café doors open often.",
         }
     }
 

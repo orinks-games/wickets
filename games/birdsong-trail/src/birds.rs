@@ -417,7 +417,7 @@ pub const ALL: &[Species] = &[
         &[Woodland, Meadow],
         COLD,
         "a thin, high seep, then a short, scratchy run",
-        "Redwings come from the far north for the winter, travelling in loose, chattering flocks.",
+        "Redwings come from the far north for the winter, traveling in loose, chattering flocks.",
     ),
     trail(
         "junco",

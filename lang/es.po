@@ -2581,7 +2581,7 @@ msgid ""
 "Sound synthesis powered by Klang. Parts of genny, the procedural sound "
 "generator that made the game's sounds, are derived from the Klang "
 "procedural sound library, Copyright 2025 Chris Nash, under the Klang Open "
-"License 1.0. That licence is the Apache License 2.0 with an attribution "
+"License 1.0. That license is the Apache License 2.0 with an attribution "
 "requirement."
 msgstr ""
 
@@ -2595,7 +2595,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"That licence is the Apache License 2.0 with an attribution requirement."
+"That license is the Apache License 2.0 with an attribution requirement."
 msgstr ""
 "Esa licencia es la Apache License 2.0 con un requisito de atribución."
 
@@ -8901,7 +8901,7 @@ msgid "a thin, high seep, then a short, scratchy run"
 msgstr "un siseo fino y agudo, y luego una serie corta y áspera"
 
 msgid ""
-"Redwings come from the far north for the winter, travelling in loose, "
+"Redwings come from the far north for the winter, traveling in loose, "
 "chattering flocks."
 msgstr ""
 "Los zorzales alirrojos vienen del lejano norte para el invierno, en "
@@ -22755,7 +22755,7 @@ msgstr ""
 
 msgid ""
 "A pothole's warning speeds up as you close in. Hitting one gives the road "
-"bike or e-bike a flat tyre, slowing you down until you stop and stand still "
+"bike or e-bike a flat tire, slowing you down until you stop and stand still "
 "for 3 seconds to swap the tube. The BMX rolls right through potholes, only "
 "losing a bit of speed."
 msgstr ""
@@ -22764,7 +22764,7 @@ msgid "A pothole's warning speeds up as you close in."
 msgstr ""
 
 msgid ""
-"Hitting one gives the road bike or e-bike a flat tyre, slowing you down "
+"Hitting one gives the road bike or e-bike a flat tire, slowing you down "
 "until you stop and stand still for 3 seconds to swap the tube."
 msgstr ""
 
@@ -23058,14 +23058,14 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The mountain bike rides on knobbly tyres that roll through potholes, hop "
+"The mountain bike rides on knobbly tires that roll through potholes, hop "
 "curbs and hold speed over cobbles. The e-bike adds motor assist up to 25 "
 "kilometers an hour. The moped trades pedals for an engine that reaches 50 "
 "kilometers an hour, though it cannot hop or sprint."
 msgstr ""
 
 msgid ""
-"The mountain bike rides on knobbly tyres that roll through potholes, hop "
+"The mountain bike rides on knobbly tires that roll through potholes, hop "
 "curbs and hold speed over cobbles."
 msgstr ""
 
@@ -23079,7 +23079,7 @@ msgstr ""
 
 msgid ""
 "Riverside's wet streets give your brakes less grip, so you need more room "
-"to stop. Old Town's cobbles slow down bikes with thin road tyres."
+"to stop. Old Town's cobbles slow down bikes with thin road tires."
 msgstr ""
 
 msgid ""
@@ -23087,7 +23087,7 @@ msgid ""
 "to stop."
 msgstr ""
 
-msgid "Old Town's cobbles slow down bikes with thin road tyres."
+msgid "Old Town's cobbles slow down bikes with thin road tires."
 msgstr ""
 
 msgid "Status, hint and call-outs on a touch screen"
@@ -23095,7 +23095,7 @@ msgstr ""
 
 msgid ""
 "Tap for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane. Tap a second time soon "
+"oncoming car, a flat tire, then your speed and lane. Tap a second time soon "
 "after for the rest, including what else is ahead, your distance from the "
 "parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
@@ -23104,7 +23104,7 @@ msgstr ""
 
 msgid ""
 "Tap for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane."
+"oncoming car, a flat tire, then your speed and lane."
 msgstr ""
 
 msgid ""
@@ -23160,7 +23160,7 @@ msgstr "Estado, pista y avisos"
 
 msgid ""
 "Press S for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane. Press S a second time "
+"oncoming car, a flat tire, then your speed and lane. Press S a second time "
 "right away for the rest, including what else is ahead, your distance from "
 "the parked cars or center line, the clock, your stamina, and in the endless "
 "ride your distance, cash and crashes left. Against the clock, the first "
@@ -23169,7 +23169,7 @@ msgstr ""
 
 msgid ""
 "Press S for a quick status check with danger first: any close hazard or "
-"oncoming car, a flat tyre, then your speed and lane."
+"oncoming car, a flat tire, then your speed and lane."
 msgstr ""
 
 msgid ""
@@ -23666,7 +23666,7 @@ msgstr ""
 "Rápida al arrancar y llega a unos {per_hour}. Su gran saltito sube "
 "bordillos."
 
-msgid "Knobbly tyres for cobbles, potholes and rain. Its hop clears curbs."
+msgid "Knobbly tires for cobbles, potholes and rain. Its hop clears curbs."
 msgstr ""
 "Ruedas de tacos para adoquines, baches y lluvia. Su saltito sube bordillos."
 
@@ -23678,13 +23678,13 @@ msgstr "Un motor te ayuda hasta {per_hour}."
 #. placeholders: {per_hour}
 msgid ""
 "A motor helps you up to {per_hour}. Its hop cannot clear a curb, and "
-"potholes flatten its tyres."
+"potholes flatten its tires."
 msgstr ""
 "Un motor te ayuda hasta {per_hour}. Su saltito no sube bordillos, y los "
 "baches le pinchan las ruedas."
 
 #. one sentence of a longer line
-msgid "Its hop cannot clear a curb, and potholes flatten its tyres."
+msgid "Its hop cannot clear a curb, and potholes flatten its tires."
 msgstr "Su saltito no sube bordillos, y los baches le pinchan las ruedas."
 
 #. placeholders: {per_hour}
@@ -23782,7 +23782,7 @@ msgstr ""
 "Lluvia en la carretera del río. Los frenos mojados necesitan más espacio, y "
 "hay baches por todas partes."
 
-msgid "Cobbled lanes. Thin tyres crawl, and café doors open often."
+msgid "Cobbled lanes. Thin tires crawl, and café doors open often."
 msgstr ""
 "Callejas de adoquines. Las ruedas finas van lentas y los cafés abren "
 "puertas a menudo."
@@ -24406,7 +24406,7 @@ msgid "Starting in {secs_words}."
 msgstr "Empieza en {secs_words}."
 
 msgid "Flat tire."
-msgstr ""
+msgstr "Rueda pinchada."
 
 #. placeholders: {secs_words}
 msgid "Down, up in {secs_words}"
@@ -24864,7 +24864,7 @@ msgstr ""
 
 #. placeholders: {secs_words}
 msgid "Flat tire. Stop and wait {secs_words} to swap the tube."
-msgstr ""
+msgstr "Rueda pinchada. Para y espera {secs_words} para cambiar la cámara."
 
 #. placeholders: {secs_words}
 #. one sentence of a longer line
@@ -24872,7 +24872,7 @@ msgid "Stop and wait {secs_words} to swap the tube."
 msgstr "Para y espera {secs_words} para cambiar la cámara."
 
 msgid "Pothole. Flat tire."
-msgstr ""
+msgstr "Bache. Rueda pinchada."
 
 msgid "bump"
 msgstr ""
@@ -25832,10 +25832,11 @@ msgstr "Paseo sin fin en {name}"
 
 #. the name or the meaning of a longer line
 msgid "Road bike tires"
-msgstr ""
+msgstr "Ruedas de la bici de carretera"
 
 msgid "Road bike tires: a thin hiss that rises with your speed."
 msgstr ""
+"Ruedas de la bici de carretera: un siseo fino que sube con tu velocidad."
 
 #. the name or the meaning of a longer line
 msgid "a thin hiss that rises with your speed."
@@ -25871,10 +25872,10 @@ msgstr "un ronroneo fino y suave mientras pedaleas."
 
 #. the name or the meaning of a longer line
 msgid "BMX tires"
-msgstr ""
+msgstr "Ruedas de la BMX"
 
 msgid "BMX tires: a chunky buzz that rises with your speed."
-msgstr ""
+msgstr "Ruedas de la BMX: un zumbido grueso que sube con tu velocidad."
 
 #. the name or the meaning of a longer line
 msgid "a chunky buzz that rises with your speed."
@@ -25906,10 +25907,11 @@ msgstr "un traqueteo grueso mientras pedaleas."
 
 #. the name or the meaning of a longer line
 msgid "Mountain bike tires"
-msgstr ""
+msgstr "Ruedas de la bici de montaña"
 
 msgid "Mountain bike tires: a knobbly hum that rises with your speed."
 msgstr ""
+"Ruedas de la bici de montaña: un zumbido de tacos que sube con tu velocidad."
 
 #. the name or the meaning of a longer line
 msgid "a knobbly hum that rises with your speed."
@@ -25944,10 +25946,11 @@ msgstr "un ronroneo áspero mientras pedaleas."
 
 #. the name or the meaning of a longer line
 msgid "E-bike tires"
-msgstr ""
+msgstr "Ruedas de la bici eléctrica"
 
 msgid "E-bike tires: a soft hiss that rises with your speed."
 msgstr ""
+"Ruedas de la bici eléctrica: un siseo suave que sube con tu velocidad."
 
 #. the name or the meaning of a longer line
 msgid "a soft hiss that rises with your speed."
@@ -25985,10 +25988,12 @@ msgstr ""
 
 #. the name or the meaning of a longer line
 msgid "Moped tires"
-msgstr ""
+msgstr "Ruedas del ciclomotor"
 
 msgid "Moped tires: a low road roar that rises with your speed."
 msgstr ""
+"Ruedas del ciclomotor: un rugido grave de carretera que sube con tu "
+"velocidad."
 
 #. the name or the meaning of a longer line
 msgid "a low road roar that rises with your speed."
@@ -26109,19 +26114,22 @@ msgstr "Sacudida de bache"
 
 msgid "Pothole jolt: a deep thud as a wide tire drops through a pothole."
 msgstr ""
+"Sacudida de bache: un golpe hondo cuando una rueda ancha cae en un bache."
 
 #. the name or the meaning of a longer line
 msgid "a deep thud as a wide tire drops through a pothole."
-msgstr ""
+msgstr "un golpe hondo cuando una rueda ancha cae en un bache."
 
 #. the name or the meaning of a longer line
 msgid "Flat tire"
-msgstr ""
+msgstr "Rueda pinchada"
 
 msgid ""
 "Flat tire: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
 "tube."
 msgstr ""
+"Rueda pinchada: un estallido y un siseo. Para y quédate quieto 3 segundos "
+"para cambiar la cámara."
 
 #. the name or the meaning of a longer line
 msgid ""
@@ -26135,11 +26143,11 @@ msgid "Tube swapped"
 msgstr "Cámara cambiada"
 
 msgid "Tube swapped: a pump and a click. The tire is fixed."
-msgstr ""
+msgstr "Cámara cambiada: un bombeo y un clic. La rueda está arreglada."
 
 #. the name or the meaning of a longer line
 msgid "a pump and a click. The tire is fixed."
-msgstr ""
+msgstr "un bombeo y un clic. La rueda está arreglada."
 
 #. the name or the meaning of a longer line
 msgid "Curb strike"
@@ -26181,11 +26189,11 @@ msgid "Running wide"
 msgstr "Abrirse"
 
 msgid "Running wide: a long tire skid at a turn taken too fast."
-msgstr ""
+msgstr "Abrirse: un derrape largo en un giro tomado demasiado rápido."
 
 #. the name or the meaning of a longer line
 msgid "a long tire skid at a turn taken too fast."
-msgstr ""
+msgstr "un derrape largo en un giro tomado demasiado rápido."
 
 #. the name or the meaning of a longer line
 msgid "Edge rumble"
@@ -33844,7 +33852,7 @@ msgstr "Pierdes {penalty_words}."
 msgid "draft"
 msgstr ""
 
-msgid " Follow the cold draught."
+msgid " Follow the cold draft."
 msgstr " Sigue la corriente fría."
 
 #. placeholders: {prompt_door}, {follow}
@@ -34562,7 +34570,7 @@ msgstr ""
 "pasado. "
 
 msgid ""
-"This room is solved: follow the cold draught to the open door and walk "
+"This room is solved: follow the cold draft to the open door and walk "
 "through it."
 msgstr ""
 "Esta habitación está resuelta: sigue la corriente fría hasta la puerta "
@@ -35680,10 +35688,10 @@ msgid "the room is solved and its exit door unlocks."
 msgstr "la habitación está resuelta y su puerta de salida se abre."
 
 #. the name or the meaning of a longer line
-msgid "Cold draught"
+msgid "Cold draft"
 msgstr "Corriente fría"
 
-msgid "Cold draught: an open exit door. Follow it to leave the room."
+msgid "Cold draft: an open exit door. Follow it to leave the room."
 msgstr ""
 "Corriente fría: una puerta de salida abierta. Síguela para salir de la "
 "habitación."
@@ -36234,7 +36242,7 @@ msgstr ""
 msgid "named thing"
 msgstr ""
 
-msgid "Follow the cold draught to the open door, and walk through it."
+msgid "Follow the cold draft to the open door, and walk through it."
 msgstr "Sigue la corriente fría hasta la puerta abierta, y crúzala."
 
 #. one sentence of a longer line
@@ -37351,36 +37359,36 @@ msgid ""
 "bearings from the doorway, but you cannot walk down the hall."
 msgstr ""
 
-msgid "Draughts"
+msgid "Drafts"
 msgstr "Corrientes de aire"
 
 msgid ""
-"Every 4 lamps you light, a draught sweeps through a doorway and blows a "
-"lamp out somewhere in the hall. The game tells you where that lamp is from "
-"your step. The evening round has 1 draught, and the challenges have 1 to 3."
+"Every 4 lamps you light, a draft sweeps through a doorway and blows a lamp "
+"out somewhere in the hall. The game tells you where that lamp is from your "
+"step. The evening round has 1 draft, and the challenges have 1 to 3."
 msgstr ""
 
 msgid ""
-"Every 4 lamps you light, a draught sweeps through a doorway and blows a "
-"lamp out somewhere in the hall."
+"Every 4 lamps you light, a draft sweeps through a doorway and blows a lamp "
+"out somewhere in the hall."
 msgstr ""
 
 msgid "The game tells you where that lamp is from your step."
 msgstr ""
 
-msgid "The evening round has 1 draught, and the challenges have 1 to 3."
+msgid "The evening round has 1 draft, and the challenges have 1 to 3."
 msgstr "La ronda de la tarde tiene 1 corriente, y los desafíos de 1 a 3."
 
 msgid ""
 "Every lamp you light scores 10 points, including any lamp blown out by a "
-"draught. If you light the whole hall on your first taper, every second left "
+"draft. If you light the whole hall on your first taper, every second left "
 "on it adds 1 bonus point. Records tracks your best score, your fastest "
 "hall, total lamps lit and your challenge results."
 msgstr ""
 
 msgid ""
 "Every lamp you light scores 10 points, including any lamp blown out by a "
-"draught."
+"draft."
 msgstr ""
 
 msgid ""
@@ -37403,17 +37411,17 @@ msgstr ""
 
 msgid ""
 "Every player gets the exact same hall for each challenge period, with the "
-"same lamps and draughts."
+"same lamps and drafts."
 msgstr ""
 
 msgid ""
 "Tonight's hall, the daily challenge: 16 steps, 8 lamps out, a taper of 1 "
-"minute 40 seconds and 1 draught. A new hall arrives every day."
+"minute 40 seconds and 1 draft. A new hall arrives every day."
 msgstr ""
 
 msgid ""
 "Tonight's hall, the daily challenge: 16 steps, 8 lamps out, a taper of 1 "
-"minute 40 seconds and 1 draught."
+"minute 40 seconds and 1 draft."
 msgstr ""
 
 msgid "A new hall arrives every day."
@@ -37421,12 +37429,12 @@ msgstr ""
 
 msgid ""
 "The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 "
-"minutes 30 seconds and 2 draughts. A new hall arrives every Monday."
+"minutes 30 seconds and 2 drafts. A new hall arrives every Monday."
 msgstr ""
 
 msgid ""
 "The east wing, the weekly challenge: 24 steps, 12 lamps out, a taper of 2 "
-"minutes 30 seconds and 2 draughts."
+"minutes 30 seconds and 2 drafts."
 msgstr ""
 
 msgid "A new hall arrives every Monday."
@@ -37434,13 +37442,13 @@ msgstr ""
 
 msgid ""
 "The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper "
-"of 3 minutes 30 seconds and 3 draughts. A new hall arrives on the first of "
+"of 3 minutes 30 seconds and 3 drafts. A new hall arrives on the first of "
 "every month."
 msgstr ""
 
 msgid ""
 "The grand gallery, the monthly challenge: 32 steps, 16 lamps out, a taper "
-"of 3 minutes 30 seconds and 3 draughts."
+"of 3 minutes 30 seconds and 3 drafts."
 msgstr ""
 
 msgid "A new hall arrives on the first of every month."
@@ -37558,11 +37566,11 @@ msgstr "La gran galería"
 msgid "{lamps_words} out along {length} steps"
 msgstr "{lamps_words} apagados a lo largo de {length} pasos"
 
-msgid " One draught blows a lamp out on the way."
+msgid " One draft blows a lamp out on the way."
 msgstr " Una corriente apaga un farol por el camino."
 
 #. placeholders: {n}
-msgid " {n} draughts blow lamps out on the way."
+msgid " {n} drafts blow lamps out on the way."
 msgstr " {n} corrientes apagan faroles por el camino."
 
 #. placeholders: {steps}, {lamps}
@@ -37854,11 +37862,11 @@ msgid " {out} to go."
 msgstr " Faltan {out}."
 
 #. one sentence of a longer line
-msgid "A draught."
+msgid "A draft."
 msgstr "Una corriente."
 
 #. placeholders: {where_words}, {count}
-msgid "A draught. A lamp went out, {where_words}.{count}"
+msgid "A draft. A lamp went out, {where_words}.{count}"
 msgstr "Una corriente. Se apagó un farol, {where_words}.{count}"
 
 #. placeholders: {where_words}, {count}
@@ -38029,7 +38037,7 @@ msgid "Lamp out"
 msgstr "Farol apagado"
 
 msgid ""
-"Lamp out: a thin whistle of draught across empty glass. It pulses from the "
+"Lamp out: a thin whistle of draft across empty glass. It pulses from the "
 "wall where a lamp needs lighting, louder as you come near."
 msgstr ""
 "Farol apagado: un silbido fino de corriente por un cristal vacío. Late "
@@ -38037,8 +38045,8 @@ msgstr ""
 
 #. the name or the meaning of a longer line
 msgid ""
-"a thin whistle of draught across empty glass. It pulses from the wall where "
-"a lamp needs lighting, louder as you come near."
+"a thin whistle of draft across empty glass. It pulses from the wall where a "
+"lamp needs lighting, louder as you come near."
 msgstr ""
 "un silbido fino de corriente por un cristal vacío. Late desde la pared "
 "donde hay que encender un farol, más fuerte al acercarte."
@@ -38182,11 +38190,11 @@ msgstr ""
 "seguir."
 
 #. the name or the meaning of a longer line
-msgid "Draught"
+msgid "Draft"
 msgstr "Corriente"
 
 msgid ""
-"Draught: a long gust through a doorway. It blew a lamp out somewhere in the "
+"Draft: a long gust through a doorway. It blew a lamp out somewhere in the "
 "hall."
 msgstr ""
 "Corriente: una ráfaga larga por una puerta. Apagó un farol en algún lugar "
@@ -51200,7 +51208,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Use Sound check from the title to practice recognising each lane position "
+"Use Sound check from the title to practice recognizing each lane position "
 "and gameplay cue."
 msgstr ""
 
@@ -52067,9 +52075,9 @@ msgstr ""
 msgid ""
 "The workshop trades credits and parts for permanent upgrades: a reinforced "
 "frame, spare charges, boost tuning, storm charts, a pickup magnet, and "
-"stress dampers. Higher ranks unlock more gear. Rank 2 opens an armoured "
-"nose to halve blockade damage and long-range sensors to announce repairs "
-"and salvage half a second sooner. Rank 3 opens a capacitor bank for longer "
+"stress dampers. Higher ranks unlock more gear. Rank 2 opens an armored nose "
+"to halve blockade damage and long-range sensors to announce repairs and "
+"salvage half a second sooner. Rank 3 opens a capacitor bank for longer "
 "boost and a heat sink for a faster rail gun. Rank 4 opens a shield emitter "
 "for one shield charge per run. Rank 5 opens a chain governor so hits halve "
 "your multiplier instead of resetting it. Two more parts unlock through the "
@@ -52077,7 +52085,7 @@ msgid ""
 "opens with the signal's first log at rank 4, and the Hunter jammer, "
 "announcing drones and unstable vehicles half a second sooner, opens with "
 "Security's last log. Clear the storm rail in a cold start to get Storm "
-"charts fitted free. Fifty rail gun kills earn the Ace gunner licence."
+"charts fitted free. Fifty rail gun kills earn the Ace gunner license."
 msgstr ""
 
 msgid ""
@@ -52090,7 +52098,7 @@ msgid "Higher ranks unlock more gear."
 msgstr ""
 
 msgid ""
-"Rank 2 opens an armoured nose to halve blockade damage and long-range "
+"Rank 2 opens an armored nose to halve blockade damage and long-range "
 "sensors to announce repairs and salvage half a second sooner."
 msgstr ""
 
@@ -52118,7 +52126,7 @@ msgid ""
 "Clear the storm rail in a cold start to get Storm charts fitted free."
 msgstr ""
 
-msgid "Fifty rail gun kills earn the Ace gunner licence."
+msgid "Fifty rail gun kills earn the Ace gunner license."
 msgstr ""
 "Cincuenta derribos con el cañón de riel dan la licencia de Artillero as."
 
@@ -53127,7 +53135,7 @@ msgstr "Una carga más de pulso de frenado en cada partida."
 msgid "override"
 msgstr ""
 
-msgid "Override licence"
+msgid "Override license"
 msgstr "Licencia de anulación"
 
 msgid "One more priority override charge on every run."
@@ -53173,7 +53181,7 @@ msgstr "Cada subida de estrés es una décima menor."
 msgid "nose"
 msgstr ""
 
-msgid "Armoured nose"
+msgid "Armored nose"
 msgstr "Morro blindado"
 
 msgid "Blockade collisions do half damage."
@@ -53343,13 +53351,13 @@ msgstr "Carga extra de anulación de prioridad. "
 msgid "Extra slowdown pulse charge. "
 msgstr "Carga extra de pulso de frenado. "
 
-msgid "Elite courier licence active. "
+msgid "Elite courier license active. "
 msgstr "Licencia de mensajero de élite activa. "
 
 msgid "No rank bonuses unlocked yet."
 msgstr "Aún no has desbloqueado extras de rango."
 
-msgid "Ace gunner licence"
+msgid "Ace gunner license"
 msgstr "Licencia de Artillero as"
 
 msgid "No workshop parts fitted yet."
@@ -53466,7 +53474,7 @@ msgstr "Extras de rango. {rank_bonuses}"
 
 #. placeholders: {kills}, {ACE_KILLS}
 #. one sentence of a longer line
-msgid "Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence."
+msgid "Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license."
 msgstr ""
 "Derribos con el cañón {kills} de {ACE_KILLS} para la licencia de Artillero "
 "as."
@@ -53474,14 +53482,14 @@ msgstr ""
 #. placeholders: {fitted}, {kills}, {ACE_KILLS}
 #. one sentence of a longer line
 msgid ""
-"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence."
+"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license."
 msgstr ""
 "{fitted} Derribos con el cañón {kills} de {ACE_KILLS} para la licencia de "
 "Artillero as."
 
 #. placeholders: {fitted}, {kills}, {ACE_KILLS}, {modes}
 msgid ""
-"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner licence. "
+"{fitted} Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license. "
 "{modes}"
 msgstr ""
 "{fitted} Derribos con el cañón {kills} de {ACE_KILLS} para la licencia de "
@@ -53545,7 +53553,7 @@ msgstr "Nuevo récord personal."
 msgid "Tutorial complete."
 msgstr "Tutorial completado."
 
-msgid "Ace gunner licence earned: the rail gun cools faster."
+msgid "Ace gunner license earned: the rail gun cools faster."
 msgstr ""
 "Licencia de Artillero as conseguida: el cañón de riel se enfría antes."
 
@@ -56715,7 +56723,7 @@ msgstr "El mismo muro"
 msgid ""
 "10 runs now on a craft nobody handed me, and 2 rail pins swapped tonight. "
 "My own route was 14 years on the same 6 stations, parcels and parts. The "
-"partition cut it at the wall, and the licence went with it on the same form."
+"partition cut it at the wall, and the license went with it on the same form."
 msgstr ""
 "Ya 10 partidas en una nave que nadie me dio, y 2 pasadores de raíl "
 "cambiados esta noche. Mi propia ruta fueron 14 años por las mismas 6 "
@@ -56762,7 +56770,7 @@ msgstr "Números de salida"
 
 msgid ""
 "50 drones down, and the hunt channel calls that count an ace. The last "
-"licence I held was for parcels. I pulled a shard of the fiftieth from my "
+"license I held was for parcels. I pulled a shard of the fiftieth from my "
 "own plating with pliers, and it carried a sortie number."
 msgstr ""
 "50 drones derribados, y el canal de caza llama as a esa cifra. La última "
@@ -56793,7 +56801,7 @@ msgstr ""
 "depósito volvía a estar lleno, y he dejado de mirar la puerta."
 
 msgid ""
-"Next run is mine to choose, the first choice since the licence went. Nobody "
+"Next run is mine to choose, the first choice since the license went. Nobody "
 "has run a skimmer back into the origin depot since the partition, and this "
 "one was built there. I am going to see whether a full tank reaches it, and "
 "who has been filling the tank."
@@ -58643,16 +58651,11 @@ msgid "{freeze_now} to freeze, and the cat loses your scent."
 msgstr ""
 
 #. one sentence of a longer line
-msgid "Not a step now."
+msgid "Freeze instead."
 msgstr ""
 
 #. placeholders: {freeze_now}
-msgid "Not a step now. {freeze_now} to freeze."
-msgstr ""
-
-#. placeholders: {freeze_now}
-#. one sentence of a longer line
-msgid "{freeze_now} to freeze."
+msgid "Freeze instead. {freeze_now}."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -60460,12 +60463,12 @@ msgstr ""
 
 msgid ""
 "Strawberry: while in bloom, it occasionally roots a runner of the same "
-"variety in an empty neighbouring planter. Unlocked at 12 harvests."
+"variety in an empty neighboring planter. Unlocked at 12 harvests."
 msgstr ""
 
 msgid ""
 "Strawberry: while in bloom, it occasionally roots a runner of the same "
-"variety in an empty neighbouring planter."
+"variety in an empty neighboring planter."
 msgstr ""
 
 msgid "Unlocked at 12 harvests."
@@ -69091,13 +69094,13 @@ msgstr "La pintora"
 msgid "Something clean and fresh, to clear my head."
 msgstr "Algo limpio y fresco, para despejarme."
 
-msgid "A traveller with a heavy rucksack comes in."
+msgid "A traveler with a heavy rucksack comes in."
 msgstr "Entra un viajero con una mochila pesada."
 
-msgid "The traveller"
+msgid "The traveler"
 msgstr "El viajero"
 
-msgid "Something cosy, please. I have walked since dawn."
+msgid "Something cozy, please. I have walked since dawn."
 msgstr "Algo reconfortante, por favor. Llevo caminando desde el amanecer."
 
 msgid "A florist with petals in her hair comes in."
@@ -70870,7 +70873,7 @@ msgstr "Algo floral, por favor. Necesito un poco de primavera."
 msgid "Something with blossom in it, if you have it."
 msgstr "Algo con flores, si tienes."
 
-msgid "Something cosy. It is cold out there."
+msgid "Something cozy. It is cold out there."
 msgstr "Algo reconfortante. Fuera hace frío."
 
 msgid "Something toasty, please, like a fireside."
@@ -87246,7 +87249,7 @@ msgstr "una caja que toca música cuando la abres"
 msgid "a box for Mum's rings that plays a tune"
 msgstr "una caja para los anillos de mamá que toque música"
 
-msgid "a musical jewellery box"
+msgid "a musical jewelry box"
 msgstr "un joyero musical"
 
 msgid "a tiny carousel"
@@ -92971,79 +92974,6 @@ msgstr "Theo"
 
 #~ msgid "Turn it over now."
 #~ msgstr "Dale la vuelta ahora."
-
-#~ msgid "Flat tyre."
-#~ msgstr "Rueda pinchada."
-
-#~ msgid "Flat tyre. Stop and wait {secs_words} to swap the tube."
-#~ msgstr "Rueda pinchada. Para y espera {secs_words} para cambiar la cámara."
-
-#~ msgid "Pothole. Flat tyre."
-#~ msgstr "Bache. Rueda pinchada."
-
-#~ msgid "Road bike tyres"
-#~ msgstr "Ruedas de la bici de carretera"
-
-#~ msgid "Road bike tyres: a thin hiss that rises with your speed."
-#~ msgstr ""
-#~ "Ruedas de la bici de carretera: un siseo fino que sube con tu velocidad."
-
-#~ msgid "BMX tyres"
-#~ msgstr "Ruedas de la BMX"
-
-#~ msgid "BMX tyres: a chunky buzz that rises with your speed."
-#~ msgstr "Ruedas de la BMX: un zumbido grueso que sube con tu velocidad."
-
-#~ msgid "Mountain bike tyres"
-#~ msgstr "Ruedas de la bici de montaña"
-
-#~ msgid "Mountain bike tyres: a knobbly hum that rises with your speed."
-#~ msgstr ""
-#~ "Ruedas de la bici de montaña: un zumbido de tacos que sube con tu velocidad."
-
-#~ msgid "E-bike tyres"
-#~ msgstr "Ruedas de la bici eléctrica"
-
-#~ msgid "E-bike tyres: a soft hiss that rises with your speed."
-#~ msgstr ""
-#~ "Ruedas de la bici eléctrica: un siseo suave que sube con tu velocidad."
-
-#~ msgid "Moped tyres"
-#~ msgstr "Ruedas del ciclomotor"
-
-#~ msgid "Moped tyres: a low road roar that rises with your speed."
-#~ msgstr ""
-#~ "Ruedas del ciclomotor: un rugido grave de carretera que sube con tu "
-#~ "velocidad."
-
-#~ msgid "Pothole jolt: a deep thud as a wide tyre drops through a pothole."
-#~ msgstr ""
-#~ "Sacudida de bache: un golpe hondo cuando una rueda ancha cae en un bache."
-
-#~ msgid "a deep thud as a wide tyre drops through a pothole."
-#~ msgstr "un golpe hondo cuando una rueda ancha cae en un bache."
-
-#~ msgid "Flat tyre"
-#~ msgstr "Rueda pinchada"
-
-#~ msgid ""
-#~ "Flat tyre: a pop and a hiss. Stop and stand still for 3 seconds to swap the "
-#~ "tube."
-#~ msgstr ""
-#~ "Rueda pinchada: un estallido y un siseo. Para y quédate quieto 3 segundos "
-#~ "para cambiar la cámara."
-
-#~ msgid "Tube swapped: a pump and a click. The tyre is fixed."
-#~ msgstr "Cámara cambiada: un bombeo y un clic. La rueda está arreglada."
-
-#~ msgid "a pump and a click. The tyre is fixed."
-#~ msgstr "un bombeo y un clic. La rueda está arreglada."
-
-#~ msgid "Running wide: a long tyre skid at a turn taken too fast."
-#~ msgstr "Abrirse: un derrape largo en un giro tomado demasiado rápido."
-
-#~ msgid "a long tyre skid at a turn taken too fast."
-#~ msgstr "un derrape largo en un giro tomado demasiado rápido."
 
 #~ msgid "Start the cranberries on the left burner."
 #~ msgstr "Empieza los arándanos en el fuego izquierdo."

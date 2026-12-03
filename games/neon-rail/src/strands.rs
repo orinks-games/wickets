@@ -249,7 +249,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Same Wall",
                 pages: &[
-                    "10 runs now on a craft nobody handed me, and 2 rail pins swapped tonight. My own route was 14 years on the same 6 stations, parcels and parts. The partition cut it at the wall, and the licence went with it on the same form.",
+                    "10 runs now on a craft nobody handed me, and 2 rail pins swapped tonight. My own route was 14 years on the same 6 stations, parcels and parts. The partition cut it at the wall, and the license went with it on the same form.",
                     "Stealing is the word the Transit Authority uses, and it is the right one. The hangar had stood unlocked since the partition, and the craft inside still had fuel. Its cockpit log keeps the last route before mine, and that route also ends at the partition wall.",
                 ],
                 unlock: Unlock::RunsFinished(10),
@@ -265,7 +265,7 @@ pub const STRANDS: &[Strand] = &[
             StrandLog {
                 title: "Sortie Numbers",
                 pages: &[
-                    "50 drones down, and the hunt channel calls that count an ace. The last licence I held was for parcels. I pulled a shard of the fiftieth from my own plating with pliers, and it carried a sortie number.",
+                    "50 drones down, and the hunt channel calls that count an ace. The last license I held was for parcels. I pulled a shard of the fiftieth from my own plating with pliers, and it carried a sortie number.",
                     "Operator Nine is the mark beside the sortie number, stamped before the drone left its rack. Every hit this craft has taken landed on the core bay and left the cabin alone. 50 drones is 50 sorties somebody wrote up with the target named, then went home for the night.",
                 ],
                 unlock: Unlock::Kills(50),
@@ -274,7 +274,7 @@ pub const STRANDS: &[Strand] = &[
                 title: "Build Number",
                 pages: &[
                     "Build 41 is what the hunt channel calls this craft now. They say it the way they say sleet or a blocked junction, a condition on the rail. The tank was full again this morning, and I have stopped checking the door.",
-                    "Next run is mine to choose, the first choice since the licence went. Nobody has run a skimmer back into the origin depot since the partition, and this one was built there. I am going to see whether a full tank reaches it, and who has been filling the tank.",
+                    "Next run is mine to choose, the first choice since the license went. Nobody has run a skimmer back into the origin depot since the partition, and this one was built there. I am going to see whether a full tank reaches it, and who has been filling the tank.",
                 ],
                 unlock: Unlock::Rank(5),
             },

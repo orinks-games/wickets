@@ -295,10 +295,10 @@ impl Bike {
                 parlor_core::units::per_hour(31.0)
             ),
             Bike::Mountain => {
-                "Knobbly tyres for cobbles, potholes and rain. Its hop clears curbs.".to_string()
+                "Knobbly tires for cobbles, potholes and rain. Its hop clears curbs.".to_string()
             }
             Bike::Electric => format!(
-                "A motor helps you up to {}. Its hop cannot clear a curb, and potholes flatten its tyres.",
+                "A motor helps you up to {}. Its hop cannot clear a curb, and potholes flatten its tires.",
                 parlor_core::units::per_hour(25.0)
             ),
             Bike::Moped => format!(
