@@ -1447,7 +1447,7 @@ pub fn after_pond(n: u32, summary: String, pages: Vec<String>, next: Option<u32>
 pub fn after_mode(mode: Mode, summary: String, pages: Vec<String>) -> Results {
     let (label, help) = match mode {
         Mode::Practice => (
-            "Practise again",
+            "Practice again",
             "The village pond again, everything named.",
         ),
         Mode::Lanterns(_) => (

@@ -99,7 +99,7 @@ pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
         "Flick down with two fingers to pause; the garden saves when you leave.",
     );
     format!(
-        "In the garden. {} step between planters: up and down change row. {} waters, or plants in empty soil; watering moist soil waterlogs it. {} picks aphids, harvests or prunes. {} composts a plant. {} sits on the bench to pass time faster. {} lists every planter. {} reads the neighbours' requests. With those keepsakes, {cold} sets the cold frame and {pot} uses the potting bench. {} says what needs you; do it twice for the day, weather and harmony. {} repeats. {} points to the nearest job. {pause}",
+        "In the garden. {} step between planters: up and down change row. {} waters, or plants in empty soil; watering moist soil waterlogs it. {} picks aphids, harvests or prunes. {} composts a plant. {} sits on the bench to pass time faster. {} lists every planter. {} reads the neighbors' requests. With those keepsakes, {cold} sets the cold frame and {pot} uses the potting bench. {} says what needs you; do it twice for the day, weather and harmony. {} repeats. {} points to the nearest job. {pause}",
         sentence(&k.arrows),
         sentence(&k.water),
         sentence(&k.tend),

@@ -512,12 +512,12 @@ pub fn pin_list(rack: Rack) -> String {
     }
 }
 
-/// "Board 15, left of centre."
+/// "Board 15, left of center."
 pub fn board_words(board: i32) -> String {
     match board.cmp(&CENTRE) {
-        std::cmp::Ordering::Less => format!("Board {board}, left of centre."),
-        std::cmp::Ordering::Equal => format!("Board {board}, centre."),
-        std::cmp::Ordering::Greater => format!("Board {board}, right of centre."),
+        std::cmp::Ordering::Less => format!("Board {board}, left of center."),
+        std::cmp::Ordering::Equal => format!("Board {board}, center."),
+        std::cmp::Ordering::Greater => format!("Board {board}, right of center."),
     }
 }
 

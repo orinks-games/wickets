@@ -127,7 +127,7 @@ fn board_bests(
     plus_relaxed(best, relaxed)
 }
 
-/// " Best 1.2 kilometres, relaxed best 900 metres." for a row's help,
+/// " Best 1.2 kilometers, relaxed best 900 meters." for a row's help,
 /// leaving out one with no score, or nothing.
 fn row_best(ctx: &mut Ctx<Parlor>, board: &str, words: impl Fn(u64) -> String) -> String {
     let best = pace::best(ctx, ID, board).map(&words);

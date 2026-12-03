@@ -596,7 +596,7 @@ pub const WINGS: [Wing; 11] = [
             "the foyer",
             "the library",
             "the dining hall",
-            "the parlour",
+            "the parlor",
             "the cloakroom",
             "the smoking room",
             "the morning room",

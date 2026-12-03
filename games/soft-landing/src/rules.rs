@@ -581,7 +581,7 @@ pub fn seconds_words(n: u32) -> String {
     }
 }
 
-/// A speed in words with one decimal: "2.4 metres a second", or feet a
+/// A speed in words with one decimal: "2.4 meters a second", or feet a
 /// second with US units.
 pub fn speed_words(speed: f64) -> String {
     let v = round1(parlor_core::units::from_metres(speed.max(0.0)));
@@ -590,7 +590,7 @@ pub fn speed_words(speed: f64) -> String {
         let one = if parlor_core::units::us() {
             "foot"
         } else {
-            "metre"
+            "meter"
         };
         format!("1 {one} a second")
     } else if v.fract() == 0.0 {

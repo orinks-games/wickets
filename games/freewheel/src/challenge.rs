@@ -70,7 +70,7 @@ impl Plan {
         }
     }
 
-    /// "700 metres on the BMX".
+    /// "700 meters on the BMX".
     pub fn tag(&self) -> String {
         let length = parlor_core::units::route(self.course.length);
         let bike = self.bike.name();

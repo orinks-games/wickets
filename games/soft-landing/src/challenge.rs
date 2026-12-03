@@ -160,7 +160,7 @@ pub fn name(period: Period) -> &'static str {
     }
 }
 
-/// A moon in a few words: "Saffron, medium gravity, height 450 metres".
+/// A moon in a few words: "Saffron, medium gravity, height 450 meters".
 pub fn moon_words(moon: &Moon) -> String {
     let name = moon.name;
     let gravity = moon.gravity_words();

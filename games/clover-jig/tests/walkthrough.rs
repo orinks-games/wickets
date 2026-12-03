@@ -116,6 +116,59 @@ fn the_tutorial_teaches_in_the_practice_room() {
 }
 
 #[test]
+fn the_live_step_starts_the_tune_again_until_a_spot_on() {
+    use clover_jig::tutorial;
+    let mut h = title();
+    let room = tutorial::room(&mut h.app.ctx);
+    let lesson = tutorial::lesson_on(&mut h.app.ctx, room.clone());
+    h.app.ctx.push(lesson);
+    h.frame(0.0);
+    h.press(Key::Space);
+    // Dance the waiting steps, then stand still through the moving tune.
+    for _ in 0..200_000 {
+        if spoke(&h, "No spot on yet.") {
+            break;
+        }
+        let due = room.with(|f| f.run.dance.waiting().map(|i| f.run.dance.plan.calls[i].step));
+        h.frame(DT);
+        if let Some(step) = due {
+            h.press(key_for(step));
+        }
+    }
+    assert!(
+        spoke(&h, "The tune is over. No spot on yet. Space starts it again."),
+        "{:?}",
+        &h.spoken()[h.spoken().len().saturating_sub(8)..]
+    );
+    assert!(!spoke(&h, "Tutorial done."));
+    assert_eq!(h.app.top_name(), "lesson");
+    assert!(room.with(|f| !f.run.started()));
+    // Space starts the tune again, and a spot on ends the lesson.
+    h.press(Key::Space);
+    assert!(room.with(|f| f.run.started()));
+    for _ in 0..200_000 {
+        if spoke(&h, "Tutorial done.") {
+            break;
+        }
+        let due = room.with(|f| {
+            let d = &f.run.dance;
+            (0..d.plan.calls.len())
+                .find(|&i| {
+                    let off = d.time_of(d.plan.calls[i].beat as i64) - d.now();
+                    d.judgment(i).is_none() && (0..=(DT * 1000.0) as i64).contains(&off)
+                })
+                .map(|i| d.plan.calls[i].step)
+        });
+        h.frame(DT);
+        if let Some(step) = due {
+            h.press(key_for(step));
+        }
+    }
+    assert!(spoke(&h, "Spot on: 3 points."));
+    assert!(spoke(&h, "Tutorial done. Enter to continue."));
+}
+
+#[test]
 fn every_title_row_has_its_own_help() {
     for date in [PLAIN_DAY, PATRICKS_DAY] {
         let mut h = title_on(date);
@@ -458,7 +511,7 @@ fn set_select_names_why_a_set_is_locked() {
             "Set 1, the kitchen, 0 of 9 stars",
             "Set 2, the crossroads, locked",
             "Set 3, the market square, locked",
-            "Set 4, the harbour hall, locked",
+            "Set 4, the harbor hall, locked",
             "Back"
         ]
     );
@@ -507,7 +560,7 @@ fn the_practice_room_waits_and_names_the_key() {
     wait_off_floor(&mut h);
     assert!(spoke(&h, "Practice done: The Turf Fire."));
     read_pages(&mut h);
-    assert_eq!(rows(&h)[0], "Practise again");
+    assert_eq!(rows(&h)[0], "Practice again");
     assert!(Progress::load(&mut h.app.ctx).practice_steps > 0);
 }
 
