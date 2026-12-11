@@ -50269,7 +50269,7 @@ msgid ""
 "day 10. Points for everything made and everyone cheerful."
 msgstr ""
 
-#: games/larkfield/src/challenge.rs games/larkfield/src/lib.rs games/larkfield/src/soundtrack.rs games/larkfield/src/tutorial.rs lang/names.txt
+#: games/larkfield/src/challenge.rs games/larkfield/src/public.rs games/larkfield/src/soundtrack.rs games/larkfield/src/tutorial.rs lang/names.txt
 msgid "Larkfield"
 msgstr ""
 
@@ -50354,259 +50354,6 @@ msgstr ""
 #: games/larkfield/src/events.rs
 msgid ""
 "A band from the next village plays on Larkfield's green after supper today."
-msgstr ""
-
-#: games/larkfield/src/lib.rs games/larkfield/src/screen.rs
-msgid "larkfield"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"Turn an empty river hamlet into a lively home, farming the fields, raising "
-"buildings and helping every settler achieve their dream."
-msgstr ""
-
-#. placeholders: {STORIES}
-#. one sentence of a longer line
-#: games/larkfield/src/lib.rs
-msgid ""
-"Each settler who sees their dream come true leaves something here: "
-"{STORIES} to find."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/larkfield/src/lib.rs
-msgid "The keepsake shelf is empty."
-msgstr ""
-
-#. placeholders: {STORIES}
-#: games/larkfield/src/lib.rs
-msgid ""
-"The keepsake shelf is empty. Each settler who sees their dream come true "
-"leaves something here: {STORIES} to find."
-msgstr ""
-
-#. placeholders: {kept}, {STORIES}
-#: games/larkfield/src/lib.rs
-msgid "The keepsake shelf: {kept} of {STORIES}."
-msgstr ""
-
-#. placeholders: {day_of_season}, {name}, {year}
-#. one sentence of a longer line
-#: games/larkfield/src/lib.rs
-msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
-msgstr ""
-
-#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
-#: games/larkfield/src/lib.rs
-msgid ""
-"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
-"buildings, {n2}, {n3}."
-msgstr ""
-
-#. placeholders: {n}, {built}, {n2}, {n3}
-#. one sentence of a longer line
-#: games/larkfield/src/lib.rs
-msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "settler"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "settlers"
-msgstr ""
-
-#: games/larkfield/src/lib.rs games/slow-kettle/src/public.rs
-msgid "keepsake"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "keepsakes"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "festival held"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "festivals held"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "No hamlet yet."
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "No full years yet."
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "1 full year in Larkfield."
-msgstr ""
-
-#. placeholders: {n}
-#: games/larkfield/src/lib.rs
-msgid "{n} full years in Larkfield."
-msgstr ""
-
-#. placeholders: {hamlet}, {years}
-#: games/larkfield/src/lib.rs
-msgid "Records. {hamlet} {years}"
-msgstr ""
-
-#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
-#: games/larkfield/src/lib.rs
-msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "Back to your hamlet. 1 settler lives there."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/larkfield/src/lib.rs
-msgid "Back to your hamlet."
-msgstr ""
-
-#. placeholders: {settlers}
-#: games/larkfield/src/lib.rs
-msgid "Back to your hamlet. {settlers} settlers live there."
-msgstr ""
-
-#. placeholders: {settlers}
-#. one sentence of a longer line
-#: games/larkfield/src/lib.rs
-msgid "{settlers} settlers live there."
-msgstr ""
-
-#. placeholders: {PLAY}
-#: games/larkfield/src/lib.rs
-msgid "{PLAY}, a new hamlet"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
-"Your hamlet is saved between visits."
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"Your hamlet so far, the years you have kept it, and your challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/larkfield/src/lib.rs
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/larkfield/src/lib.rs
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal. {resets}"
-msgstr ""
-
-#. placeholders: {kept}, {STORIES}
-#: games/larkfield/src/lib.rs
-msgid "Keepsake shelf, {kept} of {STORIES}"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "What each settler left you when their dream came true."
-msgstr ""
-
-#. placeholders: {name}
-#: games/larkfield/src/lib.rs
-msgid "Pace: {name}"
-msgstr ""
-
-#. placeholders: {name}
-#. one sentence of a longer line
-#: games/larkfield/src/lib.rs
-msgid "Pace: {name}."
-msgstr ""
-
-#. placeholders: {name}, {about}
-#: games/larkfield/src/lib.rs
-msgid "Pace: {name}. {about}"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"How often visitors, troubles and storms come to your hamlet. Challenges are "
-"not changed."
-msgstr ""
-
-#. placeholders: {name}
-#: games/larkfield/src/lib.rs
-msgid "Day length: {name}"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"How long a day lasts from the morning to the supper bell. Longer days leave "
-"more time to walk and work."
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "Settlers' tune: off"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "Settlers' tune: on"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"When on, every settler plays their instrument from where they are working. "
-"Off, only the birds and the river."
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "Work from along the lane: off"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "Work from along the lane: on"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"When on, the sounds of settlers chopping, hammering and fishing play from "
-"wherever they are. Off, only the work where you stand."
-msgstr ""
-
-#: games/larkfield/src/lib.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
-msgid "Start over"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
-"shelf go. Settings and challenge results are kept."
-msgstr ""
-
-#: games/larkfield/src/lib.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
-msgid "Started over"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "Yes, start a new hamlet"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid "No, keep my hamlet"
-msgstr ""
-
-#: games/larkfield/src/lib.rs
-msgid ""
-"Leaves your hamlet for a new, empty one. Settings and challenge results are "
-"kept."
 msgstr ""
 
 #: games/larkfield/src/menus.rs
@@ -51585,6 +51332,259 @@ msgstr ""
 
 #: games/larkfield/src/people.rs
 msgid "harp"
+msgstr ""
+
+#: games/larkfield/src/public.rs games/larkfield/src/screen.rs
+msgid "larkfield"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"Turn an empty river hamlet into a lively home, farming the fields, raising "
+"buildings and helping every settler achieve their dream."
+msgstr ""
+
+#. placeholders: {STORIES}
+#. one sentence of a longer line
+#: games/larkfield/src/public.rs
+msgid ""
+"Each settler who sees their dream come true leaves something here: "
+"{STORIES} to find."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/larkfield/src/public.rs
+msgid "The keepsake shelf is empty."
+msgstr ""
+
+#. placeholders: {STORIES}
+#: games/larkfield/src/public.rs
+msgid ""
+"The keepsake shelf is empty. Each settler who sees their dream come true "
+"leaves something here: {STORIES} to find."
+msgstr ""
+
+#. placeholders: {kept}, {STORIES}
+#: games/larkfield/src/public.rs
+msgid "The keepsake shelf: {kept} of {STORIES}."
+msgstr ""
+
+#. placeholders: {day_of_season}, {name}, {year}
+#. one sentence of a longer line
+#: games/larkfield/src/public.rs
+msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
+msgstr ""
+
+#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
+#: games/larkfield/src/public.rs
+msgid ""
+"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
+"buildings, {n2}, {n3}."
+msgstr ""
+
+#. placeholders: {n}, {built}, {n2}, {n3}
+#. one sentence of a longer line
+#: games/larkfield/src/public.rs
+msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "settler"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "settlers"
+msgstr ""
+
+#: games/larkfield/src/public.rs games/slow-kettle/src/public.rs
+msgid "keepsake"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "keepsakes"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "festival held"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "festivals held"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "No hamlet yet."
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "No full years yet."
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "1 full year in Larkfield."
+msgstr ""
+
+#. placeholders: {n}
+#: games/larkfield/src/public.rs
+msgid "{n} full years in Larkfield."
+msgstr ""
+
+#. placeholders: {hamlet}, {years}
+#: games/larkfield/src/public.rs
+msgid "Records. {hamlet} {years}"
+msgstr ""
+
+#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
+#: games/larkfield/src/public.rs
+msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "Back to your hamlet. 1 settler lives there."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/larkfield/src/public.rs
+msgid "Back to your hamlet."
+msgstr ""
+
+#. placeholders: {settlers}
+#: games/larkfield/src/public.rs
+msgid "Back to your hamlet. {settlers} settlers live there."
+msgstr ""
+
+#. placeholders: {settlers}
+#. one sentence of a longer line
+#: games/larkfield/src/public.rs
+msgid "{settlers} settlers live there."
+msgstr ""
+
+#. placeholders: {PLAY}
+#: games/larkfield/src/public.rs
+msgid "{PLAY}, a new hamlet"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
+"Your hamlet is saved between visits."
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"Your hamlet so far, the years you have kept it, and your challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/larkfield/src/public.rs
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/larkfield/src/public.rs
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal. {resets}"
+msgstr ""
+
+#. placeholders: {kept}, {STORIES}
+#: games/larkfield/src/public.rs
+msgid "Keepsake shelf, {kept} of {STORIES}"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "What each settler left you when their dream came true."
+msgstr ""
+
+#. placeholders: {name}
+#: games/larkfield/src/public.rs
+msgid "Pace: {name}"
+msgstr ""
+
+#. placeholders: {name}
+#. one sentence of a longer line
+#: games/larkfield/src/public.rs
+msgid "Pace: {name}."
+msgstr ""
+
+#. placeholders: {name}, {about}
+#: games/larkfield/src/public.rs
+msgid "Pace: {name}. {about}"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"How often visitors, troubles and storms come to your hamlet. Challenges are "
+"not changed."
+msgstr ""
+
+#. placeholders: {name}
+#: games/larkfield/src/public.rs
+msgid "Day length: {name}"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"How long a day lasts from the morning to the supper bell. Longer days leave "
+"more time to walk and work."
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "Settlers' tune: off"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "Settlers' tune: on"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"When on, every settler plays their instrument from where they are working. "
+"Off, only the birds and the river."
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "Work from along the lane: off"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "Work from along the lane: on"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"When on, the sounds of settlers chopping, hammering and fishing play from "
+"wherever they are. Off, only the work where you stand."
+msgstr ""
+
+#: games/larkfield/src/public.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
+msgid "Start over"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
+"shelf go. Settings and challenge results are kept."
+msgstr ""
+
+#: games/larkfield/src/public.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
+msgid "Started over"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "Yes, start a new hamlet"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid "No, keep my hamlet"
+msgstr ""
+
+#: games/larkfield/src/public.rs
+msgid ""
+"Leaves your hamlet for a new, empty one. Settings and challenge results are "
+"kept."
 msgstr ""
 
 #: games/larkfield/src/rules.rs

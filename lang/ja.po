@@ -40417,211 +40417,6 @@ msgid ""
 "A band from the next village plays on Larkfield's green after supper today."
 msgstr "今日は夕食のあと、隣の村の楽団がLarkfieldの広場で演奏します。"
 
-msgid "larkfield"
-msgstr ""
-
-msgid ""
-"Turn an empty river hamlet into a lively home, farming the fields, raising "
-"buildings and helping every settler achieve their dream."
-msgstr ""
-
-#. placeholders: {STORIES}
-#. one sentence of a longer line
-msgid ""
-"Each settler who sees their dream come true leaves something here: "
-"{STORIES} to find."
-msgstr "夢をかなえた開拓民は、ここに何かを残していきます。見つけられるのは{STORIES}個です。"
-
-#. one sentence of a longer line
-msgid "The keepsake shelf is empty."
-msgstr "記念品の棚は空っぽです。"
-
-#. placeholders: {STORIES}
-msgid ""
-"The keepsake shelf is empty. Each settler who sees their dream come true "
-"leaves something here: {STORIES} to find."
-msgstr "記念品の棚は空っぽです。夢をかなえた開拓民は、ここに何かを残していきます。見つけられるのは{STORIES}個です。"
-
-#. placeholders: {kept}, {STORIES}
-msgid "The keepsake shelf: {kept} of {STORIES}."
-msgstr "記念品の棚、全{STORIES}個中{kept}個。"
-
-#. placeholders: {day_of_season}, {name}, {year}
-#. one sentence of a longer line
-msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
-msgstr "村の様子：{name}の{day_of_season}日目、{year}年目。"
-
-#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
-msgid ""
-"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
-"buildings, {n2}, {n3}."
-msgstr ""
-"村の様子：{name}の{day_of_season}日目、{year}年目。{n}、建物は全8棟中{built}棟、{n2}、{n3}。"
-
-#. placeholders: {n}, {built}, {n2}, {n3}
-#. one sentence of a longer line
-msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
-msgstr "{n}、建物は全8棟中{built}棟、{n2}、{n3}。"
-
-msgid "settler"
-msgstr "開拓民"
-
-msgid "settlers"
-msgstr "開拓民"
-
-msgid "keepsake"
-msgstr "記念品"
-
-msgid "keepsakes"
-msgstr "記念品"
-
-msgid "festival held"
-msgstr "祭りを開催"
-
-msgid "festivals held"
-msgstr "祭りを開催"
-
-msgid "No hamlet yet."
-msgstr "まだ村がありません。"
-
-msgid "No full years yet."
-msgstr "まだ丸一年たっていません。"
-
-msgid "1 full year in Larkfield."
-msgstr "Larkfieldで丸1年。"
-
-#. placeholders: {n}
-msgid "{n} full years in Larkfield."
-msgstr "Larkfieldで丸{n}年。"
-
-#. placeholders: {hamlet}, {years}
-msgid "Records. {hamlet} {years}"
-msgstr "記録。{hamlet}{years}"
-
-#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
-msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
-msgstr "{PLAY}、{name}の{day_of_season}日目、{year}年目"
-
-msgid "Back to your hamlet. 1 settler lives there."
-msgstr "村に戻ります。住人は1人です。"
-
-#. one sentence of a longer line
-msgid "Back to your hamlet."
-msgstr "村に戻ります。"
-
-#. placeholders: {settlers}
-msgid "Back to your hamlet. {settlers} settlers live there."
-msgstr "村に戻ります。住人は{settlers}人です。"
-
-#. placeholders: {settlers}
-#. one sentence of a longer line
-msgid "{settlers} settlers live there."
-msgstr "住人は{settlers}人です。"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, a new hamlet"
-msgstr "{PLAY}、新しい村"
-
-msgid ""
-"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
-"Your hamlet is saved between visits."
-msgstr ""
-
-msgid ""
-"Your hamlet so far, the years you have kept it, and your challenge results."
-msgstr "これまでの村、続けてきた年数、チャレンジの結果です。"
-
-#. one sentence of a longer line
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal. {resets}"
-msgstr ""
-
-#. placeholders: {kept}, {STORIES}
-msgid "Keepsake shelf, {kept} of {STORIES}"
-msgstr "記念品の棚、全{STORIES}個中{kept}個"
-
-msgid "What each settler left you when their dream came true."
-msgstr "夢をかなえた開拓民が残していったものです。"
-
-#. placeholders: {name}
-msgid "Pace: {name}"
-msgstr "ペース：{name}"
-
-#. placeholders: {name}
-#. one sentence of a longer line
-msgid "Pace: {name}."
-msgstr "ペース：{name}。"
-
-#. placeholders: {name}, {about}
-msgid "Pace: {name}. {about}"
-msgstr "ペース：{name}。{about}"
-
-msgid ""
-"How often visitors, troubles and storms come to your hamlet. Challenges are "
-"not changed."
-msgstr "来訪者、困りごと、嵐が村に来る頻度です。チャレンジは変わりません。"
-
-#. placeholders: {name}
-msgid "Day length: {name}"
-msgstr "一日の長さ：{name}"
-
-msgid ""
-"How long a day lasts from the morning to the supper bell. Longer days leave "
-"more time to walk and work."
-msgstr "朝から夕食の鐘までの長さです。一日が長いほど、歩いて働く時間が増えます。"
-
-msgid "Settlers' tune: off"
-msgstr "住人の調べ：オフ"
-
-msgid "Settlers' tune: on"
-msgstr "住人の調べ：オン"
-
-msgid ""
-"When on, every settler plays their instrument from where they are working. "
-"Off, only the birds and the river."
-msgstr "オンなら、開拓民が働いている場所でそれぞれ楽器を演奏します。オフなら、鳥と川の音だけです。"
-
-msgid "Work from along the lane: off"
-msgstr "小道沿いの仕事の音：オフ"
-
-msgid "Work from along the lane: on"
-msgstr "小道沿いの仕事の音：オン"
-
-msgid ""
-"When on, the sounds of settlers chopping, hammering and fishing play from "
-"wherever they are. Off, only the work where you stand."
-msgstr ""
-"オンなら、開拓民が木を切ったり、金づちを打ったり、釣りをしたりする音がその場所から聞こえます。オフなら、自分のいる場所の作業音だけです。"
-
-msgid "Start over"
-msgstr "やり直す"
-
-msgid ""
-"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
-"shelf go. Settings and challenge results are kept."
-msgstr "村を離れて新しい村を始めますか？開拓民、建物、記念品の棚はなくなります。設定とチャレンジの結果は残ります。"
-
-msgid "Started over"
-msgstr "やり直しました"
-
-msgid "Yes, start a new hamlet"
-msgstr "はい、新しい村を始める"
-
-msgid "No, keep my hamlet"
-msgstr "いいえ、村を残す"
-
-msgid ""
-"Leaves your hamlet for a new, empty one. Settings and challenge results are "
-"kept."
-msgstr "今の村を離れ、新しい空っぽの村を始めます。設定とチャレンジの結果は残ります。"
-
 msgid "Sow which seed?"
 msgstr "どの種をまきますか？"
 
@@ -41376,6 +41171,211 @@ msgstr "フィドル"
 
 msgid "harp"
 msgstr "ハープ"
+
+msgid "larkfield"
+msgstr ""
+
+msgid ""
+"Turn an empty river hamlet into a lively home, farming the fields, raising "
+"buildings and helping every settler achieve their dream."
+msgstr ""
+
+#. placeholders: {STORIES}
+#. one sentence of a longer line
+msgid ""
+"Each settler who sees their dream come true leaves something here: "
+"{STORIES} to find."
+msgstr "夢をかなえた開拓民は、ここに何かを残していきます。見つけられるのは{STORIES}個です。"
+
+#. one sentence of a longer line
+msgid "The keepsake shelf is empty."
+msgstr "記念品の棚は空っぽです。"
+
+#. placeholders: {STORIES}
+msgid ""
+"The keepsake shelf is empty. Each settler who sees their dream come true "
+"leaves something here: {STORIES} to find."
+msgstr "記念品の棚は空っぽです。夢をかなえた開拓民は、ここに何かを残していきます。見つけられるのは{STORIES}個です。"
+
+#. placeholders: {kept}, {STORIES}
+msgid "The keepsake shelf: {kept} of {STORIES}."
+msgstr "記念品の棚、全{STORIES}個中{kept}個。"
+
+#. placeholders: {day_of_season}, {name}, {year}
+#. one sentence of a longer line
+msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
+msgstr "村の様子：{name}の{day_of_season}日目、{year}年目。"
+
+#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
+msgid ""
+"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
+"buildings, {n2}, {n3}."
+msgstr ""
+"村の様子：{name}の{day_of_season}日目、{year}年目。{n}、建物は全8棟中{built}棟、{n2}、{n3}。"
+
+#. placeholders: {n}, {built}, {n2}, {n3}
+#. one sentence of a longer line
+msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
+msgstr "{n}、建物は全8棟中{built}棟、{n2}、{n3}。"
+
+msgid "settler"
+msgstr "開拓民"
+
+msgid "settlers"
+msgstr "開拓民"
+
+msgid "keepsake"
+msgstr "記念品"
+
+msgid "keepsakes"
+msgstr "記念品"
+
+msgid "festival held"
+msgstr "祭りを開催"
+
+msgid "festivals held"
+msgstr "祭りを開催"
+
+msgid "No hamlet yet."
+msgstr "まだ村がありません。"
+
+msgid "No full years yet."
+msgstr "まだ丸一年たっていません。"
+
+msgid "1 full year in Larkfield."
+msgstr "Larkfieldで丸1年。"
+
+#. placeholders: {n}
+msgid "{n} full years in Larkfield."
+msgstr "Larkfieldで丸{n}年。"
+
+#. placeholders: {hamlet}, {years}
+msgid "Records. {hamlet} {years}"
+msgstr "記録。{hamlet}{years}"
+
+#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
+msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
+msgstr "{PLAY}、{name}の{day_of_season}日目、{year}年目"
+
+msgid "Back to your hamlet. 1 settler lives there."
+msgstr "村に戻ります。住人は1人です。"
+
+#. one sentence of a longer line
+msgid "Back to your hamlet."
+msgstr "村に戻ります。"
+
+#. placeholders: {settlers}
+msgid "Back to your hamlet. {settlers} settlers live there."
+msgstr "村に戻ります。住人は{settlers}人です。"
+
+#. placeholders: {settlers}
+#. one sentence of a longer line
+msgid "{settlers} settlers live there."
+msgstr "住人は{settlers}人です。"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, a new hamlet"
+msgstr "{PLAY}、新しい村"
+
+msgid ""
+"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
+"Your hamlet is saved between visits."
+msgstr ""
+
+msgid ""
+"Your hamlet so far, the years you have kept it, and your challenge results."
+msgstr "これまでの村、続けてきた年数、チャレンジの結果です。"
+
+#. one sentence of a longer line
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal. {resets}"
+msgstr ""
+
+#. placeholders: {kept}, {STORIES}
+msgid "Keepsake shelf, {kept} of {STORIES}"
+msgstr "記念品の棚、全{STORIES}個中{kept}個"
+
+msgid "What each settler left you when their dream came true."
+msgstr "夢をかなえた開拓民が残していったものです。"
+
+#. placeholders: {name}
+msgid "Pace: {name}"
+msgstr "ペース：{name}"
+
+#. placeholders: {name}
+#. one sentence of a longer line
+msgid "Pace: {name}."
+msgstr "ペース：{name}。"
+
+#. placeholders: {name}, {about}
+msgid "Pace: {name}. {about}"
+msgstr "ペース：{name}。{about}"
+
+msgid ""
+"How often visitors, troubles and storms come to your hamlet. Challenges are "
+"not changed."
+msgstr "来訪者、困りごと、嵐が村に来る頻度です。チャレンジは変わりません。"
+
+#. placeholders: {name}
+msgid "Day length: {name}"
+msgstr "一日の長さ：{name}"
+
+msgid ""
+"How long a day lasts from the morning to the supper bell. Longer days leave "
+"more time to walk and work."
+msgstr "朝から夕食の鐘までの長さです。一日が長いほど、歩いて働く時間が増えます。"
+
+msgid "Settlers' tune: off"
+msgstr "住人の調べ：オフ"
+
+msgid "Settlers' tune: on"
+msgstr "住人の調べ：オン"
+
+msgid ""
+"When on, every settler plays their instrument from where they are working. "
+"Off, only the birds and the river."
+msgstr "オンなら、開拓民が働いている場所でそれぞれ楽器を演奏します。オフなら、鳥と川の音だけです。"
+
+msgid "Work from along the lane: off"
+msgstr "小道沿いの仕事の音：オフ"
+
+msgid "Work from along the lane: on"
+msgstr "小道沿いの仕事の音：オン"
+
+msgid ""
+"When on, the sounds of settlers chopping, hammering and fishing play from "
+"wherever they are. Off, only the work where you stand."
+msgstr ""
+"オンなら、開拓民が木を切ったり、金づちを打ったり、釣りをしたりする音がその場所から聞こえます。オフなら、自分のいる場所の作業音だけです。"
+
+msgid "Start over"
+msgstr "やり直す"
+
+msgid ""
+"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
+"shelf go. Settings and challenge results are kept."
+msgstr "村を離れて新しい村を始めますか？開拓民、建物、記念品の棚はなくなります。設定とチャレンジの結果は残ります。"
+
+msgid "Started over"
+msgstr "やり直しました"
+
+msgid "Yes, start a new hamlet"
+msgstr "はい、新しい村を始める"
+
+msgid "No, keep my hamlet"
+msgstr "いいえ、村を残す"
+
+msgid ""
+"Leaves your hamlet for a new, empty one. Settings and challenge results are "
+"kept."
+msgstr "今の村を離れ、新しい空っぽの村を始めます。設定とチャレンジの結果は残ります。"
 
 msgid "the gate"
 msgstr "門"
