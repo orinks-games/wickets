@@ -204,6 +204,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2496,6 +2497,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2561,6 +2563,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]

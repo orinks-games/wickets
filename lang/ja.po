@@ -443,18 +443,6 @@ msgstr "明日は{holiday}です。"
 msgid "{holiday} is in {days} days."
 msgstr "{holiday}まであと{days}日です。"
 
-msgid "spring"
-msgstr "春"
-
-msgid "summer"
-msgstr "夏"
-
-msgid "autumn"
-msgstr "秋"
-
-msgid "winter"
-msgstr "冬"
-
 msgid "Dragon"
 msgstr "竜"
 
@@ -1817,6 +1805,18 @@ msgstr "週"
 
 msgid "month"
 msgstr "月"
+
+msgid "spring"
+msgstr "春"
+
+msgid "summer"
+msgstr "夏"
+
+msgid "autumn"
+msgstr "秋"
+
+msgid "winter"
+msgstr "冬"
 
 msgid "About the parlor"
 msgstr "遊戯館について"

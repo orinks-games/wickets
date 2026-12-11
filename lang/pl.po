@@ -445,18 +445,6 @@ msgstr "{holiday} jest jutro."
 msgid "{holiday} is in {days} days."
 msgstr "{holiday} za {days} dni."
 
-msgid "spring"
-msgstr "wiosna"
-
-msgid "summer"
-msgstr "lato"
-
-msgid "autumn"
-msgstr "jesień"
-
-msgid "winter"
-msgstr "zima"
-
 msgid "Dragon"
 msgstr "Smok"
 
@@ -1840,6 +1828,18 @@ msgstr "tydzień"
 
 msgid "month"
 msgstr "miesiąc"
+
+msgid "spring"
+msgstr "wiosna"
+
+msgid "summer"
+msgstr "lato"
+
+msgid "autumn"
+msgstr "jesień"
+
+msgid "winter"
+msgstr "zima"
 
 msgid "About the parlor"
 msgstr "O salonie"

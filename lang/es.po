@@ -444,18 +444,6 @@ msgstr "Mañana es {holiday}."
 msgid "{holiday} is in {days} days."
 msgstr "Faltan {days} días para {holiday}."
 
-msgid "spring"
-msgstr "primavera"
-
-msgid "summer"
-msgstr "verano"
-
-msgid "autumn"
-msgstr "otoño"
-
-msgid "winter"
-msgstr "invierno"
-
 msgid "Dragon"
 msgstr "Dragón"
 
@@ -1838,6 +1826,18 @@ msgstr "semana"
 
 msgid "month"
 msgstr "mes"
+
+msgid "spring"
+msgstr "primavera"
+
+msgid "summer"
+msgstr "verano"
+
+msgid "autumn"
+msgstr "otoño"
+
+msgid "winter"
+msgstr "invierno"
 
 msgid "About the parlor"
 msgstr "Sobre el salón"

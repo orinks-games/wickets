@@ -575,22 +575,6 @@ msgstr ""
 msgid "{holiday} is in {days} days."
 msgstr ""
 
-#: crates/parlor-core/src/calendar.rs games/larkfield/src/crops.rs
-msgid "spring"
-msgstr ""
-
-#: crates/parlor-core/src/calendar.rs games/larkfield/src/crops.rs
-msgid "summer"
-msgstr ""
-
-#: crates/parlor-core/src/calendar.rs games/larkfield/src/crops.rs
-msgid "autumn"
-msgstr ""
-
-#: crates/parlor-core/src/calendar.rs games/larkfield/src/crops.rs
-msgid "winter"
-msgstr ""
-
 #: crates/parlor-core/src/calendar.rs games/dragon-dance/src/festival.rs
 msgid "Dragon"
 msgstr ""
@@ -2337,6 +2321,22 @@ msgstr ""
 
 #: crates/wickets-rules/src/period.rs
 msgid "month"
+msgstr ""
+
+#: crates/wickets-rules/src/season.rs games/larkfield/src/crops.rs
+msgid "spring"
+msgstr ""
+
+#: crates/wickets-rules/src/season.rs games/larkfield/src/crops.rs
+msgid "summer"
+msgstr ""
+
+#: crates/wickets-rules/src/season.rs games/larkfield/src/crops.rs
+msgid "autumn"
+msgstr ""
+
+#: crates/wickets-rules/src/season.rs games/larkfield/src/crops.rs
+msgid "winter"
 msgstr ""
 
 #: crates/wickets/help.md
