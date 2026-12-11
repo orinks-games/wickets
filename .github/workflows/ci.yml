@@ -47,7 +47,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: rustup show
       - run: cargo fmt --all --check
       - run: python3 tools/render_sounds.py --check
@@ -61,7 +61,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/rust-setup
         with:
           token: ${{ secrets.HEARKEN_TOKEN }}
@@ -90,7 +90,7 @@ jobs:
       SDL_VIDEODRIVER: dummy
       SDL_AUDIODRIVER: dummy
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/rust-setup
         with:
           token: ${{ secrets.HEARKEN_TOKEN }}
@@ -130,14 +130,14 @@ jobs:
       SDL_VIDEODRIVER: dummy
       SDL_AUDIODRIVER: dummy
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       # A change made in both repositories uses the same branch name in
       # each. Use the overlay's copy of this branch when there is one,
       # otherwise its main.
       - name: Check out the private overlay's matching branch
         id: branch
         continue-on-error: true
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: orinks-games/wickets-secrets
           ref: ${{ github.head_ref || github.ref_name }}
@@ -146,7 +146,7 @@ jobs:
           persist-credentials: false
       - name: Check out the private overlay's main
         if: steps.branch.outcome != 'success'
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: orinks-games/wickets-secrets
           path: secrets
