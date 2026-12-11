@@ -71,7 +71,7 @@ On the Practice wire, falling costs nothing.
 
 ## Pace
 
-The wire pauses whenever a line is still being spoken, holding your balance, the wind, and any pigeons still until speech finishes. Once a gust starts whooshing in, the wire keeps running through speech until the gust hits. Asking for a line over and over stops pausing after a while. This works at every pace and in every mode, and time spent listening still counts toward your crossing time and par bonus.
+The wire pauses for lines that need you: the start of each wire, a gust, a pigeon, or a danger warning. It also pauses for what S, H and R report. Your balance, the wind, and any pigeons hold still until the line ends. Other lines, such as steps, crouching, shooing, wobbles and falls, play while the wire keeps moving. Once a gust starts whooshing in, the wire keeps running through speech until the gust hits. Asking for a line over and over stops pausing after a while. This works at every pace and in every mode, and time spent listening still counts toward your crossing time and par bonus.
 
 Wait for speech sits next to Pace in Settings and is on by default. Turn it off and the wire keeps going while a line plays. A change applies from your next run. Tutorials always wait. Scores go on the same boards either way.
 
@@ -88,7 +88,7 @@ Relaxed scores and best times are saved on their own board, including challenges
 - Finishing under par time adds 5 points for every second to spare. Par is roughly 1.3 seconds per step, plus 6 seconds.
 - Crossing without a single fall earns a clean bonus of 50 points times the crossing number.
 
-Your best score in each mode, your best time on each crossing, and your furthest crossing are all saved. Records on the title menu reads them along with your challenge results.
+Your best score in each mode, your best time on each crossing, and your furthest crossing are all saved. Records on the title menu reads them.
 
 ## Modes
 
@@ -111,7 +111,7 @@ Challenges put every player on the exact same wires built from the date.
 - Weekly: 3 high crossings in a row with a twist and only 2 lives.
 - Monthly: the Grand Span, one massive wire 60 floors up and 60 steps long with a single life, where the wind switches sides on every gust.
 
-Each briefing reads the rule and when the next challenge arrives, and Escape backs out without starting. Every finished run counts toward your streak, even if you land in the net, while Leave the challenge on the pause menu does not. Afterward, the game reads your score, your best, and your streak.
+Each briefing reads the rule, and Escape backs out without starting. Every finished run counts toward your streak, even if you land in the net, while Leave the challenge on the pause menu does not. Afterward, the game reads your score, your best, and your streak.
 
 ## Sound check
 

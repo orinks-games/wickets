@@ -27665,6 +27665,10 @@ msgstr ""
 msgid "a two-finger flick down pauses."
 msgstr ""
 
+#. placeholders: {at}, {n}
+msgid "song {at} of {n}"
+msgstr "música {at} de {n}"
+
 #. placeholders: {short_name}, {tunes}
 msgid "{short_name}, {tunes}, not started."
 msgstr "{short_name}, {tunes}, não começada."
@@ -27680,10 +27684,6 @@ msgstr "{name}, todas as músicas dançadas, pontuação {score}."
 #. placeholders: {dance}, {step_key}
 msgid "Waiting for {dance}, {step_key}"
 msgstr "Esperando {dance}, {step_key}"
-
-#. placeholders: {at}, {n}
-msgid "song {at} of {n}"
-msgstr "música {at} de {n}"
 
 #. one sentence of a longer line
 msgid "It does not come up in these songs."
@@ -27853,18 +27853,11 @@ msgstr ""
 "Um especial de Halloween. Puxe a nova febre de dança dos monstros: dance o "
 "passo de cada monstro na batida."
 
-msgid ""
-"The Halloween dance is on. The graveyard goes quiet after 1 November."
+msgid "The Halloween dance is on until November 1."
 msgstr ""
-"A dança de Halloween começou. O cemitério fica quieto depois de 1 de "
-"novembro."
 
-msgid ""
-"The graveyard dances until the night after Halloween, then it closes for "
-"the year."
+msgid "The graveyard dances until the night after Halloween."
 msgstr ""
-"O cemitério dança até a noite depois do Halloween, e depois fecha até o ano "
-"que vem."
 
 msgid "The Halloween special"
 msgstr "O especial de Halloween"
@@ -45083,13 +45076,13 @@ msgid "Daily, tonight's show: one show from levels 11 to 20 under a twist."
 msgstr ""
 
 msgid ""
-"Weekly, the five-show gauntlet: five shows in a row, each larger than the "
+"Weekly, the five-show gauntlet: five shows in a row, each harder than the "
 "last, under the week's twist. Scoring under 60 percent ends the gauntlet, "
 "though your points still count."
 msgstr ""
 
 msgid ""
-"Weekly, the five-show gauntlet: five shows in a row, each larger than the "
+"Weekly, the five-show gauntlet: five shows in a row, each harder than the "
 "last, under the week's twist."
 msgstr ""
 
@@ -45259,8 +45252,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The opening salute: six booms alternating left and right, then two in the "
-"center, the same tradition every year."
+"The opening salute: six booms, four alternating left and right and then two "
+"in the center, the same tradition every year."
 msgstr ""
 
 msgid "Stars and stripes: sparkles and crackles alternating across the sky."
@@ -84605,17 +84598,32 @@ msgid "On the Practice wire, falling costs nothing."
 msgstr ""
 
 msgid ""
-"The wire pauses whenever a line is still being spoken, holding your "
-"balance, the wind, and any pigeons still until speech finishes. Once a gust "
-"starts whooshing in, the wire keeps running through speech until the gust "
-"hits. Asking for a line over and over stops pausing after a while. This "
-"works at every pace and in every mode, and time spent listening still "
-"counts toward your crossing time and par bonus."
+"The wire pauses for lines that need you: the start of each wire, a gust, a "
+"pigeon, or a danger warning. It also pauses for what S, H and R report. "
+"Your balance, the wind, and any pigeons hold still until the line ends. "
+"Other lines, such as steps, crouching, shooing, wobbles and falls, play "
+"while the wire keeps moving. Once a gust starts whooshing in, the wire "
+"keeps running through speech until the gust hits. Asking for a line over "
+"and over stops pausing after a while. This works at every pace and in every "
+"mode, and time spent listening still counts toward your crossing time and "
+"par bonus."
 msgstr ""
 
 msgid ""
-"The wire pauses whenever a line is still being spoken, holding your "
-"balance, the wind, and any pigeons still until speech finishes."
+"The wire pauses for lines that need you: the start of each wire, a gust, a "
+"pigeon, or a danger warning."
+msgstr ""
+
+msgid "It also pauses for what S, H and R report."
+msgstr ""
+
+msgid ""
+"Your balance, the wind, and any pigeons hold still until the line ends."
+msgstr ""
+
+msgid ""
+"Other lines, such as steps, crouching, shooing, wobbles and falls, play "
+"while the wire keeps moving."
 msgstr ""
 
 msgid ""
@@ -84694,8 +84702,7 @@ msgstr ""
 
 msgid ""
 "Your best score in each mode, your best time on each crossing, and your "
-"furthest crossing are all saved. Records on the title menu reads them along "
-"with your challenge results."
+"furthest crossing are all saved. Records on the title menu reads them."
 msgstr ""
 
 msgid ""
@@ -84703,8 +84710,7 @@ msgid ""
 "furthest crossing are all saved."
 msgstr ""
 
-msgid ""
-"Records on the title menu reads them along with your challenge results."
+msgid "Records on the title menu reads them."
 msgstr ""
 
 msgid ""
@@ -84809,16 +84815,13 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Each briefing reads the rule and when the next challenge arrives, and "
-"Escape backs out without starting. Every finished run counts toward your "
-"streak, even if you land in the net, while Leave the challenge on the pause "
-"menu does not. Afterward, the game reads your score, your best, and your "
-"streak."
+"Each briefing reads the rule, and Escape backs out without starting. Every "
+"finished run counts toward your streak, even if you land in the net, while "
+"Leave the challenge on the pause menu does not. Afterward, the game reads "
+"your score, your best, and your streak."
 msgstr ""
 
-msgid ""
-"Each briefing reads the rule and when the next challenge arrives, and "
-"Escape backs out without starting."
+msgid "Each briefing reads the rule, and Escape backs out without starting."
 msgstr ""
 
 msgid ""
@@ -94299,6 +94302,19 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ""
+#~ "The Halloween dance is on. The graveyard goes quiet after 1 November."
+#~ msgstr ""
+#~ "A dança de Halloween começou. O cemitério fica quieto depois de 1 de "
+#~ "novembro."
+
+#~ msgid ""
+#~ "The graveyard dances until the night after Halloween, then it closes for "
+#~ "the year."
+#~ msgstr ""
+#~ "O cemitério dança até a noite depois do Halloween, e depois fecha até o ano "
+#~ "que vem."
 
 #~ msgid ". Score {old_score}."
 #~ msgstr ". Pontuação {old_score}."

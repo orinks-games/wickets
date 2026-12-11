@@ -645,7 +645,10 @@ impl State<Parlor> for RunScreen {
             }
             Some(ParlorAction::Primary) => run.step(),
             Some(ParlorAction::Secondary) => run.shoo(),
-            Some(ParlorAction::Down) => run.crouch(),
+            Some(ParlorAction::Down) => {
+                self.step_waiting = false;
+                run.crouch();
+            }
             Some(ParlorAction::Up) => run.stand(),
             Some(ParlorAction::Status) => {
                 self.passing = false;
@@ -706,7 +709,9 @@ impl State<Parlor> for RunScreen {
         self.run.update(game_dt);
         if self.step_waiting && (self.run.phase != Phase::Walking || self.run.step_ready()) {
             self.step_waiting = false;
-            if self.run.phase == Phase::Walking {
+            // A crouch since the press cancels it: the step is not taken
+            // late, and no refusal is said for a key pressed seconds ago.
+            if self.run.phase == Phase::Walking && !self.run.crouched {
                 self.run.step();
             }
         }

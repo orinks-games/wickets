@@ -480,6 +480,32 @@ fn a_step_pressed_while_the_wire_is_held_is_taken_once_it_runs() {
     assert_eq!(pos(&s), 2, "the press was kept");
 }
 
+#[test]
+fn a_crouch_cancels_a_step_kept_while_the_wire_is_held() {
+    let (mut h, s) = on_level(Mode::Single(2), still_level(10, None, None), Pace::Normal);
+    let pos = |s: &Screen| s.borrow().run().pos;
+    h.press(Key::Space);
+    assert_eq!(pos(&s), 1);
+    h.app.ctx.say("Still talking.");
+    tick(&mut h, &s, 0.05);
+    assert!(s.borrow().run_clock.held());
+    h.press(Key::Space);
+    h.press(Key::Down);
+    quiet(&mut h);
+    h.clear();
+    let refused = played_count(&h, cues::REFUSED);
+    for _ in 0..20 {
+        tick(&mut h, &s, 0.05);
+    }
+    assert_eq!(pos(&s), 1, "no step while crouched");
+    assert_eq!(played_count(&h, cues::REFUSED), refused, "no late refusal");
+    assert!(
+        !h.spoken().iter().any(|l| l.starts_with("You are crouching")),
+        "{:?}",
+        h.spoken()
+    );
+}
+
 /// Crossing a still wire of 4 steps at quick, half a second between
 /// steps. With `spam`, a status line is spoken before every step, and the
 /// wire is held while it is. Gives the crossing's saved time, the score,
