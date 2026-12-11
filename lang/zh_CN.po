@@ -81180,7 +81180,8 @@ msgstr ""
 
 msgid ""
 "Your best score in each mode, your best time on each crossing, and your "
-"furthest crossing are all saved. Records on the title menu reads them."
+"furthest crossing are all saved. Records on the title menu reads them along "
+"with your challenge results."
 msgstr ""
 
 msgid ""
@@ -81188,7 +81189,8 @@ msgid ""
 "furthest crossing are all saved."
 msgstr ""
 
-msgid "Records on the title menu reads them."
+msgid ""
+"Records on the title menu reads them along with your challenge results."
 msgstr ""
 
 msgid ""

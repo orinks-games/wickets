@@ -88,7 +88,7 @@ Relaxed scores and best times are saved on their own board, including challenges
 - Finishing under par time adds 5 points for every second to spare. Par is roughly 1.3 seconds per step, plus 6 seconds.
 - Crossing without a single fall earns a clean bonus of 50 points times the crossing number.
 
-Your best score in each mode, your best time on each crossing, and your furthest crossing are all saved. Records on the title menu reads them.
+Your best score in each mode, your best time on each crossing, and your furthest crossing are all saved. Records on the title menu reads them along with your challenge results.
 
 ## Modes
 
