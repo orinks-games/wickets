@@ -443,6 +443,7 @@ fn challenges_play_every_round() {
     for (mode, rounds) in [(Mode::Daily, 1), (Mode::Weekly, 3), (Mode::Monthly, 5)] {
         let mut run = Run::with_twist(mode, Some(Twist::Crowded), Rng::seeded(SEED));
         let mut played = 1;
+        let mut places = vec![run.round_place().0];
         for _ in 0..200 {
             if run.phase == Phase::Over {
                 break;
@@ -450,12 +451,18 @@ fn challenges_play_every_round() {
             if run.phase == Phase::Between {
                 run.next_round();
                 played += 1;
+                places.push(run.round_place().0);
             }
             draw_and_shoot(&mut run);
             fly(&mut run);
         }
         assert_eq!(run.phase, Phase::Over, "{mode:?}");
         assert_eq!(played, rounds, "{mode:?}");
+        // No round repeats an earlier one's place.
+        let mut unique = places.clone();
+        unique.sort();
+        unique.dedup();
+        assert_eq!(unique.len(), places.len(), "{mode:?}: {places:?}");
     }
 }
 

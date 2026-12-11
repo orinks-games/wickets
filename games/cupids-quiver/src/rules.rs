@@ -686,8 +686,17 @@ impl Run {
                 let (name, line) = NIGHT_ROOFS[i.min(NIGHT_ROOFS.len() - 1)];
                 (name.to_string(), line)
             }
-            Mode::Moonlight | Mode::Monthly => {
+            Mode::Moonlight => {
                 let (name, line) = MOON_ROOFS[i % MOON_ROOFS.len()];
+                (name.to_string(), line)
+            }
+            // Five rounds: the moonlit roofs, then the highest roof in town
+            // under the full moon, so no round repeats.
+            Mode::Monthly => {
+                let (name, line) = MOON_ROOFS
+                    .get(i)
+                    .copied()
+                    .unwrap_or(ROOFTOPS[ROOFTOPS.len() - 1]);
                 (name.to_string(), line)
             }
             Mode::Daily => ("The town square".to_string(), "One long round."),

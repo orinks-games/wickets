@@ -270,6 +270,8 @@ fn a_whole_street_danced_by_the_keys_earns_stars_and_opens_the_next() {
     let mut h = title();
     start(&mut h);
     let heard = dance_by_keys(&mut h, 200.0);
+    assert_eq!(h.app.top_name(), "pages");
+    read_pages(&mut h);
     assert_eq!(h.app.top_name(), "results");
     let all = heard.join(" ");
     assert!(all.contains("Perfect rear, 100 points."), "{all}");
@@ -308,6 +310,8 @@ fn standing_still_earns_no_star_and_says_what_one_needs() {
     let mut h = dance(Mode::Street(1));
     h.press(Key::Left);
     wait(&mut h, 120.0);
+    assert_eq!(h.app.top_name(), "pages");
+    read_pages(&mut h);
     assert_eq!(h.app.top_name(), "results");
     assert_eq!(rows(&h)[0], "Try again");
     h.press(Key::Down);
@@ -349,6 +353,8 @@ fn the_practice_street_saves_nothing() {
         "Practice: nothing is saved, and stumbles cost nothing."
     ));
     dance_by_keys(&mut h, 120.0);
+    assert_eq!(h.app.top_name(), "pages");
+    read_pages(&mut h);
     assert_eq!(h.app.top_name(), "results");
     assert!(h.app.top_lines()[0].starts_with("Practice street danced"));
     let progress = Progress::load(&mut h.app.ctx);

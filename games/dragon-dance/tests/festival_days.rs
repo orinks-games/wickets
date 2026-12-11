@@ -93,6 +93,8 @@ fn the_new_year_parade_ends_at_midnight_with_a_keepsake() {
     let heard = lines.join(" ");
     assert!(heard.contains("Midnight. Happy New Year, and welcome to the Year of the Goat."));
     assert!(heard.contains("for the new year."), "{heard}");
+    assert_eq!(h.app.top_name(), "pages");
+    read_pages(&mut h);
     assert_eq!(h.app.top_name(), "results");
     let progress = Progress::load(&mut h.app.ctx);
     assert_eq!(progress.keepsakes.get("Goat"), Some(&2027));
@@ -131,6 +133,8 @@ fn the_lantern_walk_opens_on_the_fifteenth_day() {
     let heard = dance_by_keys(&mut h, 200.0).join(" ");
     assert!(heard.contains("new for your collection"), "{heard}");
     assert!(!heard.contains("Firecrackers"));
+    assert_eq!(h.app.top_name(), "pages");
+    read_pages(&mut h);
     assert_eq!(h.app.top_name(), "results");
     let progress = Progress::load(&mut h.app.ctx);
     assert!(!progress.lanterns.is_empty());

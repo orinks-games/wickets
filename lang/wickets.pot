@@ -33343,6 +33343,11 @@ msgstr ""
 msgid "a two-finger flick down pauses."
 msgstr ""
 
+#. placeholders: {at}, {n}
+#: games/graveyard-shuffle/src/play.rs
+msgid "song {at} of {n}"
+msgstr ""
+
 #. placeholders: {short_name}, {tunes}
 #: games/graveyard-shuffle/src/play.rs
 msgid "{short_name}, {tunes}, not started."
@@ -33361,11 +33366,6 @@ msgstr ""
 #. placeholders: {dance}, {step_key}
 #: games/graveyard-shuffle/src/play.rs
 msgid "Waiting for {dance}, {step_key}"
-msgstr ""
-
-#. placeholders: {at}, {n}
-#: games/graveyard-shuffle/src/play.rs
-msgid "song {at} of {n}"
 msgstr ""
 
 #. one sentence of a longer line
@@ -33560,14 +33560,11 @@ msgid ""
 msgstr ""
 
 #: games/graveyard-shuffle/src/public.rs
-msgid ""
-"The Halloween dance is on. The graveyard goes quiet after 1 November."
+msgid "The Halloween dance is on until November 1."
 msgstr ""
 
 #: games/graveyard-shuffle/src/public.rs
-msgid ""
-"The graveyard dances until the night after Halloween, then it closes for "
-"the year."
+msgid "The graveyard dances until the night after Halloween."
 msgstr ""
 
 #: games/graveyard-shuffle/src/public.rs
@@ -54302,14 +54299,14 @@ msgstr ""
 
 #: games/liberty-lights/help.md
 msgid ""
-"Weekly, the five-show gauntlet: five shows in a row, each larger than the "
+"Weekly, the five-show gauntlet: five shows in a row, each harder than the "
 "last, under the week's twist. Scoring under 60 percent ends the gauntlet, "
 "though your points still count."
 msgstr ""
 
 #: games/liberty-lights/help.md
 msgid ""
-"Weekly, the five-show gauntlet: five shows in a row, each larger than the "
+"Weekly, the five-show gauntlet: five shows in a row, each harder than the "
 "last, under the week's twist."
 msgstr ""
 
@@ -54512,8 +54509,8 @@ msgstr ""
 
 #: games/liberty-lights/help.md
 msgid ""
-"The opening salute: six booms alternating left and right, then two in the "
-"center, the same tradition every year."
+"The opening salute: six booms, four alternating left and right and then two "
+"in the center, the same tradition every year."
 msgstr ""
 
 #: games/liberty-lights/help.md
@@ -100947,18 +100944,36 @@ msgstr ""
 
 #: games/tightrope/help.md
 msgid ""
-"The wire pauses whenever a line is still being spoken, holding your "
-"balance, the wind, and any pigeons still until speech finishes. Once a gust "
-"starts whooshing in, the wire keeps running through speech until the gust "
-"hits. Asking for a line over and over stops pausing after a while. This "
-"works at every pace and in every mode, and time spent listening still "
-"counts toward your crossing time and par bonus."
+"The wire pauses for lines that need you: the start of each wire, a gust, a "
+"pigeon, or a danger warning. It also pauses for what S, H and R report. "
+"Your balance, the wind, and any pigeons hold still until the line ends. "
+"Other lines, such as steps, crouching, shooing, wobbles and falls, play "
+"while the wire keeps moving. Once a gust starts whooshing in, the wire "
+"keeps running through speech until the gust hits. Asking for a line over "
+"and over stops pausing after a while. This works at every pace and in every "
+"mode, and time spent listening still counts toward your crossing time and "
+"par bonus."
 msgstr ""
 
 #: games/tightrope/help.md
 msgid ""
-"The wire pauses whenever a line is still being spoken, holding your "
-"balance, the wind, and any pigeons still until speech finishes."
+"The wire pauses for lines that need you: the start of each wire, a gust, a "
+"pigeon, or a danger warning."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid "It also pauses for what S, H and R report."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid ""
+"Your balance, the wind, and any pigeons hold still until the line ends."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid ""
+"Other lines, such as steps, crouching, shooing, wobbles and falls, play "
+"while the wire keeps moving."
 msgstr ""
 
 #: games/tightrope/help.md
@@ -101193,17 +101208,14 @@ msgstr ""
 
 #: games/tightrope/help.md
 msgid ""
-"Each briefing reads the rule and when the next challenge arrives, and "
-"Escape backs out without starting. Every finished run counts toward your "
-"streak, even if you land in the net, while Leave the challenge on the pause "
-"menu does not. Afterward, the game reads your score, your best, and your "
-"streak."
+"Each briefing reads the rule, and Escape backs out without starting. Every "
+"finished run counts toward your streak, even if you land in the net, while "
+"Leave the challenge on the pause menu does not. Afterward, the game reads "
+"your score, your best, and your streak."
 msgstr ""
 
 #: games/tightrope/help.md
-msgid ""
-"Each briefing reads the rule and when the next challenge arrives, and "
-"Escape backs out without starting."
+msgid "Each briefing reads the rule, and Escape backs out without starting."
 msgstr ""
 
 #: games/tightrope/help.md

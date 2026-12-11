@@ -106,10 +106,8 @@ pub const INFO: GameInfo = GameInfo {
 /// While the game is in the parlor, the launcher names it as an event.
 pub fn event(date: Date) -> Option<Happening> {
     let line = match calendar::nearness(HOLIDAY, date)? {
-        Nearness::Day => "The Halloween dance is on. The graveyard goes quiet after 1 November.",
-        Nearness::Season { .. } => {
-            "The graveyard dances until the night after Halloween, then it closes for the year."
-        }
+        Nearness::Day => "The Halloween dance is on until November 1.",
+        Nearness::Season { .. } => "The graveyard dances until the night after Halloween.",
     };
     Some(Happening::new("The Halloween special", line))
 }

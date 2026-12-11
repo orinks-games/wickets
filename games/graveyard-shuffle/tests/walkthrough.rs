@@ -299,11 +299,14 @@ fn status_reads_the_tune_bar_score_and_streak() {
     h.clear();
     h.press(Key::S);
     let bar = twin.dance.bar();
-    assert_eq!(
-        h.spoken(),
-        [format!(
-            "The Graveyard Warm-up, song 1 of 3, bar {bar} of 32, score 6, streak 2."
-        )]
+    assert_eq!(h.spoken(), [format!("Bar {bar} of 32, score 6, streak 2.")]);
+    // S again: the song and how the moves have gone.
+    h.clear();
+    h.press(Key::S);
+    let said = h.spoken().join(" ");
+    assert!(
+        said.starts_with("The Graveyard Warm-up, song 1 of 3, ") && said.ends_with(" missed."),
+        "{said}"
     );
 }
 

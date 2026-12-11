@@ -5,7 +5,7 @@ use hearken::text::{end_sentence, sentence_start};
 use hearken::{Bus, Ctx, Gesture, Haptic, InputEvent, Key, Sound, State, TouchMode, Tuning};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{
-    challenges, Challenge, Challenges, Parlor, ParlorAction, Period, Records, ScoreResult,
+    challenges, Challenge, Challenges, Pages, Parlor, ParlorAction, Period, Records, ScoreResult,
 };
 
 use crate::challenge::{self, CHALLENGES_NAME};
@@ -816,8 +816,13 @@ impl DanceScreen {
             ctx.audio.play_music(Some(key), false);
             ctx.rumble(hearken::rumble::Effect::celebrate(1000));
         }
-        let results = results(self.launch, stars, opened, headline, lines);
-        ctx.replace(results);
+        // The pages first, as the other dances read theirs, then the menu.
+        let mut results = Some(results(self.launch, stars, opened, headline, lines.clone()));
+        ctx.replace(Pages::new(lines).then(move |ctx| {
+            if let Some(results) = results.take() {
+                ctx.replace(results);
+            }
+        }));
     }
 }
 
