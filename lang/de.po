@@ -445,18 +445,6 @@ msgstr "Morgen ist {holiday}."
 msgid "{holiday} is in {days} days."
 msgstr "In {days} Tagen ist {holiday}."
 
-msgid "spring"
-msgstr "Frühling"
-
-msgid "summer"
-msgstr "Sommer"
-
-msgid "autumn"
-msgstr "Herbst"
-
-msgid "winter"
-msgstr "Winter"
-
 msgid "Dragon"
 msgstr "Drache"
 
@@ -1840,6 +1828,18 @@ msgstr "Woche"
 
 msgid "month"
 msgstr "Monat"
+
+msgid "spring"
+msgstr "Frühling"
+
+msgid "summer"
+msgstr "Sommer"
+
+msgid "autumn"
+msgstr "Herbst"
+
+msgid "winter"
+msgstr "Winter"
 
 msgid "About the parlor"
 msgstr "Über den Salon"
@@ -4661,141 +4661,6 @@ msgid "Easter {year}: {best_word} {best}, {golden} in one hunt."
 msgstr "Ostern {year}: {best_word} {best}, {golden} in einer Suche."
 
 msgid ""
-"Run the Easter meadow lanes to catch falling eggs, bank them at the cart, "
-"and dodge mud clods and bees."
-msgstr ""
-
-msgid "meadow"
-msgstr ""
-
-#. placeholders: {best_line}
-msgid "Endless meadow: {best_line}."
-msgstr "Endlose Wiese: {best_line}."
-
-msgid "endless"
-msgstr ""
-
-msgid "Endless meadow: locked until the meadow is cleared."
-msgstr "Endlose Wiese: gesperrt, bis die Wiese geschafft ist."
-
-#. one sentence of a longer line
-msgid "Records."
-msgstr "Rekorde."
-
-#. placeholders: {meadow}, {cleared}, {ROUNDS}, {endless}
-msgid ""
-"Records. The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared. "
-"{endless}"
-msgstr ""
-"Rekorde. Die Wiese: {meadow}, {cleared} von {ROUNDS} Durchgängen geschafft. "
-"{endless}"
-
-#. placeholders: {meadow}, {cleared}, {ROUNDS}
-#. one sentence of a longer line
-msgid "The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared."
-msgstr "Die Wiese: {meadow}, {cleared} von {ROUNDS} Durchgängen geschafft."
-
-#. one sentence of a longer line
-msgid "Challenges."
-msgstr "Herausforderungen."
-
-#. placeholders: {join}
-msgid "Challenges. {join}"
-msgstr "Herausforderungen. {join}"
-
-msgid "easter morning"
-msgstr ""
-
-#. placeholders: {best}
-msgid "Endless meadow, {best}"
-msgstr "Endlose Wiese, {best}"
-
-msgid ""
-"Endless rounds that get faster each time, with no egg target. Every fifth "
-"cracked egg breaks a basket, so play until your baskets run out."
-msgstr ""
-
-msgid "Endless meadow"
-msgstr "Endlose Wiese"
-
-#. placeholders: {ROUNDS}
-msgid "Clear all {ROUNDS} rounds of the meadow to open the endless meadow."
-msgstr ""
-
-#. placeholders: {ROUNDS}
-msgid "Clear all {ROUNDS} rounds of the meadow to unlock endless play."
-msgstr ""
-
-#. placeholders: {PLAY}, {meadow_best}
-msgid "{PLAY}, the meadow, {meadow_best}"
-msgstr "{PLAY}, die Wiese, {meadow_best}"
-
-#. placeholders: {ROUNDS}
-#. one sentence of a longer line
-msgid ""
-"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
-"enough eggs before the bell."
-msgstr ""
-
-#. placeholders: {ROUNDS}, {cleared}
-msgid ""
-"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
-"enough eggs before the bell. You have cleared {cleared} of {ROUNDS} rounds "
-"so far."
-msgstr ""
-
-#. placeholders: {cleared}, {ROUNDS}
-#. one sentence of a longer line
-msgid "You have cleared {cleared} of {ROUNDS} rounds so far."
-msgstr ""
-
-msgid "Practice lanes"
-msgstr "Übungsbahnen"
-
-msgid ""
-"Practice across three slow lanes with every kind of drop introduced as it "
-"first falls. Nothing costs a basket and no score is saved."
-msgstr ""
-
-msgid ""
-"Check your best scores, cleared rounds, Easter keepsakes, and challenge "
-"results. Enter turns the page."
-msgstr ""
-
-msgid "Preview every gameplay sound in the meadow by name."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
-"the same drops for every player."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
-"the same drops for every player. {resets}"
-msgstr ""
-
-msgid "Spoken call-outs: on. Each drop is called with its lane."
-msgstr "Ansagen: an. Jeder Fall wird mit seiner Bahn angesagt."
-
-msgid ""
-"Spoken call-outs: off. From your next run, everything you bank scores a "
-"tenth more."
-msgstr ""
-
-msgid ""
-"When on, a voice announces each drop and its lane as it starts to fall. "
-"Leave it off for a whole run to earn a tenth more on everything you bank."
-msgstr ""
-
-msgid ""
-"Up and Down move through the menu, Enter chooses, and Escape returns to the "
-"parlor."
-msgstr ""
-
-msgid ""
 "Up and Down choose a sound, Enter plays it from its place in play, Escape "
 "goes back. Falling sounds fall from high to low and land."
 msgstr ""
@@ -5029,6 +4894,141 @@ msgstr "Zurück zum Titelmenü von Basket Run."
 
 msgid "no score yet"
 msgstr "noch keine Punktzahl"
+
+msgid ""
+"Run the Easter meadow lanes to catch falling eggs, bank them at the cart, "
+"and dodge mud clods and bees."
+msgstr ""
+
+msgid "meadow"
+msgstr ""
+
+#. placeholders: {best_line}
+msgid "Endless meadow: {best_line}."
+msgstr "Endlose Wiese: {best_line}."
+
+msgid "endless"
+msgstr ""
+
+msgid "Endless meadow: locked until the meadow is cleared."
+msgstr "Endlose Wiese: gesperrt, bis die Wiese geschafft ist."
+
+#. one sentence of a longer line
+msgid "Records."
+msgstr "Rekorde."
+
+#. placeholders: {meadow}, {cleared}, {ROUNDS}, {endless}
+msgid ""
+"Records. The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared. "
+"{endless}"
+msgstr ""
+"Rekorde. Die Wiese: {meadow}, {cleared} von {ROUNDS} Durchgängen geschafft. "
+"{endless}"
+
+#. placeholders: {meadow}, {cleared}, {ROUNDS}
+#. one sentence of a longer line
+msgid "The meadow: {meadow}, {cleared} of {ROUNDS} rounds cleared."
+msgstr "Die Wiese: {meadow}, {cleared} von {ROUNDS} Durchgängen geschafft."
+
+#. one sentence of a longer line
+msgid "Challenges."
+msgstr "Herausforderungen."
+
+#. placeholders: {join}
+msgid "Challenges. {join}"
+msgstr "Herausforderungen. {join}"
+
+msgid "easter morning"
+msgstr ""
+
+#. placeholders: {best}
+msgid "Endless meadow, {best}"
+msgstr "Endlose Wiese, {best}"
+
+msgid ""
+"Endless rounds that get faster each time, with no egg target. Every fifth "
+"cracked egg breaks a basket, so play until your baskets run out."
+msgstr ""
+
+msgid "Endless meadow"
+msgstr "Endlose Wiese"
+
+#. placeholders: {ROUNDS}
+msgid "Clear all {ROUNDS} rounds of the meadow to open the endless meadow."
+msgstr ""
+
+#. placeholders: {ROUNDS}
+msgid "Clear all {ROUNDS} rounds of the meadow to unlock endless play."
+msgstr ""
+
+#. placeholders: {PLAY}, {meadow_best}
+msgid "{PLAY}, the meadow, {meadow_best}"
+msgstr "{PLAY}, die Wiese, {meadow_best}"
+
+#. placeholders: {ROUNDS}
+#. one sentence of a longer line
+msgid ""
+"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
+"enough eggs before the bell."
+msgstr ""
+
+#. placeholders: {ROUNDS}, {cleared}
+msgid ""
+"Play {ROUNDS} rounds across three to five lanes with 3 baskets, banking "
+"enough eggs before the bell. You have cleared {cleared} of {ROUNDS} rounds "
+"so far."
+msgstr ""
+
+#. placeholders: {cleared}, {ROUNDS}
+#. one sentence of a longer line
+msgid "You have cleared {cleared} of {ROUNDS} rounds so far."
+msgstr ""
+
+msgid "Practice lanes"
+msgstr "Übungsbahnen"
+
+msgid ""
+"Practice across three slow lanes with every kind of drop introduced as it "
+"first falls. Nothing costs a basket and no score is saved."
+msgstr ""
+
+msgid ""
+"Check your best scores, cleared rounds, Easter keepsakes, and challenge "
+"results. Enter turns the page."
+msgstr ""
+
+msgid "Preview every gameplay sound in the meadow by name."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
+"the same drops for every player."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on the daily twist, weekly marathon, and monthly Easter festival, with "
+"the same drops for every player. {resets}"
+msgstr ""
+
+msgid "Spoken call-outs: on. Each drop is called with its lane."
+msgstr "Ansagen: an. Jeder Fall wird mit seiner Bahn angesagt."
+
+msgid ""
+"Spoken call-outs: off. From your next run, everything you bank scores a "
+"tenth more."
+msgstr ""
+
+msgid ""
+"When on, a voice announces each drop and its lane as it starts to fall. "
+"Leave it off for a whole run to earn a tenth more on everything you bank."
+msgstr ""
+
+msgid ""
+"Up and Down move through the menu, Enter chooses, and Escape returns to the "
+"parlor."
+msgstr ""
 
 msgid "egg"
 msgstr "Ei"
@@ -37749,100 +37749,6 @@ msgstr "Zünde alle mit dem ersten Anzünder an für einen Bonus."
 msgid "Opening the Lamplighter challenge."
 msgstr "Die Herausforderung von Lamplighter wird geöffnet."
 
-msgid "lamplighter"
-msgstr ""
-
-msgid "Lamplighter"
-msgstr "Lamplighter"
-
-msgid ""
-"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
-"walls before it burns down."
-msgstr ""
-
-#. placeholders: {b}
-msgid "best score {b}"
-msgstr "Bestwert {b}"
-
-#. placeholders: {time_words}
-msgid "fastest hall {time_words}"
-msgstr "schnellste Halle {time_words}"
-
-msgid "no hall lit yet"
-msgstr "noch keine Halle angezündet"
-
-msgid "1 evening round"
-msgstr "1 Abendrunde"
-
-#. placeholders: {n}
-msgid "{n} evening rounds"
-msgstr "{n} Abendrunden"
-
-msgid "1 practice hall"
-msgstr "1 Übungshalle"
-
-#. placeholders: {n}
-msgid "{n} practice halls"
-msgstr "{n} Übungshallen"
-
-#. placeholders: {best}, {fastest}
-#. one sentence of a longer line
-msgid "Evening round: {best}, {fastest}."
-msgstr "Abendrunde: {best}, {fastest}."
-
-#. placeholders: {best}, {fastest}
-msgid "Records. Evening round: {best}, {fastest}."
-msgstr "Rekorde. Abendrunde: {best}, {fastest}."
-
-#. placeholders: {rounds}, {practice}, {lamps_words}
-msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
-msgstr ""
-"Bisher angezündet: {rounds}, {practice} und insgesamt {lamps_words}."
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening round, best {b}"
-msgstr "{PLAY}, Abendrunde, Bestwert {b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening round"
-msgstr "{PLAY}, Abendrunde"
-
-#. placeholders: {length}, {lamps_words}, {time_words}
-msgid ""
-"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
-"burns for {time_words}."
-msgstr ""
-
-msgid "Practice hall"
-msgstr "Übungshalle"
-
-msgid "A short hall with no taper and no score so you can learn the ropes."
-msgstr ""
-
-msgid ""
-"Your best score, fastest hall, lamps lit, and your challenge results."
-msgstr ""
-"Deine beste Punktzahl, schnellste Halle, angezündete Lampen und deine "
-"Ergebnisse der Herausforderungen."
-
-msgid "Play the sounds you need in the hall."
-msgstr "Spiel die Sounds, die du in der Halle brauchst."
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player."
-msgstr ""
-"Eine tägliche, eine wöchentliche und eine monatliche Halle, für alle "
-"dieselben Lampen."
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player. "
-"{resets}"
-msgstr ""
-"Eine tägliche, eine wöchentliche und eine monatliche Halle, für alle "
-"dieselben Lampen. {resets}"
-
 msgid "lit"
 msgstr ""
 
@@ -37854,6 +37760,9 @@ msgstr ""
 
 msgid "Evening round"
 msgstr "Abendrunde"
+
+msgid "Practice hall"
+msgstr "Übungshalle"
 
 #. placeholders: {sentence_start}
 msgid "{sentence_start} lights your taper and starts the clock."
@@ -38142,6 +38051,97 @@ msgstr "Verlassen über das Pausenmenü zählt die Halle nicht."
 
 msgid "round"
 msgstr ""
+
+msgid "lamplighter"
+msgstr ""
+
+msgid "Lamplighter"
+msgstr "Lamplighter"
+
+msgid ""
+"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
+"walls before it burns down."
+msgstr ""
+
+#. placeholders: {b}
+msgid "best score {b}"
+msgstr "Bestwert {b}"
+
+#. placeholders: {time_words}
+msgid "fastest hall {time_words}"
+msgstr "schnellste Halle {time_words}"
+
+msgid "no hall lit yet"
+msgstr "noch keine Halle angezündet"
+
+msgid "1 evening round"
+msgstr "1 Abendrunde"
+
+#. placeholders: {n}
+msgid "{n} evening rounds"
+msgstr "{n} Abendrunden"
+
+msgid "1 practice hall"
+msgstr "1 Übungshalle"
+
+#. placeholders: {n}
+msgid "{n} practice halls"
+msgstr "{n} Übungshallen"
+
+#. placeholders: {best}, {fastest}
+#. one sentence of a longer line
+msgid "Evening round: {best}, {fastest}."
+msgstr "Abendrunde: {best}, {fastest}."
+
+#. placeholders: {best}, {fastest}
+msgid "Records. Evening round: {best}, {fastest}."
+msgstr "Rekorde. Abendrunde: {best}, {fastest}."
+
+#. placeholders: {rounds}, {practice}, {lamps_words}
+msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
+msgstr ""
+"Bisher angezündet: {rounds}, {practice} und insgesamt {lamps_words}."
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening round, best {b}"
+msgstr "{PLAY}, Abendrunde, Bestwert {b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening round"
+msgstr "{PLAY}, Abendrunde"
+
+#. placeholders: {length}, {lamps_words}, {time_words}
+msgid ""
+"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
+"burns for {time_words}."
+msgstr ""
+
+msgid "A short hall with no taper and no score so you can learn the ropes."
+msgstr ""
+
+msgid ""
+"Your best score, fastest hall, lamps lit, and your challenge results."
+msgstr ""
+"Deine beste Punktzahl, schnellste Halle, angezündete Lampen und deine "
+"Ergebnisse der Herausforderungen."
+
+msgid "Play the sounds you need in the hall."
+msgstr "Spiel die Sounds, die du in der Halle brauchst."
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player."
+msgstr ""
+"Eine tägliche, eine wöchentliche und eine monatliche Halle, für alle "
+"dieselben Lampen."
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player. "
+"{resets}"
+msgstr ""
+"Eine tägliche, eine wöchentliche und eine monatliche Halle, für alle "
+"dieselben Lampen. {resets}"
 
 msgid "1 lamp"
 msgstr "1 Lampe"
@@ -42096,230 +42096,6 @@ msgstr ""
 "Eine Band aus dem Nachbardorf spielt heute nach dem Abendessen auf der "
 "Dorfwiese von Larkfield."
 
-msgid "larkfield"
-msgstr ""
-
-msgid ""
-"Turn an empty river hamlet into a lively home, farming the fields, raising "
-"buildings and helping every settler achieve their dream."
-msgstr ""
-
-#. placeholders: {STORIES}
-#. one sentence of a longer line
-msgid ""
-"Each settler who sees their dream come true leaves something here: "
-"{STORIES} to find."
-msgstr ""
-"Jeder Siedler, dessen Traum wahr wird, lässt etwas hier: {STORIES} gibt es "
-"zu finden."
-
-#. one sentence of a longer line
-msgid "The keepsake shelf is empty."
-msgstr "Das Andenkenregal ist leer."
-
-#. placeholders: {STORIES}
-msgid ""
-"The keepsake shelf is empty. Each settler who sees their dream come true "
-"leaves something here: {STORIES} to find."
-msgstr ""
-"Das Andenkenregal ist leer. Jeder Siedler, dessen Traum wahr wird, lässt "
-"etwas hier: {STORIES} gibt es zu finden."
-
-#. placeholders: {kept}, {STORIES}
-msgid "The keepsake shelf: {kept} of {STORIES}."
-msgstr "Das Andenkenregal: {kept} von {STORIES}."
-
-#. placeholders: {day_of_season}, {name}, {year}
-#. one sentence of a longer line
-msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
-msgstr "Dein Weiler: Tag {day_of_season} im {name}, Jahr {year}."
-
-#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
-msgid ""
-"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
-"buildings, {n2}, {n3}."
-msgstr ""
-"Dein Weiler: Tag {day_of_season} im {name}, Jahr {year}. {n}, {built} von 8 "
-"Gebäuden, {n2}, {n3}."
-
-#. placeholders: {n}, {built}, {n2}, {n3}
-#. one sentence of a longer line
-msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
-msgstr "{n}, {built} von 8 Gebäuden, {n2}, {n3}."
-
-msgid "settler"
-msgstr "Siedler"
-
-msgid "settlers"
-msgstr "Siedler"
-
-msgid "keepsake"
-msgstr "Andenken"
-
-msgid "keepsakes"
-msgstr "Andenken"
-
-msgid "festival held"
-msgstr "Fest gefeiert"
-
-msgid "festivals held"
-msgstr "Feste gefeiert"
-
-msgid "No hamlet yet."
-msgstr "Noch kein Weiler."
-
-msgid "No full years yet."
-msgstr "Noch keine vollen Jahre."
-
-msgid "1 full year in Larkfield."
-msgstr "1 volles Jahr in Larkfield."
-
-#. placeholders: {n}
-msgid "{n} full years in Larkfield."
-msgstr "{n} volle Jahre in Larkfield."
-
-#. placeholders: {hamlet}, {years}
-msgid "Records. {hamlet} {years}"
-msgstr "Rekorde. {hamlet} {years}"
-
-#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
-msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
-msgstr "{PLAY}, Tag {day_of_season} im {name}, Jahr {year}"
-
-msgid "Back to your hamlet. 1 settler lives there."
-msgstr "Zurück zu deinem Weiler. Dort lebt 1 Siedler."
-
-#. one sentence of a longer line
-msgid "Back to your hamlet."
-msgstr "Zurück zu deinem Weiler."
-
-#. placeholders: {settlers}
-msgid "Back to your hamlet. {settlers} settlers live there."
-msgstr "Zurück zu deinem Weiler. Dort leben {settlers} Siedler."
-
-#. placeholders: {settlers}
-#. one sentence of a longer line
-msgid "{settlers} settlers live there."
-msgstr "Dort leben {settlers} Siedler."
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, a new hamlet"
-msgstr "{PLAY}, ein neuer Weiler"
-
-msgid ""
-"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
-"Your hamlet is saved between visits."
-msgstr ""
-
-msgid ""
-"Your hamlet so far, the years you have kept it, and your challenge results."
-msgstr ""
-"Dein Weiler bisher, die Jahre, die du ihn hast, und deine Ergebnisse der "
-"Herausforderungen."
-
-#. one sentence of a longer line
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal."
-msgstr ""
-
-#. placeholders: {resets}
-msgid ""
-"Take on Market day, Good spirits and Founders in a shared hamlet with a "
-"clear goal. {resets}"
-msgstr ""
-
-#. placeholders: {kept}, {STORIES}
-msgid "Keepsake shelf, {kept} of {STORIES}"
-msgstr "Andenkenregal, {kept} von {STORIES}"
-
-msgid "What each settler left you when their dream came true."
-msgstr "Was jeder Siedler dir hinterließ, als sein Traum wahr wurde."
-
-#. placeholders: {name}
-msgid "Pace: {name}"
-msgstr "Tempo: {name}"
-
-#. placeholders: {name}
-#. one sentence of a longer line
-msgid "Pace: {name}."
-msgstr "Tempo: {name}."
-
-#. placeholders: {name}, {about}
-msgid "Pace: {name}. {about}"
-msgstr "Tempo: {name}. {about}"
-
-msgid ""
-"How often visitors, troubles and storms come to your hamlet. Challenges are "
-"not changed."
-msgstr ""
-"Wie oft Besucher, Probleme und Stürme in deinen Weiler kommen. "
-"Herausforderungen bleiben gleich."
-
-#. placeholders: {name}
-msgid "Day length: {name}"
-msgstr "Tageslänge: {name}"
-
-msgid ""
-"How long a day lasts from the morning to the supper bell. Longer days leave "
-"more time to walk and work."
-msgstr ""
-"Wie lange ein Tag vom Morgen bis zur Abendglocke dauert. Längere Tage "
-"lassen mehr Zeit zum Gehen und Arbeiten."
-
-msgid "Settlers' tune: off"
-msgstr "Melodie der Siedler: aus"
-
-msgid "Settlers' tune: on"
-msgstr "Melodie der Siedler: an"
-
-msgid ""
-"When on, every settler plays their instrument from where they are working. "
-"Off, only the birds and the river."
-msgstr ""
-"Wenn an, spielt jeder Siedler sein Instrument dort, wo er arbeitet. Aus, "
-"nur die Vögel und der Fluss."
-
-msgid "Work from along the lane: off"
-msgstr "Arbeit entlang des Wegs: aus"
-
-msgid "Work from along the lane: on"
-msgstr "Arbeit entlang des Wegs: an"
-
-msgid ""
-"When on, the sounds of settlers chopping, hammering and fishing play from "
-"wherever they are. Off, only the work where you stand."
-msgstr ""
-"Wenn an, hörst du Siedler hacken, hämmern und fischen, wo immer sie sind. "
-"Aus, nur die Arbeit, wo du stehst."
-
-msgid "Start over"
-msgstr "Neu anfangen"
-
-msgid ""
-"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
-"shelf go. Settings and challenge results are kept."
-msgstr ""
-"Deinen Weiler verlassen und einen neuen beginnen? Siedler, Gebäude und "
-"Andenkenregal gehen verloren. Einstellungen und Ergebnisse der "
-"Herausforderungen bleiben."
-
-msgid "Started over"
-msgstr "Neu angefangen"
-
-msgid "Yes, start a new hamlet"
-msgstr "Ja, neuen Weiler beginnen"
-
-msgid "No, keep my hamlet"
-msgstr "Nein, Weiler behalten"
-
-msgid ""
-"Leaves your hamlet for a new, empty one. Settings and challenge results are "
-"kept."
-msgstr ""
-"Verlässt deinen Weiler für einen neuen, leeren. Einstellungen und "
-"Ergebnisse der Herausforderungen bleiben."
-
 msgid "Sow which seed?"
 msgstr "Welchen Samen säen?"
 
@@ -43121,6 +42897,230 @@ msgstr "Geige"
 
 msgid "harp"
 msgstr "Harfe"
+
+msgid "larkfield"
+msgstr ""
+
+msgid ""
+"Turn an empty river hamlet into a lively home, farming the fields, raising "
+"buildings and helping every settler achieve their dream."
+msgstr ""
+
+#. placeholders: {STORIES}
+#. one sentence of a longer line
+msgid ""
+"Each settler who sees their dream come true leaves something here: "
+"{STORIES} to find."
+msgstr ""
+"Jeder Siedler, dessen Traum wahr wird, lässt etwas hier: {STORIES} gibt es "
+"zu finden."
+
+#. one sentence of a longer line
+msgid "The keepsake shelf is empty."
+msgstr "Das Andenkenregal ist leer."
+
+#. placeholders: {STORIES}
+msgid ""
+"The keepsake shelf is empty. Each settler who sees their dream come true "
+"leaves something here: {STORIES} to find."
+msgstr ""
+"Das Andenkenregal ist leer. Jeder Siedler, dessen Traum wahr wird, lässt "
+"etwas hier: {STORIES} gibt es zu finden."
+
+#. placeholders: {kept}, {STORIES}
+msgid "The keepsake shelf: {kept} of {STORIES}."
+msgstr "Das Andenkenregal: {kept} von {STORIES}."
+
+#. placeholders: {day_of_season}, {name}, {year}
+#. one sentence of a longer line
+msgid "Your hamlet: day {day_of_season} of {name}, year {year}."
+msgstr "Dein Weiler: Tag {day_of_season} im {name}, Jahr {year}."
+
+#. placeholders: {day_of_season}, {name}, {year}, {n}, {built}, {n2}, {n3}
+msgid ""
+"Your hamlet: day {day_of_season} of {name}, year {year}. {n}, {built} of 8 "
+"buildings, {n2}, {n3}."
+msgstr ""
+"Dein Weiler: Tag {day_of_season} im {name}, Jahr {year}. {n}, {built} von 8 "
+"Gebäuden, {n2}, {n3}."
+
+#. placeholders: {n}, {built}, {n2}, {n3}
+#. one sentence of a longer line
+msgid "{n}, {built} of 8 buildings, {n2}, {n3}."
+msgstr "{n}, {built} von 8 Gebäuden, {n2}, {n3}."
+
+msgid "settler"
+msgstr "Siedler"
+
+msgid "settlers"
+msgstr "Siedler"
+
+msgid "keepsake"
+msgstr "Andenken"
+
+msgid "keepsakes"
+msgstr "Andenken"
+
+msgid "festival held"
+msgstr "Fest gefeiert"
+
+msgid "festivals held"
+msgstr "Feste gefeiert"
+
+msgid "No hamlet yet."
+msgstr "Noch kein Weiler."
+
+msgid "No full years yet."
+msgstr "Noch keine vollen Jahre."
+
+msgid "1 full year in Larkfield."
+msgstr "1 volles Jahr in Larkfield."
+
+#. placeholders: {n}
+msgid "{n} full years in Larkfield."
+msgstr "{n} volle Jahre in Larkfield."
+
+#. placeholders: {hamlet}, {years}
+msgid "Records. {hamlet} {years}"
+msgstr "Rekorde. {hamlet} {years}"
+
+#. placeholders: {PLAY}, {day_of_season}, {name}, {year}
+msgid "{PLAY}, day {day_of_season} of {name}, year {year}"
+msgstr "{PLAY}, Tag {day_of_season} im {name}, Jahr {year}"
+
+msgid "Back to your hamlet. 1 settler lives there."
+msgstr "Zurück zu deinem Weiler. Dort lebt 1 Siedler."
+
+#. one sentence of a longer line
+msgid "Back to your hamlet."
+msgstr "Zurück zu deinem Weiler."
+
+#. placeholders: {settlers}
+msgid "Back to your hamlet. {settlers} settlers live there."
+msgstr "Zurück zu deinem Weiler. Dort leben {settlers} Siedler."
+
+#. placeholders: {settlers}
+#. one sentence of a longer line
+msgid "{settlers} settlers live there."
+msgstr "Dort leben {settlers} Siedler."
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, a new hamlet"
+msgstr "{PLAY}, ein neuer Weiler"
+
+msgid ""
+"Start a brand new hamlet with one settler, four dug plots and a few seeds. "
+"Your hamlet is saved between visits."
+msgstr ""
+
+msgid ""
+"Your hamlet so far, the years you have kept it, and your challenge results."
+msgstr ""
+"Dein Weiler bisher, die Jahre, die du ihn hast, und deine Ergebnisse der "
+"Herausforderungen."
+
+#. one sentence of a longer line
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal."
+msgstr ""
+
+#. placeholders: {resets}
+msgid ""
+"Take on Market day, Good spirits and Founders in a shared hamlet with a "
+"clear goal. {resets}"
+msgstr ""
+
+#. placeholders: {kept}, {STORIES}
+msgid "Keepsake shelf, {kept} of {STORIES}"
+msgstr "Andenkenregal, {kept} von {STORIES}"
+
+msgid "What each settler left you when their dream came true."
+msgstr "Was jeder Siedler dir hinterließ, als sein Traum wahr wurde."
+
+#. placeholders: {name}
+msgid "Pace: {name}"
+msgstr "Tempo: {name}"
+
+#. placeholders: {name}
+#. one sentence of a longer line
+msgid "Pace: {name}."
+msgstr "Tempo: {name}."
+
+#. placeholders: {name}, {about}
+msgid "Pace: {name}. {about}"
+msgstr "Tempo: {name}. {about}"
+
+msgid ""
+"How often visitors, troubles and storms come to your hamlet. Challenges are "
+"not changed."
+msgstr ""
+"Wie oft Besucher, Probleme und Stürme in deinen Weiler kommen. "
+"Herausforderungen bleiben gleich."
+
+#. placeholders: {name}
+msgid "Day length: {name}"
+msgstr "Tageslänge: {name}"
+
+msgid ""
+"How long a day lasts from the morning to the supper bell. Longer days leave "
+"more time to walk and work."
+msgstr ""
+"Wie lange ein Tag vom Morgen bis zur Abendglocke dauert. Längere Tage "
+"lassen mehr Zeit zum Gehen und Arbeiten."
+
+msgid "Settlers' tune: off"
+msgstr "Melodie der Siedler: aus"
+
+msgid "Settlers' tune: on"
+msgstr "Melodie der Siedler: an"
+
+msgid ""
+"When on, every settler plays their instrument from where they are working. "
+"Off, only the birds and the river."
+msgstr ""
+"Wenn an, spielt jeder Siedler sein Instrument dort, wo er arbeitet. Aus, "
+"nur die Vögel und der Fluss."
+
+msgid "Work from along the lane: off"
+msgstr "Arbeit entlang des Wegs: aus"
+
+msgid "Work from along the lane: on"
+msgstr "Arbeit entlang des Wegs: an"
+
+msgid ""
+"When on, the sounds of settlers chopping, hammering and fishing play from "
+"wherever they are. Off, only the work where you stand."
+msgstr ""
+"Wenn an, hörst du Siedler hacken, hämmern und fischen, wo immer sie sind. "
+"Aus, nur die Arbeit, wo du stehst."
+
+msgid "Start over"
+msgstr "Neu anfangen"
+
+msgid ""
+"Leave your hamlet and start a new one? Its settlers, buildings and keepsake "
+"shelf go. Settings and challenge results are kept."
+msgstr ""
+"Deinen Weiler verlassen und einen neuen beginnen? Siedler, Gebäude und "
+"Andenkenregal gehen verloren. Einstellungen und Ergebnisse der "
+"Herausforderungen bleiben."
+
+msgid "Started over"
+msgstr "Neu angefangen"
+
+msgid "Yes, start a new hamlet"
+msgstr "Ja, neuen Weiler beginnen"
+
+msgid "No, keep my hamlet"
+msgstr "Nein, Weiler behalten"
+
+msgid ""
+"Leaves your hamlet for a new, empty one. Settings and challenge results are "
+"kept."
+msgstr ""
+"Verlässt deinen Weiler für einen neuen, leeren. Einstellungen und "
+"Ergebnisse der Herausforderungen bleiben."
 
 msgid "the gate"
 msgstr "das Tor"
@@ -48367,221 +48367,6 @@ msgstr "Heute ist Entenparade."
 msgid "Lantern float today."
 msgstr "Heute ist Laternenfahrt."
 
-msgid ""
-"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
-"trinkets on the beat."
-msgstr ""
-
-#. placeholders: {name}
-msgid "{name}: locked."
-msgstr "{name}: gesperrt."
-
-#. placeholders: {m}
-msgid "The endless river: {m} meters at best."
-msgstr "Der endlose Fluss: Bestwert {m} Meter."
-
-msgid "The endless river: not sailed yet."
-msgstr "Der endlose Fluss: noch nicht gefahren."
-
-#. placeholders: {stars_phrase}, {join}, {endless}
-msgid "Records. {stars_phrase} in all. {join} {endless}"
-msgstr "Rekorde. Insgesamt {stars_phrase}. {join} {endless}"
-
-#. placeholders: {stars_phrase}
-#. one sentence of a longer line
-msgid "{stars_phrase} in all."
-msgstr "Insgesamt {stars_phrase}."
-
-#. placeholders: {scraps}
-#. one sentence of a longer line
-msgid "Paper scraps: {scraps}."
-msgstr "Papierschnipsel: {scraps}."
-
-#. placeholders: {ribbons}, {RIBBONS}
-#. one sentence of a longer line
-msgid "Ribbons: {ribbons} of {RIBBONS}."
-msgstr "Schleifen: {ribbons} von {RIBBONS}."
-
-#. placeholders: {trinkets}, {TRINKETS}
-#. one sentence of a longer line
-msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
-msgstr "Fundstücke im Regal: {trinkets} von {TRINKETS}."
-
-#. placeholders: {boats}
-#. one sentence of a longer line
-msgid "Your boats: {boats} of 3."
-msgstr "Deine Boote: {boats} von 3."
-
-#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
-msgid ""
-"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
-"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
-msgstr ""
-"Deine Boote: {boats} von 3. Papierschnipsel: {scraps}. Fundstücke im Regal: "
-"{trinkets} von {TRINKETS}. Schleifen: {ribbons} von {RIBBONS}."
-
-#. placeholders: {m}
-msgid "best {m} meters"
-msgstr "Bestwert {m} Meter"
-
-msgid "not sailed yet"
-msgstr "noch nicht gefahren"
-
-#. placeholders: {best}
-msgid "The endless river, {best}"
-msgstr "Der endlose Fluss, {best}"
-
-msgid ""
-"An endless river stitched from every stream you have opened, growing busier "
-"as you go. Five bumps sink the boat."
-msgstr ""
-
-msgid "The endless river"
-msgstr "Der endlose Fluss"
-
-msgid "The endless river opens with your first star on Garden brook."
-msgstr "Der endlose Fluss öffnet mit deinem ersten Stern im Gartenbach."
-
-msgid "Reach the river mouth on Garden brook to unlock the endless river."
-msgstr ""
-
-#. placeholders: {name}, {twist}
-msgid "Sails {name}: {twist}."
-msgstr "Fährt {name}: {twist}."
-
-#. placeholders: {open}, {stars_phrase}
-msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
-msgstr "Bach wählen, {open} von 4 offen, {stars_phrase}"
-
-msgid ""
-"Pick any open stream to sail and check its stars and best score. Earn stars "
-"to unlock more streams."
-msgstr ""
-
-msgid "Drift"
-msgstr "Treiben"
-
-msgid ""
-"Slow water with the whole band playing from the start. No score, and the "
-"banks only nudge you."
-msgstr ""
-
-msgid ""
-"Your stars and best scores on every stream, plus your boats, scraps, "
-"trinkets, ribbons, and challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player."
-msgstr ""
-"Bach des Tages, Boot der Woche und die lange Fahrt: dasselbe Wasser für "
-"alle."
-
-#. placeholders: {resets}
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player. {resets}"
-msgstr ""
-"Bach des Tages, Boot der Woche und die lange Fahrt: dasselbe Wasser für "
-"alle. {resets}"
-
-#. placeholders: {scraps}
-msgid "Boatyard, {scraps} paper scraps"
-msgstr "Bootswerft, {scraps} Papierschnipsel"
-
-msgid "Fold new boats from paper scraps, and choose which one to sail."
-msgstr "Falte neue Boote aus Papierschnipseln und wähl, welches du fährst."
-
-#. placeholders: {trinkets}, {TRINKETS}
-msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
-msgstr "Andenkenregal, {trinkets} von {TRINKETS} Fundstücken"
-
-msgid ""
-"Browse every trinket you have fished out of the streams, with a short note "
-"about each."
-msgstr ""
-
-#. placeholders: {name}
-msgid "Clean catch width: {name}"
-msgstr "Breite für saubere Fänge: {name}"
-
-msgid ""
-"How close to dead center a catch must be for a clean catch and double "
-"points."
-msgstr ""
-"Wie nah an der Mitte ein Fang sein muss, damit er sauber ist und doppelt "
-"zählt."
-
-msgid "Gentle streams: off"
-msgstr "Sanfte Bäche: aus"
-
-msgid "Gentle streams: on"
-msgstr "Sanfte Bäche: an"
-
-msgid ""
-"Gentle streams: on. Fewer things float down, and the current swings less."
-msgstr ""
-"Sanfte Bäche: an. Weniger Dinge treiben herab, und die Strömung schwankt "
-"weniger."
-
-msgid "Gentle streams: off."
-msgstr "Sanfte Bäche: aus."
-
-msgid ""
-"When on, every stream and the endless river stay at their easiest. "
-"Challenges are not changed."
-msgstr ""
-"Wenn an, bleiben jeder Bach und der endlose Fluss so leicht wie möglich. "
-"Herausforderungen bleiben gleich."
-
-msgid "Say trinket names: off"
-msgstr "Fundstücke ansagen: aus"
-
-msgid "Say trinket names: on"
-msgstr "Fundstücke ansagen: an"
-
-msgid ""
-"When on, a trinket's name is said as you catch it. Off, the results name "
-"them."
-msgstr ""
-"Wenn an, hörst du den Namen eines Fundstücks, wenn du es fängst. Aus, das "
-"Ergebnis nennt sie."
-
-msgid "Banks louder up close: off"
-msgstr "Ufer lauter aus der Nähe: aus"
-
-msgid "Banks louder up close: on"
-msgstr "Ufer lauter aus der Nähe: an"
-
-msgid ""
-"When on, the lapping at each bank gets louder as you near it. Off, both "
-"banks stay soft."
-msgstr ""
-"Wenn an, wird das Plätschern an jedem Ufer lauter, je näher du kommst. Aus, "
-"beide Ufer bleiben leise."
-
-msgid ""
-"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
-"over? Best scores and settings are kept."
-msgstr ""
-"Deine Sterne, Boote, Schnipsel, Schleifen und das Regal löschen und Little "
-"Rapids neu beginnen? Bestwerte und Einstellungen bleiben."
-
-msgid "Yes, start over"
-msgstr "Ja, neu anfangen"
-
-msgid "No, keep everything"
-msgstr "Nein, alles behalten"
-
-msgid ""
-"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
-"challenges are kept."
-msgstr ""
-"Löscht deine Sterne, Boote, Schnipsel, Schleifen und das Regal. Bestwerte "
-"und Herausforderungen bleiben."
-
 msgid "Streams"
 msgstr "Bäche"
 
@@ -48904,6 +48689,221 @@ msgstr "Schaff 14 saubere Fänge in einer Runde"
 
 msgid "Bump no ducks in one run"
 msgstr "Stoß in einer Runde gegen keine Ente"
+
+msgid ""
+"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
+"trinkets on the beat."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}: locked."
+msgstr "{name}: gesperrt."
+
+#. placeholders: {m}
+msgid "The endless river: {m} meters at best."
+msgstr "Der endlose Fluss: Bestwert {m} Meter."
+
+msgid "The endless river: not sailed yet."
+msgstr "Der endlose Fluss: noch nicht gefahren."
+
+#. placeholders: {stars_phrase}, {join}, {endless}
+msgid "Records. {stars_phrase} in all. {join} {endless}"
+msgstr "Rekorde. Insgesamt {stars_phrase}. {join} {endless}"
+
+#. placeholders: {stars_phrase}
+#. one sentence of a longer line
+msgid "{stars_phrase} in all."
+msgstr "Insgesamt {stars_phrase}."
+
+#. placeholders: {scraps}
+#. one sentence of a longer line
+msgid "Paper scraps: {scraps}."
+msgstr "Papierschnipsel: {scraps}."
+
+#. placeholders: {ribbons}, {RIBBONS}
+#. one sentence of a longer line
+msgid "Ribbons: {ribbons} of {RIBBONS}."
+msgstr "Schleifen: {ribbons} von {RIBBONS}."
+
+#. placeholders: {trinkets}, {TRINKETS}
+#. one sentence of a longer line
+msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
+msgstr "Fundstücke im Regal: {trinkets} von {TRINKETS}."
+
+#. placeholders: {boats}
+#. one sentence of a longer line
+msgid "Your boats: {boats} of 3."
+msgstr "Deine Boote: {boats} von 3."
+
+#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
+msgid ""
+"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
+"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
+msgstr ""
+"Deine Boote: {boats} von 3. Papierschnipsel: {scraps}. Fundstücke im Regal: "
+"{trinkets} von {TRINKETS}. Schleifen: {ribbons} von {RIBBONS}."
+
+#. placeholders: {m}
+msgid "best {m} meters"
+msgstr "Bestwert {m} Meter"
+
+msgid "not sailed yet"
+msgstr "noch nicht gefahren"
+
+#. placeholders: {best}
+msgid "The endless river, {best}"
+msgstr "Der endlose Fluss, {best}"
+
+msgid ""
+"An endless river stitched from every stream you have opened, growing busier "
+"as you go. Five bumps sink the boat."
+msgstr ""
+
+msgid "The endless river"
+msgstr "Der endlose Fluss"
+
+msgid "The endless river opens with your first star on Garden brook."
+msgstr "Der endlose Fluss öffnet mit deinem ersten Stern im Gartenbach."
+
+msgid "Reach the river mouth on Garden brook to unlock the endless river."
+msgstr ""
+
+#. placeholders: {name}, {twist}
+msgid "Sails {name}: {twist}."
+msgstr "Fährt {name}: {twist}."
+
+#. placeholders: {open}, {stars_phrase}
+msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
+msgstr "Bach wählen, {open} von 4 offen, {stars_phrase}"
+
+msgid ""
+"Pick any open stream to sail and check its stars and best score. Earn stars "
+"to unlock more streams."
+msgstr ""
+
+msgid "Drift"
+msgstr "Treiben"
+
+msgid ""
+"Slow water with the whole band playing from the start. No score, and the "
+"banks only nudge you."
+msgstr ""
+
+msgid ""
+"Your stars and best scores on every stream, plus your boats, scraps, "
+"trinkets, ribbons, and challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player."
+msgstr ""
+"Bach des Tages, Boot der Woche und die lange Fahrt: dasselbe Wasser für "
+"alle."
+
+#. placeholders: {resets}
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player. {resets}"
+msgstr ""
+"Bach des Tages, Boot der Woche und die lange Fahrt: dasselbe Wasser für "
+"alle. {resets}"
+
+#. placeholders: {scraps}
+msgid "Boatyard, {scraps} paper scraps"
+msgstr "Bootswerft, {scraps} Papierschnipsel"
+
+msgid "Fold new boats from paper scraps, and choose which one to sail."
+msgstr "Falte neue Boote aus Papierschnipseln und wähl, welches du fährst."
+
+#. placeholders: {trinkets}, {TRINKETS}
+msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
+msgstr "Andenkenregal, {trinkets} von {TRINKETS} Fundstücken"
+
+msgid ""
+"Browse every trinket you have fished out of the streams, with a short note "
+"about each."
+msgstr ""
+
+#. placeholders: {name}
+msgid "Clean catch width: {name}"
+msgstr "Breite für saubere Fänge: {name}"
+
+msgid ""
+"How close to dead center a catch must be for a clean catch and double "
+"points."
+msgstr ""
+"Wie nah an der Mitte ein Fang sein muss, damit er sauber ist und doppelt "
+"zählt."
+
+msgid "Gentle streams: off"
+msgstr "Sanfte Bäche: aus"
+
+msgid "Gentle streams: on"
+msgstr "Sanfte Bäche: an"
+
+msgid ""
+"Gentle streams: on. Fewer things float down, and the current swings less."
+msgstr ""
+"Sanfte Bäche: an. Weniger Dinge treiben herab, und die Strömung schwankt "
+"weniger."
+
+msgid "Gentle streams: off."
+msgstr "Sanfte Bäche: aus."
+
+msgid ""
+"When on, every stream and the endless river stay at their easiest. "
+"Challenges are not changed."
+msgstr ""
+"Wenn an, bleiben jeder Bach und der endlose Fluss so leicht wie möglich. "
+"Herausforderungen bleiben gleich."
+
+msgid "Say trinket names: off"
+msgstr "Fundstücke ansagen: aus"
+
+msgid "Say trinket names: on"
+msgstr "Fundstücke ansagen: an"
+
+msgid ""
+"When on, a trinket's name is said as you catch it. Off, the results name "
+"them."
+msgstr ""
+"Wenn an, hörst du den Namen eines Fundstücks, wenn du es fängst. Aus, das "
+"Ergebnis nennt sie."
+
+msgid "Banks louder up close: off"
+msgstr "Ufer lauter aus der Nähe: aus"
+
+msgid "Banks louder up close: on"
+msgstr "Ufer lauter aus der Nähe: an"
+
+msgid ""
+"When on, the lapping at each bank gets louder as you near it. Off, both "
+"banks stay soft."
+msgstr ""
+"Wenn an, wird das Plätschern an jedem Ufer lauter, je näher du kommst. Aus, "
+"beide Ufer bleiben leise."
+
+msgid ""
+"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
+"over? Best scores and settings are kept."
+msgstr ""
+"Deine Sterne, Boote, Schnipsel, Schleifen und das Regal löschen und Little "
+"Rapids neu beginnen? Bestwerte und Einstellungen bleiben."
+
+msgid "Yes, start over"
+msgstr "Ja, neu anfangen"
+
+msgid "No, keep everything"
+msgstr "Nein, alles behalten"
+
+msgid ""
+"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
+"challenges are kept."
+msgstr ""
+"Löscht deine Sterne, Boote, Schnipsel, Schleifen und das Regal. Bestwerte "
+"und Herausforderungen bleiben."
 
 msgid "Garden brook"
 msgstr "Gartenbach"
@@ -83088,137 +83088,6 @@ msgid "Tide Pools"
 msgstr "Tide Pools"
 
 msgid ""
-"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
-"own home aquarium."
-msgstr ""
-
-msgid "not visited yet"
-msgstr "noch nicht besucht"
-
-#. one sentence of a longer line
-msgid "Left and Right choose the shore."
-msgstr "Left und Right wählen die Küste."
-
-#. placeholders: {blurb}
-msgid "{blurb} Left and Right choose the shore."
-msgstr "{blurb} Left und Right wählen die Küste."
-
-#. placeholders: {unlock_kinds}, {name}
-#. one sentence of a longer line
-msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
-msgstr "Sammle {unlock_kinds} verschiedene Tierarten, um {name} zu öffnen."
-
-#. placeholders: {unlock_kinds}, {name}
-msgid ""
-"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
-"Right choose the shore."
-msgstr ""
-"Sammle {unlock_kinds} verschiedene Tierarten, um {name} zu öffnen. Left und "
-"Right wählen die Küste."
-
-msgid "1 trip"
-msgstr "1 Fahrt"
-
-#. placeholders: {n}
-msgid "{n} trips"
-msgstr "{n} Fahrten"
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-msgid ""
-"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
-"in all, from {trips}."
-msgstr ""
-"Rekorde. Dein Aquarium hat {kinds} von {ALL} Arten, {creatures} Tiere "
-"insgesamt, aus {trips}."
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-#. one sentence of a longer line
-msgid ""
-"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
-"from {trips}."
-msgstr ""
-"Dein Aquarium hat {kinds} von {ALL} Arten, {creatures} Tiere insgesamt, aus "
-"{trips}."
-
-#. placeholders: {unlock_kinds}
-msgid "opens at {unlock_kinds} kinds"
-msgstr "öffnet bei {unlock_kinds} Arten"
-
-#. one sentence of a longer line
-msgid "Shore scores."
-msgstr "Punktzahlen der Küsten."
-
-#. placeholders: {join}
-msgid "Shore scores. {join}"
-msgstr "Punktzahlen der Küsten. {join}"
-
-#. one sentence of a longer line
-msgid "Event scores."
-msgstr "Punktzahlen der Events."
-
-#. placeholders: {join}
-msgid "Event scores. {join}"
-msgstr "Punktzahlen der Events. {join}"
-
-#. placeholders: {have}
-#. one sentence of a longer line
-msgid "It holds {have} now."
-msgstr "Jetzt sind es {have}."
-
-#. placeholders: {sentence_start}, {unlock_kinds}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature."
-msgstr ""
-"{sentence_start} öffnet, sobald dein Aquarium {unlock_kinds} Tierarten hat."
-
-#. placeholders: {sentence_start}, {unlock_kinds}, {have}
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature. It holds {have} now."
-msgstr ""
-"{sentence_start} öffnet, sobald dein Aquarium {unlock_kinds} Tierarten hat. "
-"Jetzt sind es {have}."
-
-msgid "Practice pools"
-msgstr "Übungstümpel"
-
-msgid ""
-"Three sheltered pools with no tide, ideal for practicing leaning in and "
-"gathering."
-msgstr ""
-
-#. placeholders: {kinds}, {ALL}
-msgid "Your aquarium, {kinds} of {ALL} kinds"
-msgstr "Dein Aquarium, {kinds} von {ALL} Arten"
-
-msgid ""
-"Walk along your home aquarium and visit every creature you have gathered."
-msgstr ""
-
-msgid ""
-"Review your aquarium tally, your best score at each shore, and your "
-"challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal."
-msgstr ""
-"Tägliche, wöchentliche und monatliche Küsten, gleich für alle, jede mit "
-"einem Ziel."
-
-#. placeholders: {resets}
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal. {resets}"
-msgstr ""
-"Tägliche, wöchentliche und monatliche Küsten, gleich für alle, jede mit "
-"einem Ziel. {resets}"
-
-msgid ""
 "Up and Down choose a challenge, Enter reads its goal, Escape goes back. "
 "Every player gets the same shore: a new daily each day, a weekly each "
 "Monday and a monthly event each month."
@@ -84036,6 +83905,137 @@ msgstr ""
 #. one sentence of a longer line
 msgid "{sentence_start2} repeats the last message."
 msgstr "{sentence_start2} wiederholt die letzte Meldung."
+
+msgid ""
+"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
+"own home aquarium."
+msgstr ""
+
+msgid "not visited yet"
+msgstr "noch nicht besucht"
+
+#. one sentence of a longer line
+msgid "Left and Right choose the shore."
+msgstr "Left und Right wählen die Küste."
+
+#. placeholders: {blurb}
+msgid "{blurb} Left and Right choose the shore."
+msgstr "{blurb} Left und Right wählen die Küste."
+
+#. placeholders: {unlock_kinds}, {name}
+#. one sentence of a longer line
+msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
+msgstr "Sammle {unlock_kinds} verschiedene Tierarten, um {name} zu öffnen."
+
+#. placeholders: {unlock_kinds}, {name}
+msgid ""
+"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
+"Right choose the shore."
+msgstr ""
+"Sammle {unlock_kinds} verschiedene Tierarten, um {name} zu öffnen. Left und "
+"Right wählen die Küste."
+
+msgid "1 trip"
+msgstr "1 Fahrt"
+
+#. placeholders: {n}
+msgid "{n} trips"
+msgstr "{n} Fahrten"
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+msgid ""
+"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
+"in all, from {trips}."
+msgstr ""
+"Rekorde. Dein Aquarium hat {kinds} von {ALL} Arten, {creatures} Tiere "
+"insgesamt, aus {trips}."
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+#. one sentence of a longer line
+msgid ""
+"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
+"from {trips}."
+msgstr ""
+"Dein Aquarium hat {kinds} von {ALL} Arten, {creatures} Tiere insgesamt, aus "
+"{trips}."
+
+#. placeholders: {unlock_kinds}
+msgid "opens at {unlock_kinds} kinds"
+msgstr "öffnet bei {unlock_kinds} Arten"
+
+#. one sentence of a longer line
+msgid "Shore scores."
+msgstr "Punktzahlen der Küsten."
+
+#. placeholders: {join}
+msgid "Shore scores. {join}"
+msgstr "Punktzahlen der Küsten. {join}"
+
+#. one sentence of a longer line
+msgid "Event scores."
+msgstr "Punktzahlen der Events."
+
+#. placeholders: {join}
+msgid "Event scores. {join}"
+msgstr "Punktzahlen der Events. {join}"
+
+#. placeholders: {have}
+#. one sentence of a longer line
+msgid "It holds {have} now."
+msgstr "Jetzt sind es {have}."
+
+#. placeholders: {sentence_start}, {unlock_kinds}
+#. one sentence of a longer line
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature."
+msgstr ""
+"{sentence_start} öffnet, sobald dein Aquarium {unlock_kinds} Tierarten hat."
+
+#. placeholders: {sentence_start}, {unlock_kinds}, {have}
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature. It holds {have} now."
+msgstr ""
+"{sentence_start} öffnet, sobald dein Aquarium {unlock_kinds} Tierarten hat. "
+"Jetzt sind es {have}."
+
+msgid "Practice pools"
+msgstr "Übungstümpel"
+
+msgid ""
+"Three sheltered pools with no tide, ideal for practicing leaning in and "
+"gathering."
+msgstr ""
+
+#. placeholders: {kinds}, {ALL}
+msgid "Your aquarium, {kinds} of {ALL} kinds"
+msgstr "Dein Aquarium, {kinds} von {ALL} Arten"
+
+msgid ""
+"Walk along your home aquarium and visit every creature you have gathered."
+msgstr ""
+
+msgid ""
+"Review your aquarium tally, your best score at each shore, and your "
+"challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal."
+msgstr ""
+"Tägliche, wöchentliche und monatliche Küsten, gleich für alle, jede mit "
+"einem Ziel."
+
+#. placeholders: {resets}
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal. {resets}"
+msgstr ""
+"Tägliche, wöchentliche und monatliche Küsten, gleich für alle, jede mit "
+"einem Ziel. {resets}"
 
 msgid "crab"
 msgstr ""

@@ -199,6 +199,25 @@ impl Challenge {
         Rng::seeded(self.seed)
     }
 
+    /// The first day of the challenge's period, from its key: the daily's
+    /// own day, the weekly's Monday ("2026-W49" is 30 November), the
+    /// monthly's 1st. What a challenge takes from the date beyond its seed
+    /// goes by this day, so every player of one challenge gets the same.
+    pub fn first_day(&self) -> Date {
+        let parts: Vec<&str> = self.key.split('-').collect();
+        let year = parts.first().and_then(|y| y.parse().ok()).unwrap_or(2026);
+        match (self.period, parts.get(1)) {
+            (Period::Daily, _) => Date::parse(&self.key).unwrap_or(Date::new(year, 1, 1)),
+            (Period::Weekly, Some(w)) => {
+                let week: i64 = w.trim_start_matches('W').parse().unwrap_or(1);
+                // 4 January is always in week 1.
+                let jan4 = Date::new(year, 1, 4);
+                Date::from_days(jan4.days() - jan4.weekday() as i64 + 7 * (week - 1))
+            }
+            (_, month) => Date::new(year, month.and_then(|m| m.parse().ok()).unwrap_or(1), 1),
+        }
+    }
+
     /// "Daily challenge", "Weekly challenge"...
     pub fn title(&self) -> String {
         self.period.challenge_title().to_string()
@@ -381,6 +400,19 @@ mod tests {
             Date::new(2026, 12, 5).next_period_start(Period::Monthly),
             Date::new(2027, 1, 1)
         );
+    }
+
+    #[test]
+    fn a_challenge_starts_on_the_first_day_of_its_period() {
+        let first = |d, period| Challenge::on(d, "g", period).first_day();
+        // Week 49 of 2026 starts in month 11 and ends in month 12.
+        let thu = Date::new(2026, 12, 3);
+        assert_eq!(first(thu, Period::Daily), thu);
+        assert_eq!(first(thu, Period::Weekly), Date::new(2026, 11, 30));
+        assert_eq!(first(thu, Period::Monthly), Date::new(2026, 12, 1));
+        // Week 1 of 2027 starts on 4 January; 1 January is in 2026's week 53.
+        assert_eq!(first(Date::new(2027, 1, 1), Period::Weekly), Date::new(2026, 12, 28));
+        assert_eq!(first(Date::new(2027, 1, 6), Period::Weekly), Date::new(2027, 1, 4));
     }
 
     #[test]
