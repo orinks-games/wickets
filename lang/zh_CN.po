@@ -36165,93 +36165,6 @@ msgstr "用第一根引火烛全部点亮就有奖励分。"
 msgid "Opening the Lamplighter challenge."
 msgstr "正在打开Lamplighter挑战。"
 
-msgid "lamplighter"
-msgstr ""
-
-msgid "Lamplighter"
-msgstr "Lamplighter"
-
-msgid ""
-"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
-"walls before it burns down."
-msgstr ""
-
-#. placeholders: {b}
-msgid "best score {b}"
-msgstr "最高分{b}"
-
-#. placeholders: {time_words}
-msgid "fastest hall {time_words}"
-msgstr "最快的长廊{time_words}"
-
-msgid "no hall lit yet"
-msgstr "还没点亮过长廊"
-
-msgid "1 evening round"
-msgstr "1次晚间一轮"
-
-#. placeholders: {n}
-msgid "{n} evening rounds"
-msgstr "{n}次晚间一轮"
-
-msgid "1 practice hall"
-msgstr "1次练习长廊"
-
-#. placeholders: {n}
-msgid "{n} practice halls"
-msgstr "{n}次练习长廊"
-
-#. placeholders: {best}, {fastest}
-#. one sentence of a longer line
-msgid "Evening round: {best}, {fastest}."
-msgstr "晚间一轮：{best}，{fastest}。"
-
-#. placeholders: {best}, {fastest}
-msgid "Records. Evening round: {best}, {fastest}."
-msgstr "纪录。晚间一轮：{best}，{fastest}。"
-
-#. placeholders: {rounds}, {practice}, {lamps_words}
-msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
-msgstr "目前点亮：{rounds}，{practice}，一共{lamps_words}。"
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening round, best {b}"
-msgstr "{PLAY}，晚间一轮，最高{b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening round"
-msgstr "{PLAY}，晚间一轮"
-
-#. placeholders: {length}, {lamps_words}, {time_words}
-msgid ""
-"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
-"burns for {time_words}."
-msgstr ""
-
-msgid "Practice hall"
-msgstr "练习长廊"
-
-msgid "A short hall with no taper and no score so you can learn the ropes."
-msgstr ""
-
-msgid ""
-"Your best score, fastest hall, lamps lit, and your challenge results."
-msgstr "你的最高分、最快的长廊、点亮的灯，还有你的挑战成绩。"
-
-msgid "Play the sounds you need in the hall."
-msgstr "播放你在长廊里需要的声音。"
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player."
-msgstr "每天、每周、每月各一条长廊，所有玩家的灯都一样。"
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player. "
-"{resets}"
-msgstr "每天、每周、每月各一条长廊，所有玩家的灯都一样。{resets}"
-
 msgid "lit"
 msgstr ""
 
@@ -36263,6 +36176,9 @@ msgstr "完成"
 
 msgid "Evening round"
 msgstr "晚间一轮"
+
+msgid "Practice hall"
+msgstr "练习长廊"
 
 #. placeholders: {sentence_start}
 msgid "{sentence_start} lights your taper and starts the clock."
@@ -36543,6 +36459,90 @@ msgstr "从暂停菜单离开，这条长廊不算。"
 
 msgid "round"
 msgstr ""
+
+msgid "lamplighter"
+msgstr ""
+
+msgid "Lamplighter"
+msgstr "Lamplighter"
+
+msgid ""
+"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
+"walls before it burns down."
+msgstr ""
+
+#. placeholders: {b}
+msgid "best score {b}"
+msgstr "最高分{b}"
+
+#. placeholders: {time_words}
+msgid "fastest hall {time_words}"
+msgstr "最快的长廊{time_words}"
+
+msgid "no hall lit yet"
+msgstr "还没点亮过长廊"
+
+msgid "1 evening round"
+msgstr "1次晚间一轮"
+
+#. placeholders: {n}
+msgid "{n} evening rounds"
+msgstr "{n}次晚间一轮"
+
+msgid "1 practice hall"
+msgstr "1次练习长廊"
+
+#. placeholders: {n}
+msgid "{n} practice halls"
+msgstr "{n}次练习长廊"
+
+#. placeholders: {best}, {fastest}
+#. one sentence of a longer line
+msgid "Evening round: {best}, {fastest}."
+msgstr "晚间一轮：{best}，{fastest}。"
+
+#. placeholders: {best}, {fastest}
+msgid "Records. Evening round: {best}, {fastest}."
+msgstr "纪录。晚间一轮：{best}，{fastest}。"
+
+#. placeholders: {rounds}, {practice}, {lamps_words}
+msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
+msgstr "目前点亮：{rounds}，{practice}，一共{lamps_words}。"
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening round, best {b}"
+msgstr "{PLAY}，晚间一轮，最高{b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening round"
+msgstr "{PLAY}，晚间一轮"
+
+#. placeholders: {length}, {lamps_words}, {time_words}
+msgid ""
+"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
+"burns for {time_words}."
+msgstr ""
+
+msgid "A short hall with no taper and no score so you can learn the ropes."
+msgstr ""
+
+msgid ""
+"Your best score, fastest hall, lamps lit, and your challenge results."
+msgstr "你的最高分、最快的长廊、点亮的灯，还有你的挑战成绩。"
+
+msgid "Play the sounds you need in the hall."
+msgstr "播放你在长廊里需要的声音。"
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player."
+msgstr "每天、每周、每月各一条长廊，所有玩家的灯都一样。"
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player. "
+"{resets}"
+msgstr "每天、每周、每月各一条长廊，所有玩家的灯都一样。{resets}"
 
 msgid "1 lamp"
 msgstr "1盏灯"
@@ -46351,203 +46351,6 @@ msgstr "今天是鸭子游行。"
 msgid "Lantern float today."
 msgstr "今天是漂灯节。"
 
-msgid ""
-"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
-"trinkets on the beat."
-msgstr ""
-
-#. placeholders: {name}
-msgid "{name}: locked."
-msgstr "{name}：未解锁。"
-
-#. placeholders: {m}
-msgid "The endless river: {m} meters at best."
-msgstr "无尽长河：最远{m}米。"
-
-msgid "The endless river: not sailed yet."
-msgstr "无尽长河：还没驶过。"
-
-#. placeholders: {stars_phrase}, {join}, {endless}
-msgid "Records. {stars_phrase} in all. {join} {endless}"
-msgstr "纪录。总共{stars_phrase}。{join}{endless}"
-
-#. placeholders: {stars_phrase}
-#. one sentence of a longer line
-msgid "{stars_phrase} in all."
-msgstr "总共{stars_phrase}。"
-
-#. placeholders: {scraps}
-#. one sentence of a longer line
-msgid "Paper scraps: {scraps}."
-msgstr "纸片：{scraps}。"
-
-#. placeholders: {ribbons}, {RIBBONS}
-#. one sentence of a longer line
-msgid "Ribbons: {ribbons} of {RIBBONS}."
-msgstr "绶带：{ribbons}，共{RIBBONS}。"
-
-#. placeholders: {trinkets}, {TRINKETS}
-#. one sentence of a longer line
-msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
-msgstr "架上的小物件：{trinkets}，共{TRINKETS}。"
-
-#. placeholders: {boats}
-#. one sentence of a longer line
-msgid "Your boats: {boats} of 3."
-msgstr "你的船：{boats}，共3。"
-
-#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
-msgid ""
-"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
-"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
-msgstr ""
-"你的船：{boats}，共3。纸片：{scraps}。架上的小物件：{trinkets}，共{TRINKETS}。绶带：{ribbons}，共{RIBB"
-"ONS}。"
-
-#. placeholders: {m}
-msgid "best {m} meters"
-msgstr "最远{m}米"
-
-msgid "not sailed yet"
-msgstr "还没驶过"
-
-#. placeholders: {best}
-msgid "The endless river, {best}"
-msgstr "无尽长河，{best}"
-
-msgid ""
-"An endless river stitched from every stream you have opened, growing busier "
-"as you go. Five bumps sink the boat."
-msgstr ""
-
-msgid "The endless river"
-msgstr "无尽长河"
-
-msgid "The endless river opens with your first star on Garden brook."
-msgstr "在花园小溪拿到第一颗星，无尽长河就会开放。"
-
-msgid "Reach the river mouth on Garden brook to unlock the endless river."
-msgstr ""
-
-#. placeholders: {name}, {twist}
-msgid "Sails {name}: {twist}."
-msgstr "驶入{name}：{twist}。"
-
-#. placeholders: {open}, {stars_phrase}
-msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
-msgstr "选择溪流，4条中开放{open}条，{stars_phrase}"
-
-msgid ""
-"Pick any open stream to sail and check its stars and best score. Earn stars "
-"to unlock more streams."
-msgstr ""
-
-msgid "Drift"
-msgstr "漂流"
-
-msgid ""
-"Slow water with the whole band playing from the start. No score, and the "
-"banks only nudge you."
-msgstr ""
-
-msgid ""
-"Your stars and best scores on every stream, plus your boats, scraps, "
-"trinkets, ribbons, and challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player."
-msgstr "今日溪流、本周之船和长途：每位玩家的水都一样。"
-
-#. placeholders: {resets}
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player. {resets}"
-msgstr "今日溪流、本周之船和长途：每位玩家的水都一样。{resets}"
-
-#. placeholders: {scraps}
-msgid "Boatyard, {scraps} paper scraps"
-msgstr "船坞，{scraps}张纸片"
-
-msgid "Fold new boats from paper scraps, and choose which one to sail."
-msgstr "用纸片折新船，并选择驾哪一条。"
-
-#. placeholders: {trinkets}, {TRINKETS}
-msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
-msgstr "纪念品架，{TRINKETS}件小物件中有{trinkets}件"
-
-msgid ""
-"Browse every trinket you have fished out of the streams, with a short note "
-"about each."
-msgstr ""
-
-#. placeholders: {name}
-msgid "Clean catch width: {name}"
-msgstr "完美接住宽度：{name}"
-
-msgid ""
-"How close to dead center a catch must be for a clean catch and double "
-"points."
-msgstr "接住时要离正中多近才算完美接住并得双倍分。"
-
-msgid "Gentle streams: off"
-msgstr "平缓溪流：关"
-
-msgid "Gentle streams: on"
-msgstr "平缓溪流：开"
-
-msgid ""
-"Gentle streams: on. Fewer things float down, and the current swings less."
-msgstr "平缓溪流：开。漂下来的东西更少，水流摆动更小。"
-
-msgid "Gentle streams: off."
-msgstr "平缓溪流：关。"
-
-msgid ""
-"When on, every stream and the endless river stay at their easiest. "
-"Challenges are not changed."
-msgstr "开启时，每条溪流和无尽长河都保持最简单。挑战不受影响。"
-
-msgid "Say trinket names: off"
-msgstr "说出小物件名称：关"
-
-msgid "Say trinket names: on"
-msgstr "说出小物件名称：开"
-
-msgid ""
-"When on, a trinket's name is said as you catch it. Off, the results name "
-"them."
-msgstr "开启时，接住小物件时会说出它的名字。关闭时，结算里会说出名字。"
-
-msgid "Banks louder up close: off"
-msgstr "靠近时河岸更响：关"
-
-msgid "Banks louder up close: on"
-msgstr "靠近时河岸更响：开"
-
-msgid ""
-"When on, the lapping at each bank gets louder as you near it. Off, both "
-"banks stay soft."
-msgstr "开启时，你越靠近河岸，那边的拍水声越响。关闭时，两岸都保持轻柔。"
-
-msgid ""
-"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
-"over? Best scores and settings are kept."
-msgstr "清除你的星、船、纸片、绶带和纪念品架，让Little Rapids重新开始？最高分和设置会保留。"
-
-msgid "Yes, start over"
-msgstr "好，重新开始"
-
-msgid "No, keep everything"
-msgstr "不，全部保留"
-
-msgid ""
-"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
-"challenges are kept."
-msgstr "清除你的星、船、纸片、绶带和纪念品架。最高分和挑战会保留。"
-
 msgid "Streams"
 msgstr "溪流"
 
@@ -46843,6 +46646,203 @@ msgstr "一局里完美接住14次"
 
 msgid "Bump no ducks in one run"
 msgstr "一局里不撞到任何鸭子"
+
+msgid ""
+"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
+"trinkets on the beat."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}: locked."
+msgstr "{name}：未解锁。"
+
+#. placeholders: {m}
+msgid "The endless river: {m} meters at best."
+msgstr "无尽长河：最远{m}米。"
+
+msgid "The endless river: not sailed yet."
+msgstr "无尽长河：还没驶过。"
+
+#. placeholders: {stars_phrase}, {join}, {endless}
+msgid "Records. {stars_phrase} in all. {join} {endless}"
+msgstr "纪录。总共{stars_phrase}。{join}{endless}"
+
+#. placeholders: {stars_phrase}
+#. one sentence of a longer line
+msgid "{stars_phrase} in all."
+msgstr "总共{stars_phrase}。"
+
+#. placeholders: {scraps}
+#. one sentence of a longer line
+msgid "Paper scraps: {scraps}."
+msgstr "纸片：{scraps}。"
+
+#. placeholders: {ribbons}, {RIBBONS}
+#. one sentence of a longer line
+msgid "Ribbons: {ribbons} of {RIBBONS}."
+msgstr "绶带：{ribbons}，共{RIBBONS}。"
+
+#. placeholders: {trinkets}, {TRINKETS}
+#. one sentence of a longer line
+msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
+msgstr "架上的小物件：{trinkets}，共{TRINKETS}。"
+
+#. placeholders: {boats}
+#. one sentence of a longer line
+msgid "Your boats: {boats} of 3."
+msgstr "你的船：{boats}，共3。"
+
+#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
+msgid ""
+"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
+"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
+msgstr ""
+"你的船：{boats}，共3。纸片：{scraps}。架上的小物件：{trinkets}，共{TRINKETS}。绶带：{ribbons}，共{RIBB"
+"ONS}。"
+
+#. placeholders: {m}
+msgid "best {m} meters"
+msgstr "最远{m}米"
+
+msgid "not sailed yet"
+msgstr "还没驶过"
+
+#. placeholders: {best}
+msgid "The endless river, {best}"
+msgstr "无尽长河，{best}"
+
+msgid ""
+"An endless river stitched from every stream you have opened, growing busier "
+"as you go. Five bumps sink the boat."
+msgstr ""
+
+msgid "The endless river"
+msgstr "无尽长河"
+
+msgid "The endless river opens with your first star on Garden brook."
+msgstr "在花园小溪拿到第一颗星，无尽长河就会开放。"
+
+msgid "Reach the river mouth on Garden brook to unlock the endless river."
+msgstr ""
+
+#. placeholders: {name}, {twist}
+msgid "Sails {name}: {twist}."
+msgstr "驶入{name}：{twist}。"
+
+#. placeholders: {open}, {stars_phrase}
+msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
+msgstr "选择溪流，4条中开放{open}条，{stars_phrase}"
+
+msgid ""
+"Pick any open stream to sail and check its stars and best score. Earn stars "
+"to unlock more streams."
+msgstr ""
+
+msgid "Drift"
+msgstr "漂流"
+
+msgid ""
+"Slow water with the whole band playing from the start. No score, and the "
+"banks only nudge you."
+msgstr ""
+
+msgid ""
+"Your stars and best scores on every stream, plus your boats, scraps, "
+"trinkets, ribbons, and challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player."
+msgstr "今日溪流、本周之船和长途：每位玩家的水都一样。"
+
+#. placeholders: {resets}
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player. {resets}"
+msgstr "今日溪流、本周之船和长途：每位玩家的水都一样。{resets}"
+
+#. placeholders: {scraps}
+msgid "Boatyard, {scraps} paper scraps"
+msgstr "船坞，{scraps}张纸片"
+
+msgid "Fold new boats from paper scraps, and choose which one to sail."
+msgstr "用纸片折新船，并选择驾哪一条。"
+
+#. placeholders: {trinkets}, {TRINKETS}
+msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
+msgstr "纪念品架，{TRINKETS}件小物件中有{trinkets}件"
+
+msgid ""
+"Browse every trinket you have fished out of the streams, with a short note "
+"about each."
+msgstr ""
+
+#. placeholders: {name}
+msgid "Clean catch width: {name}"
+msgstr "完美接住宽度：{name}"
+
+msgid ""
+"How close to dead center a catch must be for a clean catch and double "
+"points."
+msgstr "接住时要离正中多近才算完美接住并得双倍分。"
+
+msgid "Gentle streams: off"
+msgstr "平缓溪流：关"
+
+msgid "Gentle streams: on"
+msgstr "平缓溪流：开"
+
+msgid ""
+"Gentle streams: on. Fewer things float down, and the current swings less."
+msgstr "平缓溪流：开。漂下来的东西更少，水流摆动更小。"
+
+msgid "Gentle streams: off."
+msgstr "平缓溪流：关。"
+
+msgid ""
+"When on, every stream and the endless river stay at their easiest. "
+"Challenges are not changed."
+msgstr "开启时，每条溪流和无尽长河都保持最简单。挑战不受影响。"
+
+msgid "Say trinket names: off"
+msgstr "说出小物件名称：关"
+
+msgid "Say trinket names: on"
+msgstr "说出小物件名称：开"
+
+msgid ""
+"When on, a trinket's name is said as you catch it. Off, the results name "
+"them."
+msgstr "开启时，接住小物件时会说出它的名字。关闭时，结算里会说出名字。"
+
+msgid "Banks louder up close: off"
+msgstr "靠近时河岸更响：关"
+
+msgid "Banks louder up close: on"
+msgstr "靠近时河岸更响：开"
+
+msgid ""
+"When on, the lapping at each bank gets louder as you near it. Off, both "
+"banks stay soft."
+msgstr "开启时，你越靠近河岸，那边的拍水声越响。关闭时，两岸都保持轻柔。"
+
+msgid ""
+"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
+"over? Best scores and settings are kept."
+msgstr "清除你的星、船、纸片、绶带和纪念品架，让Little Rapids重新开始？最高分和设置会保留。"
+
+msgid "Yes, start over"
+msgstr "好，重新开始"
+
+msgid "No, keep everything"
+msgstr "不，全部保留"
+
+msgid ""
+"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
+"challenges are kept."
+msgstr "清除你的星、船、纸片、绶带和纪念品架。最高分和挑战会保留。"
 
 msgid "Garden brook"
 msgstr "花园小溪"
@@ -79147,124 +79147,6 @@ msgid "Tide Pools"
 msgstr "Tide Pools"
 
 msgid ""
-"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
-"own home aquarium."
-msgstr ""
-
-msgid "not visited yet"
-msgstr "还没去过"
-
-#. one sentence of a longer line
-msgid "Left and Right choose the shore."
-msgstr "Left和Right选择海岸。"
-
-#. placeholders: {blurb}
-msgid "{blurb} Left and Right choose the shore."
-msgstr "{blurb}Left和Right选择海岸。"
-
-#. placeholders: {unlock_kinds}, {name}
-#. one sentence of a longer line
-msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
-msgstr "采集{unlock_kinds}种不同的生物，就能开放{name}。"
-
-#. placeholders: {unlock_kinds}, {name}
-msgid ""
-"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
-"Right choose the shore."
-msgstr "采集{unlock_kinds}种不同的生物，就能开放{name}。Left和Right选择海岸。"
-
-msgid "1 trip"
-msgstr "1次出行"
-
-#. placeholders: {n}
-msgid "{n} trips"
-msgstr "{n}次出行"
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-msgid ""
-"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
-"in all, from {trips}."
-msgstr "纪录。你的水族箱有{ALL}种中的{kinds}种，共{creatures}只生物，来自{trips}。"
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-#. one sentence of a longer line
-msgid ""
-"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
-"from {trips}."
-msgstr "你的水族箱有{ALL}种中的{kinds}种，共{creatures}只生物，来自{trips}。"
-
-#. placeholders: {unlock_kinds}
-msgid "opens at {unlock_kinds} kinds"
-msgstr "{unlock_kinds}种时开放"
-
-#. one sentence of a longer line
-msgid "Shore scores."
-msgstr "海岸得分。"
-
-#. placeholders: {join}
-msgid "Shore scores. {join}"
-msgstr "海岸得分。{join}"
-
-#. one sentence of a longer line
-msgid "Event scores."
-msgstr "活动得分。"
-
-#. placeholders: {join}
-msgid "Event scores. {join}"
-msgstr "活动得分。{join}"
-
-#. placeholders: {have}
-#. one sentence of a longer line
-msgid "It holds {have} now."
-msgstr "现在有{have}。"
-
-#. placeholders: {sentence_start}, {unlock_kinds}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature."
-msgstr "你的水族箱有{unlock_kinds}种生物时，{sentence_start}就会开放。"
-
-#. placeholders: {sentence_start}, {unlock_kinds}, {have}
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature. It holds {have} now."
-msgstr "你的水族箱有{unlock_kinds}种生物时，{sentence_start}就会开放。现在有{have}。"
-
-msgid "Practice pools"
-msgstr "练习潮池"
-
-msgid ""
-"Three sheltered pools with no tide, ideal for practicing leaning in and "
-"gathering."
-msgstr ""
-
-#. placeholders: {kinds}, {ALL}
-msgid "Your aquarium, {kinds} of {ALL} kinds"
-msgstr "你的水族箱，{ALL}种中的{kinds}种"
-
-msgid ""
-"Walk along your home aquarium and visit every creature you have gathered."
-msgstr ""
-
-msgid ""
-"Review your aquarium tally, your best score at each shore, and your "
-"challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal."
-msgstr "每日、每周和每月的海岸，每个玩家都一样，各有一个目标。"
-
-#. placeholders: {resets}
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal. {resets}"
-msgstr "每日、每周和每月的海岸，每个玩家都一样，各有一个目标。{resets}"
-
-msgid ""
 "Up and Down choose a challenge, Enter reads its goal, Escape goes back. "
 "Every player gets the same shore: a new daily each day, a weekly each "
 "Monday and a monthly event each month."
@@ -80045,6 +79927,124 @@ msgstr ""
 #. one sentence of a longer line
 msgid "{sentence_start2} repeats the last message."
 msgstr "{sentence_start2}重复上一条消息。"
+
+msgid ""
+"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
+"own home aquarium."
+msgstr ""
+
+msgid "not visited yet"
+msgstr "还没去过"
+
+#. one sentence of a longer line
+msgid "Left and Right choose the shore."
+msgstr "Left和Right选择海岸。"
+
+#. placeholders: {blurb}
+msgid "{blurb} Left and Right choose the shore."
+msgstr "{blurb}Left和Right选择海岸。"
+
+#. placeholders: {unlock_kinds}, {name}
+#. one sentence of a longer line
+msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
+msgstr "采集{unlock_kinds}种不同的生物，就能开放{name}。"
+
+#. placeholders: {unlock_kinds}, {name}
+msgid ""
+"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
+"Right choose the shore."
+msgstr "采集{unlock_kinds}种不同的生物，就能开放{name}。Left和Right选择海岸。"
+
+msgid "1 trip"
+msgstr "1次出行"
+
+#. placeholders: {n}
+msgid "{n} trips"
+msgstr "{n}次出行"
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+msgid ""
+"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
+"in all, from {trips}."
+msgstr "纪录。你的水族箱有{ALL}种中的{kinds}种，共{creatures}只生物，来自{trips}。"
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+#. one sentence of a longer line
+msgid ""
+"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
+"from {trips}."
+msgstr "你的水族箱有{ALL}种中的{kinds}种，共{creatures}只生物，来自{trips}。"
+
+#. placeholders: {unlock_kinds}
+msgid "opens at {unlock_kinds} kinds"
+msgstr "{unlock_kinds}种时开放"
+
+#. one sentence of a longer line
+msgid "Shore scores."
+msgstr "海岸得分。"
+
+#. placeholders: {join}
+msgid "Shore scores. {join}"
+msgstr "海岸得分。{join}"
+
+#. one sentence of a longer line
+msgid "Event scores."
+msgstr "活动得分。"
+
+#. placeholders: {join}
+msgid "Event scores. {join}"
+msgstr "活动得分。{join}"
+
+#. placeholders: {have}
+#. one sentence of a longer line
+msgid "It holds {have} now."
+msgstr "现在有{have}。"
+
+#. placeholders: {sentence_start}, {unlock_kinds}
+#. one sentence of a longer line
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature."
+msgstr "你的水族箱有{unlock_kinds}种生物时，{sentence_start}就会开放。"
+
+#. placeholders: {sentence_start}, {unlock_kinds}, {have}
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature. It holds {have} now."
+msgstr "你的水族箱有{unlock_kinds}种生物时，{sentence_start}就会开放。现在有{have}。"
+
+msgid "Practice pools"
+msgstr "练习潮池"
+
+msgid ""
+"Three sheltered pools with no tide, ideal for practicing leaning in and "
+"gathering."
+msgstr ""
+
+#. placeholders: {kinds}, {ALL}
+msgid "Your aquarium, {kinds} of {ALL} kinds"
+msgstr "你的水族箱，{ALL}种中的{kinds}种"
+
+msgid ""
+"Walk along your home aquarium and visit every creature you have gathered."
+msgstr ""
+
+msgid ""
+"Review your aquarium tally, your best score at each shore, and your "
+"challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal."
+msgstr "每日、每周和每月的海岸，每个玩家都一样，各有一个目标。"
+
+#. placeholders: {resets}
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal. {resets}"
+msgstr "每日、每周和每月的海岸，每个玩家都一样，各有一个目标。{resets}"
 
 msgid "crab"
 msgstr ""

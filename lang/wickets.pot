@@ -4166,7 +4166,7 @@ msgstr ""
 msgid "rooftop-garden"
 msgstr ""
 
-#: crates/wickets/src/soundtrack.rs games/little-rapids/src/lib.rs
+#: crates/wickets/src/soundtrack.rs games/little-rapids/src/public.rs
 msgid "little-rapids"
 msgstr ""
 
@@ -4270,7 +4270,7 @@ msgstr ""
 msgid "the-echo"
 msgstr ""
 
-#: crates/wickets/src/soundtrack.rs games/tide-pools/src/lib.rs games/tide-pools/src/sound.rs
+#: crates/wickets/src/soundtrack.rs games/tide-pools/src/public.rs games/tide-pools/src/sound.rs
 msgid "tide-pools"
 msgstr ""
 
@@ -45165,115 +45165,6 @@ msgstr ""
 msgid "Opening the Lamplighter challenge."
 msgstr ""
 
-#: games/lamplighter/src/lib.rs
-msgid "lamplighter"
-msgstr ""
-
-#: games/lamplighter/src/lib.rs games/lamplighter/src/tutorial.rs lang/names.txt
-msgid "Lamplighter"
-msgstr ""
-
-#: games/lamplighter/src/lib.rs
-msgid ""
-"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
-"walls before it burns down."
-msgstr ""
-
-#. placeholders: {b}
-#: games/lamplighter/src/lib.rs games/the-echo/src/public.rs
-msgid "best score {b}"
-msgstr ""
-
-#. placeholders: {time_words}
-#: games/lamplighter/src/lib.rs
-msgid "fastest hall {time_words}"
-msgstr ""
-
-#: games/lamplighter/src/lib.rs
-msgid "no hall lit yet"
-msgstr ""
-
-#: games/lamplighter/src/lib.rs
-msgid "1 evening round"
-msgstr ""
-
-#. placeholders: {n}
-#: games/lamplighter/src/lib.rs
-msgid "{n} evening rounds"
-msgstr ""
-
-#: games/lamplighter/src/lib.rs
-msgid "1 practice hall"
-msgstr ""
-
-#. placeholders: {n}
-#: games/lamplighter/src/lib.rs
-msgid "{n} practice halls"
-msgstr ""
-
-#. placeholders: {best}, {fastest}
-#. one sentence of a longer line
-#: games/lamplighter/src/lib.rs
-msgid "Evening round: {best}, {fastest}."
-msgstr ""
-
-#. placeholders: {best}, {fastest}
-#: games/lamplighter/src/lib.rs
-msgid "Records. Evening round: {best}, {fastest}."
-msgstr ""
-
-#. placeholders: {rounds}, {practice}, {lamps_words}
-#: games/lamplighter/src/lib.rs
-msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
-msgstr ""
-
-#. placeholders: {PLAY}, {b}
-#: games/lamplighter/src/lib.rs
-msgid "{PLAY}, evening round, best {b}"
-msgstr ""
-
-#. placeholders: {PLAY}
-#: games/lamplighter/src/lib.rs
-msgid "{PLAY}, evening round"
-msgstr ""
-
-#. placeholders: {length}, {lamps_words}, {time_words}
-#: games/lamplighter/src/lib.rs
-msgid ""
-"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
-"burns for {time_words}."
-msgstr ""
-
-#: games/lamplighter/src/lib.rs games/lamplighter/src/play.rs
-msgid "Practice hall"
-msgstr ""
-
-#: games/lamplighter/src/lib.rs
-msgid "A short hall with no taper and no score so you can learn the ropes."
-msgstr ""
-
-#: games/lamplighter/src/lib.rs
-msgid ""
-"Your best score, fastest hall, lamps lit, and your challenge results."
-msgstr ""
-
-#: games/lamplighter/src/lib.rs
-msgid "Play the sounds you need in the hall."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/lamplighter/src/lib.rs
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/lamplighter/src/lib.rs
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player. "
-"{resets}"
-msgstr ""
-
 #: games/lamplighter/src/play.rs
 msgid "lit"
 msgstr ""
@@ -45288,6 +45179,10 @@ msgstr ""
 
 #: games/lamplighter/src/play.rs
 msgid "Evening round"
+msgstr ""
+
+#: games/lamplighter/src/play.rs games/lamplighter/src/public.rs
+msgid "Practice hall"
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -45636,6 +45531,111 @@ msgstr ""
 
 #: games/lamplighter/src/progress.rs games/liberty-lights/src/results.rs
 msgid "round"
+msgstr ""
+
+#: games/lamplighter/src/public.rs
+msgid "lamplighter"
+msgstr ""
+
+#: games/lamplighter/src/public.rs games/lamplighter/src/tutorial.rs lang/names.txt
+msgid "Lamplighter"
+msgstr ""
+
+#: games/lamplighter/src/public.rs
+msgid ""
+"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
+"walls before it burns down."
+msgstr ""
+
+#. placeholders: {b}
+#: games/lamplighter/src/public.rs games/the-echo/src/public.rs
+msgid "best score {b}"
+msgstr ""
+
+#. placeholders: {time_words}
+#: games/lamplighter/src/public.rs
+msgid "fastest hall {time_words}"
+msgstr ""
+
+#: games/lamplighter/src/public.rs
+msgid "no hall lit yet"
+msgstr ""
+
+#: games/lamplighter/src/public.rs
+msgid "1 evening round"
+msgstr ""
+
+#. placeholders: {n}
+#: games/lamplighter/src/public.rs
+msgid "{n} evening rounds"
+msgstr ""
+
+#: games/lamplighter/src/public.rs
+msgid "1 practice hall"
+msgstr ""
+
+#. placeholders: {n}
+#: games/lamplighter/src/public.rs
+msgid "{n} practice halls"
+msgstr ""
+
+#. placeholders: {best}, {fastest}
+#. one sentence of a longer line
+#: games/lamplighter/src/public.rs
+msgid "Evening round: {best}, {fastest}."
+msgstr ""
+
+#. placeholders: {best}, {fastest}
+#: games/lamplighter/src/public.rs
+msgid "Records. Evening round: {best}, {fastest}."
+msgstr ""
+
+#. placeholders: {rounds}, {practice}, {lamps_words}
+#: games/lamplighter/src/public.rs
+msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
+msgstr ""
+
+#. placeholders: {PLAY}, {b}
+#: games/lamplighter/src/public.rs
+msgid "{PLAY}, evening round, best {b}"
+msgstr ""
+
+#. placeholders: {PLAY}
+#: games/lamplighter/src/public.rs
+msgid "{PLAY}, evening round"
+msgstr ""
+
+#. placeholders: {length}, {lamps_words}, {time_words}
+#: games/lamplighter/src/public.rs
+msgid ""
+"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
+"burns for {time_words}."
+msgstr ""
+
+#: games/lamplighter/src/public.rs
+msgid "A short hall with no taper and no score so you can learn the ropes."
+msgstr ""
+
+#: games/lamplighter/src/public.rs
+msgid ""
+"Your best score, fastest hall, lamps lit, and your challenge results."
+msgstr ""
+
+#: games/lamplighter/src/public.rs
+msgid "Play the sounds you need in the hall."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/lamplighter/src/public.rs
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/lamplighter/src/public.rs
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player. "
+"{resets}"
 msgstr ""
 
 #: games/lamplighter/src/rules.rs
@@ -50581,7 +50581,7 @@ msgid ""
 "wherever they are. Off, only the work where you stand."
 msgstr ""
 
-#: games/larkfield/src/lib.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
+#: games/larkfield/src/lib.rs games/little-rapids/src/public.rs games/snowfall-skate/src/public.rs
 msgid "Start over"
 msgstr ""
 
@@ -50591,7 +50591,7 @@ msgid ""
 "shelf go. Settings and challenge results are kept."
 msgstr ""
 
-#: games/larkfield/src/lib.rs games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
+#: games/larkfield/src/lib.rs games/little-rapids/src/public.rs games/snowfall-skate/src/public.rs
 msgid "Started over"
 msgstr ""
 
@@ -57828,7 +57828,7 @@ msgid ""
 "the river mouth."
 msgstr ""
 
-#: games/little-rapids/src/challenge.rs games/little-rapids/src/lib.rs games/little-rapids/src/soundtrack.rs games/little-rapids/src/tutorial.rs lang/names.txt
+#: games/little-rapids/src/challenge.rs games/little-rapids/src/public.rs games/little-rapids/src/soundtrack.rs games/little-rapids/src/tutorial.rs lang/names.txt
 msgid "Little Rapids"
 msgstr ""
 
@@ -57860,248 +57860,6 @@ msgstr ""
 
 #: games/little-rapids/src/events.rs
 msgid "Lantern float today."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
-"trinkets on the beat."
-msgstr ""
-
-#. placeholders: {name}
-#: games/little-rapids/src/lib.rs
-msgid "{name}: locked."
-msgstr ""
-
-#. placeholders: {m}
-#: games/little-rapids/src/lib.rs
-msgid "The endless river: {m} meters at best."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "The endless river: not sailed yet."
-msgstr ""
-
-#. placeholders: {stars_phrase}, {join}, {endless}
-#: games/little-rapids/src/lib.rs
-msgid "Records. {stars_phrase} in all. {join} {endless}"
-msgstr ""
-
-#. placeholders: {stars_phrase}
-#. one sentence of a longer line
-#: games/little-rapids/src/lib.rs
-msgid "{stars_phrase} in all."
-msgstr ""
-
-#. placeholders: {scraps}
-#. one sentence of a longer line
-#: games/little-rapids/src/lib.rs
-msgid "Paper scraps: {scraps}."
-msgstr ""
-
-#. placeholders: {ribbons}, {RIBBONS}
-#. one sentence of a longer line
-#: games/little-rapids/src/lib.rs
-msgid "Ribbons: {ribbons} of {RIBBONS}."
-msgstr ""
-
-#. placeholders: {trinkets}, {TRINKETS}
-#. one sentence of a longer line
-#: games/little-rapids/src/lib.rs
-msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
-msgstr ""
-
-#. placeholders: {boats}
-#. one sentence of a longer line
-#: games/little-rapids/src/lib.rs
-msgid "Your boats: {boats} of 3."
-msgstr ""
-
-#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
-"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
-msgstr ""
-
-#. placeholders: {m}
-#: games/little-rapids/src/lib.rs
-msgid "best {m} meters"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "not sailed yet"
-msgstr ""
-
-#. placeholders: {best}
-#: games/little-rapids/src/lib.rs
-msgid "The endless river, {best}"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"An endless river stitched from every stream you have opened, growing busier "
-"as you go. Five bumps sink the boat."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs games/little-rapids/src/rules.rs games/little-rapids/help.md
-msgid "The endless river"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "The endless river opens with your first star on Garden brook."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Reach the river mouth on Garden brook to unlock the endless river."
-msgstr ""
-
-#. placeholders: {name}, {twist}
-#: games/little-rapids/src/lib.rs
-msgid "Sails {name}: {twist}."
-msgstr ""
-
-#. placeholders: {open}, {stars_phrase}
-#: games/little-rapids/src/lib.rs
-msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Pick any open stream to sail and check its stars and best score. Earn stars "
-"to unlock more streams."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs games/little-rapids/src/rules.rs games/snowfall-skate/src/rules.rs games/little-rapids/help.md
-msgid "Drift"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Slow water with the whole band playing from the start. No score, and the "
-"banks only nudge you."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Your stars and best scores on every stream, plus your boats, scraps, "
-"trinkets, ribbons, and challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player. {resets}"
-msgstr ""
-
-#. placeholders: {scraps}
-#: games/little-rapids/src/lib.rs
-msgid "Boatyard, {scraps} paper scraps"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Fold new boats from paper scraps, and choose which one to sail."
-msgstr ""
-
-#. placeholders: {trinkets}, {TRINKETS}
-#: games/little-rapids/src/lib.rs
-msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Browse every trinket you have fished out of the streams, with a short note "
-"about each."
-msgstr ""
-
-#. placeholders: {name}
-#: games/little-rapids/src/lib.rs
-msgid "Clean catch width: {name}"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"How close to dead center a catch must be for a clean catch and double "
-"points."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Gentle streams: off"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Gentle streams: on"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Gentle streams: on. Fewer things float down, and the current swings less."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Gentle streams: off."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"When on, every stream and the endless river stay at their easiest. "
-"Challenges are not changed."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Say trinket names: off"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Say trinket names: on"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"When on, a trinket's name is said as you catch it. Off, the results name "
-"them."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Banks louder up close: off"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid "Banks louder up close: on"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"When on, the lapping at each bank gets louder as you near it. Off, both "
-"banks stay soft."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
-"over? Best scores and settings are kept."
-msgstr ""
-
-#: games/little-rapids/src/lib.rs games/rooftop-garden/src/public.rs games/snowfall-skate/src/public.rs
-msgid "Yes, start over"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs games/snowfall-skate/src/public.rs
-msgid "No, keep everything"
-msgstr ""
-
-#: games/little-rapids/src/lib.rs
-msgid ""
-"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
-"challenges are kept."
 msgstr ""
 
 #: games/little-rapids/src/menus.rs
@@ -58480,6 +58238,248 @@ msgstr ""
 
 #: games/little-rapids/src/progress.rs
 msgid "Bump no ducks in one run"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
+"trinkets on the beat."
+msgstr ""
+
+#. placeholders: {name}
+#: games/little-rapids/src/public.rs
+msgid "{name}: locked."
+msgstr ""
+
+#. placeholders: {m}
+#: games/little-rapids/src/public.rs
+msgid "The endless river: {m} meters at best."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "The endless river: not sailed yet."
+msgstr ""
+
+#. placeholders: {stars_phrase}, {join}, {endless}
+#: games/little-rapids/src/public.rs
+msgid "Records. {stars_phrase} in all. {join} {endless}"
+msgstr ""
+
+#. placeholders: {stars_phrase}
+#. one sentence of a longer line
+#: games/little-rapids/src/public.rs
+msgid "{stars_phrase} in all."
+msgstr ""
+
+#. placeholders: {scraps}
+#. one sentence of a longer line
+#: games/little-rapids/src/public.rs
+msgid "Paper scraps: {scraps}."
+msgstr ""
+
+#. placeholders: {ribbons}, {RIBBONS}
+#. one sentence of a longer line
+#: games/little-rapids/src/public.rs
+msgid "Ribbons: {ribbons} of {RIBBONS}."
+msgstr ""
+
+#. placeholders: {trinkets}, {TRINKETS}
+#. one sentence of a longer line
+#: games/little-rapids/src/public.rs
+msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
+msgstr ""
+
+#. placeholders: {boats}
+#. one sentence of a longer line
+#: games/little-rapids/src/public.rs
+msgid "Your boats: {boats} of 3."
+msgstr ""
+
+#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
+#: games/little-rapids/src/public.rs
+msgid ""
+"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
+"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
+msgstr ""
+
+#. placeholders: {m}
+#: games/little-rapids/src/public.rs
+msgid "best {m} meters"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "not sailed yet"
+msgstr ""
+
+#. placeholders: {best}
+#: games/little-rapids/src/public.rs
+msgid "The endless river, {best}"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"An endless river stitched from every stream you have opened, growing busier "
+"as you go. Five bumps sink the boat."
+msgstr ""
+
+#: games/little-rapids/src/public.rs games/little-rapids/src/rules.rs games/little-rapids/help.md
+msgid "The endless river"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "The endless river opens with your first star on Garden brook."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Reach the river mouth on Garden brook to unlock the endless river."
+msgstr ""
+
+#. placeholders: {name}, {twist}
+#: games/little-rapids/src/public.rs
+msgid "Sails {name}: {twist}."
+msgstr ""
+
+#. placeholders: {open}, {stars_phrase}
+#: games/little-rapids/src/public.rs
+msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"Pick any open stream to sail and check its stars and best score. Earn stars "
+"to unlock more streams."
+msgstr ""
+
+#: games/little-rapids/src/public.rs games/little-rapids/src/rules.rs games/snowfall-skate/src/rules.rs games/little-rapids/help.md
+msgid "Drift"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"Slow water with the whole band playing from the start. No score, and the "
+"banks only nudge you."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"Your stars and best scores on every stream, plus your boats, scraps, "
+"trinkets, ribbons, and challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/little-rapids/src/public.rs
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/little-rapids/src/public.rs
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player. {resets}"
+msgstr ""
+
+#. placeholders: {scraps}
+#: games/little-rapids/src/public.rs
+msgid "Boatyard, {scraps} paper scraps"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Fold new boats from paper scraps, and choose which one to sail."
+msgstr ""
+
+#. placeholders: {trinkets}, {TRINKETS}
+#: games/little-rapids/src/public.rs
+msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"Browse every trinket you have fished out of the streams, with a short note "
+"about each."
+msgstr ""
+
+#. placeholders: {name}
+#: games/little-rapids/src/public.rs
+msgid "Clean catch width: {name}"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"How close to dead center a catch must be for a clean catch and double "
+"points."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Gentle streams: off"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Gentle streams: on"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"Gentle streams: on. Fewer things float down, and the current swings less."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Gentle streams: off."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"When on, every stream and the endless river stay at their easiest. "
+"Challenges are not changed."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Say trinket names: off"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Say trinket names: on"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"When on, a trinket's name is said as you catch it. Off, the results name "
+"them."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Banks louder up close: off"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid "Banks louder up close: on"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"When on, the lapping at each bank gets louder as you near it. Off, both "
+"banks stay soft."
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
+"over? Best scores and settings are kept."
+msgstr ""
+
+#: games/little-rapids/src/public.rs games/rooftop-garden/src/public.rs games/snowfall-skate/src/public.rs
+msgid "Yes, start over"
+msgstr ""
+
+#: games/little-rapids/src/public.rs games/snowfall-skate/src/public.rs
+msgid "No, keep everything"
+msgstr ""
+
+#: games/little-rapids/src/public.rs
+msgid ""
+"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
+"challenges are kept."
 msgstr ""
 
 #: games/little-rapids/src/rules.rs
@@ -98526,151 +98526,8 @@ msgid ""
 "moon.{left}"
 msgstr ""
 
-#: games/tide-pools/src/lib.rs games/tide-pools/src/menus.rs games/tide-pools/src/tutorial.rs lang/names.txt
+#: games/tide-pools/src/menus.rs games/tide-pools/src/public.rs games/tide-pools/src/tutorial.rs lang/names.txt
 msgid "Tide Pools"
-msgstr ""
-
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
-"own home aquarium."
-msgstr ""
-
-#: games/tide-pools/src/lib.rs
-msgid "not visited yet"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/tide-pools/src/lib.rs
-msgid "Left and Right choose the shore."
-msgstr ""
-
-#. placeholders: {blurb}
-#: games/tide-pools/src/lib.rs
-msgid "{blurb} Left and Right choose the shore."
-msgstr ""
-
-#. placeholders: {unlock_kinds}, {name}
-#. one sentence of a longer line
-#: games/tide-pools/src/lib.rs
-msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
-msgstr ""
-
-#. placeholders: {unlock_kinds}, {name}
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
-"Right choose the shore."
-msgstr ""
-
-#: games/tide-pools/src/lib.rs
-msgid "1 trip"
-msgstr ""
-
-#. placeholders: {n}
-#: games/tide-pools/src/lib.rs
-msgid "{n} trips"
-msgstr ""
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
-"in all, from {trips}."
-msgstr ""
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-#. one sentence of a longer line
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
-"from {trips}."
-msgstr ""
-
-#. placeholders: {unlock_kinds}
-#: games/tide-pools/src/lib.rs
-msgid "opens at {unlock_kinds} kinds"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/tide-pools/src/lib.rs
-msgid "Shore scores."
-msgstr ""
-
-#. placeholders: {join}
-#: games/tide-pools/src/lib.rs
-msgid "Shore scores. {join}"
-msgstr ""
-
-#. one sentence of a longer line
-#: games/tide-pools/src/lib.rs
-msgid "Event scores."
-msgstr ""
-
-#. placeholders: {join}
-#: games/tide-pools/src/lib.rs
-msgid "Event scores. {join}"
-msgstr ""
-
-#. placeholders: {have}
-#. one sentence of a longer line
-#: games/tide-pools/src/lib.rs
-msgid "It holds {have} now."
-msgstr ""
-
-#. placeholders: {sentence_start}, {unlock_kinds}
-#. one sentence of a longer line
-#: games/tide-pools/src/lib.rs
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature."
-msgstr ""
-
-#. placeholders: {sentence_start}, {unlock_kinds}, {have}
-#: games/tide-pools/src/lib.rs
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature. It holds {have} now."
-msgstr ""
-
-#: games/tide-pools/src/lib.rs games/tide-pools/help.md
-msgid "Practice pools"
-msgstr ""
-
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Three sheltered pools with no tide, ideal for practicing leaning in and "
-"gathering."
-msgstr ""
-
-#. placeholders: {kinds}, {ALL}
-#: games/tide-pools/src/lib.rs
-msgid "Your aquarium, {kinds} of {ALL} kinds"
-msgstr ""
-
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Walk along your home aquarium and visit every creature you have gathered."
-msgstr ""
-
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Review your aquarium tally, your best score at each shore, and your "
-"challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal."
-msgstr ""
-
-#. placeholders: {resets}
-#: games/tide-pools/src/lib.rs
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal. {resets}"
 msgstr ""
 
 #: games/tide-pools/src/menus.rs
@@ -99638,6 +99495,149 @@ msgstr ""
 #. one sentence of a longer line
 #: games/tide-pools/src/outing.rs
 msgid "{sentence_start2} repeats the last message."
+msgstr ""
+
+#: games/tide-pools/src/public.rs
+msgid ""
+"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
+"own home aquarium."
+msgstr ""
+
+#: games/tide-pools/src/public.rs
+msgid "not visited yet"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/tide-pools/src/public.rs
+msgid "Left and Right choose the shore."
+msgstr ""
+
+#. placeholders: {blurb}
+#: games/tide-pools/src/public.rs
+msgid "{blurb} Left and Right choose the shore."
+msgstr ""
+
+#. placeholders: {unlock_kinds}, {name}
+#. one sentence of a longer line
+#: games/tide-pools/src/public.rs
+msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
+msgstr ""
+
+#. placeholders: {unlock_kinds}, {name}
+#: games/tide-pools/src/public.rs
+msgid ""
+"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
+"Right choose the shore."
+msgstr ""
+
+#: games/tide-pools/src/public.rs
+msgid "1 trip"
+msgstr ""
+
+#. placeholders: {n}
+#: games/tide-pools/src/public.rs
+msgid "{n} trips"
+msgstr ""
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+#: games/tide-pools/src/public.rs
+msgid ""
+"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
+"in all, from {trips}."
+msgstr ""
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+#. one sentence of a longer line
+#: games/tide-pools/src/public.rs
+msgid ""
+"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
+"from {trips}."
+msgstr ""
+
+#. placeholders: {unlock_kinds}
+#: games/tide-pools/src/public.rs
+msgid "opens at {unlock_kinds} kinds"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/tide-pools/src/public.rs
+msgid "Shore scores."
+msgstr ""
+
+#. placeholders: {join}
+#: games/tide-pools/src/public.rs
+msgid "Shore scores. {join}"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/tide-pools/src/public.rs
+msgid "Event scores."
+msgstr ""
+
+#. placeholders: {join}
+#: games/tide-pools/src/public.rs
+msgid "Event scores. {join}"
+msgstr ""
+
+#. placeholders: {have}
+#. one sentence of a longer line
+#: games/tide-pools/src/public.rs
+msgid "It holds {have} now."
+msgstr ""
+
+#. placeholders: {sentence_start}, {unlock_kinds}
+#. one sentence of a longer line
+#: games/tide-pools/src/public.rs
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature."
+msgstr ""
+
+#. placeholders: {sentence_start}, {unlock_kinds}, {have}
+#: games/tide-pools/src/public.rs
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature. It holds {have} now."
+msgstr ""
+
+#: games/tide-pools/src/public.rs games/tide-pools/help.md
+msgid "Practice pools"
+msgstr ""
+
+#: games/tide-pools/src/public.rs
+msgid ""
+"Three sheltered pools with no tide, ideal for practicing leaning in and "
+"gathering."
+msgstr ""
+
+#. placeholders: {kinds}, {ALL}
+#: games/tide-pools/src/public.rs
+msgid "Your aquarium, {kinds} of {ALL} kinds"
+msgstr ""
+
+#: games/tide-pools/src/public.rs
+msgid ""
+"Walk along your home aquarium and visit every creature you have gathered."
+msgstr ""
+
+#: games/tide-pools/src/public.rs
+msgid ""
+"Review your aquarium tally, your best score at each shore, and your "
+"challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/tide-pools/src/public.rs
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal."
+msgstr ""
+
+#. placeholders: {resets}
+#: games/tide-pools/src/public.rs
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal. {resets}"
 msgstr ""
 
 #: games/tide-pools/src/rules.rs

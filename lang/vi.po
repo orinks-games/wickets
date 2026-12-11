@@ -37144,99 +37144,6 @@ msgstr "Thắp hết bằng que mồi đầu tiên để được thưởng."
 msgid "Opening the Lamplighter challenge."
 msgstr "Đang mở thử thách Lamplighter."
 
-msgid "lamplighter"
-msgstr ""
-
-msgid "Lamplighter"
-msgstr "Lamplighter"
-
-msgid ""
-"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
-"walls before it burns down."
-msgstr ""
-
-#. placeholders: {b}
-msgid "best score {b}"
-msgstr "điểm cao nhất {b}"
-
-#. placeholders: {time_words}
-msgid "fastest hall {time_words}"
-msgstr "hành lang nhanh nhất {time_words}"
-
-msgid "no hall lit yet"
-msgstr "chưa thắp hành lang nào"
-
-msgid "1 evening round"
-msgstr "1 lượt buổi tối"
-
-#. placeholders: {n}
-msgid "{n} evening rounds"
-msgstr "{n} lượt buổi tối"
-
-msgid "1 practice hall"
-msgstr "1 hành lang luyện tập"
-
-#. placeholders: {n}
-msgid "{n} practice halls"
-msgstr "{n} hành lang luyện tập"
-
-#. placeholders: {best}, {fastest}
-#. one sentence of a longer line
-msgid "Evening round: {best}, {fastest}."
-msgstr "Lượt buổi tối: {best}, {fastest}."
-
-#. placeholders: {best}, {fastest}
-msgid "Records. Evening round: {best}, {fastest}."
-msgstr "Thành tích. Lượt buổi tối: {best}, {fastest}."
-
-#. placeholders: {rounds}, {practice}, {lamps_words}
-msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
-msgstr "Đã thắp đến giờ: {rounds}, {practice}, và tổng cộng {lamps_words}."
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening round, best {b}"
-msgstr "{PLAY}, lượt buổi tối, kỷ lục {b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening round"
-msgstr "{PLAY}, lượt buổi tối"
-
-#. placeholders: {length}, {lamps_words}, {time_words}
-msgid ""
-"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
-"burns for {time_words}."
-msgstr ""
-
-msgid "Practice hall"
-msgstr "Hành lang luyện tập"
-
-msgid "A short hall with no taper and no score so you can learn the ropes."
-msgstr ""
-
-msgid ""
-"Your best score, fastest hall, lamps lit, and your challenge results."
-msgstr ""
-"Điểm cao nhất, hành lang nhanh nhất, số đèn đã thắp và kết quả thử thách "
-"của bạn."
-
-msgid "Play the sounds you need in the hall."
-msgstr "Phát các âm thanh bạn cần trong hành lang."
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player."
-msgstr ""
-"Một hành lang mỗi ngày, mỗi tuần và mỗi tháng, cùng các ngọn đèn cho mọi "
-"người chơi."
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player. "
-"{resets}"
-msgstr ""
-"Một hành lang mỗi ngày, mỗi tuần và mỗi tháng, cùng các ngọn đèn cho mọi "
-"người chơi. {resets}"
-
 msgid "lit"
 msgstr ""
 
@@ -37248,6 +37155,9 @@ msgstr ""
 
 msgid "Evening round"
 msgstr "Lượt buổi tối"
+
+msgid "Practice hall"
+msgstr "Hành lang luyện tập"
 
 #. placeholders: {sentence_start}
 msgid "{sentence_start} lights your taper and starts the clock."
@@ -37535,6 +37445,96 @@ msgstr "Rời từ menu tạm dừng thì hành lang không được tính."
 
 msgid "round"
 msgstr ""
+
+msgid "lamplighter"
+msgstr ""
+
+msgid "Lamplighter"
+msgstr "Lamplighter"
+
+msgid ""
+"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
+"walls before it burns down."
+msgstr ""
+
+#. placeholders: {b}
+msgid "best score {b}"
+msgstr "điểm cao nhất {b}"
+
+#. placeholders: {time_words}
+msgid "fastest hall {time_words}"
+msgstr "hành lang nhanh nhất {time_words}"
+
+msgid "no hall lit yet"
+msgstr "chưa thắp hành lang nào"
+
+msgid "1 evening round"
+msgstr "1 lượt buổi tối"
+
+#. placeholders: {n}
+msgid "{n} evening rounds"
+msgstr "{n} lượt buổi tối"
+
+msgid "1 practice hall"
+msgstr "1 hành lang luyện tập"
+
+#. placeholders: {n}
+msgid "{n} practice halls"
+msgstr "{n} hành lang luyện tập"
+
+#. placeholders: {best}, {fastest}
+#. one sentence of a longer line
+msgid "Evening round: {best}, {fastest}."
+msgstr "Lượt buổi tối: {best}, {fastest}."
+
+#. placeholders: {best}, {fastest}
+msgid "Records. Evening round: {best}, {fastest}."
+msgstr "Thành tích. Lượt buổi tối: {best}, {fastest}."
+
+#. placeholders: {rounds}, {practice}, {lamps_words}
+msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
+msgstr "Đã thắp đến giờ: {rounds}, {practice}, và tổng cộng {lamps_words}."
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening round, best {b}"
+msgstr "{PLAY}, lượt buổi tối, kỷ lục {b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening round"
+msgstr "{PLAY}, lượt buổi tối"
+
+#. placeholders: {length}, {lamps_words}, {time_words}
+msgid ""
+"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
+"burns for {time_words}."
+msgstr ""
+
+msgid "A short hall with no taper and no score so you can learn the ropes."
+msgstr ""
+
+msgid ""
+"Your best score, fastest hall, lamps lit, and your challenge results."
+msgstr ""
+"Điểm cao nhất, hành lang nhanh nhất, số đèn đã thắp và kết quả thử thách "
+"của bạn."
+
+msgid "Play the sounds you need in the hall."
+msgstr "Phát các âm thanh bạn cần trong hành lang."
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player."
+msgstr ""
+"Một hành lang mỗi ngày, mỗi tuần và mỗi tháng, cùng các ngọn đèn cho mọi "
+"người chơi."
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player. "
+"{resets}"
+msgstr ""
+"Một hành lang mỗi ngày, mỗi tuần và mỗi tháng, cùng các ngọn đèn cho mọi "
+"người chơi. {resets}"
 
 msgid "1 lamp"
 msgstr "1 ngọn đèn"
@@ -47651,218 +47651,6 @@ msgstr "Hôm nay có Diễu hành vịt."
 msgid "Lantern float today."
 msgstr "Hôm nay có Thả đèn lồng."
 
-msgid ""
-"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
-"trinkets on the beat."
-msgstr ""
-
-#. placeholders: {name}
-msgid "{name}: locked."
-msgstr "{name}: đã khóa."
-
-#. placeholders: {m}
-msgid "The endless river: {m} meters at best."
-msgstr "Dòng sông bất tận: kỷ lục {m} mét."
-
-msgid "The endless river: not sailed yet."
-msgstr "Dòng sông bất tận: chưa đi."
-
-#. placeholders: {stars_phrase}, {join}, {endless}
-msgid "Records. {stars_phrase} in all. {join} {endless}"
-msgstr "Thành tích. Tổng cộng {stars_phrase}. {join} {endless}"
-
-#. placeholders: {stars_phrase}
-#. one sentence of a longer line
-msgid "{stars_phrase} in all."
-msgstr "Tổng cộng {stars_phrase}."
-
-#. placeholders: {scraps}
-#. one sentence of a longer line
-msgid "Paper scraps: {scraps}."
-msgstr "Mẩu giấy: {scraps}."
-
-#. placeholders: {ribbons}, {RIBBONS}
-#. one sentence of a longer line
-msgid "Ribbons: {ribbons} of {RIBBONS}."
-msgstr "Ruy băng: {ribbons} trên {RIBBONS}."
-
-#. placeholders: {trinkets}, {TRINKETS}
-#. one sentence of a longer line
-msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
-msgstr "Món đồ nhỏ trên kệ: {trinkets} trên {TRINKETS}."
-
-#. placeholders: {boats}
-#. one sentence of a longer line
-msgid "Your boats: {boats} of 3."
-msgstr "Thuyền của bạn: {boats} trên 3."
-
-#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
-msgid ""
-"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
-"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
-msgstr ""
-"Thuyền của bạn: {boats} trên 3. Mẩu giấy: {scraps}. Món đồ nhỏ trên kệ: "
-"{trinkets} trên {TRINKETS}. Ruy băng: {ribbons} trên {RIBBONS}."
-
-#. placeholders: {m}
-msgid "best {m} meters"
-msgstr "kỷ lục {m} mét"
-
-msgid "not sailed yet"
-msgstr "chưa đi"
-
-#. placeholders: {best}
-msgid "The endless river, {best}"
-msgstr "Dòng sông bất tận, {best}"
-
-msgid ""
-"An endless river stitched from every stream you have opened, growing busier "
-"as you go. Five bumps sink the boat."
-msgstr ""
-
-msgid "The endless river"
-msgstr "Dòng sông bất tận"
-
-msgid "The endless river opens with your first star on Garden brook."
-msgstr "Dòng sông bất tận mở khi bạn có sao đầu tiên ở Suối vườn."
-
-msgid "Reach the river mouth on Garden brook to unlock the endless river."
-msgstr ""
-
-#. placeholders: {name}, {twist}
-msgid "Sails {name}: {twist}."
-msgstr "Đi {name}: {twist}."
-
-#. placeholders: {open}, {stars_phrase}
-msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
-msgstr "Chọn dòng suối, mở {open} trên 4, {stars_phrase}"
-
-msgid ""
-"Pick any open stream to sail and check its stars and best score. Earn stars "
-"to unlock more streams."
-msgstr ""
-
-msgid "Drift"
-msgstr "Trôi"
-
-msgid ""
-"Slow water with the whole band playing from the start. No score, and the "
-"banks only nudge you."
-msgstr ""
-
-msgid ""
-"Your stars and best scores on every stream, plus your boats, scraps, "
-"trinkets, ribbons, and challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player."
-msgstr ""
-"Dòng suối hôm nay, thuyền của tuần và chặng dài: cùng một dòng nước cho mọi "
-"người chơi."
-
-#. placeholders: {resets}
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player. {resets}"
-msgstr ""
-"Dòng suối hôm nay, thuyền của tuần và chặng dài: cùng một dòng nước cho mọi "
-"người chơi. {resets}"
-
-#. placeholders: {scraps}
-msgid "Boatyard, {scraps} paper scraps"
-msgstr "Xưởng thuyền, {scraps} mẩu giấy"
-
-msgid "Fold new boats from paper scraps, and choose which one to sail."
-msgstr "Gấp thuyền mới từ mẩu giấy, và chọn chiếc để đi."
-
-#. placeholders: {trinkets}, {TRINKETS}
-msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
-msgstr "Kệ kỷ vật, {trinkets} trên {TRINKETS} món đồ nhỏ"
-
-msgid ""
-"Browse every trinket you have fished out of the streams, with a short note "
-"about each."
-msgstr ""
-
-#. placeholders: {name}
-msgid "Clean catch width: {name}"
-msgstr "Độ rộng bắt gọn: {name}"
-
-msgid ""
-"How close to dead center a catch must be for a clean catch and double "
-"points."
-msgstr ""
-"Phải bắt sát chính giữa tới đâu thì mới là bắt gọn và được gấp đôi điểm."
-
-msgid "Gentle streams: off"
-msgstr "Suối hiền: tắt"
-
-msgid "Gentle streams: on"
-msgstr "Suối hiền: bật"
-
-msgid ""
-"Gentle streams: on. Fewer things float down, and the current swings less."
-msgstr "Suối hiền: bật. Ít thứ trôi xuống hơn, và dòng chảy ít lượn hơn."
-
-msgid "Gentle streams: off."
-msgstr "Suối hiền: tắt."
-
-msgid ""
-"When on, every stream and the endless river stay at their easiest. "
-"Challenges are not changed."
-msgstr ""
-"Khi bật, mọi dòng suối và dòng sông bất tận giữ ở mức dễ nhất. Thử thách "
-"không đổi."
-
-msgid "Say trinket names: off"
-msgstr "Đọc tên món đồ nhỏ: tắt"
-
-msgid "Say trinket names: on"
-msgstr "Đọc tên món đồ nhỏ: bật"
-
-msgid ""
-"When on, a trinket's name is said as you catch it. Off, the results name "
-"them."
-msgstr ""
-"Khi bật, tên món đồ nhỏ được đọc khi bạn bắt được. Khi tắt, phần kết quả "
-"đọc tên chúng."
-
-msgid "Banks louder up close: off"
-msgstr "Bờ to hơn khi gần: tắt"
-
-msgid "Banks louder up close: on"
-msgstr "Bờ to hơn khi gần: bật"
-
-msgid ""
-"When on, the lapping at each bank gets louder as you near it. Off, both "
-"banks stay soft."
-msgstr ""
-"Khi bật, tiếng nước vỗ ở mỗi bờ to dần khi bạn tới gần. Khi tắt, cả hai bờ "
-"vẫn nhỏ."
-
-msgid ""
-"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
-"over? Best scores and settings are kept."
-msgstr ""
-"Xóa sao, thuyền, mẩu giấy, ruy băng và kệ, rồi chơi lại Little Rapids từ "
-"đầu? Kỷ lục và cài đặt được giữ lại."
-
-msgid "Yes, start over"
-msgstr "Có, làm lại từ đầu"
-
-msgid "No, keep everything"
-msgstr "Không, giữ mọi thứ"
-
-msgid ""
-"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
-"challenges are kept."
-msgstr ""
-"Xóa sao, thuyền, mẩu giấy, ruy băng và kệ của bạn. Kỷ lục và thử thách được "
-"giữ lại."
-
 msgid "Streams"
 msgstr "Dòng suối"
 
@@ -48175,6 +47963,218 @@ msgstr "Bắt gọn 14 lần trong một lượt"
 
 msgid "Bump no ducks in one run"
 msgstr "Không va con vịt nào trong một lượt"
+
+msgid ""
+"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
+"trinkets on the beat."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}: locked."
+msgstr "{name}: đã khóa."
+
+#. placeholders: {m}
+msgid "The endless river: {m} meters at best."
+msgstr "Dòng sông bất tận: kỷ lục {m} mét."
+
+msgid "The endless river: not sailed yet."
+msgstr "Dòng sông bất tận: chưa đi."
+
+#. placeholders: {stars_phrase}, {join}, {endless}
+msgid "Records. {stars_phrase} in all. {join} {endless}"
+msgstr "Thành tích. Tổng cộng {stars_phrase}. {join} {endless}"
+
+#. placeholders: {stars_phrase}
+#. one sentence of a longer line
+msgid "{stars_phrase} in all."
+msgstr "Tổng cộng {stars_phrase}."
+
+#. placeholders: {scraps}
+#. one sentence of a longer line
+msgid "Paper scraps: {scraps}."
+msgstr "Mẩu giấy: {scraps}."
+
+#. placeholders: {ribbons}, {RIBBONS}
+#. one sentence of a longer line
+msgid "Ribbons: {ribbons} of {RIBBONS}."
+msgstr "Ruy băng: {ribbons} trên {RIBBONS}."
+
+#. placeholders: {trinkets}, {TRINKETS}
+#. one sentence of a longer line
+msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
+msgstr "Món đồ nhỏ trên kệ: {trinkets} trên {TRINKETS}."
+
+#. placeholders: {boats}
+#. one sentence of a longer line
+msgid "Your boats: {boats} of 3."
+msgstr "Thuyền của bạn: {boats} trên 3."
+
+#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
+msgid ""
+"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
+"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
+msgstr ""
+"Thuyền của bạn: {boats} trên 3. Mẩu giấy: {scraps}. Món đồ nhỏ trên kệ: "
+"{trinkets} trên {TRINKETS}. Ruy băng: {ribbons} trên {RIBBONS}."
+
+#. placeholders: {m}
+msgid "best {m} meters"
+msgstr "kỷ lục {m} mét"
+
+msgid "not sailed yet"
+msgstr "chưa đi"
+
+#. placeholders: {best}
+msgid "The endless river, {best}"
+msgstr "Dòng sông bất tận, {best}"
+
+msgid ""
+"An endless river stitched from every stream you have opened, growing busier "
+"as you go. Five bumps sink the boat."
+msgstr ""
+
+msgid "The endless river"
+msgstr "Dòng sông bất tận"
+
+msgid "The endless river opens with your first star on Garden brook."
+msgstr "Dòng sông bất tận mở khi bạn có sao đầu tiên ở Suối vườn."
+
+msgid "Reach the river mouth on Garden brook to unlock the endless river."
+msgstr ""
+
+#. placeholders: {name}, {twist}
+msgid "Sails {name}: {twist}."
+msgstr "Đi {name}: {twist}."
+
+#. placeholders: {open}, {stars_phrase}
+msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
+msgstr "Chọn dòng suối, mở {open} trên 4, {stars_phrase}"
+
+msgid ""
+"Pick any open stream to sail and check its stars and best score. Earn stars "
+"to unlock more streams."
+msgstr ""
+
+msgid "Drift"
+msgstr "Trôi"
+
+msgid ""
+"Slow water with the whole band playing from the start. No score, and the "
+"banks only nudge you."
+msgstr ""
+
+msgid ""
+"Your stars and best scores on every stream, plus your boats, scraps, "
+"trinkets, ribbons, and challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player."
+msgstr ""
+"Dòng suối hôm nay, thuyền của tuần và chặng dài: cùng một dòng nước cho mọi "
+"người chơi."
+
+#. placeholders: {resets}
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player. {resets}"
+msgstr ""
+"Dòng suối hôm nay, thuyền của tuần và chặng dài: cùng một dòng nước cho mọi "
+"người chơi. {resets}"
+
+#. placeholders: {scraps}
+msgid "Boatyard, {scraps} paper scraps"
+msgstr "Xưởng thuyền, {scraps} mẩu giấy"
+
+msgid "Fold new boats from paper scraps, and choose which one to sail."
+msgstr "Gấp thuyền mới từ mẩu giấy, và chọn chiếc để đi."
+
+#. placeholders: {trinkets}, {TRINKETS}
+msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
+msgstr "Kệ kỷ vật, {trinkets} trên {TRINKETS} món đồ nhỏ"
+
+msgid ""
+"Browse every trinket you have fished out of the streams, with a short note "
+"about each."
+msgstr ""
+
+#. placeholders: {name}
+msgid "Clean catch width: {name}"
+msgstr "Độ rộng bắt gọn: {name}"
+
+msgid ""
+"How close to dead center a catch must be for a clean catch and double "
+"points."
+msgstr ""
+"Phải bắt sát chính giữa tới đâu thì mới là bắt gọn và được gấp đôi điểm."
+
+msgid "Gentle streams: off"
+msgstr "Suối hiền: tắt"
+
+msgid "Gentle streams: on"
+msgstr "Suối hiền: bật"
+
+msgid ""
+"Gentle streams: on. Fewer things float down, and the current swings less."
+msgstr "Suối hiền: bật. Ít thứ trôi xuống hơn, và dòng chảy ít lượn hơn."
+
+msgid "Gentle streams: off."
+msgstr "Suối hiền: tắt."
+
+msgid ""
+"When on, every stream and the endless river stay at their easiest. "
+"Challenges are not changed."
+msgstr ""
+"Khi bật, mọi dòng suối và dòng sông bất tận giữ ở mức dễ nhất. Thử thách "
+"không đổi."
+
+msgid "Say trinket names: off"
+msgstr "Đọc tên món đồ nhỏ: tắt"
+
+msgid "Say trinket names: on"
+msgstr "Đọc tên món đồ nhỏ: bật"
+
+msgid ""
+"When on, a trinket's name is said as you catch it. Off, the results name "
+"them."
+msgstr ""
+"Khi bật, tên món đồ nhỏ được đọc khi bạn bắt được. Khi tắt, phần kết quả "
+"đọc tên chúng."
+
+msgid "Banks louder up close: off"
+msgstr "Bờ to hơn khi gần: tắt"
+
+msgid "Banks louder up close: on"
+msgstr "Bờ to hơn khi gần: bật"
+
+msgid ""
+"When on, the lapping at each bank gets louder as you near it. Off, both "
+"banks stay soft."
+msgstr ""
+"Khi bật, tiếng nước vỗ ở mỗi bờ to dần khi bạn tới gần. Khi tắt, cả hai bờ "
+"vẫn nhỏ."
+
+msgid ""
+"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
+"over? Best scores and settings are kept."
+msgstr ""
+"Xóa sao, thuyền, mẩu giấy, ruy băng và kệ, rồi chơi lại Little Rapids từ "
+"đầu? Kỷ lục và cài đặt được giữ lại."
+
+msgid "Yes, start over"
+msgstr "Có, làm lại từ đầu"
+
+msgid "No, keep everything"
+msgstr "Không, giữ mọi thứ"
+
+msgid ""
+"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
+"challenges are kept."
+msgstr ""
+"Xóa sao, thuyền, mẩu giấy, ruy băng và kệ của bạn. Kỷ lục và thử thách được "
+"giữ lại."
 
 msgid "Garden brook"
 msgstr "Suối vườn"
@@ -81864,138 +81864,6 @@ msgid "Tide Pools"
 msgstr "Tide Pools"
 
 msgid ""
-"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
-"own home aquarium."
-msgstr ""
-
-msgid "not visited yet"
-msgstr "chưa ghé"
-
-#. one sentence of a longer line
-msgid "Left and Right choose the shore."
-msgstr "Left và Right chọn bờ."
-
-#. placeholders: {blurb}
-msgid "{blurb} Left and Right choose the shore."
-msgstr "{blurb} Left và Right chọn bờ."
-
-#. placeholders: {unlock_kinds}, {name}
-#. one sentence of a longer line
-msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
-msgstr "Thu {unlock_kinds} loài sinh vật khác nhau để mở {name}."
-
-#. placeholders: {unlock_kinds}, {name}
-msgid ""
-"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
-"Right choose the shore."
-msgstr ""
-"Thu {unlock_kinds} loài sinh vật khác nhau để mở {name}. Left và Right chọn "
-"bờ."
-
-msgid "1 trip"
-msgstr "1 chuyến"
-
-#. placeholders: {n}
-msgid "{n} trips"
-msgstr "{n} chuyến"
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-msgid ""
-"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
-"in all, from {trips}."
-msgstr ""
-"Thành tích. Bể thủy sinh của bạn có {kinds} trên {ALL} loài, tổng cộng "
-"{creatures} sinh vật, sau {trips}."
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-#. one sentence of a longer line
-msgid ""
-"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
-"from {trips}."
-msgstr ""
-"Bể thủy sinh của bạn có {kinds} trên {ALL} loài, tổng cộng {creatures} sinh "
-"vật, sau {trips}."
-
-#. placeholders: {unlock_kinds}
-msgid "opens at {unlock_kinds} kinds"
-msgstr "mở khi có {unlock_kinds} loài"
-
-#. one sentence of a longer line
-msgid "Shore scores."
-msgstr "Điểm từng bờ."
-
-#. placeholders: {join}
-msgid "Shore scores. {join}"
-msgstr "Điểm từng bờ. {join}"
-
-#. one sentence of a longer line
-msgid "Event scores."
-msgstr "Điểm sự kiện."
-
-#. placeholders: {join}
-msgid "Event scores. {join}"
-msgstr "Điểm sự kiện. {join}"
-
-#. placeholders: {have}
-#. one sentence of a longer line
-msgid "It holds {have} now."
-msgstr "Hiện có {have}."
-
-#. placeholders: {sentence_start}, {unlock_kinds}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature."
-msgstr ""
-"{sentence_start} mở khi bể thủy sinh của bạn có {unlock_kinds} loài sinh "
-"vật."
-
-#. placeholders: {sentence_start}, {unlock_kinds}, {have}
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature. It holds {have} now."
-msgstr ""
-"{sentence_start} mở khi bể thủy sinh của bạn có {unlock_kinds} loài sinh "
-"vật. Hiện có {have}."
-
-msgid "Practice pools"
-msgstr "Vũng luyện tập"
-
-msgid ""
-"Three sheltered pools with no tide, ideal for practicing leaning in and "
-"gathering."
-msgstr ""
-
-#. placeholders: {kinds}, {ALL}
-msgid "Your aquarium, {kinds} of {ALL} kinds"
-msgstr "Bể thủy sinh, {kinds} trên {ALL} loài"
-
-msgid ""
-"Walk along your home aquarium and visit every creature you have gathered."
-msgstr ""
-
-msgid ""
-"Review your aquarium tally, your best score at each shore, and your "
-"challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal."
-msgstr ""
-"Các bờ hằng ngày, hằng tuần và hằng tháng, giống nhau với mọi người chơi, "
-"mỗi bờ có một mục tiêu."
-
-#. placeholders: {resets}
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal. {resets}"
-msgstr ""
-"Các bờ hằng ngày, hằng tuần và hằng tháng, giống nhau với mọi người chơi, "
-"mỗi bờ có một mục tiêu. {resets}"
-
-msgid ""
 "Up and Down choose a challenge, Enter reads its goal, Escape goes back. "
 "Every player gets the same shore: a new daily each day, a weekly each "
 "Monday and a monthly event each month."
@@ -82807,6 +82675,138 @@ msgstr ""
 #. one sentence of a longer line
 msgid "{sentence_start2} repeats the last message."
 msgstr "{sentence_start2} nhắc lại thông báo cuối."
+
+msgid ""
+"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
+"own home aquarium."
+msgstr ""
+
+msgid "not visited yet"
+msgstr "chưa ghé"
+
+#. one sentence of a longer line
+msgid "Left and Right choose the shore."
+msgstr "Left và Right chọn bờ."
+
+#. placeholders: {blurb}
+msgid "{blurb} Left and Right choose the shore."
+msgstr "{blurb} Left và Right chọn bờ."
+
+#. placeholders: {unlock_kinds}, {name}
+#. one sentence of a longer line
+msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
+msgstr "Thu {unlock_kinds} loài sinh vật khác nhau để mở {name}."
+
+#. placeholders: {unlock_kinds}, {name}
+msgid ""
+"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
+"Right choose the shore."
+msgstr ""
+"Thu {unlock_kinds} loài sinh vật khác nhau để mở {name}. Left và Right chọn "
+"bờ."
+
+msgid "1 trip"
+msgstr "1 chuyến"
+
+#. placeholders: {n}
+msgid "{n} trips"
+msgstr "{n} chuyến"
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+msgid ""
+"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
+"in all, from {trips}."
+msgstr ""
+"Thành tích. Bể thủy sinh của bạn có {kinds} trên {ALL} loài, tổng cộng "
+"{creatures} sinh vật, sau {trips}."
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+#. one sentence of a longer line
+msgid ""
+"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
+"from {trips}."
+msgstr ""
+"Bể thủy sinh của bạn có {kinds} trên {ALL} loài, tổng cộng {creatures} sinh "
+"vật, sau {trips}."
+
+#. placeholders: {unlock_kinds}
+msgid "opens at {unlock_kinds} kinds"
+msgstr "mở khi có {unlock_kinds} loài"
+
+#. one sentence of a longer line
+msgid "Shore scores."
+msgstr "Điểm từng bờ."
+
+#. placeholders: {join}
+msgid "Shore scores. {join}"
+msgstr "Điểm từng bờ. {join}"
+
+#. one sentence of a longer line
+msgid "Event scores."
+msgstr "Điểm sự kiện."
+
+#. placeholders: {join}
+msgid "Event scores. {join}"
+msgstr "Điểm sự kiện. {join}"
+
+#. placeholders: {have}
+#. one sentence of a longer line
+msgid "It holds {have} now."
+msgstr "Hiện có {have}."
+
+#. placeholders: {sentence_start}, {unlock_kinds}
+#. one sentence of a longer line
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature."
+msgstr ""
+"{sentence_start} mở khi bể thủy sinh của bạn có {unlock_kinds} loài sinh "
+"vật."
+
+#. placeholders: {sentence_start}, {unlock_kinds}, {have}
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature. It holds {have} now."
+msgstr ""
+"{sentence_start} mở khi bể thủy sinh của bạn có {unlock_kinds} loài sinh "
+"vật. Hiện có {have}."
+
+msgid "Practice pools"
+msgstr "Vũng luyện tập"
+
+msgid ""
+"Three sheltered pools with no tide, ideal for practicing leaning in and "
+"gathering."
+msgstr ""
+
+#. placeholders: {kinds}, {ALL}
+msgid "Your aquarium, {kinds} of {ALL} kinds"
+msgstr "Bể thủy sinh, {kinds} trên {ALL} loài"
+
+msgid ""
+"Walk along your home aquarium and visit every creature you have gathered."
+msgstr ""
+
+msgid ""
+"Review your aquarium tally, your best score at each shore, and your "
+"challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal."
+msgstr ""
+"Các bờ hằng ngày, hằng tuần và hằng tháng, giống nhau với mọi người chơi, "
+"mỗi bờ có một mục tiêu."
+
+#. placeholders: {resets}
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal. {resets}"
+msgstr ""
+"Các bờ hằng ngày, hằng tuần và hằng tháng, giống nhau với mọi người chơi, "
+"mỗi bờ có một mục tiêu. {resets}"
 
 msgid "crab"
 msgstr ""

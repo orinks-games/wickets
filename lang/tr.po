@@ -37334,97 +37334,6 @@ msgstr "Bonus için hepsini ilk fitille yakın."
 msgid "Opening the Lamplighter challenge."
 msgstr "Lamplighter görevi açılıyor."
 
-msgid "lamplighter"
-msgstr ""
-
-msgid "Lamplighter"
-msgstr "Lamplighter"
-
-msgid ""
-"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
-"walls before it burns down."
-msgstr ""
-
-#. placeholders: {b}
-msgid "best score {b}"
-msgstr "rekor {b}"
-
-#. placeholders: {time_words}
-msgid "fastest hall {time_words}"
-msgstr "en hızlı koridor {time_words}"
-
-msgid "no hall lit yet"
-msgstr "henüz yakılan koridor yok"
-
-msgid "1 evening round"
-msgstr "1 akşam turu"
-
-#. placeholders: {n}
-msgid "{n} evening rounds"
-msgstr "{n} akşam turu"
-
-msgid "1 practice hall"
-msgstr "1 alıştırma koridoru"
-
-#. placeholders: {n}
-msgid "{n} practice halls"
-msgstr "{n} alıştırma koridoru"
-
-#. placeholders: {best}, {fastest}
-#. one sentence of a longer line
-msgid "Evening round: {best}, {fastest}."
-msgstr "Akşam turu: {best}, {fastest}."
-
-#. placeholders: {best}, {fastest}
-msgid "Records. Evening round: {best}, {fastest}."
-msgstr "Kayıtlar. Akşam turu: {best}, {fastest}."
-
-#. placeholders: {rounds}, {practice}, {lamps_words}
-msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
-msgstr "Şimdiye kadar yakılan: {rounds}, {practice}, toplam {lamps_words}."
-
-#. placeholders: {PLAY}, {b}
-msgid "{PLAY}, evening round, best {b}"
-msgstr "{PLAY}, akşam turu, rekor {b}"
-
-#. placeholders: {PLAY}
-msgid "{PLAY}, evening round"
-msgstr "{PLAY}, akşam turu"
-
-#. placeholders: {length}, {lamps_words}, {time_words}
-msgid ""
-"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
-"burns for {time_words}."
-msgstr ""
-
-msgid "Practice hall"
-msgstr "Alıştırma koridoru"
-
-msgid "A short hall with no taper and no score so you can learn the ropes."
-msgstr ""
-
-msgid ""
-"Your best score, fastest hall, lamps lit, and your challenge results."
-msgstr ""
-"Rekorunuz, en hızlı koridorunuz, yaktığınız lambalar ve görev sonuçlarınız."
-
-msgid "Play the sounds you need in the hall."
-msgstr "Koridorda gereken sesleri çalın."
-
-#. one sentence of a longer line
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player."
-msgstr ""
-"Günlük, haftalık ve aylık bir koridor, her oyuncu için aynı lambalar."
-
-#. placeholders: {resets}
-msgid ""
-"A daily, a weekly and a monthly hall, the same lamps for every player. "
-"{resets}"
-msgstr ""
-"Günlük, haftalık ve aylık bir koridor, her oyuncu için aynı lambalar. "
-"{resets}"
-
 msgid "lit"
 msgstr ""
 
@@ -37436,6 +37345,9 @@ msgstr ""
 
 msgid "Evening round"
 msgstr "Akşam turu"
+
+msgid "Practice hall"
+msgstr "Alıştırma koridoru"
 
 #. placeholders: {sentence_start}
 msgid "{sentence_start} lights your taper and starts the clock."
@@ -37722,6 +37634,94 @@ msgstr "Duraklatma menüsünden çıkarsanız koridor sayılmaz."
 
 msgid "round"
 msgstr ""
+
+msgid "lamplighter"
+msgstr ""
+
+msgid "Lamplighter"
+msgstr "Lamplighter"
+
+msgid ""
+"Walk the Long Hall with Mabel's taper, lighting every dark lamp along the "
+"walls before it burns down."
+msgstr ""
+
+#. placeholders: {b}
+msgid "best score {b}"
+msgstr "rekor {b}"
+
+#. placeholders: {time_words}
+msgid "fastest hall {time_words}"
+msgstr "en hızlı koridor {time_words}"
+
+msgid "no hall lit yet"
+msgstr "henüz yakılan koridor yok"
+
+msgid "1 evening round"
+msgstr "1 akşam turu"
+
+#. placeholders: {n}
+msgid "{n} evening rounds"
+msgstr "{n} akşam turu"
+
+msgid "1 practice hall"
+msgstr "1 alıştırma koridoru"
+
+#. placeholders: {n}
+msgid "{n} practice halls"
+msgstr "{n} alıştırma koridoru"
+
+#. placeholders: {best}, {fastest}
+#. one sentence of a longer line
+msgid "Evening round: {best}, {fastest}."
+msgstr "Akşam turu: {best}, {fastest}."
+
+#. placeholders: {best}, {fastest}
+msgid "Records. Evening round: {best}, {fastest}."
+msgstr "Kayıtlar. Akşam turu: {best}, {fastest}."
+
+#. placeholders: {rounds}, {practice}, {lamps_words}
+msgid "Lit so far: {rounds}, {practice}, and {lamps_words} in all."
+msgstr "Şimdiye kadar yakılan: {rounds}, {practice}, toplam {lamps_words}."
+
+#. placeholders: {PLAY}, {b}
+msgid "{PLAY}, evening round, best {b}"
+msgstr "{PLAY}, akşam turu, rekor {b}"
+
+#. placeholders: {PLAY}
+msgid "{PLAY}, evening round"
+msgstr "{PLAY}, akşam turu"
+
+#. placeholders: {length}, {lamps_words}, {time_words}
+msgid ""
+"Walk a hall of {length} steps with {lamps_words} out, using a taper that "
+"burns for {time_words}."
+msgstr ""
+
+msgid "A short hall with no taper and no score so you can learn the ropes."
+msgstr ""
+
+msgid ""
+"Your best score, fastest hall, lamps lit, and your challenge results."
+msgstr ""
+"Rekorunuz, en hızlı koridorunuz, yaktığınız lambalar ve görev sonuçlarınız."
+
+msgid "Play the sounds you need in the hall."
+msgstr "Koridorda gereken sesleri çalın."
+
+#. one sentence of a longer line
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player."
+msgstr ""
+"Günlük, haftalık ve aylık bir koridor, her oyuncu için aynı lambalar."
+
+#. placeholders: {resets}
+msgid ""
+"A daily, a weekly and a monthly hall, the same lamps for every player. "
+"{resets}"
+msgstr ""
+"Günlük, haftalık ve aylık bir koridor, her oyuncu için aynı lambalar. "
+"{resets}"
 
 msgid "1 lamp"
 msgstr "1 lamba"
@@ -47851,216 +47851,6 @@ msgstr "Bugün ördek alayı var."
 msgid "Lantern float today."
 msgstr "Bugün fener şenliği var."
 
-msgid ""
-"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
-"trinkets on the beat."
-msgstr ""
-
-#. placeholders: {name}
-msgid "{name}: locked."
-msgstr "{name}: kilitli."
-
-#. placeholders: {m}
-msgid "The endless river: {m} meters at best."
-msgstr "Sonsuz nehir: rekor {m} metre."
-
-msgid "The endless river: not sailed yet."
-msgstr "Sonsuz nehir: henüz inilmedi."
-
-#. placeholders: {stars_phrase}, {join}, {endless}
-msgid "Records. {stars_phrase} in all. {join} {endless}"
-msgstr "Kayıtlar. Toplam {stars_phrase}. {join} {endless}"
-
-#. placeholders: {stars_phrase}
-#. one sentence of a longer line
-msgid "{stars_phrase} in all."
-msgstr "Toplam {stars_phrase}."
-
-#. placeholders: {scraps}
-#. one sentence of a longer line
-msgid "Paper scraps: {scraps}."
-msgstr "Kâğıt parçası: {scraps}."
-
-#. placeholders: {ribbons}, {RIBBONS}
-#. one sentence of a longer line
-msgid "Ribbons: {ribbons} of {RIBBONS}."
-msgstr "Kurdeleler: {ribbons}, toplam {RIBBONS}."
-
-#. placeholders: {trinkets}, {TRINKETS}
-#. one sentence of a longer line
-msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
-msgstr "Raftaki biblolar: {trinkets}, toplam {TRINKETS}."
-
-#. placeholders: {boats}
-#. one sentence of a longer line
-msgid "Your boats: {boats} of 3."
-msgstr "Kayıklarınız: {boats}, toplam 3."
-
-#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
-msgid ""
-"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
-"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
-msgstr ""
-"Kayıklarınız: {boats}, toplam 3. Kâğıt parçası: {scraps}. Raftaki biblolar: "
-"{trinkets}, toplam {TRINKETS}. Kurdeleler: {ribbons}, toplam {RIBBONS}."
-
-#. placeholders: {m}
-msgid "best {m} meters"
-msgstr "rekor {m} metre"
-
-msgid "not sailed yet"
-msgstr "henüz inilmedi"
-
-#. placeholders: {best}
-msgid "The endless river, {best}"
-msgstr "Sonsuz nehir, {best}"
-
-msgid ""
-"An endless river stitched from every stream you have opened, growing busier "
-"as you go. Five bumps sink the boat."
-msgstr ""
-
-msgid "The endless river"
-msgstr "Sonsuz nehir"
-
-msgid "The endless river opens with your first star on Garden brook."
-msgstr "Sonsuz nehir Bahçe deresindeki ilk yıldızınızla açılır."
-
-msgid "Reach the river mouth on Garden brook to unlock the endless river."
-msgstr ""
-
-#. placeholders: {name}, {twist}
-msgid "Sails {name}: {twist}."
-msgstr "{name} ile iner: {twist}."
-
-#. placeholders: {open}, {stars_phrase}
-msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
-msgstr "Dere seç, açık {open}, toplam 4, {stars_phrase}"
-
-msgid ""
-"Pick any open stream to sail and check its stars and best score. Earn stars "
-"to unlock more streams."
-msgstr ""
-
-msgid "Drift"
-msgstr "Süzülme"
-
-msgid ""
-"Slow water with the whole band playing from the start. No score, and the "
-"banks only nudge you."
-msgstr ""
-
-msgid ""
-"Your stars and best scores on every stream, plus your boats, scraps, "
-"trinkets, ribbons, and challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player."
-msgstr "Günün deresi, haftanın kayığı ve uzun yol: her oyuncu için aynı su."
-
-#. placeholders: {resets}
-msgid ""
-"Today's stream, the boat of the week and the long run: the same water for "
-"every player. {resets}"
-msgstr ""
-"Günün deresi, haftanın kayığı ve uzun yol: her oyuncu için aynı su. {resets}"
-
-#. placeholders: {scraps}
-msgid "Boatyard, {scraps} paper scraps"
-msgstr "Tersane, {scraps} kâğıt parçası"
-
-msgid "Fold new boats from paper scraps, and choose which one to sail."
-msgstr ""
-"Kâğıt parçalarından yeni kayıklar katlayın ve hangisiyle ineceğinizi seçin."
-
-#. placeholders: {trinkets}, {TRINKETS}
-msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
-msgstr "Hatıra rafı, {trinkets} biblo, toplam {TRINKETS}"
-
-msgid ""
-"Browse every trinket you have fished out of the streams, with a short note "
-"about each."
-msgstr ""
-
-#. placeholders: {name}
-msgid "Clean catch width: {name}"
-msgstr "Temiz yakalama genişliği: {name}"
-
-msgid ""
-"How close to dead center a catch must be for a clean catch and double "
-"points."
-msgstr ""
-"Temiz yakalama ve iki kat puan için bir yakalamanın tam ortaya ne kadar "
-"yakın olması gerektiği."
-
-msgid "Gentle streams: off"
-msgstr "Sakin dereler: kapalı"
-
-msgid "Gentle streams: on"
-msgstr "Sakin dereler: açık"
-
-msgid ""
-"Gentle streams: on. Fewer things float down, and the current swings less."
-msgstr "Sakin dereler: açık. Daha az şey akar, akıntı daha az savrulur."
-
-msgid "Gentle streams: off."
-msgstr "Sakin dereler: kapalı."
-
-msgid ""
-"When on, every stream and the endless river stay at their easiest. "
-"Challenges are not changed."
-msgstr ""
-"Açıkken her dere ve sonsuz nehir en kolay hâlinde kalır. Görevler değişmez."
-
-msgid "Say trinket names: off"
-msgstr "Biblo adlarını söyle: kapalı"
-
-msgid "Say trinket names: on"
-msgstr "Biblo adlarını söyle: açık"
-
-msgid ""
-"When on, a trinket's name is said as you catch it. Off, the results name "
-"them."
-msgstr ""
-"Açıkken yakaladığınız biblonun adı söylenir. Kapalıyken sonuçlar onları "
-"sayar."
-
-msgid "Banks louder up close: off"
-msgstr "Yakın kıyı daha yüksek: kapalı"
-
-msgid "Banks louder up close: on"
-msgstr "Yakın kıyı daha yüksek: açık"
-
-msgid ""
-"When on, the lapping at each bank gets louder as you near it. Off, both "
-"banks stay soft."
-msgstr ""
-"Açıkken her kıyıdaki su şıpırtısı yaklaştıkça yükselir. Kapalıyken iki kıyı "
-"da kısık kalır."
-
-msgid ""
-"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
-"over? Best scores and settings are kept."
-msgstr ""
-"Yıldızlarınız, kayıklarınız, parçalarınız, kurdeleleriniz ve rafınız "
-"silinip Little Rapids baştan mı başlasın? Rekorlar ve ayarlar kalır."
-
-msgid "Yes, start over"
-msgstr "Evet, baştan başla"
-
-msgid "No, keep everything"
-msgstr "Hayır, her şey kalsın"
-
-msgid ""
-"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
-"challenges are kept."
-msgstr ""
-"Yıldızlarınızı, kayıklarınızı, parçalarınızı, kurdelelerinizi ve rafınızı "
-"siler. Rekorlar ve görevler kalır."
-
 msgid "Streams"
 msgstr "Dereler"
 
@@ -48375,6 +48165,216 @@ msgstr "Bir turda 14 temiz yakalama yap"
 
 msgid "Bump no ducks in one run"
 msgstr "Bir turda hiçbir ördeğe çarpma"
+
+msgid ""
+"Steer a paper boat down a musical stream, catching petals, scraps, and lost "
+"trinkets on the beat."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}: locked."
+msgstr "{name}: kilitli."
+
+#. placeholders: {m}
+msgid "The endless river: {m} meters at best."
+msgstr "Sonsuz nehir: rekor {m} metre."
+
+msgid "The endless river: not sailed yet."
+msgstr "Sonsuz nehir: henüz inilmedi."
+
+#. placeholders: {stars_phrase}, {join}, {endless}
+msgid "Records. {stars_phrase} in all. {join} {endless}"
+msgstr "Kayıtlar. Toplam {stars_phrase}. {join} {endless}"
+
+#. placeholders: {stars_phrase}
+#. one sentence of a longer line
+msgid "{stars_phrase} in all."
+msgstr "Toplam {stars_phrase}."
+
+#. placeholders: {scraps}
+#. one sentence of a longer line
+msgid "Paper scraps: {scraps}."
+msgstr "Kâğıt parçası: {scraps}."
+
+#. placeholders: {ribbons}, {RIBBONS}
+#. one sentence of a longer line
+msgid "Ribbons: {ribbons} of {RIBBONS}."
+msgstr "Kurdeleler: {ribbons}, toplam {RIBBONS}."
+
+#. placeholders: {trinkets}, {TRINKETS}
+#. one sentence of a longer line
+msgid "Trinkets on the shelf: {trinkets} of {TRINKETS}."
+msgstr "Raftaki biblolar: {trinkets}, toplam {TRINKETS}."
+
+#. placeholders: {boats}
+#. one sentence of a longer line
+msgid "Your boats: {boats} of 3."
+msgstr "Kayıklarınız: {boats}, toplam 3."
+
+#. placeholders: {boats}, {scraps}, {trinkets}, {TRINKETS}, {ribbons}, {RIBBONS}
+msgid ""
+"Your boats: {boats} of 3. Paper scraps: {scraps}. Trinkets on the shelf: "
+"{trinkets} of {TRINKETS}. Ribbons: {ribbons} of {RIBBONS}."
+msgstr ""
+"Kayıklarınız: {boats}, toplam 3. Kâğıt parçası: {scraps}. Raftaki biblolar: "
+"{trinkets}, toplam {TRINKETS}. Kurdeleler: {ribbons}, toplam {RIBBONS}."
+
+#. placeholders: {m}
+msgid "best {m} meters"
+msgstr "rekor {m} metre"
+
+msgid "not sailed yet"
+msgstr "henüz inilmedi"
+
+#. placeholders: {best}
+msgid "The endless river, {best}"
+msgstr "Sonsuz nehir, {best}"
+
+msgid ""
+"An endless river stitched from every stream you have opened, growing busier "
+"as you go. Five bumps sink the boat."
+msgstr ""
+
+msgid "The endless river"
+msgstr "Sonsuz nehir"
+
+msgid "The endless river opens with your first star on Garden brook."
+msgstr "Sonsuz nehir Bahçe deresindeki ilk yıldızınızla açılır."
+
+msgid "Reach the river mouth on Garden brook to unlock the endless river."
+msgstr ""
+
+#. placeholders: {name}, {twist}
+msgid "Sails {name}: {twist}."
+msgstr "{name} ile iner: {twist}."
+
+#. placeholders: {open}, {stars_phrase}
+msgid "Choose a stream, {open} of 4 open, {stars_phrase}"
+msgstr "Dere seç, açık {open}, toplam 4, {stars_phrase}"
+
+msgid ""
+"Pick any open stream to sail and check its stars and best score. Earn stars "
+"to unlock more streams."
+msgstr ""
+
+msgid "Drift"
+msgstr "Süzülme"
+
+msgid ""
+"Slow water with the whole band playing from the start. No score, and the "
+"banks only nudge you."
+msgstr ""
+
+msgid ""
+"Your stars and best scores on every stream, plus your boats, scraps, "
+"trinkets, ribbons, and challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player."
+msgstr "Günün deresi, haftanın kayığı ve uzun yol: her oyuncu için aynı su."
+
+#. placeholders: {resets}
+msgid ""
+"Today's stream, the boat of the week and the long run: the same water for "
+"every player. {resets}"
+msgstr ""
+"Günün deresi, haftanın kayığı ve uzun yol: her oyuncu için aynı su. {resets}"
+
+#. placeholders: {scraps}
+msgid "Boatyard, {scraps} paper scraps"
+msgstr "Tersane, {scraps} kâğıt parçası"
+
+msgid "Fold new boats from paper scraps, and choose which one to sail."
+msgstr ""
+"Kâğıt parçalarından yeni kayıklar katlayın ve hangisiyle ineceğinizi seçin."
+
+#. placeholders: {trinkets}, {TRINKETS}
+msgid "Keepsake shelf, {trinkets} of {TRINKETS} trinkets"
+msgstr "Hatıra rafı, {trinkets} biblo, toplam {TRINKETS}"
+
+msgid ""
+"Browse every trinket you have fished out of the streams, with a short note "
+"about each."
+msgstr ""
+
+#. placeholders: {name}
+msgid "Clean catch width: {name}"
+msgstr "Temiz yakalama genişliği: {name}"
+
+msgid ""
+"How close to dead center a catch must be for a clean catch and double "
+"points."
+msgstr ""
+"Temiz yakalama ve iki kat puan için bir yakalamanın tam ortaya ne kadar "
+"yakın olması gerektiği."
+
+msgid "Gentle streams: off"
+msgstr "Sakin dereler: kapalı"
+
+msgid "Gentle streams: on"
+msgstr "Sakin dereler: açık"
+
+msgid ""
+"Gentle streams: on. Fewer things float down, and the current swings less."
+msgstr "Sakin dereler: açık. Daha az şey akar, akıntı daha az savrulur."
+
+msgid "Gentle streams: off."
+msgstr "Sakin dereler: kapalı."
+
+msgid ""
+"When on, every stream and the endless river stay at their easiest. "
+"Challenges are not changed."
+msgstr ""
+"Açıkken her dere ve sonsuz nehir en kolay hâlinde kalır. Görevler değişmez."
+
+msgid "Say trinket names: off"
+msgstr "Biblo adlarını söyle: kapalı"
+
+msgid "Say trinket names: on"
+msgstr "Biblo adlarını söyle: açık"
+
+msgid ""
+"When on, a trinket's name is said as you catch it. Off, the results name "
+"them."
+msgstr ""
+"Açıkken yakaladığınız biblonun adı söylenir. Kapalıyken sonuçlar onları "
+"sayar."
+
+msgid "Banks louder up close: off"
+msgstr "Yakın kıyı daha yüksek: kapalı"
+
+msgid "Banks louder up close: on"
+msgstr "Yakın kıyı daha yüksek: açık"
+
+msgid ""
+"When on, the lapping at each bank gets louder as you near it. Off, both "
+"banks stay soft."
+msgstr ""
+"Açıkken her kıyıdaki su şıpırtısı yaklaştıkça yükselir. Kapalıyken iki kıyı "
+"da kısık kalır."
+
+msgid ""
+"Clear your stars, boats, scraps, ribbons and shelf, and start Little Rapids "
+"over? Best scores and settings are kept."
+msgstr ""
+"Yıldızlarınız, kayıklarınız, parçalarınız, kurdeleleriniz ve rafınız "
+"silinip Little Rapids baştan mı başlasın? Rekorlar ve ayarlar kalır."
+
+msgid "Yes, start over"
+msgstr "Evet, baştan başla"
+
+msgid "No, keep everything"
+msgstr "Hayır, her şey kalsın"
+
+msgid ""
+"Clears your stars, boats, scraps, ribbons and shelf. Best scores and "
+"challenges are kept."
+msgstr ""
+"Yıldızlarınızı, kayıklarınızı, parçalarınızı, kurdelelerinizi ve rafınızı "
+"siler. Rekorlar ve görevler kalır."
 
 msgid "Garden brook"
 msgstr "Bahçe deresi"
@@ -82069,138 +82069,6 @@ msgid "Tide Pools"
 msgstr "Tide Pools"
 
 msgid ""
-"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
-"own home aquarium."
-msgstr ""
-
-msgid "not visited yet"
-msgstr "henüz gidilmedi"
-
-#. one sentence of a longer line
-msgid "Left and Right choose the shore."
-msgstr "Left ve Right kıyıyı seçer."
-
-#. placeholders: {blurb}
-msgid "{blurb} Left and Right choose the shore."
-msgstr "{blurb} Left ve Right kıyıyı seçer."
-
-#. placeholders: {unlock_kinds}, {name}
-#. one sentence of a longer line
-msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
-msgstr ""
-"{name} kıyısını açmak için {unlock_kinds} farklı tür canlı toplayın."
-
-#. placeholders: {unlock_kinds}, {name}
-msgid ""
-"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
-"Right choose the shore."
-msgstr ""
-"{name} kıyısını açmak için {unlock_kinds} farklı tür canlı toplayın. Left "
-"ve Right kıyıyı seçer."
-
-msgid "1 trip"
-msgstr "1 gezi"
-
-#. placeholders: {n}
-msgid "{n} trips"
-msgstr "{n} gezi"
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-msgid ""
-"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
-"in all, from {trips}."
-msgstr ""
-"Kayıtlar. Akvaryumunuzda {ALL} türün {kinds} tanesi var, toplam {creatures} "
-"canlı, {trips} sonunda."
-
-#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
-#. one sentence of a longer line
-msgid ""
-"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
-"from {trips}."
-msgstr ""
-"Akvaryumunuzda {ALL} türün {kinds} tanesi var, toplam {creatures} canlı, "
-"{trips} sonunda."
-
-#. placeholders: {unlock_kinds}
-msgid "opens at {unlock_kinds} kinds"
-msgstr "{unlock_kinds} türde açılır"
-
-#. one sentence of a longer line
-msgid "Shore scores."
-msgstr "Kıyı puanları."
-
-#. placeholders: {join}
-msgid "Shore scores. {join}"
-msgstr "Kıyı puanları. {join}"
-
-#. one sentence of a longer line
-msgid "Event scores."
-msgstr "Etkinlik puanları."
-
-#. placeholders: {join}
-msgid "Event scores. {join}"
-msgstr "Etkinlik puanları. {join}"
-
-#. placeholders: {have}
-#. one sentence of a longer line
-msgid "It holds {have} now."
-msgstr "Şu an {have} tür var."
-
-#. placeholders: {sentence_start}, {unlock_kinds}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature."
-msgstr ""
-"{sentence_start}, akvaryumunuzda {unlock_kinds} tür canlı olunca açılır."
-
-#. placeholders: {sentence_start}, {unlock_kinds}, {have}
-msgid ""
-"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
-"creature. It holds {have} now."
-msgstr ""
-"{sentence_start}, akvaryumunuzda {unlock_kinds} tür canlı olunca açılır. Şu "
-"an {have} tür var."
-
-msgid "Practice pools"
-msgstr "Alıştırma havuzları"
-
-msgid ""
-"Three sheltered pools with no tide, ideal for practicing leaning in and "
-"gathering."
-msgstr ""
-
-#. placeholders: {kinds}, {ALL}
-msgid "Your aquarium, {kinds} of {ALL} kinds"
-msgstr "Akvaryumunuz, {ALL} türün {kinds} tanesi"
-
-msgid ""
-"Walk along your home aquarium and visit every creature you have gathered."
-msgstr ""
-
-msgid ""
-"Review your aquarium tally, your best score at each shore, and your "
-"challenge results."
-msgstr ""
-
-#. one sentence of a longer line
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal."
-msgstr ""
-"Günlük, haftalık ve aylık kıyılar; her oyuncu için aynı, her birinin bir "
-"hedefi var."
-
-#. placeholders: {resets}
-msgid ""
-"Daily, weekly and monthly shores, the same for every player, each with a "
-"goal. {resets}"
-msgstr ""
-"Günlük, haftalık ve aylık kıyılar; her oyuncu için aynı, her birinin bir "
-"hedefi var. {resets}"
-
-msgid ""
 "Up and Down choose a challenge, Enter reads its goal, Escape goes back. "
 "Every player gets the same shore: a new daily each day, a weekly each "
 "Monday and a monthly event each month."
@@ -83010,6 +82878,138 @@ msgstr ""
 #. one sentence of a longer line
 msgid "{sentence_start2} repeats the last message."
 msgstr "{sentence_start2} son mesajı yineler."
+
+msgid ""
+"Wander rocky tide pools at low tide, coax out shy creatures, and stock your "
+"own home aquarium."
+msgstr ""
+
+msgid "not visited yet"
+msgstr "henüz gidilmedi"
+
+#. one sentence of a longer line
+msgid "Left and Right choose the shore."
+msgstr "Left ve Right kıyıyı seçer."
+
+#. placeholders: {blurb}
+msgid "{blurb} Left and Right choose the shore."
+msgstr "{blurb} Left ve Right kıyıyı seçer."
+
+#. placeholders: {unlock_kinds}, {name}
+#. one sentence of a longer line
+msgid "Gather {unlock_kinds} different kinds of creature to open {name}."
+msgstr ""
+"{name} kıyısını açmak için {unlock_kinds} farklı tür canlı toplayın."
+
+#. placeholders: {unlock_kinds}, {name}
+msgid ""
+"Gather {unlock_kinds} different kinds of creature to open {name}. Left and "
+"Right choose the shore."
+msgstr ""
+"{name} kıyısını açmak için {unlock_kinds} farklı tür canlı toplayın. Left "
+"ve Right kıyıyı seçer."
+
+msgid "1 trip"
+msgstr "1 gezi"
+
+#. placeholders: {n}
+msgid "{n} trips"
+msgstr "{n} gezi"
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+msgid ""
+"Records. Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures "
+"in all, from {trips}."
+msgstr ""
+"Kayıtlar. Akvaryumunuzda {ALL} türün {kinds} tanesi var, toplam {creatures} "
+"canlı, {trips} sonunda."
+
+#. placeholders: {kinds}, {ALL}, {creatures}, {trips}
+#. one sentence of a longer line
+msgid ""
+"Your aquarium holds {kinds} of {ALL} kinds, {creatures} creatures in all, "
+"from {trips}."
+msgstr ""
+"Akvaryumunuzda {ALL} türün {kinds} tanesi var, toplam {creatures} canlı, "
+"{trips} sonunda."
+
+#. placeholders: {unlock_kinds}
+msgid "opens at {unlock_kinds} kinds"
+msgstr "{unlock_kinds} türde açılır"
+
+#. one sentence of a longer line
+msgid "Shore scores."
+msgstr "Kıyı puanları."
+
+#. placeholders: {join}
+msgid "Shore scores. {join}"
+msgstr "Kıyı puanları. {join}"
+
+#. one sentence of a longer line
+msgid "Event scores."
+msgstr "Etkinlik puanları."
+
+#. placeholders: {join}
+msgid "Event scores. {join}"
+msgstr "Etkinlik puanları. {join}"
+
+#. placeholders: {have}
+#. one sentence of a longer line
+msgid "It holds {have} now."
+msgstr "Şu an {have} tür var."
+
+#. placeholders: {sentence_start}, {unlock_kinds}
+#. one sentence of a longer line
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature."
+msgstr ""
+"{sentence_start}, akvaryumunuzda {unlock_kinds} tür canlı olunca açılır."
+
+#. placeholders: {sentence_start}, {unlock_kinds}, {have}
+msgid ""
+"{sentence_start} opens once your aquarium holds {unlock_kinds} kinds of "
+"creature. It holds {have} now."
+msgstr ""
+"{sentence_start}, akvaryumunuzda {unlock_kinds} tür canlı olunca açılır. Şu "
+"an {have} tür var."
+
+msgid "Practice pools"
+msgstr "Alıştırma havuzları"
+
+msgid ""
+"Three sheltered pools with no tide, ideal for practicing leaning in and "
+"gathering."
+msgstr ""
+
+#. placeholders: {kinds}, {ALL}
+msgid "Your aquarium, {kinds} of {ALL} kinds"
+msgstr "Akvaryumunuz, {ALL} türün {kinds} tanesi"
+
+msgid ""
+"Walk along your home aquarium and visit every creature you have gathered."
+msgstr ""
+
+msgid ""
+"Review your aquarium tally, your best score at each shore, and your "
+"challenge results."
+msgstr ""
+
+#. one sentence of a longer line
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal."
+msgstr ""
+"Günlük, haftalık ve aylık kıyılar; her oyuncu için aynı, her birinin bir "
+"hedefi var."
+
+#. placeholders: {resets}
+msgid ""
+"Daily, weekly and monthly shores, the same for every player, each with a "
+"goal. {resets}"
+msgstr ""
+"Günlük, haftalık ve aylık kıyılar; her oyuncu için aynı, her birinin bir "
+"hedefi var. {resets}"
 
 msgid "crab"
 msgstr ""
