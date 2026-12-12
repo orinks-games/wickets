@@ -727,7 +727,7 @@ msgid "{name}. Locked. {rule}"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "First Game"
+msgid "Open for Business"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
@@ -735,87 +735,31 @@ msgid "Play your first game in Wicket's."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "Parlor Regular"
+msgid "Parlor Circuit"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "Play 5 different games."
+msgid "Play 10 different games in Wicket's."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "Parlor Explorer"
+msgid "Full House"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "Play 10 different games."
+msgid "Play 25 different games in Wicket's."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "Parlor Veteran"
+msgid "Triple Crown"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "Play 20 different games."
+msgid "Finish a daily, a weekly, and a monthly challenge."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "First Lesson"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Finish a game's tutorial."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Quick Study"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Finish 5 game tutorials."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "First Challenge"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Finish any daily, weekly, or monthly challenge."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Daily Challenger"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Finish a daily challenge."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Weekly Challenger"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Finish a weekly challenge."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Monthly Challenger"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Finish a monthly challenge."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "3-Day Streak"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Finish challenges 3 days in a row."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "7-Day Streak"
+msgid "Week at the Board"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
@@ -823,7 +767,7 @@ msgid "Finish challenges 7 days in a row."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "30-Day Streak"
+msgid "Month at the Board"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
@@ -831,7 +775,7 @@ msgid "Finish challenges 30 days in a row."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "25 Challenges"
+msgid "Board Regular"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
@@ -839,35 +783,267 @@ msgid "Finish 25 challenges in total."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "First Unlock"
+msgid "Curio Cabinet"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "Earn your first unlockable."
+msgid "Earn 5 unlockables across all games."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
-msgid "Collector"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Earn 10 unlockables across all games."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Grand Collector"
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "Earn 25 unlockables across all games."
-msgstr ""
-
-#: crates/parlor-core/src/game_center.rs
-msgid "New Best"
+msgid "Raising the Bar"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
 msgid "Beat your own high score in any game."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Crown Vault"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Crack all 10 safes in Safecracker."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Skyline Spire"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Cross all 10 rooftop wires in Tightrope."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Lunar Survey"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Land on all 3 survey moons in Soft Landing."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Deep Water"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Reach dive 4 in Sonar Dive."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear the Line"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Pass 25 trains across your shifts in Signal Box."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Turkey on Lane Nine"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Bowl 3 strikes in a row in Midnight Lanes."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Perfect 300"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Bowl a perfect 300 game in Midnight Lanes."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Midnight Forager"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Reach pantry 5 in Pantry Mouse."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "City Courier"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish 10 deliveries in Freewheel."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Black Sky Ace"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Reach pilot rank 5 in Neon Rail."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Master Ringer"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Solve 5 peals in Belfry."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Saloon Shark"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Win 3 saloon nights in Riverboat Dice."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clean Sweep"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Win a deal of Fireside Patience."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Into the Manor"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear 10 floors of Nevermore Manor in Haunted Hallways."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Heart of the Manor"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear all 100 floors of Nevermore Manor in Haunted Hallways."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Chart the Lake"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Find all 8 landmarks in Lantern Lake."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Living Tank"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Stock 10 sea species in your Tide Pools aquarium."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Rooftop Chorus"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Reach a harmony of 5 blooming plants in Rooftop Garden."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Four Seasons"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Complete a full year in Larkfield."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Down the Stream"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn a star on all 4 streams in Little Rapids."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Star Chart"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Trace 8 constellations in Stargazer."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Well-Stocked Shelf"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Buy 8 teas in Slow Kettle."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Dawn Chorus"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Log 8 bird species in your Birdsong Trail guide."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Meadow Chord"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Create all 6 named chords in Firefly Meadow."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Grand Finale"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear all 20 shows in Liberty Lights."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Full Table"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn a star on all 8 courses in Harvest Feast."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Workshop Hero"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish Story mode in Winter Wonderland."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Full Basket"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear all 8 meadow rounds in Basket Run."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Rooftop Archer"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear all 6 rooftops in one run of Cupid's Quiver."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Village Ceili"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn a star on all 12 tunes in Clover Jig."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Parade Leader"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn a star on all 8 streets in Dragon Dance."
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
@@ -912,6 +1088,82 @@ msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
 msgid "Signing in to Game Center."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "cracked"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/tightrope/src/progress.rs
+msgid "furthest"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/freewheel/src/ride.rs games/liberty-lights/src/public.rs games/liberty-lights/src/results.rs
+msgid "cleared"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "deepest"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "trains"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/harvest-feast/src/results.rs games/liberty-lights/src/rules.rs games/slow-kettle/src/guests.rs
+msgid "perfect"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "deliveries"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/the-echo/src/progress.rs
+msgid "rank"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "solved"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "wins"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "found"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "counts"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/rooftop-garden/src/public.rs games/rooftop-garden/src/screens.rs
+msgid "harmony"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "years"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "logged"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "entries"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "chords"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "stars"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs crates/wickets/src/story.rs games/winter-wonderland/src/progress.rs
+msgid "story"
 msgstr ""
 
 #: crates/parlor-core/src/help.rs
@@ -4548,10 +4800,6 @@ msgstr ""
 
 #: crates/wickets/src/story.rs
 msgid "Story"
-msgstr ""
-
-#: crates/wickets/src/story.rs games/winter-wonderland/src/progress.rs
-msgid "story"
 msgstr ""
 
 #: crates/wickets/src/today.rs crates/wickets/help.md
@@ -30232,10 +30480,6 @@ msgstr ""
 msgid "Now."
 msgstr ""
 
-#: games/freewheel/src/ride.rs games/liberty-lights/src/public.rs games/liberty-lights/src/results.rs
-msgid "cleared"
-msgstr ""
-
 #: games/freewheel/src/ride.rs
 msgid "Clean hop."
 msgstr ""
@@ -36622,10 +36866,6 @@ msgstr ""
 #. placeholders: {best_word}, {year}, {best}
 #: games/harvest-feast/src/results.rs
 msgid "Your {best_word} for {year} is {best}."
-msgstr ""
-
-#: games/harvest-feast/src/results.rs games/liberty-lights/src/rules.rs games/slow-kettle/src/guests.rs
-msgid "perfect"
 msgstr ""
 
 #: games/harvest-feast/src/results.rs
@@ -75385,10 +75625,6 @@ msgstr ""
 msgid "day {day}, {plants} plants, {harvests} harvests"
 msgstr ""
 
-#: games/rooftop-garden/src/public.rs games/rooftop-garden/src/screens.rs
-msgid "harmony"
-msgstr ""
-
 #. placeholders: {h}
 #: games/rooftop-garden/src/public.rs
 msgid ", fullest harmony {h} parts"
@@ -97362,10 +97598,6 @@ msgstr ""
 msgid "Leaving from the pause menu does not count the rank."
 msgstr ""
 
-#: games/the-echo/src/progress.rs
-msgid "rank"
-msgstr ""
-
 #: games/the-echo/src/public.rs games/the-echo/src/tutorial.rs lang/names.txt
 msgid "The Echo"
 msgstr ""
@@ -101828,10 +102060,6 @@ msgstr ""
 msgid ""
 "The tone that is your balance, at each lean in turn: it moves to the side "
 "you lean to and rises as you lean further."
-msgstr ""
-
-#: games/tightrope/src/progress.rs
-msgid "furthest"
 msgstr ""
 
 #: games/tightrope/src/progress.rs games/tightrope/src/rules.rs
