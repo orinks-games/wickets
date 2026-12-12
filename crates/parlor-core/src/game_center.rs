@@ -488,7 +488,7 @@ pub fn on_challenge_submitted(
     if is_ignored_game(game) {
         return;
     }
-    if is_real_new_best(result) {
+    if matches!(result, ScoreResult::NewBest { .. }) {
         record_new_best(ctx);
     }
     if !ctx.game_center.is_available() {
@@ -1191,6 +1191,23 @@ mod tests {
             .reported_achievements
             .iter()
             .any(|a| a.id == achievements::NEW_BEST && a.completed && !a.show_banner));
+
+        // Beating a saved zero challenge score unlocks NEW_BEST.
+        let mut h3 = Headless::new(Default::default(), Base);
+        h3.app.ctx.game.today = Some(Date::new(2026, 4, 11));
+        let c3 = Challenge::current(&h3.app.ctx, "belfry", Period::Daily);
+        Challenges::submit(&mut h3.app.ctx, &c3, 0);
+        assert!(!achievements_status(&mut h3.app.ctx)
+            .iter()
+            .find(|a| a.def.id == achievements::NEW_BEST)
+            .unwrap()
+            .earned);
+        Challenges::submit(&mut h3.app.ctx, &c3, 50);
+        assert!(achievements_status(&mut h3.app.ctx)
+            .iter()
+            .find(|a| a.def.id == achievements::NEW_BEST)
+            .unwrap()
+            .earned);
     }
 
     #[test]
