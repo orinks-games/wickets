@@ -653,3 +653,46 @@ fn a_new_player_hears_where_to_start() {
     let said = h.spoken().join(" ");
     assert!(said.contains("Continue") && !said.contains("New here?"), "{said}");
 }
+
+#[test]
+fn lobby_game_center_row_appears_when_available() {
+    use hearken::game_center::{
+        DashboardPage, FakeBackend, GameCenter, GameCenterEvent, PlayerInfo,
+    };
+
+    // Dormant Game Center (desktop) hides the row.
+    let mut h = Headless::new(data(), Lobby::new());
+    h.frame(0.0);
+    assert!(!rows(&h)
+        .iter()
+        .any(|r| r == parlor_core::game_center::ROW_LABEL));
+
+    // Available Game Center (iOS) shows the row and opens the dashboard.
+    let fake = FakeBackend::new();
+    let state = fake.state();
+    h.app.ctx.game_center = GameCenter::with_backend(Box::new(fake.clone()));
+    h.app.ctx.replace(Lobby::new());
+    h.frame(0.0);
+    assert!(rows(&h)
+        .iter()
+        .any(|r| r == parlor_core::game_center::ROW_LABEL));
+
+    goto(&mut h, parlor_core::game_center::ROW_LABEL);
+    h.press(Key::Return);
+    assert_eq!(state.lock().unwrap().auth_calls, 1);
+
+    fake.push_event(GameCenterEvent::Authenticated(PlayerInfo {
+        game_player_id: "G:1".into(),
+        team_player_id: "T:1".into(),
+        display_name: "Orinks".into(),
+        alias: "Orinks".into(),
+        is_underage: false,
+    }));
+    h.frame(0.0);
+
+    h.press(Key::Return);
+    assert_eq!(
+        state.lock().unwrap().shown_dashboards,
+        vec![DashboardPage::Default]
+    );
+}

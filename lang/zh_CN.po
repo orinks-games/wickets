@@ -521,6 +521,18 @@ msgstr ""
 msgid "testers"
 msgstr ""
 
+msgid "Game Center"
+msgstr ""
+
+msgid "Open your Game Center achievements and leaderboards."
+msgstr ""
+
+msgid "Opening Game Center."
+msgstr ""
+
+msgid "Signing in to Game Center."
+msgstr ""
+
 msgid " on a touch screen"
 msgstr ""
 

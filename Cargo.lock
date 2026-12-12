@@ -1017,7 +1017,7 @@ dependencies = [
 [[package]]
 name = "hearken"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "hearken-app",
  "hearken-band",
@@ -1028,7 +1028,7 @@ dependencies = [
 [[package]]
 name = "hearken-app"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "ab_glyph",
  "cc",
@@ -1036,6 +1036,7 @@ dependencies = [
  "env_logger",
  "hearken-audio",
  "hearken-discord",
+ "hearken-game-center",
  "hearken-l10n",
  "hearken-replay",
  "hearken-report",
@@ -1060,7 +1061,7 @@ dependencies = [
 [[package]]
 name = "hearken-audio"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "cpal",
  "hearken-pack",
@@ -1077,12 +1078,12 @@ dependencies = [
 [[package]]
 name = "hearken-bake"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 
 [[package]]
 name = "hearken-band"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "hearken-audio",
  "log",
@@ -1092,7 +1093,7 @@ dependencies = [
 [[package]]
 name = "hearken-discord"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "discord-rich-presence",
  "log",
@@ -1100,9 +1101,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "hearken-game-center"
+version = "0.1.0"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+dependencies = [
+ "cc",
+ "log",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "hearken-genny"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "flate2",
 ]
@@ -1110,7 +1122,7 @@ dependencies = [
 [[package]]
 name = "hearken-l10n"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "aho-corasick",
  "log",
@@ -1121,7 +1133,7 @@ dependencies = [
 [[package]]
 name = "hearken-l10n-tools"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "regex",
 ]
@@ -1129,7 +1141,7 @@ dependencies = [
 [[package]]
 name = "hearken-pack"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "chacha20poly1305",
  "getrandom 0.4.3",
@@ -1139,7 +1151,7 @@ dependencies = [
 [[package]]
 name = "hearken-replay"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "serde",
  "serde_json",
@@ -1149,7 +1161,7 @@ dependencies = [
 [[package]]
 name = "hearken-report"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "flate2",
  "log",
@@ -1161,7 +1173,7 @@ dependencies = [
 [[package]]
 name = "hearken-rooms"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "hearken-replay",
  "log",
@@ -1173,7 +1185,7 @@ dependencies = [
 [[package]]
 name = "hearken-seal"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "chacha20poly1305",
  "getrandom 0.4.3",
@@ -1186,7 +1198,7 @@ dependencies = [
 [[package]]
 name = "hearken-speech"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "cpal",
  "hearken-genny",
@@ -1200,7 +1212,7 @@ dependencies = [
 [[package]]
 name = "hearken-synth"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "fundsp",
  "log",
@@ -1209,7 +1221,7 @@ dependencies = [
 [[package]]
 name = "hearken-update"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=ec20ee79d3fc2a46295750282b0375f443b9a20c#ec20ee79d3fc2a46295750282b0375f443b9a20c"
+source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
 dependencies = [
  "ed25519-dalek",
  "flate2",

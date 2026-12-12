@@ -678,6 +678,22 @@ msgstr ""
 msgid "testers"
 msgstr ""
 
+#: crates/parlor-core/src/game_center.rs
+msgid "Game Center"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Open your Game Center achievements and leaderboards."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Opening Game Center."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Signing in to Game Center."
+msgstr ""
+
 #: crates/parlor-core/src/help.rs
 msgid " on a touch screen"
 msgstr ""

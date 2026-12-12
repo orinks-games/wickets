@@ -251,6 +251,15 @@ impl Records {
         std::mem::take(&mut ctx.game.records.changed)
     }
 
+    /// Inspects every saved entry without copying the map.
+    pub(crate) fn with_entries<R>(
+        ctx: &mut Ctx<Parlor>,
+        f: impl FnOnce(&BTreeMap<String, serde_json::Value>) -> R,
+    ) -> R {
+        let file = ctx.game.records.file(&mut ctx.vault);
+        f(&file.games)
+    }
+
     /// The records as they go to the player's account: every key but the
     /// ones that stay on this computer, as JSON, and whether they hold any
     /// progress (see [`crate::merge::is_progress`]). `None` when the records
@@ -328,6 +337,7 @@ impl Records {
             Self::store(ctx, &key, &scores);
         }
         crate::tutorial::mark_played(ctx, game.split('/').next().unwrap_or(game));
+        crate::game_center::on_score_recorded(ctx, game, board, result);
         result
     }
 }

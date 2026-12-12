@@ -386,6 +386,19 @@ impl Menu for Lobby {
                 ctx.push(crate::soundtrack::Albums::new())
             })
             .help("Browse music from every game. Tracks unlock the first time they play."),
+        ]);
+        if ctx.game_center.is_available() {
+            items.push(
+                MenuItem::new(
+                    parlor_core::game_center::ROW_LABEL,
+                    |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
+                        parlor_core::game_center::open_dashboard(ctx);
+                    },
+                )
+                .help(parlor_core::game_center::ROW_HELP),
+            );
+        }
+        items.extend([
             MenuItem::new("Settings", |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
                 ctx.push(SettingsScreen::<Parlor>::new())
             })

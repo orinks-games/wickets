@@ -12,6 +12,7 @@ pub mod briefing;
 pub mod calendar;
 pub mod challenges;
 pub mod channel;
+pub mod game_center;
 pub mod help;
 pub mod menu_sounds;
 pub mod menus;
@@ -177,6 +178,17 @@ impl hearken::Game for Parlor {
 
     fn presence(ctx: &Ctx<Self>) -> Option<hearken::Presence> {
         Some(presence::outside_story(&ctx.game))
+    }
+
+    /// Apple Game Center on iPhone and iPad: sign-in, achievements,
+    /// leaderboards and the native dashboard.
+    fn game_center() -> Option<hearken::GameCenterConfig> {
+        Some(game_center::config())
+    }
+
+    fn pump(ctx: &mut Ctx<Self>, _dt: f64) -> Vec<()> {
+        game_center::pump(ctx);
+        Vec::new()
     }
 
     /// Every language Wicket's speaks: `lang/<code>.po`, merged with the
