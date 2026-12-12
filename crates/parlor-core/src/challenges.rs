@@ -289,6 +289,13 @@ impl Challenges {
         *days.entry(day).or_default() += 1;
         Records::store(ctx, "parlor/days", &days);
         crate::tutorial::mark_played(ctx, challenge.game);
+        crate::game_center::on_challenge_submitted(
+            ctx,
+            challenge.game,
+            challenge.period,
+            pace,
+            score,
+        );
         result
     }
 
