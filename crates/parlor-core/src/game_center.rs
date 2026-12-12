@@ -4,7 +4,7 @@
 //! Off iOS, or without Hearken's `game-center` feature, `ctx.game_center` is
 //! dormant and every call here returns at once without touching the records.
 
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 
 use hearken::game_center::{
     AchievementProgress, AuthState, DashboardPage, GameCenterConfig, GameCenterEvent,
@@ -193,9 +193,13 @@ pub fn on_challenge_submitted(
     period: Period,
     pace: Pace,
     score: u64,
+    result: ScoreResult,
 ) {
     if !ctx.game_center.is_available() || is_ignored_game(game) {
         return;
+    }
+    if is_real_new_best(result) {
+        record_new_best(ctx);
     }
     let stats = snapshot(ctx);
     let mut batch = Vec::new();
@@ -265,8 +269,11 @@ pub fn on_challenge_submitted(
             stats.challenges_completed as i64,
         );
     }
-    if pace != Pace::Relaxed && score > 0 {
-        let best = stats.best_challenge_score.max(score).min(i64::MAX as u64) as i64;
+    if pace != Pace::Relaxed {
+        let best = stats
+            .best_challenge_score
+            .map_or(score, |b| b.max(score))
+            .min(i64::MAX as u64) as i64;
         ctx.game_center
             .submit_score(leaderboards::BEST_CHALLENGE_SCORE, best);
     }
@@ -307,14 +314,27 @@ pub fn on_unlock_earned(ctx: &mut Ctx<Parlor>, game: &str) {
     }
 }
 
-/// Reports the personal-best achievement when a player beats a previous score.
-pub fn on_score_recorded(ctx: &mut Ctx<Parlor>, game: &str, result: ScoreResult) {
-    if !ctx.game_center.is_available() || is_ignored_game(game) {
+/// Reports the personal-best achievement when a player beats a previous score
+/// on a score board (ignoring cumulative progress counters such as days or
+/// nights).
+pub fn on_score_recorded(ctx: &mut Ctx<Parlor>, game: &str, board: &str, result: ScoreResult) {
+    if !ctx.game_center.is_available() || is_ignored_game(game) || is_progress_board(board) {
         return;
     }
-    if matches!(result, ScoreResult::NewBest { .. }) {
-        ctx.game_center.unlock_achievement(achievements::NEW_BEST);
+    if is_real_new_best(result) {
+        record_new_best(ctx);
     }
+}
+
+const NEW_BEST_KEY: &str = "parlor/new_best";
+
+fn is_real_new_best(result: ScoreResult) -> bool {
+    matches!(result, ScoreResult::NewBest { previous } if previous > 0)
+}
+
+fn record_new_best(ctx: &mut Ctx<Parlor>) {
+    Records::store(ctx, NEW_BEST_KEY, &true);
+    ctx.game_center.unlock_achievement(achievements::NEW_BEST);
 }
 
 /// Syncs all locally saved progression to Game Center. Used with
@@ -445,6 +465,13 @@ pub fn sync_all(ctx: &mut Ctx<Parlor>, show_banners: bool) {
         25,
         show_banners,
     );
+    if stats.has_new_best {
+        batch.push(AchievementProgress::new(
+            achievements::NEW_BEST,
+            100.0,
+            show_banners,
+        ));
+    }
 
     ctx.game_center.report_achievements(&batch);
 
@@ -468,8 +495,8 @@ pub fn sync_all(ctx: &mut Ctx<Parlor>, show_banners: bool) {
         ctx.game_center
             .submit_score(leaderboards::UNLOCKS_EARNED, stats.unlocks_earned as i64);
     }
-    if stats.best_challenge_score > 0 {
-        let best = stats.best_challenge_score.min(i64::MAX as u64) as i64;
+    if let Some(best_score) = stats.best_challenge_score {
+        let best = best_score.min(i64::MAX as u64) as i64;
         ctx.game_center
             .submit_score(leaderboards::BEST_CHALLENGE_SCORE, best);
     }
@@ -478,6 +505,15 @@ pub fn sync_all(ctx: &mut Ctx<Parlor>, show_banners: bool) {
 fn is_ignored_game(game: &str) -> bool {
     let root = game.split('/').next().unwrap_or(game);
     root.is_empty() || root == "dummy"
+}
+
+/// Boards used to track cumulative or campaign progress rather than a single
+/// run's high score.
+fn is_progress_board(board: &str) -> bool {
+    matches!(
+        board,
+        "days" | "nights" | "varieties" | "harvests" | "furthest" | "training"
+    )
 }
 
 fn push_milestone(
@@ -505,7 +541,8 @@ struct ProgressionSnapshot {
     daily_done: bool,
     weekly_done: bool,
     monthly_done: bool,
-    best_challenge_score: u64,
+    best_challenge_score: Option<u64>,
+    has_new_best: bool,
 }
 
 fn snapshot(ctx: &mut Ctx<Parlor>) -> ProgressionSnapshot {
@@ -514,8 +551,15 @@ fn snapshot(ctx: &mut Ctx<Parlor>) -> ProgressionSnapshot {
 
 fn summarize_entries(entries: &BTreeMap<String, Value>) -> ProgressionSnapshot {
     let mut stats = ProgressionSnapshot::default();
+    let mut played_games: BTreeSet<&str> = BTreeSet::new();
     for (key, value) in entries {
         if key.starts_with("dummy/") {
+            continue;
+        }
+        if key == NEW_BEST_KEY {
+            if value.as_bool() == Some(true) {
+                stats.has_new_best = true;
+            }
             continue;
         }
         if key == "parlor/days" {
@@ -536,9 +580,15 @@ fn summarize_entries(entries: &BTreeMap<String, Value>) -> ProgressionSnapshot {
             }
             continue;
         }
-        if key.ends_with("/played") {
-            if value.as_bool() == Some(true) {
-                stats.games_played = stats.games_played.saturating_add(1);
+        if let Some(game) = key.strip_suffix("/played") {
+            if value.as_bool() == Some(true) && !is_ignored_game(game) {
+                played_games.insert(game.split('/').next().unwrap_or(game));
+            }
+            continue;
+        }
+        if let Some(game) = key.strip_suffix("/scores") {
+            if value.as_object().is_some_and(|m| !m.is_empty()) && !is_ignored_game(game) {
+                played_games.insert(game.split('/').next().unwrap_or(game));
             }
             continue;
         }
@@ -556,8 +606,11 @@ fn summarize_entries(entries: &BTreeMap<String, Value>) -> ProgressionSnapshot {
             }
             continue;
         }
-        if key.ends_with("/challenges") {
+        if let Some(game) = key.strip_suffix("/challenges") {
             if let Some(map) = value.as_object() {
+                if !map.is_empty() && !is_ignored_game(game) {
+                    played_games.insert(game.split('/').next().unwrap_or(game));
+                }
                 for (slot, score) in map {
                     if slot.starts_with("daily:") {
                         stats.daily_done = true;
@@ -568,13 +621,15 @@ fn summarize_entries(entries: &BTreeMap<String, Value>) -> ProgressionSnapshot {
                     }
                     if !slot.ends_with("-relaxed") {
                         if let Some(s) = score.as_u64() {
-                            stats.best_challenge_score = stats.best_challenge_score.max(s);
+                            stats.best_challenge_score =
+                                Some(stats.best_challenge_score.map_or(s, |b| b.max(s)));
                         }
                     }
                 }
             }
         }
     }
+    stats.games_played = played_games.len().min(u32::MAX as usize) as u32;
     stats
 }
 
@@ -790,5 +845,81 @@ mod tests {
             state.lock().unwrap().shown_dashboards,
             vec![DashboardPage::Default]
         );
+    }
+
+    #[test]
+    fn signed_out_new_best_and_challenge_new_best_sync_and_counters_do_not() {
+        let (mut h, fake) = with_fake_gc();
+        let state = fake.state();
+
+        // Progress counter boards must not unlock NEW_BEST.
+        Records::record(&mut h.app.ctx, "rooftop-garden", "days", 1);
+        Records::record(&mut h.app.ctx, "rooftop-garden", "days", 2);
+        Records::record(&mut h.app.ctx, "lantern-lake", "nights", 1);
+        Records::record(&mut h.app.ctx, "lantern-lake", "nights", 2);
+        sign_in(&mut h, &fake);
+        assert!(!state
+            .lock()
+            .unwrap()
+            .reported_achievements
+            .iter()
+            .any(|a| a.id == achievements::NEW_BEST));
+
+        // Challenge NewBest unlocks NEW_BEST.
+        h.app.ctx.game.today = Some(Date::new(2026, 4, 10));
+        let c = Challenge::current(&h.app.ctx, "belfry", Period::Daily);
+        Challenges::submit(&mut h.app.ctx, &c, 100);
+        assert!(!state
+            .lock()
+            .unwrap()
+            .reported_achievements
+            .iter()
+            .any(|a| a.id == achievements::NEW_BEST));
+        Challenges::submit(&mut h.app.ctx, &c, 250);
+        assert!(state
+            .lock()
+            .unwrap()
+            .reported_achievements
+            .iter()
+            .any(|a| a.id == achievements::NEW_BEST && a.completed));
+
+        // Signed-out NewBest persists and backfills on later sign-in.
+        let (mut h2, fake2) = with_fake_gc();
+        let state2 = fake2.state();
+        Records::record(&mut h2.app.ctx, "belfry", "best", 100);
+        Records::record(&mut h2.app.ctx, "belfry", "best", 200);
+        assert!(state2.lock().unwrap().reported_achievements.is_empty());
+        sign_in(&mut h2, &fake2);
+        assert!(state2
+            .lock()
+            .unwrap()
+            .reported_achievements
+            .iter()
+            .any(|a| a.id == achievements::NEW_BEST && a.completed && !a.show_banner));
+    }
+
+    #[test]
+    fn zero_score_challenge_ranks_and_legacy_saves_count_played_games() {
+        let (mut h, fake) = with_fake_gc();
+        let state = fake.state();
+
+        // Legacy save with scores and challenges but no `<game>/played` flag.
+        let mut legacy_scores = BTreeMap::new();
+        legacy_scores.insert("best".to_string(), 50u64);
+        Records::store(&mut h.app.ctx, "belfry/scores", &legacy_scores);
+        let mut legacy_challenges = BTreeMap::new();
+        legacy_challenges.insert("daily:2026-04-01".to_string(), 0u64);
+        Records::store(&mut h.app.ctx, "larkfield/challenges", &legacy_challenges);
+
+        sign_in(&mut h, &fake);
+        let guard = state.lock().unwrap();
+        assert!(guard
+            .submitted_scores
+            .iter()
+            .any(|s| s.leaderboard_id == leaderboards::GAMES_PLAYED && s.score == 2));
+        assert!(guard
+            .submitted_scores
+            .iter()
+            .any(|s| s.leaderboard_id == leaderboards::BEST_CHALLENGE_SCORE && s.score == 0));
     }
 }

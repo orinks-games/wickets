@@ -337,7 +337,7 @@ impl Records {
             Self::store(ctx, &key, &scores);
         }
         crate::tutorial::mark_played(ctx, game.split('/').next().unwrap_or(game));
-        crate::game_center::on_score_recorded(ctx, game, result);
+        crate::game_center::on_score_recorded(ctx, game, board, result);
         result
     }
 }

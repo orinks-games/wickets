@@ -295,6 +295,7 @@ impl Challenges {
             challenge.period,
             pace,
             score,
+            result,
         );
         result
     }
