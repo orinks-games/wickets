@@ -679,6 +679,226 @@ msgid "testers"
 msgstr ""
 
 #: crates/parlor-core/src/game_center.rs
+msgid "Achievements"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Check your achievements and progress."
+msgstr ""
+
+#. placeholders: {name}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}, earned"
+msgstr ""
+
+#. placeholders: {name}, {current}, {target}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}, {current} of {target}"
+msgstr ""
+
+#. placeholders: {name}
+#: crates/parlor-core/src/game_center.rs crates/parlor-core/src/menus/labels.rs games/freewheel/src/shop.rs games/neon-rail/src/menus.rs
+msgid "{name}, locked"
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/game_center.rs
+msgid "Earned."
+msgstr ""
+
+#. placeholders: {name}, {rule}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}. Earned. {rule}"
+msgstr ""
+
+#. placeholders: {name}, {current}, {target}, {rule}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}. {current} of {target}. {rule}"
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/game_center.rs
+msgid "Locked."
+msgstr ""
+
+#. placeholders: {name}, {rule}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}. Locked. {rule}"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "First Game"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Play your first game in Wicket's."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Parlor Regular"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Play 5 different games."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Parlor Explorer"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Play 10 different games."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Parlor Veteran"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Play 20 different games."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "First Lesson"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish a game's tutorial."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Quick Study"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish 5 game tutorials."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "First Challenge"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish any daily, weekly, or monthly challenge."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Daily Challenger"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish a daily challenge."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Weekly Challenger"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish a weekly challenge."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Monthly Challenger"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish a monthly challenge."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "3-Day Streak"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish challenges 3 days in a row."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "7-Day Streak"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish challenges 7 days in a row."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "30-Day Streak"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish challenges 30 days in a row."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "25 Challenges"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish 25 challenges in total."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "First Unlock"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn your first unlockable."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Collector"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn 10 unlockables across all games."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Grand Collector"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn 25 unlockables across all games."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "New Best"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Beat your own high score in any game."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid ""
+"Up and Down move through the list, Enter reads the chosen achievement, F1 "
+"reads how to earn it, Escape goes back."
+msgstr ""
+
+#. placeholders: {earned}, {total}
+#: crates/parlor-core/src/game_center.rs
+msgid "{earned} of {total} earned"
+msgstr ""
+
+#. placeholders: {earned}, {total}
+#: crates/parlor-core/src/game_center.rs
+msgid "{earned} of {total} achievements earned."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Your total achievements earned in Wicket's."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs crates/parlor-core/src/menus/labels.rs crates/wickets/src/soundtrack.rs games/basket-run/src/practice.rs hearken/crates/hearken-app/src/bindings/names.rs
+msgid "Back"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs crates/wickets/src/lobby.rs crates/wickets/src/soundtrack.rs crates/wickets/src/today.rs
+msgid "Return to the lobby."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
 msgid "Game Center"
 msgstr ""
 
@@ -814,10 +1034,6 @@ msgstr ""
 msgid "Challenges"
 msgstr ""
 
-#: crates/parlor-core/src/menus/labels.rs crates/wickets/src/soundtrack.rs games/basket-run/src/practice.rs games/belfry/src/soundcheck.rs hearken/crates/hearken-app/src/bindings/names.rs
-msgid "Back"
-msgstr ""
-
 #: crates/parlor-core/src/menus/labels.rs
 msgid "Back to the parlor"
 msgstr ""
@@ -860,11 +1076,6 @@ msgstr ""
 
 #: crates/parlor-core/src/menus/labels.rs
 msgid "Hear the results again"
-msgstr ""
-
-#. placeholders: {name}
-#: crates/parlor-core/src/menus/labels.rs games/freewheel/src/shop.rs games/neon-rail/src/menus.rs
-msgid "{name}, locked"
 msgstr ""
 
 #. placeholders: {UNLOCKS}, {earned}, {of}
@@ -3880,10 +4091,6 @@ msgstr ""
 
 #: crates/wickets/src/lobby.rs
 msgid "Classic card and dice games you can play at your own pace."
-msgstr ""
-
-#: crates/wickets/src/lobby.rs crates/wickets/src/soundtrack.rs crates/wickets/src/today.rs
-msgid "Return to the lobby."
 msgstr ""
 
 #: crates/wickets/src/lobby.rs games/midnight-lanes/src/progress.rs hearken/crates/hearken-app/src/lobby.rs
@@ -12668,11 +12875,6 @@ msgstr ""
 #. placeholders: {needs}, {name}, {more}
 #: games/birdsong-trail/src/public.rs
 msgid "Meet {needs} kinds of bird to open the {name}, {more}."
-msgstr ""
-
-#. one sentence of a longer line
-#: games/birdsong-trail/src/public.rs
-msgid "Locked."
 msgstr ""
 
 #. placeholders: {said}

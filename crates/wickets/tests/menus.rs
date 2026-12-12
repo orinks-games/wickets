@@ -696,3 +696,40 @@ fn lobby_game_center_row_appears_when_available() {
         vec![DashboardPage::Default]
     );
 }
+
+#[test]
+fn lobby_achievements_row_opens_screen_on_desktop() {
+    let mut h = Headless::new(data(), Lobby::new());
+    h.frame(0.0);
+    assert!(rows(&h)
+        .iter()
+        .any(|r| r == parlor_core::game_center::ACHIEVEMENTS_ROW_LABEL));
+
+    goto(&mut h, parlor_core::game_center::ACHIEVEMENTS_ROW_LABEL);
+    h.press(Key::Return);
+    h.frame(0.0);
+    assert_eq!(
+        h.app.stack_names().last().copied(),
+        Some(parlor_core::game_center::ACHIEVEMENTS_SCREEN_NAME)
+    );
+
+    let items = rows(&h);
+    assert_eq!(items.len(), 20);
+    assert_eq!(items[0], "0 of 18 earned");
+    assert_eq!(items[1], "First Game, locked");
+    assert_eq!(items[2], "Parlor Regular, 0 of 5");
+    assert_eq!(items[19], "Back");
+
+    // Activating an achievement speaks its name, status, and rule.
+    h.press(Key::Down);
+    h.clear();
+    h.press(Key::Return);
+    let said = h.spoken().join(" ");
+    assert!(said.contains("First Game"), "{said}");
+    assert!(said.contains("Play your first game"), "{said}");
+
+    // Escape returns to the lobby.
+    h.press(Key::Escape);
+    h.frame(0.0);
+    assert_eq!(h.app.stack_names().last().copied(), Some("lobby"));
+}

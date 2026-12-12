@@ -521,6 +521,174 @@ msgstr "開発版"
 msgid "testers"
 msgstr ""
 
+msgid "Achievements"
+msgstr ""
+
+msgid "Check your achievements and progress."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}, earned"
+msgstr ""
+
+#. placeholders: {name}, {current}, {target}
+msgid "{name}, {current} of {target}"
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}, locked"
+msgstr "{name}、未解放"
+
+#. one sentence of a longer line
+msgid "Earned."
+msgstr ""
+
+#. placeholders: {name}, {rule}
+msgid "{name}. Earned. {rule}"
+msgstr ""
+
+#. placeholders: {name}, {current}, {target}, {rule}
+msgid "{name}. {current} of {target}. {rule}"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Locked."
+msgstr "未解放。"
+
+#. placeholders: {name}, {rule}
+msgid "{name}. Locked. {rule}"
+msgstr ""
+
+msgid "First Game"
+msgstr ""
+
+msgid "Play your first game in Wicket's."
+msgstr ""
+
+msgid "Parlor Regular"
+msgstr ""
+
+msgid "Play 5 different games."
+msgstr ""
+
+msgid "Parlor Explorer"
+msgstr ""
+
+msgid "Play 10 different games."
+msgstr ""
+
+msgid "Parlor Veteran"
+msgstr ""
+
+msgid "Play 20 different games."
+msgstr ""
+
+msgid "First Lesson"
+msgstr ""
+
+msgid "Finish a game's tutorial."
+msgstr ""
+
+msgid "Quick Study"
+msgstr ""
+
+msgid "Finish 5 game tutorials."
+msgstr ""
+
+msgid "First Challenge"
+msgstr ""
+
+msgid "Finish any daily, weekly, or monthly challenge."
+msgstr ""
+
+msgid "Daily Challenger"
+msgstr ""
+
+msgid "Finish a daily challenge."
+msgstr ""
+
+msgid "Weekly Challenger"
+msgstr ""
+
+msgid "Finish a weekly challenge."
+msgstr ""
+
+msgid "Monthly Challenger"
+msgstr ""
+
+msgid "Finish a monthly challenge."
+msgstr ""
+
+msgid "3-Day Streak"
+msgstr ""
+
+msgid "Finish challenges 3 days in a row."
+msgstr ""
+
+msgid "7-Day Streak"
+msgstr ""
+
+msgid "Finish challenges 7 days in a row."
+msgstr ""
+
+msgid "30-Day Streak"
+msgstr ""
+
+msgid "Finish challenges 30 days in a row."
+msgstr ""
+
+msgid "25 Challenges"
+msgstr ""
+
+msgid "Finish 25 challenges in total."
+msgstr ""
+
+msgid "First Unlock"
+msgstr ""
+
+msgid "Earn your first unlockable."
+msgstr ""
+
+msgid "Collector"
+msgstr ""
+
+msgid "Earn 10 unlockables across all games."
+msgstr ""
+
+msgid "Grand Collector"
+msgstr ""
+
+msgid "Earn 25 unlockables across all games."
+msgstr ""
+
+msgid "New Best"
+msgstr ""
+
+msgid "Beat your own high score in any game."
+msgstr ""
+
+msgid ""
+"Up and Down move through the list, Enter reads the chosen achievement, F1 "
+"reads how to earn it, Escape goes back."
+msgstr ""
+
+#. placeholders: {earned}, {total}
+msgid "{earned} of {total} earned"
+msgstr ""
+
+#. placeholders: {earned}, {total}
+msgid "{earned} of {total} achievements earned."
+msgstr ""
+
+msgid "Your total achievements earned in Wicket's."
+msgstr ""
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Return to the lobby."
+msgstr "ロビーに戻ります。"
+
 msgid "Game Center"
 msgstr ""
 
@@ -627,9 +795,6 @@ msgstr "設定"
 msgid "Challenges"
 msgstr "チャレンジ"
 
-msgid "Back"
-msgstr "戻る"
-
 msgid "Back to the parlor"
 msgstr "遊戯館に戻る"
 
@@ -662,10 +827,6 @@ msgstr "もう一度挑戦"
 
 msgid "Hear the results again"
 msgstr "結果をもう一度聞く"
-
-#. placeholders: {name}
-msgid "{name}, locked"
-msgstr "{name}、未解放"
 
 #. placeholders: {UNLOCKS}, {earned}, {of}
 msgid "{UNLOCKS}, {earned} of {of}"
@@ -3060,9 +3221,6 @@ msgstr ""
 
 msgid "Classic card and dice games you can play at your own pace."
 msgstr ""
-
-msgid "Return to the lobby."
-msgstr "ロビーに戻ります。"
 
 msgid "game"
 msgstr "ゲーム"
@@ -10116,10 +10274,6 @@ msgstr "あと{more}種類"
 #. placeholders: {needs}, {name}, {more}
 msgid "Meet {needs} kinds of bird to open the {name}, {more}."
 msgstr "{needs}種類の鳥に会うと{name}が開きます。{more}。"
-
-#. one sentence of a longer line
-msgid "Locked."
-msgstr "未解放。"
 
 #. placeholders: {said}
 msgid "Locked. {said}"
