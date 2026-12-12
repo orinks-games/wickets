@@ -1,15 +1,17 @@
-//! Apple Game Center on iPhone and iPad: sign-in, achievements, leaderboards
-//! and the native dashboard.
+//! Achievements and Apple Game Center integration.
 //!
-//! Off iOS, or without Hearken's `game-center` feature, `ctx.game_center` is
-//! dormant and every call here returns at once without touching the records.
+//! All 18 Wicket's achievements are tracked locally from [`Records`] on every
+//! platform and browsable from [`AchievementsScreen`]. On iPhone and iPad,
+//! `ctx.game_center` also syncs those achievements and 5 leaderboards with
+//! Apple Game Center and opens the native dashboard.
 
 use std::collections::{BTreeMap, BTreeSet};
 
 use hearken::game_center::{
     AchievementProgress, AuthState, DashboardPage, GameCenterConfig, GameCenterEvent,
 };
-use hearken::Ctx;
+use hearken::menu::{Menu, MenuCore, MenuItem};
+use hearken::{Ctx, UiSound};
 use serde_json::Value;
 
 use crate::{Date, Pace, Parlor, Period, Records, ScoreResult};
@@ -66,6 +68,294 @@ pub mod leaderboards {
     pub const UNLOCKS_EARNED: &str = "net.orinks.wickets.lb.unlocks_earned";
     /// Highest single challenge score at normal or quick pace.
     pub const BEST_CHALLENGE_SCORE: &str = "net.orinks.wickets.lb.best_challenge_score";
+}
+
+/// Lobby menu row label for the in-game achievements screen on all platforms.
+pub const ACHIEVEMENTS_ROW_LABEL: &str = "Achievements";
+
+/// Lobby menu row help text for the in-game achievements screen.
+pub const ACHIEVEMENTS_ROW_HELP: &str = "Check your achievements and progress.";
+
+/// `State::name` for [`AchievementsScreen`].
+pub const ACHIEVEMENTS_SCREEN_NAME: &str = "parlor_achievements";
+
+/// Static definition of one Wicket's achievement.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct AchievementDef {
+    pub id: &'static str,
+    pub name: &'static str,
+    pub rule: &'static str,
+    pub target: u32,
+}
+
+/// Live progress for one achievement, computed from saved [`Records`].
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct AchievementStatus {
+    pub def: AchievementDef,
+    pub current: u32,
+    pub earned: bool,
+}
+
+impl AchievementStatus {
+    /// Row label shown in [`AchievementsScreen`].
+    pub fn row_label(&self) -> String {
+        if self.earned {
+            format!("{}, earned", self.def.name)
+        } else if self.def.target > 1 {
+            format!("{}, {} of {}", self.def.name, self.current, self.def.target)
+        } else {
+            format!("{}, locked", self.def.name)
+        }
+    }
+
+    /// Spoken summary when the player activates the achievement row.
+    pub fn detail_line(&self) -> String {
+        if self.earned {
+            format!("{}. Earned. {}", self.def.name, self.def.rule)
+        } else if self.def.target > 1 {
+            format!(
+                "{}. {} of {}. {}",
+                self.def.name, self.current, self.def.target, self.def.rule
+            )
+        } else {
+            format!("{}. Locked. {}", self.def.name, self.def.rule)
+        }
+    }
+}
+
+/// The 18 Wicket's achievements, shared between the in-game screen and iOS
+/// Game Center.
+pub const ACHIEVEMENTS: &[AchievementDef] = &[
+    AchievementDef {
+        id: achievements::FIRST_GAME,
+        name: "First Game",
+        rule: "Play your first game in Wicket's.",
+        target: 1,
+    },
+    AchievementDef {
+        id: achievements::PARLOR_REGULAR,
+        name: "Parlor Regular",
+        rule: "Play 5 different games.",
+        target: 5,
+    },
+    AchievementDef {
+        id: achievements::PARLOR_EXPLORER,
+        name: "Parlor Explorer",
+        rule: "Play 10 different games.",
+        target: 10,
+    },
+    AchievementDef {
+        id: achievements::PARLOR_VETERAN,
+        name: "Parlor Veteran",
+        rule: "Play 20 different games.",
+        target: 20,
+    },
+    AchievementDef {
+        id: achievements::FIRST_LESSON,
+        name: "First Lesson",
+        rule: "Finish a game's tutorial.",
+        target: 1,
+    },
+    AchievementDef {
+        id: achievements::QUICK_STUDY,
+        name: "Quick Study",
+        rule: "Finish 5 game tutorials.",
+        target: 5,
+    },
+    AchievementDef {
+        id: achievements::FIRST_CHALLENGE,
+        name: "First Challenge",
+        rule: "Finish any daily, weekly, or monthly challenge.",
+        target: 1,
+    },
+    AchievementDef {
+        id: achievements::DAILY_CHALLENGER,
+        name: "Daily Challenger",
+        rule: "Finish a daily challenge.",
+        target: 1,
+    },
+    AchievementDef {
+        id: achievements::WEEKLY_CHALLENGER,
+        name: "Weekly Challenger",
+        rule: "Finish a weekly challenge.",
+        target: 1,
+    },
+    AchievementDef {
+        id: achievements::MONTHLY_CHALLENGER,
+        name: "Monthly Challenger",
+        rule: "Finish a monthly challenge.",
+        target: 1,
+    },
+    AchievementDef {
+        id: achievements::STREAK_3,
+        name: "3-Day Streak",
+        rule: "Finish challenges 3 days in a row.",
+        target: 3,
+    },
+    AchievementDef {
+        id: achievements::STREAK_7,
+        name: "7-Day Streak",
+        rule: "Finish challenges 7 days in a row.",
+        target: 7,
+    },
+    AchievementDef {
+        id: achievements::STREAK_30,
+        name: "30-Day Streak",
+        rule: "Finish challenges 30 days in a row.",
+        target: 30,
+    },
+    AchievementDef {
+        id: achievements::CHALLENGES_25,
+        name: "25 Challenges",
+        rule: "Finish 25 challenges in total.",
+        target: 25,
+    },
+    AchievementDef {
+        id: achievements::FIRST_UNLOCK,
+        name: "First Unlock",
+        rule: "Earn your first unlockable.",
+        target: 1,
+    },
+    AchievementDef {
+        id: achievements::COLLECTOR_10,
+        name: "Collector",
+        rule: "Earn 10 unlockables across all games.",
+        target: 10,
+    },
+    AchievementDef {
+        id: achievements::COLLECTOR_25,
+        name: "Grand Collector",
+        rule: "Earn 25 unlockables across all games.",
+        target: 25,
+    },
+    AchievementDef {
+        id: achievements::NEW_BEST,
+        name: "New Best",
+        rule: "Beat your own high score in any game.",
+        target: 1,
+    },
+];
+
+/// Returns live status for all 18 achievements from saved [`Records`].
+pub fn achievements_status(ctx: &mut Ctx<Parlor>) -> Vec<AchievementStatus> {
+    let stats = snapshot(ctx);
+    evaluate_achievements(&stats)
+}
+
+/// Returns `(earned, total)` achievement counts from saved [`Records`].
+pub fn earned_count(ctx: &mut Ctx<Parlor>) -> (usize, usize) {
+    let list = achievements_status(ctx);
+    let earned = list.iter().filter(|a| a.earned).count();
+    (earned, list.len())
+}
+
+fn evaluate_achievements(stats: &ProgressionSnapshot) -> Vec<AchievementStatus> {
+    ACHIEVEMENTS
+        .iter()
+        .copied()
+        .map(|def| {
+            let raw = match def.id {
+                achievements::FIRST_GAME
+                | achievements::PARLOR_REGULAR
+                | achievements::PARLOR_EXPLORER
+                | achievements::PARLOR_VETERAN => stats.games_played,
+                achievements::FIRST_LESSON | achievements::QUICK_STUDY => stats.tutorials_done,
+                achievements::FIRST_CHALLENGE | achievements::CHALLENGES_25 => {
+                    stats.challenges_completed
+                }
+                achievements::DAILY_CHALLENGER => u32::from(stats.daily_done),
+                achievements::WEEKLY_CHALLENGER => u32::from(stats.weekly_done),
+                achievements::MONTHLY_CHALLENGER => u32::from(stats.monthly_done),
+                achievements::STREAK_3 | achievements::STREAK_7 | achievements::STREAK_30 => {
+                    stats.best_challenge_streak
+                }
+                achievements::FIRST_UNLOCK
+                | achievements::COLLECTOR_10
+                | achievements::COLLECTOR_25 => stats.unlocks_earned,
+                achievements::NEW_BEST => u32::from(stats.has_new_best),
+                _ => 0,
+            };
+            let current = raw.min(def.target);
+            AchievementStatus {
+                def,
+                current,
+                earned: current >= def.target,
+            }
+        })
+        .collect()
+}
+
+/// In-game screen listing all 18 Wicket's achievements with earned state and
+/// progress.
+pub struct AchievementsScreen {
+    menu: MenuCore<Self, Parlor>,
+}
+
+impl AchievementsScreen {
+    pub fn new() -> Self {
+        AchievementsScreen {
+            menu: MenuCore::new(ACHIEVEMENTS_ROW_LABEL).with_intro_help(
+                "Up and Down move through the list, Enter reads the chosen achievement, \
+                 F1 reads how to earn it, Escape goes back.",
+            ),
+        }
+    }
+}
+
+impl Default for AchievementsScreen {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
+impl Menu for AchievementsScreen {
+    type Game = Parlor;
+
+    fn name(&self) -> &'static str {
+        ACHIEVEMENTS_SCREEN_NAME
+    }
+
+    fn menu(&self) -> &MenuCore<Self, Parlor> {
+        &self.menu
+    }
+
+    fn menu_mut(&mut self) -> &mut MenuCore<Self, Parlor> {
+        &mut self.menu
+    }
+
+    fn build_items(&mut self, ctx: &mut Ctx<Parlor>) -> Vec<MenuItem<Self, Parlor>> {
+        let list = achievements_status(ctx);
+        let earned = list.iter().filter(|a| a.earned).count();
+        let total = list.len();
+        let summary = format!("{earned} of {total} earned");
+        let summary_say = format!("{earned} of {total} achievements earned.");
+
+        let mut items = Vec::with_capacity(list.len() + 2);
+        items.push(
+            MenuItem::new(summary, move |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
+                ctx.say(&summary_say);
+            })
+            .help("Your total achievements earned in Wicket's."),
+        );
+        for item in list {
+            let label = item.row_label();
+            let detail = item.detail_line();
+            items.push(
+                MenuItem::new(label, move |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
+                    ctx.say(&detail);
+                })
+                .help(item.def.rule),
+            );
+        }
+        items.push(
+            MenuItem::new("Back", |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
+                ctx.play_ui(UiSound::Back);
+                ctx.pop()
+            })
+            .help("Return to the lobby."),
+        );
+        items
+    }
 }
 
 /// Lobby menu row label on iOS.
@@ -195,11 +485,14 @@ pub fn on_challenge_submitted(
     score: u64,
     result: ScoreResult,
 ) {
-    if !ctx.game_center.is_available() || is_ignored_game(game) {
+    if is_ignored_game(game) {
         return;
     }
-    if is_real_new_best(result) {
+    if matches!(result, ScoreResult::NewBest { .. }) {
         record_new_best(ctx);
+    }
+    if !ctx.game_center.is_available() {
+        return;
     }
     let stats = snapshot(ctx);
     let mut batch = Vec::new();
@@ -318,7 +611,7 @@ pub fn on_unlock_earned(ctx: &mut Ctx<Parlor>, game: &str) {
 /// on a score board (ignoring cumulative progress counters such as days or
 /// nights).
 pub fn on_score_recorded(ctx: &mut Ctx<Parlor>, game: &str, board: &str, result: ScoreResult) {
-    if !ctx.game_center.is_available() || is_ignored_game(game) || is_progress_board(board) {
+    if is_ignored_game(game) || is_progress_board(board) {
         return;
     }
     if is_real_new_best(result) {
@@ -334,7 +627,9 @@ fn is_real_new_best(result: ScoreResult) -> bool {
 
 fn record_new_best(ctx: &mut Ctx<Parlor>) {
     Records::store(ctx, NEW_BEST_KEY, &true);
-    ctx.game_center.unlock_achievement(achievements::NEW_BEST);
+    if ctx.game_center.is_available() {
+        ctx.game_center.unlock_achievement(achievements::NEW_BEST);
+    }
 }
 
 /// Syncs all locally saved progression to Game Center. Used with
@@ -896,6 +1191,23 @@ mod tests {
             .reported_achievements
             .iter()
             .any(|a| a.id == achievements::NEW_BEST && a.completed && !a.show_banner));
+
+        // Beating a saved zero challenge score unlocks NEW_BEST.
+        let mut h3 = Headless::new(Default::default(), Base);
+        h3.app.ctx.game.today = Some(Date::new(2026, 4, 11));
+        let c3 = Challenge::current(&h3.app.ctx, "belfry", Period::Daily);
+        Challenges::submit(&mut h3.app.ctx, &c3, 0);
+        assert!(!achievements_status(&mut h3.app.ctx)
+            .iter()
+            .find(|a| a.def.id == achievements::NEW_BEST)
+            .unwrap()
+            .earned);
+        Challenges::submit(&mut h3.app.ctx, &c3, 50);
+        assert!(achievements_status(&mut h3.app.ctx)
+            .iter()
+            .find(|a| a.def.id == achievements::NEW_BEST)
+            .unwrap()
+            .earned);
     }
 
     #[test]
@@ -921,5 +1233,60 @@ mod tests {
             .submitted_scores
             .iter()
             .any(|s| s.leaderboard_id == leaderboards::BEST_CHALLENGE_SCORE && s.score == 0));
+    }
+
+    #[test]
+    fn desktop_achievements_track_all_18_and_persist_new_best_without_game_center() {
+        let mut h = Headless::new(Default::default(), Base);
+        assert!(!h.app.ctx.game_center.is_available());
+        assert_eq!(ACHIEVEMENTS.len(), 18);
+        assert_eq!(earned_count(&mut h.app.ctx), (0, 18));
+
+        // Play a game, finish a tutorial, earn an unlock, beat a high score,
+        // and finish a daily challenge — all on desktop (no Game Center).
+        crate::tutorial::note_played(&mut h.app.ctx, "belfry");
+        crate::tutorial::mark_tutorial_done(&mut h.app.ctx, "belfry");
+        Unlocks::earn(&mut h.app.ctx, "belfry", "u1");
+        Records::record(&mut h.app.ctx, "belfry", "best", 100);
+        Records::record(&mut h.app.ctx, "belfry", "best", 250);
+        h.app.ctx.game.today = Some(Date::new(2026, 4, 15));
+        let c = Challenge::current(&h.app.ctx, "belfry", Period::Daily);
+        Challenges::submit(&mut h.app.ctx, &c, 300);
+
+        let statuses = achievements_status(&mut h.app.ctx);
+        assert_eq!(statuses.len(), 18);
+        let by_id = |id: &str| statuses.iter().find(|s| s.def.id == id).unwrap();
+
+        assert!(by_id(achievements::FIRST_GAME).earned);
+        assert_eq!(by_id(achievements::PARLOR_REGULAR).current, 1);
+        assert!(!by_id(achievements::PARLOR_REGULAR).earned);
+        assert!(by_id(achievements::FIRST_LESSON).earned);
+        assert!(by_id(achievements::FIRST_UNLOCK).earned);
+        assert!(by_id(achievements::FIRST_CHALLENGE).earned);
+        assert!(by_id(achievements::DAILY_CHALLENGER).earned);
+        assert!(by_id(achievements::NEW_BEST).earned);
+        assert!(!by_id(achievements::WEEKLY_CHALLENGER).earned);
+        assert_eq!(earned_count(&mut h.app.ctx), (6, 18));
+    }
+
+    #[test]
+    fn achievements_screen_lists_summary_all_18_and_back() {
+        let mut h = Headless::new(Default::default(), AchievementsScreen::new());
+        crate::tutorial::note_played(&mut h.app.ctx, "belfry");
+        h.app.ctx.replace(AchievementsScreen::new());
+        h.frame(0.0);
+
+        let items: Vec<String> = h
+            .app
+            .top_lines()
+            .into_iter()
+            .skip(1)
+            .map(|l| l.trim_start_matches(['>', ' ']).to_string())
+            .collect();
+        assert_eq!(items.len(), 20);
+        assert_eq!(items[0], "1 of 18 earned");
+        assert_eq!(items[1], "First Game, earned");
+        assert_eq!(items[2], "Parlor Regular, 1 of 5");
+        assert_eq!(items[19], "Back");
     }
 }

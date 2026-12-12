@@ -386,6 +386,13 @@ impl Menu for Lobby {
                 ctx.push(crate::soundtrack::Albums::new())
             })
             .help("Browse music from every game. Tracks unlock the first time they play."),
+            MenuItem::new(
+                parlor_core::game_center::ACHIEVEMENTS_ROW_LABEL,
+                |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
+                    ctx.push(parlor_core::game_center::AchievementsScreen::new());
+                },
+            )
+            .help(parlor_core::game_center::ACHIEVEMENTS_ROW_HELP),
         ]);
         if ctx.game_center.is_available() {
             items.push(
