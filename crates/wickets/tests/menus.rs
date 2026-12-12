@@ -714,18 +714,19 @@ fn lobby_achievements_row_opens_screen_on_desktop() {
     );
 
     let items = rows(&h);
-    assert_eq!(items.len(), 20);
-    assert_eq!(items[0], "0 of 18 earned");
-    assert_eq!(items[1], "First Game, locked");
-    assert_eq!(items[2], "Parlor Regular, 0 of 5");
-    assert_eq!(items[19], "Back");
+    let total = parlor_core::game_center::ACHIEVEMENTS.len();
+    assert_eq!(items.len(), total + 2);
+    assert_eq!(items[0], format!("0 of {total} earned"));
+    assert_eq!(items[1], "Open for Business, locked");
+    assert_eq!(items[2], "Parlor Circuit, 0 of 10");
+    assert_eq!(items[total + 1], "Back");
 
     // Activating an achievement speaks its name, status, and rule.
     h.press(Key::Down);
     h.clear();
     h.press(Key::Return);
     let said = h.spoken().join(" ");
-    assert!(said.contains("First Game"), "{said}");
+    assert!(said.contains("Open for Business"), "{said}");
     assert!(said.contains("Play your first game"), "{said}");
 
     // Escape returns to the lobby.

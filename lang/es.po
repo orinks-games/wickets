@@ -560,112 +560,244 @@ msgstr "Bloqueado."
 msgid "{name}. Locked. {rule}"
 msgstr ""
 
-msgid "First Game"
+msgid "Open for Business"
 msgstr ""
 
 msgid "Play your first game in Wicket's."
 msgstr ""
 
-msgid "Parlor Regular"
+msgid "Parlor Circuit"
 msgstr ""
 
-msgid "Play 5 different games."
+msgid "Play 10 different games in Wicket's."
 msgstr ""
 
-msgid "Parlor Explorer"
+msgid "Full House"
 msgstr ""
 
-msgid "Play 10 different games."
+msgid "Play 25 different games in Wicket's."
 msgstr ""
 
-msgid "Parlor Veteran"
+msgid "Triple Crown"
 msgstr ""
 
-msgid "Play 20 different games."
+msgid "Finish a daily, a weekly, and a monthly challenge."
 msgstr ""
 
-msgid "First Lesson"
-msgstr ""
-
-msgid "Finish a game's tutorial."
-msgstr ""
-
-msgid "Quick Study"
-msgstr ""
-
-msgid "Finish 5 game tutorials."
-msgstr ""
-
-msgid "First Challenge"
-msgstr ""
-
-msgid "Finish any daily, weekly, or monthly challenge."
-msgstr ""
-
-msgid "Daily Challenger"
-msgstr ""
-
-msgid "Finish a daily challenge."
-msgstr ""
-
-msgid "Weekly Challenger"
-msgstr ""
-
-msgid "Finish a weekly challenge."
-msgstr ""
-
-msgid "Monthly Challenger"
-msgstr ""
-
-msgid "Finish a monthly challenge."
-msgstr ""
-
-msgid "3-Day Streak"
-msgstr ""
-
-msgid "Finish challenges 3 days in a row."
-msgstr ""
-
-msgid "7-Day Streak"
+msgid "Week at the Board"
 msgstr ""
 
 msgid "Finish challenges 7 days in a row."
 msgstr ""
 
-msgid "30-Day Streak"
+msgid "Month at the Board"
 msgstr ""
 
 msgid "Finish challenges 30 days in a row."
 msgstr ""
 
-msgid "25 Challenges"
+msgid "Board Regular"
 msgstr ""
 
 msgid "Finish 25 challenges in total."
 msgstr ""
 
-msgid "First Unlock"
+msgid "Curio Cabinet"
 msgstr ""
 
-msgid "Earn your first unlockable."
+msgid "Earn 5 unlockables across all games."
 msgstr ""
 
-msgid "Collector"
-msgstr ""
-
-msgid "Earn 10 unlockables across all games."
-msgstr ""
-
-msgid "Grand Collector"
-msgstr ""
-
-msgid "Earn 25 unlockables across all games."
-msgstr ""
-
-msgid "New Best"
+msgid "Raising the Bar"
 msgstr ""
 
 msgid "Beat your own high score in any game."
+msgstr ""
+
+msgid "Crown Vault"
+msgstr ""
+
+msgid "Crack all 10 safes in Safecracker."
+msgstr ""
+
+msgid "Skyline Spire"
+msgstr ""
+
+msgid "Cross all 10 rooftop wires in Tightrope."
+msgstr ""
+
+msgid "Lunar Survey"
+msgstr ""
+
+msgid "Land on all 3 survey moons in Soft Landing."
+msgstr ""
+
+msgid "Deep Water"
+msgstr ""
+
+msgid "Reach dive 4 in Sonar Dive."
+msgstr ""
+
+msgid "Clear the Line"
+msgstr ""
+
+msgid "Pass 25 trains across your shifts in Signal Box."
+msgstr ""
+
+msgid "Turkey on Lane Nine"
+msgstr ""
+
+msgid "Bowl 3 strikes in a row in Midnight Lanes."
+msgstr ""
+
+msgid "Perfect 300"
+msgstr ""
+
+msgid "Bowl a perfect 300 game in Midnight Lanes."
+msgstr ""
+
+msgid "Midnight Forager"
+msgstr ""
+
+msgid "Reach pantry 5 in Pantry Mouse."
+msgstr ""
+
+msgid "City Courier"
+msgstr ""
+
+msgid "Finish 10 deliveries in Freewheel."
+msgstr ""
+
+msgid "Black Sky Ace"
+msgstr ""
+
+msgid "Reach pilot rank 5 in Neon Rail."
+msgstr ""
+
+msgid "Master Ringer"
+msgstr ""
+
+msgid "Solve 5 peals in Belfry."
+msgstr ""
+
+msgid "Saloon Shark"
+msgstr ""
+
+msgid "Win 3 saloon nights in Riverboat Dice."
+msgstr ""
+
+msgid "Clean Sweep"
+msgstr ""
+
+msgid "Win a deal of Fireside Patience."
+msgstr ""
+
+msgid "Into the Manor"
+msgstr ""
+
+msgid "Clear 10 floors of Nevermore Manor in Haunted Hallways."
+msgstr ""
+
+msgid "Heart of the Manor"
+msgstr ""
+
+msgid "Clear all 100 floors of Nevermore Manor in Haunted Hallways."
+msgstr ""
+
+msgid "Chart the Lake"
+msgstr ""
+
+msgid "Find all 8 landmarks in Lantern Lake."
+msgstr ""
+
+msgid "Living Tank"
+msgstr ""
+
+msgid "Stock 10 sea species in your Tide Pools aquarium."
+msgstr ""
+
+msgid "Rooftop Chorus"
+msgstr ""
+
+msgid "Reach a harmony of 5 blooming plants in Rooftop Garden."
+msgstr ""
+
+msgid "Four Seasons"
+msgstr ""
+
+msgid "Complete a full year in Larkfield."
+msgstr ""
+
+msgid "Down the Stream"
+msgstr ""
+
+msgid "Earn a star on all 4 streams in Little Rapids."
+msgstr ""
+
+msgid "Star Chart"
+msgstr ""
+
+msgid "Trace 8 constellations in Stargazer."
+msgstr ""
+
+msgid "Well-Stocked Shelf"
+msgstr ""
+
+msgid "Buy 8 teas in Slow Kettle."
+msgstr ""
+
+msgid "Dawn Chorus"
+msgstr ""
+
+msgid "Log 8 bird species in your Birdsong Trail guide."
+msgstr ""
+
+msgid "Meadow Chord"
+msgstr ""
+
+msgid "Create all 6 named chords in Firefly Meadow."
+msgstr ""
+
+msgid "Grand Finale"
+msgstr ""
+
+msgid "Clear all 20 shows in Liberty Lights."
+msgstr ""
+
+msgid "Full Table"
+msgstr ""
+
+msgid "Earn a star on all 8 courses in Harvest Feast."
+msgstr ""
+
+msgid "Workshop Hero"
+msgstr ""
+
+msgid "Finish Story mode in Winter Wonderland."
+msgstr ""
+
+msgid "Full Basket"
+msgstr ""
+
+msgid "Clear all 8 meadow rounds in Basket Run."
+msgstr ""
+
+msgid "Rooftop Archer"
+msgstr ""
+
+msgid "Clear all 6 rooftops in one run of Cupid's Quiver."
+msgstr ""
+
+msgid "Village Ceili"
+msgstr ""
+
+msgid "Earn a star on all 12 tunes in Clover Jig."
+msgstr ""
+
+msgid "Parade Leader"
+msgstr ""
+
+msgid "Earn a star on all 8 streets in Dragon Dance."
 msgstr ""
 
 msgid ""
@@ -701,6 +833,63 @@ msgstr ""
 
 msgid "Signing in to Game Center."
 msgstr ""
+
+msgid "cracked"
+msgstr ""
+
+msgid "furthest"
+msgstr ""
+
+msgid "cleared"
+msgstr ""
+
+msgid "deepest"
+msgstr ""
+
+msgid "trains"
+msgstr ""
+
+msgid "perfect"
+msgstr "perfecto"
+
+msgid "deliveries"
+msgstr ""
+
+msgid "rank"
+msgstr ""
+
+msgid "solved"
+msgstr "resuelto"
+
+msgid "wins"
+msgstr ""
+
+msgid "found"
+msgstr ""
+
+msgid "counts"
+msgstr ""
+
+msgid "harmony"
+msgstr "armonía"
+
+msgid "years"
+msgstr ""
+
+msgid "logged"
+msgstr ""
+
+msgid "entries"
+msgstr ""
+
+msgid "chords"
+msgstr ""
+
+msgid "stars"
+msgstr "estrellas"
+
+msgid "story"
+msgstr "historia"
 
 msgid " on a touch screen"
 msgstr ""
@@ -3607,9 +3796,6 @@ msgstr "Capítulo de prueba 1."
 
 msgid "Story"
 msgstr "Historia"
-
-msgid "story"
-msgstr "historia"
 
 msgid "Happening today"
 msgstr "Hoy en el salón"
@@ -25091,9 +25277,6 @@ msgstr "Ya. En tu trayectoria."
 msgid "Now."
 msgstr "Ya."
 
-msgid "cleared"
-msgstr ""
-
 msgid "Clean hop."
 msgstr "Saltito limpio."
 
@@ -30481,9 +30664,6 @@ msgstr "Nuevo {best_word} de {year}, antes {previous}."
 #. placeholders: {best_word}, {year}, {best}
 msgid "Your {best_word} for {year} is {best}."
 msgstr "Tu {best_word} de {year} es {best}."
-
-msgid "perfect"
-msgstr "perfecto"
 
 msgid "late"
 msgstr "tarde"
@@ -63310,9 +63490,6 @@ msgstr "día {day}, {plants} plantas, 1 cosecha"
 msgid "day {day}, {plants} plants, {harvests} harvests"
 msgstr "día {day}, {plants} plantas, {harvests} cosechas"
 
-msgid "harmony"
-msgstr "armonía"
-
 #. placeholders: {h}
 msgid ", fullest harmony {h} parts"
 msgstr ", mayor armonía {h} partes"
@@ -81869,9 +82046,6 @@ msgstr ""
 msgid "Leaving from the pause menu does not count the rank."
 msgstr "Salir desde el menú de pausa no cuenta el registro."
 
-msgid "rank"
-msgstr ""
-
 msgid "The Echo"
 msgstr "The Echo"
 
@@ -85620,9 +85794,6 @@ msgid ""
 msgstr ""
 "El tono que marca tu equilibrio, en cada inclinación por turno: se mueve "
 "hacia el lado al que te inclinas y sube cuanto más te inclinas."
-
-msgid "furthest"
-msgstr ""
 
 msgid "training"
 msgstr ""
@@ -126666,9 +126837,6 @@ msgstr "Theo"
 #~ msgid ", solved"
 #~ msgstr ", resuelto"
 
-#~ msgid "solved"
-#~ msgstr "resuelto"
-
 #~ msgid " relaxed"
 #~ msgstr " en relajado"
 
@@ -126816,9 +126984,6 @@ msgstr "Theo"
 
 #~ msgid "{sentence}, locked: {n} more {else}"
 #~ msgstr "{sentence}, bloqueado: {n} {else} más"
-
-#~ msgid "stars"
-#~ msgstr "estrellas"
 
 #~ msgid "day {day}, {plants} {else}, {harvests} {else2}"
 #~ msgstr "día {day}, {plants} {else}, {harvests} {else2}"

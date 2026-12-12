@@ -244,6 +244,7 @@ impl Records {
         file.stamps.insert(game.to_string(), now);
         records.changed = true;
         records.save(&mut ctx.vault);
+        crate::game_center::on_record_stored(ctx, game);
     }
 
     /// Whether anything was saved since the last call.
@@ -312,6 +313,7 @@ impl Records {
         loaded.file.stamps = ours.stamps;
         if changed {
             records.save(&mut ctx.vault);
+            crate::game_center::on_records_merged(ctx);
         }
         Ok(changed)
     }
