@@ -3025,7 +3025,9 @@ msgstr ""
 msgid "Controls on a touch screen"
 msgstr ""
 
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 msgid ""
@@ -3068,6 +3070,21 @@ msgstr ""
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
+
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+msgid "These are the default gestures."
+msgstr ""
+
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
+msgstr ""
+"Если вы измените их в настройках, инструкции игры последуют вашим "
+"назначениям."
 
 msgid "Controls"
 msgstr "Управление"
@@ -3128,13 +3145,6 @@ msgstr ""
 
 msgid "These are the default keys."
 msgstr "Это клавиши по умолчанию."
-
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
-msgstr ""
-"Если вы измените их в настройках, инструкции игры последуют вашим "
-"назначениям."
 
 msgid "seasonal-date"
 msgstr ""
@@ -67813,9 +67823,6 @@ msgid ""
 "game's instructions follow your keys when a keyboard is connected."
 msgstr ""
 
-msgid "These are the default gestures."
-msgstr ""
-
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -90210,6 +90217,18 @@ msgstr "Start ставит паузу и возвращает назад"
 msgid "the right bumper is the second layer"
 msgstr "right bumper включает второй слой"
 
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+msgid "this control needs a hold gesture"
+msgstr ""
+
 msgid "keypad 0"
 msgstr "0 на цифровой клавиатуре"
 
@@ -90942,6 +90961,13 @@ msgstr ""
 "Up и Down выбирают действие, Enter и затем нажатие кнопки переназначают "
 "его, Escape возвращает назад."
 
+msgid "Touch gestures"
+msgstr ""
+
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 msgid "Press the new key for {label}. Escape keeps {current}."
 msgstr ""
@@ -90955,6 +90981,11 @@ msgstr ""
 "Нажмите новую кнопку для действия «{label}», удерживая правый бампер для "
 "второго слоя. Нажмите {current}, чтобы оставить как есть."
 
+#. placeholders: {label}, {current}
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 msgid "Press another, or keep {current} with Escape."
 msgstr "Нажмите другую или оставьте {current} клавишей Escape."
@@ -90962,6 +90993,10 @@ msgstr "Нажмите другую или оставьте {current} клави
 #. placeholders: {current}
 msgid "Press another, or press {current} to keep it."
 msgstr "Нажмите другую или нажмите {current}, чтобы оставить как есть."
+
+#. placeholders: {current}
+msgid "Make another, or keep {current} with a two-finger flick down."
+msgstr ""
 
 #. placeholders: {current}
 msgid "Kept {current}."
@@ -90987,6 +91022,9 @@ msgstr "Все клавиши управления возвращены по у�
 msgid "Every controller button is back to its default."
 msgstr "Все кнопки геймпада возвращены по умолчанию."
 
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
 msgid "bindings"
 msgstr ""
 
@@ -91004,11 +91042,19 @@ msgstr ""
 "Нажмите Enter, затем кнопку, которую хотите назначить на это действие, с "
 "удержанием right bumper для второго слоя."
 
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
 msgid "Reset every keyboard shortcut"
 msgstr "Сбросить все сочетания клавиш"
 
 msgid "Reset every controller button"
 msgstr "Сбросить все кнопки контроллера"
+
+msgid "Reset every touch gesture"
+msgstr ""
 
 msgid "Puts every control on this screen back where it started."
 msgstr ""
@@ -92301,6 +92347,9 @@ msgstr "Назначить любое действие на другую кно�
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
 msgstr ""
 
+msgid "Move any control to another touch gesture."
+msgstr ""
+
 #. placeholders: {else}
 msgid "Controller: {else}"
 msgstr "Контроллер: {else}"
@@ -93376,6 +93425,40 @@ msgstr "сервер пересылки не дал страницу для от
 msgid "the relay gave a page on another site"
 msgstr "сервер пересылки дал страницу на другом сайте"
 
+msgid "more"
+msgstr ""
+
+msgid "polling"
+msgstr ""
+
+#. placeholders: {in_flight}
+msgid ", {in_flight} in flight"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
+msgid ""
+"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
+"{invites} invites, {waiting} waiting, {open} open"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}
+msgid "lobby: {name} {as_deref}, no pulse answered yet"
+msgstr ""
+
+#. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
+msgid "room {code} {kind}: {phase}, seq {seq} read {read_seq}{else}{map}"
+msgstr ""
+
+msgid ", watched"
+msgstr ""
+
+#. placeholders: {s}
+msgid ", next {s}"
+msgstr ""
+
+msgid "built without the http feature"
+msgstr ""
+
 msgid "context"
 msgstr ""
 
@@ -93433,38 +93516,43 @@ msgstr ""
 msgid "leave"
 msgstr ""
 
-msgid "more"
+msgid "not-in-zone"
 msgstr ""
 
-msgid "polling"
+msgid "stale-session"
 msgstr ""
 
-#. placeholders: {in_flight}
-msgid ", {in_flight} in flight"
+msgid "stale-sequence"
 msgstr ""
 
-#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
-msgid ""
-"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
-"{invites} invites, {waiting} waiting, {open} open"
+msgid "bad-request"
 msgstr ""
 
-#. placeholders: {name}, {as_deref}
-msgid "lobby: {name} {as_deref}, no pulse answered yet"
+msgid "look-required"
 msgstr ""
 
-#. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
-msgid "room {code} {kind}: {phase}, seq {seq} read {read_seq}{else}{map}"
+msgid "unconfirmed-move"
 msgstr ""
 
-msgid ", watched"
+msgid "sequence-exhausted"
 msgstr ""
 
-#. placeholders: {s}
-msgid ", next {s}"
+msgid "blocked"
 msgstr ""
 
-msgid "built without the http feature"
+msgid "zone-full"
+msgstr ""
+
+msgid "session"
+msgstr ""
+
+msgid "dx"
+msgstr ""
+
+msgid "dy"
+msgstr ""
+
+msgid "too-fast"
 msgstr ""
 
 msgid "bad-code"
@@ -93486,12 +93574,6 @@ msgid "too-many-rooms"
 msgstr ""
 
 msgid "not-a-member"
-msgstr ""
-
-msgid "too-fast"
-msgstr ""
-
-msgid "blocked"
 msgstr ""
 
 msgid "unknown-player"
@@ -93753,8 +93835,11 @@ msgid ""
 ">>%log% echo %date% %time% the game closed; waited %tries% seconds for the "
 "program to be free\n"
 "copy /y \"{staging}\\{journal}\" \"{dst}\\{journal}\" >NUL || goto nojournal\n"
-"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /R:30 /W:2 /NP /NDL /NFL "
-"/NJH /LOG+:%log% >NUL\n"
+"rem The same size and timestamp can hide new bytes. Include matching\n"
+"rem entries, including changes to attributes or NTFS change time, both "
+"ways.\n"
+"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /IS /IT /IM /R:30 /W:2 "
+"/NP /NDL /NFL /NJH /LOG+:%log% >NUL\n"
 "set code=%errorlevel%\n"
 "if %code% GEQ 8 goto failed\n"
 "set tries=0\n"
@@ -93783,8 +93868,8 @@ msgid ""
 ">>%log% echo %date% %time% copying the update failed, code %code%; putting "
 "the backup back\n"
 "del \"{dst}\\{exe}.update-new\" 2>NUL\n"
-"robocopy \"{backup}\" \"{dst}\" /E /XD saves /R:30 /W:2 /NP /NDL /NFL /NJH "
-"/LOG+:%log% >NUL\n"
+"robocopy \"{backup}\" \"{dst}\" /E /XD saves /IS /IT /IM /R:30 /W:2 /NP /NDL "
+"/NFL /NJH /LOG+:%log% >NUL\n"
 "start \"\" /D \"{dst}\" \"{dst}\\{exe}\"\n"
 "exit /b"
 msgstr ""
@@ -94125,6 +94210,12 @@ msgstr "запись {path} не на своём месте"
 msgid ""
 "the zip starts part-way into its file, which the index does not describe"
 msgstr "zip начинается с середины файла, а индекс этого не описывает"
+
+msgid "missing file offset in zip"
+msgstr ""
+
+msgid "file range overflows in zip"
+msgstr ""
 
 msgid "could not make a folder for the update"
 msgstr "не удалось создать папку для обновления"

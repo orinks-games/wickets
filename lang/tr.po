@@ -3025,7 +3025,9 @@ msgstr "Bu lisans, atıf koşulu eklenmiş Apache License 2.0'dır."
 msgid "Controls on a touch screen"
 msgstr ""
 
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 msgid ""
@@ -3068,6 +3070,21 @@ msgstr ""
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
+
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+msgid "These are the default gestures."
+msgstr ""
+
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
+msgstr ""
+"Bunları Ayarlar'da değiştirirseniz oyunun talimatları sizin atamalarınızı "
+"izler."
 
 msgid "Controls"
 msgstr "Kontroller"
@@ -3128,13 +3145,6 @@ msgstr ""
 
 msgid "These are the default keys."
 msgstr "Bunlar varsayılan tuşlardır."
-
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
-msgstr ""
-"Bunları Ayarlar'da değiştirirseniz oyunun talimatları sizin atamalarınızı "
-"izler."
 
 msgid "seasonal-date"
 msgstr ""
@@ -67649,9 +67659,6 @@ msgid ""
 "game's instructions follow your keys when a keyboard is connected."
 msgstr ""
 
-msgid "These are the default gestures."
-msgstr ""
-
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -89976,6 +89983,18 @@ msgstr "Start duraklatır ve geri döner"
 msgid "the right bumper is the second layer"
 msgstr "sağ omuz tuşu ikinci katmandır"
 
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+msgid "this control needs a hold gesture"
+msgstr ""
+
 msgid "keypad 0"
 msgstr "tuş takımı 0"
 
@@ -90705,6 +90724,13 @@ msgstr ""
 "Yukarı ve Aşağı kontrol seçer, Enter ve ardından bir düğmeye basmak onu "
 "taşır, Escape geri döner."
 
+msgid "Touch gestures"
+msgstr ""
+
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 msgid "Press the new key for {label}. Escape keeps {current}."
 msgstr "Yeni tuşa basın: {label}. Escape mevcut olanı korur: {current}."
@@ -90717,6 +90743,11 @@ msgstr ""
 "{label} için yeni düğmeye basın, ikinci katman için sağ omuz düğmesini "
 "basılı tutun. Korumak için {current} tuşuna basın."
 
+#. placeholders: {label}, {current}
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 msgid "Press another, or keep {current} with Escape."
 msgstr "Başka birine basın ya da Escape ile {current} korunsun."
@@ -90724,6 +90755,10 @@ msgstr "Başka birine basın ya da Escape ile {current} korunsun."
 #. placeholders: {current}
 msgid "Press another, or press {current} to keep it."
 msgstr "Başka birine basın ya da korumak için {current} tuşuna basın."
+
+#. placeholders: {current}
+msgid "Make another, or keep {current} with a two-finger flick down."
+msgstr ""
 
 #. placeholders: {current}
 msgid "Kept {current}."
@@ -90749,6 +90784,9 @@ msgstr "Tüm klavye kısayolları varsayılana döndü."
 msgid "Every controller button is back to its default."
 msgstr "Tüm oyun kumandası düğmeleri varsayılana döndü."
 
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
 msgid "bindings"
 msgstr ""
 
@@ -90766,11 +90804,19 @@ msgstr ""
 "Enter'a basın, sonra bu kontrol için istediğiniz düğmeye basın; ikinci "
 "katman için sağ omuz tuşunu basılı tutun."
 
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
 msgid "Reset every keyboard shortcut"
 msgstr "Bütün klavye kısayollarını sıfırla"
 
 msgid "Reset every controller button"
 msgstr "Bütün kumanda düğmelerini sıfırla"
+
+msgid "Reset every touch gesture"
+msgstr ""
 
 msgid "Puts every control on this screen back where it started."
 msgstr "Bu ekrandaki her kontrolü başlangıçtaki yerine döndürür."
@@ -92056,6 +92102,9 @@ msgstr "Herhangi bir kontrolü başka bir kumanda düğmesine taşıyın."
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
 msgstr ""
 
+msgid "Move any control to another touch gesture."
+msgstr ""
+
 #. placeholders: {else}
 msgid "Controller: {else}"
 msgstr "Kumanda: {else}"
@@ -93123,6 +93172,40 @@ msgstr "aktarıcı açılacak bir sayfa vermedi"
 msgid "the relay gave a page on another site"
 msgstr "aktarıcı başka bir sitede sayfa verdi"
 
+msgid "more"
+msgstr ""
+
+msgid "polling"
+msgstr ""
+
+#. placeholders: {in_flight}
+msgid ", {in_flight} in flight"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
+msgid ""
+"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
+"{invites} invites, {waiting} waiting, {open} open"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}
+msgid "lobby: {name} {as_deref}, no pulse answered yet"
+msgstr ""
+
+#. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
+msgid "room {code} {kind}: {phase}, seq {seq} read {read_seq}{else}{map}"
+msgstr ""
+
+msgid ", watched"
+msgstr ""
+
+#. placeholders: {s}
+msgid ", next {s}"
+msgstr ""
+
+msgid "built without the http feature"
+msgstr ""
+
 msgid "context"
 msgstr ""
 
@@ -93180,38 +93263,43 @@ msgstr ""
 msgid "leave"
 msgstr ""
 
-msgid "more"
+msgid "not-in-zone"
 msgstr ""
 
-msgid "polling"
+msgid "stale-session"
 msgstr ""
 
-#. placeholders: {in_flight}
-msgid ", {in_flight} in flight"
+msgid "stale-sequence"
 msgstr ""
 
-#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
-msgid ""
-"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
-"{invites} invites, {waiting} waiting, {open} open"
+msgid "bad-request"
 msgstr ""
 
-#. placeholders: {name}, {as_deref}
-msgid "lobby: {name} {as_deref}, no pulse answered yet"
+msgid "look-required"
 msgstr ""
 
-#. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
-msgid "room {code} {kind}: {phase}, seq {seq} read {read_seq}{else}{map}"
+msgid "unconfirmed-move"
 msgstr ""
 
-msgid ", watched"
+msgid "sequence-exhausted"
 msgstr ""
 
-#. placeholders: {s}
-msgid ", next {s}"
+msgid "blocked"
 msgstr ""
 
-msgid "built without the http feature"
+msgid "zone-full"
+msgstr ""
+
+msgid "session"
+msgstr ""
+
+msgid "dx"
+msgstr ""
+
+msgid "dy"
+msgstr ""
+
+msgid "too-fast"
 msgstr ""
 
 msgid "bad-code"
@@ -93233,12 +93321,6 @@ msgid "too-many-rooms"
 msgstr ""
 
 msgid "not-a-member"
-msgstr ""
-
-msgid "too-fast"
-msgstr ""
-
-msgid "blocked"
 msgstr ""
 
 msgid "unknown-player"
@@ -93500,8 +93582,11 @@ msgid ""
 ">>%log% echo %date% %time% the game closed; waited %tries% seconds for the "
 "program to be free\n"
 "copy /y \"{staging}\\{journal}\" \"{dst}\\{journal}\" >NUL || goto nojournal\n"
-"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /R:30 /W:2 /NP /NDL /NFL "
-"/NJH /LOG+:%log% >NUL\n"
+"rem The same size and timestamp can hide new bytes. Include matching\n"
+"rem entries, including changes to attributes or NTFS change time, both "
+"ways.\n"
+"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /IS /IT /IM /R:30 /W:2 "
+"/NP /NDL /NFL /NJH /LOG+:%log% >NUL\n"
 "set code=%errorlevel%\n"
 "if %code% GEQ 8 goto failed\n"
 "set tries=0\n"
@@ -93530,8 +93615,8 @@ msgid ""
 ">>%log% echo %date% %time% copying the update failed, code %code%; putting "
 "the backup back\n"
 "del \"{dst}\\{exe}.update-new\" 2>NUL\n"
-"robocopy \"{backup}\" \"{dst}\" /E /XD saves /R:30 /W:2 /NP /NDL /NFL /NJH "
-"/LOG+:%log% >NUL\n"
+"robocopy \"{backup}\" \"{dst}\" /E /XD saves /IS /IT /IM /R:30 /W:2 /NP /NDL "
+"/NFL /NJH /LOG+:%log% >NUL\n"
 "start \"\" /D \"{dst}\" \"{dst}\\{exe}\"\n"
 "exit /b"
 msgstr ""
@@ -93871,6 +93956,12 @@ msgstr ""
 
 msgid ""
 "the zip starts part-way into its file, which the index does not describe"
+msgstr ""
+
+msgid "missing file offset in zip"
+msgstr ""
+
+msgid "file range overflows in zip"
 msgstr ""
 
 msgid "could not make a folder for the update"

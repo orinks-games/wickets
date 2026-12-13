@@ -1524,7 +1524,7 @@ msgstr ""
 msgid "normal"
 msgstr ""
 
-#: crates/parlor-core/src/pace.rs games/rooftop-garden/src/breeding.rs hearken/crates/hearken-rooms/src/client.rs
+#: crates/parlor-core/src/pace.rs games/rooftop-garden/src/breeding.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "quick"
 msgstr ""
 
@@ -3815,7 +3815,9 @@ msgid "Controls on a touch screen"
 msgstr ""
 
 #: crates/wickets/help.md
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3868,6 +3870,22 @@ msgstr ""
 #: crates/wickets/help.md
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "These are the default gestures."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3942,12 +3960,6 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid "These are the default keys."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
 msgstr ""
 
 #: crates/wickets/src/discovery_clock.rs
@@ -16314,7 +16326,7 @@ msgstr ""
 msgid "hop"
 msgstr ""
 
-#: games/clover-jig/src/tunes.rs games/freewheel/src/ride.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/clover-jig/src/tunes.rs games/freewheel/src/ride.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "turn"
 msgstr ""
 
@@ -26977,7 +26989,7 @@ msgstr ""
 msgid "{marker}Pile {p}: {down} face down, {join}"
 msgstr ""
 
-#: games/fireside-patience/src/play.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/fireside-patience/src/play.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "empty"
 msgstr ""
 
@@ -30029,7 +30041,7 @@ msgstr ""
 msgid "{word} in {metres_words}"
 msgstr ""
 
-#: games/freewheel/src/ride.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/freewheel/src/ride.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "finish"
 msgstr ""
 
@@ -81307,10 +81319,6 @@ msgid ""
 msgstr ""
 
 #: games/signal-box/help.md
-msgid "These are the default gestures."
-msgstr ""
-
-#: games/signal-box/help.md
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -83863,7 +83871,7 @@ msgstr ""
 msgid "pleasant"
 msgstr ""
 
-#: games/slow-kettle/src/guests.rs games/tide-pools/src/menus.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/slow-kettle/src/guests.rs games/tide-pools/src/menus.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "kind"
 msgstr ""
 
@@ -87576,7 +87584,7 @@ msgstr ""
 msgid "{sentence_start} and {key} lean."
 msgstr ""
 
-#: games/snowfall-skate/src/play.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/snowfall-skate/src/play.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "away"
 msgstr ""
 
@@ -105094,7 +105102,7 @@ msgstr ""
 msgid "call"
 msgstr ""
 
-#: games/winter-wonderland/src/count_run.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/winter-wonderland/src/count_run.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "answer"
 msgstr ""
 
@@ -108001,6 +108009,22 @@ msgstr ""
 msgid "the right bumper is the second layer"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "this control needs a hold gesture"
+msgstr ""
+
 #: hearken/crates/hearken-app/src/bindings/names.rs
 msgid "keypad 0"
 msgstr ""
@@ -108933,6 +108957,15 @@ msgid ""
 "back."
 msgstr ""
 
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Touch gestures"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press the new key for {label}. Escape keeps {current}."
@@ -108945,6 +108978,12 @@ msgid ""
 "layer. Press {current} to keep it."
 msgstr ""
 
+#. placeholders: {label}, {current}
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press another, or keep {current} with Escape."
@@ -108953,6 +108992,11 @@ msgstr ""
 #. placeholders: {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press another, or press {current} to keep it."
+msgstr ""
+
+#. placeholders: {current}
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Make another, or keep {current} with a two-finger flick down."
 msgstr ""
 
 #. placeholders: {current}
@@ -108986,6 +109030,10 @@ msgid "Every controller button is back to its default."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "bindings"
 msgstr ""
 
@@ -109002,11 +109050,21 @@ msgid ""
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Reset every keyboard shortcut"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Reset every controller button"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Reset every touch gesture"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
@@ -110568,6 +110626,10 @@ msgstr ""
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
 msgstr ""
 
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Move any control to another touch gesture."
+msgstr ""
+
 #. placeholders: {else}
 #: hearken/crates/hearken-app/src/screens/settings.rs
 msgid "Controller: {else}"
@@ -111871,82 +111933,6 @@ msgid "the relay gave a page on another site"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/client.rs
-msgid "context"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "handle"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "mode"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "seq"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "note"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "state"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "unknown-invite"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "No such invite."
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "friend"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "place"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "show"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "heard"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "rooms"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "type"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "inputs"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "Nothing to send."
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "text"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "tag"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "leave"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
 msgid "more"
 msgstr ""
 
@@ -111989,6 +111975,134 @@ msgstr ""
 msgid "built without the http feature"
 msgstr ""
 
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "context"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "handle"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "mode"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "seq"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "note"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "state"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "unknown-invite"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "No such invite."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "friend"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "place"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "show"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "heard"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "rooms"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "type"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "inputs"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "Nothing to send."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "text"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "tag"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "leave"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "not-in-zone"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "stale-session"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "stale-sequence"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "bad-request"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "look-required"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "unconfirmed-move"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "sequence-exhausted"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "blocked"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "zone-full"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "session"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "dx"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "dy"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/zones.rs
+msgid "too-fast"
+msgstr ""
+
 #: hearken/crates/hearken-rooms/src/error.rs
 msgid "bad-code"
 msgstr ""
@@ -112015,14 +112129,6 @@ msgstr ""
 
 #: hearken/crates/hearken-rooms/src/error.rs
 msgid "not-a-member"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/error.rs
-msgid "too-fast"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/error.rs
-msgid "blocked"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/error.rs
@@ -112353,8 +112459,11 @@ msgid ""
 ">>%log% echo %date% %time% the game closed; waited %tries% seconds for the "
 "program to be free\n"
 "copy /y \"{staging}\\{journal}\" \"{dst}\\{journal}\" >NUL || goto nojournal\n"
-"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /R:30 /W:2 /NP /NDL /NFL "
-"/NJH /LOG+:%log% >NUL\n"
+"rem The same size and timestamp can hide new bytes. Include matching\n"
+"rem entries, including changes to attributes or NTFS change time, both "
+"ways.\n"
+"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /IS /IT /IM /R:30 /W:2 "
+"/NP /NDL /NFL /NJH /LOG+:%log% >NUL\n"
 "set code=%errorlevel%\n"
 "if %code% GEQ 8 goto failed\n"
 "set tries=0\n"
@@ -112383,8 +112492,8 @@ msgid ""
 ">>%log% echo %date% %time% copying the update failed, code %code%; putting "
 "the backup back\n"
 "del \"{dst}\\{exe}.update-new\" 2>NUL\n"
-"robocopy \"{backup}\" \"{dst}\" /E /XD saves /R:30 /W:2 /NP /NDL /NFL /NJH "
-"/LOG+:%log% >NUL\n"
+"robocopy \"{backup}\" \"{dst}\" /E /XD saves /IS /IT /IM /R:30 /W:2 /NP /NDL "
+"/NFL /NJH /LOG+:%log% >NUL\n"
 "start \"\" /D \"{dst}\" \"{dst}\\{exe}\"\n"
 "exit /b"
 msgstr ""
@@ -112793,6 +112902,14 @@ msgstr ""
 #: hearken/crates/hearken-update/src/index.rs
 msgid ""
 "the zip starts part-way into its file, which the index does not describe"
+msgstr ""
+
+#: hearken/crates/hearken-update/src/index.rs
+msgid "missing file offset in zip"
+msgstr ""
+
+#: hearken/crates/hearken-update/src/index.rs
+msgid "file range overflows in zip"
 msgstr ""
 
 #: hearken/crates/hearken-update/src/install.rs

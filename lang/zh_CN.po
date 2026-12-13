@@ -2999,7 +2999,9 @@ msgstr "该许可证是附带署名要求的Apache License 2.0。"
 msgid "Controls on a touch screen"
 msgstr ""
 
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 msgid ""
@@ -3042,6 +3044,19 @@ msgstr ""
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
+
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+msgid "These are the default gestures."
+msgstr ""
+
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
+msgstr "如果你在设置里改了按键，游戏的说明会跟着你的设置走。"
 
 msgid "Controls"
 msgstr "控制"
@@ -3100,11 +3115,6 @@ msgstr "这些是默认按键。如果你在设置里改了按键，游戏的说
 
 msgid "These are the default keys."
 msgstr "这些是默认按键。"
-
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
-msgstr "如果你在设置里改了按键，游戏的说明会跟着你的设置走。"
 
 msgid "seasonal-date"
 msgstr ""
@@ -65302,9 +65312,6 @@ msgid ""
 "game's instructions follow your keys when a keyboard is connected."
 msgstr ""
 
-msgid "These are the default gestures."
-msgstr ""
-
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -86756,6 +86763,18 @@ msgstr "Start暂停并返回"
 msgid "the right bumper is the second layer"
 msgstr "right bumper是第二层"
 
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+msgid "this control needs a hold gesture"
+msgstr ""
+
 msgid "keypad 0"
 msgstr "小键盘0"
 
@@ -87472,6 +87491,13 @@ msgid ""
 "back."
 msgstr "Up和Down选择一个控制项，按Enter再按一个按键就能移过去，Escape返回。"
 
+msgid "Touch gestures"
+msgstr ""
+
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 msgid "Press the new key for {label}. Escape keeps {current}."
 msgstr "为{label}按下新的键。按Escape保留{current}。"
@@ -87482,6 +87508,11 @@ msgid ""
 "layer. Press {current} to keep it."
 msgstr "为{label}按下新的按钮，第二层要按住右肩键。按{current}保留原来的。"
 
+#. placeholders: {label}, {current}
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 msgid "Press another, or keep {current} with Escape."
 msgstr "请按另一个，或者按Escape保留{current}。"
@@ -87489,6 +87520,10 @@ msgstr "请按另一个，或者按Escape保留{current}。"
 #. placeholders: {current}
 msgid "Press another, or press {current} to keep it."
 msgstr "按另一个，或者按{current}保留原来的。"
+
+#. placeholders: {current}
+msgid "Make another, or keep {current} with a two-finger flick down."
+msgstr ""
 
 #. placeholders: {current}
 msgid "Kept {current}."
@@ -87514,6 +87549,9 @@ msgstr "所有快捷键都已恢复默认。"
 msgid "Every controller button is back to its default."
 msgstr "所有手柄按键都已恢复默认。"
 
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
 msgid "bindings"
 msgstr ""
 
@@ -87527,11 +87565,19 @@ msgid ""
 "bumper held for the second layer."
 msgstr "按Enter，然后按你想给这个控制项用的按键，按住right bumper可设置第二层。"
 
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
 msgid "Reset every keyboard shortcut"
 msgstr "重置所有键盘快捷键"
 
 msgid "Reset every controller button"
 msgstr "重置所有手柄按钮"
+
+msgid "Reset every touch gesture"
+msgstr ""
 
 msgid "Puts every control on this screen back where it started."
 msgstr "把这个界面上的每个控制项都恢复到最初的位置。"
@@ -88761,6 +88807,9 @@ msgstr "把任何操作改到另一个手柄按钮上。"
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
 msgstr ""
 
+msgid "Move any control to another touch gesture."
+msgstr ""
+
 #. placeholders: {else}
 msgid "Controller: {else}"
 msgstr "手柄：{else}"
@@ -89778,6 +89827,40 @@ msgstr "中继服务器没有给出可打开的页面"
 msgid "the relay gave a page on another site"
 msgstr "中继服务器给出了另一个网站的页面"
 
+msgid "more"
+msgstr ""
+
+msgid "polling"
+msgstr ""
+
+#. placeholders: {in_flight}
+msgid ", {in_flight} in flight"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
+msgid ""
+"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
+"{invites} invites, {waiting} waiting, {open} open"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}
+msgid "lobby: {name} {as_deref}, no pulse answered yet"
+msgstr ""
+
+#. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
+msgid "room {code} {kind}: {phase}, seq {seq} read {read_seq}{else}{map}"
+msgstr ""
+
+msgid ", watched"
+msgstr ""
+
+#. placeholders: {s}
+msgid ", next {s}"
+msgstr ""
+
+msgid "built without the http feature"
+msgstr ""
+
 msgid "context"
 msgstr ""
 
@@ -89835,38 +89918,43 @@ msgstr ""
 msgid "leave"
 msgstr ""
 
-msgid "more"
+msgid "not-in-zone"
 msgstr ""
 
-msgid "polling"
+msgid "stale-session"
 msgstr ""
 
-#. placeholders: {in_flight}
-msgid ", {in_flight} in flight"
+msgid "stale-sequence"
 msgstr ""
 
-#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
-msgid ""
-"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
-"{invites} invites, {waiting} waiting, {open} open"
+msgid "bad-request"
 msgstr ""
 
-#. placeholders: {name}, {as_deref}
-msgid "lobby: {name} {as_deref}, no pulse answered yet"
+msgid "look-required"
 msgstr ""
 
-#. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
-msgid "room {code} {kind}: {phase}, seq {seq} read {read_seq}{else}{map}"
+msgid "unconfirmed-move"
 msgstr ""
 
-msgid ", watched"
+msgid "sequence-exhausted"
 msgstr ""
 
-#. placeholders: {s}
-msgid ", next {s}"
+msgid "blocked"
 msgstr ""
 
-msgid "built without the http feature"
+msgid "zone-full"
+msgstr ""
+
+msgid "session"
+msgstr ""
+
+msgid "dx"
+msgstr ""
+
+msgid "dy"
+msgstr ""
+
+msgid "too-fast"
 msgstr ""
 
 msgid "bad-code"
@@ -89888,12 +89976,6 @@ msgid "too-many-rooms"
 msgstr ""
 
 msgid "not-a-member"
-msgstr ""
-
-msgid "too-fast"
-msgstr ""
-
-msgid "blocked"
 msgstr ""
 
 msgid "unknown-player"
@@ -90155,8 +90237,11 @@ msgid ""
 ">>%log% echo %date% %time% the game closed; waited %tries% seconds for the "
 "program to be free\n"
 "copy /y \"{staging}\\{journal}\" \"{dst}\\{journal}\" >NUL || goto nojournal\n"
-"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /R:30 /W:2 /NP /NDL /NFL "
-"/NJH /LOG+:%log% >NUL\n"
+"rem The same size and timestamp can hide new bytes. Include matching\n"
+"rem entries, including changes to attributes or NTFS change time, both "
+"ways.\n"
+"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /IS /IT /IM /R:30 /W:2 "
+"/NP /NDL /NFL /NJH /LOG+:%log% >NUL\n"
 "set code=%errorlevel%\n"
 "if %code% GEQ 8 goto failed\n"
 "set tries=0\n"
@@ -90185,8 +90270,8 @@ msgid ""
 ">>%log% echo %date% %time% copying the update failed, code %code%; putting "
 "the backup back\n"
 "del \"{dst}\\{exe}.update-new\" 2>NUL\n"
-"robocopy \"{backup}\" \"{dst}\" /E /XD saves /R:30 /W:2 /NP /NDL /NFL /NJH "
-"/LOG+:%log% >NUL\n"
+"robocopy \"{backup}\" \"{dst}\" /E /XD saves /IS /IT /IM /R:30 /W:2 /NP /NDL "
+"/NFL /NJH /LOG+:%log% >NUL\n"
 "start \"\" /D \"{dst}\" \"{dst}\\{exe}\"\n"
 "exit /b"
 msgstr ""
@@ -90527,6 +90612,12 @@ msgstr "条目{path}位置不对"
 msgid ""
 "the zip starts part-way into its file, which the index does not describe"
 msgstr "zip从文件中途开始，索引没有描述这种情况"
+
+msgid "missing file offset in zip"
+msgstr ""
+
+msgid "file range overflows in zip"
+msgstr ""
 
 msgid "could not make a folder for the update"
 msgstr "无法为更新创建文件夹"
