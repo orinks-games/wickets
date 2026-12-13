@@ -1587,8 +1587,8 @@ impl State<Parlor> for SkateScreen {
             // Left and Right are read as held, in update; a flick leans
             // one lane over.
             Some(a @ (ParlorAction::Left | ParlorAction::Right)) => {
-                let flick = matches!(event.as_gesture(), Some(Gesture::Flick { .. }));
-                if flick && !ctx.action_held(a) {
+                let discrete = event.as_gesture().is_some_and(|g| !g.is_hold());
+                if discrete && !ctx.action_held(a) {
                     let step = if a == ParlorAction::Left { -LANE } else { LANE };
                     let from = self.nudge.unwrap_or(lane_x(nearest_lane(self.skate.x)));
                     self.nudge = Some((from + step).clamp(-BANK, BANK));

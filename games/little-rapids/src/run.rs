@@ -1,7 +1,7 @@
 //! A run down a stream, and the results after it.
 
 use hearken::text::{end_sentence, sentence_start};
-use hearken::touch::{Direction, Gesture, Haptic, TouchMode};
+use hearken::touch::{Gesture, Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Challenges, Pages, Parlor, ParlorAction, Records, Rng, ScoreResult};
@@ -779,13 +779,14 @@ impl State<Parlor> for RunScreen {
                 let line = format!("The stream carries you. {}", paddle_line(ctx));
                 ctx.say(line);
             }
-            ParlorAction::Left | ParlorAction::Right => {
-                if let Some(Gesture::Flick {
-                    fingers: 1,
-                    direction,
-                }) = event.as_gesture()
-                {
-                    self.flicked = if direction == Direction::Left { -1 } else { 1 };
+            ParlorAction::Left => {
+                if event.as_gesture().is_some_and(|g| !g.is_hold()) {
+                    self.flicked = -1;
+                }
+            }
+            ParlorAction::Right => {
+                if event.as_gesture().is_some_and(|g| !g.is_hold()) {
+                    self.flicked = 1;
                 }
             }
         }
