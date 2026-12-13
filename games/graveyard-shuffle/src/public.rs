@@ -101,6 +101,7 @@ pub const INFO: GameInfo = GameInfo {
         times: &[parlor_core::story::PartOfDay::Night],
         seasons: &[parlor_core::Season::Autumn],
     },
+    headphones: false,
 };
 
 /// While the game is in the parlor, the launcher names it as an event.

@@ -734,3 +734,69 @@ fn lobby_achievements_row_opens_screen_on_desktop() {
     h.frame(0.0);
     assert_eq!(h.app.stack_names().last().copied(), Some("lobby"));
 }
+
+#[test]
+fn headphone_games_are_labelled_in_lists_and_help() {
+    let mut h = Headless::new(data(), Lobby::new());
+    h.app.ctx.push(GameList::new(parlor_core::Category::Action));
+    h.frame(0.0);
+    let action_rows = rows(&h);
+    for g in wickets::games()
+        .into_iter()
+        .filter(|g| g.category == parlor_core::Category::Action)
+    {
+        let expected = g.row_label(g.name);
+        assert!(
+            action_rows.contains(&expected),
+            "expected {expected:?} in {action_rows:?}"
+        );
+    }
+
+    // F1 help appends the headphones notice only for headphone-required games.
+    let headphoned = wickets::games()
+        .into_iter()
+        .find(|g| g.category == parlor_core::Category::Action && g.headphones)
+        .expect("a headphone-required action game");
+    let plain = wickets::games()
+        .into_iter()
+        .find(|g| g.category == parlor_core::Category::Action && !g.headphones)
+        .expect("an action game without headphone requirement");
+
+    goto(&mut h, &headphoned.row_label(headphoned.name));
+    h.clear();
+    h.press(Key::F1);
+    let said = h.spoken().join(" ");
+    assert!(
+        said.contains(parlor_core::HEADPHONES_HELP),
+        "{} help missing notice: {said}",
+        headphoned.name
+    );
+
+    goto(&mut h, &plain.row_label(plain.name));
+    h.clear();
+    h.press(Key::F1);
+    let said = h.spoken().join(" ");
+    assert!(
+        !said.contains(parlor_core::HEADPHONES_HELP),
+        "{} help unexpectedly mentions headphones: {said}",
+        plain.name
+    );
+
+    // ChallengeList also appends the label for headphone-required games.
+    let mut h = Headless::new(data(), Lobby::new());
+    h.app.ctx.push(ChallengeList::new(Period::Daily));
+    h.frame(0.0);
+    let challenge_rows = rows(&h);
+    assert!(
+        challenge_rows
+            .iter()
+            .any(|r| r == &headphoned.row_label(headphoned.name)),
+        "expected {} in {challenge_rows:?}",
+        headphoned.row_label(headphoned.name)
+    );
+    assert!(
+        challenge_rows.iter().any(|r| r == plain.name),
+        "expected {} in {challenge_rows:?}",
+        plain.name
+    );
+}

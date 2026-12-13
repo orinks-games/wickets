@@ -56,6 +56,7 @@ pub const INFO: GameInfo = GameInfo {
         times: &[],
         seasons: &[],
     },
+    headphones: false,
 };
 
 /// Opens the current `period` challenge: its briefing, then the rank.

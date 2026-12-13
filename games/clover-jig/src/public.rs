@@ -67,6 +67,7 @@ pub const INFO: GameInfo = GameInfo {
         times: &[parlor_core::story::PartOfDay::Evening],
         seasons: &[parlor_core::Season::Spring],
     },
+    headphones: false,
 };
 
 /// The event Clover Jig holds on `date`: shamrock week, then ceili night.

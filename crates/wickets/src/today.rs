@@ -143,11 +143,12 @@ impl Menu for TodayList {
             );
         }
         for (g, h) in events {
+            let help = g.row_help(h.line);
             items.push(
                 MenuItem::new(
                     {
                         let (game, event) = (g.name, &h.title);
-                        format!("{game}, today: {event}")
+                        g.row_label(format!("{game}, today: {event}"))
                     },
                     move |s: &mut Self, ctx: &mut Ctx<Parlor>| {
                         // Checked again, in case midnight passed.
@@ -164,7 +165,7 @@ impl Menu for TodayList {
                         }
                     },
                 )
-                .help(h.line),
+                .help(help),
             );
         }
         if let Some(h) = crate::story::happening_now(ctx) {

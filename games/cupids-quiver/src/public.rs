@@ -66,6 +66,7 @@ pub const INFO: GameInfo = GameInfo {
         times: &[parlor_core::story::PartOfDay::Evening],
         seasons: &[parlor_core::Season::Winter],
     },
+    headphones: true,
 };
 
 /// The event the game holds on `date`: Valentine's night on the day,
