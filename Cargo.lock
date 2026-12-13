@@ -362,22 +362,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8"
 
 [[package]]
-name = "core-foundation"
-version = "0.9.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "91e195e091a93c46f7102ec7818a2aa394e1e1771c3ab4825963fa03e45afb8f"
-dependencies = [
- "core-foundation-sys",
- "libc",
-]
-
-[[package]]
-name = "core-foundation-sys"
-version = "0.8.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "773648b94d0e5d620f64f280777445740e61fe701025087ec8b57f45c791888b"
-
-[[package]]
 name = "coreaudio-rs"
 version = "0.14.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1017,7 +1001,7 @@ dependencies = [
 [[package]]
 name = "hearken"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "hearken-app",
  "hearken-band",
@@ -1028,7 +1012,7 @@ dependencies = [
 [[package]]
 name = "hearken-app"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "ab_glyph",
  "cc",
@@ -1061,7 +1045,7 @@ dependencies = [
 [[package]]
 name = "hearken-audio"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "cpal",
  "hearken-pack",
@@ -1078,12 +1062,12 @@ dependencies = [
 [[package]]
 name = "hearken-bake"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 
 [[package]]
 name = "hearken-band"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "hearken-audio",
  "log",
@@ -1093,7 +1077,7 @@ dependencies = [
 [[package]]
 name = "hearken-discord"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "discord-rich-presence",
  "log",
@@ -1103,7 +1087,7 @@ dependencies = [
 [[package]]
 name = "hearken-game-center"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "cc",
  "log",
@@ -1114,7 +1098,7 @@ dependencies = [
 [[package]]
 name = "hearken-genny"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "flate2",
 ]
@@ -1122,7 +1106,7 @@ dependencies = [
 [[package]]
 name = "hearken-l10n"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "aho-corasick",
  "log",
@@ -1133,7 +1117,7 @@ dependencies = [
 [[package]]
 name = "hearken-l10n-tools"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "regex",
 ]
@@ -1141,7 +1125,7 @@ dependencies = [
 [[package]]
 name = "hearken-pack"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "chacha20poly1305",
  "getrandom 0.4.3",
@@ -1151,7 +1135,7 @@ dependencies = [
 [[package]]
 name = "hearken-replay"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "serde",
  "serde_json",
@@ -1161,7 +1145,7 @@ dependencies = [
 [[package]]
 name = "hearken-report"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "flate2",
  "log",
@@ -1173,7 +1157,7 @@ dependencies = [
 [[package]]
 name = "hearken-rooms"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "hearken-replay",
  "log",
@@ -1185,7 +1169,7 @@ dependencies = [
 [[package]]
 name = "hearken-seal"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "chacha20poly1305",
  "getrandom 0.4.3",
@@ -1198,7 +1182,7 @@ dependencies = [
 [[package]]
 name = "hearken-speech"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "cpal",
  "hearken-genny",
@@ -1212,7 +1196,7 @@ dependencies = [
 [[package]]
 name = "hearken-synth"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "fundsp",
  "log",
@@ -1221,7 +1205,7 @@ dependencies = [
 [[package]]
 name = "hearken-update"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=09ea0387b9b495f35f312404c3941f5ea5211573#09ea0387b9b495f35f312404c3941f5ea5211573"
+source = "git+https://github.com/orinks-games/hearken?rev=85ec81d8b9cbc16690dd9a11393db2916f270d0b#85ec81d8b9cbc16690dd9a11393db2916f270d0b"
 dependencies = [
  "ed25519-dalek",
  "flate2",
@@ -1890,12 +1874,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
-name = "openssl-probe"
-version = "0.1.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d05e27ee213611ffe7d6348b942e8f942b37114c00cc03cec254295a4a17852e"
-
-[[package]]
 name = "option-ext"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2225,28 +2203,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "rustls-native-certs"
-version = "0.7.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e5bfb394eeed242e909609f56089eecfe5fda225042e8b171791b9c95f5931e5"
-dependencies = [
- "openssl-probe",
- "rustls-pemfile",
- "rustls-pki-types",
- "schannel",
- "security-framework",
-]
-
-[[package]]
-name = "rustls-pemfile"
-version = "2.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dce314e5fee3f39953d46bb63bb8a46d40c2f8fb7cc5a3b6cab2bde9721d6e50"
-dependencies = [
- "rustls-pki-types",
-]
-
-[[package]]
 name = "rustls-pki-types"
 version = "1.15.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2303,15 +2259,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "schannel"
-version = "0.1.30"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9cb23c424d8ee841bb4d813677ca237e2a610067d594fec130f87d6093495ab5"
-dependencies = [
- "windows-sys 0.61.2",
-]
-
-[[package]]
 name = "sdl2"
 version = "0.38.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2333,29 +2280,6 @@ dependencies = [
  "cmake",
  "libc",
  "version-compare",
-]
-
-[[package]]
-name = "security-framework"
-version = "2.11.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "897b2245f0b511c87893af39b033e5ca9cce68824c4d7e7630b5a1d339658d02"
-dependencies = [
- "bitflags 2.13.2",
- "core-foundation",
- "core-foundation-sys",
- "libc",
- "security-framework-sys",
-]
-
-[[package]]
-name = "security-framework-sys"
-version = "2.17.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6ce2691df843ecc5d231c0b14ece2acc3efb62c0a398c7e1d875f3983ce020e3"
-dependencies = [
- "core-foundation-sys",
- "libc",
 ]
 
 [[package]]
@@ -3000,7 +2924,6 @@ dependencies = [
  "log",
  "once_cell",
  "rustls",
- "rustls-native-certs",
  "rustls-pki-types",
  "url",
  "webpki-roots 0.26.11",
