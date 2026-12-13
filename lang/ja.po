@@ -1619,6 +1619,12 @@ msgstr "ほのぼのゲーム"
 msgid "Table games"
 msgstr "テーブルゲーム"
 
+msgid "headphones required"
+msgstr ""
+
+msgid "Headphones required."
+msgstr ""
+
 msgid "Your records were changed outside the game, so they start over."
 msgstr "記録がゲームの外で変更されたため、最初からやり直しになります。"
 

@@ -1625,6 +1625,12 @@ msgstr "Thư giãn"
 msgid "Table games"
 msgstr "Trò trên bàn"
 
+msgid "headphones required"
+msgstr ""
+
+msgid "Headphones required."
+msgstr ""
+
 msgid "Your records were changed outside the game, so they start over."
 msgstr "Hồ sơ của bạn bị sửa bên ngoài trò chơi, nên phải bắt đầu lại."
 

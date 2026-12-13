@@ -1619,6 +1619,12 @@ msgstr "休闲游戏"
 msgid "Table games"
 msgstr "桌游"
 
+msgid "headphones required"
+msgstr ""
+
+msgid "Headphones required."
+msgstr ""
+
 msgid "Your records were changed outside the game, so they start over."
 msgstr "你的纪录在游戏外被改动过，所以从头开始。"
 

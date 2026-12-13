@@ -1627,6 +1627,12 @@ msgstr "Sakin oyunlar"
 msgid "Table games"
 msgstr "Masa oyunları"
 
+msgid "headphones required"
+msgstr ""
+
+msgid "Headphones required."
+msgstr ""
+
 msgid "Your records were changed outside the game, so they start over."
 msgstr ""
 "Kayıtlarınız oyun dışında değiştirilmiş, bu yüzden sıfırdan başlıyor."

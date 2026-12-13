@@ -1627,6 +1627,12 @@ msgstr "Уютные игры"
 msgid "Table games"
 msgstr "Настольные игры"
 
+msgid "headphones required"
+msgstr ""
+
+msgid "Headphones required."
+msgstr ""
+
 msgid "Your records were changed outside the game, so they start over."
 msgstr "Ваши рекорды изменили вне игры, поэтому они начинаются заново."
 
