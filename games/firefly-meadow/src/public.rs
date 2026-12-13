@@ -75,6 +75,7 @@ pub const INFO: GameInfo = GameInfo {
         ],
         seasons: &[parlor_core::Season::Summer],
     },
+    headphones: true,
 };
 
 /// The special event the meadow holds on `date`: midsummer night, or the

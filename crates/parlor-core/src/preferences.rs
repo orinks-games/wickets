@@ -401,6 +401,7 @@ mod tests {
                 times: &[],
                 seasons: &[],
             },
+            headphones: false,
         }
     }
 

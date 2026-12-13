@@ -77,6 +77,7 @@ pub const INFO: GameInfo = GameInfo {
         ],
         seasons: &[parlor_core::Season::Winter],
     },
+    headphones: false,
 };
 
 /// The event the game holds on `date`: the run-up to Lunar New Year, the

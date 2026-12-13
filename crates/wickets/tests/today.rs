@@ -50,7 +50,11 @@ fn the_list_holds_events_then_the_challenges() {
     select(&mut h, "Happening today");
     assert_eq!(h.app.top_name(), "today");
     let rows = rows(&h);
-    assert_eq!(rows[0], "Cupid's Quiver, today: Valentine's night", "{rows:?}");
+    assert_eq!(
+        rows[0],
+        "Cupid's Quiver, today: Valentine's night, headphones required",
+        "{rows:?}"
+    );
     assert!(rows[1].starts_with("Slow Kettle, "), "{rows:?}");
     assert!(rows[2].starts_with("Daily challenges, 0 of "), "{rows:?}");
     assert!(rows[3].starts_with("Weekly challenges, "), "{rows:?}");
@@ -68,7 +72,7 @@ fn every_busy_day_event_is_listed() {
     h.frame(0.0);
     let rows = rows(&h);
     for (g, e) in all {
-        let label = format!("{}, today: {}", g.name, e.title);
+        let label = g.row_label(format!("{}, today: {}", g.name, e.title));
         assert!(rows.contains(&label), "{label} not in {rows:?}");
     }
 }
@@ -217,7 +221,7 @@ fn a_kind_left_out_in_preferences_leaves_events_but_not_play() {
     assert!(
         games
             .iter()
-            .any(|r| r == "Cupid's Quiver, today: Valentine's night"),
+            .any(|r| r == "Cupid's Quiver, today: Valentine's night, headphones required"),
         "{games:?}"
     );
 }
@@ -270,7 +274,11 @@ fn a_single_game_left_out_leaves_happening_today() {
     h.app.ctx.push(TodayList::new());
     h.frame(0.0);
     let today = rows(&h);
-    assert_eq!(today[0], "Cupid's Quiver, today: Valentine's night", "{today:?}");
+    assert_eq!(
+        today[0],
+        "Cupid's Quiver, today: Valentine's night, headphones required",
+        "{today:?}"
+    );
     assert!(today[1].starts_with("Daily challenges, "), "{today:?}");
 }
 

@@ -2097,6 +2097,14 @@ msgstr ""
 msgid "Table games"
 msgstr ""
 
+#: crates/parlor-core/src/public.rs
+msgid "headphones required"
+msgstr ""
+
+#: crates/parlor-core/src/public.rs
+msgid "Headphones required."
+msgstr ""
+
 #: crates/parlor-core/src/records.rs
 msgid "Your records were changed outside the game, so they start over."
 msgstr ""

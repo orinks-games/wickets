@@ -1629,6 +1629,12 @@ msgstr "Jeux tranquilles"
 msgid "Table games"
 msgstr "Jeux de table"
 
+msgid "headphones required"
+msgstr ""
+
+msgid "Headphones required."
+msgstr ""
+
 msgid "Your records were changed outside the game, so they start over."
 msgstr ""
 "Tes records ont été modifiés hors du jeu, ils repartent donc de zéro."

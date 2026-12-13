@@ -69,6 +69,7 @@ pub const INFO: GameInfo = GameInfo {
         ],
         seasons: &[parlor_core::Season::Autumn, parlor_core::Season::Winter],
     },
+    headphones: false,
 };
 
 /// The holiday guest the tea house is expecting on `date`, if any.
