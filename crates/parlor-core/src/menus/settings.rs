@@ -184,4 +184,58 @@ mod tests {
         h.press(Key::F1);
         assert_eq!(h.spoken().last().unwrap(), "Speak each cue.");
     }
+
+    #[test]
+    fn controls_offers_touch_gestures_and_rebinds_parlor_actions() {
+        use crate::ParlorAction;
+        use hearken::Gesture;
+
+        let mut h = Headless::new(Default::default(), Base);
+        h.app.ctx.set_uses_touch(true);
+        h.app.ctx.push(SettingsScreen::<Parlor>::new());
+        h.frame(0.0);
+
+        // Open Controls using touch gestures so touch mode stays active.
+        for _ in 0..3 {
+            h.gesture(Gesture::FLICK_RIGHT);
+        }
+        assert!(h.spoken().last().unwrap().starts_with("Controls"));
+        h.gesture(Gesture::DOUBLE_TAP);
+        h.frame(0.0);
+
+        let rows = crate::menus::testing::rows(&h);
+        let touch_idx = rows
+            .iter()
+            .position(|row| row == "Touch gestures")
+            .unwrap_or_else(|| panic!("expected Touch gestures in Controls: {rows:?}"));
+        for _ in 0..touch_idx {
+            h.gesture(Gesture::FLICK_RIGHT);
+        }
+        h.clear();
+        h.gesture(Gesture::DOUBLE_TAP);
+        h.frame(0.0);
+
+        // Move Main action (row 4: Left, Right, Up, Down, Primary) to three-finger tap.
+        for _ in 0..4 {
+            h.gesture(Gesture::FLICK_RIGHT);
+        }
+        h.clear();
+        h.gesture(Gesture::DOUBLE_TAP);
+        assert!(
+            h.spoken()[0].starts_with("Make the new gesture for "),
+            "{:?}",
+            h.spoken()
+        );
+
+        h.clear();
+        h.gesture(Gesture::THREE_FINGER_TAP);
+        assert_eq!(
+            h.app.ctx.bindings.gestures(ParlorAction::Primary),
+            vec![Gesture::THREE_FINGER_TAP]
+        );
+        assert_eq!(
+            h.app.ctx.control_prompt(ParlorAction::Primary),
+            Gesture::THREE_FINGER_TAP.instruction()
+        );
+    }
 }

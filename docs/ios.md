@@ -78,6 +78,12 @@ A flick's control also answers the same swipe and hold as repeats
 lasts, so a game that holds an arrow to keep moving needs nothing more.
 `ctx.action_released(event)` reports the lift.
 
+Players can move any of these shared controls to another gesture in
+Settings under Controls -> Touch gestures. The engine's reserved gestures
+(two-finger tap, two-finger flick down, two-finger flick up) stay fixed,
+and `ctx.control_name` and `ctx.control_prompt` follow the player's
+bindings.
+
 ```rust
 impl State<Parlor> for Run {
     fn touch_mode(&self) -> TouchMode {
