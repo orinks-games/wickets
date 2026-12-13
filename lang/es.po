@@ -91251,6 +91251,29 @@ msgstr ""
 msgid "controller"
 msgstr "mando"
 
+msgid "blip"
+msgstr ""
+
+msgid "sweep left"
+msgstr ""
+
+msgid "sweep right"
+msgstr ""
+
+msgid "celebrate"
+msgstr ""
+
+msgid "no pad"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] {name} (off)"
+msgstr ""
+
+#. placeholders: {name}
+msgid "[rumble] hold {name}"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
