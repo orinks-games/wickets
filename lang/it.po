@@ -39264,9 +39264,6 @@ msgstr ""
 msgid "Left and Right arrows: turn the canoe."
 msgstr "Frecce Left e Right: gira la canoa."
 
-msgid "Tap to turn a little, or hold to keep turning."
-msgstr ""
-
 msgid "Up arrow: paddle one stroke, or hold to keep paddling."
 msgstr ""
 
@@ -40370,66 +40367,111 @@ msgstr ""
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
 
+#. placeholders: {sentence_start}
+msgid "{sentence_start} to turn the canoe."
+msgstr "{sentence_start} per girare la canoa."
+
+msgid "Tap to turn a little, or hold to keep turning."
+msgstr ""
+"Premi brevemente per girare un po’ o tieni premuto per continuare a girare."
+
+msgid "Flick to turn a little, or swipe and hold to keep turning."
+msgstr ""
+"Scorri per girare un po’ o scorri e tieni premuto per continuare a girare."
+
+#. placeholders: {left}, {right}
+#. one sentence of a longer line
+msgid "{left} and {right} turn the canoe."
+msgstr "{left} e {right} fanno girare la canoa."
+
+#. placeholders: {left}, {right}, {amount}
+msgid "{left} and {right} turn the canoe. {amount}"
+msgstr "{left} e {right} fanno girare la canoa. {amount}"
+
+#. one sentence of a longer line
+msgid "Hold it to keep moving."
+msgstr "Tieni premuto per avanzare."
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+msgid "{paddle} paddles straight ahead."
+msgstr "Con {paddle} remi diritto."
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Hold it to keep moving."
+msgstr "Con {paddle} remi diritto. Tieni premuto per avanzare."
+
+#. placeholders: {paddle}
+msgid "{paddle} to paddle straight ahead."
+msgstr "{paddle} per remare diritto."
+
+#. one sentence of a longer line
+msgid "Repeat the stroke to keep moving."
+msgstr "Ripeti la pagaiata per avanzare."
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Repeat the stroke to keep moving."
+msgstr "Con {paddle} remi diritto. Ripeti la pagaiata per avanzare."
+
+#. placeholders: {hold}
+#. one sentence of a longer line
+msgid "{hold} to keep moving."
+msgstr "{hold} per avanzare."
+
+#. placeholders: {paddle}, {hold}
+msgid "{paddle} paddles straight ahead. {hold} to keep moving."
+msgstr "Con {paddle} remi diritto. {hold} per avanzare."
+
 #. one sentence of a longer line
 msgid "On the lake."
 msgstr "Sul lago."
 
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {sentence_start7}, {sentence_start8}, {keys_or_touch3}
+#. placeholders: {turn}, {paddle}, {sentence_start}, {sentence_start2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {keys_or_touch}
 msgid ""
-"On the lake. {sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down. {sentence_start4} looks around and rings every "
-"lantern once. {sentence_start5} heads home and ends the night. "
-"{sentence_start6} says your lanterns and where the nearest one is. "
-"{sentence_start7} repeats the last thing said. {sentence_start8} says which "
-"way to turn. {keys_or_touch3}"
+"On the lake. {turn} {paddle} {sentence_start} back-paddles to slow down. "
+"{sentence_start2} looks around and rings every lantern once. "
+"{sentence_start3} heads home and ends the night. {sentence_start4} says "
+"your lanterns and where the nearest one is. {sentence_start5} repeats the "
+"last thing said. {sentence_start6} says which way to turn. {keys_or_touch}"
 msgstr ""
+"Sul lago. {turn} {paddle} Con {sentence_start} remi all’indietro per "
+"rallentare. {sentence_start2} si guarda intorno e fa suonare ogni "
+"lanternino una volta. {sentence_start3} torna a casa e chiude la notte. "
+"{sentence_start4} dice i tuoi lanternini e dov'è il più vicino. "
+"{sentence_start5} ripete l'ultima frase. {sentence_start6} dice da che "
+"parte girare. {keys_or_touch}"
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} looks around and rings every lantern once."
+msgstr ""
+"{sentence_start2} si guarda intorno e fa suonare ogni lanternino una volta."
+
+#. placeholders: {sentence_start3}
+#. one sentence of a longer line
+msgid "{sentence_start3} heads home and ends the night."
+msgstr "{sentence_start3} torna a casa e chiude la notte."
 
 #. placeholders: {sentence_start4}
 #. one sentence of a longer line
-msgid "{sentence_start4} looks around and rings every lantern once."
-msgstr ""
-"{sentence_start4} si guarda intorno e fa suonare ogni lanternino una volta."
+msgid "{sentence_start4} says your lanterns and where the nearest one is."
+msgstr "{sentence_start4} dice i tuoi lanternini e dov'è il più vicino."
 
 #. placeholders: {sentence_start5}
 #. one sentence of a longer line
-msgid "{sentence_start5} heads home and ends the night."
-msgstr "{sentence_start5} torna a casa e chiude la notte."
+msgid "{sentence_start5} repeats the last thing said."
+msgstr "{sentence_start5} ripete l'ultima frase."
 
 #. placeholders: {sentence_start6}
 #. one sentence of a longer line
-msgid "{sentence_start6} says your lanterns and where the nearest one is."
-msgstr "{sentence_start6} dice i tuoi lanternini e dov'è il più vicino."
+msgid "{sentence_start6} says which way to turn."
+msgstr "{sentence_start6} dice da che parte girare."
 
-#. placeholders: {sentence_start7}
+#. placeholders: {turn}, {paddle}, {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start7} repeats the last thing said."
-msgstr "{sentence_start7} ripete l'ultima frase."
-
-#. placeholders: {sentence_start8}
-#. one sentence of a longer line
-msgid "{sentence_start8} says which way to turn."
-msgstr "{sentence_start8} dice da che parte girare."
-
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down."
+msgid "{turn} {paddle} {sentence_start} back-paddles to slow down."
 msgstr ""
-
-msgid "press briefly for a little, hold to keep turning."
-msgstr ""
-
-msgid "flick for a little, swipe and hold to keep turning."
-msgstr ""
-
-msgid "hold it to keep paddling."
-msgstr ""
-
-msgid "swipe up and hold to keep paddling."
-msgstr ""
+"{turn} {paddle} Con {sentence_start} remi all’indietro per rallentare."
 
 msgid ""
 "Practice pond: 2 lanterns, one ahead, one to your right. Sound check on the "
@@ -40657,54 +40699,43 @@ msgstr "Resta fuori ancora un po': c'è ancora un lanternino sul lago."
 
 #. one sentence of a longer line
 msgid "Paddle to the first lantern's bell."
-msgstr ""
+msgstr "Rema verso la campana del primo lanternino."
 
-#. placeholders: {keys_or_touch}, {d}
+#. placeholders: {d}
 #. one sentence of a longer line
-msgid "{keys_or_touch}, and use {d} to slow down."
-msgstr ""
+msgid "Use {d} to slow down."
+msgstr "Usa {d} per rallentare."
 
-#. placeholders: {sentence_start}
+#. placeholders: {paddle}, {d}
 #. one sentence of a longer line
-msgid "{sentence_start} paddles straight ahead."
-msgstr ""
+msgid "{paddle} Use {d} to slow down."
+msgstr "{paddle} Usa {d} per rallentare."
 
-#. placeholders: {sentence_start}, {keys_or_touch}, {d}
-msgid ""
-"{sentence_start} paddles straight ahead. {keys_or_touch}, and use {d} to "
-"slow down. Paddle to the first lantern's bell."
+#. placeholders: {paddle}, {d}
+msgid "{paddle} Use {d} to slow down. Paddle to the first lantern's bell."
 msgstr ""
-
-msgid "Hold it to keep moving"
-msgstr ""
-
-msgid "Swipe up and hold to keep moving"
-msgstr ""
+"{paddle} Usa {d} per rallentare. Rema verso la campana del primo lanternino."
 
 #. one sentence of a longer line
 msgid "The next lantern is to your right."
-msgstr ""
+msgstr "Il prossimo lanternino è alla tua destra."
 
 #. one sentence of a longer line
 msgid "Turn until it is straight ahead, and paddle to it."
-msgstr ""
+msgstr "Gira finché non è davanti a te e rema verso di lui."
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #. one sentence of a longer line
-msgid "{sentence_start} and {r} turn the canoe: {keys_or_touch}."
-msgstr ""
+msgid "{turn} The next lantern is to your right."
+msgstr "{turn} Il prossimo lanternino è alla tua destra."
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 msgid ""
-"{sentence_start} and {r} turn the canoe: {keys_or_touch}. The next lantern "
-"is to your right. Turn until it is straight ahead, and paddle to it."
+"{turn} The next lantern is to your right. Turn until it is straight ahead, "
+"and paddle to it."
 msgstr ""
-
-msgid "tap to turn a little, or hold to keep turning"
-msgstr ""
-
-msgid "flick to turn a little, or swipe and hold to keep turning"
-msgstr ""
+"{turn} Il prossimo lanternino è alla tua destra. Gira finché non è davanti "
+"a te e rema verso di lui."
 
 msgid "You are out in a canoe on a night lake"
 msgstr ""
@@ -94942,6 +94973,22 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{sentence_start4} looks around and rings every lantern once."
+#~ msgstr ""
+#~ "{sentence_start4} si guarda intorno e fa suonare ogni lanternino una volta."
+
+#~ msgid "{sentence_start5} heads home and ends the night."
+#~ msgstr "{sentence_start5} torna a casa e chiude la notte."
+
+#~ msgid "{sentence_start6} says your lanterns and where the nearest one is."
+#~ msgstr "{sentence_start6} dice i tuoi lanternini e dov'è il più vicino."
+
+#~ msgid "{sentence_start7} repeats the last thing said."
+#~ msgstr "{sentence_start7} ripete l'ultima frase."
+
+#~ msgid "{sentence_start8} says which way to turn."
+#~ msgstr "{sentence_start8} dice da che parte girare."
 
 #~ msgid ""
 #~ "The Halloween dance is on. The graveyard goes quiet after 1 November."

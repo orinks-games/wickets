@@ -38734,9 +38734,6 @@ msgstr ""
 msgid "Left and Right arrows: turn the canoe."
 msgstr "Phím Left và Right: xoay ca nô."
 
-msgid "Tap to turn a little, or hold to keep turning."
-msgstr ""
-
 msgid "Up arrow: paddle one stroke, or hold to keep paddling."
 msgstr ""
 
@@ -39829,65 +39826,106 @@ msgstr ""
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
 
+#. placeholders: {sentence_start}
+msgid "{sentence_start} to turn the canoe."
+msgstr "{sentence_start} để xoay xuồng."
+
+msgid "Tap to turn a little, or hold to keep turning."
+msgstr "Nhấn nhanh để xoay một chút, giữ để tiếp tục xoay."
+
+msgid "Flick to turn a little, or swipe and hold to keep turning."
+msgstr "Vuốt để xoay một chút, hoặc vuốt và giữ để tiếp tục xoay."
+
+#. placeholders: {left}, {right}
+#. one sentence of a longer line
+msgid "{left} and {right} turn the canoe."
+msgstr "{left} và {right} xoay xuồng."
+
+#. placeholders: {left}, {right}, {amount}
+msgid "{left} and {right} turn the canoe. {amount}"
+msgstr "{left} và {right} xoay xuồng. {amount}"
+
+#. one sentence of a longer line
+msgid "Hold it to keep moving."
+msgstr "Giữ để tiếp tục đi."
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+msgid "{paddle} paddles straight ahead."
+msgstr "Dùng {paddle} để chèo thẳng."
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Hold it to keep moving."
+msgstr "Dùng {paddle} để chèo thẳng. Giữ để tiếp tục đi."
+
+#. placeholders: {paddle}
+msgid "{paddle} to paddle straight ahead."
+msgstr "{paddle} để chèo thẳng."
+
+#. one sentence of a longer line
+msgid "Repeat the stroke to keep moving."
+msgstr "Chèo thêm một nhịp để đi tiếp."
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Repeat the stroke to keep moving."
+msgstr "Dùng {paddle} để chèo thẳng. Chèo thêm một nhịp để đi tiếp."
+
+#. placeholders: {hold}
+#. one sentence of a longer line
+msgid "{hold} to keep moving."
+msgstr "{hold} để đi tiếp."
+
+#. placeholders: {paddle}, {hold}
+msgid "{paddle} paddles straight ahead. {hold} to keep moving."
+msgstr "Dùng {paddle} để chèo thẳng. {hold} để đi tiếp."
+
 #. one sentence of a longer line
 msgid "On the lake."
 msgstr "Trên hồ."
 
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {sentence_start7}, {sentence_start8}, {keys_or_touch3}
+#. placeholders: {turn}, {paddle}, {sentence_start}, {sentence_start2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {keys_or_touch}
 msgid ""
-"On the lake. {sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down. {sentence_start4} looks around and rings every "
-"lantern once. {sentence_start5} heads home and ends the night. "
-"{sentence_start6} says your lanterns and where the nearest one is. "
-"{sentence_start7} repeats the last thing said. {sentence_start8} says which "
-"way to turn. {keys_or_touch3}"
+"On the lake. {turn} {paddle} {sentence_start} back-paddles to slow down. "
+"{sentence_start2} looks around and rings every lantern once. "
+"{sentence_start3} heads home and ends the night. {sentence_start4} says "
+"your lanterns and where the nearest one is. {sentence_start5} repeats the "
+"last thing said. {sentence_start6} says which way to turn. {keys_or_touch}"
 msgstr ""
+"Trên hồ. {turn} {paddle} Dùng {sentence_start} để chèo ngược và giảm tốc. "
+"{sentence_start2} nhìn quanh và cho mọi đèn lồng ngân một lần. "
+"{sentence_start3} về nhà và kết thúc đêm. {sentence_start4} nói số đèn lồng "
+"và chiếc gần nhất ở đâu. {sentence_start5} nhắc lại câu vừa rồi. "
+"{sentence_start6} nói nên xoay hướng nào. {keys_or_touch}"
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} looks around and rings every lantern once."
+msgstr "{sentence_start2} nhìn quanh và cho mọi đèn lồng ngân một lần."
+
+#. placeholders: {sentence_start3}
+#. one sentence of a longer line
+msgid "{sentence_start3} heads home and ends the night."
+msgstr "{sentence_start3} về nhà và kết thúc đêm."
 
 #. placeholders: {sentence_start4}
 #. one sentence of a longer line
-msgid "{sentence_start4} looks around and rings every lantern once."
-msgstr "{sentence_start4} nhìn quanh và cho mọi đèn lồng ngân một lần."
+msgid "{sentence_start4} says your lanterns and where the nearest one is."
+msgstr "{sentence_start4} nói số đèn lồng và chiếc gần nhất ở đâu."
 
 #. placeholders: {sentence_start5}
 #. one sentence of a longer line
-msgid "{sentence_start5} heads home and ends the night."
-msgstr "{sentence_start5} về nhà và kết thúc đêm."
+msgid "{sentence_start5} repeats the last thing said."
+msgstr "{sentence_start5} nhắc lại câu vừa rồi."
 
 #. placeholders: {sentence_start6}
 #. one sentence of a longer line
-msgid "{sentence_start6} says your lanterns and where the nearest one is."
-msgstr "{sentence_start6} nói số đèn lồng và chiếc gần nhất ở đâu."
+msgid "{sentence_start6} says which way to turn."
+msgstr "{sentence_start6} nói nên xoay hướng nào."
 
-#. placeholders: {sentence_start7}
+#. placeholders: {turn}, {paddle}, {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start7} repeats the last thing said."
-msgstr "{sentence_start7} nhắc lại câu vừa rồi."
-
-#. placeholders: {sentence_start8}
-#. one sentence of a longer line
-msgid "{sentence_start8} says which way to turn."
-msgstr "{sentence_start8} nói nên xoay hướng nào."
-
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down."
-msgstr ""
-
-msgid "press briefly for a little, hold to keep turning."
-msgstr ""
-
-msgid "flick for a little, swipe and hold to keep turning."
-msgstr ""
-
-msgid "hold it to keep paddling."
-msgstr ""
-
-msgid "swipe up and hold to keep paddling."
-msgstr ""
+msgid "{turn} {paddle} {sentence_start} back-paddles to slow down."
+msgstr "{turn} {paddle} Dùng {sentence_start} để chèo ngược và giảm tốc."
 
 msgid ""
 "Practice pond: 2 lanterns, one ahead, one to your right. Sound check on the "
@@ -40113,54 +40151,43 @@ msgstr "Ở lại thêm chút nữa: vẫn còn một chiếc đèn lồng trên
 
 #. one sentence of a longer line
 msgid "Paddle to the first lantern's bell."
-msgstr ""
+msgstr "Chèo về phía chuông của đèn lồng đầu tiên."
 
-#. placeholders: {keys_or_touch}, {d}
+#. placeholders: {d}
 #. one sentence of a longer line
-msgid "{keys_or_touch}, and use {d} to slow down."
-msgstr ""
+msgid "Use {d} to slow down."
+msgstr "Dùng {d} để giảm tốc."
 
-#. placeholders: {sentence_start}
+#. placeholders: {paddle}, {d}
 #. one sentence of a longer line
-msgid "{sentence_start} paddles straight ahead."
-msgstr ""
+msgid "{paddle} Use {d} to slow down."
+msgstr "{paddle} Dùng {d} để giảm tốc."
 
-#. placeholders: {sentence_start}, {keys_or_touch}, {d}
-msgid ""
-"{sentence_start} paddles straight ahead. {keys_or_touch}, and use {d} to "
-"slow down. Paddle to the first lantern's bell."
+#. placeholders: {paddle}, {d}
+msgid "{paddle} Use {d} to slow down. Paddle to the first lantern's bell."
 msgstr ""
-
-msgid "Hold it to keep moving"
-msgstr ""
-
-msgid "Swipe up and hold to keep moving"
-msgstr ""
+"{paddle} Dùng {d} để giảm tốc. Chèo về phía chuông của đèn lồng đầu tiên."
 
 #. one sentence of a longer line
 msgid "The next lantern is to your right."
-msgstr ""
+msgstr "Đèn lồng tiếp theo ở bên phải bạn."
 
 #. one sentence of a longer line
 msgid "Turn until it is straight ahead, and paddle to it."
-msgstr ""
+msgstr "Xoay cho đến khi đèn ở ngay phía trước rồi chèo đến đó."
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #. one sentence of a longer line
-msgid "{sentence_start} and {r} turn the canoe: {keys_or_touch}."
-msgstr ""
+msgid "{turn} The next lantern is to your right."
+msgstr "{turn} Đèn lồng tiếp theo ở bên phải bạn."
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 msgid ""
-"{sentence_start} and {r} turn the canoe: {keys_or_touch}. The next lantern "
-"is to your right. Turn until it is straight ahead, and paddle to it."
+"{turn} The next lantern is to your right. Turn until it is straight ahead, "
+"and paddle to it."
 msgstr ""
-
-msgid "tap to turn a little, or hold to keep turning"
-msgstr ""
-
-msgid "flick to turn a little, or swipe and hold to keep turning"
-msgstr ""
+"{turn} Đèn lồng tiếp theo ở bên phải bạn. Xoay cho đến khi đèn ở ngay phía "
+"trước rồi chèo đến đó."
 
 msgid "You are out in a canoe on a night lake"
 msgstr ""
@@ -93722,6 +93749,21 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{sentence_start4} looks around and rings every lantern once."
+#~ msgstr "{sentence_start4} nhìn quanh và cho mọi đèn lồng ngân một lần."
+
+#~ msgid "{sentence_start5} heads home and ends the night."
+#~ msgstr "{sentence_start5} về nhà và kết thúc đêm."
+
+#~ msgid "{sentence_start6} says your lanterns and where the nearest one is."
+#~ msgstr "{sentence_start6} nói số đèn lồng và chiếc gần nhất ở đâu."
+
+#~ msgid "{sentence_start7} repeats the last thing said."
+#~ msgstr "{sentence_start7} nhắc lại câu vừa rồi."
+
+#~ msgid "{sentence_start8} says which way to turn."
+#~ msgstr "{sentence_start8} nói nên xoay hướng nào."
 
 #~ msgid ""
 #~ "The Halloween dance is on. The graveyard goes quiet after 1 November."

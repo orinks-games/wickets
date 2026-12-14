@@ -37797,9 +37797,6 @@ msgstr ""
 msgid "Left and Right arrows: turn the canoe."
 msgstr "LeftとRight：カヌーの向きを変えます。"
 
-msgid "Tap to turn a little, or hold to keep turning."
-msgstr ""
-
 msgid "Up arrow: paddle one stroke, or hold to keep paddling."
 msgstr ""
 
@@ -38835,65 +38832,105 @@ msgstr ""
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
 
+#. placeholders: {sentence_start}
+msgid "{sentence_start} to turn the canoe."
+msgstr "カヌーの向きを変えるには、{sentence_start}。"
+
+msgid "Tap to turn a little, or hold to keep turning."
+msgstr "短く押すと少し曲がり、押したままにすると曲がり続けます。"
+
+msgid "Flick to turn a little, or swipe and hold to keep turning."
+msgstr "フリックで少し曲がり、スワイプしたまま押さえると曲がり続けます。"
+
+#. placeholders: {left}, {right}
+#. one sentence of a longer line
+msgid "{left} and {right} turn the canoe."
+msgstr "{left}と{right}でカヌーの向きを変えます。"
+
+#. placeholders: {left}, {right}, {amount}
+msgid "{left} and {right} turn the canoe. {amount}"
+msgstr "{left}と{right}でカヌーの向きを変えます。{amount}"
+
+#. one sentence of a longer line
+msgid "Hold it to keep moving."
+msgstr "押し続けると進み続けます。"
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+msgid "{paddle} paddles straight ahead."
+msgstr "{paddle}で前にこぎます。"
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Hold it to keep moving."
+msgstr "{paddle}で前にこぎます。押し続けると進み続けます。"
+
+#. placeholders: {paddle}
+msgid "{paddle} to paddle straight ahead."
+msgstr "前にこぐには、{paddle}。"
+
+#. one sentence of a longer line
+msgid "Repeat the stroke to keep moving."
+msgstr "何度もこぐと進み続けます。"
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Repeat the stroke to keep moving."
+msgstr "{paddle}で前にこぎます。何度もこぐと進み続けます。"
+
+#. placeholders: {hold}
+#. one sentence of a longer line
+msgid "{hold} to keep moving."
+msgstr "進み続けるには、{hold}。"
+
+#. placeholders: {paddle}, {hold}
+msgid "{paddle} paddles straight ahead. {hold} to keep moving."
+msgstr "{paddle}で前にこぎます。進み続けるには、{hold}。"
+
 #. one sentence of a longer line
 msgid "On the lake."
 msgstr "湖の上です。"
 
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {sentence_start7}, {sentence_start8}, {keys_or_touch3}
+#. placeholders: {turn}, {paddle}, {sentence_start}, {sentence_start2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {keys_or_touch}
 msgid ""
-"On the lake. {sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down. {sentence_start4} looks around and rings every "
-"lantern once. {sentence_start5} heads home and ends the night. "
-"{sentence_start6} says your lanterns and where the nearest one is. "
-"{sentence_start7} repeats the last thing said. {sentence_start8} says which "
-"way to turn. {keys_or_touch3}"
+"On the lake. {turn} {paddle} {sentence_start} back-paddles to slow down. "
+"{sentence_start2} looks around and rings every lantern once. "
+"{sentence_start3} heads home and ends the night. {sentence_start4} says "
+"your lanterns and where the nearest one is. {sentence_start5} repeats the "
+"last thing said. {sentence_start6} says which way to turn. {keys_or_touch}"
 msgstr ""
+"湖の上です。{turn}{paddle}{sentence_start}で後ろにこいで減速します。{sentence_start2}でまわりを見渡し、す"
+"べてのランタンを一回ずつ鳴らします。{sentence_start3}で帰ってその夜を終えます。{sentence_start4}で持っているランタンと"
+"いちばん近いランタンの場所を伝えます。{sentence_start5}で最後のセリフをくり返します。{sentence_start6}でどちらに向けば"
+"いいかを伝えます。{keys_or_touch}"
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} looks around and rings every lantern once."
+msgstr "{sentence_start2}でまわりを見渡し、すべてのランタンを一回ずつ鳴らします。"
+
+#. placeholders: {sentence_start3}
+#. one sentence of a longer line
+msgid "{sentence_start3} heads home and ends the night."
+msgstr "{sentence_start3}で帰ってその夜を終えます。"
 
 #. placeholders: {sentence_start4}
 #. one sentence of a longer line
-msgid "{sentence_start4} looks around and rings every lantern once."
-msgstr "{sentence_start4}でまわりを見渡し、すべてのランタンを一回ずつ鳴らします。"
+msgid "{sentence_start4} says your lanterns and where the nearest one is."
+msgstr "{sentence_start4}で持っているランタンといちばん近いランタンの場所を伝えます。"
 
 #. placeholders: {sentence_start5}
 #. one sentence of a longer line
-msgid "{sentence_start5} heads home and ends the night."
-msgstr "{sentence_start5}で帰ってその夜を終えます。"
+msgid "{sentence_start5} repeats the last thing said."
+msgstr "{sentence_start5}で最後のセリフをくり返します。"
 
 #. placeholders: {sentence_start6}
 #. one sentence of a longer line
-msgid "{sentence_start6} says your lanterns and where the nearest one is."
-msgstr "{sentence_start6}で持っているランタンといちばん近いランタンの場所を伝えます。"
+msgid "{sentence_start6} says which way to turn."
+msgstr "{sentence_start6}でどちらに向けばいいかを伝えます。"
 
-#. placeholders: {sentence_start7}
+#. placeholders: {turn}, {paddle}, {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start7} repeats the last thing said."
-msgstr "{sentence_start7}で最後のセリフをくり返します。"
-
-#. placeholders: {sentence_start8}
-#. one sentence of a longer line
-msgid "{sentence_start8} says which way to turn."
-msgstr "{sentence_start8}でどちらに向けばいいかを伝えます。"
-
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down."
-msgstr ""
-
-msgid "press briefly for a little, hold to keep turning."
-msgstr ""
-
-msgid "flick for a little, swipe and hold to keep turning."
-msgstr ""
-
-msgid "hold it to keep paddling."
-msgstr ""
-
-msgid "swipe up and hold to keep paddling."
-msgstr ""
+msgid "{turn} {paddle} {sentence_start} back-paddles to slow down."
+msgstr "{turn}{paddle}{sentence_start}で後ろにこいで減速します。"
 
 msgid ""
 "Practice pond: 2 lanterns, one ahead, one to your right. Sound check on the "
@@ -39107,54 +39144,40 @@ msgstr "もう少しここにいましょう。まだランタンが湖に残っ
 
 #. one sentence of a longer line
 msgid "Paddle to the first lantern's bell."
-msgstr ""
+msgstr "最初のランタンの鐘に向かってこぎましょう。"
 
-#. placeholders: {keys_or_touch}, {d}
+#. placeholders: {d}
 #. one sentence of a longer line
-msgid "{keys_or_touch}, and use {d} to slow down."
-msgstr ""
+msgid "Use {d} to slow down."
+msgstr "{d}で減速します。"
 
-#. placeholders: {sentence_start}
+#. placeholders: {paddle}, {d}
 #. one sentence of a longer line
-msgid "{sentence_start} paddles straight ahead."
-msgstr ""
+msgid "{paddle} Use {d} to slow down."
+msgstr "{paddle}{d}で減速します。"
 
-#. placeholders: {sentence_start}, {keys_or_touch}, {d}
-msgid ""
-"{sentence_start} paddles straight ahead. {keys_or_touch}, and use {d} to "
-"slow down. Paddle to the first lantern's bell."
-msgstr ""
-
-msgid "Hold it to keep moving"
-msgstr ""
-
-msgid "Swipe up and hold to keep moving"
-msgstr ""
+#. placeholders: {paddle}, {d}
+msgid "{paddle} Use {d} to slow down. Paddle to the first lantern's bell."
+msgstr "{paddle}{d}で減速します。最初のランタンの鐘に向かってこぎましょう。"
 
 #. one sentence of a longer line
 msgid "The next lantern is to your right."
-msgstr ""
+msgstr "次のランタンは右側です。"
 
 #. one sentence of a longer line
 msgid "Turn until it is straight ahead, and paddle to it."
-msgstr ""
+msgstr "正面に来るまで向きを変えて、そこまでこぎましょう。"
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #. one sentence of a longer line
-msgid "{sentence_start} and {r} turn the canoe: {keys_or_touch}."
-msgstr ""
+msgid "{turn} The next lantern is to your right."
+msgstr "{turn}次のランタンは右側です。"
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 msgid ""
-"{sentence_start} and {r} turn the canoe: {keys_or_touch}. The next lantern "
-"is to your right. Turn until it is straight ahead, and paddle to it."
-msgstr ""
-
-msgid "tap to turn a little, or hold to keep turning"
-msgstr ""
-
-msgid "flick to turn a little, or swipe and hold to keep turning"
-msgstr ""
+"{turn} The next lantern is to your right. Turn until it is straight ahead, "
+"and paddle to it."
+msgstr "{turn}次のランタンは右側です。正面に来るまで向きを変えて、そこまでこぎましょう。"
 
 msgid "You are out in a canoe on a night lake"
 msgstr ""
@@ -90926,6 +90949,21 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{sentence_start4} looks around and rings every lantern once."
+#~ msgstr "{sentence_start4}でまわりを見渡し、すべてのランタンを一回ずつ鳴らします。"
+
+#~ msgid "{sentence_start5} heads home and ends the night."
+#~ msgstr "{sentence_start5}で帰ってその夜を終えます。"
+
+#~ msgid "{sentence_start6} says your lanterns and where the nearest one is."
+#~ msgstr "{sentence_start6}で持っているランタンといちばん近いランタンの場所を伝えます。"
+
+#~ msgid "{sentence_start7} repeats the last thing said."
+#~ msgstr "{sentence_start7}で最後のセリフをくり返します。"
+
+#~ msgid "{sentence_start8} says which way to turn."
+#~ msgstr "{sentence_start8}でどちらに向けばいいかを伝えます。"
 
 #~ msgid ""
 #~ "The Halloween dance is on. The graveyard goes quiet after 1 November."

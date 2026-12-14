@@ -47105,10 +47105,6 @@ msgid "Left and Right arrows: turn the canoe."
 msgstr ""
 
 #: games/lantern-lake/help.md
-msgid "Tap to turn a little, or hold to keep turning."
-msgstr ""
-
-#: games/lantern-lake/help.md
 msgid "Up arrow: paddle one stroke, or hold to keep paddling."
 msgstr ""
 
@@ -48415,76 +48411,121 @@ msgstr ""
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
 
+#. placeholders: {sentence_start}
+#: games/lantern-lake/src/screens.rs
+msgid "{sentence_start} to turn the canoe."
+msgstr ""
+
+#: games/lantern-lake/src/screens.rs games/lantern-lake/help.md
+msgid "Tap to turn a little, or hold to keep turning."
+msgstr ""
+
+#: games/lantern-lake/src/screens.rs
+msgid "Flick to turn a little, or swipe and hold to keep turning."
+msgstr ""
+
+#. placeholders: {left}, {right}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{left} and {right} turn the canoe."
+msgstr ""
+
+#. placeholders: {left}, {right}, {amount}
+#: games/lantern-lake/src/screens.rs
+msgid "{left} and {right} turn the canoe. {amount}"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "Hold it to keep moving."
+msgstr ""
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} paddles straight ahead."
+msgstr ""
+
+#. placeholders: {paddle}
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} paddles straight ahead. Hold it to keep moving."
+msgstr ""
+
+#. placeholders: {paddle}
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} to paddle straight ahead."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "Repeat the stroke to keep moving."
+msgstr ""
+
+#. placeholders: {paddle}
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} paddles straight ahead. Repeat the stroke to keep moving."
+msgstr ""
+
+#. placeholders: {hold}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{hold} to keep moving."
+msgstr ""
+
+#. placeholders: {paddle}, {hold}
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} paddles straight ahead. {hold} to keep moving."
+msgstr ""
+
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
 msgid "On the lake."
 msgstr ""
 
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {sentence_start7}, {sentence_start8}, {keys_or_touch3}
+#. placeholders: {turn}, {paddle}, {sentence_start}, {sentence_start2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {keys_or_touch}
 #: games/lantern-lake/src/screens.rs
 msgid ""
-"On the lake. {sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down. {sentence_start4} looks around and rings every "
-"lantern once. {sentence_start5} heads home and ends the night. "
-"{sentence_start6} says your lanterns and where the nearest one is. "
-"{sentence_start7} repeats the last thing said. {sentence_start8} says which "
-"way to turn. {keys_or_touch3}"
+"On the lake. {turn} {paddle} {sentence_start} back-paddles to slow down. "
+"{sentence_start2} looks around and rings every lantern once. "
+"{sentence_start3} heads home and ends the night. {sentence_start4} says "
+"your lanterns and where the nearest one is. {sentence_start5} repeats the "
+"last thing said. {sentence_start6} says which way to turn. {keys_or_touch}"
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{sentence_start2} looks around and rings every lantern once."
+msgstr ""
+
+#. placeholders: {sentence_start3}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{sentence_start3} heads home and ends the night."
 msgstr ""
 
 #. placeholders: {sentence_start4}
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
-msgid "{sentence_start4} looks around and rings every lantern once."
+msgid "{sentence_start4} says your lanterns and where the nearest one is."
 msgstr ""
 
 #. placeholders: {sentence_start5}
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
-msgid "{sentence_start5} heads home and ends the night."
+msgid "{sentence_start5} repeats the last thing said."
 msgstr ""
 
 #. placeholders: {sentence_start6}
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
-msgid "{sentence_start6} says your lanterns and where the nearest one is."
+msgid "{sentence_start6} says which way to turn."
 msgstr ""
 
-#. placeholders: {sentence_start7}
+#. placeholders: {turn}, {paddle}, {sentence_start}
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
-msgid "{sentence_start7} repeats the last thing said."
-msgstr ""
-
-#. placeholders: {sentence_start8}
-#. one sentence of a longer line
-#: games/lantern-lake/src/screens.rs
-msgid "{sentence_start8} says which way to turn."
-msgstr ""
-
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}
-#. one sentence of a longer line
-#: games/lantern-lake/src/screens.rs
-msgid ""
-"{sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down."
-msgstr ""
-
-#: games/lantern-lake/src/screens.rs
-msgid "press briefly for a little, hold to keep turning."
-msgstr ""
-
-#: games/lantern-lake/src/screens.rs
-msgid "flick for a little, swipe and hold to keep turning."
-msgstr ""
-
-#: games/lantern-lake/src/screens.rs
-msgid "hold it to keep paddling."
-msgstr ""
-
-#: games/lantern-lake/src/screens.rs
-msgid "swipe up and hold to keep paddling."
+msgid "{turn} {paddle} {sentence_start} back-paddles to slow down."
 msgstr ""
 
 #: games/lantern-lake/src/screens.rs
@@ -48754,31 +48795,21 @@ msgstr ""
 msgid "Paddle to the first lantern's bell."
 msgstr ""
 
-#. placeholders: {keys_or_touch}, {d}
+#. placeholders: {d}
 #. one sentence of a longer line
 #: games/lantern-lake/src/tutorial.rs
-msgid "{keys_or_touch}, and use {d} to slow down."
+msgid "Use {d} to slow down."
 msgstr ""
 
-#. placeholders: {sentence_start}
+#. placeholders: {paddle}, {d}
 #. one sentence of a longer line
 #: games/lantern-lake/src/tutorial.rs
-msgid "{sentence_start} paddles straight ahead."
+msgid "{paddle} Use {d} to slow down."
 msgstr ""
 
-#. placeholders: {sentence_start}, {keys_or_touch}, {d}
+#. placeholders: {paddle}, {d}
 #: games/lantern-lake/src/tutorial.rs
-msgid ""
-"{sentence_start} paddles straight ahead. {keys_or_touch}, and use {d} to "
-"slow down. Paddle to the first lantern's bell."
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "Hold it to keep moving"
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "Swipe up and hold to keep moving"
+msgid "{paddle} Use {d} to slow down. Paddle to the first lantern's bell."
 msgstr ""
 
 #. one sentence of a longer line
@@ -48791,25 +48822,17 @@ msgstr ""
 msgid "Turn until it is straight ahead, and paddle to it."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #. one sentence of a longer line
 #: games/lantern-lake/src/tutorial.rs
-msgid "{sentence_start} and {r} turn the canoe: {keys_or_touch}."
+msgid "{turn} The next lantern is to your right."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #: games/lantern-lake/src/tutorial.rs
 msgid ""
-"{sentence_start} and {r} turn the canoe: {keys_or_touch}. The next lantern "
-"is to your right. Turn until it is straight ahead, and paddle to it."
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "tap to turn a little, or hold to keep turning"
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "flick to turn a little, or swipe and hold to keep turning"
+"{turn} The next lantern is to your right. Turn until it is straight ahead, "
+"and paddle to it."
 msgstr ""
 
 #: games/lantern-lake/src/tutorial.rs
