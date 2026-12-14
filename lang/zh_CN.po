@@ -2999,7 +2999,9 @@ msgstr "该许可证是附带署名要求的Apache License 2.0。"
 msgid "Controls on a touch screen"
 msgstr ""
 
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 msgid ""
@@ -3042,6 +3044,19 @@ msgstr ""
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
+
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+msgid "These are the default gestures."
+msgstr ""
+
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
+msgstr "如果你在设置里改了按键，游戏的说明会跟着你的设置走。"
 
 msgid "Controls"
 msgstr "控制"
@@ -3100,11 +3115,6 @@ msgstr "这些是默认按键。如果你在设置里改了按键，游戏的说
 
 msgid "These are the default keys."
 msgstr "这些是默认按键。"
-
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
-msgstr "如果你在设置里改了按键，游戏的说明会跟着你的设置走。"
 
 msgid "seasonal-date"
 msgstr ""
@@ -38734,6 +38744,10 @@ msgstr "一处发现。{found_text}"
 msgid "swipe left or right and hold"
 msgstr ""
 
+#. placeholders: {touch_hold_name}, {touch_hold_name2}
+msgid "{touch_hold_name} or {touch_hold_name2}"
+msgstr ""
+
 #. placeholders: {control_name}, {control_name2}
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
@@ -47626,6 +47640,10 @@ msgstr ""
 msgid "Swipe left or right and hold to paddle."
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle."
+msgstr ""
+
 #. placeholders: {sentence_start}, {r}
 msgid "{sentence_start} and {r} paddle."
 msgstr "{sentence_start}和{r}划桨。"
@@ -47633,6 +47651,22 @@ msgstr "{sentence_start}和{r}划桨。"
 msgid ""
 "Swipe left or right and hold to paddle across the stream, and flick left or "
 "right for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}, {spoken2}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} or "
+"{spoken2} for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} for one "
+"hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle across the stream."
 msgstr ""
 
 #. placeholders: {left}, {right}
@@ -65302,9 +65336,6 @@ msgid ""
 "game's instructions follow your keys when a keyboard is connected."
 msgstr ""
 
-msgid "These are the default gestures."
-msgstr ""
-
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -70120,6 +70151,10 @@ msgstr "练习滑冰"
 msgid "Swipe and hold left or right"
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr}"
+msgstr ""
+
 #. placeholders: {key}, {key2}
 msgid "Hold {key} or {key2}"
 msgstr ""
@@ -71189,6 +71224,10 @@ msgstr "这次滑冰的混合曲，由古老的冬日曲子和一首华尔兹组
 msgid ""
 "Swipe and hold left or right to lean across the five lanes. A flick moves "
 "you one lane."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to lean across the five lanes."
 msgstr ""
 
 #. placeholders: {l}, {r}
@@ -74227,14 +74266,13 @@ msgstr "回声：{join}。"
 msgid "A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-#. one sentence of a longer line
-msgid "{sentence_start} or {spoken} to turn."
+#. placeholders: {sentence_start}, {hr}
+msgid ""
+"{sentence_start} or {hr} to turn. A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-msgid ""
-"{sentence_start} or {spoken} to turn. A flick turns one hour of the clock."
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to turn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
@@ -86756,6 +86794,18 @@ msgstr "Start暂停并返回"
 msgid "the right bumper is the second layer"
 msgstr "right bumper是第二层"
 
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+msgid "this control needs a hold gesture"
+msgstr ""
+
 msgid "keypad 0"
 msgstr "小键盘0"
 
@@ -87472,6 +87522,13 @@ msgid ""
 "back."
 msgstr "Up和Down选择一个控制项，按Enter再按一个按键就能移过去，Escape返回。"
 
+msgid "Touch gestures"
+msgstr ""
+
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 msgid "Press the new key for {label}. Escape keeps {current}."
 msgstr "为{label}按下新的键。按Escape保留{current}。"
@@ -87482,6 +87539,11 @@ msgid ""
 "layer. Press {current} to keep it."
 msgstr "为{label}按下新的按钮，第二层要按住右肩键。按{current}保留原来的。"
 
+#. placeholders: {label}, {current}
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 msgid "Press another, or keep {current} with Escape."
 msgstr "请按另一个，或者按Escape保留{current}。"
@@ -87489,6 +87551,10 @@ msgstr "请按另一个，或者按Escape保留{current}。"
 #. placeholders: {current}
 msgid "Press another, or press {current} to keep it."
 msgstr "按另一个，或者按{current}保留原来的。"
+
+#. placeholders: {current}
+msgid "Make another, or keep {current} with a two-finger flick down."
+msgstr ""
 
 #. placeholders: {current}
 msgid "Kept {current}."
@@ -87514,6 +87580,9 @@ msgstr "所有快捷键都已恢复默认。"
 msgid "Every controller button is back to its default."
 msgstr "所有手柄按键都已恢复默认。"
 
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
 msgid "bindings"
 msgstr ""
 
@@ -87527,11 +87596,19 @@ msgid ""
 "bumper held for the second layer."
 msgstr "按Enter，然后按你想给这个控制项用的按键，按住right bumper可设置第二层。"
 
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
 msgid "Reset every keyboard shortcut"
 msgstr "重置所有键盘快捷键"
 
 msgid "Reset every controller button"
 msgstr "重置所有手柄按钮"
+
+msgid "Reset every touch gesture"
+msgstr ""
 
 msgid "Puts every control on this screen back where it started."
 msgstr "把这个界面上的每个控制项都恢复到最初的位置。"
@@ -88759,6 +88836,9 @@ msgid "Move any control to another controller button."
 msgstr "把任何操作改到另一个手柄按钮上。"
 
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
+msgstr ""
+
+msgid "Move any control to another touch gesture."
 msgstr ""
 
 #. placeholders: {else}

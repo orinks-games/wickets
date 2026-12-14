@@ -3001,7 +3001,9 @@ msgstr "そのライセンスは、帰属表示の義務を加えたApache Licen
 msgid "Controls on a touch screen"
 msgstr ""
 
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 msgid ""
@@ -3044,6 +3046,19 @@ msgstr ""
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
+
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+msgid "These are the default gestures."
+msgstr ""
+
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
+msgstr "設定で変えると、ゲームの説明もその割り当てに合わせます。"
 
 msgid "Controls"
 msgstr "操作"
@@ -3102,11 +3117,6 @@ msgstr "これは初期設定のキーです。設定で変えると、ゲーム
 
 msgid "These are the default keys."
 msgstr "これは初期設定のキーです。"
-
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
-msgstr "設定で変えると、ゲームの説明もその割り当てに合わせます。"
 
 msgid "seasonal-date"
 msgstr ""
@@ -38817,6 +38827,10 @@ msgstr "発見です。{found_text}"
 msgid "swipe left or right and hold"
 msgstr ""
 
+#. placeholders: {touch_hold_name}, {touch_hold_name2}
+msgid "{touch_hold_name} or {touch_hold_name2}"
+msgstr ""
+
 #. placeholders: {control_name}, {control_name2}
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
@@ -47726,6 +47740,10 @@ msgstr ""
 msgid "Swipe left or right and hold to paddle."
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle."
+msgstr ""
+
 #. placeholders: {sentence_start}, {r}
 msgid "{sentence_start} and {r} paddle."
 msgstr "{sentence_start}と{r}でこぎます。"
@@ -47733,6 +47751,22 @@ msgstr "{sentence_start}と{r}でこぎます。"
 msgid ""
 "Swipe left or right and hold to paddle across the stream, and flick left or "
 "right for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}, {spoken2}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} or "
+"{spoken2} for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} for one "
+"hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle across the stream."
 msgstr ""
 
 #. placeholders: {left}, {right}
@@ -65529,9 +65563,6 @@ msgid ""
 "game's instructions follow your keys when a keyboard is connected."
 msgstr ""
 
-msgid "These are the default gestures."
-msgstr ""
-
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -70363,6 +70394,10 @@ msgstr "練習スケート"
 msgid "Swipe and hold left or right"
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr}"
+msgstr ""
+
 #. placeholders: {key}, {key2}
 msgid "Hold {key} or {key2}"
 msgstr ""
@@ -71432,6 +71467,10 @@ msgstr "昔の冬の曲とワルツのメドレー。毎回新しくつなぎ合
 msgid ""
 "Swipe and hold left or right to lean across the five lanes. A flick moves "
 "you one lane."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to lean across the five lanes."
 msgstr ""
 
 #. placeholders: {l}, {r}
@@ -74471,14 +74510,13 @@ msgstr "反響：{join}。"
 msgid "A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-#. one sentence of a longer line
-msgid "{sentence_start} or {spoken} to turn."
+#. placeholders: {sentence_start}, {hr}
+msgid ""
+"{sentence_start} or {hr} to turn. A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-msgid ""
-"{sentence_start} or {spoken} to turn. A flick turns one hour of the clock."
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to turn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
@@ -87049,6 +87087,18 @@ msgstr "Startで一時停止と戻る"
 msgid "the right bumper is the second layer"
 msgstr "right bumperは2段目の割り当てです"
 
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+msgid "this control needs a hold gesture"
+msgstr ""
+
 msgid "keypad 0"
 msgstr "テンキーの0"
 
@@ -87765,6 +87815,13 @@ msgid ""
 "back."
 msgstr "UpとDownで操作を選び、Enterの後にボタンを押すと変わります。Escapeで戻ります。"
 
+msgid "Touch gestures"
+msgstr ""
+
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 msgid "Press the new key for {label}. Escape keeps {current}."
 msgstr "{label}に使う新しいキーを押してください。Escapeで{current}のままにします。"
@@ -87775,6 +87832,11 @@ msgid ""
 "layer. Press {current} to keep it."
 msgstr "{label}の新しいボタンを押しましょう。二つ目の層は右バンパーを押しながら。{current}を押すとそのままにします。"
 
+#. placeholders: {label}, {current}
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 msgid "Press another, or keep {current} with Escape."
 msgstr "別のものを押すか、Escapeで{current}のままにしてください。"
@@ -87782,6 +87844,10 @@ msgstr "別のものを押すか、Escapeで{current}のままにしてくださ
 #. placeholders: {current}
 msgid "Press another, or press {current} to keep it."
 msgstr "別のボタンを押すか、{current}を押してそのままにします。"
+
+#. placeholders: {current}
+msgid "Make another, or keep {current} with a two-finger flick down."
+msgstr ""
 
 #. placeholders: {current}
 msgid "Kept {current}."
@@ -87807,6 +87873,9 @@ msgstr "すべてのショートカットキーを既定に戻しました。"
 msgid "Every controller button is back to its default."
 msgstr "すべてのコントローラーのボタンを既定に戻しました。"
 
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
 msgid "bindings"
 msgstr ""
 
@@ -87820,11 +87889,19 @@ msgid ""
 "bumper held for the second layer."
 msgstr "Enterを押してから、この操作に使いたいボタンを押してください。2段目はright bumperを押さえながら押します。"
 
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
 msgid "Reset every keyboard shortcut"
 msgstr "キーボードのショートカットをすべてリセット"
 
 msgid "Reset every controller button"
 msgstr "コントローラーのボタンをすべてリセット"
+
+msgid "Reset every touch gesture"
+msgstr ""
 
 msgid "Puts every control on this screen back where it started."
 msgstr "この画面のすべての操作を最初の状態に戻します。"
@@ -89056,6 +89133,9 @@ msgid "Move any control to another controller button."
 msgstr "どの操作も別のコントローラーのボタンに割り当てられます。"
 
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
+msgstr ""
+
+msgid "Move any control to another touch gesture."
 msgstr ""
 
 #. placeholders: {else}

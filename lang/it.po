@@ -3023,7 +3023,9 @@ msgstr ""
 msgid "Controls on a touch screen"
 msgstr ""
 
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 msgid ""
@@ -3066,6 +3068,21 @@ msgstr ""
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
+
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+msgid "These are the default gestures."
+msgstr ""
+
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
+msgstr ""
+"Se li cambi nelle Impostazioni, le istruzioni del gioco seguono i tuoi "
+"tasti."
 
 msgid "Controls"
 msgstr "Controlli"
@@ -3126,13 +3143,6 @@ msgstr ""
 
 msgid "These are the default keys."
 msgstr "Questi sono i tasti predefiniti."
-
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
-msgstr ""
-"Se li cambi nelle Impostazioni, le istruzioni del gioco seguono i tuoi "
-"tasti."
 
 msgid "seasonal-date"
 msgstr ""
@@ -40352,6 +40362,10 @@ msgstr "Una scoperta. {found_text}"
 msgid "swipe left or right and hold"
 msgstr ""
 
+#. placeholders: {touch_hold_name}, {touch_hold_name2}
+msgid "{touch_hold_name} or {touch_hold_name2}"
+msgstr ""
+
 #. placeholders: {control_name}, {control_name2}
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
@@ -49578,6 +49592,10 @@ msgstr "in arrivo: {id} a {x_at} tra {beats_left} battiti"
 msgid "Swipe left or right and hold to paddle."
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle."
+msgstr ""
+
 #. placeholders: {sentence_start}, {r}
 msgid "{sentence_start} and {r} paddle."
 msgstr "{sentence_start} e {r} pagaiano."
@@ -49585,6 +49603,22 @@ msgstr "{sentence_start} e {r} pagaiano."
 msgid ""
 "Swipe left or right and hold to paddle across the stream, and flick left or "
 "right for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}, {spoken2}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} or "
+"{spoken2} for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} for one "
+"hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle across the stream."
 msgstr ""
 
 #. placeholders: {left}, {right}
@@ -68315,9 +68349,6 @@ msgid ""
 "game's instructions follow your keys when a keyboard is connected."
 msgstr ""
 
-msgid "These are the default gestures."
-msgstr ""
-
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -73417,6 +73448,10 @@ msgstr "Pattinata di allenamento"
 msgid "Swipe and hold left or right"
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr}"
+msgstr ""
+
 #. placeholders: {key}, {key2}
 msgid "Hold {key} or {key2}"
 msgstr ""
@@ -74587,6 +74622,10 @@ msgstr ""
 msgid ""
 "Swipe and hold left or right to lean across the five lanes. A flick moves "
 "you one lane."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to lean across the five lanes."
 msgstr ""
 
 #. placeholders: {l}, {r}
@@ -77728,14 +77767,13 @@ msgstr "Eco: {join}."
 msgid "A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-#. one sentence of a longer line
-msgid "{sentence_start} or {spoken} to turn."
+#. placeholders: {sentence_start}, {hr}
+msgid ""
+"{sentence_start} or {hr} to turn. A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-msgid ""
-"{sentence_start} or {spoken} to turn. A flick turns one hour of the clock."
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to turn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
@@ -90913,6 +90951,18 @@ msgstr "Start mette in pausa e torna indietro"
 msgid "the right bumper is the second layer"
 msgstr "il right bumper è il secondo livello"
 
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+msgid "this control needs a hold gesture"
+msgstr ""
+
 msgid "keypad 0"
 msgstr "tastierino 0"
 
@@ -91649,6 +91699,13 @@ msgstr ""
 "Su e giù scelgono un comando, Enter e poi la pressione di un pulsante lo "
 "spostano, Escape torna indietro."
 
+msgid "Touch gestures"
+msgstr ""
+
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 msgid "Press the new key for {label}. Escape keeps {current}."
 msgstr "Premi il nuovo tasto per {label}. Escape mantiene {current}."
@@ -91661,6 +91718,11 @@ msgstr ""
 "Premi il nuovo pulsante per {label}, tenendo premuto il dorsale destro per "
 "il secondo livello. Premi {current} per tenerlo."
 
+#. placeholders: {label}, {current}
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 msgid "Press another, or keep {current} with Escape."
 msgstr "Premine un altro, o mantieni {current} con Escape."
@@ -91668,6 +91730,10 @@ msgstr "Premine un altro, o mantieni {current} con Escape."
 #. placeholders: {current}
 msgid "Press another, or press {current} to keep it."
 msgstr "Premine un altro, o premi {current} per tenerlo."
+
+#. placeholders: {current}
+msgid "Make another, or keep {current} with a two-finger flick down."
+msgstr ""
 
 #. placeholders: {current}
 msgid "Kept {current}."
@@ -91693,6 +91759,9 @@ msgstr "Tutte le scorciatoie da tastiera sono tornate a quelle predefinite."
 msgid "Every controller button is back to its default."
 msgstr "Tutti i pulsanti del controller sono tornati a quelli predefiniti."
 
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
 msgid "bindings"
 msgstr ""
 
@@ -91710,11 +91779,19 @@ msgstr ""
 "Enter, poi premi il pulsante che vuoi per questo comando, con il right "
 "bumper premuto per il secondo livello."
 
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
 msgid "Reset every keyboard shortcut"
 msgstr "Ripristina tutte le scorciatoie da tastiera"
 
 msgid "Reset every controller button"
 msgstr "Ripristina tutti i pulsanti del controller"
+
+msgid "Reset every touch gesture"
+msgstr ""
 
 msgid "Puts every control on this screen back where it started."
 msgstr "Rimette ogni comando di questa schermata dov'era all'inizio."
@@ -93017,6 +93094,9 @@ msgid "Move any control to another controller button."
 msgstr "Sposta qualsiasi comando su un altro pulsante del controller."
 
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
+msgstr ""
+
+msgid "Move any control to another touch gesture."
 msgstr ""
 
 #. placeholders: {else}

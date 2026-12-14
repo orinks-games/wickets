@@ -123,3 +123,32 @@ pub fn rereads(ctx: &Ctx<Parlor>, event: &InputEvent) -> bool {
         && (ctx.action_for(event) == Some(ParlorAction::Repeat)
             || event.as_gesture() == Some(Gesture::TAP))
 }
+
+/// How a touch control is held, mid-sentence ("swipe left and hold",
+/// "touch and hold"). A flick gesture becomes its matching swipe-and-hold
+/// when that hold still resolves to `action`; any other gesture keeps its
+/// own spoken name.
+pub fn touch_hold_name(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
+    match ctx.bindings.gestures(action).into_iter().next() {
+        Some(gesture @ Gesture::Flick { fingers, direction }) => {
+            let hold = Gesture::Hold {
+                fingers,
+                direction: Some(direction),
+            };
+            if ctx.bindings.gesture_action_for(hold) == Some(action) {
+                hold.spoken()
+            } else {
+                gesture.spoken()
+            }
+        }
+        Some(gesture) => gesture.spoken(),
+        None => ctx.control_name(action),
+    }
+}
+
+/// Whether Left and Right still have their default touch gestures (flick left
+/// and flick right).
+pub fn default_touch_lr(ctx: &Ctx<Parlor>) -> bool {
+    ctx.bindings.gestures(ParlorAction::Left) == [Gesture::FLICK_LEFT]
+        && ctx.bindings.gestures(ParlorAction::Right) == [Gesture::FLICK_RIGHT]
+}

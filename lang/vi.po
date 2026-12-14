@@ -3016,7 +3016,9 @@ msgstr "Giấy phép đó là Apache License 2.0 kèm yêu cầu ghi công."
 msgid "Controls on a touch screen"
 msgstr ""
 
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 msgid ""
@@ -3059,6 +3061,21 @@ msgstr ""
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
+
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+msgid "These are the default gestures."
+msgstr ""
+
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
+msgstr ""
+"Nếu bạn đổi phím trong Cài đặt, lời hướng dẫn của trò chơi sẽ theo phím bạn "
+"đã gán."
 
 msgid "Controls"
 msgstr "Điều khiển"
@@ -3119,13 +3136,6 @@ msgstr ""
 
 msgid "These are the default keys."
 msgstr "Đây là các phím mặc định."
-
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
-msgstr ""
-"Nếu bạn đổi phím trong Cài đặt, lời hướng dẫn của trò chơi sẽ theo phím bạn "
-"đã gán."
 
 msgid "seasonal-date"
 msgstr ""
@@ -39811,6 +39821,10 @@ msgstr "Một khám phá. {found_text}"
 msgid "swipe left or right and hold"
 msgstr ""
 
+#. placeholders: {touch_hold_name}, {touch_hold_name2}
+msgid "{touch_hold_name} or {touch_hold_name2}"
+msgstr ""
+
 #. placeholders: {control_name}, {control_name2}
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
@@ -48962,6 +48976,10 @@ msgstr "sắp tới: {id} ở {x_at} sau {beats_left} nhịp"
 msgid "Swipe left or right and hold to paddle."
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle."
+msgstr ""
+
 #. placeholders: {sentence_start}, {r}
 msgid "{sentence_start} and {r} paddle."
 msgstr "{sentence_start} và {r} để chèo."
@@ -48969,6 +48987,22 @@ msgstr "{sentence_start} và {r} để chèo."
 msgid ""
 "Swipe left or right and hold to paddle across the stream, and flick left or "
 "right for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}, {spoken2}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} or "
+"{spoken2} for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} for one "
+"hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle across the stream."
 msgstr ""
 
 #. placeholders: {left}, {right}
@@ -67409,9 +67443,6 @@ msgid ""
 "game's instructions follow your keys when a keyboard is connected."
 msgstr ""
 
-msgid "These are the default gestures."
-msgstr ""
-
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -72437,6 +72468,10 @@ msgstr "Lượt trượt luyện tập"
 msgid "Swipe and hold left or right"
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr}"
+msgstr ""
+
 #. placeholders: {key}, {key2}
 msgid "Hold {key} or {key2}"
 msgstr ""
@@ -73589,6 +73624,10 @@ msgstr ""
 msgid ""
 "Swipe and hold left or right to lean across the five lanes. A flick moves "
 "you one lane."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to lean across the five lanes."
 msgstr ""
 
 #. placeholders: {l}, {r}
@@ -76711,14 +76750,13 @@ msgstr "Tiếng dội: {join}."
 msgid "A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-#. one sentence of a longer line
-msgid "{sentence_start} or {spoken} to turn."
+#. placeholders: {sentence_start}, {hr}
+msgid ""
+"{sentence_start} or {hr} to turn. A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-msgid ""
-"{sentence_start} or {spoken} to turn. A flick turns one hour of the clock."
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to turn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
@@ -89747,6 +89785,18 @@ msgstr "Start tạm dừng và quay lại"
 msgid "the right bumper is the second layer"
 msgstr "nút vai phải là nút chuyển lớp lệnh thứ hai"
 
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+msgid "this control needs a hold gesture"
+msgstr ""
+
 msgid "keypad 0"
 msgstr "phím số 0"
 
@@ -90475,6 +90525,13 @@ msgstr ""
 "Dùng Up và Down để chọn chức năng, nhấn Enter rồi bấm nút mới để gán lại, "
 "nhấn Escape để quay lại."
 
+msgid "Touch gestures"
+msgstr ""
+
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 msgid "Press the new key for {label}. Escape keeps {current}."
 msgstr "Nhấn phím mới cho {label}. Nhấn Escape để giữ nguyên {current}."
@@ -90487,6 +90544,11 @@ msgstr ""
 "Bấm nút mới cho {label}, giữ nút vai phải để dùng lớp thứ hai. Bấm "
 "{current} để giữ nguyên."
 
+#. placeholders: {label}, {current}
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 msgid "Press another, or keep {current} with Escape."
 msgstr "Nhấn phím khác, hoặc giữ nguyên {current} bằng Escape."
@@ -90494,6 +90556,10 @@ msgstr "Nhấn phím khác, hoặc giữ nguyên {current} bằng Escape."
 #. placeholders: {current}
 msgid "Press another, or press {current} to keep it."
 msgstr "Bấm nút khác, hoặc bấm {current} để giữ nguyên."
+
+#. placeholders: {current}
+msgid "Make another, or keep {current} with a two-finger flick down."
+msgstr ""
 
 #. placeholders: {current}
 msgid "Kept {current}."
@@ -90519,6 +90585,9 @@ msgstr "Mọi phím tắt bàn phím đã được khôi phục về mặc đị
 msgid "Every controller button is back to its default."
 msgstr "Mọi nút tay cầm đã được khôi phục về mặc định."
 
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
 msgid "bindings"
 msgstr ""
 
@@ -90536,11 +90605,19 @@ msgstr ""
 "Nhấn Enter, rồi bấm nút bạn muốn gán cho chức năng này, giữ nút vai phải để "
 "dùng lớp nút thứ hai."
 
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
 msgid "Reset every keyboard shortcut"
 msgstr "Đặt lại mọi phím tắt bàn phím"
 
 msgid "Reset every controller button"
 msgstr "Đặt lại mọi nút tay cầm"
+
+msgid "Reset every touch gesture"
+msgstr ""
 
 msgid "Puts every control on this screen back where it started."
 msgstr "Đưa mọi phím điều khiển trên màn hình này về trạng thái ban đầu."
@@ -91816,6 +91893,9 @@ msgid "Move any control to another controller button."
 msgstr "Chuyển bất kỳ điều khiển nào sang nút tay cầm khác."
 
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
+msgstr ""
+
+msgid "Move any control to another touch gesture."
 msgstr ""
 
 #. placeholders: {else}

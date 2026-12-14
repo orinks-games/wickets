@@ -3815,7 +3815,9 @@ msgid "Controls on a touch screen"
 msgstr ""
 
 #: crates/wickets/help.md
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3868,6 +3870,22 @@ msgstr ""
 #: crates/wickets/help.md
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "These are the default gestures."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3942,12 +3960,6 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid "These are the default keys."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
 msgstr ""
 
 #: crates/wickets/src/discovery_clock.rs
@@ -48393,6 +48405,11 @@ msgstr ""
 msgid "swipe left or right and hold"
 msgstr ""
 
+#. placeholders: {touch_hold_name}, {touch_hold_name2}
+#: games/lantern-lake/src/screens.rs
+msgid "{touch_hold_name} or {touch_hold_name2}"
+msgstr ""
+
 #. placeholders: {control_name}, {control_name2}
 #: games/lantern-lake/src/screens.rs
 msgid "hold {control_name} or {control_name2}"
@@ -59496,6 +59513,11 @@ msgstr ""
 msgid "Swipe left or right and hold to paddle."
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+#: games/little-rapids/src/run.rs
+msgid "{sentence_start} or {hr} to paddle."
+msgstr ""
+
 #. placeholders: {sentence_start}, {r}
 #: games/little-rapids/src/run.rs
 msgid "{sentence_start} and {r} paddle."
@@ -59505,6 +59527,25 @@ msgstr ""
 msgid ""
 "Swipe left or right and hold to paddle across the stream, and flick left or "
 "right for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}, {spoken2}
+#: games/little-rapids/src/run.rs
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} or "
+"{spoken2} for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}
+#: games/little-rapids/src/run.rs
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} for one "
+"hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/little-rapids/src/run.rs games/little-rapids/src/tutorial.rs
+msgid "{sentence_start} or {hr} to paddle across the stream."
 msgstr ""
 
 #. placeholders: {left}, {right}
@@ -81307,10 +81348,6 @@ msgid ""
 msgstr ""
 
 #: games/signal-box/help.md
-msgid "These are the default gestures."
-msgstr ""
-
-#: games/signal-box/help.md
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -87329,6 +87366,11 @@ msgstr ""
 msgid "Swipe and hold left or right"
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+#: games/snowfall-skate/src/play.rs
+msgid "{sentence_start} or {hr}"
+msgstr ""
+
 #. placeholders: {key}, {key2}
 #: games/snowfall-skate/src/play.rs
 msgid "Hold {key} or {key2}"
@@ -88673,6 +88715,11 @@ msgstr ""
 msgid ""
 "Swipe and hold left or right to lean across the five lanes. A flick moves "
 "you one lane."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/snowfall-skate/src/tutorial.rs
+msgid "{sentence_start} or {hr} to lean across the five lanes."
 msgstr ""
 
 #. placeholders: {l}, {r}
@@ -92446,16 +92493,15 @@ msgstr ""
 msgid "A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-#. one sentence of a longer line
-#: games/sonar-dive/src/screens.rs
-msgid "{sentence_start} or {spoken} to turn."
-msgstr ""
-
-#. placeholders: {sentence_start}, {spoken}
+#. placeholders: {sentence_start}, {hr}
 #: games/sonar-dive/src/screens.rs
 msgid ""
-"{sentence_start} or {spoken} to turn. A flick turns one hour of the clock."
+"{sentence_start} or {hr} to turn. A flick turns one hour of the clock."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/sonar-dive/src/screens.rs
+msgid "{sentence_start} or {hr} to turn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
@@ -108001,6 +108047,22 @@ msgstr ""
 msgid "the right bumper is the second layer"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "this control needs a hold gesture"
+msgstr ""
+
 #: hearken/crates/hearken-app/src/bindings/names.rs
 msgid "keypad 0"
 msgstr ""
@@ -108933,6 +108995,15 @@ msgid ""
 "back."
 msgstr ""
 
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Touch gestures"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press the new key for {label}. Escape keeps {current}."
@@ -108945,6 +109016,12 @@ msgid ""
 "layer. Press {current} to keep it."
 msgstr ""
 
+#. placeholders: {label}, {current}
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press another, or keep {current} with Escape."
@@ -108953,6 +109030,11 @@ msgstr ""
 #. placeholders: {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press another, or press {current} to keep it."
+msgstr ""
+
+#. placeholders: {current}
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Make another, or keep {current} with a two-finger flick down."
 msgstr ""
 
 #. placeholders: {current}
@@ -108986,6 +109068,10 @@ msgid "Every controller button is back to its default."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "bindings"
 msgstr ""
 
@@ -109002,11 +109088,21 @@ msgid ""
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Reset every keyboard shortcut"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Reset every controller button"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Reset every touch gesture"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
@@ -110566,6 +110662,10 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/settings.rs
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Move any control to another touch gesture."
 msgstr ""
 
 #. placeholders: {else}

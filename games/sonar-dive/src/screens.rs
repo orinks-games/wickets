@@ -2,7 +2,7 @@
 
 use hearken::menu::{menu_enter, Menu, MenuCore, MenuItem};
 use hearken::text::sentence_start;
-use hearken::touch::{Gesture, Haptic, TouchMode};
+use hearken::touch::{Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State, UiSound, Vec3};
 use parlor_core::challenges::today;
 use parlor_core::menus::{self as shared, labels, Back, Leave, Results};
@@ -193,11 +193,16 @@ impl Keys {
             repeat: ctx.control_name(ParlorAction::Repeat),
             hint: ctx.control_name(ParlorAction::Hint),
             turn: if ctx.uses_touch() {
-                format!(
-                    "{} or {} to turn. A flick turns one hour of the clock.",
-                    sentence_start(&Gesture::HOLD_LEFT.spoken()),
-                    Gesture::HOLD_RIGHT.spoken()
-                )
+                let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
+                let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
+                if parlor_core::actions::default_touch_lr(ctx) {
+                    format!(
+                        "{} or {hr} to turn. A flick turns one hour of the clock.",
+                        sentence_start(&hl),
+                    )
+                } else {
+                    format!("{} or {hr} to turn.", sentence_start(&hl))
+                }
             } else {
                 format!(
                     "{} and {} turn while held. {}",

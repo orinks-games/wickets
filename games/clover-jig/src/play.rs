@@ -1074,12 +1074,11 @@ impl State<Parlor> for Floor {
 
 mod visuals_floor;
 
-/// How long after the player's last tap a double tap is reported: the
-/// recognizer waits to see whether a third tap follows.
+/// How long after the player's last tap a single or double tap is reported:
+/// the recognizer waits to see whether another tap follows.
 pub fn reported_late(event: &InputEvent) -> f64 {
-    if event.as_gesture() == Some(Gesture::DOUBLE_TAP) {
-        Tuning::default().double_tap_seconds
-    } else {
-        0.0
+    match event.as_gesture() {
+        Some(Gesture::Tap { taps, .. }) if taps < 3 => Tuning::default().double_tap_seconds,
+        _ => 0.0,
     }
 }
