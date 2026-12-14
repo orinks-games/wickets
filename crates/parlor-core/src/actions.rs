@@ -125,15 +125,22 @@ pub fn rereads(ctx: &Ctx<Parlor>, event: &InputEvent) -> bool {
 }
 
 /// How a touch control is held, mid-sentence ("swipe left and hold",
-/// "touch and hold"). A flick gesture becomes its matching swipe-and-hold;
-/// any other gesture keeps its own spoken name.
+/// "touch and hold"). A flick gesture becomes its matching swipe-and-hold
+/// when that hold still resolves to `action`; any other gesture keeps its
+/// own spoken name.
 pub fn touch_hold_name(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
     match ctx.bindings.gestures(action).into_iter().next() {
-        Some(Gesture::Flick { fingers, direction }) => Gesture::Hold {
-            fingers,
-            direction: Some(direction),
+        Some(gesture @ Gesture::Flick { fingers, direction }) => {
+            let hold = Gesture::Hold {
+                fingers,
+                direction: Some(direction),
+            };
+            if ctx.bindings.gesture_action_for(hold) == Some(action) {
+                hold.spoken()
+            } else {
+                gesture.spoken()
+            }
         }
-        .spoken(),
         Some(gesture) => gesture.spoken(),
         None => ctx.control_name(action),
     }
