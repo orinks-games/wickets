@@ -1180,6 +1180,7 @@ pub fn tutorial_done(ctx: &mut Ctx<Parlor>, id: &str) -> bool {
 /// Notes that the player has finished this game's tutorial.
 pub fn mark_tutorial_done(ctx: &mut Ctx<Parlor>, id: &str) {
     Records::store(ctx, &tutorial_key(id), &true);
+    crate::game_center::on_tutorial_done(ctx, id);
 }
 
 /// Whether the player has played this game: finished a run, saved a score
@@ -1201,6 +1202,7 @@ pub fn mark_played(ctx: &mut Ctx<Parlor>, id: &str) {
 pub fn note_played(ctx: &mut Ctx<Parlor>, id: &str) {
     if !Records::load::<bool>(ctx, &played_key(id)) {
         Records::store(ctx, &played_key(id), &true);
+        crate::game_center::on_game_played(ctx, id);
     }
 }
 

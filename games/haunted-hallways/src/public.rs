@@ -70,6 +70,7 @@ pub const INFO: GameInfo = GameInfo {
         times: &[parlor_core::story::PartOfDay::Night, parlor_core::story::PartOfDay::SmallHours],
         seasons: &[parlor_core::Season::Autumn],
     },
+    headphones: true,
 };
 
 /// Opens the current `period` challenge, from the launcher's list of

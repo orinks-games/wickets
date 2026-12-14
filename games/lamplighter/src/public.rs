@@ -57,6 +57,7 @@ pub const INFO: GameInfo = GameInfo {
         times: &[],
         seasons: &[],
     },
+    headphones: true,
 };
 
 /// Opens the current `period` challenge: its briefing, then the hall.

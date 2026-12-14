@@ -512,6 +512,375 @@ msgstr ""
 msgid "testers"
 msgstr ""
 
+msgid "Achievements"
+msgstr ""
+
+msgid "Check your achievements and progress."
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}, earned"
+msgstr ""
+
+#. placeholders: {name}, {current}, {target}
+msgid "{name}, {current} of {target}"
+msgstr ""
+
+#. placeholders: {name}
+msgid "{name}, locked"
+msgstr "{name}, закрыто"
+
+#. one sentence of a longer line
+msgid "Earned."
+msgstr ""
+
+#. placeholders: {name}, {rule}
+msgid "{name}. Earned. {rule}"
+msgstr ""
+
+#. placeholders: {name}, {current}, {target}, {rule}
+msgid "{name}. {current} of {target}. {rule}"
+msgstr ""
+
+#. one sentence of a longer line
+msgid "Locked."
+msgstr "Закрыто."
+
+#. placeholders: {name}, {rule}
+msgid "{name}. Locked. {rule}"
+msgstr ""
+
+msgid "Open for Business"
+msgstr ""
+
+msgid "Play your first game in Wicket's."
+msgstr ""
+
+msgid "Parlor Circuit"
+msgstr ""
+
+msgid "Play 10 different games in Wicket's."
+msgstr ""
+
+msgid "Full House"
+msgstr ""
+
+msgid "Play 25 different games in Wicket's."
+msgstr ""
+
+msgid "Triple Crown"
+msgstr ""
+
+msgid "Finish a daily, a weekly, and a monthly challenge."
+msgstr ""
+
+msgid "Week at the Board"
+msgstr ""
+
+msgid "Finish challenges 7 days in a row."
+msgstr ""
+
+msgid "Month at the Board"
+msgstr ""
+
+msgid "Finish challenges 30 days in a row."
+msgstr ""
+
+msgid "Board Regular"
+msgstr ""
+
+msgid "Finish 25 challenges in total."
+msgstr ""
+
+msgid "Curio Cabinet"
+msgstr ""
+
+msgid "Earn 5 unlockables across all games."
+msgstr ""
+
+msgid "Raising the Bar"
+msgstr ""
+
+msgid "Beat your own high score in any game."
+msgstr ""
+
+msgid "Crown Vault"
+msgstr ""
+
+msgid "Crack all 10 safes in Safecracker."
+msgstr ""
+
+msgid "Skyline Spire"
+msgstr ""
+
+msgid "Cross all 10 rooftop wires in Tightrope."
+msgstr ""
+
+msgid "Lunar Survey"
+msgstr ""
+
+msgid "Land on all 3 survey moons in Soft Landing."
+msgstr ""
+
+msgid "Deep Water"
+msgstr ""
+
+msgid "Reach dive 4 in Sonar Dive."
+msgstr ""
+
+msgid "Clear the Line"
+msgstr ""
+
+msgid "Pass 25 trains across your shifts in Signal Box."
+msgstr ""
+
+msgid "Turkey on Lane Nine"
+msgstr ""
+
+msgid "Bowl 3 strikes in a row in Midnight Lanes."
+msgstr ""
+
+msgid "Perfect 300"
+msgstr ""
+
+msgid "Bowl a perfect 300 game in Midnight Lanes."
+msgstr ""
+
+msgid "Midnight Forager"
+msgstr ""
+
+msgid "Reach pantry 5 in Pantry Mouse."
+msgstr ""
+
+msgid "City Courier"
+msgstr ""
+
+msgid "Finish 10 deliveries in Freewheel."
+msgstr ""
+
+msgid "Black Sky Ace"
+msgstr ""
+
+msgid "Reach pilot rank 5 in Neon Rail."
+msgstr ""
+
+msgid "Master Ringer"
+msgstr ""
+
+msgid "Solve 5 peals in Belfry."
+msgstr ""
+
+msgid "Saloon Shark"
+msgstr ""
+
+msgid "Win 3 saloon nights in Riverboat Dice."
+msgstr ""
+
+msgid "Clean Sweep"
+msgstr ""
+
+msgid "Win a deal of Fireside Patience."
+msgstr ""
+
+msgid "Into the Manor"
+msgstr ""
+
+msgid "Clear 10 floors of Nevermore Manor in Haunted Hallways."
+msgstr ""
+
+msgid "Heart of the Manor"
+msgstr ""
+
+msgid "Clear all 100 floors of Nevermore Manor in Haunted Hallways."
+msgstr ""
+
+msgid "Chart the Lake"
+msgstr ""
+
+msgid "Find all 8 landmarks in Lantern Lake."
+msgstr ""
+
+msgid "Living Tank"
+msgstr ""
+
+msgid "Stock 10 sea species in your Tide Pools aquarium."
+msgstr ""
+
+msgid "Rooftop Chorus"
+msgstr ""
+
+msgid "Reach a harmony of 5 blooming plants in Rooftop Garden."
+msgstr ""
+
+msgid "Four Seasons"
+msgstr ""
+
+msgid "Complete a full year in Larkfield."
+msgstr ""
+
+msgid "Down the Stream"
+msgstr ""
+
+msgid "Earn a star on all 4 streams in Little Rapids."
+msgstr ""
+
+msgid "Star Chart"
+msgstr ""
+
+msgid "Trace 8 constellations in Stargazer."
+msgstr ""
+
+msgid "Well-Stocked Shelf"
+msgstr ""
+
+msgid "Buy 8 teas in Slow Kettle."
+msgstr ""
+
+msgid "Dawn Chorus"
+msgstr ""
+
+msgid "Log 8 bird species in your Birdsong Trail guide."
+msgstr ""
+
+msgid "Meadow Chord"
+msgstr ""
+
+msgid "Create all 6 named chords in Firefly Meadow."
+msgstr ""
+
+msgid "Grand Finale"
+msgstr ""
+
+msgid "Clear all 20 shows in Liberty Lights."
+msgstr ""
+
+msgid "Full Table"
+msgstr ""
+
+msgid "Earn a star on all 8 courses in Harvest Feast."
+msgstr ""
+
+msgid "Workshop Hero"
+msgstr ""
+
+msgid "Finish Story mode in Winter Wonderland."
+msgstr ""
+
+msgid "Full Basket"
+msgstr ""
+
+msgid "Clear all 8 meadow rounds in Basket Run."
+msgstr ""
+
+msgid "Rooftop Archer"
+msgstr ""
+
+msgid "Clear all 6 rooftops in one run of Cupid's Quiver."
+msgstr ""
+
+msgid "Village Ceili"
+msgstr ""
+
+msgid "Earn a star on all 12 tunes in Clover Jig."
+msgstr ""
+
+msgid "Parade Leader"
+msgstr ""
+
+msgid "Earn a star on all 8 streets in Dragon Dance."
+msgstr ""
+
+msgid ""
+"Up and Down move through the list, Enter reads the chosen achievement, F1 "
+"reads how to earn it, Escape goes back."
+msgstr ""
+
+#. placeholders: {earned}, {total}
+msgid "{earned} of {total} earned"
+msgstr ""
+
+#. placeholders: {earned}, {total}
+msgid "{earned} of {total} achievements earned."
+msgstr ""
+
+msgid "Your total achievements earned in Wicket's."
+msgstr ""
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Return to the lobby."
+msgstr "Вернуться в прихожую."
+
+msgid "Game Center"
+msgstr ""
+
+msgid "Open your Game Center achievements and leaderboards."
+msgstr ""
+
+msgid "Opening Game Center."
+msgstr ""
+
+msgid "Signing in to Game Center."
+msgstr ""
+
+msgid "cracked"
+msgstr ""
+
+msgid "furthest"
+msgstr ""
+
+msgid "cleared"
+msgstr "пройдено"
+
+msgid "deepest"
+msgstr ""
+
+msgid "trains"
+msgstr ""
+
+msgid "perfect"
+msgstr "отлично"
+
+msgid "deliveries"
+msgstr ""
+
+msgid "rank"
+msgstr ""
+
+msgid "solved"
+msgstr "решена"
+
+msgid "wins"
+msgstr ""
+
+msgid "found"
+msgstr ""
+
+msgid "counts"
+msgstr ""
+
+msgid "harmony"
+msgstr "гармония"
+
+msgid "years"
+msgstr ""
+
+msgid "logged"
+msgstr ""
+
+msgid "entries"
+msgstr ""
+
+msgid "chords"
+msgstr ""
+
+msgid "stars"
+msgstr "звёзды"
+
+msgid "story"
+msgstr ""
+
 msgid " on a touch screen"
 msgstr ""
 
@@ -606,9 +975,6 @@ msgstr "Настройки"
 msgid "Challenges"
 msgstr "Испытания"
 
-msgid "Back"
-msgstr "Назад"
-
 msgid "Back to the parlor"
 msgstr "Назад в салон"
 
@@ -641,10 +1007,6 @@ msgstr "Ещё раз"
 
 msgid "Hear the results again"
 msgstr "Повторить итоги"
-
-#. placeholders: {name}
-msgid "{name}, locked"
-msgstr "{name}, закрыто"
 
 #. placeholders: {UNLOCKS}, {earned}, {of}
 msgid "{UNLOCKS}, {earned} of {of}"
@@ -1252,6 +1614,12 @@ msgstr "Уютные игры"
 
 msgid "Table games"
 msgstr "Настольные игры"
+
+msgid "headphones required"
+msgstr ""
+
+msgid "Headphones required."
+msgstr ""
 
 msgid "Your records were changed outside the game, so they start over."
 msgstr "Ваши рекорды изменили вне игры, поэтому они начинаются заново."
@@ -2657,7 +3025,9 @@ msgstr ""
 msgid "Controls on a touch screen"
 msgstr ""
 
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 msgid ""
@@ -2700,6 +3070,21 @@ msgstr ""
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
 msgstr ""
+
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+msgid "These are the default gestures."
+msgstr ""
+
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
+msgstr ""
+"Если вы измените их в настройках, инструкции игры последуют вашим "
+"назначениям."
 
 msgid "Controls"
 msgstr "Управление"
@@ -2760,13 +3145,6 @@ msgstr ""
 
 msgid "These are the default keys."
 msgstr "Это клавиши по умолчанию."
-
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
-msgstr ""
-"Если вы измените их в настройках, инструкции игры последуют вашим "
-"назначениям."
 
 msgid "seasonal-date"
 msgstr ""
@@ -3082,9 +3460,6 @@ msgstr ""
 
 msgid "Classic card and dice games you can play at your own pace."
 msgstr ""
-
-msgid "Return to the lobby."
-msgstr "Вернуться в прихожую."
 
 msgid "game"
 msgstr ""
@@ -3439,9 +3814,6 @@ msgstr ""
 
 msgid "Story"
 msgstr "Сюжет"
-
-msgid "story"
-msgstr ""
 
 msgid "Happening today"
 msgstr "Сегодня в салоне"
@@ -10358,10 +10730,6 @@ msgstr "осталось {more}"
 msgid "Meet {needs} kinds of bird to open the {name}, {more}."
 msgstr ""
 "Встретьте {needs} {needs:вид|вида|видов} птиц, чтобы открыть {name}, {more}."
-
-#. one sentence of a longer line
-msgid "Locked."
-msgstr "Закрыто."
 
 #. placeholders: {said}
 msgid "Locked. {said}"
@@ -24734,9 +25102,6 @@ msgstr "Сейчас. На вашем пути."
 msgid "Now."
 msgstr "Сейчас."
 
-msgid "cleared"
-msgstr "пройдено"
-
 msgid "Clean hop."
 msgstr "Чистый прыжок."
 
@@ -27543,6 +27908,10 @@ msgstr ""
 msgid "a two-finger flick down pauses."
 msgstr ""
 
+#. placeholders: {at}, {n}
+msgid "song {at} of {n}"
+msgstr "песня {at} из {n}"
+
 #. placeholders: {short_name}, {tunes}
 msgid "{short_name}, {tunes}, not started."
 msgstr "{short_name}, {tunes}, не начато."
@@ -27558,10 +27927,6 @@ msgstr "{name}, все песни станцованы, счёт {score}."
 #. placeholders: {dance}, {step_key}
 msgid "Waiting for {dance}, {step_key}"
 msgstr "Ждём: {dance}, {step_key}"
-
-#. placeholders: {at}, {n}
-msgid "song {at} of {n}"
-msgstr "песня {at} из {n}"
 
 #. one sentence of a longer line
 msgid "It does not come up in these songs."
@@ -27730,16 +28095,11 @@ msgstr ""
 "Праздничный спецвыпуск к Хеллоуину. Ведите новое танцевальное увлечение "
 "монстров: танцуйте движение каждого монстра в бит."
 
-msgid ""
-"The Halloween dance is on. The graveyard goes quiet after 1 November."
-msgstr "Танцы на Хеллоуин идут. После 1 ноября кладбище затихает."
-
-msgid ""
-"The graveyard dances until the night after Halloween, then it closes for "
-"the year."
+msgid "The Halloween dance is on until November 1."
 msgstr ""
-"Кладбище танцует до ночи после Хеллоуина, а потом закрывается до следующего "
-"года."
+
+msgid "The graveyard dances until the night after Halloween."
+msgstr ""
 
 msgid "The Halloween special"
 msgstr "Праздничный спецвыпуск к Хеллоуину"
@@ -30106,9 +30466,6 @@ msgstr "Новый {best_word} за {year}, было {previous}."
 #. placeholders: {best_word}, {year}, {best}
 msgid "Your {best_word} for {year} is {best}."
 msgstr "Ваш {best_word} за {year}: {best}."
-
-msgid "perfect"
-msgstr "отлично"
 
 msgid "late"
 msgstr "поздно"
@@ -38645,9 +39002,6 @@ msgstr ""
 msgid "Left and Right arrows: turn the canoe."
 msgstr "Left и Right: поворот каноэ."
 
-msgid "Tap to turn a little, or hold to keep turning."
-msgstr ""
-
 msgid "Up arrow: paddle one stroke, or hold to keep paddling."
 msgstr ""
 
@@ -39736,69 +40090,121 @@ msgstr "Находка. {found_text}"
 msgid "swipe left or right and hold"
 msgstr ""
 
+#. placeholders: {touch_hold_name}, {touch_hold_name2}
+msgid "{touch_hold_name} or {touch_hold_name2}"
+msgstr ""
+
 #. placeholders: {control_name}, {control_name2}
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
+
+#. placeholders: {sentence_start}
+msgid "{sentence_start} to turn the canoe."
+msgstr "{sentence_start}, чтобы повернуть каноэ."
+
+msgid "Tap to turn a little, or hold to keep turning."
+msgstr ""
+"Нажмите для лёгкого поворота или удерживайте, чтобы поворачивать дальше."
+
+msgid "Flick to turn a little, or swipe and hold to keep turning."
+msgstr ""
+"Смахните для лёгкого поворота или проведите пальцем и удерживайте, чтобы "
+"поворачивать дальше."
+
+#. placeholders: {left}, {right}
+#. one sentence of a longer line
+msgid "{left} and {right} turn the canoe."
+msgstr "{left} и {right} поворачивают каноэ."
+
+#. placeholders: {left}, {right}, {amount}
+msgid "{left} and {right} turn the canoe. {amount}"
+msgstr "{left} и {right} поворачивают каноэ. {amount}"
+
+#. one sentence of a longer line
+msgid "Hold it to keep moving."
+msgstr "Удерживайте, чтобы плыть дальше."
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+msgid "{paddle} paddles straight ahead."
+msgstr "С помощью {paddle} вы гребёте вперёд."
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Hold it to keep moving."
+msgstr ""
+"С помощью {paddle} вы гребёте вперёд. Удерживайте, чтобы плыть дальше."
+
+#. placeholders: {paddle}
+msgid "{paddle} to paddle straight ahead."
+msgstr "{paddle}, чтобы грести вперёд."
+
+#. one sentence of a longer line
+msgid "Repeat the stroke to keep moving."
+msgstr "Повторите гребок, чтобы плыть дальше."
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Repeat the stroke to keep moving."
+msgstr ""
+"С помощью {paddle} вы гребёте вперёд. Повторите гребок, чтобы плыть дальше."
+
+#. placeholders: {hold}
+#. one sentence of a longer line
+msgid "{hold} to keep moving."
+msgstr "{hold}, чтобы плыть дальше."
+
+#. placeholders: {paddle}, {hold}
+msgid "{paddle} paddles straight ahead. {hold} to keep moving."
+msgstr "С помощью {paddle} вы гребёте вперёд. {hold}, чтобы плыть дальше."
 
 #. one sentence of a longer line
 msgid "On the lake."
 msgstr "На озере."
 
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {sentence_start7}, {sentence_start8}, {keys_or_touch3}
+#. placeholders: {turn}, {paddle}, {sentence_start}, {sentence_start2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {keys_or_touch}
 msgid ""
-"On the lake. {sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down. {sentence_start4} looks around and rings every "
-"lantern once. {sentence_start5} heads home and ends the night. "
-"{sentence_start6} says your lanterns and where the nearest one is. "
-"{sentence_start7} repeats the last thing said. {sentence_start8} says which "
-"way to turn. {keys_or_touch3}"
+"On the lake. {turn} {paddle} {sentence_start} back-paddles to slow down. "
+"{sentence_start2} looks around and rings every lantern once. "
+"{sentence_start3} heads home and ends the night. {sentence_start4} says "
+"your lanterns and where the nearest one is. {sentence_start5} repeats the "
+"last thing said. {sentence_start6} says which way to turn. {keys_or_touch}"
 msgstr ""
+"На озере. {turn} {paddle} С помощью {sentence_start} вы гребёте назад и "
+"замедляетесь. {sentence_start2} оглядывается, и каждый фонарик звенит по "
+"разу. {sentence_start3} ведёт домой и заканчивает ночь. {sentence_start4} "
+"называет ваши фонарики и где ближайший. {sentence_start5} повторяет "
+"последнее сказанное. {sentence_start6} говорит, куда повернуть. "
+"{keys_or_touch}"
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} looks around and rings every lantern once."
+msgstr "{sentence_start2} оглядывается, и каждый фонарик звенит по разу."
+
+#. placeholders: {sentence_start3}
+#. one sentence of a longer line
+msgid "{sentence_start3} heads home and ends the night."
+msgstr "{sentence_start3} ведёт домой и заканчивает ночь."
 
 #. placeholders: {sentence_start4}
 #. one sentence of a longer line
-msgid "{sentence_start4} looks around and rings every lantern once."
-msgstr "{sentence_start4} оглядывается, и каждый фонарик звенит по разу."
+msgid "{sentence_start4} says your lanterns and where the nearest one is."
+msgstr "{sentence_start4} называет ваши фонарики и где ближайший."
 
 #. placeholders: {sentence_start5}
 #. one sentence of a longer line
-msgid "{sentence_start5} heads home and ends the night."
-msgstr "{sentence_start5} ведёт домой и заканчивает ночь."
+msgid "{sentence_start5} repeats the last thing said."
+msgstr "{sentence_start5} повторяет последнее сказанное."
 
 #. placeholders: {sentence_start6}
 #. one sentence of a longer line
-msgid "{sentence_start6} says your lanterns and where the nearest one is."
-msgstr "{sentence_start6} называет ваши фонарики и где ближайший."
+msgid "{sentence_start6} says which way to turn."
+msgstr "{sentence_start6} говорит, куда повернуть."
 
-#. placeholders: {sentence_start7}
+#. placeholders: {turn}, {paddle}, {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start7} repeats the last thing said."
-msgstr "{sentence_start7} повторяет последнее сказанное."
-
-#. placeholders: {sentence_start8}
-#. one sentence of a longer line
-msgid "{sentence_start8} says which way to turn."
-msgstr "{sentence_start8} говорит, куда повернуть."
-
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down."
+msgid "{turn} {paddle} {sentence_start} back-paddles to slow down."
 msgstr ""
-
-msgid "press briefly for a little, hold to keep turning."
-msgstr ""
-
-msgid "flick for a little, swipe and hold to keep turning."
-msgstr ""
-
-msgid "hold it to keep paddling."
-msgstr ""
-
-msgid "swipe up and hold to keep paddling."
-msgstr ""
+"{turn} {paddle} С помощью {sentence_start} вы гребёте назад и замедляетесь."
 
 msgid ""
 "Practice pond: 2 lanterns, one ahead, one to your right. Sound check on the "
@@ -40028,54 +40434,44 @@ msgstr "Побудьте ещё немного: на озере ещё есть 
 
 #. one sentence of a longer line
 msgid "Paddle to the first lantern's bell."
-msgstr ""
+msgstr "Гребите к колокольчику первого фонарика."
 
-#. placeholders: {keys_or_touch}, {d}
+#. placeholders: {d}
 #. one sentence of a longer line
-msgid "{keys_or_touch}, and use {d} to slow down."
-msgstr ""
+msgid "Use {d} to slow down."
+msgstr "Используйте {d}, чтобы замедлиться."
 
-#. placeholders: {sentence_start}
+#. placeholders: {paddle}, {d}
 #. one sentence of a longer line
-msgid "{sentence_start} paddles straight ahead."
-msgstr ""
+msgid "{paddle} Use {d} to slow down."
+msgstr "{paddle} Используйте {d}, чтобы замедлиться."
 
-#. placeholders: {sentence_start}, {keys_or_touch}, {d}
-msgid ""
-"{sentence_start} paddles straight ahead. {keys_or_touch}, and use {d} to "
-"slow down. Paddle to the first lantern's bell."
+#. placeholders: {paddle}, {d}
+msgid "{paddle} Use {d} to slow down. Paddle to the first lantern's bell."
 msgstr ""
-
-msgid "Hold it to keep moving"
-msgstr ""
-
-msgid "Swipe up and hold to keep moving"
-msgstr ""
+"{paddle} Используйте {d}, чтобы замедлиться. Гребите к колокольчику первого "
+"фонарика."
 
 #. one sentence of a longer line
 msgid "The next lantern is to your right."
-msgstr ""
+msgstr "Следующий фонарик справа."
 
 #. one sentence of a longer line
 msgid "Turn until it is straight ahead, and paddle to it."
-msgstr ""
+msgstr "Повернитесь к нему носом и гребите прямо к нему."
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #. one sentence of a longer line
-msgid "{sentence_start} and {r} turn the canoe: {keys_or_touch}."
-msgstr ""
+msgid "{turn} The next lantern is to your right."
+msgstr "{turn} Следующий фонарик справа."
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 msgid ""
-"{sentence_start} and {r} turn the canoe: {keys_or_touch}. The next lantern "
-"is to your right. Turn until it is straight ahead, and paddle to it."
+"{turn} The next lantern is to your right. Turn until it is straight ahead, "
+"and paddle to it."
 msgstr ""
-
-msgid "tap to turn a little, or hold to keep turning"
-msgstr ""
-
-msgid "flick to turn a little, or swipe and hold to keep turning"
-msgstr ""
+"{turn} Следующий фонарик справа. Повернитесь к нему носом и гребите прямо к "
+"нему."
 
 msgid "You are out in a canoe on a night lake"
 msgstr ""
@@ -44919,13 +45315,13 @@ msgid "Daily, tonight's show: one show from levels 11 to 20 under a twist."
 msgstr ""
 
 msgid ""
-"Weekly, the five-show gauntlet: five shows in a row, each larger than the "
+"Weekly, the five-show gauntlet: five shows in a row, each harder than the "
 "last, under the week's twist. Scoring under 60 percent ends the gauntlet, "
 "though your points still count."
 msgstr ""
 
 msgid ""
-"Weekly, the five-show gauntlet: five shows in a row, each larger than the "
+"Weekly, the five-show gauntlet: five shows in a row, each harder than the "
 "last, under the week's twist."
 msgstr ""
 
@@ -45095,8 +45491,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The opening salute: six booms alternating left and right, then two in the "
-"center, the same tradition every year."
+"The opening salute: six booms, four alternating left and right and then two "
+"in the center, the same tradition every year."
 msgstr ""
 
 msgid "Stars and stripes: sparkles and crackles alternating across the sky."
@@ -48917,6 +49313,10 @@ msgstr "дальше: {id} на {x_at} через {beats_left} тактов"
 msgid "Swipe left or right and hold to paddle."
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle."
+msgstr ""
+
 #. placeholders: {sentence_start}, {r}
 msgid "{sentence_start} and {r} paddle."
 msgstr "{sentence_start} и {r} гребут."
@@ -48924,6 +49324,22 @@ msgstr "{sentence_start} и {r} гребут."
 msgid ""
 "Swipe left or right and hold to paddle across the stream, and flick left or "
 "right for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}, {spoken2}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} or "
+"{spoken2} for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} for one "
+"hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to paddle across the stream."
 msgstr ""
 
 #. placeholders: {left}, {right}
@@ -62693,9 +63109,6 @@ msgstr ""
 "день {day}, {plants} {plants:растение|растения|растений}, {harvests} "
 "{harvests:сбор|сбора|сборов}"
 
-msgid "harmony"
-msgstr "гармония"
-
 #. placeholders: {h}
 msgid ", fullest harmony {h} parts"
 msgstr ", самая полная гармония: {h} {h:голос|голоса|голосов}"
@@ -67467,9 +67880,6 @@ msgstr ""
 msgid ""
 "These are the default gestures. If you change your keys in Settings, the "
 "game's instructions follow your keys when a keyboard is connected."
-msgstr ""
-
-msgid "These are the default gestures."
 msgstr ""
 
 msgid ""
@@ -72492,6 +72902,10 @@ msgstr "Тренировочное катание"
 msgid "Swipe and hold left or right"
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr}"
+msgstr ""
+
 #. placeholders: {key}, {key2}
 msgid "Hold {key} or {key2}"
 msgstr ""
@@ -73642,6 +74056,10 @@ msgstr ""
 msgid ""
 "Swipe and hold left or right to lean across the five lanes. A flick moves "
 "you one lane."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to lean across the five lanes."
 msgstr ""
 
 #. placeholders: {l}, {r}
@@ -76773,14 +77191,13 @@ msgstr "Эхо: {join}."
 msgid "A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-#. one sentence of a longer line
-msgid "{sentence_start} or {spoken} to turn."
+#. placeholders: {sentence_start}, {hr}
+msgid ""
+"{sentence_start} or {hr} to turn. A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-msgid ""
-"{sentence_start} or {spoken} to turn. A flick turns one hour of the clock."
+#. placeholders: {sentence_start}, {hr}
+msgid "{sentence_start} or {hr} to turn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
@@ -81117,9 +81534,6 @@ msgstr ""
 msgid "Leaving from the pause menu does not count the rank."
 msgstr "Выход из меню паузы не засчитывает ряд."
 
-msgid "rank"
-msgstr ""
-
 msgid "The Echo"
 msgstr "The Echo"
 
@@ -84292,17 +84706,32 @@ msgid "On the Practice wire, falling costs nothing."
 msgstr ""
 
 msgid ""
-"The wire pauses whenever a line is still being spoken, holding your "
-"balance, the wind, and any pigeons still until speech finishes. Once a gust "
-"starts whooshing in, the wire keeps running through speech until the gust "
-"hits. Asking for a line over and over stops pausing after a while. This "
-"works at every pace and in every mode, and time spent listening still "
-"counts toward your crossing time and par bonus."
+"The wire pauses for lines that need you: the start of each wire, a gust, a "
+"pigeon, or a danger warning. It also pauses for what S, H and R report. "
+"Your balance, the wind, and any pigeons hold still until the line ends. "
+"Other lines, such as steps, crouching, shooing, wobbles and falls, play "
+"while the wire keeps moving. Once a gust starts whooshing in, the wire "
+"keeps running through speech until the gust hits. Asking for a line over "
+"and over stops pausing after a while. This works at every pace and in every "
+"mode, and time spent listening still counts toward your crossing time and "
+"par bonus."
 msgstr ""
 
 msgid ""
-"The wire pauses whenever a line is still being spoken, holding your "
-"balance, the wind, and any pigeons still until speech finishes."
+"The wire pauses for lines that need you: the start of each wire, a gust, a "
+"pigeon, or a danger warning."
+msgstr ""
+
+msgid "It also pauses for what S, H and R report."
+msgstr ""
+
+msgid ""
+"Your balance, the wind, and any pigeons hold still until the line ends."
+msgstr ""
+
+msgid ""
+"Other lines, such as steps, crouching, shooing, wobbles and falls, play "
+"while the wire keeps moving."
 msgstr ""
 
 msgid ""
@@ -84496,16 +84925,13 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Each briefing reads the rule and when the next challenge arrives, and "
-"Escape backs out without starting. Every finished run counts toward your "
-"streak, even if you land in the net, while Leave the challenge on the pause "
-"menu does not. Afterward, the game reads your score, your best, and your "
-"streak."
+"Each briefing reads the rule, and Escape backs out without starting. Every "
+"finished run counts toward your streak, even if you land in the net, while "
+"Leave the challenge on the pause menu does not. Afterward, the game reads "
+"your score, your best, and your streak."
 msgstr ""
 
-msgid ""
-"Each briefing reads the rule and when the next challenge arrives, and "
-"Escape backs out without starting."
+msgid "Each briefing reads the rule, and Escape backs out without starting."
 msgstr ""
 
 msgid ""
@@ -84833,9 +85259,6 @@ msgid ""
 msgstr ""
 "Тон, который показывает ваше равновесие, по очереди при каждом крене: он "
 "уходит в сторону крена и поднимается, чем сильнее крен."
-
-msgid "furthest"
-msgstr ""
 
 msgid "training"
 msgstr ""
@@ -89860,6 +90283,18 @@ msgstr "Start ставит паузу и возвращает назад"
 msgid "the right bumper is the second layer"
 msgstr "right bumper включает второй слой"
 
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+msgid "this control needs a hold gesture"
+msgstr ""
+
 msgid "keypad 0"
 msgstr "0 на цифровой клавиатуре"
 
@@ -90592,6 +91027,13 @@ msgstr ""
 "Up и Down выбирают действие, Enter и затем нажатие кнопки переназначают "
 "его, Escape возвращает назад."
 
+msgid "Touch gestures"
+msgstr ""
+
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 msgid "Press the new key for {label}. Escape keeps {current}."
 msgstr ""
@@ -90605,6 +91047,11 @@ msgstr ""
 "Нажмите новую кнопку для действия «{label}», удерживая правый бампер для "
 "второго слоя. Нажмите {current}, чтобы оставить как есть."
 
+#. placeholders: {label}, {current}
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 msgid "Press another, or keep {current} with Escape."
 msgstr "Нажмите другую или оставьте {current} клавишей Escape."
@@ -90612,6 +91059,10 @@ msgstr "Нажмите другую или оставьте {current} клави
 #. placeholders: {current}
 msgid "Press another, or press {current} to keep it."
 msgstr "Нажмите другую или нажмите {current}, чтобы оставить как есть."
+
+#. placeholders: {current}
+msgid "Make another, or keep {current} with a two-finger flick down."
+msgstr ""
 
 #. placeholders: {current}
 msgid "Kept {current}."
@@ -90637,6 +91088,9 @@ msgstr "Все клавиши управления возвращены по у�
 msgid "Every controller button is back to its default."
 msgstr "Все кнопки геймпада возвращены по умолчанию."
 
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
 msgid "bindings"
 msgstr ""
 
@@ -90654,11 +91108,19 @@ msgstr ""
 "Нажмите Enter, затем кнопку, которую хотите назначить на это действие, с "
 "удержанием right bumper для второго слоя."
 
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
 msgid "Reset every keyboard shortcut"
 msgstr "Сбросить все сочетания клавиш"
 
 msgid "Reset every controller button"
 msgstr "Сбросить все кнопки контроллера"
+
+msgid "Reset every touch gesture"
+msgstr ""
 
 msgid "Puts every control on this screen back where it started."
 msgstr ""
@@ -91951,6 +92413,9 @@ msgstr "Назначить любое действие на другую кно�
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
 msgstr ""
 
+msgid "Move any control to another touch gesture."
+msgstr ""
+
 #. placeholders: {else}
 msgid "Controller: {else}"
 msgstr "Контроллер: {else}"
@@ -93026,6 +93491,40 @@ msgstr "сервер пересылки не дал страницу для от
 msgid "the relay gave a page on another site"
 msgstr "сервер пересылки дал страницу на другом сайте"
 
+msgid "more"
+msgstr ""
+
+msgid "polling"
+msgstr ""
+
+#. placeholders: {in_flight}
+msgid ", {in_flight} in flight"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
+msgid ""
+"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
+"{invites} invites, {waiting} waiting, {open} open"
+msgstr ""
+
+#. placeholders: {name}, {as_deref}
+msgid "lobby: {name} {as_deref}, no pulse answered yet"
+msgstr ""
+
+#. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
+msgid "room {code} {kind}: {phase}, seq {seq} read {read_seq}{else}{map}"
+msgstr ""
+
+msgid ", watched"
+msgstr ""
+
+#. placeholders: {s}
+msgid ", next {s}"
+msgstr ""
+
+msgid "built without the http feature"
+msgstr ""
+
 msgid "context"
 msgstr ""
 
@@ -93081,40 +93580,6 @@ msgid "tag"
 msgstr ""
 
 msgid "leave"
-msgstr ""
-
-msgid "more"
-msgstr ""
-
-msgid "polling"
-msgstr ""
-
-#. placeholders: {in_flight}
-msgid ", {in_flight} in flight"
-msgstr ""
-
-#. placeholders: {name}, {as_deref}, {name2}, {here}, {friends}, {invites}, {waiting}, {open}
-msgid ""
-"lobby: {name} {as_deref}, show {name2}, {here} here, {friends} friends, "
-"{invites} invites, {waiting} waiting, {open} open"
-msgstr ""
-
-#. placeholders: {name}, {as_deref}
-msgid "lobby: {name} {as_deref}, no pulse answered yet"
-msgstr ""
-
-#. placeholders: {code}, {kind}, {phase}, {seq}, {read_seq}, {else}, {map}
-msgid "room {code} {kind}: {phase}, seq {seq} read {read_seq}{else}{map}"
-msgstr ""
-
-msgid ", watched"
-msgstr ""
-
-#. placeholders: {s}
-msgid ", next {s}"
-msgstr ""
-
-msgid "built without the http feature"
 msgstr ""
 
 msgid "bad-code"
@@ -93365,190 +93830,6 @@ msgstr ""
 msgid "hearken-update-journal 2"
 msgstr ""
 
-#. placeholders: {dst}, {log}, {pid}, {pid}, {dst}, {exe}, {staging}, {journal}, {dst}, {journal}, {src}, {dst}, {exe}, {src}, {exe}, {dst}, {exe}, {dst}, {exe}, {dst}, {exe}, {dst}, {journal}, {dst}, {dst}, {exe}, {staging}, {dst}, {exe}, {backup}, {dst}, {dst}, {dst}, {exe}
-msgid ""
-"@echo off\n"
-"rem Waits for the game to close and copies the update over its folder. The\n"
-"rem game already backed up each file the update replaces. saves is never\n"
-"rem touched. Until the copy is done, a journal in the game's folder names\n"
-"rem the backup, and the game puts it back when it next starts. The program\n"
-"rem is copied last, beside itself, and renamed into place. Each step goes\n"
-"rem to a log in the game's folder, which the game reads when it next "
-"starts.\n"
-"set log=\"{dst}\\{log}\"\n"
-">>%log% echo %date% %time% waiting for the game to close\n"
-"set tries=0\n"
-":wait\n"
-"tasklist /FI \"PID eq {pid}\" 2>NUL | find \"{pid}\" >NUL\n"
-"if errorlevel 1 goto closed\n"
-"set /a tries+=1\n"
-"if %tries% GEQ 300 goto gaveup\n"
-"ping -n 2 127.0.0.1 >NUL\n"
-"goto wait\n"
-":gaveup\n"
-">>%log% echo %date% %time% the game did not close in five minutes, so "
-"nothing was changed\n"
-"goto done\n"
-":closed\n"
-"rem Windows can hold the program a moment after the game has gone, and\n"
-"rem antivirus may be reading it: wait until it can be written.\n"
-"set tries=0\n"
-":unlock\n"
-"2>NUL (>>\"{dst}\\{exe}\" call ) && goto unlocked\n"
-"set /a tries+=1\n"
-"if %tries% GEQ 60 goto unlocked\n"
-"ping -n 2 127.0.0.1 >NUL\n"
-"goto unlock\n"
-":unlocked\n"
-">>%log% echo %date% %time% the game closed; waited %tries% seconds for the "
-"program to be free\n"
-"copy /y \"{staging}\\{journal}\" \"{dst}\\{journal}\" >NUL || goto nojournal\n"
-"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /R:30 /W:2 /NP /NDL /NFL "
-"/NJH /LOG+:%log% >NUL\n"
-"set code=%errorlevel%\n"
-"if %code% GEQ 8 goto failed\n"
-"set tries=0\n"
-":program\n"
-"copy /y \"{src}\\{exe}\" \"{dst}\\{exe}.update-new\" >NUL && move /y "
-"\"{dst}\\{exe}.update-new\" \"{dst}\\{exe}\" >NUL && goto copied\n"
-"set /a tries+=1\n"
-"set code=program\n"
-"if %tries% GEQ 30 goto failed\n"
-"ping -n 3 127.0.0.1 >NUL\n"
-"goto program\n"
-":copied\n"
-"del \"{dst}\\{journal}\"\n"
-">>%log% echo %date% %time% the update is in\n"
-":start\n"
-"start \"\" /D \"{dst}\" \"{dst}\\{exe}\"\n"
-":done\n"
-"rem The script is in the staging folder: one line, so cmd never reads on.\n"
-"rmdir /s /q \"{staging}\" & exit /b\n"
-":nojournal\n"
-">>%log% echo %date% %time% writing the journal failed, so nothing was "
-"changed\n"
-"goto start\n"
-":failed\n"
-"rem The journal stays, and so does the backup: the game puts it back.\n"
-">>%log% echo %date% %time% copying the update failed, code %code%; putting "
-"the backup back\n"
-"del \"{dst}\\{exe}.update-new\" 2>NUL\n"
-"robocopy \"{backup}\" \"{dst}\" /E /XD saves /R:30 /W:2 /NP /NDL /NFL /NJH "
-"/LOG+:%log% >NUL\n"
-"start \"\" /D \"{dst}\" \"{dst}\\{exe}\"\n"
-"exit /b"
-msgstr ""
-
-#. placeholders: {dst}, {log}, {pid}, {staging}, {src}, {src}, {journal}, {backup}, {staging}, {journal}, {dst}, {journal}, {src}, {src}, {src}, {exe}, {dst}, {src}, {exe}, {dst}, {exe}, {dst}, {exe}, {dst}, {exe}, {dst}, {journal}, {dst}, {exe}, {dst}, {dst}, {exe}, {staging}
-msgid ""
-"#!/bin/sh\n"
-"# Waits for the game to close and copies the update over its folder. The\n"
-"# game already backed up each file the update replaces. saves is never "
-"touched. Until the copy is done, a journal\n"
-"# in the game's folder names the copy, and the game puts it back when it\n"
-"# next starts, even if this script was stopped part-way. The program is\n"
-"# copied last, beside itself, and renamed into place. Each step goes to a\n"
-"# log in the game's folder, which the game reads when it next starts.\n"
-"log=\"{dst}/{log}\"\n"
-"note() { echo \"$(date) $*\" >>\"$log\" 2>/dev/null; }\n"
-"note waiting for the game to close\n"
-"tries=0\n"
-"while kill -0 {pid} 2>/dev/null; do\n"
-"  tries=$((tries + 1))\n"
-"  if [ \"$tries\" -ge 300 ]; then\n"
-"    note the game did not close in five minutes, so nothing was changed\n"
-"    rm -rf \"{staging}\"; exit 1\n"
-"  fi\n"
-"  sleep 1\n"
-"done\n"
-"note the game closed\n"
-"rm -rf \"{src}/saves\" \"{src}/{journal}\"\n"
-"backup=\"{backup}\"\n"
-"ok=1\n"
-"keep=0\n"
-"[ -d \"$backup\" ] || { ok=0; note the backup is missing, so nothing was "
-"changed; }\n"
-"if [ \"$ok\" = 1 ]; then\n"
-"  cp \"{staging}/{journal}\" \"{dst}/{journal}\" || { ok=0; note writing the "
-"journal failed, so nothing was changed; }\n"
-"fi\n"
-"if [ \"$ok\" = 1 ]; then\n"
-"  copied=1\n"
-"  for entry in \"{src}\"/* \"{src}\"/.[!.]* \"{src}\"/..?*; do\n"
-"    [ -e \"$entry\" ] || [ -L \"$entry\" ] || continue\n"
-"    [ \"${entry##*/}\" = \"{exe}\" ] && continue\n"
-"    cp -a \"$entry\" \"{dst}/\" 2>>\"$log\" || { copied=0; note copying "
-"\"${entry##*/}\" failed; break; }\n"
-"  done\n"
-"  if [ \"$copied\" = 1 ] && cp -a \"{src}/{exe}\" \"{dst}/{exe}.update-new\" "
-"2>>\"$log\" \\\n"
-"    && mv -f \"{dst}/{exe}.update-new\" \"{dst}/{exe}\" 2>>\"$log\"; then\n"
-"    rm -f \"{dst}/{journal}\"\n"
-"    note the update is in\n"
-"  else\n"
-"    # The journal stays, and so does the backup: the game puts it back.\n"
-"    note copying the update failed, putting the backup back\n"
-"    rm -f \"{dst}/{exe}.update-new\"\n"
-"    cp -a \"$backup/.\" \"{dst}/\" 2>>\"$log\"\n"
-"    keep=1\n"
-"  fi\n"
-"fi\n"
-"cd \"{dst}\" && \"./{exe}\" >/dev/null 2>&1 &\n"
-"[ \"$keep\" = 1 ] || rm -rf \"{staging}\""
-msgstr ""
-
-#. placeholders: {pid}, {staging}, {dst}, {dst}, {dst}, {src}, {dst}, {src}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {staging}, {dst}
-msgid ""
-"#!/bin/sh\n"
-"# Swaps the whole app. Saves live in Application Support, never inside it.\n"
-"# The new app is copied in beside the old one first, so a copy that fails\n"
-"# or is stopped part-way leaves the old app as it was. Then two renames\n"
-"# swap them.\n"
-"tries=0\n"
-"while kill -0 {pid} 2>/dev/null; do\n"
-"  tries=$((tries + 1))\n"
-"  if [ \"$tries\" -ge 300 ]; then rm -rf \"{staging}\"; exit 1; fi\n"
-"  sleep 1\n"
-"done\n"
-"if [ -e \"{dst}\" ]; then\n"
-"  rm -rf \"{dst}.update-new\" \"{dst}.old\"\n"
-"  if mv \"{src}\" \"{dst}.update-new\" 2>/dev/null || ditto \"{src}\" "
-"\"{dst}.update-new\"; then\n"
-"    if mv \"{dst}\" \"{dst}.old\"; then\n"
-"      if mv \"{dst}.update-new\" \"{dst}\"; then\n"
-"        rm -rf \"{dst}.old\"\n"
-"      else\n"
-"        mv \"{dst}.old\" \"{dst}\"\n"
-"      fi\n"
-"    fi\n"
-"  fi\n"
-"  rm -rf \"{dst}.update-new\"\n"
-"fi\n"
-"rm -rf \"{staging}\"\n"
-"open \"{dst}\""
-msgstr ""
-
-#. placeholders: {pid}, {staging}, {src}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {staging}, {dst}
-msgid ""
-"#!/bin/sh\n"
-"# Swaps the AppImage file itself; the mount it runs from is read-only and\n"
-"# never touched. The new file is copied in beside the old one first, so the\n"
-"# rename that replaces it is one step.\n"
-"tries=0\n"
-"while kill -0 {pid} 2>/dev/null; do\n"
-"  tries=$((tries + 1))\n"
-"  if [ \"$tries\" -ge 300 ]; then rm -rf \"{staging}\"; exit 1; fi\n"
-"  sleep 1\n"
-"done\n"
-"if cp \"{src}\" \"{dst}.update-new\" && chmod +x \"{dst}.update-new\"; then\n"
-"  mv -f \"{dst}.update-new\" \"{dst}\" || rm -f \"{dst}.update-new\"\n"
-"else\n"
-"  rm -f \"{dst}.update-new\"\n"
-"fi\n"
-"rm -rf \"{staging}\"\n"
-"\"{dst}\" >/dev/null 2>&1 &"
-msgstr ""
-
 msgid "this update cannot be installed over this copy by itself"
 msgstr "это обновление нельзя установить поверх этой копии само по себе"
 
@@ -93776,6 +94057,12 @@ msgid ""
 "the zip starts part-way into its file, which the index does not describe"
 msgstr "zip начинается с середины файла, а индекс этого не описывает"
 
+msgid "missing file offset in zip"
+msgstr ""
+
+msgid "file range overflows in zip"
+msgstr ""
+
 msgid "could not make a folder for the update"
 msgstr "не удалось создать папку для обновления"
 
@@ -93967,6 +94254,32 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{sentence_start4} looks around and rings every lantern once."
+#~ msgstr "{sentence_start4} оглядывается, и каждый фонарик звенит по разу."
+
+#~ msgid "{sentence_start5} heads home and ends the night."
+#~ msgstr "{sentence_start5} ведёт домой и заканчивает ночь."
+
+#~ msgid "{sentence_start6} says your lanterns and where the nearest one is."
+#~ msgstr "{sentence_start6} называет ваши фонарики и где ближайший."
+
+#~ msgid "{sentence_start7} repeats the last thing said."
+#~ msgstr "{sentence_start7} повторяет последнее сказанное."
+
+#~ msgid "{sentence_start8} says which way to turn."
+#~ msgstr "{sentence_start8} говорит, куда повернуть."
+
+#~ msgid ""
+#~ "The Halloween dance is on. The graveyard goes quiet after 1 November."
+#~ msgstr "Танцы на Хеллоуин идут. После 1 ноября кладбище затихает."
+
+#~ msgid ""
+#~ "The graveyard dances until the night after Halloween, then it closes for "
+#~ "the year."
+#~ msgstr ""
+#~ "Кладбище танцует до ночи после Хеллоуина, а потом закрывается до следующего "
+#~ "года."
 
 #~ msgid ". Score {old_score}."
 #~ msgstr ". Счёт {old_score}."
@@ -124974,9 +125287,6 @@ msgstr "Theo"
 #~ msgid ", solved"
 #~ msgstr ", решена"
 
-#~ msgid "solved"
-#~ msgstr "решена"
-
 #~ msgid "Back to your hamlet. {settlers} {else} live there."
 #~ msgstr "Назад в деревушку. Там живут: {settlers} {else}."
 
@@ -125090,9 +125400,6 @@ msgstr "Theo"
 
 #~ msgid "{sentence_start} best stays {best}."
 #~ msgstr "{sentence_start}: рекорд остаётся {best}."
-
-#~ msgid "stars"
-#~ msgstr "звёзды"
 
 #~ msgid "plants"
 #~ msgstr "растения"

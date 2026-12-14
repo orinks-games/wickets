@@ -64,6 +64,7 @@ pub const INFO: GameInfo = GameInfo {
         ],
         seasons: &[parlor_core::Season::Autumn, parlor_core::Season::Winter],
     },
+    headphones: true,
 };
 
 /// Opens the current `period` challenge from the launcher's list of

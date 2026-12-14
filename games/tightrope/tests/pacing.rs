@@ -480,6 +480,32 @@ fn a_step_pressed_while_the_wire_is_held_is_taken_once_it_runs() {
     assert_eq!(pos(&s), 2, "the press was kept");
 }
 
+#[test]
+fn a_crouch_cancels_a_step_kept_while_the_wire_is_held() {
+    let (mut h, s) = on_level(Mode::Single(2), still_level(10, None, None), Pace::Normal);
+    let pos = |s: &Screen| s.borrow().run().pos;
+    h.press(Key::Space);
+    assert_eq!(pos(&s), 1);
+    h.app.ctx.say("Still talking.");
+    tick(&mut h, &s, 0.05);
+    assert!(s.borrow().run_clock.held());
+    h.press(Key::Space);
+    h.press(Key::Down);
+    quiet(&mut h);
+    h.clear();
+    let refused = played_count(&h, cues::REFUSED);
+    for _ in 0..20 {
+        tick(&mut h, &s, 0.05);
+    }
+    assert_eq!(pos(&s), 1, "no step while crouched");
+    assert_eq!(played_count(&h, cues::REFUSED), refused, "no late refusal");
+    assert!(
+        !h.spoken().iter().any(|l| l.starts_with("You are crouching")),
+        "{:?}",
+        h.spoken()
+    );
+}
+
 /// Crossing a still wire of 4 steps at quick, half a second between
 /// steps. With `spam`, a status line is spoken before every step, and the
 /// wire is held while it is. Gives the crossing's saved time, the score,
@@ -598,4 +624,86 @@ fn a_run_that_scores_0_goes_on_no_board() {
             .any(|l| l.starts_with("First Skyline run score saved")),
         "{lines:?}"
     );
+}
+
+/// Passing speech (crouch, stand, shoo, step milestones) does not freeze
+/// the wire while the voice is speaking.
+#[test]
+fn passing_lines_never_stop_the_wire() {
+    let (mut h, s) = on_level(Mode::Single(2), still_level(8, None, None), Pace::Quick);
+    // Crouch and stand both speak, yet time keeps advancing.
+    for key in [Key::Down, Key::Up, Key::F] {
+        let before = time(&s);
+        h.press(key);
+        assert!(h.app.ctx.speech_busy(), "{key:?} spoke a line");
+        tick(&mut h, &s, 0.1);
+        assert!(time(&s) > before, "the wire ran through {key:?}");
+        assert!(!s.borrow().run_clock.held(), "{key:?} did not hold");
+    }
+    // Step to halfway (step 4 of 8), triggering the queued "Halfway." call.
+    quiet(&mut h);
+    tick(&mut h, &s, 0.05);
+    for _ in 0..4 {
+        h.press(Key::Space);
+        tick(&mut h, &s, 0.5);
+    }
+    assert!(
+        h.spoken().iter().any(|l| l == "Halfway."),
+        "{:?}",
+        h.spoken()
+    );
+    assert!(h.app.ctx.speech_busy(), "Halfway is still being spoken");
+    let before = time(&s);
+    tick(&mut h, &s, 0.1);
+    assert!(time(&s) > before, "Halfway does not freeze the wire");
+    assert!(!s.borrow().run_clock.held());
+}
+
+/// Reaching the rooftop on a daily challenge finishes and credits the
+/// challenge in real time, even while the arrival line is still speaking
+/// and the player presses keys on the roof.
+#[test]
+fn reaching_the_daily_rooftop_credits_challenge_while_speaking() {
+    let (mut h, s) = on_level(
+        Mode::Challenge(Period::Daily),
+        still_level(3, None, None),
+        Pace::Relaxed,
+    );
+    // Step across the 3-step wire without silencing speech after arrival.
+    // Relaxed pace scales dt down, so advance enough frames per step for
+    // the step cooldown (Headless::frame caps a single frame's dt).
+    for _ in 0..3 {
+        h.press(Key::Space);
+        for _ in 0..10 {
+            h.frame(0.1);
+        }
+    }
+    assert!(
+        h.spoken().iter().any(|l| l.starts_with("Across.")),
+        "{:?}",
+        h.spoken()
+    );
+    assert!(h.app.ctx.speech_busy(), "arrival line is still speaking");
+    // Pressing keys on the rooftop speaks "On the last roof." and must not
+    // stall the transition to results.
+    for i in 0..40 {
+        if h.app.top_name() == "pages" {
+            break;
+        }
+        if i % 5 == 0 {
+            h.press(Key::Space);
+        }
+        h.frame(0.1);
+    }
+    assert_eq!(h.app.top_name(), "pages", "rooftop reached results pages");
+    let ch = Challenge::current(&h.app.ctx, ID, Period::Daily);
+    assert!(
+        Challenges::done(&mut h.app.ctx, &ch),
+        "daily challenge credited"
+    );
+    assert!(
+        Challenges::best_at(&mut h.app.ctx, &ch, Pace::Relaxed).is_some(),
+        "daily challenge score saved"
+    );
+    drop(s);
 }

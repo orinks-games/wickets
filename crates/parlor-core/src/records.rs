@@ -244,11 +244,21 @@ impl Records {
         file.stamps.insert(game.to_string(), now);
         records.changed = true;
         records.save(&mut ctx.vault);
+        crate::game_center::on_record_stored(ctx, game);
     }
 
     /// Whether anything was saved since the last call.
     pub fn take_changed(ctx: &mut Ctx<Parlor>) -> bool {
         std::mem::take(&mut ctx.game.records.changed)
+    }
+
+    /// Inspects every saved entry without copying the map.
+    pub(crate) fn with_entries<R>(
+        ctx: &mut Ctx<Parlor>,
+        f: impl FnOnce(&BTreeMap<String, serde_json::Value>) -> R,
+    ) -> R {
+        let file = ctx.game.records.file(&mut ctx.vault);
+        f(&file.games)
     }
 
     /// The records as they go to the player's account: every key but the
@@ -303,6 +313,7 @@ impl Records {
         loaded.file.stamps = ours.stamps;
         if changed {
             records.save(&mut ctx.vault);
+            crate::game_center::on_records_merged(ctx);
         }
         Ok(changed)
     }
@@ -328,6 +339,7 @@ impl Records {
             Self::store(ctx, &key, &scores);
         }
         crate::tutorial::mark_played(ctx, game.split('/').next().unwrap_or(game));
+        crate::game_center::on_score_recorded(ctx, game, board, result);
         result
     }
 }

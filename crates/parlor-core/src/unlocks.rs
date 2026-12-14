@@ -89,6 +89,7 @@ impl Unlocks {
         let new = saved.earned.insert(id.to_string());
         if new {
             Records::store(ctx, &Self::key(game), &saved);
+            crate::game_center::on_unlock_earned(ctx, game);
         }
         new
     }
@@ -110,6 +111,7 @@ impl Unlocks {
         }
         if !names.is_empty() {
             Records::store(ctx, &Self::key(game), &saved);
+            crate::game_center::on_unlock_earned(ctx, game);
         }
         names
     }

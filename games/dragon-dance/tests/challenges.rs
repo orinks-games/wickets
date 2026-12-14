@@ -60,6 +60,8 @@ fn a_finished_challenge_is_submitted_and_shown() {
     start(&mut h, Period::Daily);
     assert!(spoke(&h, "Today's street. 4 lanes, 24 bars"));
     dance_by_keys(&mut h, 200.0);
+    assert_eq!(h.app.top_name(), "pages");
+    read_pages(&mut h);
     assert_eq!(h.app.top_name(), "results");
     goto(&mut h, "Hear the results again");
     h.press(Key::Return);

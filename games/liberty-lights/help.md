@@ -64,7 +64,7 @@ After level 1, a show can begin up to two seconds after the go cue, so match whe
 Challenges on the title, or from the lobby, offer three shared events that are identical for every player: a new daily every day, a weekly every Monday and a monthly on the first of each month. Each row shows the challenge, your best result so far and your streak. Selecting one opens a short briefing with the twist and how long until the next reset; press Enter on the last page to begin or Escape to back out. A challenge counts once its final show ends, while leaving via Leave the challenge or Back to the challenges between shows does not count it. Your score is the total show points across all shows in the event.
 
 - Daily, tonight's show: one show from levels 11 to 20 under a twist.
-- Weekly, the five-show gauntlet: five shows in a row, each larger than the last, under the week's twist. Scoring under 60 percent ends the gauntlet, though your points still count.
+- Weekly, the five-show gauntlet: five shows in a row, each harder than the last, under the week's twist. Scoring under 60 percent ends the gauntlet, though your points still count.
 - Monthly, the festival: a themed festival, such as Independence Day in July, with two acts and a 14-firework finale where every act plays regardless of score. Each festival features a signature firework, and on any cleared show each signature firework matched within 0.3 seconds in the right spot adds 100 bonus points.
 
 The twists are:
@@ -94,7 +94,7 @@ On the Fourth of July, Independence night opens on the title with a special holi
 
 The night runs through four acts, and every act plays regardless of score:
 
-1. The opening salute: six booms alternating left and right, then two in the center, the same tradition every year.
+1. The opening salute: six booms, four alternating left and right and then two in the center, the same tradition every year.
 2. Stars and stripes: sparkles and crackles alternating across the sky.
 3. Whistles over the river: ten fireworks, mostly whistles, with some launching early.
 4. The grand finale: sixteen rapid fireworks of every kind, capped by a closing salute of four booms on left, center, right and center.

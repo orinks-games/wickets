@@ -386,6 +386,26 @@ impl Menu for Lobby {
                 ctx.push(crate::soundtrack::Albums::new())
             })
             .help("Browse music from every game. Tracks unlock the first time they play."),
+            MenuItem::new(
+                parlor_core::game_center::ACHIEVEMENTS_ROW_LABEL,
+                |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
+                    ctx.push(parlor_core::game_center::AchievementsScreen::new());
+                },
+            )
+            .help(parlor_core::game_center::ACHIEVEMENTS_ROW_HELP),
+        ]);
+        if ctx.game_center.is_available() {
+            items.push(
+                MenuItem::new(
+                    parlor_core::game_center::ROW_LABEL,
+                    |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
+                        parlor_core::game_center::open_dashboard(ctx);
+                    },
+                )
+                .help(parlor_core::game_center::ROW_HELP),
+            );
+        }
+        items.extend([
             MenuItem::new("Settings", |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
                 ctx.push(SettingsScreen::<Parlor>::new())
             })
@@ -572,10 +592,11 @@ impl Menu for StoryGameList {
         crate::story::unlocked_games(ctx)
             .into_iter()
             .map(|g: GameInfo| {
-                MenuItem::new(g.name, move |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
-                    open_game(ctx, g)
-                })
-                .help(g.blurb)
+                MenuItem::new(
+                    g.row_label(g.name),
+                    move |_s: &mut Self, ctx: &mut Ctx<Parlor>| open_game(ctx, g),
+                )
+                .help(g.row_help(g.blurb))
             })
             .chain([back_row("Return to the kinds of game.")])
             .collect()
@@ -698,11 +719,11 @@ impl Menu for GameList {
                     Some(h) => (
                         {
                             let (game, event) = (g.name, &h.title);
-                            format!("{game}, today: {event}")
+                            g.row_label(format!("{game}, today: {event}"))
                         },
-                        format!("{} {}", g.blurb, h.line),
+                        g.row_help(format!("{} {}", g.blurb, h.line)),
                     ),
-                    None => (g.name.to_string(), g.blurb.to_string()),
+                    None => (g.row_label(g.name), g.row_help(g.blurb)),
                 };
                 MenuItem::new(label, move |s: &mut Self, ctx: &mut Ctx<Parlor>| {
                     if !open_listed(ctx, g) {
@@ -868,8 +889,8 @@ impl Menu for ChallengeList {
                 let challenge = Challenge::current(ctx, g.id, period);
                 // The bare name until there is something to say.
                 let label = match record_words(ctx, &challenge) {
-                    r if r == NOT_PLAYED => g.name.to_string(),
-                    r => format!("{}, {r}", g.name),
+                    r if r == NOT_PLAYED => g.row_label(g.name),
+                    r => g.row_label(format!("{}, {r}", g.name)),
                 };
                 Some(
                     MenuItem::new(label, move |_s: &mut Self, ctx: &mut Ctx<Parlor>| {
@@ -877,7 +898,7 @@ impl Menu for ChallengeList {
                         g.use_game(ctx);
                         open(ctx, period)
                     })
-                    .help(g.blurb),
+                    .help(g.row_help(g.blurb)),
                 )
             })
             .chain([back_row("Return to the Challenges board.")])

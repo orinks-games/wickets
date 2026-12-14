@@ -240,7 +240,8 @@ That license is the Apache License 2.0 with an attribution requirement.
 
 ## Controls on a touch screen
 
-Every game in Wicket's shares the same core gestures.
+Every game in Wicket's shares the same core gestures, and you can rebind any
+of them to another gesture in Settings.
 
 Flick left, right, up or down: move, aim, or choose.
 Swipe and hold: keep moving.
@@ -253,6 +254,9 @@ Flick down with two fingers: pause the game.
 Flick up with two fingers: read help.
 
 Some games add a few gestures of their own, listed in each game's help.
+
+These are the default gestures. If you change them in Settings, the game's
+instructions follow your bindings.
 
 ## Controls
 

@@ -287,8 +287,22 @@ impl Floor {
         let line = self.status_line(ctx);
         match self.run.phase {
             Phase::Ready => vec![line, self.start_prompt(ctx)],
+            Phase::Dancing => vec![line, self.song_line()],
             _ => vec![line],
         }
+    }
+
+    /// The second layer in a dance: the song and how the moves have gone.
+    fn song_line(&self) -> String {
+        let run = &self.run;
+        let d = &run.dance;
+        let n = run.plans.len();
+        let mut parts = vec![d.plan.tune.name.to_string()];
+        if n > 1 {
+            parts.push(format!("song {} of {n}", run.at + 1));
+        }
+        parts.push(d.tally().words());
+        format!("{}.", parts.join(", "))
     }
 
     /// The first layer of the status, in a fixed order.
@@ -322,10 +336,6 @@ impl Floor {
                         Self::step_key(ctx, step)
                     ));
                 }
-                parts.push(d.plan.tune.name.to_string());
-                if n > 1 {
-                    parts.push(format!("song {} of {n}", run.at + 1));
-                }
                 parts.push(match d.bar() {
                     0 => "counting in".to_string(),
                     b => format!("bar {b} of {TUNE_BARS}"),
@@ -336,7 +346,7 @@ impl Floor {
                     parts.push(format!("score {}", run.score()));
                     parts.push(format!("streak {}", d.streak));
                 }
-                format!("{}.", parts.join(", "))
+                sentence_start(&format!("{}.", parts.join(", ")))
             }
         }
     }

@@ -15,4 +15,6 @@ engine crates/hearken-app/src
 engine crates/hearken-update/src
 engine crates/hearken-speech/src
 engine crates/hearken-report/src
+# Shared zone messages contain internal protocol keys.
+skip crates/hearken-rooms/src/client/zones.rs
 engine crates/hearken-rooms/src

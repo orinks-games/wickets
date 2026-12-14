@@ -662,6 +662,494 @@ msgstr ""
 msgid "testers"
 msgstr ""
 
+#: crates/parlor-core/src/game_center.rs
+msgid "Achievements"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Check your achievements and progress."
+msgstr ""
+
+#. placeholders: {name}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}, earned"
+msgstr ""
+
+#. placeholders: {name}, {current}, {target}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}, {current} of {target}"
+msgstr ""
+
+#. placeholders: {name}
+#: crates/parlor-core/src/game_center.rs crates/parlor-core/src/menus/labels.rs games/freewheel/src/shop.rs games/neon-rail/src/menus.rs
+msgid "{name}, locked"
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/game_center.rs
+msgid "Earned."
+msgstr ""
+
+#. placeholders: {name}, {rule}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}. Earned. {rule}"
+msgstr ""
+
+#. placeholders: {name}, {current}, {target}, {rule}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}. {current} of {target}. {rule}"
+msgstr ""
+
+#. one sentence of a longer line
+#: crates/parlor-core/src/game_center.rs
+msgid "Locked."
+msgstr ""
+
+#. placeholders: {name}, {rule}
+#: crates/parlor-core/src/game_center.rs
+msgid "{name}. Locked. {rule}"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Open for Business"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Play your first game in Wicket's."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Parlor Circuit"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Play 10 different games in Wicket's."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Full House"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Play 25 different games in Wicket's."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Triple Crown"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish a daily, a weekly, and a monthly challenge."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Week at the Board"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish challenges 7 days in a row."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Month at the Board"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish challenges 30 days in a row."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Board Regular"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish 25 challenges in total."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Curio Cabinet"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn 5 unlockables across all games."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Raising the Bar"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Beat your own high score in any game."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Crown Vault"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Crack all 10 safes in Safecracker."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Skyline Spire"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Cross all 10 rooftop wires in Tightrope."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Lunar Survey"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Land on all 3 survey moons in Soft Landing."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Deep Water"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Reach dive 4 in Sonar Dive."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear the Line"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Pass 25 trains across your shifts in Signal Box."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Turkey on Lane Nine"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Bowl 3 strikes in a row in Midnight Lanes."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Perfect 300"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Bowl a perfect 300 game in Midnight Lanes."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Midnight Forager"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Reach pantry 5 in Pantry Mouse."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "City Courier"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish 10 deliveries in Freewheel."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Black Sky Ace"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Reach pilot rank 5 in Neon Rail."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Master Ringer"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Solve 5 peals in Belfry."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Saloon Shark"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Win 3 saloon nights in Riverboat Dice."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clean Sweep"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Win a deal of Fireside Patience."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Into the Manor"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear 10 floors of Nevermore Manor in Haunted Hallways."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Heart of the Manor"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear all 100 floors of Nevermore Manor in Haunted Hallways."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Chart the Lake"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Find all 8 landmarks in Lantern Lake."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Living Tank"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Stock 10 sea species in your Tide Pools aquarium."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Rooftop Chorus"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Reach a harmony of 5 blooming plants in Rooftop Garden."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Four Seasons"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Complete a full year in Larkfield."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Down the Stream"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn a star on all 4 streams in Little Rapids."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Star Chart"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Trace 8 constellations in Stargazer."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Well-Stocked Shelf"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Buy 8 teas in Slow Kettle."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Dawn Chorus"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Log 8 bird species in your Birdsong Trail guide."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Meadow Chord"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Create all 6 named chords in Firefly Meadow."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Grand Finale"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear all 20 shows in Liberty Lights."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Full Table"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn a star on all 8 courses in Harvest Feast."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Workshop Hero"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Finish Story mode in Winter Wonderland."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Full Basket"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear all 8 meadow rounds in Basket Run."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Rooftop Archer"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Clear all 6 rooftops in one run of Cupid's Quiver."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Village Ceili"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn a star on all 12 tunes in Clover Jig."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Parade Leader"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Earn a star on all 8 streets in Dragon Dance."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid ""
+"Up and Down move through the list, Enter reads the chosen achievement, F1 "
+"reads how to earn it, Escape goes back."
+msgstr ""
+
+#. placeholders: {earned}, {total}
+#: crates/parlor-core/src/game_center.rs
+msgid "{earned} of {total} earned"
+msgstr ""
+
+#. placeholders: {earned}, {total}
+#: crates/parlor-core/src/game_center.rs
+msgid "{earned} of {total} achievements earned."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Your total achievements earned in Wicket's."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs crates/parlor-core/src/menus/labels.rs crates/wickets/src/soundtrack.rs games/basket-run/src/practice.rs hearken/crates/hearken-app/src/bindings/names.rs
+msgid "Back"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs crates/wickets/src/lobby.rs crates/wickets/src/soundtrack.rs crates/wickets/src/today.rs
+msgid "Return to the lobby."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Game Center"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Open your Game Center achievements and leaderboards."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Opening Game Center."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "Signing in to Game Center."
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "cracked"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/tightrope/src/progress.rs
+msgid "furthest"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/freewheel/src/ride.rs games/liberty-lights/src/public.rs games/liberty-lights/src/results.rs
+msgid "cleared"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "deepest"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "trains"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/harvest-feast/src/results.rs games/liberty-lights/src/rules.rs games/slow-kettle/src/guests.rs
+msgid "perfect"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "deliveries"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/the-echo/src/progress.rs
+msgid "rank"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "solved"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "wins"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "found"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "counts"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs games/rooftop-garden/src/public.rs games/rooftop-garden/src/screens.rs
+msgid "harmony"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "years"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "logged"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "entries"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "chords"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs
+msgid "stars"
+msgstr ""
+
+#: crates/parlor-core/src/game_center.rs crates/wickets/src/story.rs games/winter-wonderland/src/progress.rs
+msgid "story"
+msgstr ""
+
 #: crates/parlor-core/src/help.rs
 msgid " on a touch screen"
 msgstr ""
@@ -782,10 +1270,6 @@ msgstr ""
 msgid "Challenges"
 msgstr ""
 
-#: crates/parlor-core/src/menus/labels.rs crates/wickets/src/soundtrack.rs games/basket-run/src/practice.rs games/belfry/src/soundcheck.rs hearken/crates/hearken-app/src/bindings/names.rs
-msgid "Back"
-msgstr ""
-
 #: crates/parlor-core/src/menus/labels.rs
 msgid "Back to the parlor"
 msgstr ""
@@ -828,11 +1312,6 @@ msgstr ""
 
 #: crates/parlor-core/src/menus/labels.rs
 msgid "Hear the results again"
-msgstr ""
-
-#. placeholders: {name}
-#: crates/parlor-core/src/menus/labels.rs games/freewheel/src/shop.rs games/neon-rail/src/menus.rs
-msgid "{name}, locked"
 msgstr ""
 
 #. placeholders: {UNLOCKS}, {earned}, {of}
@@ -1029,7 +1508,7 @@ msgstr ""
 msgid "normal"
 msgstr ""
 
-#: crates/parlor-core/src/pace.rs games/rooftop-garden/src/breeding.rs hearken/crates/hearken-rooms/src/client.rs
+#: crates/parlor-core/src/pace.rs games/rooftop-garden/src/breeding.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "quick"
 msgstr ""
 
@@ -1600,6 +2079,14 @@ msgstr ""
 
 #: crates/parlor-core/src/public.rs
 msgid "Table games"
+msgstr ""
+
+#: crates/parlor-core/src/public.rs
+msgid "headphones required"
+msgstr ""
+
+#: crates/parlor-core/src/public.rs
+msgid "Headphones required."
 msgstr ""
 
 #: crates/parlor-core/src/records.rs
@@ -3328,7 +3815,9 @@ msgid "Controls on a touch screen"
 msgstr ""
 
 #: crates/wickets/help.md
-msgid "Every game in Wicket's shares the same core gestures."
+msgid ""
+"Every game in Wicket's shares the same core gestures, and you can rebind "
+"any of them to another gesture in Settings."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3381,6 +3870,22 @@ msgstr ""
 #: crates/wickets/help.md
 msgid ""
 "Some games add a few gestures of their own, listed in each game's help."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"These are the default gestures. If you change them in Settings, the game's "
+"instructions follow your bindings."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid "These are the default gestures."
+msgstr ""
+
+#: crates/wickets/help.md
+msgid ""
+"If you change them in Settings, the game's instructions follow your "
+"bindings."
 msgstr ""
 
 #: crates/wickets/help.md
@@ -3455,12 +3960,6 @@ msgstr ""
 
 #: crates/wickets/help.md
 msgid "These are the default keys."
-msgstr ""
-
-#: crates/wickets/help.md
-msgid ""
-"If you change them in Settings, the game's instructions follow your "
-"bindings."
 msgstr ""
 
 #: crates/wickets/src/discovery_clock.rs
@@ -3864,10 +4363,6 @@ msgstr ""
 
 #: crates/wickets/src/lobby.rs
 msgid "Classic card and dice games you can play at your own pace."
-msgstr ""
-
-#: crates/wickets/src/lobby.rs crates/wickets/src/soundtrack.rs crates/wickets/src/today.rs
-msgid "Return to the lobby."
 msgstr ""
 
 #: crates/wickets/src/lobby.rs games/midnight-lanes/src/progress.rs hearken/crates/hearken-app/src/lobby.rs
@@ -4325,10 +4820,6 @@ msgstr ""
 
 #: crates/wickets/src/story.rs
 msgid "Story"
-msgstr ""
-
-#: crates/wickets/src/story.rs games/winter-wonderland/src/progress.rs
-msgid "story"
 msgstr ""
 
 #: crates/wickets/src/today.rs crates/wickets/help.md
@@ -12654,11 +13145,6 @@ msgstr ""
 msgid "Meet {needs} kinds of bird to open the {name}, {more}."
 msgstr ""
 
-#. one sentence of a longer line
-#: games/birdsong-trail/src/public.rs
-msgid "Locked."
-msgstr ""
-
 #. placeholders: {said}
 #: games/birdsong-trail/src/public.rs
 msgid "Locked. {said}"
@@ -15840,7 +16326,7 @@ msgstr ""
 msgid "hop"
 msgstr ""
 
-#: games/clover-jig/src/tunes.rs games/freewheel/src/ride.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/clover-jig/src/tunes.rs games/freewheel/src/ride.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "turn"
 msgstr ""
 
@@ -26503,7 +26989,7 @@ msgstr ""
 msgid "{marker}Pile {p}: {down} face down, {join}"
 msgstr ""
 
-#: games/fireside-patience/src/play.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/fireside-patience/src/play.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "empty"
 msgstr ""
 
@@ -29555,7 +30041,7 @@ msgstr ""
 msgid "{word} in {metres_words}"
 msgstr ""
 
-#: games/freewheel/src/ride.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/freewheel/src/ride.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "finish"
 msgstr ""
 
@@ -30012,10 +30498,6 @@ msgstr ""
 
 #: games/freewheel/src/ride.rs
 msgid "Now."
-msgstr ""
-
-#: games/freewheel/src/ride.rs games/liberty-lights/src/public.rs games/liberty-lights/src/results.rs
-msgid "cleared"
 msgstr ""
 
 #: games/freewheel/src/ride.rs
@@ -33343,6 +33825,11 @@ msgstr ""
 msgid "a two-finger flick down pauses."
 msgstr ""
 
+#. placeholders: {at}, {n}
+#: games/graveyard-shuffle/src/play.rs
+msgid "song {at} of {n}"
+msgstr ""
+
 #. placeholders: {short_name}, {tunes}
 #: games/graveyard-shuffle/src/play.rs
 msgid "{short_name}, {tunes}, not started."
@@ -33361,11 +33848,6 @@ msgstr ""
 #. placeholders: {dance}, {step_key}
 #: games/graveyard-shuffle/src/play.rs
 msgid "Waiting for {dance}, {step_key}"
-msgstr ""
-
-#. placeholders: {at}, {n}
-#: games/graveyard-shuffle/src/play.rs
-msgid "song {at} of {n}"
 msgstr ""
 
 #. one sentence of a longer line
@@ -33560,14 +34042,11 @@ msgid ""
 msgstr ""
 
 #: games/graveyard-shuffle/src/public.rs
-msgid ""
-"The Halloween dance is on. The graveyard goes quiet after 1 November."
+msgid "The Halloween dance is on until November 1."
 msgstr ""
 
 #: games/graveyard-shuffle/src/public.rs
-msgid ""
-"The graveyard dances until the night after Halloween, then it closes for "
-"the year."
+msgid "The graveyard dances until the night after Halloween."
 msgstr ""
 
 #: games/graveyard-shuffle/src/public.rs
@@ -36407,10 +36886,6 @@ msgstr ""
 #. placeholders: {best_word}, {year}, {best}
 #: games/harvest-feast/src/results.rs
 msgid "Your {best_word} for {year} is {best}."
-msgstr ""
-
-#: games/harvest-feast/src/results.rs games/liberty-lights/src/rules.rs games/slow-kettle/src/guests.rs
-msgid "perfect"
 msgstr ""
 
 #: games/harvest-feast/src/results.rs
@@ -46630,10 +47105,6 @@ msgid "Left and Right arrows: turn the canoe."
 msgstr ""
 
 #: games/lantern-lake/help.md
-msgid "Tap to turn a little, or hold to keep turning."
-msgstr ""
-
-#: games/lantern-lake/help.md
 msgid "Up arrow: paddle one stroke, or hold to keep paddling."
 msgstr ""
 
@@ -47930,9 +48401,80 @@ msgstr ""
 msgid "swipe left or right and hold"
 msgstr ""
 
+#. placeholders: {touch_hold_name}, {touch_hold_name2}
+#: games/lantern-lake/src/screens.rs
+msgid "{touch_hold_name} or {touch_hold_name2}"
+msgstr ""
+
 #. placeholders: {control_name}, {control_name2}
 #: games/lantern-lake/src/screens.rs
 msgid "hold {control_name} or {control_name2}"
+msgstr ""
+
+#. placeholders: {sentence_start}
+#: games/lantern-lake/src/screens.rs
+msgid "{sentence_start} to turn the canoe."
+msgstr ""
+
+#: games/lantern-lake/src/screens.rs games/lantern-lake/help.md
+msgid "Tap to turn a little, or hold to keep turning."
+msgstr ""
+
+#: games/lantern-lake/src/screens.rs
+msgid "Flick to turn a little, or swipe and hold to keep turning."
+msgstr ""
+
+#. placeholders: {left}, {right}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{left} and {right} turn the canoe."
+msgstr ""
+
+#. placeholders: {left}, {right}, {amount}
+#: games/lantern-lake/src/screens.rs
+msgid "{left} and {right} turn the canoe. {amount}"
+msgstr ""
+
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "Hold it to keep moving."
+msgstr ""
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} paddles straight ahead."
+msgstr ""
+
+#. placeholders: {paddle}
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} paddles straight ahead. Hold it to keep moving."
+msgstr ""
+
+#. placeholders: {paddle}
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} to paddle straight ahead."
+msgstr ""
+
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "Repeat the stroke to keep moving."
+msgstr ""
+
+#. placeholders: {paddle}
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} paddles straight ahead. Repeat the stroke to keep moving."
+msgstr ""
+
+#. placeholders: {hold}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{hold} to keep moving."
+msgstr ""
+
+#. placeholders: {paddle}, {hold}
+#: games/lantern-lake/src/screens.rs
+msgid "{paddle} paddles straight ahead. {hold} to keep moving."
 msgstr ""
 
 #. one sentence of a longer line
@@ -47940,71 +48482,50 @@ msgstr ""
 msgid "On the lake."
 msgstr ""
 
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {sentence_start7}, {sentence_start8}, {keys_or_touch3}
+#. placeholders: {turn}, {paddle}, {sentence_start}, {sentence_start2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {keys_or_touch}
 #: games/lantern-lake/src/screens.rs
 msgid ""
-"On the lake. {sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down. {sentence_start4} looks around and rings every "
-"lantern once. {sentence_start5} heads home and ends the night. "
-"{sentence_start6} says your lanterns and where the nearest one is. "
-"{sentence_start7} repeats the last thing said. {sentence_start8} says which "
-"way to turn. {keys_or_touch3}"
+"On the lake. {turn} {paddle} {sentence_start} back-paddles to slow down. "
+"{sentence_start2} looks around and rings every lantern once. "
+"{sentence_start3} heads home and ends the night. {sentence_start4} says "
+"your lanterns and where the nearest one is. {sentence_start5} repeats the "
+"last thing said. {sentence_start6} says which way to turn. {keys_or_touch}"
+msgstr ""
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{sentence_start2} looks around and rings every lantern once."
+msgstr ""
+
+#. placeholders: {sentence_start3}
+#. one sentence of a longer line
+#: games/lantern-lake/src/screens.rs
+msgid "{sentence_start3} heads home and ends the night."
 msgstr ""
 
 #. placeholders: {sentence_start4}
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
-msgid "{sentence_start4} looks around and rings every lantern once."
+msgid "{sentence_start4} says your lanterns and where the nearest one is."
 msgstr ""
 
 #. placeholders: {sentence_start5}
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
-msgid "{sentence_start5} heads home and ends the night."
+msgid "{sentence_start5} repeats the last thing said."
 msgstr ""
 
 #. placeholders: {sentence_start6}
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
-msgid "{sentence_start6} says your lanterns and where the nearest one is."
+msgid "{sentence_start6} says which way to turn."
 msgstr ""
 
-#. placeholders: {sentence_start7}
+#. placeholders: {turn}, {paddle}, {sentence_start}
 #. one sentence of a longer line
 #: games/lantern-lake/src/screens.rs
-msgid "{sentence_start7} repeats the last thing said."
-msgstr ""
-
-#. placeholders: {sentence_start8}
-#. one sentence of a longer line
-#: games/lantern-lake/src/screens.rs
-msgid "{sentence_start8} says which way to turn."
-msgstr ""
-
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}
-#. one sentence of a longer line
-#: games/lantern-lake/src/screens.rs
-msgid ""
-"{sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down."
-msgstr ""
-
-#: games/lantern-lake/src/screens.rs
-msgid "press briefly for a little, hold to keep turning."
-msgstr ""
-
-#: games/lantern-lake/src/screens.rs
-msgid "flick for a little, swipe and hold to keep turning."
-msgstr ""
-
-#: games/lantern-lake/src/screens.rs
-msgid "hold it to keep paddling."
-msgstr ""
-
-#: games/lantern-lake/src/screens.rs
-msgid "swipe up and hold to keep paddling."
+msgid "{turn} {paddle} {sentence_start} back-paddles to slow down."
 msgstr ""
 
 #: games/lantern-lake/src/screens.rs
@@ -48274,31 +48795,21 @@ msgstr ""
 msgid "Paddle to the first lantern's bell."
 msgstr ""
 
-#. placeholders: {keys_or_touch}, {d}
+#. placeholders: {d}
 #. one sentence of a longer line
 #: games/lantern-lake/src/tutorial.rs
-msgid "{keys_or_touch}, and use {d} to slow down."
+msgid "Use {d} to slow down."
 msgstr ""
 
-#. placeholders: {sentence_start}
+#. placeholders: {paddle}, {d}
 #. one sentence of a longer line
 #: games/lantern-lake/src/tutorial.rs
-msgid "{sentence_start} paddles straight ahead."
+msgid "{paddle} Use {d} to slow down."
 msgstr ""
 
-#. placeholders: {sentence_start}, {keys_or_touch}, {d}
+#. placeholders: {paddle}, {d}
 #: games/lantern-lake/src/tutorial.rs
-msgid ""
-"{sentence_start} paddles straight ahead. {keys_or_touch}, and use {d} to "
-"slow down. Paddle to the first lantern's bell."
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "Hold it to keep moving"
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "Swipe up and hold to keep moving"
+msgid "{paddle} Use {d} to slow down. Paddle to the first lantern's bell."
 msgstr ""
 
 #. one sentence of a longer line
@@ -48311,25 +48822,17 @@ msgstr ""
 msgid "Turn until it is straight ahead, and paddle to it."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #. one sentence of a longer line
 #: games/lantern-lake/src/tutorial.rs
-msgid "{sentence_start} and {r} turn the canoe: {keys_or_touch}."
+msgid "{turn} The next lantern is to your right."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #: games/lantern-lake/src/tutorial.rs
 msgid ""
-"{sentence_start} and {r} turn the canoe: {keys_or_touch}. The next lantern "
-"is to your right. Turn until it is straight ahead, and paddle to it."
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "tap to turn a little, or hold to keep turning"
-msgstr ""
-
-#: games/lantern-lake/src/tutorial.rs
-msgid "flick to turn a little, or swipe and hold to keep turning"
+"{turn} The next lantern is to your right. Turn until it is straight ahead, "
+"and paddle to it."
 msgstr ""
 
 #: games/lantern-lake/src/tutorial.rs
@@ -54302,14 +54805,14 @@ msgstr ""
 
 #: games/liberty-lights/help.md
 msgid ""
-"Weekly, the five-show gauntlet: five shows in a row, each larger than the "
+"Weekly, the five-show gauntlet: five shows in a row, each harder than the "
 "last, under the week's twist. Scoring under 60 percent ends the gauntlet, "
 "though your points still count."
 msgstr ""
 
 #: games/liberty-lights/help.md
 msgid ""
-"Weekly, the five-show gauntlet: five shows in a row, each larger than the "
+"Weekly, the five-show gauntlet: five shows in a row, each harder than the "
 "last, under the week's twist."
 msgstr ""
 
@@ -54512,8 +55015,8 @@ msgstr ""
 
 #: games/liberty-lights/help.md
 msgid ""
-"The opening salute: six booms alternating left and right, then two in the "
-"center, the same tradition every year."
+"The opening salute: six booms, four alternating left and right and then two "
+"in the center, the same tradition every year."
 msgstr ""
 
 #: games/liberty-lights/help.md
@@ -59033,6 +59536,11 @@ msgstr ""
 msgid "Swipe left or right and hold to paddle."
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+#: games/little-rapids/src/run.rs
+msgid "{sentence_start} or {hr} to paddle."
+msgstr ""
+
 #. placeholders: {sentence_start}, {r}
 #: games/little-rapids/src/run.rs
 msgid "{sentence_start} and {r} paddle."
@@ -59042,6 +59550,25 @@ msgstr ""
 msgid ""
 "Swipe left or right and hold to paddle across the stream, and flick left or "
 "right for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}, {spoken2}
+#: games/little-rapids/src/run.rs
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} or "
+"{spoken2} for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}
+#: games/little-rapids/src/run.rs
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} for one "
+"hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/little-rapids/src/run.rs games/little-rapids/src/tutorial.rs
+msgid "{sentence_start} or {hr} to paddle across the stream."
 msgstr ""
 
 #. placeholders: {left}, {right}
@@ -75170,10 +75697,6 @@ msgstr ""
 msgid "day {day}, {plants} plants, {harvests} harvests"
 msgstr ""
 
-#: games/rooftop-garden/src/public.rs games/rooftop-garden/src/screens.rs
-msgid "harmony"
-msgstr ""
-
 #. placeholders: {h}
 #: games/rooftop-garden/src/public.rs
 msgid ", fullest harmony {h} parts"
@@ -80848,10 +81371,6 @@ msgid ""
 msgstr ""
 
 #: games/signal-box/help.md
-msgid "These are the default gestures."
-msgstr ""
-
-#: games/signal-box/help.md
 msgid ""
 "If you change your keys in Settings, the game's instructions follow your "
 "keys when a keyboard is connected."
@@ -83404,7 +83923,7 @@ msgstr ""
 msgid "pleasant"
 msgstr ""
 
-#: games/slow-kettle/src/guests.rs games/tide-pools/src/menus.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/slow-kettle/src/guests.rs games/tide-pools/src/menus.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "kind"
 msgstr ""
 
@@ -86870,6 +87389,11 @@ msgstr ""
 msgid "Swipe and hold left or right"
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+#: games/snowfall-skate/src/play.rs
+msgid "{sentence_start} or {hr}"
+msgstr ""
+
 #. placeholders: {key}, {key2}
 #: games/snowfall-skate/src/play.rs
 msgid "Hold {key} or {key2}"
@@ -87117,7 +87641,7 @@ msgstr ""
 msgid "{sentence_start} and {key} lean."
 msgstr ""
 
-#: games/snowfall-skate/src/play.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/snowfall-skate/src/play.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "away"
 msgstr ""
 
@@ -88214,6 +88738,11 @@ msgstr ""
 msgid ""
 "Swipe and hold left or right to lean across the five lanes. A flick moves "
 "you one lane."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/snowfall-skate/src/tutorial.rs
+msgid "{sentence_start} or {hr} to lean across the five lanes."
 msgstr ""
 
 #. placeholders: {l}, {r}
@@ -91987,16 +92516,15 @@ msgstr ""
 msgid "A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-#. one sentence of a longer line
-#: games/sonar-dive/src/screens.rs
-msgid "{sentence_start} or {spoken} to turn."
-msgstr ""
-
-#. placeholders: {sentence_start}, {spoken}
+#. placeholders: {sentence_start}, {hr}
 #: games/sonar-dive/src/screens.rs
 msgid ""
-"{sentence_start} or {spoken} to turn. A flick turns one hour of the clock."
+"{sentence_start} or {hr} to turn. A flick turns one hour of the clock."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/sonar-dive/src/screens.rs
+msgid "{sentence_start} or {hr} to turn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
@@ -97147,10 +97675,6 @@ msgstr ""
 msgid "Leaving from the pause menu does not count the rank."
 msgstr ""
 
-#: games/the-echo/src/progress.rs
-msgid "rank"
-msgstr ""
-
 #: games/the-echo/src/public.rs games/the-echo/src/tutorial.rs lang/names.txt
 msgid "The Echo"
 msgstr ""
@@ -100947,18 +101471,36 @@ msgstr ""
 
 #: games/tightrope/help.md
 msgid ""
-"The wire pauses whenever a line is still being spoken, holding your "
-"balance, the wind, and any pigeons still until speech finishes. Once a gust "
-"starts whooshing in, the wire keeps running through speech until the gust "
-"hits. Asking for a line over and over stops pausing after a while. This "
-"works at every pace and in every mode, and time spent listening still "
-"counts toward your crossing time and par bonus."
+"The wire pauses for lines that need you: the start of each wire, a gust, a "
+"pigeon, or a danger warning. It also pauses for what S, H and R report. "
+"Your balance, the wind, and any pigeons hold still until the line ends. "
+"Other lines, such as steps, crouching, shooing, wobbles and falls, play "
+"while the wire keeps moving. Once a gust starts whooshing in, the wire "
+"keeps running through speech until the gust hits. Asking for a line over "
+"and over stops pausing after a while. This works at every pace and in every "
+"mode, and time spent listening still counts toward your crossing time and "
+"par bonus."
 msgstr ""
 
 #: games/tightrope/help.md
 msgid ""
-"The wire pauses whenever a line is still being spoken, holding your "
-"balance, the wind, and any pigeons still until speech finishes."
+"The wire pauses for lines that need you: the start of each wire, a gust, a "
+"pigeon, or a danger warning."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid "It also pauses for what S, H and R report."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid ""
+"Your balance, the wind, and any pigeons hold still until the line ends."
+msgstr ""
+
+#: games/tightrope/help.md
+msgid ""
+"Other lines, such as steps, crouching, shooing, wobbles and falls, play "
+"while the wire keeps moving."
 msgstr ""
 
 #: games/tightrope/help.md
@@ -101193,17 +101735,14 @@ msgstr ""
 
 #: games/tightrope/help.md
 msgid ""
-"Each briefing reads the rule and when the next challenge arrives, and "
-"Escape backs out without starting. Every finished run counts toward your "
-"streak, even if you land in the net, while Leave the challenge on the pause "
-"menu does not. Afterward, the game reads your score, your best, and your "
-"streak."
+"Each briefing reads the rule, and Escape backs out without starting. Every "
+"finished run counts toward your streak, even if you land in the net, while "
+"Leave the challenge on the pause menu does not. Afterward, the game reads "
+"your score, your best, and your streak."
 msgstr ""
 
 #: games/tightrope/help.md
-msgid ""
-"Each briefing reads the rule and when the next challenge arrives, and "
-"Escape backs out without starting."
+msgid "Each briefing reads the rule, and Escape backs out without starting."
 msgstr ""
 
 #: games/tightrope/help.md
@@ -101598,10 +102137,6 @@ msgstr ""
 msgid ""
 "The tone that is your balance, at each lean in turn: it moves to the side "
 "you lean to and rises as you lean further."
-msgstr ""
-
-#: games/tightrope/src/progress.rs
-msgid "furthest"
 msgstr ""
 
 #: games/tightrope/src/progress.rs games/tightrope/src/rules.rs
@@ -104628,7 +105163,7 @@ msgstr ""
 msgid "call"
 msgstr ""
 
-#: games/winter-wonderland/src/count_run.rs hearken/crates/hearken-rooms/src/client.rs
+#: games/winter-wonderland/src/count_run.rs hearken/crates/hearken-rooms/src/client/actions.rs
 msgid "answer"
 msgstr ""
 
@@ -107535,6 +108070,22 @@ msgstr ""
 msgid "the right bumper is the second layer"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger tap stops speech"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger flick down pauses and goes back"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "a two-finger flick up reads help"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/bindings.rs
+msgid "this control needs a hold gesture"
+msgstr ""
+
 #: hearken/crates/hearken-app/src/bindings/names.rs
 msgid "keypad 0"
 msgstr ""
@@ -108467,6 +109018,15 @@ msgid ""
 "back."
 msgstr ""
 
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Touch gestures"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Up and Down pick a control, Enter then a gesture moves it, Escape goes back."
+msgstr ""
+
 #. placeholders: {label}, {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press the new key for {label}. Escape keeps {current}."
@@ -108479,6 +109039,12 @@ msgid ""
 "layer. Press {current} to keep it."
 msgstr ""
 
+#. placeholders: {label}, {current}
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Make the new gesture for {label}. A two-finger flick down keeps {current}."
+msgstr ""
+
 #. placeholders: {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press another, or keep {current} with Escape."
@@ -108487,6 +109053,11 @@ msgstr ""
 #. placeholders: {current}
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Press another, or press {current} to keep it."
+msgstr ""
+
+#. placeholders: {current}
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Make another, or keep {current} with a two-finger flick down."
 msgstr ""
 
 #. placeholders: {current}
@@ -108520,6 +109091,10 @@ msgid "Every controller button is back to its default."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Every touch gesture is back to its default."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "bindings"
 msgstr ""
 
@@ -108536,11 +109111,21 @@ msgid ""
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid ""
+"Enter, then make the gesture you want for this control. Escape keeps the "
+"one it has."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Reset every keyboard shortcut"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
 msgid "Reset every controller button"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/bindings.rs
+msgid "Reset every touch gesture"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/bindings.rs
@@ -110102,6 +110687,10 @@ msgstr ""
 msgid "Put keyboard keys on free controller buttons, sticks and triggers."
 msgstr ""
 
+#: hearken/crates/hearken-app/src/screens/settings.rs
+msgid "Move any control to another touch gesture."
+msgstr ""
+
 #. placeholders: {else}
 #: hearken/crates/hearken-app/src/screens/settings.rs
 msgid "Controller: {else}"
@@ -111405,82 +111994,6 @@ msgid "the relay gave a page on another site"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/client.rs
-msgid "context"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "handle"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "mode"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "seq"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "note"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "state"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "unknown-invite"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "No such invite."
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "friend"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "place"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "show"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "heard"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "rooms"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "type"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "inputs"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "Nothing to send."
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "text"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "tag"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
-msgid "leave"
-msgstr ""
-
-#: hearken/crates/hearken-rooms/src/client.rs
 msgid "more"
 msgstr ""
 
@@ -111521,6 +112034,82 @@ msgstr ""
 
 #: hearken/crates/hearken-rooms/src/client.rs
 msgid "built without the http feature"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "context"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "handle"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "mode"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "seq"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "note"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "state"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "unknown-invite"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "No such invite."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "friend"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "place"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "show"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "heard"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "rooms"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "type"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "inputs"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "Nothing to send."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "text"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "tag"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/client/actions.rs
+msgid "leave"
 msgstr ""
 
 #: hearken/crates/hearken-rooms/src/error.rs
@@ -111848,194 +112437,6 @@ msgstr ""
 msgid "hearken-update-journal 2"
 msgstr ""
 
-#. placeholders: {dst}, {log}, {pid}, {pid}, {dst}, {exe}, {staging}, {journal}, {dst}, {journal}, {src}, {dst}, {exe}, {src}, {exe}, {dst}, {exe}, {dst}, {exe}, {dst}, {exe}, {dst}, {journal}, {dst}, {dst}, {exe}, {staging}, {dst}, {exe}, {backup}, {dst}, {dst}, {dst}, {exe}
-#: hearken/crates/hearken-update/src/apply.rs
-msgid ""
-"@echo off\n"
-"rem Waits for the game to close and copies the update over its folder. The\n"
-"rem game already backed up each file the update replaces. saves is never\n"
-"rem touched. Until the copy is done, a journal in the game's folder names\n"
-"rem the backup, and the game puts it back when it next starts. The program\n"
-"rem is copied last, beside itself, and renamed into place. Each step goes\n"
-"rem to a log in the game's folder, which the game reads when it next "
-"starts.\n"
-"set log=\"{dst}\\{log}\"\n"
-">>%log% echo %date% %time% waiting for the game to close\n"
-"set tries=0\n"
-":wait\n"
-"tasklist /FI \"PID eq {pid}\" 2>NUL | find \"{pid}\" >NUL\n"
-"if errorlevel 1 goto closed\n"
-"set /a tries+=1\n"
-"if %tries% GEQ 300 goto gaveup\n"
-"ping -n 2 127.0.0.1 >NUL\n"
-"goto wait\n"
-":gaveup\n"
-">>%log% echo %date% %time% the game did not close in five minutes, so "
-"nothing was changed\n"
-"goto done\n"
-":closed\n"
-"rem Windows can hold the program a moment after the game has gone, and\n"
-"rem antivirus may be reading it: wait until it can be written.\n"
-"set tries=0\n"
-":unlock\n"
-"2>NUL (>>\"{dst}\\{exe}\" call ) && goto unlocked\n"
-"set /a tries+=1\n"
-"if %tries% GEQ 60 goto unlocked\n"
-"ping -n 2 127.0.0.1 >NUL\n"
-"goto unlock\n"
-":unlocked\n"
-">>%log% echo %date% %time% the game closed; waited %tries% seconds for the "
-"program to be free\n"
-"copy /y \"{staging}\\{journal}\" \"{dst}\\{journal}\" >NUL || goto nojournal\n"
-"robocopy \"{src}\" \"{dst}\" /E /XD saves /XF \"{exe}\" /R:30 /W:2 /NP /NDL /NFL "
-"/NJH /LOG+:%log% >NUL\n"
-"set code=%errorlevel%\n"
-"if %code% GEQ 8 goto failed\n"
-"set tries=0\n"
-":program\n"
-"copy /y \"{src}\\{exe}\" \"{dst}\\{exe}.update-new\" >NUL && move /y "
-"\"{dst}\\{exe}.update-new\" \"{dst}\\{exe}\" >NUL && goto copied\n"
-"set /a tries+=1\n"
-"set code=program\n"
-"if %tries% GEQ 30 goto failed\n"
-"ping -n 3 127.0.0.1 >NUL\n"
-"goto program\n"
-":copied\n"
-"del \"{dst}\\{journal}\"\n"
-">>%log% echo %date% %time% the update is in\n"
-":start\n"
-"start \"\" /D \"{dst}\" \"{dst}\\{exe}\"\n"
-":done\n"
-"rem The script is in the staging folder: one line, so cmd never reads on.\n"
-"rmdir /s /q \"{staging}\" & exit /b\n"
-":nojournal\n"
-">>%log% echo %date% %time% writing the journal failed, so nothing was "
-"changed\n"
-"goto start\n"
-":failed\n"
-"rem The journal stays, and so does the backup: the game puts it back.\n"
-">>%log% echo %date% %time% copying the update failed, code %code%; putting "
-"the backup back\n"
-"del \"{dst}\\{exe}.update-new\" 2>NUL\n"
-"robocopy \"{backup}\" \"{dst}\" /E /XD saves /R:30 /W:2 /NP /NDL /NFL /NJH "
-"/LOG+:%log% >NUL\n"
-"start \"\" /D \"{dst}\" \"{dst}\\{exe}\"\n"
-"exit /b"
-msgstr ""
-
-#. placeholders: {dst}, {log}, {pid}, {staging}, {src}, {src}, {journal}, {backup}, {staging}, {journal}, {dst}, {journal}, {src}, {src}, {src}, {exe}, {dst}, {src}, {exe}, {dst}, {exe}, {dst}, {exe}, {dst}, {exe}, {dst}, {journal}, {dst}, {exe}, {dst}, {dst}, {exe}, {staging}
-#: hearken/crates/hearken-update/src/apply.rs
-msgid ""
-"#!/bin/sh\n"
-"# Waits for the game to close and copies the update over its folder. The\n"
-"# game already backed up each file the update replaces. saves is never "
-"touched. Until the copy is done, a journal\n"
-"# in the game's folder names the copy, and the game puts it back when it\n"
-"# next starts, even if this script was stopped part-way. The program is\n"
-"# copied last, beside itself, and renamed into place. Each step goes to a\n"
-"# log in the game's folder, which the game reads when it next starts.\n"
-"log=\"{dst}/{log}\"\n"
-"note() { echo \"$(date) $*\" >>\"$log\" 2>/dev/null; }\n"
-"note waiting for the game to close\n"
-"tries=0\n"
-"while kill -0 {pid} 2>/dev/null; do\n"
-"  tries=$((tries + 1))\n"
-"  if [ \"$tries\" -ge 300 ]; then\n"
-"    note the game did not close in five minutes, so nothing was changed\n"
-"    rm -rf \"{staging}\"; exit 1\n"
-"  fi\n"
-"  sleep 1\n"
-"done\n"
-"note the game closed\n"
-"rm -rf \"{src}/saves\" \"{src}/{journal}\"\n"
-"backup=\"{backup}\"\n"
-"ok=1\n"
-"keep=0\n"
-"[ -d \"$backup\" ] || { ok=0; note the backup is missing, so nothing was "
-"changed; }\n"
-"if [ \"$ok\" = 1 ]; then\n"
-"  cp \"{staging}/{journal}\" \"{dst}/{journal}\" || { ok=0; note writing the "
-"journal failed, so nothing was changed; }\n"
-"fi\n"
-"if [ \"$ok\" = 1 ]; then\n"
-"  copied=1\n"
-"  for entry in \"{src}\"/* \"{src}\"/.[!.]* \"{src}\"/..?*; do\n"
-"    [ -e \"$entry\" ] || [ -L \"$entry\" ] || continue\n"
-"    [ \"${entry##*/}\" = \"{exe}\" ] && continue\n"
-"    cp -a \"$entry\" \"{dst}/\" 2>>\"$log\" || { copied=0; note copying "
-"\"${entry##*/}\" failed; break; }\n"
-"  done\n"
-"  if [ \"$copied\" = 1 ] && cp -a \"{src}/{exe}\" \"{dst}/{exe}.update-new\" "
-"2>>\"$log\" \\\n"
-"    && mv -f \"{dst}/{exe}.update-new\" \"{dst}/{exe}\" 2>>\"$log\"; then\n"
-"    rm -f \"{dst}/{journal}\"\n"
-"    note the update is in\n"
-"  else\n"
-"    # The journal stays, and so does the backup: the game puts it back.\n"
-"    note copying the update failed, putting the backup back\n"
-"    rm -f \"{dst}/{exe}.update-new\"\n"
-"    cp -a \"$backup/.\" \"{dst}/\" 2>>\"$log\"\n"
-"    keep=1\n"
-"  fi\n"
-"fi\n"
-"cd \"{dst}\" && \"./{exe}\" >/dev/null 2>&1 &\n"
-"[ \"$keep\" = 1 ] || rm -rf \"{staging}\""
-msgstr ""
-
-#. placeholders: {pid}, {staging}, {dst}, {dst}, {dst}, {src}, {dst}, {src}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {staging}, {dst}
-#: hearken/crates/hearken-update/src/apply.rs
-msgid ""
-"#!/bin/sh\n"
-"# Swaps the whole app. Saves live in Application Support, never inside it.\n"
-"# The new app is copied in beside the old one first, so a copy that fails\n"
-"# or is stopped part-way leaves the old app as it was. Then two renames\n"
-"# swap them.\n"
-"tries=0\n"
-"while kill -0 {pid} 2>/dev/null; do\n"
-"  tries=$((tries + 1))\n"
-"  if [ \"$tries\" -ge 300 ]; then rm -rf \"{staging}\"; exit 1; fi\n"
-"  sleep 1\n"
-"done\n"
-"if [ -e \"{dst}\" ]; then\n"
-"  rm -rf \"{dst}.update-new\" \"{dst}.old\"\n"
-"  if mv \"{src}\" \"{dst}.update-new\" 2>/dev/null || ditto \"{src}\" "
-"\"{dst}.update-new\"; then\n"
-"    if mv \"{dst}\" \"{dst}.old\"; then\n"
-"      if mv \"{dst}.update-new\" \"{dst}\"; then\n"
-"        rm -rf \"{dst}.old\"\n"
-"      else\n"
-"        mv \"{dst}.old\" \"{dst}\"\n"
-"      fi\n"
-"    fi\n"
-"  fi\n"
-"  rm -rf \"{dst}.update-new\"\n"
-"fi\n"
-"rm -rf \"{staging}\"\n"
-"open \"{dst}\""
-msgstr ""
-
-#. placeholders: {pid}, {staging}, {src}, {dst}, {dst}, {dst}, {dst}, {dst}, {dst}, {staging}, {dst}
-#: hearken/crates/hearken-update/src/apply.rs
-msgid ""
-"#!/bin/sh\n"
-"# Swaps the AppImage file itself; the mount it runs from is read-only and\n"
-"# never touched. The new file is copied in beside the old one first, so the\n"
-"# rename that replaces it is one step.\n"
-"tries=0\n"
-"while kill -0 {pid} 2>/dev/null; do\n"
-"  tries=$((tries + 1))\n"
-"  if [ \"$tries\" -ge 300 ]; then rm -rf \"{staging}\"; exit 1; fi\n"
-"  sleep 1\n"
-"done\n"
-"if cp \"{src}\" \"{dst}.update-new\" && chmod +x \"{dst}.update-new\"; then\n"
-"  mv -f \"{dst}.update-new\" \"{dst}\" || rm -f \"{dst}.update-new\"\n"
-"else\n"
-"  rm -f \"{dst}.update-new\"\n"
-"fi\n"
-"rm -rf \"{staging}\"\n"
-"\"{dst}\" >/dev/null 2>&1 &"
-msgstr ""
-
 #: hearken/crates/hearken-update/src/apply.rs
 msgid "this update cannot be installed over this copy by itself"
 msgstr ""
@@ -112327,6 +112728,14 @@ msgstr ""
 #: hearken/crates/hearken-update/src/index.rs
 msgid ""
 "the zip starts part-way into its file, which the index does not describe"
+msgstr ""
+
+#: hearken/crates/hearken-update/src/index.rs
+msgid "missing file offset in zip"
+msgstr ""
+
+#: hearken/crates/hearken-update/src/index.rs
+msgid "file range overflows in zip"
 msgstr ""
 
 #: hearken/crates/hearken-update/src/install.rs

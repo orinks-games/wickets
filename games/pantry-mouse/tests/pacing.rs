@@ -519,3 +519,24 @@ fn arrows_in_the_gap_between_pantries_do_not_stretch_it() {
     }
     assert_eq!(s.borrow().run.pantry, 2);
 }
+
+#[test]
+fn arrows_while_frozen_do_not_stretch_the_freeze() {
+    let (mut h, s) = open(Mode::Pantry, Pace::Normal);
+    s.borrow_mut().run.cats.clear();
+    first_step(&mut h, &s);
+    h.press(Key::Tab);
+    quiet(&mut h);
+    assert!(s.borrow().run.frozen_ms() > 0);
+    // An arrow every frame, the voice never quiet: each says "Frozen, 3
+    // seconds left." The freeze still ends in about its own length.
+    let freeze = pantry_mouse::rules::FREEZE_MS as f64 / 1000.0;
+    let mut t = 0.0;
+    while s.borrow().run.frozen_ms() > 0 {
+        assert!(t < freeze + 1.0, "the freeze stretched past {t} seconds");
+        h.press(Key::Left);
+        h.send(InputEvent::key_up(Key::Left));
+        h.frame(0.1);
+        t += 0.1;
+    }
+}

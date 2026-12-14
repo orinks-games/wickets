@@ -34,8 +34,17 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<SkateScreen>) -> Lesson {
     );
     let touch = ctx.uses_touch();
     let lean = if touch {
-        "Swipe and hold left or right to lean across the five lanes. A flick moves you one lane."
-            .to_string()
+        if parlor_core::actions::default_touch_lr(ctx) {
+            "Swipe and hold left or right to lean across the five lanes. A flick moves you one lane."
+                .to_string()
+        } else {
+            let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
+            let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
+            format!(
+                "{} or {hr} to lean across the five lanes.",
+                sentence_start(&hl)
+            )
+        }
     } else {
         format!("Hold {l} or {r} to lean across the five lanes.")
     };

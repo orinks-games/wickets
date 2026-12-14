@@ -69,6 +69,7 @@ pub const INFO: GameInfo = GameInfo {
         ],
         seasons: &[],
     },
+    headphones: true,
 };
 
 /// The game's event on `date`: a meteor shower on its peak nights and

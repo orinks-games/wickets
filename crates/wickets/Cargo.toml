@@ -124,10 +124,15 @@ wickets-slot-i = { path = "../../extras/slot-i" }
 [target.'cfg(not(any(target_os = "ios", target_os = "android")))'.dependencies]
 hearken = { workspace = true, features = ["discord"] }
 
+# `game-center`: Apple Game Center (GameKit) on iPhone and iPad.
+[target.'cfg(target_os = "ios")'.dependencies]
+hearken = { workspace = true, features = ["game-center"] }
+
 # The iPhone and iPad app (docs/ios.md) takes its name and bundle ID from
 # the table above.
 [package.metadata.hearken.ios]
 icon = "crates/wickets/ios/icon.png"
+game-center = true
 
 [build-dependencies]
 wickets-content = { path = "../wickets-content" }
