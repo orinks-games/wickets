@@ -110881,7 +110881,20 @@ msgid ""
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/text_entry.rs
+msgid ""
+"Use the text editing rotor to move the cursor. Return confirms. A "
+"two-finger scrub cancels."
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/text_entry.rs
 msgid "Empty."
+msgstr ""
+
+#. placeholders: {NATIVE_INSTRUCTIONS}
+#: hearken/crates/hearken-app/src/screens/text_entry.rs
+msgid ""
+"{NATIVE_INSTRUCTIONS} In an empty field, choose a ready line in the Actions "
+"rotor."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/text_entry.rs

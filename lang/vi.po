@@ -92090,8 +92090,19 @@ msgstr ""
 "Gõ, rồi bấm Enter. Left và Right xem lại những gì đã gõ, Home và End nhảy "
 "tới đầu hoặc cuối, và Up đọc toàn bộ. Escape hủy."
 
+msgid ""
+"Use the text editing rotor to move the cursor. Return confirms. A "
+"two-finger scrub cancels."
+msgstr ""
+
 msgid "Empty."
 msgstr "Trống."
+
+#. placeholders: {NATIVE_INSTRUCTIONS}
+msgid ""
+"{NATIVE_INSTRUCTIONS} In an empty field, choose a ready line in the Actions "
+"rotor."
+msgstr ""
 
 msgid "The field is full."
 msgstr "Ô nhập đã đầy."
