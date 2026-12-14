@@ -24,6 +24,7 @@ The signature is not checked here (the game checks that).
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -39,7 +40,33 @@ MANIFEST = re.compile(
 )
 
 
-def check_dir(folder: Path, channel: str, label: str = "") -> list[str]:
+def check_sound_packs(folder: Path, signed: dict) -> str | None:
+    """Fail the ZIP build if a single audio file would defeat partial updates."""
+    if not str(signed.get("archive", "")).endswith(".zip"):
+        return None
+    ref = signed.get("index") or {}
+    indexes = list(folder.glob("*.index.json"))
+    if len(indexes) != 1 or indexes[0].name != ref.get("file"):
+        return "expected the ZIP index named in the manifest"
+    data = indexes[0].read_bytes()
+    if len(data) != ref.get("size") or hashlib.sha256(data).hexdigest() != ref.get("sha256"):
+        return "the ZIP index differs from the manifest"
+    try:
+        entries = json.loads(data)["entries"]
+        paths = {e["path"] for e in entries}
+    except (ValueError, KeyError, TypeError):
+        return "cannot read the ZIP index"
+    catalogs = [p for p in paths if p.endswith("/sounds.pak")]
+    if len(catalogs) != 1:
+        return "expected one sound catalog"
+    prefix = catalogs[0].removesuffix("sounds.pak") + "sound-packs/"
+    packs = [p for p in paths if re.fullmatch(re.escape(prefix) + r"[0-9a-f]{32}\.pak", p)]
+    if len(packs) < 2:
+        return "expected separate sound packs beside the catalog"
+    return None
+
+
+def check_dir(folder: Path, channel: str, label: str = "", *, sound_packs: bool = False) -> list[str]:
     """Every manifest in `folder` that is not for `channel` and `label`."""
     problems: list[str] = []
     found = 0
@@ -67,6 +94,8 @@ def check_dir(folder: Path, channel: str, label: str = "") -> list[str]:
         if built is not None and built != channel:
             problems.append(f"{path}: its package was built for {built}, not {channel}")
         archive = str(signed.get("archive", ""))
+        if sound_packs and (error := check_sound_packs(folder, signed)):
+            problems.append(f"{path}: {error}")
         stem = re.sub(r"\.(zip|tar\.gz)$", "", archive)
         if label and not stem.endswith(f"-{label}"):
             problems.append(f"{path}: its package {archive!r} does not carry the label {label}")
@@ -105,6 +134,7 @@ def main(argv: list[str]) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--channel")
     parser.add_argument("--label", default="")
+    parser.add_argument("--sound-packs", action="store_true", help="require reusable audio in ZIPs")
     parser.add_argument("--workflow", action="store_true")
     parser.add_argument("paths", nargs="*", type=Path)
     args = parser.parse_args(argv)
@@ -112,7 +142,7 @@ def main(argv: list[str]) -> int:
         files = args.paths or [WORKFLOW]
         problems = [f"{f}: {p}" for f in files for p in check_workflow(f.read_text(encoding="utf-8"))]
     elif args.channel and args.paths:
-        problems = [p for d in args.paths for p in check_dir(d, args.channel, args.label)]
+        problems = [p for d in args.paths for p in check_dir(d, args.channel, args.label, sound_packs=args.sound_packs)]
     else:
         parser.error("give --channel and folders, or --workflow")
     for p in problems:
