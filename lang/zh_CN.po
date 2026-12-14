@@ -89015,8 +89015,19 @@ msgid ""
 "End jump to the start or end, and Up reads it all. Escape cancels."
 msgstr "输入后按Enter。Left和Right查看你输入的内容，Home和End跳到开头或结尾，Up读出全部。Escape取消。"
 
+msgid ""
+"Use the text editing rotor to move the cursor. Return confirms. A "
+"two-finger scrub cancels."
+msgstr ""
+
 msgid "Empty."
 msgstr "空。"
+
+#. placeholders: {NATIVE_INSTRUCTIONS}
+msgid ""
+"{NATIVE_INSTRUCTIONS} In an empty field, choose a ready line in the Actions "
+"rotor."
+msgstr ""
 
 msgid "The field is full."
 msgstr "输入框已满。"

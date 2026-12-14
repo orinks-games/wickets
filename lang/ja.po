@@ -89315,8 +89315,19 @@ msgstr ""
 "入力してからEnterを押します。LeftとRightで入力した内容を確認し、HomeとEndで最初か最後へ飛び、Upで全部を読みます。Escapeでキ"
 "ャンセルします。"
 
+msgid ""
+"Use the text editing rotor to move the cursor. Return confirms. A "
+"two-finger scrub cancels."
+msgstr ""
+
 msgid "Empty."
 msgstr "空です。"
+
+#. placeholders: {NATIVE_INSTRUCTIONS}
+msgid ""
+"{NATIVE_INSTRUCTIONS} In an empty field, choose a ready line in the Actions "
+"rotor."
+msgstr ""
 
 msgid "The field is full."
 msgstr "入力欄がいっぱいです。"

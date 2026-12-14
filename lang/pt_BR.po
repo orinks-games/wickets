@@ -92913,8 +92913,19 @@ msgstr ""
 "Digite e aperte Enter. Left e Right revisam o que você digitou, Home e End "
 "pulam para o começo ou o fim, e Up lê tudo. Escape cancela."
 
+msgid ""
+"Use the text editing rotor to move the cursor. Return confirms. A "
+"two-finger scrub cancels."
+msgstr ""
+
 msgid "Empty."
 msgstr "Vazio."
+
+#. placeholders: {NATIVE_INSTRUCTIONS}
+msgid ""
+"{NATIVE_INSTRUCTIONS} In an empty field, choose a ready line in the Actions "
+"rotor."
+msgstr ""
 
 msgid "The field is full."
 msgstr "O campo está cheio."

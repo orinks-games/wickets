@@ -92579,8 +92579,19 @@ msgstr ""
 "Наберите текст и нажмите Enter. Left и Right просматривают набранное, Home "
 "и End переходят в начало или конец, а Up читает всё. Escape отменяет."
 
+msgid ""
+"Use the text editing rotor to move the cursor. Return confirms. A "
+"two-finger scrub cancels."
+msgstr ""
+
 msgid "Empty."
 msgstr "Пусто."
+
+#. placeholders: {NATIVE_INSTRUCTIONS}
+msgid ""
+"{NATIVE_INSTRUCTIONS} In an empty field, choose a ready line in the Actions "
+"rotor."
+msgstr ""
 
 msgid "The field is full."
 msgstr "Поле заполнено."
