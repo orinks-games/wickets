@@ -37,7 +37,15 @@ pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
         status: ctx.control_name(ParlorAction::Status),
         hint: ctx.control_name(ParlorAction::Hint),
         turn_around: if ctx.uses_touch() {
-            "swipe left or right and hold".to_string()
+            if parlor_core::actions::default_touch_lr(ctx) {
+                "swipe left or right and hold".to_string()
+            } else {
+                format!(
+                    "{} or {}",
+                    parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left),
+                    parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right),
+                )
+            }
         } else {
             format!(
                 "hold {} or {}",

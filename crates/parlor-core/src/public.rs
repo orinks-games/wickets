@@ -5,7 +5,7 @@
 // runs on the same [`Parlor`] game type, so one window, one settings file
 // and one set of rebindable controls serve the whole collection.
 
-mod actions;
+pub mod actions;
 pub mod almanac;
 pub mod band;
 pub mod briefing;

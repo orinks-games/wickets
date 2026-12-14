@@ -275,7 +275,13 @@ impl SkateScreen {
     /// "Swipe and hold left or right", to start a sentence about leaning.
     fn hold_to_lean(ctx: &Ctx<Parlor>) -> String {
         if ctx.uses_touch() {
-            "Swipe and hold left or right".to_string()
+            if parlor_core::actions::default_touch_lr(ctx) {
+                "Swipe and hold left or right".to_string()
+            } else {
+                let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
+                let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
+                format!("{} or {hr}", sentence_start(&hl))
+            }
         } else {
             format!(
                 "Hold {} or {}",

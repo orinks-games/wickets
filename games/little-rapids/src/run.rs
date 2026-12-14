@@ -883,7 +883,12 @@ impl State<Parlor> for RunScreen {
 /// How to paddle, as a sentence: held keys, or a swipe and hold.
 fn paddle_line(ctx: &Ctx<Parlor>) -> String {
     if ctx.uses_touch() {
-        return "Swipe left or right and hold to paddle.".to_string();
+        if parlor_core::actions::default_touch_lr(ctx) {
+            return "Swipe left or right and hold to paddle.".to_string();
+        }
+        let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
+        let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
+        return format!("{} or {hr} to paddle.", sentence_start(&hl));
     }
     let l = ctx.control_name(ParlorAction::Left);
     let r = ctx.control_name(ParlorAction::Right);
@@ -896,7 +901,18 @@ pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
     let hint = ctx.control_name(ParlorAction::Hint);
     let repeat = ctx.control_name(ParlorAction::Repeat);
     let paddle = if ctx.uses_touch() {
-        "Swipe left or right and hold to paddle across the stream, and flick left or right for one hard stroke.".to_string()
+        if parlor_core::actions::default_touch_lr(ctx) {
+            "Swipe left or right and hold to paddle across the stream, and flick left or right for one hard stroke.".to_string()
+        } else {
+            let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
+            let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
+            let left = ctx.control_name(ParlorAction::Left);
+            let right = ctx.control_name(ParlorAction::Right);
+            format!(
+                "{} or {hr} to paddle across the stream, and {left} or {right} for one hard stroke.",
+                sentence_start(&hl)
+            )
+        }
     } else {
         let left = ctx.control_name(ParlorAction::Left);
         let right = ctx.control_name(ParlorAction::Right);
