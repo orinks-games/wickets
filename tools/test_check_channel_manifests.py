@@ -1,5 +1,6 @@
 """Tests for check_channel_manifests.py: python3 -m unittest discover -s tools."""
 
+import hashlib
 import json
 import sys
 import tempfile
@@ -29,6 +30,29 @@ class ReleaseFiles(unittest.TestCase):
 
     def tearDown(self):
         self.tmp.cleanup()
+
+    def test_grouped_audio_must_be_in_the_index_the_manifest_names(self):
+        signed = {"archive": "game.zip"}
+        self.assertIsNotNone(check.check_sound_packs(self.dir, signed))
+        index = self.dir / "game.index.json"
+
+        def check_files(paths):
+            data = json.dumps({"entries": [{"path": p} for p in paths]}).encode()
+            index.write_bytes(data)
+            signed["index"] = {
+                "file": index.name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+            }
+            return check.check_sound_packs(self.dir, signed)
+
+        for root in ("game/", "game/Example.app/Contents/Resources/"):
+            paths = [root + "sounds.pak"]
+            self.assertIsNotNone(check_files(paths))
+            paths += [root + "sound-packs/" + x * 32 + ".pak" for x in "ab"]
+            self.assertIsNone(check_files(paths))
+            self.assertIsNotNone(check_files(paths[1:]))
+        index.write_bytes(b"changed")
+        self.assertIsNotNone(check.check_sound_packs(self.dir, signed))
+        self.assertIsNone(check.check_sound_packs(self.dir, {"archive": "game.tar.gz"}))
 
     def test_each_channel_with_only_its_own_manifest_passes(self):
         for channel in ["stable", "beta", "alpha"]:

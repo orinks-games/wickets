@@ -129,6 +129,19 @@ gh release edit v1.4.0-alpha.1 --repo orinks-games/wickets --notes-file docs\rel
 To build packages for a channel without a release, run the Release workflow
 by hand from the Actions tab and pick the channel.
 
+## Sound downloads
+
+The Windows and Mac ZIPs contain a small encrypted `sounds.pak` catalog
+and a `sound-packs/` folder. The first update from a single pack downloads
+the audio once. Later updates can reuse unchanged packs. Editing one clip
+replaces its top-level sound folder's pack. Linux still downloads a full
+archive.
+
+Build the Hearken CLI at the revision in `Cargo.toml`, as the workflow
+does. The release check requires the signed ZIP index to list the catalog
+and its packs. Keep the existing seal key. A new key would change all
+the packs and prevent players from opening their sealed records.
+
 ## Patch releases
 
 Use a patch version, such as `1.9.1`, for corrections to text,
