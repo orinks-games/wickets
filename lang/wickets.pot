@@ -48405,6 +48405,11 @@ msgstr ""
 msgid "swipe left or right and hold"
 msgstr ""
 
+#. placeholders: {touch_hold_name}, {touch_hold_name2}
+#: games/lantern-lake/src/screens.rs
+msgid "{touch_hold_name} or {touch_hold_name2}"
+msgstr ""
+
 #. placeholders: {control_name}, {control_name2}
 #: games/lantern-lake/src/screens.rs
 msgid "hold {control_name} or {control_name2}"
@@ -59508,6 +59513,11 @@ msgstr ""
 msgid "Swipe left or right and hold to paddle."
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+#: games/little-rapids/src/run.rs
+msgid "{sentence_start} or {hr} to paddle."
+msgstr ""
+
 #. placeholders: {sentence_start}, {r}
 #: games/little-rapids/src/run.rs
 msgid "{sentence_start} and {r} paddle."
@@ -59517,6 +59527,25 @@ msgstr ""
 msgid ""
 "Swipe left or right and hold to paddle across the stream, and flick left or "
 "right for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}, {spoken2}
+#: games/little-rapids/src/run.rs
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} or "
+"{spoken2} for one hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}, {spoken}
+#: games/little-rapids/src/run.rs
+msgid ""
+"{sentence_start} or {hr} to paddle across the stream, and {spoken} for one "
+"hard stroke."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/little-rapids/src/run.rs games/little-rapids/src/tutorial.rs
+msgid "{sentence_start} or {hr} to paddle across the stream."
 msgstr ""
 
 #. placeholders: {left}, {right}
@@ -87337,6 +87366,11 @@ msgstr ""
 msgid "Swipe and hold left or right"
 msgstr ""
 
+#. placeholders: {sentence_start}, {hr}
+#: games/snowfall-skate/src/play.rs
+msgid "{sentence_start} or {hr}"
+msgstr ""
+
 #. placeholders: {key}, {key2}
 #: games/snowfall-skate/src/play.rs
 msgid "Hold {key} or {key2}"
@@ -88681,6 +88715,11 @@ msgstr ""
 msgid ""
 "Swipe and hold left or right to lean across the five lanes. A flick moves "
 "you one lane."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/snowfall-skate/src/tutorial.rs
+msgid "{sentence_start} or {hr} to lean across the five lanes."
 msgstr ""
 
 #. placeholders: {l}, {r}
@@ -92454,16 +92493,15 @@ msgstr ""
 msgid "A flick turns one hour of the clock."
 msgstr ""
 
-#. placeholders: {sentence_start}, {spoken}
-#. one sentence of a longer line
-#: games/sonar-dive/src/screens.rs
-msgid "{sentence_start} or {spoken} to turn."
-msgstr ""
-
-#. placeholders: {sentence_start}, {spoken}
+#. placeholders: {sentence_start}, {hr}
 #: games/sonar-dive/src/screens.rs
 msgid ""
-"{sentence_start} or {spoken} to turn. A flick turns one hour of the clock."
+"{sentence_start} or {hr} to turn. A flick turns one hour of the clock."
+msgstr ""
+
+#. placeholders: {sentence_start}, {hr}
+#: games/sonar-dive/src/screens.rs
+msgid "{sentence_start} or {hr} to turn."
 msgstr ""
 
 #. placeholders: {sentence_start}, {control_name}
