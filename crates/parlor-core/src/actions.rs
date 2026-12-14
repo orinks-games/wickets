@@ -146,9 +146,11 @@ pub fn touch_hold_name(ctx: &Ctx<Parlor>, action: ParlorAction) -> String {
     }
 }
 
-/// Whether Left and Right still have their default touch gestures (flick left
-/// and flick right).
+/// The short form of the steering instructions also promises both holds.
+/// A player may assign a hold without moving the flick in that direction.
 pub fn default_touch_lr(ctx: &Ctx<Parlor>) -> bool {
     ctx.bindings.gestures(ParlorAction::Left) == [Gesture::FLICK_LEFT]
         && ctx.bindings.gestures(ParlorAction::Right) == [Gesture::FLICK_RIGHT]
+        && ctx.bindings.gesture_action_for(Gesture::HOLD_LEFT) == Some(ParlorAction::Left)
+        && ctx.bindings.gesture_action_for(Gesture::HOLD_RIGHT) == Some(ParlorAction::Right)
 }

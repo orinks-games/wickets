@@ -39036,9 +39036,6 @@ msgstr ""
 msgid "Left and Right arrows: turn the canoe."
 msgstr "Strzałki Left i Right: obracanie kajaka."
 
-msgid "Tap to turn a little, or hold to keep turning."
-msgstr ""
-
 msgid "Up arrow: paddle one stroke, or hold to keep paddling."
 msgstr ""
 
@@ -40128,65 +40125,112 @@ msgstr ""
 msgid "hold {control_name} or {control_name2}"
 msgstr ""
 
+#. placeholders: {sentence_start}
+msgid "{sentence_start} to turn the canoe."
+msgstr "{sentence_start}, aby obrócić kajak."
+
+msgid "Tap to turn a little, or hold to keep turning."
+msgstr ""
+"Naciśnij krótko, by lekko skręcić, lub przytrzymaj, by skręcać dalej."
+
+msgid "Flick to turn a little, or swipe and hold to keep turning."
+msgstr ""
+"Muśnij, by lekko skręcić, lub przesuń palcem i przytrzymaj, by skręcać "
+"dalej."
+
+#. placeholders: {left}, {right}
+#. one sentence of a longer line
+msgid "{left} and {right} turn the canoe."
+msgstr "{left} i {right} obracają kajak."
+
+#. placeholders: {left}, {right}, {amount}
+msgid "{left} and {right} turn the canoe. {amount}"
+msgstr "{left} i {right} obracają kajak. {amount}"
+
+#. one sentence of a longer line
+msgid "Hold it to keep moving."
+msgstr "Przytrzymaj, by płynąć dalej."
+
+#. placeholders: {paddle}
+#. one sentence of a longer line
+msgid "{paddle} paddles straight ahead."
+msgstr "{paddle} pozwala wiosłować prosto."
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Hold it to keep moving."
+msgstr "{paddle} pozwala wiosłować prosto. Przytrzymaj, by płynąć dalej."
+
+#. placeholders: {paddle}
+msgid "{paddle} to paddle straight ahead."
+msgstr "{paddle}, aby wiosłować prosto."
+
+#. one sentence of a longer line
+msgid "Repeat the stroke to keep moving."
+msgstr "Powtórz ruch wiosłem, by płynąć dalej."
+
+#. placeholders: {paddle}
+msgid "{paddle} paddles straight ahead. Repeat the stroke to keep moving."
+msgstr ""
+"{paddle} pozwala wiosłować prosto. Powtórz ruch wiosłem, by płynąć dalej."
+
+#. placeholders: {hold}
+#. one sentence of a longer line
+msgid "{hold} to keep moving."
+msgstr "{hold}, by płynąć dalej."
+
+#. placeholders: {paddle}, {hold}
+msgid "{paddle} paddles straight ahead. {hold} to keep moving."
+msgstr "{paddle} pozwala wiosłować prosto. {hold}, by płynąć dalej."
+
 #. one sentence of a longer line
 msgid "On the lake."
 msgstr "Na jeziorze."
 
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {sentence_start7}, {sentence_start8}, {keys_or_touch3}
+#. placeholders: {turn}, {paddle}, {sentence_start}, {sentence_start2}, {sentence_start3}, {sentence_start4}, {sentence_start5}, {sentence_start6}, {keys_or_touch}
 msgid ""
-"On the lake. {sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down. {sentence_start4} looks around and rings every "
-"lantern once. {sentence_start5} heads home and ends the night. "
-"{sentence_start6} says your lanterns and where the nearest one is. "
-"{sentence_start7} repeats the last thing said. {sentence_start8} says which "
-"way to turn. {keys_or_touch3}"
+"On the lake. {turn} {paddle} {sentence_start} back-paddles to slow down. "
+"{sentence_start2} looks around and rings every lantern once. "
+"{sentence_start3} heads home and ends the night. {sentence_start4} says "
+"your lanterns and where the nearest one is. {sentence_start5} repeats the "
+"last thing said. {sentence_start6} says which way to turn. {keys_or_touch}"
 msgstr ""
+"Na jeziorze. {turn} {paddle} {sentence_start} pozwala wiosłować wstecz, by "
+"zwolnić. {sentence_start2} to rozglądanie się, a każdy lampion dzwoni raz. "
+"{sentence_start3} to powrót do domu i koniec nocy. {sentence_start4} podaje "
+"twoje lampiony i gdzie jest najbliższy. {sentence_start5} powtarza ostatni "
+"komunikat. {sentence_start6} mówi, w którą stronę się obrócić. "
+"{keys_or_touch}"
+
+#. placeholders: {sentence_start2}
+#. one sentence of a longer line
+msgid "{sentence_start2} looks around and rings every lantern once."
+msgstr "{sentence_start2} to rozglądanie się, a każdy lampion dzwoni raz."
+
+#. placeholders: {sentence_start3}
+#. one sentence of a longer line
+msgid "{sentence_start3} heads home and ends the night."
+msgstr "{sentence_start3} to powrót do domu i koniec nocy."
 
 #. placeholders: {sentence_start4}
 #. one sentence of a longer line
-msgid "{sentence_start4} looks around and rings every lantern once."
-msgstr "{sentence_start4} to rozglądanie się, a każdy lampion dzwoni raz."
+msgid "{sentence_start4} says your lanterns and where the nearest one is."
+msgstr "{sentence_start4} podaje twoje lampiony i gdzie jest najbliższy."
 
 #. placeholders: {sentence_start5}
 #. one sentence of a longer line
-msgid "{sentence_start5} heads home and ends the night."
-msgstr "{sentence_start5} to powrót do domu i koniec nocy."
+msgid "{sentence_start5} repeats the last thing said."
+msgstr "{sentence_start5} powtarza ostatni komunikat."
 
 #. placeholders: {sentence_start6}
 #. one sentence of a longer line
-msgid "{sentence_start6} says your lanterns and where the nearest one is."
-msgstr "{sentence_start6} podaje twoje lampiony i gdzie jest najbliższy."
+msgid "{sentence_start6} says which way to turn."
+msgstr "{sentence_start6} mówi, w którą stronę się obrócić."
 
-#. placeholders: {sentence_start7}
+#. placeholders: {turn}, {paddle}, {sentence_start}
 #. one sentence of a longer line
-msgid "{sentence_start7} repeats the last thing said."
-msgstr "{sentence_start7} powtarza ostatni komunikat."
-
-#. placeholders: {sentence_start8}
-#. one sentence of a longer line
-msgid "{sentence_start8} says which way to turn."
-msgstr "{sentence_start8} mówi, w którą stronę się obrócić."
-
-#. placeholders: {sentence_start}, {right}, {keys_or_touch}, {sentence_start2}, {keys_or_touch2}, {sentence_start3}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} and {right} turn the canoe: {keys_or_touch} "
-"{sentence_start2} paddles a stroke; {keys_or_touch2} {sentence_start3} "
-"back-paddles to slow down."
+msgid "{turn} {paddle} {sentence_start} back-paddles to slow down."
 msgstr ""
-
-msgid "press briefly for a little, hold to keep turning."
-msgstr ""
-
-msgid "flick for a little, swipe and hold to keep turning."
-msgstr ""
-
-msgid "hold it to keep paddling."
-msgstr ""
-
-msgid "swipe up and hold to keep paddling."
-msgstr ""
+"{turn} {paddle} {sentence_start} pozwala wiosłować wstecz, by zwolnić."
 
 msgid ""
 "Practice pond: 2 lanterns, one ahead, one to your right. Sound check on the "
@@ -40412,54 +40456,43 @@ msgstr "Zostań jeszcze chwilę: na jeziorze jest jeszcze lampion."
 
 #. one sentence of a longer line
 msgid "Paddle to the first lantern's bell."
-msgstr ""
+msgstr "Wiosłuj do dzwonka pierwszego lampionu."
 
-#. placeholders: {keys_or_touch}, {d}
+#. placeholders: {d}
 #. one sentence of a longer line
-msgid "{keys_or_touch}, and use {d} to slow down."
-msgstr ""
+msgid "Use {d} to slow down."
+msgstr "Użyj {d}, aby zwolnić."
 
-#. placeholders: {sentence_start}
+#. placeholders: {paddle}, {d}
 #. one sentence of a longer line
-msgid "{sentence_start} paddles straight ahead."
-msgstr ""
+msgid "{paddle} Use {d} to slow down."
+msgstr "{paddle} Użyj {d}, aby zwolnić."
 
-#. placeholders: {sentence_start}, {keys_or_touch}, {d}
-msgid ""
-"{sentence_start} paddles straight ahead. {keys_or_touch}, and use {d} to "
-"slow down. Paddle to the first lantern's bell."
+#. placeholders: {paddle}, {d}
+msgid "{paddle} Use {d} to slow down. Paddle to the first lantern's bell."
 msgstr ""
-
-msgid "Hold it to keep moving"
-msgstr ""
-
-msgid "Swipe up and hold to keep moving"
-msgstr ""
+"{paddle} Użyj {d}, aby zwolnić. Wiosłuj do dzwonka pierwszego lampionu."
 
 #. one sentence of a longer line
 msgid "The next lantern is to your right."
-msgstr ""
+msgstr "Następny lampion jest po prawej."
 
 #. one sentence of a longer line
 msgid "Turn until it is straight ahead, and paddle to it."
-msgstr ""
+msgstr "Skręć tak, by mieć go przed sobą, i popłyń do niego."
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 #. one sentence of a longer line
-msgid "{sentence_start} and {r} turn the canoe: {keys_or_touch}."
-msgstr ""
+msgid "{turn} The next lantern is to your right."
+msgstr "{turn} Następny lampion jest po prawej."
 
-#. placeholders: {sentence_start}, {r}, {keys_or_touch}
+#. placeholders: {turn}
 msgid ""
-"{sentence_start} and {r} turn the canoe: {keys_or_touch}. The next lantern "
-"is to your right. Turn until it is straight ahead, and paddle to it."
+"{turn} The next lantern is to your right. Turn until it is straight ahead, "
+"and paddle to it."
 msgstr ""
-
-msgid "tap to turn a little, or hold to keep turning"
-msgstr ""
-
-msgid "flick to turn a little, or swipe and hold to keep turning"
-msgstr ""
+"{turn} Następny lampion jest po prawej. Skręć tak, by mieć go przed sobą, i "
+"popłyń do niego."
 
 msgid "You are out in a canoe on a night lake"
 msgstr ""
@@ -94367,6 +94400,21 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "{sentence_start4} looks around and rings every lantern once."
+#~ msgstr "{sentence_start4} to rozglądanie się, a każdy lampion dzwoni raz."
+
+#~ msgid "{sentence_start5} heads home and ends the night."
+#~ msgstr "{sentence_start5} to powrót do domu i koniec nocy."
+
+#~ msgid "{sentence_start6} says your lanterns and where the nearest one is."
+#~ msgstr "{sentence_start6} podaje twoje lampiony i gdzie jest najbliższy."
+
+#~ msgid "{sentence_start7} repeats the last thing said."
+#~ msgstr "{sentence_start7} powtarza ostatni komunikat."
+
+#~ msgid "{sentence_start8} says which way to turn."
+#~ msgstr "{sentence_start8} mówi, w którą stronę się obrócić."
 
 #~ msgid ""
 #~ "The Halloween dance is on. The graveyard goes quiet after 1 November."

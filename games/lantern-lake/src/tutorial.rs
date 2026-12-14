@@ -1,11 +1,10 @@
 //! The tutorial: the two lanterns of the practice pond, gathered by ear.
 
-use hearken::text::sentence_start;
 use hearken::Ctx;
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
 use crate::rules::Mode;
-use crate::screens::{Launch, RunScreen};
+use crate::screens::{keys, paddle_line, turn_line, Launch, RunScreen};
 use crate::ID;
 
 /// The practice pond. Heading home is kept back: the lesson ends with the
@@ -28,35 +27,23 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
 
 /// The tutorial on `pond`, which a test can watch.
 pub fn lesson_on(ctx: &mut Ctx<Parlor>, pond: Live<RunScreen>) -> Lesson {
-    let k = |a| ctx.control_name(a);
-    let (l, r, u, d) = (
-        k(ParlorAction::Left),
-        k(ParlorAction::Right),
-        k(ParlorAction::Up),
-        k(ParlorAction::Down),
-    );
+    let k = keys(ctx);
+    let paddle = paddle_line(ctx, &k);
+    let d = &k.back;
+    let paddle = pond
+        .step(
+            format!("{paddle} Use {d} to slow down. Paddle to the first lantern's bell."),
+            |s: &RunScreen, _| {
+                // The game says the lantern is gathered.
+                (s.lake().gathered >= 1).then(String::new)
+            },
+        )
+        .teaches(&[ParlorAction::Up, ParlorAction::Down]);
 
-    let paddle = pond.step(
-        format!(
-            "{} paddles straight ahead. {}, and use {d} to slow down. Paddle to the first lantern's bell.",
-            sentence_start(&u),
-            ctx.keys_or_touch("Hold it to keep moving", "Swipe up and hold to keep moving"),
-        ),
-        |s: &RunScreen, _| {
-            // The game says the lantern is gathered.
-            (s.lake().gathered >= 1).then(String::new)
-        },
-    )
-    .teaches(&[ParlorAction::Up, ParlorAction::Down]);
-
+    let turn = turn_line(ctx, &k);
     let turn = pond.step(
         format!(
-            "{} and {r} turn the canoe: {}. The next lantern is to your right. Turn until it is straight ahead, and paddle to it.",
-            sentence_start(&l),
-            ctx.keys_or_touch(
-                "tap to turn a little, or hold to keep turning",
-                "flick to turn a little, or swipe and hold to keep turning",
-            ),
+            "{turn} The next lantern is to your right. Turn until it is straight ahead, and paddle to it."
         ),
         |s: &RunScreen, _| {
             (s.lake().gathered >= 2).then(String::new)

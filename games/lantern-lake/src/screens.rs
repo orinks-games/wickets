@@ -56,22 +56,50 @@ pub fn keys(ctx: &Ctx<Parlor>) -> Keys {
     }
 }
 
+/// F1 and the lesson use the same controls, including when only a hold has moved.
+pub(crate) fn turn_line(ctx: &Ctx<Parlor>, k: &Keys) -> String {
+    if ctx.uses_touch() && !parlor_core::actions::default_touch_lr(ctx) {
+        return format!("{} to turn the canoe.", sentence_start(&k.turn_around));
+    }
+    let left = sentence_start(&k.left);
+    let right = &k.right;
+    let amount = ctx.keys_or_touch(
+        "Tap to turn a little, or hold to keep turning.",
+        "Flick to turn a little, or swipe and hold to keep turning.",
+    );
+    format!("{left} and {right} turn the canoe. {amount}")
+}
+
+pub(crate) fn paddle_line(ctx: &Ctx<Parlor>, k: &Keys) -> String {
+    let paddle = sentence_start(&k.paddle);
+    if !ctx.uses_touch() {
+        return format!("{paddle} paddles straight ahead. Hold it to keep moving.");
+    }
+    let up = ParlorAction::Up;
+    if ctx
+        .bindings
+        .gestures(up)
+        .first()
+        .is_some_and(|g| g.is_hold())
+    {
+        return format!("{paddle} to paddle straight ahead.");
+    }
+    let hold = parlor_core::actions::touch_hold_name(ctx, up);
+    if hold == k.paddle {
+        // A tap, or a flick whose hold belongs to a different command.
+        return format!("{paddle} paddles straight ahead. Repeat the stroke to keep moving.");
+    }
+    let hold = sentence_start(&hold);
+    format!("{paddle} paddles straight ahead. {hold} to keep moving.")
+}
+
 /// The paddling controls in one paragraph, for F1 on the lake.
 pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
     let k = keys(ctx);
+    let turn = turn_line(ctx, &k);
+    let paddle = paddle_line(ctx, &k);
     format!(
-        "On the lake. {} and {} turn the canoe: {} {} paddles a stroke; {} {} back-paddles to slow down. {} looks around and rings every lantern once. {} heads home and ends the night. {} says your lanterns and where the nearest one is. {} repeats the last thing said. {} says which way to turn. {}",
-        sentence_start(&k.left),
-        k.right,
-        ctx.keys_or_touch(
-            "press briefly for a little, hold to keep turning.",
-            "flick for a little, swipe and hold to keep turning.",
-        ),
-        sentence_start(&k.paddle),
-        ctx.keys_or_touch(
-            "hold it to keep paddling.",
-            "swipe up and hold to keep paddling.",
-        ),
+        "On the lake. {turn} {paddle} {} back-paddles to slow down. {} looks around and rings every lantern once. {} heads home and ends the night. {} says your lanterns and where the nearest one is. {} repeats the last thing said. {} says which way to turn. {}",
         sentence_start(&k.back),
         sentence_start(&k.look),
         sentence_start(&k.home),
@@ -164,7 +192,9 @@ pub fn briefing(ctx: &mut Ctx<Parlor>, period: Period) -> Pages {
     let score = "Score: 1 a lantern, 2 a place.";
     let (title, summary) = (challenge.title(), plan.summary());
     let (name, describe, resets) = (twist.name(), twist.describe(), challenge.resets());
-    let pages = vec![format!("{title}: {summary}. {name}: {describe} {score} {resets}")];
+    let pages = vec![format!(
+        "{title}: {summary}. {name}: {describe} {score} {resets}"
+    )];
     let mut run = Some(challenge_run(ctx, period));
     Pages::briefing(pages).then(move |ctx| {
         if let Some(run) = run.take() {
