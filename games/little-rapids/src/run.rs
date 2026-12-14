@@ -906,12 +906,38 @@ pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
         } else {
             let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
             let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
-            let left = ctx.control_name(ParlorAction::Left);
-            let right = ctx.control_name(ParlorAction::Right);
-            format!(
-                "{} or {hr} to paddle across the stream, and {left} or {right} for one hard stroke.",
-                sentence_start(&hl)
-            )
+            let left_stroke = ctx
+                .bindings
+                .gestures(ParlorAction::Left)
+                .into_iter()
+                .find(|g| !g.is_hold());
+            let right_stroke = ctx
+                .bindings
+                .gestures(ParlorAction::Right)
+                .into_iter()
+                .find(|g| !g.is_hold());
+            match (left_stroke, right_stroke) {
+                (Some(l), Some(r)) => format!(
+                    "{} or {hr} to paddle across the stream, and {} or {} for one hard stroke.",
+                    sentence_start(&hl),
+                    l.spoken(),
+                    r.spoken()
+                ),
+                (Some(l), None) => format!(
+                    "{} or {hr} to paddle across the stream, and {} for one hard stroke.",
+                    sentence_start(&hl),
+                    l.spoken()
+                ),
+                (None, Some(r)) => format!(
+                    "{} or {hr} to paddle across the stream, and {} for one hard stroke.",
+                    sentence_start(&hl),
+                    r.spoken()
+                ),
+                (None, None) => format!(
+                    "{} or {hr} to paddle across the stream.",
+                    sentence_start(&hl)
+                ),
+            }
         }
     } else {
         let left = ctx.control_name(ParlorAction::Left);
