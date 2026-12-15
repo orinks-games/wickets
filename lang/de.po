@@ -21782,6 +21782,26 @@ msgstr ""
 msgid "{instruction} now."
 msgstr ""
 
+msgid "Backspace undoes your last move, as often as you like. Press it now."
+msgstr ""
+
+#. placeholders: {undo}
+#. one sentence of a longer line
+msgid "A {undo} undoes your last move, as often as you like."
+msgstr ""
+
+#. placeholders: {undo}, {instruction}
+msgid ""
+"A {undo} undoes your last move, as often as you like. {instruction} now."
+msgstr ""
+
+#. placeholders: {undo}
+msgid "A {undo} undoes a move."
+msgstr ""
+
+msgid "Backspace undoes a move."
+msgstr ""
+
 #. placeholders: {undo}
 msgid "A {undo} undoes."
 msgstr ""
@@ -21794,6 +21814,16 @@ msgid "A {undo} puts"
 msgstr ""
 
 msgid "Backspace puts"
+msgstr ""
+
+msgid ""
+"That is every key. Finish the deal. F1 repeats the next move, and Escape "
+"leaves the tutorial."
+msgstr ""
+
+msgid ""
+"That is every gesture. Finish the deal. Flick up with two fingers to repeat "
+"the next move, and flick down with two fingers to leave the tutorial."
 msgstr ""
 
 msgid "Home and End jump to the first pile and the last foundation."
@@ -22856,14 +22886,6 @@ msgstr ""
 
 msgid "Return to the Fireside Patience title."
 msgstr "Zurück zum Titelmenü von Fireside Patience."
-
-msgid ""
-"That is every key. Finish the deal. F1 repeats the next move, and Escape "
-"leaves the tutorial."
-msgstr ""
-
-msgid "Backspace undoes your last move, as often as you like. Press it now."
-msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
@@ -27496,10 +27518,10 @@ msgstr "Bestanden."
 msgid "{sentence_start} gives the nearest danger, your speed and your lane."
 msgstr ""
 
-#. placeholders: {sentence_start}
+#. placeholders: {sentence_start}, {try_now}
 msgid ""
-"{sentence_start} gives the nearest danger, your speed and your lane. Press "
-"it now."
+"{sentence_start} gives the nearest danger, your speed and your lane. "
+"{try_now}"
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -27507,8 +27529,8 @@ msgstr ""
 msgid "{sentence_start} gives advice on the next hazard."
 msgstr ""
 
-#. placeholders: {sentence_start}
-msgid "{sentence_start} gives advice on the next hazard. Press it now."
+#. placeholders: {sentence_start}, {try_now}
+msgid "{sentence_start} gives advice on the next hazard. {try_now}"
 msgstr ""
 
 msgid ""
@@ -28793,16 +28815,17 @@ msgstr "Tanz {STEPS} Schritte."
 msgid "Each monster calls one beat before its move."
 msgstr ""
 
-#. placeholders: {d}, {u}, {p}, {STEPS}
+#. placeholders: {d}, {u}, {p}, {names}, {STEPS}
 msgid ""
 "Each monster calls one beat before its move. A low groan is the zombie: "
 "{d}. A rattle of bones is the skeleton: {u}. A dusty moan is the mummy: "
-"{p}. For now, the music waits for each move and names its key. Dance "
+"{p}. For now, the music waits for each move and names its {names}. Dance "
 "{STEPS} moves."
 msgstr ""
 
+#. placeholders: {names}
 #. one sentence of a longer line
-msgid "For now, the music waits for each move and names its key."
+msgid "For now, the music waits for each move and names its {names}."
 msgstr ""
 
 msgid "Right on the beat is spot on, for 3 points."
@@ -48053,11 +48076,22 @@ msgid ""
 "Each firework scores for the right kind, the right spot and accurate timing."
 msgstr ""
 
+#. placeholders: {sentence_start}, {down}, {name}, {p}, {describe}
+msgid ""
+"{sentence_start} or {down} to choose a {name}, then {p} to launch it: "
+"{describe}."
+msgstr ""
+
+#. placeholders: {name}, {p}, {describe}
+msgid "Choose a {name} and {p} to launch it: {describe}."
+msgstr ""
+
 #. placeholders: {digit}, {name}, {describe}
 msgid "Press {digit} for a {name}: {describe}."
 msgstr ""
 
-msgid "Press Enter when you are done launching."
+#. placeholders: {finish_prompt}
+msgid "{finish_prompt} when you are done launching."
 msgstr ""
 
 msgid "You are the director of the Fourth of July fireworks show"
@@ -51650,31 +51684,33 @@ msgid "Swing."
 msgstr "Schwung."
 
 #. placeholders: {primary}
-#. one sentence of a longer line
-msgid "Swing again, and press {primary} right as the hum stops rising."
+msgid "press {primary}"
 msgstr ""
 
-#. placeholders: {release_words}, {primary}
+#. placeholders: {again_p}
+#. one sentence of a longer line
+msgid "Swing again, and {again_p} right as the hum stops rising."
+msgstr ""
+
+#. placeholders: {release_words}, {again_p}
 msgid ""
-"{release_words} Swing again, and press {primary} right as the hum stops "
-"rising."
+"{release_words} Swing again, and {again_p} right as the hum stops rising."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "The swing ran out."
 msgstr "Der Schwung ist ausgelaufen."
 
-#. placeholders: {control_prompt}, {primary}
+#. placeholders: {control_prompt}, {again_p}
 msgid ""
-"The swing ran out. {control_prompt} again, then press {primary} once more "
-"at the top of the swing."
+"The swing ran out. {control_prompt} again, then {again_p} once more at the "
+"top of the swing."
 msgstr ""
 
-#. placeholders: {control_prompt}, {primary}
+#. placeholders: {control_prompt}, {again_p}
 #. one sentence of a longer line
 msgid ""
-"{control_prompt} again, then press {primary} once more at the top of the "
-"swing."
+"{control_prompt} again, then {again_p} once more at the top of the swing."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -58317,18 +58353,22 @@ msgid "{line} Its lane is the left lane."
 msgstr ""
 
 #. placeholders: {slow}
+msgid "press {slow}"
+msgstr ""
+
+#. placeholders: {slow_act}
 #. one sentence of a longer line
-msgid "Shift into its lane, or press {slow} for a slowdown pulse."
+msgid "Shift into its lane, or {slow_act} for a slowdown pulse."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "That sound on your right is a fast passer."
 msgstr ""
 
-#. placeholders: {slow}
+#. placeholders: {slow_act}
 msgid ""
-"That sound on your right is a fast passer. Shift into its lane, or press "
-"{slow} for a slowdown pulse."
+"That sound on your right is a fast passer. Shift into its lane, or "
+"{slow_act} for a slowdown pulse."
 msgstr ""
 
 msgid "That sound ahead in your lane is debris. Shift into another lane."
@@ -58346,15 +58386,15 @@ msgstr "{line} Ausgewichen: es zog in einer anderen Spur vorbei"
 msgid "A blockade is ahead, across all three lanes."
 msgstr ""
 
-#. placeholders: {boost}
+#. placeholders: {control_prompt}
 msgid ""
-"A blockade is ahead, across all three lanes. Press {boost} to boost through "
-"it now."
+"A blockade is ahead, across all three lanes. {control_prompt} to boost "
+"through it now."
 msgstr ""
 
-#. placeholders: {boost}
+#. placeholders: {control_prompt}
 #. one sentence of a longer line
-msgid "Press {boost} to boost through it now."
+msgid "{control_prompt} to boost through it now."
 msgstr ""
 
 msgid "Breached"
@@ -58427,7 +58467,7 @@ msgstr ""
 #. placeholders: {slow}
 #. one sentence of a longer line
 msgid ""
-"Shift into a lane just after it crosses it, or press {slow} to ease it past."
+"Shift into a lane just after it crosses it, or {slow} to ease it past."
 msgstr ""
 
 #. one sentence of a longer line
@@ -58438,7 +58478,7 @@ msgstr ""
 msgid ""
 "That is crossing traffic. It sweeps across all three lanes and hits only "
 "the lane it is passing. Shift into a lane just after it crosses it, or "
-"press {slow} to ease it past."
+"{slow} to ease it past."
 msgstr ""
 
 msgid "Crossing traffic hit. Shift in just after it crosses a lane. Again."
@@ -72760,19 +72800,23 @@ msgid "A third tune for the music box, bright and twinkling."
 msgstr "Eine dritte Melodie für die Spieluhr, hell und funkelnd."
 
 #. placeholders: {p}
+msgid "press {p}"
+msgstr ""
+
+#. placeholders: {press_p}
 #. one sentence of a longer line
-msgid "Find Sencha, then press {p} to put it in the pot."
-msgstr "Such Sencha und drück dann {p}, um ihn in die Kanne zu geben."
+msgid "Find Sencha, then {press_p} to put it in the pot."
+msgstr ""
 
 #. placeholders: {sentence_start}, {d}
 #. one sentence of a longer line
 msgid "{sentence_start} and {d} move along your tea shelf."
 msgstr ""
 
-#. placeholders: {sentence_start}, {d}, {p}
+#. placeholders: {sentence_start}, {d}, {press_p}
 msgid ""
-"{sentence_start} and {d} move along your tea shelf. Find Sencha, then press "
-"{p} to put it in the pot."
+"{sentence_start} and {d} move along your tea shelf. Find Sencha, then "
+"{press_p} to put it in the pot."
 msgstr ""
 
 msgid "This lesson uses Sencha. Choose Sencha from the shelf."
@@ -72786,10 +72830,10 @@ msgstr "Sencha in der Kanne."
 msgid "It rumbles as it warms, then hisses from about {degrees}."
 msgstr ""
 
-#. placeholders: {degrees2}, {p}
+#. placeholders: {degrees2}, {press_p}
 #. one sentence of a longer line
 msgid ""
-"Sencha wants water around {degrees2}, before the whistle: press {p} again "
+"Sencha wants water around {degrees2}, before the whistle: {press_p} again "
 "to pour then."
 msgstr ""
 
@@ -72798,11 +72842,11 @@ msgstr ""
 msgid "{sentence_start2} checks the temperature."
 msgstr ""
 
-#. placeholders: {sentence_start}, {degrees}, {degrees2}, {p}, {sentence_start2}
+#. placeholders: {sentence_start}, {degrees}, {degrees2}, {press_p}, {sentence_start2}
 msgid ""
 "{sentence_start} puts the kettle on. It rumbles as it warms, then hisses "
 "from about {degrees}. Sencha wants water around {degrees2}, before the "
-"whistle: press {p} again to pour then. {sentence_start2} checks the "
+"whistle: {press_p} again to pour then. {sentence_start2} checks the "
 "temperature."
 msgstr ""
 
@@ -72840,16 +72884,16 @@ msgstr "Frisches Wasser im Kessel."
 msgid "Poured at {deg}, {why}."
 msgstr ""
 
-#. placeholders: {deg}, {why}, {control_name}
+#. placeholders: {deg}, {why}, {control_prompt}
 msgid ""
-"Poured at {deg}, {why}. Fresh water in the kettle. Press {control_name} to "
-"try again."
+"Poured at {deg}, {why}. Fresh water in the kettle. {control_prompt} to try "
+"again."
 msgstr ""
 
-#. placeholders: {control_name}
+#. placeholders: {control_prompt}
 #. one sentence of a longer line
-msgid "Press {control_name} to try again."
-msgstr "Drück {control_name}, um es nochmal zu versuchen."
+msgid "{control_prompt} to try again."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Sencha wants 6 ticks."
@@ -81620,14 +81664,14 @@ msgid ""
 "faster as you near it. Turn it on now."
 msgstr ""
 
-#. placeholders: {p}
+#. placeholders: {press_p}
 #. one sentence of a longer line
-msgid "Land on the star that is called next and press {p} to trace it."
+msgid "Land on the star that is called next and {press_p} to trace it."
 msgstr ""
 
-#. placeholders: {p}
+#. placeholders: {press_p}
 msgid ""
-"Land on the star that is called next and press {p} to trace it. Trace one "
+"Land on the star that is called next and {press_p} to trace it. Trace one "
 "star now."
 msgstr ""
 
@@ -84394,10 +84438,6 @@ msgstr "Du bist vorgebeugt."
 msgid ""
 "You are leaning in. When a creature calls in this pool, {format} right "
 "after to gather it."
-msgstr ""
-
-#. placeholders: {p}
-msgid "press {p}"
 msgstr ""
 
 #. one sentence of a longer line
@@ -88290,25 +88330,14 @@ msgstr "Glocken sind {primary}, die Trommel ist {key}, das Horn ist {key2}."
 msgid "Midnight Countdown: {name}."
 msgstr "Mitternachts-Countdown: {name}."
 
-#. placeholders: {name}, {primary}, {key}, {key2}
+#. placeholders: {name}, {primary}, {key}, {key2}, {press_primary}
 msgid ""
 "Midnight Countdown: {name}. Ten minutes to midnight, and the full orchestra "
 "is here from the first call. The band plays a one-bar call; answer it in "
 "the next bar, on the same beats. Bells are {primary}, the drum is {key}, "
-"the horn is {key2}. The party starts at full energy; misses drain it. Press "
-"{primary} to start. A bar counts you in."
+"the horn is {key2}. The party starts at full energy; misses drain it. "
+"{press_primary} to start. A bar counts you in."
 msgstr ""
-"Mitternachts-Countdown: {name}. Zehn Minuten vor Mitternacht, und das ganze "
-"Orchester ist ab dem ersten Ruf da. Die Band spielt einen Ruf von einem "
-"Takt; antworte im nächsten Takt, auf denselben Schlägen. Glocken sind "
-"{primary}, die Trommel ist {key}, das Horn ist {key2}. Die Party startet "
-"mit voller Energie; Fehler kosten Energie. Drück {primary} zum Starten. Ein "
-"Takt zählt dich ein."
-
-#. placeholders: {primary}
-#. one sentence of a longer line
-msgid "Press {primary} to start."
-msgstr "Drück {primary} zum Starten."
 
 #. one sentence of a longer line
 msgid ""
@@ -88328,6 +88357,11 @@ msgstr ""
 msgid "The party starts at full energy; misses drain it."
 msgstr "Die Party startet mit voller Energie; Fehler kosten Energie."
 
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+msgid "{press_primary} to start."
+msgstr ""
+
 #. placeholders: {level}, {name}
 #. one sentence of a longer line
 msgid "Night {level}: {name}."
@@ -88346,32 +88380,25 @@ msgid " This is practice: the party never fizzles, and nothing is saved."
 msgstr ""
 " Das ist Übung: Die Party verpufft nie, und nichts wird gespeichert."
 
-#. placeholders: {practice}, {primary}
+#. placeholders: {practice}, {press_primary}
 #. one sentence of a longer line
 msgid ""
-"Good answers lift the party's energy; misses drain it.{practice} Press "
-"{primary} to start."
+"Good answers lift the party's energy; misses drain it.{practice} "
+"{press_primary} to start."
 msgstr ""
-"Gute Antworten heben die Energie der Party; Fehler kosten "
-"Energie.{practice} Drück {primary} zum Starten."
 
 #. placeholders: {level}, {name}
 #. one sentence of a longer line
 msgid "Midnight Countdown, night {level}: {name}."
 msgstr "Mitternachts-Countdown, Nacht {level}: {name}."
 
-#. placeholders: {level}, {name}, {primary}, {practice}
+#. placeholders: {level}, {name}, {primary}, {practice}, {press_primary}
 msgid ""
 "Midnight Countdown, night {level}: {name}. Ten minutes to midnight. The "
 "band plays a one-bar call on bells; answer it in the next bar, on the same "
 "beats, with {primary}. Good answers lift the party's energy; misses drain "
-"it.{practice} Press {primary} to start. A bar counts you in."
+"it.{practice} {press_primary} to start. A bar counts you in."
 msgstr ""
-"Mitternachts-Countdown, Nacht {level}: {name}. Zehn Minuten vor "
-"Mitternacht. Die Band spielt einen Ruf von einem Takt auf Glocken; antworte "
-"im nächsten Takt, auf denselben Schlägen, mit {primary}. Gute Antworten "
-"heben die Energie der Party; Fehler kosten Energie.{practice} Drück "
-"{primary} zum Starten. Ein Takt zählt dich ein."
 
 #. one sentence of a longer line
 msgid "Ten minutes to midnight."
@@ -88396,27 +88423,24 @@ msgstr "Antworte auf eine Trommel mit {key}."
 msgid "Bells are still {primary}."
 msgstr "Glocken sind weiter {primary}."
 
-#. placeholders: {primary}
-#. one sentence of a longer line
-msgid "Press {primary} to play on."
-msgstr "Drück {primary} zum Weiterspielen."
-
 #. one sentence of a longer line
 msgid "Seven minutes to midnight."
 msgstr "Sieben Minuten vor Mitternacht."
 
-#. placeholders: {key}, {primary}
+#. placeholders: {key}, {primary}, {press_primary}
 msgid ""
 "Seven minutes to midnight. The drums join in. Answer a drum with {key}. "
-"Bells are still {primary}. Press {primary} to play on."
+"Bells are still {primary}. {press_primary} to play on."
 msgstr ""
-"Sieben Minuten vor Mitternacht. Die Trommeln kommen dazu. Antworte auf eine "
-"Trommel mit {key}. Glocken sind weiter {primary}. Drück {primary} zum "
-"Weiterspielen."
 
 #. one sentence of a longer line
 msgid "The drums join in."
 msgstr "Die Trommeln kommen dazu."
+
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+msgid "{press_primary} to play on."
+msgstr ""
 
 #. placeholders: {key}
 #. one sentence of a longer line
@@ -88427,13 +88451,11 @@ msgstr "Antworte auf ein Horn mit {key}."
 msgid "Four minutes to midnight."
 msgstr "Vier Minuten vor Mitternacht."
 
-#. placeholders: {key}, {primary}
+#. placeholders: {key}, {press_primary}
 msgid ""
 "Four minutes to midnight. The horns join in. Answer a horn with {key}. "
-"Press {primary} to play on."
+"{press_primary} to play on."
 msgstr ""
-"Vier Minuten vor Mitternacht. Die Hörner kommen dazu. Antworte auf ein Horn "
-"mit {key}. Drück {primary} zum Weiterspielen."
 
 #. one sentence of a longer line
 msgid "The horns join in."
@@ -88443,24 +88465,16 @@ msgstr "Die Hörner kommen dazu."
 msgid "Answer all of it, for double points, to ring in midnight."
 msgstr "Beantworte alles, für doppelte Punkte, und läute Mitternacht ein."
 
-#. placeholders: {primary}
-#. one sentence of a longer line
-msgid "Press {primary} when you are ready."
-msgstr "Drück {primary}, wenn du bereit bist."
-
 #. one sentence of a longer line
 msgid "The final seconds."
 msgstr "Die letzten Sekunden."
 
-#. placeholders: {primary}
+#. placeholders: {press_primary}
 msgid ""
 "The final seconds. The full orchestra plays one long two-bar call with "
 "bells, drums and horns. Answer all of it, for double points, to ring in "
-"midnight. Press {primary} when you are ready."
+"midnight. {press_primary} when you are ready."
 msgstr ""
-"Die letzten Sekunden. Das ganze Orchester spielt einen langen Ruf von zwei "
-"Takten mit Glocken, Trommeln und Hörnern. Beantworte alles, für doppelte "
-"Punkte, und läute Mitternacht ein. Drück {primary}, wenn du bereit bist."
 
 #. one sentence of a longer line
 msgid ""
@@ -88468,6 +88482,11 @@ msgid ""
 msgstr ""
 "Das ganze Orchester spielt einen langen Ruf von zwei Takten mit Glocken, "
 "Trommeln und Hörnern."
+
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+msgid "{press_primary} when you are ready."
+msgstr ""
 
 #. placeholders: {key}, {name}
 msgid "{key} for the {name}"
@@ -89396,19 +89415,17 @@ msgstr "Jeder Brief wünscht sich eine Sache."
 #. placeholders: {p}
 msgid ""
 "Each letter wishes for one thing. Think about how it would sound in a box. "
-"Press {p} when you are ready."
+"{p} when you are ready."
 msgstr ""
-"Jeder Brief wünscht sich eine Sache. Überleg, wie sie in einer Schachtel "
-"klingen würde. Drück {p}, wenn du bereit bist."
-
-#. placeholders: {p}
-#. one sentence of a longer line
-msgid "Press {p} when you are ready."
-msgstr "Drück {p}, wenn du bereit bist."
 
 #. one sentence of a longer line
 msgid "Think about how it would sound in a box."
 msgstr "Überleg, wie sie in einer Schachtel klingen würde."
+
+#. placeholders: {p}
+#. one sentence of a longer line
+msgid "{p} when you are ready."
+msgstr ""
 
 #. placeholders: {level}, {else}, {len}, {letters}, {at}, {shelf}, {score}
 msgid ""
@@ -90389,10 +90406,13 @@ msgstr "Merk dir, wer was will und wo er steht."
 #. placeholders: {primary}
 msgid ""
 "Remember who wants what, and where they stand. Each wish would make its own "
-"sound in a box. Press {primary} when you are ready."
+"sound in a box. {primary} when you are ready."
 msgstr ""
-"Merk dir, wer was will und wo er steht. Jeder Wunsch würde in einer "
-"Schachtel anders klingen. Drück {primary}, wenn du bereit bist."
+
+#. placeholders: {primary}
+#. one sentence of a longer line
+msgid "{primary} when you are ready."
+msgstr ""
 
 #. placeholders: {level}, {else}, {sorted}, {quota}, {clock}, {score}
 msgid ""
@@ -90937,19 +90957,19 @@ msgstr ""
 msgid "First up is Gift Sort."
 msgstr ""
 
-#. placeholders: {wishes}, {sentence_start}
+#. placeholders: {wishes}, {control_prompt}
 msgid ""
 "First up is Gift Sort. Here is who is waiting, and how each wish sounds "
-"inside a box. {wishes} Press {sentence_start} to start the belt."
+"inside a box. {wishes} {control_prompt} to start the belt."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "Here is who is waiting, and how each wish sounds inside a box."
 msgstr ""
 
-#. placeholders: {wishes}, {sentence_start}
+#. placeholders: {wishes}, {control_prompt}
 #. one sentence of a longer line
-msgid "{wishes} Press {sentence_start} to start the belt."
+msgid "{wishes} {control_prompt} to start the belt."
 msgstr ""
 
 msgid "The belt is running. A gift has landed."
@@ -91023,11 +91043,14 @@ msgstr "Der erste Brief ist offen."
 msgid "The first letter is open. {letter_text}"
 msgstr ""
 
-#. placeholders: {sentence_start3}
+#. placeholders: {sentence_start}
+msgid "press {sentence_start}"
+msgstr ""
+
+#. placeholders: {press_rep}
 #. one sentence of a longer line
 msgid ""
-"Find the box that matches the wish, or press {sentence_start3} to read the "
-"letter again."
+"Find the box that matches the wish, or {press_rep} to read the letter again."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}, {sentence_start2}
@@ -91037,11 +91060,11 @@ msgid ""
 "the box in front of you."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {sentence_start2}, {sentence_start3}
+#. placeholders: {sentence_start}, {r}, {sentence_start2}, {press_rep}
 msgid ""
 "{sentence_start} and {r} walk along the shelf, and {sentence_start2} shakes "
-"the box in front of you. Find the box that matches the wish, or press "
-"{sentence_start3} to read the letter again."
+"the box in front of you. Find the box that matches the wish, or {press_rep} "
+"to read the letter again."
 msgstr ""
 
 msgid "That is the one."
@@ -95168,6 +95191,95 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Find Sencha, then press {p} to put it in the pot."
+#~ msgstr "Such Sencha und drück dann {p}, um ihn in die Kanne zu geben."
+
+#~ msgid "Press {control_name} to try again."
+#~ msgstr "Drück {control_name}, um es nochmal zu versuchen."
+
+#~ msgid ""
+#~ "Midnight Countdown: {name}. Ten minutes to midnight, and the full orchestra "
+#~ "is here from the first call. The band plays a one-bar call; answer it in "
+#~ "the next bar, on the same beats. Bells are {primary}, the drum is {key}, "
+#~ "the horn is {key2}. The party starts at full energy; misses drain it. Press "
+#~ "{primary} to start. A bar counts you in."
+#~ msgstr ""
+#~ "Mitternachts-Countdown: {name}. Zehn Minuten vor Mitternacht, und das ganze "
+#~ "Orchester ist ab dem ersten Ruf da. Die Band spielt einen Ruf von einem "
+#~ "Takt; antworte im nächsten Takt, auf denselben Schlägen. Glocken sind "
+#~ "{primary}, die Trommel ist {key}, das Horn ist {key2}. Die Party startet "
+#~ "mit voller Energie; Fehler kosten Energie. Drück {primary} zum Starten. Ein "
+#~ "Takt zählt dich ein."
+
+#~ msgid "Press {primary} to start."
+#~ msgstr "Drück {primary} zum Starten."
+
+#~ msgid ""
+#~ "Good answers lift the party's energy; misses drain it.{practice} Press "
+#~ "{primary} to start."
+#~ msgstr ""
+#~ "Gute Antworten heben die Energie der Party; Fehler kosten "
+#~ "Energie.{practice} Drück {primary} zum Starten."
+
+#~ msgid ""
+#~ "Midnight Countdown, night {level}: {name}. Ten minutes to midnight. The "
+#~ "band plays a one-bar call on bells; answer it in the next bar, on the same "
+#~ "beats, with {primary}. Good answers lift the party's energy; misses drain "
+#~ "it.{practice} Press {primary} to start. A bar counts you in."
+#~ msgstr ""
+#~ "Mitternachts-Countdown, Nacht {level}: {name}. Zehn Minuten vor "
+#~ "Mitternacht. Die Band spielt einen Ruf von einem Takt auf Glocken; antworte "
+#~ "im nächsten Takt, auf denselben Schlägen, mit {primary}. Gute Antworten "
+#~ "heben die Energie der Party; Fehler kosten Energie.{practice} Drück "
+#~ "{primary} zum Starten. Ein Takt zählt dich ein."
+
+#~ msgid "Press {primary} to play on."
+#~ msgstr "Drück {primary} zum Weiterspielen."
+
+#~ msgid ""
+#~ "Seven minutes to midnight. The drums join in. Answer a drum with {key}. "
+#~ "Bells are still {primary}. Press {primary} to play on."
+#~ msgstr ""
+#~ "Sieben Minuten vor Mitternacht. Die Trommeln kommen dazu. Antworte auf eine "
+#~ "Trommel mit {key}. Glocken sind weiter {primary}. Drück {primary} zum "
+#~ "Weiterspielen."
+
+#~ msgid ""
+#~ "Four minutes to midnight. The horns join in. Answer a horn with {key}. "
+#~ "Press {primary} to play on."
+#~ msgstr ""
+#~ "Vier Minuten vor Mitternacht. Die Hörner kommen dazu. Antworte auf ein Horn "
+#~ "mit {key}. Drück {primary} zum Weiterspielen."
+
+#~ msgid "Press {primary} when you are ready."
+#~ msgstr "Drück {primary}, wenn du bereit bist."
+
+#~ msgid ""
+#~ "The final seconds. The full orchestra plays one long two-bar call with "
+#~ "bells, drums and horns. Answer all of it, for double points, to ring in "
+#~ "midnight. Press {primary} when you are ready."
+#~ msgstr ""
+#~ "Die letzten Sekunden. Das ganze Orchester spielt einen langen Ruf von zwei "
+#~ "Takten mit Glocken, Trommeln und Hörnern. Beantworte alles, für doppelte "
+#~ "Punkte, und läute Mitternacht ein. Drück {primary}, wenn du bereit bist."
+
+#~ msgid ""
+#~ "Each letter wishes for one thing. Think about how it would sound in a box. "
+#~ "Press {p} when you are ready."
+#~ msgstr ""
+#~ "Jeder Brief wünscht sich eine Sache. Überleg, wie sie in einer Schachtel "
+#~ "klingen würde. Drück {p}, wenn du bereit bist."
+
+#~ msgid "Press {p} when you are ready."
+#~ msgstr "Drück {p}, wenn du bereit bist."
+
+#~ msgid ""
+#~ "Remember who wants what, and where they stand. Each wish would make its own "
+#~ "sound in a box. Press {primary} when you are ready."
+#~ msgstr ""
+#~ "Merk dir, wer was will und wo er steht. Jeder Wunsch würde in einer "
+#~ "Schachtel anders klingen. Drück {primary}, wenn du bereit bist."
 
 #~ msgid "{sentence_start4} looks around and rings every lantern once."
 #~ msgstr ""

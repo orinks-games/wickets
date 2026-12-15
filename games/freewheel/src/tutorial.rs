@@ -38,6 +38,7 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rides: Vec<Live<Ride>>) -> Lesson {
         let page = training::page(ctx, n);
         let text = page.split_once(": ").map_or(page.as_str(), |(_, t)| t);
         let keys: &[ParlorAction] = match n {
+            1 if ctx.uses_touch() => &[ParlorAction::Up, ParlorAction::Down],
             1 => &[ParlorAction::Up],
             2 => &[ParlorAction::Down],
             3 => &[ParlorAction::Left, ParlorAction::Right],
@@ -49,17 +50,18 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, rides: Vec<Live<Ride>>) -> Lesson {
             })
             .teaches(keys);
         if n == LESSONS {
+            let try_now = ctx.keys_or_touch("Press it now.", "Try it now.");
             // The status and hint keys, before the last ride gets going.
             let status = live.step_press(
                 format!(
-                    "{} gives the nearest danger, your speed and your lane. Press it now.",
+                    "{} gives the nearest danger, your speed and your lane. {try_now}",
                     sentence_start(&s)
                 ),
                 ParlorAction::Status,
             );
             let hint = live.step_press(
                 format!(
-                    "{} gives advice on the next hazard. Press it now.",
+                    "{} gives advice on the next hazard. {try_now}",
                     sentence_start(&h)
                 ),
                 ParlorAction::Hint,

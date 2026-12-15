@@ -194,9 +194,14 @@ fn steps(ctx: &mut Ctx<Parlor>, engine: &Shared<Engine>) -> Lesson {
     // passer comes on the far side: two shifts to join it, or one pulse.
     let ln = Rc::clone(&lane);
     let ln2 = Rc::clone(&lane);
+    let slow_act = if ctx.uses_touch() {
+        slow.clone()
+    } else {
+        format!("press {slow}")
+    };
     let fast = Step::new(
         format!(
-            "That sound on your right is a fast passer. Shift into its lane, or press {slow} for a slowdown pulse."
+            "That sound on your right is a fast passer. Shift into its lane, or {slow_act} for a slowdown pulse."
         ),
         move |ctx, a| {
             const CLEARED: &str = "Cleared.";
@@ -248,7 +253,8 @@ fn steps(ctx: &mut Ctx<Parlor>, engine: &Shared<Engine>) -> Lesson {
 
     let blockade = Step::new(
         format!(
-            "A blockade is ahead, across all three lanes. Press {boost} to boost through it now."
+            "A blockade is ahead, across all three lanes. {} to boost through it now.",
+            ctx.control_prompt(ParlorAction::Primary)
         ),
         |ctx, a| match a {
             ParlorAction::Primary => {
@@ -271,7 +277,7 @@ fn steps(ctx: &mut Ctx<Parlor>, engine: &Shared<Engine>) -> Lesson {
     });
 
     let hunter = hunter_step(&lane, &fire);
-    let crossing = crossing_step(&lane, &slow);
+    let crossing = crossing_step(&lane, &slow_act);
     let bend = bend_step(&lane, engine);
     let (lock, ram, ahead) = interceptor_steps(&lane, engine, &fire, &slow);
 
@@ -459,7 +465,7 @@ fn crossing_step(lane: &Rc<Cell<usize>>, slow: &str) -> Step {
     let (ln2, st2) = (Rc::clone(lane), Rc::clone(&state));
     Step::new(
         format!(
-            "That is crossing traffic. It sweeps across all three lanes and hits only the lane it is passing. Shift into a lane just after it crosses it, or press {slow} to ease it past."
+            "That is crossing traffic. It sweeps across all three lanes and hits only the lane it is passing. Shift into a lane just after it crosses it, or {slow} to ease it past."
         ),
         on_key,
     )
