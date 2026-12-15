@@ -2422,11 +2422,11 @@ msgstr ""
 msgid "{label} on the controller on {screen}"
 msgstr ""
 
-#: crates/parlor-core/src/tutorial.rs games/midnight-lanes/src/tutorial.rs
+#: crates/parlor-core/src/tutorial.rs games/fireside-patience/src/play.rs games/freewheel/src/tutorial.rs games/midnight-lanes/src/tutorial.rs
 msgid "Press it now."
 msgstr ""
 
-#: crates/parlor-core/src/tutorial.rs
+#: crates/parlor-core/src/tutorial.rs games/fireside-patience/src/play.rs games/freewheel/src/tutorial.rs
 msgid "Try it now."
 msgstr ""
 
@@ -16592,11 +16592,11 @@ msgstr ""
 msgid "Here comes the tune."
 msgstr ""
 
-#: games/clover-jig/src/tutorial.rs games/signal-box/src/play.rs games/signal-box/src/tutorial.rs
+#: games/clover-jig/src/tutorial.rs games/graveyard-shuffle/src/tutorial.rs games/signal-box/src/play.rs games/signal-box/src/tutorial.rs
 msgid "gesture"
 msgstr ""
 
-#: games/clover-jig/src/tutorial.rs games/signal-box/src/play.rs games/signal-box/src/tutorial.rs
+#: games/clover-jig/src/tutorial.rs games/graveyard-shuffle/src/tutorial.rs games/signal-box/src/play.rs games/signal-box/src/tutorial.rs
 msgid "key"
 msgstr ""
 
@@ -26201,6 +26201,31 @@ msgstr ""
 msgid "{instruction} now."
 msgstr ""
 
+#: games/fireside-patience/src/play.rs games/fireside-patience/src/tutorial.rs
+msgid "Backspace undoes your last move, as often as you like. Press it now."
+msgstr ""
+
+#. placeholders: {undo}
+#. one sentence of a longer line
+#: games/fireside-patience/src/play.rs
+msgid "A {undo} undoes your last move, as often as you like."
+msgstr ""
+
+#. placeholders: {undo}, {instruction}
+#: games/fireside-patience/src/play.rs
+msgid ""
+"A {undo} undoes your last move, as often as you like. {instruction} now."
+msgstr ""
+
+#. placeholders: {undo}
+#: games/fireside-patience/src/play.rs
+msgid "A {undo} undoes a move."
+msgstr ""
+
+#: games/fireside-patience/src/play.rs
+msgid "Backspace undoes a move."
+msgstr ""
+
 #. placeholders: {undo}
 #: games/fireside-patience/src/play.rs
 msgid "A {undo} undoes."
@@ -26217,6 +26242,18 @@ msgstr ""
 
 #: games/fireside-patience/src/play.rs
 msgid "Backspace puts"
+msgstr ""
+
+#: games/fireside-patience/src/play.rs games/fireside-patience/src/tutorial.rs
+msgid ""
+"That is every key. Finish the deal. F1 repeats the next move, and Escape "
+"leaves the tutorial."
+msgstr ""
+
+#: games/fireside-patience/src/play.rs
+msgid ""
+"That is every gesture. Finish the deal. Flick up with two fingers to repeat "
+"the next move, and flick down with two fingers to leave the tutorial."
 msgstr ""
 
 #: games/fireside-patience/src/play.rs
@@ -27503,16 +27540,6 @@ msgstr ""
 
 #: games/fireside-patience/src/soundcheck.rs
 msgid "Return to the Fireside Patience title."
-msgstr ""
-
-#: games/fireside-patience/src/tutorial.rs
-msgid ""
-"That is every key. Finish the deal. F1 repeats the next move, and Escape "
-"leaves the tutorial."
-msgstr ""
-
-#: games/fireside-patience/src/tutorial.rs
-msgid "Backspace undoes your last move, as often as you like. Press it now."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -33038,11 +33065,11 @@ msgstr ""
 msgid "{sentence_start} gives the nearest danger, your speed and your lane."
 msgstr ""
 
-#. placeholders: {sentence_start}
+#. placeholders: {sentence_start}, {try_now}
 #: games/freewheel/src/tutorial.rs
 msgid ""
-"{sentence_start} gives the nearest danger, your speed and your lane. Press "
-"it now."
+"{sentence_start} gives the nearest danger, your speed and your lane. "
+"{try_now}"
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -33051,9 +33078,9 @@ msgstr ""
 msgid "{sentence_start} gives advice on the next hazard."
 msgstr ""
 
-#. placeholders: {sentence_start}
+#. placeholders: {sentence_start}, {try_now}
 #: games/freewheel/src/tutorial.rs
-msgid "{sentence_start} gives advice on the next hazard. Press it now."
+msgid "{sentence_start} gives advice on the next hazard. {try_now}"
 msgstr ""
 
 #: games/graveyard-shuffle/help.md
@@ -34579,18 +34606,19 @@ msgstr ""
 msgid "Each monster calls one beat before its move."
 msgstr ""
 
-#. placeholders: {d}, {u}, {p}, {STEPS}
+#. placeholders: {d}, {u}, {p}, {names}, {STEPS}
 #: games/graveyard-shuffle/src/tutorial.rs
 msgid ""
 "Each monster calls one beat before its move. A low groan is the zombie: "
 "{d}. A rattle of bones is the skeleton: {u}. A dusty moan is the mummy: "
-"{p}. For now, the music waits for each move and names its key. Dance "
+"{p}. For now, the music waits for each move and names its {names}. Dance "
 "{STEPS} moves."
 msgstr ""
 
+#. placeholders: {names}
 #. one sentence of a longer line
 #: games/graveyard-shuffle/src/tutorial.rs
-msgid "For now, the music waits for each move and names its key."
+msgid "For now, the music waits for each move and names its {names}."
 msgstr ""
 
 #: games/graveyard-shuffle/src/tutorial.rs
@@ -57495,13 +57523,26 @@ msgid ""
 "Each firework scores for the right kind, the right spot and accurate timing."
 msgstr ""
 
+#. placeholders: {sentence_start}, {down}, {name}, {p}, {describe}
+#: games/liberty-lights/src/tutorial.rs
+msgid ""
+"{sentence_start} or {down} to choose a {name}, then {p} to launch it: "
+"{describe}."
+msgstr ""
+
+#. placeholders: {name}, {p}, {describe}
+#: games/liberty-lights/src/tutorial.rs
+msgid "Choose a {name} and {p} to launch it: {describe}."
+msgstr ""
+
 #. placeholders: {digit}, {name}, {describe}
 #: games/liberty-lights/src/tutorial.rs
 msgid "Press {digit} for a {name}: {describe}."
 msgstr ""
 
+#. placeholders: {finish_prompt}
 #: games/liberty-lights/src/tutorial.rs
-msgid "Press Enter when you are done launching."
+msgid "{finish_prompt} when you are done launching."
 msgstr ""
 
 #: games/liberty-lights/src/tutorial.rs
@@ -61828,16 +61869,20 @@ msgid "Swing."
 msgstr ""
 
 #. placeholders: {primary}
-#. one sentence of a longer line
 #: games/midnight-lanes/src/tutorial.rs
-msgid "Swing again, and press {primary} right as the hum stops rising."
+msgid "press {primary}"
 msgstr ""
 
-#. placeholders: {release_words}, {primary}
+#. placeholders: {again_p}
+#. one sentence of a longer line
+#: games/midnight-lanes/src/tutorial.rs
+msgid "Swing again, and {again_p} right as the hum stops rising."
+msgstr ""
+
+#. placeholders: {release_words}, {again_p}
 #: games/midnight-lanes/src/tutorial.rs
 msgid ""
-"{release_words} Swing again, and press {primary} right as the hum stops "
-"rising."
+"{release_words} Swing again, and {again_p} right as the hum stops rising."
 msgstr ""
 
 #. one sentence of a longer line
@@ -61845,19 +61890,18 @@ msgstr ""
 msgid "The swing ran out."
 msgstr ""
 
-#. placeholders: {control_prompt}, {primary}
+#. placeholders: {control_prompt}, {again_p}
 #: games/midnight-lanes/src/tutorial.rs
 msgid ""
-"The swing ran out. {control_prompt} again, then press {primary} once more "
-"at the top of the swing."
+"The swing ran out. {control_prompt} again, then {again_p} once more at the "
+"top of the swing."
 msgstr ""
 
-#. placeholders: {control_prompt}, {primary}
+#. placeholders: {control_prompt}, {again_p}
 #. one sentence of a longer line
 #: games/midnight-lanes/src/tutorial.rs
 msgid ""
-"{control_prompt} again, then press {primary} once more at the top of the "
-"swing."
+"{control_prompt} again, then {again_p} once more at the top of the swing."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -69299,9 +69343,14 @@ msgid "{line} Its lane is the left lane."
 msgstr ""
 
 #. placeholders: {slow}
+#: games/neon-rail/src/tutorial.rs
+msgid "press {slow}"
+msgstr ""
+
+#. placeholders: {slow_act}
 #. one sentence of a longer line
 #: games/neon-rail/src/tutorial.rs
-msgid "Shift into its lane, or press {slow} for a slowdown pulse."
+msgid "Shift into its lane, or {slow_act} for a slowdown pulse."
 msgstr ""
 
 #. one sentence of a longer line
@@ -69309,11 +69358,11 @@ msgstr ""
 msgid "That sound on your right is a fast passer."
 msgstr ""
 
-#. placeholders: {slow}
+#. placeholders: {slow_act}
 #: games/neon-rail/src/tutorial.rs
 msgid ""
-"That sound on your right is a fast passer. Shift into its lane, or press "
-"{slow} for a slowdown pulse."
+"That sound on your right is a fast passer. Shift into its lane, or "
+"{slow_act} for a slowdown pulse."
 msgstr ""
 
 #: games/neon-rail/src/tutorial.rs
@@ -69335,17 +69384,17 @@ msgstr ""
 msgid "A blockade is ahead, across all three lanes."
 msgstr ""
 
-#. placeholders: {boost}
+#. placeholders: {control_prompt}
 #: games/neon-rail/src/tutorial.rs
 msgid ""
-"A blockade is ahead, across all three lanes. Press {boost} to boost through "
-"it now."
+"A blockade is ahead, across all three lanes. {control_prompt} to boost "
+"through it now."
 msgstr ""
 
-#. placeholders: {boost}
+#. placeholders: {control_prompt}
 #. one sentence of a longer line
 #: games/neon-rail/src/tutorial.rs
-msgid "Press {boost} to boost through it now."
+msgid "{control_prompt} to boost through it now."
 msgstr ""
 
 #: games/neon-rail/src/tutorial.rs
@@ -69436,7 +69485,7 @@ msgstr ""
 #. one sentence of a longer line
 #: games/neon-rail/src/tutorial.rs
 msgid ""
-"Shift into a lane just after it crosses it, or press {slow} to ease it past."
+"Shift into a lane just after it crosses it, or {slow} to ease it past."
 msgstr ""
 
 #. one sentence of a longer line
@@ -69449,7 +69498,7 @@ msgstr ""
 msgid ""
 "That is crossing traffic. It sweeps across all three lanes and hits only "
 "the lane it is passing. Shift into a lane just after it crosses it, or "
-"press {slow} to ease it past."
+"{slow} to ease it past."
 msgstr ""
 
 #: games/neon-rail/src/tutorial.rs
@@ -86322,9 +86371,14 @@ msgid "A third tune for the music box, bright and twinkling."
 msgstr ""
 
 #. placeholders: {p}
+#: games/slow-kettle/src/tutorial.rs games/stargazer/src/tutorial.rs games/tide-pools/src/outing.rs
+msgid "press {p}"
+msgstr ""
+
+#. placeholders: {press_p}
 #. one sentence of a longer line
 #: games/slow-kettle/src/tutorial.rs
-msgid "Find Sencha, then press {p} to put it in the pot."
+msgid "Find Sencha, then {press_p} to put it in the pot."
 msgstr ""
 
 #. placeholders: {sentence_start}, {d}
@@ -86333,11 +86387,11 @@ msgstr ""
 msgid "{sentence_start} and {d} move along your tea shelf."
 msgstr ""
 
-#. placeholders: {sentence_start}, {d}, {p}
+#. placeholders: {sentence_start}, {d}, {press_p}
 #: games/slow-kettle/src/tutorial.rs
 msgid ""
-"{sentence_start} and {d} move along your tea shelf. Find Sencha, then press "
-"{p} to put it in the pot."
+"{sentence_start} and {d} move along your tea shelf. Find Sencha, then "
+"{press_p} to put it in the pot."
 msgstr ""
 
 #: games/slow-kettle/src/tutorial.rs
@@ -86354,11 +86408,11 @@ msgstr ""
 msgid "It rumbles as it warms, then hisses from about {degrees}."
 msgstr ""
 
-#. placeholders: {degrees2}, {p}
+#. placeholders: {degrees2}, {press_p}
 #. one sentence of a longer line
 #: games/slow-kettle/src/tutorial.rs
 msgid ""
-"Sencha wants water around {degrees2}, before the whistle: press {p} again "
+"Sencha wants water around {degrees2}, before the whistle: {press_p} again "
 "to pour then."
 msgstr ""
 
@@ -86368,12 +86422,12 @@ msgstr ""
 msgid "{sentence_start2} checks the temperature."
 msgstr ""
 
-#. placeholders: {sentence_start}, {degrees}, {degrees2}, {p}, {sentence_start2}
+#. placeholders: {sentence_start}, {degrees}, {degrees2}, {press_p}, {sentence_start2}
 #: games/slow-kettle/src/tutorial.rs
 msgid ""
 "{sentence_start} puts the kettle on. It rumbles as it warms, then hisses "
 "from about {degrees}. Sencha wants water around {degrees2}, before the "
-"whistle: press {p} again to pour then. {sentence_start2} checks the "
+"whistle: {press_p} again to pour then. {sentence_start2} checks the "
 "temperature."
 msgstr ""
 
@@ -86420,17 +86474,17 @@ msgstr ""
 msgid "Poured at {deg}, {why}."
 msgstr ""
 
-#. placeholders: {deg}, {why}, {control_name}
+#. placeholders: {deg}, {why}, {control_prompt}
 #: games/slow-kettle/src/tutorial.rs
 msgid ""
-"Poured at {deg}, {why}. Fresh water in the kettle. Press {control_name} to "
-"try again."
+"Poured at {deg}, {why}. Fresh water in the kettle. {control_prompt} to try "
+"again."
 msgstr ""
 
-#. placeholders: {control_name}
+#. placeholders: {control_prompt}
 #. one sentence of a longer line
 #: games/slow-kettle/src/tutorial.rs
-msgid "Press {control_name} to try again."
+msgid "{control_prompt} to try again."
 msgstr ""
 
 #. one sentence of a longer line
@@ -96821,16 +96875,16 @@ msgid ""
 "faster as you near it. Turn it on now."
 msgstr ""
 
-#. placeholders: {p}
+#. placeholders: {press_p}
 #. one sentence of a longer line
 #: games/stargazer/src/tutorial.rs
-msgid "Land on the star that is called next and press {p} to trace it."
+msgid "Land on the star that is called next and {press_p} to trace it."
 msgstr ""
 
-#. placeholders: {p}
+#. placeholders: {press_p}
 #: games/stargazer/src/tutorial.rs
 msgid ""
-"Land on the star that is called next and press {p} to trace it. Trace one "
+"Land on the star that is called next and {press_p} to trace it. Trace one "
 "star now."
 msgstr ""
 
@@ -100103,11 +100157,6 @@ msgstr ""
 msgid ""
 "You are leaning in. When a creature calls in this pool, {format} right "
 "after to gather it."
-msgstr ""
-
-#. placeholders: {p}
-#: games/tide-pools/src/outing.rs
-msgid "press {p}"
 msgstr ""
 
 #. one sentence of a longer line
@@ -104771,20 +104820,14 @@ msgstr ""
 msgid "Midnight Countdown: {name}."
 msgstr ""
 
-#. placeholders: {name}, {primary}, {key}, {key2}
+#. placeholders: {name}, {primary}, {key}, {key2}, {press_primary}
 #: games/winter-wonderland/src/count_run.rs
 msgid ""
 "Midnight Countdown: {name}. Ten minutes to midnight, and the full orchestra "
 "is here from the first call. The band plays a one-bar call; answer it in "
 "the next bar, on the same beats. Bells are {primary}, the drum is {key}, "
-"the horn is {key2}. The party starts at full energy; misses drain it. Press "
-"{primary} to start. A bar counts you in."
-msgstr ""
-
-#. placeholders: {primary}
-#. one sentence of a longer line
-#: games/winter-wonderland/src/count_run.rs
-msgid "Press {primary} to start."
+"the horn is {key2}. The party starts at full energy; misses drain it. "
+"{press_primary} to start. A bar counts you in."
 msgstr ""
 
 #. one sentence of a longer line
@@ -104802,6 +104845,12 @@ msgstr ""
 #. one sentence of a longer line
 #: games/winter-wonderland/src/count_run.rs
 msgid "The party starts at full energy; misses drain it."
+msgstr ""
+
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+#: games/winter-wonderland/src/count_run.rs
+msgid "{press_primary} to start."
 msgstr ""
 
 #. placeholders: {level}, {name}
@@ -104825,12 +104874,12 @@ msgstr ""
 msgid " This is practice: the party never fizzles, and nothing is saved."
 msgstr ""
 
-#. placeholders: {practice}, {primary}
+#. placeholders: {practice}, {press_primary}
 #. one sentence of a longer line
 #: games/winter-wonderland/src/count_run.rs
 msgid ""
-"Good answers lift the party's energy; misses drain it.{practice} Press "
-"{primary} to start."
+"Good answers lift the party's energy; misses drain it.{practice} "
+"{press_primary} to start."
 msgstr ""
 
 #. placeholders: {level}, {name}
@@ -104839,13 +104888,13 @@ msgstr ""
 msgid "Midnight Countdown, night {level}: {name}."
 msgstr ""
 
-#. placeholders: {level}, {name}, {primary}, {practice}
+#. placeholders: {level}, {name}, {primary}, {practice}, {press_primary}
 #: games/winter-wonderland/src/count_run.rs
 msgid ""
 "Midnight Countdown, night {level}: {name}. Ten minutes to midnight. The "
 "band plays a one-bar call on bells; answer it in the next bar, on the same "
 "beats, with {primary}. Good answers lift the party's energy; misses drain "
-"it.{practice} Press {primary} to start. A bar counts you in."
+"it.{practice} {press_primary} to start. A bar counts you in."
 msgstr ""
 
 #. one sentence of a longer line
@@ -104873,27 +104922,27 @@ msgstr ""
 msgid "Bells are still {primary}."
 msgstr ""
 
-#. placeholders: {primary}
-#. one sentence of a longer line
-#: games/winter-wonderland/src/count_run.rs
-msgid "Press {primary} to play on."
-msgstr ""
-
 #. one sentence of a longer line
 #: games/winter-wonderland/src/count_run.rs
 msgid "Seven minutes to midnight."
 msgstr ""
 
-#. placeholders: {key}, {primary}
+#. placeholders: {key}, {primary}, {press_primary}
 #: games/winter-wonderland/src/count_run.rs
 msgid ""
 "Seven minutes to midnight. The drums join in. Answer a drum with {key}. "
-"Bells are still {primary}. Press {primary} to play on."
+"Bells are still {primary}. {press_primary} to play on."
 msgstr ""
 
 #. one sentence of a longer line
 #: games/winter-wonderland/src/count_run.rs
 msgid "The drums join in."
+msgstr ""
+
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+#: games/winter-wonderland/src/count_run.rs
+msgid "{press_primary} to play on."
 msgstr ""
 
 #. placeholders: {key}
@@ -104907,11 +104956,11 @@ msgstr ""
 msgid "Four minutes to midnight."
 msgstr ""
 
-#. placeholders: {key}, {primary}
+#. placeholders: {key}, {press_primary}
 #: games/winter-wonderland/src/count_run.rs
 msgid ""
 "Four minutes to midnight. The horns join in. Answer a horn with {key}. "
-"Press {primary} to play on."
+"{press_primary} to play on."
 msgstr ""
 
 #. one sentence of a longer line
@@ -104924,29 +104973,29 @@ msgstr ""
 msgid "Answer all of it, for double points, to ring in midnight."
 msgstr ""
 
-#. placeholders: {primary}
-#. one sentence of a longer line
-#: games/winter-wonderland/src/count_run.rs
-msgid "Press {primary} when you are ready."
-msgstr ""
-
 #. one sentence of a longer line
 #: games/winter-wonderland/src/count_run.rs
 msgid "The final seconds."
 msgstr ""
 
-#. placeholders: {primary}
+#. placeholders: {press_primary}
 #: games/winter-wonderland/src/count_run.rs
 msgid ""
 "The final seconds. The full orchestra plays one long two-bar call with "
 "bells, drums and horns. Answer all of it, for double points, to ring in "
-"midnight. Press {primary} when you are ready."
+"midnight. {press_primary} when you are ready."
 msgstr ""
 
 #. one sentence of a longer line
 #: games/winter-wonderland/src/count_run.rs
 msgid ""
 "The full orchestra plays one long two-bar call with bells, drums and horns."
+msgstr ""
+
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+#: games/winter-wonderland/src/count_run.rs
+msgid "{press_primary} when you are ready."
 msgstr ""
 
 #. placeholders: {key}, {name}
@@ -106056,18 +106105,18 @@ msgstr ""
 #: games/winter-wonderland/src/desk_run.rs
 msgid ""
 "Each letter wishes for one thing. Think about how it would sound in a box. "
-"Press {p} when you are ready."
-msgstr ""
-
-#. placeholders: {p}
-#. one sentence of a longer line
-#: games/winter-wonderland/src/desk_run.rs
-msgid "Press {p} when you are ready."
+"{p} when you are ready."
 msgstr ""
 
 #. one sentence of a longer line
 #: games/winter-wonderland/src/desk_run.rs
 msgid "Think about how it would sound in a box."
+msgstr ""
+
+#. placeholders: {p}
+#. one sentence of a longer line
+#: games/winter-wonderland/src/desk_run.rs
+msgid "{p} when you are ready."
 msgstr ""
 
 #. placeholders: {level}, {else}, {len}, {letters}, {at}, {shelf}, {score}
@@ -107197,7 +107246,13 @@ msgstr ""
 #: games/winter-wonderland/src/sort_run.rs
 msgid ""
 "Remember who wants what, and where they stand. Each wish would make its own "
-"sound in a box. Press {primary} when you are ready."
+"sound in a box. {primary} when you are ready."
+msgstr ""
+
+#. placeholders: {primary}
+#. one sentence of a longer line
+#: games/winter-wonderland/src/sort_run.rs
+msgid "{primary} when you are ready."
 msgstr ""
 
 #. placeholders: {level}, {else}, {sorted}, {quota}, {clock}, {score}
@@ -107804,11 +107859,11 @@ msgstr ""
 msgid "First up is Gift Sort."
 msgstr ""
 
-#. placeholders: {wishes}, {sentence_start}
+#. placeholders: {wishes}, {control_prompt}
 #: games/winter-wonderland/src/tutorial.rs
 msgid ""
 "First up is Gift Sort. Here is who is waiting, and how each wish sounds "
-"inside a box. {wishes} Press {sentence_start} to start the belt."
+"inside a box. {wishes} {control_prompt} to start the belt."
 msgstr ""
 
 #. one sentence of a longer line
@@ -107816,10 +107871,10 @@ msgstr ""
 msgid "Here is who is waiting, and how each wish sounds inside a box."
 msgstr ""
 
-#. placeholders: {wishes}, {sentence_start}
+#. placeholders: {wishes}, {control_prompt}
 #. one sentence of a longer line
 #: games/winter-wonderland/src/tutorial.rs
-msgid "{wishes} Press {sentence_start} to start the belt."
+msgid "{wishes} {control_prompt} to start the belt."
 msgstr ""
 
 #: games/winter-wonderland/src/tutorial.rs
@@ -107906,12 +107961,16 @@ msgstr ""
 msgid "The first letter is open. {letter_text}"
 msgstr ""
 
-#. placeholders: {sentence_start3}
+#. placeholders: {sentence_start}
+#: games/winter-wonderland/src/tutorial.rs
+msgid "press {sentence_start}"
+msgstr ""
+
+#. placeholders: {press_rep}
 #. one sentence of a longer line
 #: games/winter-wonderland/src/tutorial.rs
 msgid ""
-"Find the box that matches the wish, or press {sentence_start3} to read the "
-"letter again."
+"Find the box that matches the wish, or {press_rep} to read the letter again."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}, {sentence_start2}
@@ -107922,12 +107981,12 @@ msgid ""
 "the box in front of you."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {sentence_start2}, {sentence_start3}
+#. placeholders: {sentence_start}, {r}, {sentence_start2}, {press_rep}
 #: games/winter-wonderland/src/tutorial.rs
 msgid ""
 "{sentence_start} and {r} walk along the shelf, and {sentence_start2} shakes "
-"the box in front of you. Find the box that matches the wish, or press "
-"{sentence_start3} to read the letter again."
+"the box in front of you. Find the box that matches the wish, or {press_rep} "
+"to read the letter again."
 msgstr ""
 
 #: games/winter-wonderland/src/tutorial.rs
