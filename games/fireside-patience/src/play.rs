@@ -45,8 +45,21 @@ pub fn touch_words(ctx: &Ctx<Parlor>, line: String) -> String {
             UNDO_GESTURE.instruction()
         ),
     )
+    .replace(
+        "Backspace undoes your last move, as often as you like. Press it now.",
+        &format!(
+            "A {undo} undoes your last move, as often as you like. {} now.",
+            UNDO_GESTURE.instruction()
+        ),
+    )
+    .replace("Backspace undoes a move.", &format!("A {undo} undoes a move."))
     .replace("Backspace undoes.", &format!("A {undo} undoes."))
     .replace("Backspace puts", &format!("A {undo} puts"))
+    .replace(
+        "That is every key. Finish the deal. F1 repeats the next move, and Escape leaves the tutorial.",
+        "That is every gesture. Finish the deal. Flick up with two fingers to repeat the next move, and flick down with two fingers to leave the tutorial.",
+    )
+    .replace("Press it now.", "Try it now.")
     .replace(
         "Home and End jump to the first pile and the last foundation.",
         &format!(

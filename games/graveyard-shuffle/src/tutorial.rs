@@ -60,9 +60,10 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, room: Live<Floor>) -> Lesson {
         )
         .teaches(&[ParlorAction::Primary]);
 
+    let names = ctx.keys_or_touch("key", "gesture");
     let dance = room.step(
         format!(
-            "Each monster calls one beat before its move. A low groan is the zombie: {d}. A rattle of bones is the skeleton: {u}. A dusty moan is the mummy: {p}. For now, the music waits for each move and names its key. Dance {STEPS} moves.",
+            "Each monster calls one beat before its move. A low groan is the zombie: {d}. A rattle of bones is the skeleton: {u}. A dusty moan is the mummy: {p}. For now, the music waits for each move and names its {names}. Dance {STEPS} moves.",
         ),
         {
             let mut missed = 0;

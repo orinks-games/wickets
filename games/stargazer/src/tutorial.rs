@@ -87,9 +87,14 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, hill: Live<NightScreen>) -> Lesson {
     )
     .teaches(&[ParlorAction::Secondary]);
 
+    let press_p = if ctx.uses_touch() {
+        p.clone()
+    } else {
+        format!("press {p}")
+    };
     let trace = hill.step(
         format!(
-            "Land on the star that is called next and press {p} to trace it. Trace one star now."
+            "Land on the star that is called next and {press_p} to trace it. Trace one star now."
         ),
         |s: &NightScreen, _| {
             (s.night.traced.values().sum::<usize>() >= 1).then(|| {

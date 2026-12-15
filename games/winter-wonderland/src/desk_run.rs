@@ -745,9 +745,9 @@ impl State<Parlor> for DeskRun {
                 ctx.say(b);
             }
             (Phase::Briefing, ParlorAction::Hint) => {
-                let p = Self::name(ctx, ParlorAction::Primary);
+                let p = ctx.control_prompt(ParlorAction::Primary);
                 ctx.say(format!(
-                    "Each letter wishes for one thing. Think about how it would sound in a box. Press {p} when you are ready."
+                    "Each letter wishes for one thing. Think about how it would sound in a box. {p} when you are ready."
                 ));
             }
             (Phase::Briefing, _) => {

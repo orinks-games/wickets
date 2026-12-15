@@ -778,9 +778,9 @@ impl State<Parlor> for SortRun {
                 ctx.say(b);
             }
             (Phase::Briefing, ParlorAction::Hint) => {
-                let primary = Self::name(ctx, ParlorAction::Primary);
+                let primary = ctx.control_prompt(ParlorAction::Primary);
                 ctx.say(format!(
-                    "Remember who wants what, and where they stand. Each wish would make its own sound in a box. Press {primary} when you are ready."
+                    "Remember who wants what, and where they stand. Each wish would make its own sound in a box. {primary} when you are ready."
                 ));
             }
             (Phase::Briefing, _) => {

@@ -132,8 +132,13 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                         // Well off the top: the ball stays in hand, and
                         // the swing is tried again.
                         let primary = ctx.control_name(ParlorAction::Primary);
+                        let again_p = if ctx.uses_touch() {
+                            primary
+                        } else {
+                            format!("press {primary}")
+                        };
                         return Reply::say(format!(
-                            "{} Swing again, and press {primary} right as the hum stops rising.",
+                            "{} Swing again, and {again_p} right as the hum stops rising.",
                             release_words(error)
                         ));
                     }
@@ -155,8 +160,13 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         ctx.audio.stop(s, 40);
         ball.swing = None;
         let primary = ctx.control_name(ParlorAction::Primary);
+        let again_p = if ctx.uses_touch() {
+            primary
+        } else {
+            format!("press {primary}")
+        };
         Some(Reply::say(format!(
-            "The swing ran out. {} again, then press {primary} once more at the top of the swing.",
+            "The swing ran out. {} again, then {again_p} once more at the top of the swing.",
             ctx.control_prompt(ParlorAction::Primary)
         )))
     })

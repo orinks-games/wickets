@@ -49,8 +49,8 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
     // opening line and this prompt.
     let wishes = belt.with(|s| s.wishes(ctx));
     let brief_prompt = format!(
-        "First up is Gift Sort. Here is who is waiting, and how each wish sounds inside a box. {wishes} Press {} to start the belt.",
-        sentence_start(&p)
+        "First up is Gift Sort. Here is who is waiting, and how each wish sounds inside a box. {wishes} {} to start the belt.",
+        ctx.control_prompt(ParlorAction::Primary)
     );
     let held = belt.clone();
     let brief = belt
@@ -115,12 +115,16 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, belt: Live<SortRun>, desk: Live<DeskRun>
             },
         )
         .teaches(&[ParlorAction::Primary]);
+    let press_rep = if ctx.uses_touch() {
+        rep.clone()
+    } else {
+        format!("press {}", sentence_start(&rep))
+    };
     let find = desk.step(
         format!(
-            "{} and {r} walk along the shelf, and {} shakes the box in front of you. Find the box that matches the wish, or press {} to read the letter again.",
+            "{} and {r} walk along the shelf, and {} shakes the box in front of you. Find the box that matches the wish, or {press_rep} to read the letter again.",
             sentence_start(&l),
             sentence_start(&p),
-            sentence_start(&rep)
         ),
         |s: &DeskRun, _| {
             let st = s.stack();
