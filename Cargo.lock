@@ -174,6 +174,8 @@ dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -195,6 +197,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -770,6 +773,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -966,6 +970,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -1002,6 +1007,8 @@ dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -1521,6 +1528,8 @@ dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -1531,6 +1540,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -1541,6 +1551,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -1601,6 +1612,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2173,10 +2185,12 @@ name = "rooftop-garden"
 version = "1.10.1"
 dependencies = [
  "hearken",
+ "log",
  "parlor-core",
  "serde",
  "serde_json",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2452,6 +2466,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2517,6 +2532,7 @@ dependencies = [
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2823,6 +2839,8 @@ dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]

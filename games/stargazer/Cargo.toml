@@ -25,6 +25,7 @@ path = "tests/all.rs"
 [dependencies]
 hearken.workspace = true
 parlor-core.workspace = true
+wickets-rules.workspace = true
 serde.workspace = true
 
 [build-dependencies]

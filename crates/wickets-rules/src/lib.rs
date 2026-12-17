@@ -11,11 +11,13 @@
 pub mod fixed_step;
 mod period;
 mod rng;
+mod season;
 pub mod text;
 
 pub use fixed_step::FixedStep;
 pub use period::Period;
 pub use rng::Rng;
+pub use season::{MonthOfYear, Season};
 
 /// Maths the same to the last bit everywhere, for rule files to use.
 pub use libm;
