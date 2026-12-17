@@ -46,10 +46,15 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
         song: KettleSong::default(),
     }));
 
+    let press_p = if ctx.uses_touch() {
+        p.clone()
+    } else {
+        format!("press {p}")
+    };
     let b = Rc::clone(&brew);
     let shelf = Step::new(
         format!(
-            "{} and {d} move along your tea shelf. Find Sencha, then press {p} to put it in the pot.",
+            "{} and {d} move along your tea shelf. Find Sencha, then {press_p} to put it in the pot.",
             sentence_start(&u)
         ),
         move |ctx, a| {
@@ -84,7 +89,7 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
     let b2 = Rc::clone(&brew);
     let kettle = Step::new(
         format!(
-            "{} puts the kettle on. It rumbles as it warms, then hisses from about {}. Sencha wants water around {}, before the whistle: press {p} again to pour then. {} checks the temperature.",
+            "{} puts the kettle on. It rumbles as it warms, then hisses from about {}. Sencha wants water around {}, before the whistle: {press_p} again to pour then. {} checks the temperature.",
             sentence_start(&p),
             parlor_core::units::degrees(80.0),
             parlor_core::units::degrees(sencha.heat as f64),
@@ -133,8 +138,8 @@ pub fn lesson(ctx: &mut Ctx<Parlor>) -> Lesson {
                         b.service.kettle.temp = crate::rules::ROOM;
                         b.service.choose(sencha);
                         Reply::say(format!(
-                            "Poured at {deg}, {why}. Fresh water in the kettle. Press {} to try again.",
-                            ctx.control_name(ParlorAction::Primary)
+                            "Poured at {deg}, {why}. Fresh water in the kettle. {} to try again.",
+                            ctx.control_prompt(ParlorAction::Primary)
                         ))
                     }
                 }

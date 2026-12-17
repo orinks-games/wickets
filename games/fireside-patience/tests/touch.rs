@@ -87,4 +87,15 @@ fn touch_help_names_gestures_not_keys() {
     for key in ["Backspace", "Home", "Escape", "F1", "Space", "Tab"] {
         assert!(!help.contains(key), "{key} in {help}");
     }
+    for line in [
+        "Backspace undoes your last move, as often as you like. Press it now.",
+        "You cannot win from here. Backspace undoes a move.",
+        "That is every key. Finish the deal. F1 repeats the next move, and Escape leaves the tutorial.",
+        "Tap reads each place's top card. Press it now.",
+    ] {
+        let rewritten = fireside_patience::play::touch_words(&h.app.ctx, line.to_string());
+        for key in ["Backspace", "F1", "Escape", "Press it now.", "every key"] {
+            assert!(!rewritten.contains(key), "{key} in {rewritten}");
+        }
+    }
 }

@@ -51,7 +51,7 @@ jobs:
       contents: read
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Select Xcode 27 or later and verify the iOS SDK
         shell: bash
@@ -131,7 +131,7 @@ jobs:
           fi
           echo "ref=$ref" >> "$GITHUB_OUTPUT"
       - name: Check out the private overlay
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: orinks-games/wickets-secrets
           ref: ${{ steps.overlay.outputs.ref }}

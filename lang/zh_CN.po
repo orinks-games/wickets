@@ -20915,6 +20915,26 @@ msgstr ""
 msgid "{instruction} now."
 msgstr ""
 
+msgid "Backspace undoes your last move, as often as you like. Press it now."
+msgstr ""
+
+#. placeholders: {undo}
+#. one sentence of a longer line
+msgid "A {undo} undoes your last move, as often as you like."
+msgstr ""
+
+#. placeholders: {undo}, {instruction}
+msgid ""
+"A {undo} undoes your last move, as often as you like. {instruction} now."
+msgstr ""
+
+#. placeholders: {undo}
+msgid "A {undo} undoes a move."
+msgstr ""
+
+msgid "Backspace undoes a move."
+msgstr ""
+
 #. placeholders: {undo}
 msgid "A {undo} undoes."
 msgstr ""
@@ -20927,6 +20947,16 @@ msgid "A {undo} puts"
 msgstr ""
 
 msgid "Backspace puts"
+msgstr ""
+
+msgid ""
+"That is every key. Finish the deal. F1 repeats the next move, and Escape "
+"leaves the tutorial."
+msgstr ""
+
+msgid ""
+"That is every gesture. Finish the deal. Flick up with two fingers to repeat "
+"the next move, and flick down with two fingers to leave the tutorial."
 msgstr ""
 
 msgid "Home and End jump to the first pile and the last foundation."
@@ -21952,14 +21982,6 @@ msgstr ""
 
 msgid "Return to the Fireside Patience title."
 msgstr "返回Fireside Patience标题菜单。"
-
-msgid ""
-"That is every key. Finish the deal. F1 repeats the next move, and Escape "
-"leaves the tutorial."
-msgstr ""
-
-msgid "Backspace undoes your last move, as often as you like. Press it now."
-msgstr ""
 
 #. placeholders: {sentence_start}
 #. one sentence of a longer line
@@ -26420,10 +26442,10 @@ msgstr "通过了。"
 msgid "{sentence_start} gives the nearest danger, your speed and your lane."
 msgstr ""
 
-#. placeholders: {sentence_start}
+#. placeholders: {sentence_start}, {try_now}
 msgid ""
-"{sentence_start} gives the nearest danger, your speed and your lane. Press "
-"it now."
+"{sentence_start} gives the nearest danger, your speed and your lane. "
+"{try_now}"
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -26431,8 +26453,8 @@ msgstr ""
 msgid "{sentence_start} gives advice on the next hazard."
 msgstr ""
 
-#. placeholders: {sentence_start}
-msgid "{sentence_start} gives advice on the next hazard. Press it now."
+#. placeholders: {sentence_start}, {try_now}
+msgid "{sentence_start} gives advice on the next hazard. {try_now}"
 msgstr ""
 
 msgid ""
@@ -27660,16 +27682,17 @@ msgstr "跳{STEPS}个动作。"
 msgid "Each monster calls one beat before its move."
 msgstr ""
 
-#. placeholders: {d}, {u}, {p}, {STEPS}
+#. placeholders: {d}, {u}, {p}, {names}, {STEPS}
 msgid ""
 "Each monster calls one beat before its move. A low groan is the zombie: "
 "{d}. A rattle of bones is the skeleton: {u}. A dusty moan is the mummy: "
-"{p}. For now, the music waits for each move and names its key. Dance "
+"{p}. For now, the music waits for each move and names its {names}. Dance "
 "{STEPS} moves."
 msgstr ""
 
+#. placeholders: {names}
 #. one sentence of a longer line
-msgid "For now, the music waits for each move and names its key."
+msgid "For now, the music waits for each move and names its {names}."
 msgstr ""
 
 msgid "Right on the beat is spot on, for 3 points."
@@ -46032,11 +46055,22 @@ msgid ""
 "Each firework scores for the right kind, the right spot and accurate timing."
 msgstr ""
 
+#. placeholders: {sentence_start}, {down}, {name}, {p}, {describe}
+msgid ""
+"{sentence_start} or {down} to choose a {name}, then {p} to launch it: "
+"{describe}."
+msgstr ""
+
+#. placeholders: {name}, {p}, {describe}
+msgid "Choose a {name} and {p} to launch it: {describe}."
+msgstr ""
+
 #. placeholders: {digit}, {name}, {describe}
 msgid "Press {digit} for a {name}: {describe}."
 msgstr ""
 
-msgid "Press Enter when you are done launching."
+#. placeholders: {finish_prompt}
+msgid "{finish_prompt} when you are done launching."
 msgstr ""
 
 msgid "You are the director of the Fourth of July fireworks show"
@@ -49502,31 +49536,33 @@ msgid "Swing."
 msgstr "摆臂。"
 
 #. placeholders: {primary}
-#. one sentence of a longer line
-msgid "Swing again, and press {primary} right as the hum stops rising."
+msgid "press {primary}"
 msgstr ""
 
-#. placeholders: {release_words}, {primary}
+#. placeholders: {again_p}
+#. one sentence of a longer line
+msgid "Swing again, and {again_p} right as the hum stops rising."
+msgstr ""
+
+#. placeholders: {release_words}, {again_p}
 msgid ""
-"{release_words} Swing again, and press {primary} right as the hum stops "
-"rising."
+"{release_words} Swing again, and {again_p} right as the hum stops rising."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "The swing ran out."
 msgstr "摆臂结束了。"
 
-#. placeholders: {control_prompt}, {primary}
+#. placeholders: {control_prompt}, {again_p}
 msgid ""
-"The swing ran out. {control_prompt} again, then press {primary} once more "
-"at the top of the swing."
+"The swing ran out. {control_prompt} again, then {again_p} once more at the "
+"top of the swing."
 msgstr ""
 
-#. placeholders: {control_prompt}, {primary}
+#. placeholders: {control_prompt}, {again_p}
 #. one sentence of a longer line
 msgid ""
-"{control_prompt} again, then press {primary} once more at the top of the "
-"swing."
+"{control_prompt} again, then {again_p} once more at the top of the swing."
 msgstr ""
 
 #. placeholders: {sentence_start}
@@ -55611,18 +55647,22 @@ msgid "{line} Its lane is the left lane."
 msgstr ""
 
 #. placeholders: {slow}
+msgid "press {slow}"
+msgstr ""
+
+#. placeholders: {slow_act}
 #. one sentence of a longer line
-msgid "Shift into its lane, or press {slow} for a slowdown pulse."
+msgid "Shift into its lane, or {slow_act} for a slowdown pulse."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "That sound on your right is a fast passer."
 msgstr ""
 
-#. placeholders: {slow}
+#. placeholders: {slow_act}
 msgid ""
-"That sound on your right is a fast passer. Shift into its lane, or press "
-"{slow} for a slowdown pulse."
+"That sound on your right is a fast passer. Shift into its lane, or "
+"{slow_act} for a slowdown pulse."
 msgstr ""
 
 msgid "That sound ahead in your lane is debris. Shift into another lane."
@@ -55640,15 +55680,15 @@ msgstr "{line}躲开了：它从另一条航道经过"
 msgid "A blockade is ahead, across all three lanes."
 msgstr ""
 
-#. placeholders: {boost}
+#. placeholders: {control_prompt}
 msgid ""
-"A blockade is ahead, across all three lanes. Press {boost} to boost through "
-"it now."
+"A blockade is ahead, across all three lanes. {control_prompt} to boost "
+"through it now."
 msgstr ""
 
-#. placeholders: {boost}
+#. placeholders: {control_prompt}
 #. one sentence of a longer line
-msgid "Press {boost} to boost through it now."
+msgid "{control_prompt} to boost through it now."
 msgstr ""
 
 msgid "Breached"
@@ -55721,7 +55761,7 @@ msgstr ""
 #. placeholders: {slow}
 #. one sentence of a longer line
 msgid ""
-"Shift into a lane just after it crosses it, or press {slow} to ease it past."
+"Shift into a lane just after it crosses it, or {slow} to ease it past."
 msgstr ""
 
 #. one sentence of a longer line
@@ -55732,7 +55772,7 @@ msgstr ""
 msgid ""
 "That is crossing traffic. It sweeps across all three lanes and hits only "
 "the lane it is passing. Shift into a lane just after it crosses it, or "
-"press {slow} to ease it past."
+"{slow} to ease it past."
 msgstr ""
 
 msgid "Crossing traffic hit. Shift in just after it crosses a lane. Again."
@@ -69311,19 +69351,23 @@ msgid "A third tune for the music box, bright and twinkling."
 msgstr "八音盒的第三首曲子，明亮而闪烁。"
 
 #. placeholders: {p}
+msgid "press {p}"
+msgstr ""
+
+#. placeholders: {press_p}
 #. one sentence of a longer line
-msgid "Find Sencha, then press {p} to put it in the pot."
-msgstr "找到煎茶，然后按{p}把它放进壶里。"
+msgid "Find Sencha, then {press_p} to put it in the pot."
+msgstr ""
 
 #. placeholders: {sentence_start}, {d}
 #. one sentence of a longer line
 msgid "{sentence_start} and {d} move along your tea shelf."
 msgstr ""
 
-#. placeholders: {sentence_start}, {d}, {p}
+#. placeholders: {sentence_start}, {d}, {press_p}
 msgid ""
-"{sentence_start} and {d} move along your tea shelf. Find Sencha, then press "
-"{p} to put it in the pot."
+"{sentence_start} and {d} move along your tea shelf. Find Sencha, then "
+"{press_p} to put it in the pot."
 msgstr ""
 
 msgid "This lesson uses Sencha. Choose Sencha from the shelf."
@@ -69337,10 +69381,10 @@ msgstr "煎茶放进壶里了。"
 msgid "It rumbles as it warms, then hisses from about {degrees}."
 msgstr ""
 
-#. placeholders: {degrees2}, {p}
+#. placeholders: {degrees2}, {press_p}
 #. one sentence of a longer line
 msgid ""
-"Sencha wants water around {degrees2}, before the whistle: press {p} again "
+"Sencha wants water around {degrees2}, before the whistle: {press_p} again "
 "to pour then."
 msgstr ""
 
@@ -69349,11 +69393,11 @@ msgstr ""
 msgid "{sentence_start2} checks the temperature."
 msgstr ""
 
-#. placeholders: {sentence_start}, {degrees}, {degrees2}, {p}, {sentence_start2}
+#. placeholders: {sentence_start}, {degrees}, {degrees2}, {press_p}, {sentence_start2}
 msgid ""
 "{sentence_start} puts the kettle on. It rumbles as it warms, then hisses "
 "from about {degrees}. Sencha wants water around {degrees2}, before the "
-"whistle: press {p} again to pour then. {sentence_start2} checks the "
+"whistle: {press_p} again to pour then. {sentence_start2} checks the "
 "temperature."
 msgstr ""
 
@@ -69391,16 +69435,16 @@ msgstr "水壶里换了新水。"
 msgid "Poured at {deg}, {why}."
 msgstr ""
 
-#. placeholders: {deg}, {why}, {control_name}
+#. placeholders: {deg}, {why}, {control_prompt}
 msgid ""
-"Poured at {deg}, {why}. Fresh water in the kettle. Press {control_name} to "
-"try again."
+"Poured at {deg}, {why}. Fresh water in the kettle. {control_prompt} to try "
+"again."
 msgstr ""
 
-#. placeholders: {control_name}
+#. placeholders: {control_prompt}
 #. one sentence of a longer line
-msgid "Press {control_name} to try again."
-msgstr "按{control_name}再试一次。"
+msgid "{control_prompt} to try again."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Sencha wants 6 ticks."
@@ -77729,14 +77773,14 @@ msgid ""
 "faster as you near it. Turn it on now."
 msgstr ""
 
-#. placeholders: {p}
+#. placeholders: {press_p}
 #. one sentence of a longer line
-msgid "Land on the star that is called next and press {p} to trace it."
+msgid "Land on the star that is called next and {press_p} to trace it."
 msgstr ""
 
-#. placeholders: {p}
+#. placeholders: {press_p}
 msgid ""
-"Land on the star that is called next and press {p} to trace it. Trace one "
+"Land on the star that is called next and {press_p} to trace it. Trace one "
 "star now."
 msgstr ""
 
@@ -80279,10 +80323,6 @@ msgstr "你正凑近着。"
 msgid ""
 "You are leaning in. When a creature calls in this pool, {format} right "
 "after to gather it."
-msgstr ""
-
-#. placeholders: {p}
-msgid "press {p}"
 msgstr ""
 
 #. one sentence of a longer line
@@ -84152,21 +84192,14 @@ msgstr "铃铛是{primary}，鼓是{key}，号是{key2}。"
 msgid "Midnight Countdown: {name}."
 msgstr "午夜倒计时：{name}。"
 
-#. placeholders: {name}, {primary}, {key}, {key2}
+#. placeholders: {name}, {primary}, {key}, {key2}, {press_primary}
 msgid ""
 "Midnight Countdown: {name}. Ten minutes to midnight, and the full orchestra "
 "is here from the first call. The band plays a one-bar call; answer it in "
 "the next bar, on the same beats. Bells are {primary}, the drum is {key}, "
-"the horn is {key2}. The party starts at full energy; misses drain it. Press "
-"{primary} to start. A bar counts you in."
+"the horn is {key2}. The party starts at full energy; misses drain it. "
+"{press_primary} to start. A bar counts you in."
 msgstr ""
-"午夜倒计时：{name}。午夜前十分钟，整个乐团从第一段呼叫就在了。乐队奏一小节呼叫；你在下一小节、用同样的拍子回应。铃铛是{primary}，鼓是{k"
-"ey}，号是{key2}。派对开始时活力满满；漏掉会消耗活力。按{primary}开始。一小节带你进入。"
-
-#. placeholders: {primary}
-#. one sentence of a longer line
-msgid "Press {primary} to start."
-msgstr "按{primary}开始。"
 
 #. one sentence of a longer line
 msgid ""
@@ -84181,6 +84214,11 @@ msgstr "乐队奏一小节呼叫；你在下一小节、用同样的拍子回应
 #. one sentence of a longer line
 msgid "The party starts at full energy; misses drain it."
 msgstr "派对开始时活力满满；漏掉会消耗活力。"
+
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+msgid "{press_primary} to start."
+msgstr ""
 
 #. placeholders: {level}, {name}
 #. one sentence of a longer line
@@ -84199,27 +84237,25 @@ msgstr "{sentence_start}开始。"
 msgid " This is practice: the party never fizzles, and nothing is saved."
 msgstr "这是练习：派对永远不会冷场，什么也不保存。"
 
-#. placeholders: {practice}, {primary}
+#. placeholders: {practice}, {press_primary}
 #. one sentence of a longer line
 msgid ""
-"Good answers lift the party's energy; misses drain it.{practice} Press "
-"{primary} to start."
-msgstr "回应得好会提升派对活力；漏掉会消耗活力。{practice}按{primary}开始。"
+"Good answers lift the party's energy; misses drain it.{practice} "
+"{press_primary} to start."
+msgstr ""
 
 #. placeholders: {level}, {name}
 #. one sentence of a longer line
 msgid "Midnight Countdown, night {level}: {name}."
 msgstr "午夜倒计时，第{level}夜：{name}。"
 
-#. placeholders: {level}, {name}, {primary}, {practice}
+#. placeholders: {level}, {name}, {primary}, {practice}, {press_primary}
 msgid ""
 "Midnight Countdown, night {level}: {name}. Ten minutes to midnight. The "
 "band plays a one-bar call on bells; answer it in the next bar, on the same "
 "beats, with {primary}. Good answers lift the party's energy; misses drain "
-"it.{practice} Press {primary} to start. A bar counts you in."
+"it.{practice} {press_primary} to start. A bar counts you in."
 msgstr ""
-"午夜倒计时，第{level}夜：{name}。午夜前十分钟。乐队用铃铛奏一小节呼叫；你在下一小节、用同样的拍子，用{primary}回应。回应得好会提升"
-"派对活力；漏掉会消耗活力。{practice}按{primary}开始。一小节带你进入。"
 
 #. one sentence of a longer line
 msgid "Ten minutes to midnight."
@@ -84242,24 +84278,24 @@ msgstr "用{key}回应鼓。"
 msgid "Bells are still {primary}."
 msgstr "铃铛仍是{primary}。"
 
-#. placeholders: {primary}
-#. one sentence of a longer line
-msgid "Press {primary} to play on."
-msgstr "按{primary}继续演奏。"
-
 #. one sentence of a longer line
 msgid "Seven minutes to midnight."
 msgstr "午夜前七分钟。"
 
-#. placeholders: {key}, {primary}
+#. placeholders: {key}, {primary}, {press_primary}
 msgid ""
 "Seven minutes to midnight. The drums join in. Answer a drum with {key}. "
-"Bells are still {primary}. Press {primary} to play on."
-msgstr "午夜前七分钟。鼓加入了。用{key}回应鼓。铃铛仍是{primary}。按{primary}继续演奏。"
+"Bells are still {primary}. {press_primary} to play on."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "The drums join in."
 msgstr "鼓加入了。"
+
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+msgid "{press_primary} to play on."
+msgstr ""
 
 #. placeholders: {key}
 #. one sentence of a longer line
@@ -84270,11 +84306,11 @@ msgstr "用{key}回应号。"
 msgid "Four minutes to midnight."
 msgstr "午夜前四分钟。"
 
-#. placeholders: {key}, {primary}
+#. placeholders: {key}, {press_primary}
 msgid ""
 "Four minutes to midnight. The horns join in. Answer a horn with {key}. "
-"Press {primary} to play on."
-msgstr "午夜前四分钟。号加入了。用{key}回应号。按{primary}继续演奏。"
+"{press_primary} to play on."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "The horns join in."
@@ -84284,26 +84320,26 @@ msgstr "号加入了。"
 msgid "Answer all of it, for double points, to ring in midnight."
 msgstr "全部回应，分数翻倍，迎来午夜。"
 
-#. placeholders: {primary}
-#. one sentence of a longer line
-msgid "Press {primary} when you are ready."
-msgstr "准备好就按{primary}。"
-
 #. one sentence of a longer line
 msgid "The final seconds."
 msgstr "最后几秒。"
 
-#. placeholders: {primary}
+#. placeholders: {press_primary}
 msgid ""
 "The final seconds. The full orchestra plays one long two-bar call with "
 "bells, drums and horns. Answer all of it, for double points, to ring in "
-"midnight. Press {primary} when you are ready."
-msgstr "最后几秒。整个乐团用铃铛、鼓和号奏出一段两小节的长呼叫。全部回应，分数翻倍，迎来午夜。准备好就按{primary}。"
+"midnight. {press_primary} when you are ready."
+msgstr ""
 
 #. one sentence of a longer line
 msgid ""
 "The full orchestra plays one long two-bar call with bells, drums and horns."
 msgstr "整个乐团用铃铛、鼓和号奏出一段两小节的长呼叫。"
+
+#. placeholders: {press_primary}
+#. one sentence of a longer line
+msgid "{press_primary} when you are ready."
+msgstr ""
 
 #. placeholders: {key}, {name}
 msgid "{key} for the {name}"
@@ -85192,17 +85228,17 @@ msgstr "每封信想要一样东西。"
 #. placeholders: {p}
 msgid ""
 "Each letter wishes for one thing. Think about how it would sound in a box. "
-"Press {p} when you are ready."
-msgstr "每封信想要一样东西。想想它装在盒子里会是什么声音。准备好就按{p}。"
-
-#. placeholders: {p}
-#. one sentence of a longer line
-msgid "Press {p} when you are ready."
-msgstr "准备好就按{p}。"
+"{p} when you are ready."
+msgstr ""
 
 #. one sentence of a longer line
 msgid "Think about how it would sound in a box."
 msgstr "想想它装在盒子里会是什么声音。"
+
+#. placeholders: {p}
+#. one sentence of a longer line
+msgid "{p} when you are ready."
+msgstr ""
 
 #. placeholders: {level}, {else}, {len}, {letters}, {at}, {shelf}, {score}
 msgid ""
@@ -86110,8 +86146,13 @@ msgstr "记住谁要什么，站在哪里。"
 #. placeholders: {primary}
 msgid ""
 "Remember who wants what, and where they stand. Each wish would make its own "
-"sound in a box. Press {primary} when you are ready."
-msgstr "记住谁要什么，站在哪里。每个心愿装在盒子里都会有自己的声音。准备好就按{primary}。"
+"sound in a box. {primary} when you are ready."
+msgstr ""
+
+#. placeholders: {primary}
+#. one sentence of a longer line
+msgid "{primary} when you are ready."
+msgstr ""
 
 #. placeholders: {level}, {else}, {sorted}, {quota}, {clock}, {score}
 msgid ""
@@ -86602,19 +86643,19 @@ msgstr ""
 msgid "First up is Gift Sort."
 msgstr ""
 
-#. placeholders: {wishes}, {sentence_start}
+#. placeholders: {wishes}, {control_prompt}
 msgid ""
 "First up is Gift Sort. Here is who is waiting, and how each wish sounds "
-"inside a box. {wishes} Press {sentence_start} to start the belt."
+"inside a box. {wishes} {control_prompt} to start the belt."
 msgstr ""
 
 #. one sentence of a longer line
 msgid "Here is who is waiting, and how each wish sounds inside a box."
 msgstr ""
 
-#. placeholders: {wishes}, {sentence_start}
+#. placeholders: {wishes}, {control_prompt}
 #. one sentence of a longer line
-msgid "{wishes} Press {sentence_start} to start the belt."
+msgid "{wishes} {control_prompt} to start the belt."
 msgstr ""
 
 msgid "The belt is running. A gift has landed."
@@ -86686,11 +86727,14 @@ msgstr "第一封信打开了。"
 msgid "The first letter is open. {letter_text}"
 msgstr ""
 
-#. placeholders: {sentence_start3}
+#. placeholders: {sentence_start}
+msgid "press {sentence_start}"
+msgstr ""
+
+#. placeholders: {press_rep}
 #. one sentence of a longer line
 msgid ""
-"Find the box that matches the wish, or press {sentence_start3} to read the "
-"letter again."
+"Find the box that matches the wish, or {press_rep} to read the letter again."
 msgstr ""
 
 #. placeholders: {sentence_start}, {r}, {sentence_start2}
@@ -86700,11 +86744,11 @@ msgid ""
 "the box in front of you."
 msgstr ""
 
-#. placeholders: {sentence_start}, {r}, {sentence_start2}, {sentence_start3}
+#. placeholders: {sentence_start}, {r}, {sentence_start2}, {press_rep}
 msgid ""
 "{sentence_start} and {r} walk along the shelf, and {sentence_start2} shakes "
-"the box in front of you. Find the box that matches the wish, or press "
-"{sentence_start3} to read the letter again."
+"the box in front of you. Find the box that matches the wish, or {press_rep} "
+"to read the letter again."
 msgstr ""
 
 msgid "That is the one."
@@ -89015,8 +89059,19 @@ msgid ""
 "End jump to the start or end, and Up reads it all. Escape cancels."
 msgstr "输入后按Enter。Left和Right查看你输入的内容，Home和End跳到开头或结尾，Up读出全部。Escape取消。"
 
+msgid ""
+"Use the text editing rotor to move the cursor. Return confirms. A "
+"two-finger scrub cancels."
+msgstr ""
+
 msgid "Empty."
 msgstr "空。"
+
+#. placeholders: {NATIVE_INSTRUCTIONS}
+msgid ""
+"{NATIVE_INSTRUCTIONS} In an empty field, choose a ready line in the Actions "
+"rotor."
+msgstr ""
 
 msgid "The field is full."
 msgstr "输入框已满。"
@@ -90643,6 +90698,74 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid "Find Sencha, then press {p} to put it in the pot."
+#~ msgstr "找到煎茶，然后按{p}把它放进壶里。"
+
+#~ msgid "Press {control_name} to try again."
+#~ msgstr "按{control_name}再试一次。"
+
+#~ msgid ""
+#~ "Midnight Countdown: {name}. Ten minutes to midnight, and the full orchestra "
+#~ "is here from the first call. The band plays a one-bar call; answer it in "
+#~ "the next bar, on the same beats. Bells are {primary}, the drum is {key}, "
+#~ "the horn is {key2}. The party starts at full energy; misses drain it. Press "
+#~ "{primary} to start. A bar counts you in."
+#~ msgstr ""
+#~ "午夜倒计时：{name}。午夜前十分钟，整个乐团从第一段呼叫就在了。乐队奏一小节呼叫；你在下一小节、用同样的拍子回应。铃铛是{primary}，鼓是{k"
+#~ "ey}，号是{key2}。派对开始时活力满满；漏掉会消耗活力。按{primary}开始。一小节带你进入。"
+
+#~ msgid "Press {primary} to start."
+#~ msgstr "按{primary}开始。"
+
+#~ msgid ""
+#~ "Good answers lift the party's energy; misses drain it.{practice} Press "
+#~ "{primary} to start."
+#~ msgstr "回应得好会提升派对活力；漏掉会消耗活力。{practice}按{primary}开始。"
+
+#~ msgid ""
+#~ "Midnight Countdown, night {level}: {name}. Ten minutes to midnight. The "
+#~ "band plays a one-bar call on bells; answer it in the next bar, on the same "
+#~ "beats, with {primary}. Good answers lift the party's energy; misses drain "
+#~ "it.{practice} Press {primary} to start. A bar counts you in."
+#~ msgstr ""
+#~ "午夜倒计时，第{level}夜：{name}。午夜前十分钟。乐队用铃铛奏一小节呼叫；你在下一小节、用同样的拍子，用{primary}回应。回应得好会提升"
+#~ "派对活力；漏掉会消耗活力。{practice}按{primary}开始。一小节带你进入。"
+
+#~ msgid "Press {primary} to play on."
+#~ msgstr "按{primary}继续演奏。"
+
+#~ msgid ""
+#~ "Seven minutes to midnight. The drums join in. Answer a drum with {key}. "
+#~ "Bells are still {primary}. Press {primary} to play on."
+#~ msgstr "午夜前七分钟。鼓加入了。用{key}回应鼓。铃铛仍是{primary}。按{primary}继续演奏。"
+
+#~ msgid ""
+#~ "Four minutes to midnight. The horns join in. Answer a horn with {key}. "
+#~ "Press {primary} to play on."
+#~ msgstr "午夜前四分钟。号加入了。用{key}回应号。按{primary}继续演奏。"
+
+#~ msgid "Press {primary} when you are ready."
+#~ msgstr "准备好就按{primary}。"
+
+#~ msgid ""
+#~ "The final seconds. The full orchestra plays one long two-bar call with "
+#~ "bells, drums and horns. Answer all of it, for double points, to ring in "
+#~ "midnight. Press {primary} when you are ready."
+#~ msgstr "最后几秒。整个乐团用铃铛、鼓和号奏出一段两小节的长呼叫。全部回应，分数翻倍，迎来午夜。准备好就按{primary}。"
+
+#~ msgid ""
+#~ "Each letter wishes for one thing. Think about how it would sound in a box. "
+#~ "Press {p} when you are ready."
+#~ msgstr "每封信想要一样东西。想想它装在盒子里会是什么声音。准备好就按{p}。"
+
+#~ msgid "Press {p} when you are ready."
+#~ msgstr "准备好就按{p}。"
+
+#~ msgid ""
+#~ "Remember who wants what, and where they stand. Each wish would make its own "
+#~ "sound in a box. Press {primary} when you are ready."
+#~ msgstr "记住谁要什么，站在哪里。每个心愿装在盒子里都会有自己的声音。准备好就按{primary}。"
 
 #~ msgid "{sentence_start4} looks around and rings every lantern once."
 #~ msgstr "{sentence_start4}四处看看，让每盏灯笼响一次。"

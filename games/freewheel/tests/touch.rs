@@ -226,3 +226,52 @@ fn touch_help_names_gestures() {
         .any(|p| p.contains("Flick up: start pedalling")));
     assert_eq!(topics_for(&all, false).len(), touch.len());
 }
+
+#[test]
+fn the_tutorial_coasts_on_flick_down() {
+    let mut h = Headless::new(Default::default(), Base);
+    h.app.ctx.game.today = Some(Date::new(2026, 10, 6));
+    h.app.ctx.set_uses_touch(true);
+    let rides: Vec<_> = (1..=freewheel::training::LESSONS)
+        .map(|n| freewheel::tutorial::ride(n, Bike::Bmx))
+        .collect();
+    let first = rides[0].clone();
+    let lesson = freewheel::tutorial::lesson_on(&mut h.app.ctx, rides);
+    h.app.ctx.push(lesson);
+    h.frame(0.0);
+    run(&mut h, 4.0);
+    // Pedal up to 20 km/h.
+    h.gesture(Gesture::FLICK_UP);
+    run(&mut h, 10.0);
+    assert!(
+        first.with(|r| r.world.rider.v >= 5.5),
+        "rider did not reach 20 km/h: v={}, pedalling={}, spoken={:?}",
+        first.with(|r| r.world.rider.v),
+        first.with(|r| r.world.rider.pedalling),
+        h.spoken()
+    );
+    // Flick down to coast; it must be accepted by lesson 1 and advance.
+    h.clear();
+    h.gesture(Gesture::FLICK_DOWN);
+    assert!(
+        h.spoken().iter().any(|s| s.contains("Coasting.")),
+        "expected Coasting., got {:?}",
+        h.spoken()
+    );
+    let mut advanced = false;
+    for _ in 0..80 {
+        h.app.ctx.stop_speech();
+        h.frame(0.05);
+        if h.spoken().iter().any(|s| s.contains("Passed.")) {
+            advanced = true;
+            break;
+        }
+    }
+    assert!(
+        advanced,
+        "lesson 1 did not advance after coasting: v={}, passed={}, spoken={:?}",
+        first.with(|r| r.world.rider.v),
+        first.with(|r| r.passed),
+        h.spoken()
+    );
+}

@@ -7,7 +7,7 @@ use hearken::text::sentence_start;
 use hearken::{Ctx, Key};
 use parlor_core::{Lesson, Live, Parlor, ParlorAction};
 
-use crate::controls::{is_finish, Pick};
+use crate::controls::{finish_prompt, is_finish, Pick};
 use crate::rules::{timing_word, Kind, Launch, Phase, Pos};
 use crate::show::{Mode, Show};
 use crate::ID;
@@ -28,14 +28,14 @@ pub fn sky_with(done: Rc<Cell<bool>>) -> Live<Show> {
     let mut sky = Show::with_show(Mode::Level { level: 1, total: 0 }, show);
     sky.lesson = true;
     Live::new(sky).guard(move |show: &Show, ctx, event| {
-        if is_finish(event) && launched_every_kind(show) {
+        let wheel_finish = ctx.action_for(event) == Some(ParlorAction::Primary)
+            && show.round.phase == Phase::Playing
+            && show.wheel.current() == Pick::Finish;
+        if (is_finish(event) || wheel_finish) && launched_every_kind(show) {
             done.set(true);
             return Some(String::new());
         }
-        let finishing = is_finish(event)
-            || (ctx.action_for(event) == Some(ParlorAction::Primary)
-                && show.round.phase == Phase::Playing
-                && show.wheel.current() != Pick::Fire(Kind::Boom));
+        let finishing = is_finish(event) || wheel_finish;
         finishing.then(|| {
             if show.round.launches.is_empty() {
                 let p = ctx.control_name(ParlorAction::Primary);
@@ -127,30 +127,49 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, sky: Live<Show>, done: Rc<Cell<bool>>) -
         .teaches_keys(&[Key::Num1, Key::Kp1]);
 
     // One step for each of the other fireworks.
+    let up = ctx.control_name(ParlorAction::Up);
+    let down = ctx.control_name(ParlorAction::Down);
     let others: Vec<_> = Kind::ALL[1..]
         .iter()
-        .map(|&k| {
+        .enumerate()
+        .map(|(i, &k)| {
             let keys = match k {
                 Kind::Crackle => [Key::Num2, Key::Kp2],
                 Kind::Whistle => [Key::Num3, Key::Kp3],
                 _ => [Key::Num4, Key::Kp4],
             };
-            sky.step(
-                format!("Press {} for a {}: {}.", k.digit(), k.name(), k.describe()),
-                move |show: &Show, _| {
-                    show.round
-                        .launches
-                        .iter()
-                        .any(|l| l.kind == k)
-                        .then(String::new)
-                },
-            )
+            let prompt = if touch {
+                if i == 0 {
+                    format!(
+                        "{} or {down} to choose a {}, then {p} to launch it: {}.",
+                        sentence_start(&up),
+                        k.name(),
+                        k.describe()
+                    )
+                } else {
+                    format!(
+                        "Choose a {} and {p} to launch it: {}.",
+                        k.name(),
+                        k.describe()
+                    )
+                }
+            } else {
+                format!("Press {} for a {}: {}.", k.digit(), k.name(), k.describe())
+            };
+            sky.step(prompt, move |show: &Show, _| {
+                show.round
+                    .launches
+                    .iter()
+                    .any(|l| l.kind == k)
+                    .then(String::new)
+            })
+            .teaches(&[ParlorAction::Up, ParlorAction::Down])
             .teaches_keys(&keys)
         })
         .collect();
     let finish = sky
         .step(
-            "Press Enter when you are done launching.",
+            format!("{} when you are done launching.", finish_prompt(ctx)),
             move |_: &Show, _| done.get().then(String::new),
         )
         .teaches_keys(&[Key::Return, Key::KpEnter]);

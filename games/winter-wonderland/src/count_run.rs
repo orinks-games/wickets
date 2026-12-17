@@ -72,9 +72,10 @@ impl CountRun {
 
     fn intro_text(&self, ctx: &Ctx<Parlor>, intro: Intro) -> String {
         let primary = ctx.control_name(ParlorAction::Primary);
+        let press_primary = ctx.control_prompt(ParlorAction::Primary);
         match intro {
             Intro::Bells if self.night.gala => format!(
-                "Midnight Countdown: {}. Ten minutes to midnight, and the full orchestra is here from the first call. The band plays a one-bar call; answer it in the next bar, on the same beats. Bells are {primary}, the drum is {}, the horn is {}. The party starts at full energy; misses drain it. Press {primary} to start. A bar counts you in.",
+                "Midnight Countdown: {}. Ten minutes to midnight, and the full orchestra is here from the first call. The band plays a one-bar call; answer it in the next bar, on the same beats. Bells are {primary}, the drum is {}, the horn is {}. The party starts at full energy; misses drain it. {press_primary} to start. A bar counts you in.",
                 self.night.spec.name,
                 Self::key(ctx, Inst::Drum),
                 Self::key(ctx, Inst::Horn)
@@ -92,21 +93,21 @@ impl CountRun {
                     ""
                 };
                 format!(
-                    "Midnight Countdown, night {}: {}. Ten minutes to midnight. The band plays a one-bar call on bells; answer it in the next bar, on the same beats, with {primary}. Good answers lift the party's energy; misses drain it.{practice} Press {primary} to start. A bar counts you in.",
+                    "Midnight Countdown, night {}: {}. Ten minutes to midnight. The band plays a one-bar call on bells; answer it in the next bar, on the same beats, with {primary}. Good answers lift the party's energy; misses drain it.{practice} {press_primary} to start. A bar counts you in.",
                     self.night.spec.level,
                     self.night.spec.name
                 )
             }
             Intro::Drums => format!(
-                "Seven minutes to midnight. The drums join in. Answer a drum with {}. Bells are still {primary}. Press {primary} to play on.",
+                "Seven minutes to midnight. The drums join in. Answer a drum with {}. Bells are still {primary}. {press_primary} to play on.",
                 Self::key(ctx, Inst::Drum)
             ),
             Intro::Horns => format!(
-                "Four minutes to midnight. The horns join in. Answer a horn with {}. Press {primary} to play on.",
+                "Four minutes to midnight. The horns join in. Answer a horn with {}. {press_primary} to play on.",
                 Self::key(ctx, Inst::Horn)
             ),
             Intro::Orchestra => format!(
-                "The final seconds. The full orchestra plays one long two-bar call with bells, drums and horns. Answer all of it, for double points, to ring in midnight. Press {primary} when you are ready."
+                "The final seconds. The full orchestra plays one long two-bar call with bells, drums and horns. Answer all of it, for double points, to ring in midnight. {press_primary} when you are ready."
             ),
         }
     }
