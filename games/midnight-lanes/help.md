@@ -16,7 +16,7 @@ Press Up arrow to turn your aim one step right, or Down arrow to turn one step l
 
 ## The pocket
 
-Stand off centre and angle your shot into the pocket beside the head pin, around board 17 or board 23. Rolling straight into the head pin often leaves a tough split like the 4, 6, 7 and 10.
+Stand off center and angle your shot into the pocket beside the head pin, around board 17 or board 23. Rolling straight into the head pin often leaves a tough split like the 4, 6, 7 and 10.
 
 Coming in at an angle, such as standing on board 12 aiming 5 right or board 28 aiming 5 left, carries the pins much better. Even a clean pocket ball does not strike every single time, since the lane and pins bring a touch of chance to every roll.
 

@@ -272,7 +272,7 @@ impl Descent {
         vec![first, second.trim().to_string()]
     }
 
-    /// "falling 9 metres a second" or "climbing 2 metres a second".
+    /// "falling 9 meters a second" or "climbing 2 meters a second".
     fn velocity_words(&self) -> String {
         let s = self.flight.speed();
         if s < 0.0 {

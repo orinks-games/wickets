@@ -80,6 +80,9 @@ pub const DANGER_AHEAD: f64 = 60.0;
 /// A hazard or oncoming car this many seconds away comes first in the
 /// hint, even before a flat tyre.
 pub const URGENT_S: f64 = 2.0;
+/// The longest wait the hint gives in seconds; further off, or with the
+/// rider crawling, it gives the distance.
+pub const HINT_SECS_MAX: f64 = 10.0;
 /// The freewheel's loudness while muffled.
 pub const MUFFLED: f32 = 0.35;
 
@@ -127,9 +130,12 @@ impl Default for Loops {
 #[derive(Default)]
 struct Lesson {
     fast: bool,
-    /// Moving in the brake lesson before reaching its speed.
+    /// Pedalling in the first lesson, or moving in the brake lesson,
+    /// before reaching its speed.
     rolling: bool,
     coasted: f64,
+    /// The pedal key is held now, even before the bike answers it.
+    pedal: bool,
     out: bool,
     cleared: bool,
     missed: u32,
@@ -582,7 +588,7 @@ impl Ride {
             (
                 "traffic lane",
                 format!(
-                    "{} from the centre line",
+                    "{} from the center line",
                     near_words(CENTRE_LINE - BODY_HALF - r.x)
                 ),
             )
@@ -663,7 +669,7 @@ impl Ride {
         self.status_layers().join(" ")
     }
 
-    /// The nearest thing ahead, "door in 7 metres", and whether it is a
+    /// The nearest thing ahead, "door in 7 meters", and whether it is a
     /// danger: a hazard or an oncoming car, rather than a turn or the
     /// finish.
     fn ahead(&self) -> (bool, String) {
@@ -750,9 +756,13 @@ impl Ride {
         if c.metres > 60.0 && !w.hazards[i].warned {
             return None;
         }
+        // Seconds only while they mean something: crawling or stopped,
+        // the count runs to minutes, so the distance is given instead.
         let when = match c.secs {
-            Some(s) => format!("in {}", secs_words(s)),
-            None => format!("{} ahead", metres_words(c.metres)),
+            Some(s) if r.v >= crate::bike::MIN_MOVING && s <= HINT_SECS_MAX => {
+                format!("in {}", secs_words(s))
+            }
+            _ => format!("{} ahead", metres_words(c.metres)),
         };
         let side = self.hazard_side_words(i);
         let away = if h.x() > r.x { "right" } else { "left" };
@@ -1204,7 +1214,7 @@ impl Ride {
                     )
                 } else {
                     match j.turn {
-                        crate::course::Turn::Left => "Ran wide, wrong side for a left turn. Be in the left of the traffic lane, near the centre line.".to_string(),
+                        crate::course::Turn::Left => "Ran wide, wrong side for a left turn. Be in the left of the traffic lane, near the center line.".to_string(),
                         crate::course::Turn::Right => "Ran wide, wrong side for a right turn. Be in the bike lane.".to_string(),
                     }
                 };
@@ -1540,7 +1550,7 @@ impl Ride {
             let (cue, line) = if r.x < 4.5 {
                 ("edge_right", "Edge: parked cars on your right.")
             } else {
-                ("edge_left", "Edge: centre line on your left.")
+                ("edge_left", "Edge: center line on your left.")
             };
             self.call(ctx, cue, line.to_string(), "Edge.".to_string());
         }
@@ -1664,6 +1674,15 @@ impl Ride {
                             ctx.keys_or_touch("Now let go and coast.", "Now flick down to coast.")
                         ),
                     );
+                }
+                if !self.lesson.fast {
+                    if self.lesson.pedal {
+                        self.lesson.rolling = true;
+                    } else if self.lesson.rolling {
+                        // Let go short of the lesson's speed: say so.
+                        self.lesson.rolling = false;
+                        self.tell(ctx, "Faster first.".to_string());
+                    }
                 }
                 if self.lesson.fast && !r.pedalling && r.v > 1.0 {
                     self.lesson.coasted += dt;
@@ -2247,18 +2266,18 @@ pub fn ride_points(par: f64, time: f64, stats: &crate::world::Stats) -> (u64, Ve
     (total.max(0) as u64, parts)
 }
 
-/// "Be in the bike lane, under 22 kilometres an hour.", for a turn.
+/// "Be in the bike lane, under 22 kilometers an hour.", for a turn.
 fn be_in_line(turn: crate::course::Turn) -> String {
     let limit = speed_words(TURN_SPEED);
     match turn {
         crate::course::Turn::Right => format!("Be in the bike lane, under {limit}."),
         crate::course::Turn::Left => {
-            format!("Be in the left of the traffic lane, near the centre line, under {limit}.")
+            format!("Be in the left of the traffic lane, near the center line, under {limit}.")
         }
     }
 }
 
-/// "Left turn in 50 metres.", for a turn `d` metres ahead.
+/// "Left turn in 50 meters.", for a turn `d` metres ahead.
 fn turn_head(turn: crate::course::Turn, d: f64) -> String {
     let distance = metres_words(d);
     match turn {
@@ -2558,6 +2577,7 @@ impl State<Parlor> for Ride {
             return;
         }
         let input = self.input(ctx);
+        self.lesson.pedal = input.pedal;
         // The street runs on game time, at the ride's pace. While a line
         // is spoken it holds, unless a riding key is held: then the bike
         // keeps answering it through speech.

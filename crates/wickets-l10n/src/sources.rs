@@ -30,6 +30,11 @@ pub struct Sources {
     pub entries: Vec<Entry>,
 }
 
+// The updater embeds whole install scripts next to player-facing errors.
+fn installer_script(text: &str) -> bool {
+    matches!(text.lines().next(), Some("@echo off" | "#!/bin/sh"))
+}
+
 pub fn read(root: &Path, file: &Path) -> Result<Sources, String> {
     let text = util::read_text(file)?;
     let mut out = Sources::default();
@@ -56,6 +61,9 @@ pub fn read(root: &Path, file: &Path) -> Result<Sources, String> {
                     &out.skip,
                 )?;
                 for template in found {
+                    if installer_script(&template.msgid) {
+                        continue;
+                    }
                     let mut entry = Entry::new(&template.msgid);
                     // A path in Cargo's checkout differs by machine, so
                     // the reference names the engine's own path.
@@ -473,6 +481,13 @@ pub fn field_values(text: &str, keys: &[&str]) -> Vec<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn exclude_installer_scripts_but_keep_update_errors() {
+        assert!(installer_script("@echo off\r\nrem Install the update"));
+        assert!(installer_script("#!/bin/sh\n# Install the update"));
+        assert!(!installer_script("This update cannot be installed here."));
+    }
 
     #[test]
     fn help_pages_join_paragraphs_and_split_items() {

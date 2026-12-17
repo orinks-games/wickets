@@ -32,6 +32,7 @@ path = "tests/sim/main.rs"
 hearken.workspace = true
 parlor-core.workspace = true
 serde.workspace = true
+wickets-rules.workspace = true
 
 [build-dependencies]
 wickets-content = { path = "../../crates/wickets-content" }

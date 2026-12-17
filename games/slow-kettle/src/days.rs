@@ -188,7 +188,7 @@ impl Occasion {
                 "The lanes are full of carved pumpkins. They say a cloaked stranger takes tea somewhere in town on Halloween."
             }
             Occasion::Thanksgiving => {
-                "My neighbour is baking pies already, for Thanksgiving. The whole stairwell smells of apples."
+                "My neighbor is baking pies already, for Thanksgiving. The whole stairwell smells of apples."
             }
         }
     }

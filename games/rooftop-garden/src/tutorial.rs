@@ -77,13 +77,34 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, plot: Live<RunScreen>) -> Lesson {
         .teaches(&[ParlorAction::Primary])
         .teaches_keys(&[Key::Return, Key::KpEnter]);
 
+    // Only the seed planted in the lesson counts, not the plants already
+    // growing when it began.
+    let old: Vec<(usize, f32)> = plot.with(|s| {
+        let g = s.garden();
+        (0..g.plots.len())
+            .filter_map(|i| g.plots[i].as_ref().map(|p| (i, p.water)))
+            .collect()
+    });
     let water = plot.step(
         format!("{press_w} on a planted planter to water it. Give your new seed a drink."),
-        |s: &RunScreen, _| {
-            s.garden()
-                .plant_here()
-                .is_some_and(|p| p.water >= 1.0)
-                .then(|| "".to_string())
+        {
+            let mut nagged = None;
+            move |s: &RunScreen, ctx: &mut Ctx<Parlor>| {
+                let g = s.garden();
+                let water = g.plant_here().map_or(0.0, |p| p.water);
+                let was = old.iter().find(|(i, _)| *i == g.here()).map(|(_, w)| *w);
+                match was {
+                    None if water >= 1.0 => return Some(String::new()),
+                    // An old plant, watered: not the new seed.
+                    Some(w) if water > w => {}
+                    _ => return None,
+                }
+                if nagged != Some(g.here()) {
+                    nagged = Some(g.here());
+                    ctx.say_queued("That plant was already here. Water the seed you just planted.");
+                }
+                None
+            }
         },
     );
 

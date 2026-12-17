@@ -14,9 +14,8 @@ autotests = false
 
 # `hearken release` packs a player's zip from this: portable, so the zip
 # keeps its settings and saves in a saves folder beside the game, and
-# packed, so the sounds ship as an encrypted sounds.pak that players cannot
-# browse (the holiday specials' secrets stay secret); and sealed, so the
-# records (records.json, through ctx.vault) are encrypted and authenticated
+# packed by folder so Windows and Mac updates can reuse unchanged audio.
+# Sealing protects the records (records.json, through ctx.vault)
 # and a player cannot edit, swap, restore or delete them unnoticed. The
 # first `hearken release` makes the seal key outside the repo and prints a
 # seal-id line to add here; back that key up, or players' records stop
@@ -26,6 +25,7 @@ autotests = false
 [package.metadata.hearken]
 portable = true
 pack = true
+pack-by-folder = true
 seal = true
 seal-id = "k1:0c0891ea1dc4e4ca"
 include = ["sounds", "README.md", "LICENSE"]
@@ -66,7 +66,7 @@ agent-server = ["hearken/agent-server"]
 
 [dependencies]
 # Where the old-named data folder was, to move it (see main.rs).
-dirs = "6"
+dirs = "7"
 # Network-confirmed dates for new seasonal discovery; rustls, no native TLS.
 ureq = { version = "=2.12.1", default-features = false, features = ["tls"] }
 serde.workspace = true
@@ -124,10 +124,15 @@ wickets-slot-i = { path = "../../extras/slot-i" }
 [target.'cfg(not(any(target_os = "ios", target_os = "android")))'.dependencies]
 hearken = { workspace = true, features = ["discord"] }
 
+# `game-center`: Apple Game Center (GameKit) on iPhone and iPad.
+[target.'cfg(target_os = "ios")'.dependencies]
+hearken = { workspace = true, features = ["game-center"] }
+
 # The iPhone and iPad app (docs/ios.md) takes its name and bundle ID from
 # the table above.
 [package.metadata.hearken.ios]
 icon = "crates/wickets/ios/icon.png"
+game-center = true
 
 [build-dependencies]
 wickets-content = { path = "../wickets-content" }

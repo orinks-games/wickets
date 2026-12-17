@@ -199,7 +199,7 @@ fn the_tutorial_walks_the_practice_house() {
     // the teaching.
     said(
         &h,
-        "Room 4 of 4: The parlour. Find the crackling candle. The exit is in the east wall, at row 3 of 5.",
+        "Room 4 of 4: The parlor. Find the crackling candle. The exit is in the east wall, at row 3 of 5.",
     );
     assert!(!spoke(&h, "follows your footsteps"), "{:?}", h.spoken());
     assert!(!spoke(&h, "hound"), "{:?}", h.spoken());

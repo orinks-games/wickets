@@ -45,8 +45,21 @@ pub fn touch_words(ctx: &Ctx<Parlor>, line: String) -> String {
             UNDO_GESTURE.instruction()
         ),
     )
+    .replace(
+        "Backspace undoes your last move, as often as you like. Press it now.",
+        &format!(
+            "A {undo} undoes your last move, as often as you like. {} now.",
+            UNDO_GESTURE.instruction()
+        ),
+    )
+    .replace("Backspace undoes a move.", &format!("A {undo} undoes a move."))
     .replace("Backspace undoes.", &format!("A {undo} undoes."))
     .replace("Backspace puts", &format!("A {undo} puts"))
+    .replace(
+        "That is every key. Finish the deal. F1 repeats the next move, and Escape leaves the tutorial.",
+        "That is every gesture. Finish the deal. Flick up with two fingers to repeat the next move, and flick down with two fingers to leave the tutorial.",
+    )
+    .replace("Press it now.", "Try it now.")
     .replace(
         "Home and End jump to the first pile and the last foundation.",
         &format!(
@@ -209,6 +222,12 @@ impl PlayScreen {
     /// The tutorial's guide, when this is its deal.
     pub fn guide(&self) -> Option<&Guide> {
         self.guide.as_ref()
+    }
+
+    /// Whether a key acts: in the tutorial, only once the guide has
+    /// taught it.
+    fn guide_allows(&self, did: Did) -> bool {
+        self.guide.as_ref().is_none_or(|g| g.allows(did))
     }
 
     /// Lets the guide hear what the player just did.
@@ -1222,6 +1241,7 @@ impl State<Parlor> for PlayScreen {
                 self.primary(ctx);
                 self.guide_after(ctx, Did::Place);
             }
+            Some(ParlorAction::Secondary) if !self.guide_allows(Did::Turn) => {}
             Some(ParlorAction::Secondary) => {
                 self.turn(ctx);
                 self.guide_after(ctx, Did::Turn);
@@ -1230,11 +1250,13 @@ impl State<Parlor> for PlayScreen {
                 let layers = self.status_layers();
                 self.status_key.speak(ctx, layers);
             }
+            Some(ParlorAction::Repeat) if !self.guide_allows(Did::Table) => {}
             Some(ParlorAction::Repeat) => {
                 let text = self.table_words();
                 ctx.say(text);
                 self.guide_after(ctx, Did::Table);
             }
+            Some(ParlorAction::Hint) if !self.guide_allows(Did::Hint) => {}
             Some(ParlorAction::Hint) => {
                 let text = touch_words(ctx, self.hint_words(ctx));
                 ctx.say(text);
@@ -1242,18 +1264,19 @@ impl State<Parlor> for PlayScreen {
             }
             None => {
                 match event.as_gesture() {
-                    Some(UNDO_GESTURE) => self.undo(ctx),
+                    Some(UNDO_GESTURE) if self.guide_allows(Did::Undo) => self.undo(ctx),
                     Some(FIRST_GESTURE) => self.jump(ctx, 0),
                     Some(LAST_GESTURE) => self.jump(ctx, PLACES - 1),
                     _ => {}
                 }
-                if let InputEvent::KeyDown {
-                    key, repeat: false, ..
-                } = event
-                {
+                // A key, or the pad button that stands for one.
+                if let Some(key) = event.pressed().filter(|_| !event.is_repeat()) {
+                    let key = &key;
                     if *key == UNDO_KEY {
-                        self.undo(ctx);
-                        self.guide_after(ctx, Did::Undo);
+                        if self.guide_allows(Did::Undo) {
+                            self.undo(ctx);
+                            self.guide_after(ctx, Did::Undo);
+                        }
                     } else if *key == Key::Home {
                         self.jump(ctx, 0);
                     } else if *key == Key::End {

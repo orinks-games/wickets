@@ -174,6 +174,9 @@ pub struct Score {
     game: Option<&'static str>,
     /// How many times the band's song has turned this run.
     turns: u64,
+    /// The section the song started on, so a game that starts its song
+    /// again each stage (a sector, a level) turns it a new way each time.
+    section: usize,
 }
 
 /// A band at work, behind a `Debug` of its own.
@@ -224,9 +227,30 @@ impl Score {
     /// ([`SongPlan::for_lesson`]) plays while it is open. Already playing,
     /// it starts over.
     pub fn start_song(&mut self, ctx: &mut Ctx<Parlor>, stems: &[Stem], mood: Mood, plan: Option<SongPlan>) {
+        self.start_song_from(ctx, stems, mood, plan, None);
+    }
+
+    /// The song the band is playing, as it stands after its turns and
+    /// nudges: to carry on in a later screen with
+    /// [`Score::start_song_from`]. None for the written stems.
+    pub fn song(&self) -> Option<hearken::band::Song> {
+        self.band.as_ref().map(|b| b.0.song().clone())
+    }
+
+    /// As [`Score::start_song`], but playing `carried` in place of the
+    /// plan's own song when there is one: a song that goes on from an
+    /// earlier screen, such as the sector before, at the plan's section.
+    pub fn start_song_from(
+        &mut self,
+        ctx: &mut Ctx<Parlor>,
+        stems: &[Stem],
+        mood: Mood,
+        plan: Option<SongPlan>,
+        carried: Option<hearken::band::Song>,
+    ) {
         let song = plan
             .filter(|p| !p.plays_written_score() && (p.lesson || !crate::songs::in_lesson(ctx)))
-            .and_then(|p| Some((p, p.song()?)));
+            .and_then(|p| Some((p, carried.or_else(|| p.song())?)));
         let Some((plan, song)) = song else {
             self.start_stems(ctx, stems, mood);
             return;
@@ -241,6 +265,7 @@ impl Score {
         self.keys = stems.iter().map(|s| s.key).collect();
         let mut band = Band::new(song, crate::band::bank().clone());
         band.set_speed(plan.speed);
+        self.section = plan.section;
         band.start_at(&mut ctx.audio, feel(mood), plan.section);
         self.band = Some(Playing(Box::new(band)));
     }
@@ -254,8 +279,24 @@ impl Score {
             return false;
         };
         self.turns += 1;
-        let song = band.0.song().turned(crate::band::bank(), turn, self.turns);
+        let salt = self.section as u64 * 1_000 + self.turns;
+        let song = band.0.song().turned(crate::band::bank(), turn, salt);
         band.0.turn(&ctx.audio, song);
+        true
+    }
+
+    /// Nudges the band's song a little toward `turn` at the next bar line,
+    /// without a fill: the same key, scale, lead and hook, the tempo and
+    /// busyness a step closer, perhaps one harmony voice's sound (see
+    /// [`hearken::band::Song::nudged`]). False for the written stems.
+    pub fn nudge(&mut self, turn: Turn) -> bool {
+        let Some(band) = &mut self.band else {
+            return false;
+        };
+        self.turns += 1;
+        let salt = self.section as u64 * 1_000 + self.turns;
+        let song = band.0.song().nudged(crate::band::bank(), turn, salt);
+        band.0.nudge(song);
         true
     }
 

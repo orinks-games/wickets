@@ -112,3 +112,66 @@ fn touch_controls_name_gestures_not_keys() {
         h.spoken()
     );
 }
+
+#[test]
+fn remapped_steering_gesture_updates_prompts_and_controls() {
+    use parlor_core::ParlorAction;
+
+    let mut h = on_the_water();
+    h.app
+        .ctx
+        .bindings
+        .set_gesture(ParlorAction::Right, Gesture::TOUCH_AND_HOLD);
+
+    let text = little_rapids::run::controls_text(&h.app.ctx);
+    assert!(
+        text.contains("Swipe left and hold or touch and hold"),
+        "{text}"
+    );
+    assert!(!text.contains("Swipe left or right and hold"), "{text}");
+
+    // Tutorial step 2 names the remapped Right gesture too.
+    let lesson = little_rapids::tutorial::lesson(&mut h.app.ctx);
+    h.app.ctx.push(lesson);
+    h.frame(DT);
+    h.clear();
+    h.gesture(Gesture::DOUBLE_TAP);
+    for _ in 0..400 {
+        h.frame(DT);
+        if h.spoken().iter().any(|l| l.contains("to paddle across")) {
+            break;
+        }
+    }
+    assert!(
+        h.spoken()
+            .iter()
+            .any(|l| l
+                .contains("Swipe left and hold or touch and hold to paddle across the stream.")),
+        "{:?}",
+        h.spoken()
+    );
+
+    // In play, the remapped gesture paddles right and the old default does not.
+    let mut run = on_the_water();
+    run.app
+        .ctx
+        .bindings
+        .set_gesture(ParlorAction::Right, Gesture::TOUCH_AND_HOLD);
+    launched(&mut run);
+    let x0 = boat_x(&run);
+    run.gesture(Gesture::HOLD_RIGHT);
+    for _ in 0..40 {
+        run.frame(DT);
+    }
+    let x_old = boat_x(&run);
+    run.lift(Gesture::HOLD_RIGHT);
+    assert!((x_old - x0).abs() < 0.05, "{x0} -> {x_old}");
+
+    run.gesture(Gesture::TOUCH_AND_HOLD);
+    for _ in 0..40 {
+        run.frame(DT);
+    }
+    let x_new = boat_x(&run);
+    run.lift(Gesture::TOUCH_AND_HOLD);
+    assert!(x_new > x_old + 0.1, "{x_old} -> {x_new}");
+}

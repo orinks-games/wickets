@@ -125,7 +125,7 @@ impl Kind {
             Kind::Tick => &["a pocket watch", "an alarm clock", "a kitchen timer"],
             Kind::Squeak => &["a rubber duck", "a squeaky dog toy", "squeaky boots"],
             Kind::Thump => &["a stack of books", "a heavy cookbook", "a bowling ball"],
-            Kind::Chime => &["a music box", "a musical jewellery box", "a tiny carousel"],
+            Kind::Chime => &["a music box", "a musical jewelry box", "a tiny carousel"],
         }
     }
 }

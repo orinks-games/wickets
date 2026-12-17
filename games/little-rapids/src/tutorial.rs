@@ -39,7 +39,16 @@ pub fn lesson_on(ctx: &mut Ctx<Parlor>, water: Live<RunScreen>) -> Lesson {
         sentence_start(&k(ParlorAction::Hint)),
     );
     let paddle = if ctx.uses_touch() {
-        "Swipe left or right and hold to paddle across the stream.".to_string()
+        if parlor_core::actions::default_touch_lr(ctx) {
+            "Swipe left or right and hold to paddle across the stream.".to_string()
+        } else {
+            let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
+            let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
+            format!(
+                "{} or {hr} to paddle across the stream.",
+                sentence_start(&hl)
+            )
+        }
     } else {
         format!("Hold {l} or {r} to paddle across the stream.")
     };

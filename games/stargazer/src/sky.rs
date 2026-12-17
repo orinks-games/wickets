@@ -425,7 +425,7 @@ pub const CONSTELLATIONS: &[ConDef] = &[
             s("Ascella", 2.6, -1, -2),
             s("Nunki", 2.0, -1, 0),
         ],
-        lore: "Its brightest stars make the shape of a teapot. The centre of our galaxy lies just beyond its spout, behind thick clouds of dust.",
+        lore: "Its brightest stars make the shape of a teapot. The center of our galaxy lies just beyond its spout, behind thick clouds of dust.",
     },
     // Autumn.
     ConDef {
@@ -453,7 +453,7 @@ pub const CONSTELLATIONS: &[ConDef] = &[
             s("Mirach", 2.1, 0, 0),
             s("Almach", 2.1, -3, 1),
         ],
-        lore: "She stretches from a corner of the Great Square. Near Mirach glows the Andromeda Galaxy, our great neighbour in space.",
+        lore: "She stretches from a corner of the Great Square. Near Mirach glows the Andromeda Galaxy, our great neighbor in space.",
     },
     ConDef {
         id: "aries",

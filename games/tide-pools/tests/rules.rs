@@ -108,10 +108,7 @@ fn hearing_range_narrows_as_you_lean_in() {
             }
         }
     }
-    assert!(
-        offsets.iter().any(|o| *o != 0),
-        "neighbours heard from back"
-    );
+    assert!(offsets.iter().any(|o| *o != 0), "neighbors heard from back");
     o.lean_in();
     o.lean_in();
     for _ in 0..800 {

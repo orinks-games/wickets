@@ -63,6 +63,7 @@ pub const INFO: GameInfo = GameInfo {
         ],
         seasons: &[],
     },
+    headphones: false,
 };
 
 /// Opens the current `period` challenge from the launcher's list of

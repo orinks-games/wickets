@@ -139,8 +139,8 @@ fn a_draught_as_you_light_gives_the_count_after_it() {
     assert!(said.iter().any(|l| l == "Lit."), "{said:?}");
     let draught = said
         .iter()
-        .find(|l| l.starts_with("A draught."))
-        .expect("a draught");
+        .find(|l| l.starts_with("A draft."))
+        .expect("a draft");
     // 8 out, 4 lit, 1 blown out again.
     assert!(draught.ends_with(" 5 to go."), "{draught}");
     assert!(!said.iter().any(|l| l.starts_with("Lit. ")), "{said:?}");

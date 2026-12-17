@@ -51,7 +51,7 @@ The main game has four sets of three tunes, each set a little faster than the la
 - Set 1, the kitchen: left, right, and hop, at one step per bar.
 - Set 2, the crossroads: turns join in, and two steps occasionally arrive back to back.
 - Set 3, the market square: forward and back join in, with more steps between the beats.
-- Set 4, the harbour hall: every step in the book, paired with the fastest tunes.
+- Set 4, the harbor hall: every step in the book, paired with the fastest tunes.
 
 Earning at least 1 star on every tune in a set unlocks the next set. Play jumps straight into the first set you have not cleared yet, while Set select lets you dance any set you have unlocked.
 

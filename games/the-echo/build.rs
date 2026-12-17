@@ -5,6 +5,7 @@
 //! future argument reaches it with no change to the game.
 
 fn main() {
+    wickets_content::detect();
     println!("cargo:rerun-if-env-changed=DEP_HEARKEN_LINK_ARGS");
     match std::env::var("DEP_HEARKEN_LINK_ARGS") {
         Ok(args) => {

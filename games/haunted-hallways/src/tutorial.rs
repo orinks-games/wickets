@@ -99,7 +99,7 @@ pub fn rooms() -> Vec<Room> {
     // 4: the shadow walks while you find the candle. The lesson ends
     // when it is found.
     let mut parlour = room(
-        "the parlour",
+        "the parlor",
         door(South, 3),
         door(East, 2),
         Puzzle::Find(Item::Candle),
@@ -172,7 +172,7 @@ fn through(house: &Live<Haunt>, to: usize, done: &'static str) -> parlor_core::S
     let open = house.clone();
     house
         .step(
-            "Follow the cold draught to the open door, and walk through it.",
+            "Follow the cold draft to the open door, and walk through it.",
             move |h: &Haunt, _| (h.run.room >= to).then(|| done.to_string()),
         )
         .start(move |ctx| {

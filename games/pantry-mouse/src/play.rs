@@ -132,6 +132,15 @@ pub struct Play {
     /// The run's game clock: its pace, set as the run starts, and the hold
     /// that keeps the cats still while a line is spoken.
     pub clock: RunClock,
+    /// A key was pressed in the gap between pantries: from then until the
+    /// next pantry opens, speech no longer holds the clock, so pressing
+    /// keys in the gap (each arrow says "Next pantry opening.") cannot
+    /// stretch it.
+    gap_asked: bool,
+    /// What is being said now is a refused arrow's "Frozen, 3 seconds
+    /// left.": the clock runs through it, so pressing arrows while frozen
+    /// cannot stretch the freeze or stall the cats.
+    passing: bool,
 }
 
 impl Play {
@@ -164,6 +173,8 @@ impl Play {
             last: String::new(),
             practice_unsaved: 0,
             clock: RunClock::new(Pace::Normal),
+            gap_asked: false,
+            passing: false,
         }
     }
 
@@ -190,6 +201,13 @@ impl Play {
         let text = text.into();
         self.last = text.clone();
         ctx.say(text);
+        self.passing = false;
+    }
+
+    /// Says a line the clock runs through (see `passing`).
+    fn say_passing(&mut self, ctx: &mut Ctx<Parlor>, text: impl Into<String>) {
+        self.say(ctx, text);
+        self.passing = true;
     }
 
     fn intro(&self, ctx: &Ctx<Parlor>) -> String {
@@ -513,7 +531,7 @@ impl Play {
                 Ev::StillFrozen { ms } => {
                     // A held arrow would repeat this over the cat's news.
                     if !self.repeating {
-                        self.say(ctx, format!("Frozen, {} left.", seconds_words(ms)));
+                        self.say_passing(ctx, format!("Frozen, {} left.", seconds_words(ms)));
                     }
                 }
                 Ev::Waiting => {
@@ -639,6 +657,7 @@ impl Play {
                             format!("Pantry {pantry}. {joins} {}", self.start_prompt(ctx))
                         }
                     };
+                    self.gap_asked = false;
                     self.clock.reset();
                     self.say(ctx, line);
                     self.start_loops(ctx);
@@ -920,6 +939,10 @@ impl State<Parlor> for Play {
             return;
         }
         self.clock.asked_by(action);
+        self.passing = false;
+        if self.run.between() {
+            self.gap_asked = true;
+        }
         match action {
             Some(
                 a @ (ParlorAction::Left
@@ -957,6 +980,12 @@ impl State<Parlor> for Play {
         // spoken, and at the run's pace. A key pressed meanwhile moves the
         // mouse at once; a held arrow steps on once the pantry runs. The
         // sniff cues keep real time.
+        if self.passing && !ctx.speech_busy() {
+            self.passing = false;
+        }
+        if self.passing || (self.gap_asked && self.run.between()) {
+            self.clock.bypass();
+        }
         let game_dt = self.clock.game_dt(ctx, dt);
         self.play_ticks(ctx, dt);
         let hold_dt = if self.clock.held() { 0.0 } else { dt };

@@ -32,7 +32,7 @@ jobs:
       build: ${{ steps.check.outputs.build }}
     steps:
       - id: check
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             if (context.eventName === 'workflow_dispatch') {
@@ -73,7 +73,7 @@ jobs:
     env:
       WICKETS_MODE: stub
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/rust-setup
         with:
           token: ${{ secrets.HEARKEN_TOKEN }}
@@ -106,7 +106,7 @@ jobs:
             exit 1
           fi
           echo "file=$file" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         if: runner.os != 'macOS'
         with:
           name: nightly-${{ matrix.name }}
@@ -131,9 +131,9 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Check out the private overlay
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: orinks-games/wickets-secrets
           path: secrets

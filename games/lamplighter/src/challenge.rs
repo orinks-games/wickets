@@ -93,8 +93,8 @@ pub fn rule(plan: &Plan) -> String {
     let l = plan.layout;
     let draughts = match l.draughts {
         0 => String::new(),
-        1 => " One draught blows a lamp out on the way.".to_string(),
-        n => format!(" {n} draughts blow lamps out on the way."),
+        1 => " One draft blows a lamp out on the way.".to_string(),
+        n => format!(" {n} drafts blow lamps out on the way."),
     };
     let steps = l.length;
     let lamps = lamps_words(l.out);

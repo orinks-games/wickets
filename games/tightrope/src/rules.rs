@@ -642,6 +642,11 @@ pub struct Run {
     /// Seconds on this wire, and in the whole run.
     pub t: f64,
     pub total_t: f64,
+    /// Game time held for speech on this wire, which the screen counts
+    /// in. The wire's time is `t` plus this, in the status, the arrival
+    /// line, the saved time and the par bonus, so a hold never improves
+    /// them and every place gives the same number.
+    pub held_t: f64,
     pub gust: Option<Gust>,
     pub pigeon: Option<Pigeon>,
     /// Crossings finished, with their times: (crossing number, seconds).
@@ -690,6 +695,7 @@ impl Run {
             pos: 0,
             crouched: false,
             t: 0.0,
+            held_t: 0.0,
             total_t: 0.0,
             gust: None,
             pigeon: None,
@@ -764,6 +770,7 @@ impl Run {
         self.pos = 0;
         self.crouched = false;
         self.t = 0.0;
+        self.held_t = 0.0;
         self.wire_falls = 0;
         self.gust = None;
         self.pigeon = None;
@@ -1402,15 +1409,22 @@ impl Run {
         ));
     }
 
+    /// Seconds on this wire as they count: game time plus the time held
+    /// for speech.
+    pub fn wire_time(&self) -> f64 {
+        self.t + self.held_t
+    }
+
     fn arrive(&mut self) {
         let level = self.level().clone();
         let n = level.number.max(1) as u64;
-        let time_bonus = ((level.par() - self.t).max(0.0) * 5.0) as u64;
+        let time = self.wire_time();
+        let time_bonus = ((level.par() - time).max(0.0) * 5.0) as u64;
         let clean = if self.wire_falls == 0 { 50 * n } else { 0 };
         let bonus = 100 * n + time_bonus + clean;
         self.score += bonus;
         self.crossed += 1;
-        self.times.push((level.number, self.t));
+        self.times.push((level.number, time));
         self.gust = None;
         self.pigeon = None;
         self.crouched = false;
@@ -1420,7 +1434,7 @@ impl Run {
             self.notes.push(Note::Music(cues::MUSIC_CROSSED));
         }
         let clean_text = if clean > 0 { " No falls." } else { "" };
-        let secs = plural(self.t.round() as u32, "second");
+        let secs = plural(time.round() as u32, "second");
         self.say(format!(
             "Across. You step onto {}. {secs}, par {:.0}.{clean_text} Bonus {bonus}. Score {}.",
             level.to,
@@ -1502,7 +1516,7 @@ impl Run {
         more.push(format!("Score {}.", self.score));
         more.push(format!(
             "{} on this wire.",
-            plural(self.t.round() as u32, "second")
+            plural(self.wire_time().round() as u32, "second")
         ));
         more.push(format!(
             "Wire {} of {}, {} up.",

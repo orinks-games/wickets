@@ -342,7 +342,7 @@ impl Round {
                         String::new()
                     };
                     ctx.say_queued(format!(
-                        "A draught. A lamp went out, {}.{count}",
+                        "A draft. A lamp went out, {}.{count}",
                         where_words(ahead, side)
                     ));
                 }

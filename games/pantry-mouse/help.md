@@ -36,7 +36,7 @@ The ginger cat always takes the shortest path straight to you.
 
 The tabby cat wanders at random until it gets within 4 steps, then locks on and chases like the ginger cat.
 
-The grey cat wanders just like the tabby cat and appears only in the monthly challenge.
+The gray cat wanders just like the tabby cat and appears only in the monthly challenge.
 
 A cat-close warning means a cat is within 2 steps. The first 3 times it triggers in a run, it also names the cat and its direction, such as "Ginger cat close, right." That direction points toward the cat, so head another way.
 
@@ -48,7 +48,7 @@ The ginger cat always takes the shortest path straight to you.
 
 The tabby cat wanders at random until it gets within 4 steps, then locks on and chases like the ginger cat.
 
-The grey cat wanders just like the tabby cat and appears only in the monthly challenge.
+The gray cat wanders just like the tabby cat and appears only in the monthly challenge.
 
 A cat-close warning means a cat is within 2 steps. The first 3 times it triggers in a run, it also names the cat and its direction, such as "Ginger cat close, right." That direction points toward the cat, so head another way.
 
@@ -112,7 +112,7 @@ Tonight's pantry is the daily challenge: one 9 by 9 maze with the ginger cat and
 
 Five pantries is the weekly challenge: five 9 by 9 mazes in a row with quicker cats in each pantry, refreshed every Monday.
 
-The big larder is the monthly challenge: one 13 by 13 maze with the ginger, tabby, and grey cats, with hints turned off. A new maze arrives on the first of every month.
+The big larder is the monthly challenge: one 13 by 13 maze with the ginger, tabby, and gray cats, with hints turned off. A new maze arrives on the first of every month.
 
 Choosing Leave the challenge from the pause menu stops without counting the run, so you can come back and try again later.
 

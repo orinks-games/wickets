@@ -263,9 +263,13 @@ pub struct RunScreen {
     /// has not run out: it is taken once the cooldown ends, so the hold
     /// never drops a press.
     step_waiting: bool,
-    /// Game time held for speech on this wire: it counts toward the
-    /// crossing's time and its par bonus, so a hold never improves them.
-    wire_held: f64,
+    /// Whether what is being said now is passing speech (a step milestone,
+    /// crouch, stand, shoo, wobble, fall or arrival): the wire runs through
+    /// it. Only key lines and lines the player asks for hold the clock.
+    passing: bool,
+    /// Whether the voice was quiet at the start of this frame, with no line
+    /// that holds said since: a line queued now waits behind nothing.
+    voice_quiet: bool,
 }
 
 /// How loud the street is from `floors` up.
@@ -295,8 +299,16 @@ impl RunScreen {
             score: Score::new(),
             in_lesson: false,
             step_waiting: false,
-            wire_held: 0.0,
+            passing: false,
+            voice_quiet: true,
         }
+    }
+
+    /// The next line is a key line: it holds the clock in full.
+    fn hold_next(&mut self) {
+        self.passing = false;
+        self.voice_quiet = false;
+        self.run_clock.reset();
     }
 
     /// The rules, for tests.
@@ -324,69 +336,9 @@ impl RunScreen {
         self.score.stop(ctx);
     }
 
-    /// On arriving, counts this wire's held time into the crossing: its
-    /// time grows by it and the par bonus is worked out from that time,
-    /// in the run's times and score and in the arrival line. With nothing
-    /// held, all are as the wire gave them.
-    fn count_wire_held(&mut self, notes: &mut [Note]) {
-        let Some(line) = notes.iter_mut().find_map(|n| match n {
-            Note::Say(s) if s.starts_with("Across.") => Some(s),
-            _ => None,
-        }) else {
-            return;
-        };
-        let held = std::mem::take(&mut self.wire_held);
-        if held <= 0.0 || self.run.times.is_empty() {
-            return;
-        }
-        let run = &mut self.run;
-        let par = run.level().par();
-        let Some(last) = run.times.last_mut() else {
-            return;
-        };
-        let bonus = |t: f64| ((par - t).max(0.0) * 5.0) as u64;
-        let (t, timed) = (last.1, last.1 + held);
-        let lost = bonus(t) - bonus(timed);
-        last.1 = timed;
-        let old_score = run.score;
-        run.score -= lost;
-        let secs = |v: f64| {
-            let n = v.round() as u32;
-            if n == 1 {
-                "1 second".to_string()
-            } else {
-                format!("{n} seconds")
-            }
-        };
-        let mut said = line.replacen(
-            &format!(" {}, par ", secs(t)),
-            &format!(" {}, par ", secs(timed)),
-            1,
-        );
-        said = said.replacen(
-            &format!(". Score {old_score}."),
-            &format!(". Score {}.", run.score),
-            1,
-        );
-        if let Some(at) = said.find(" Bonus ") {
-            let digits = &said[at + 7..];
-            let end = digits
-                .find(|c: char| !c.is_ascii_digit())
-                .unwrap_or(digits.len());
-            if let Ok(was) = digits[..end].parse::<u64>() {
-                said.replace_range(at + 7..at + 7 + end, &(was - lost).to_string());
-            }
-        }
-        if let Some(rest) = run.last.strip_prefix(line.as_str()) {
-            run.last = format!("{said}{rest}");
-        }
-        *line = said;
-    }
-
     fn play_notes(&mut self, ctx: &mut Ctx<Parlor>) {
         let floors = self.run.level().floors;
-        let mut notes = self.run.drain_notes();
-        self.count_wire_held(&mut notes);
+        let notes = self.run.drain_notes();
         for note in &notes {
             let key = match note {
                 Note::At(key, _) | Note::Cue(key) | Note::Ahead(key, _) | Note::Below(key, _) => {
@@ -402,6 +354,7 @@ impl RunScreen {
                 ctx.haptic(Haptic::Warning);
             }
         }
+        let mut hold_this_batch = false;
         for note in notes {
             match note {
                 // The screen plays the riser itself, in real time.
@@ -413,14 +366,36 @@ impl RunScreen {
                         || key == cues::PIGEON_LAND
                         || key == cues::DANGER =>
                 {
-                    self.run_clock.reset();
+                    self.hold_next();
+                    hold_this_batch = true;
                     ctx.audio.play_at(key, Vec3::new(x, 1.0, 0.0), Bus::EFFECTS);
                     if let Some(effect) = cues::felt(key) {
                         ctx.rumble(effect);
                     }
                 }
-                Note::Say(text) => ctx.say(text),
-                Note::Queue(text) => ctx.say_queued(text),
+                Note::Say(text) => {
+                    ctx.say(text);
+                    if hold_this_batch {
+                        self.passing = false;
+                        self.voice_quiet = false;
+                    } else {
+                        self.passing = true;
+                    }
+                }
+                Note::Queue(text) => {
+                    let quiet_before = !ctx.speech_busy();
+                    ctx.say_queued(text);
+                    if hold_this_batch {
+                        self.passing = false;
+                        self.voice_quiet = false;
+                    } else if self.passing
+                        || self.voice_quiet
+                        || quiet_before
+                        || !self.run_clock.held()
+                    {
+                        self.passing = true;
+                    }
+                }
                 Note::Cue(key) => {
                     ctx.audio.play(key, Bus::EFFECTS);
                     if let Some(effect) = cues::felt(key) {
@@ -448,7 +423,8 @@ impl RunScreen {
                     ctx.audio.play_music(Some(key), false);
                 }
                 Note::NewWire => {
-                    self.run_clock.reset();
+                    self.hold_next();
+                    hold_this_batch = true;
                     if let Some(s) = self.street {
                         ctx.audio.set_volume(s, street_volume(floors));
                     }
@@ -608,6 +584,8 @@ impl State<Parlor> for RunScreen {
         ctx.audio.play(cues::START, Bus::EFFECTS);
         let intro = self.run.intro();
         self.run.last = intro.clone();
+        self.passing = false;
+        self.voice_quiet = false;
         ctx.say(intro);
         self.sync_audio(ctx);
     }
@@ -617,7 +595,7 @@ impl State<Parlor> for RunScreen {
     }
 
     fn resume(&mut self, ctx: &mut Ctx<Parlor>) {
-        self.run_clock.reset();
+        self.hold_next();
         self.run.keys = keys(ctx);
         ctx.audio.resume_all();
         let status = self.run.status_layers().remove(0);
@@ -667,13 +645,20 @@ impl State<Parlor> for RunScreen {
             }
             Some(ParlorAction::Primary) => run.step(),
             Some(ParlorAction::Secondary) => run.shoo(),
-            Some(ParlorAction::Down) => run.crouch(),
+            Some(ParlorAction::Down) => {
+                self.step_waiting = false;
+                run.crouch();
+            }
             Some(ParlorAction::Up) => run.stand(),
             Some(ParlorAction::Status) => {
+                self.passing = false;
+                self.voice_quiet = false;
                 let layers = run.status_layers();
                 self.status_key.speak(ctx, layers);
             }
             Some(ParlorAction::Repeat) => {
+                self.passing = false;
+                self.voice_quiet = false;
                 if run.last.is_empty() {
                     ctx.say("Nothing to repeat yet.");
                 } else {
@@ -682,6 +667,8 @@ impl State<Parlor> for RunScreen {
                 }
             }
             Some(ParlorAction::Hint) => {
+                self.passing = false;
+                self.voice_quiet = false;
                 let s = run.hint();
                 ctx.say(s);
             }
@@ -695,21 +682,36 @@ impl State<Parlor> for RunScreen {
         if self.done {
             return;
         }
-        // Once the riser sounds, the wire keeps time with it; otherwise
-        // speech holds the wire. The music keeps real time.
-        if self.riser && self.run.gust.as_ref().is_some_and(|g| !g.blowing()) {
+        // On a rooftop (Phase::Crossed), the arrival line is already spoken
+        // and the next wire's intro or result pages queue after speech, so
+        // the transition keeps real time and never stalls on the roof.
+        // Otherwise passing speech and a climbing gust riser let the wire run.
+        let game_dt = if matches!(self.run.phase, Phase::Crossed { .. }) {
             self.run_clock.bypass();
-        }
-        let game_dt = self.run_clock.game_dt(ctx, dt);
+            self.run_clock.game_dt(ctx, dt);
+            dt
+        } else {
+            self.voice_quiet = !ctx.speech_busy();
+            if self.voice_quiet {
+                self.passing = false;
+            } else if self.passing
+                || (self.riser && self.run.gust.as_ref().is_some_and(|g| !g.blowing()))
+            {
+                self.run_clock.bypass();
+            }
+            self.run_clock.game_dt(ctx, dt)
+        };
         let held = self.run_clock.take_held_time();
         if matches!(self.run.phase, Phase::Walking | Phase::Falling { .. }) {
-            self.wire_held += held;
+            self.run.held_t += held;
         }
         self.start_riser(ctx);
         self.run.update(game_dt);
         if self.step_waiting && (self.run.phase != Phase::Walking || self.run.step_ready()) {
             self.step_waiting = false;
-            if self.run.phase == Phase::Walking {
+            // A crouch since the press cancels it: the step is not taken
+            // late, and no refusal is said for a key pressed seconds ago.
+            if self.run.phase == Phase::Walking && !self.run.crouched {
                 self.run.step();
             }
         }

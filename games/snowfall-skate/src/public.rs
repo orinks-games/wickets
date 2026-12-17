@@ -99,6 +99,7 @@ pub const INFO: GameInfo = GameInfo {
         times: &[parlor_core::story::PartOfDay::Evening],
         seasons: &[parlor_core::Season::Winter],
     },
+    headphones: true,
 };
 
 pub fn open_challenge(ctx: &mut Ctx<Parlor>, period: Period) {

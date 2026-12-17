@@ -296,7 +296,7 @@ pub const ALL: &[Species] = &[
         &[Woodland],
         ALL_YEAR,
         "each phrase sung twice or three times over, as if to be sure you heard it",
-        "A song thrush cracks snail shells open on a favourite stone.",
+        "A song thrush cracks snail shells open on a favorite stone.",
     ),
     trail(
         "chickadee",
@@ -417,7 +417,7 @@ pub const ALL: &[Species] = &[
         &[Woodland, Meadow],
         COLD,
         "a thin, high seep, then a short, scratchy run",
-        "Redwings come from the far north for the winter, travelling in loose, chattering flocks.",
+        "Redwings come from the far north for the winter, traveling in loose, chattering flocks.",
     ),
     trail(
         "junco",
@@ -528,7 +528,7 @@ pub const ALL: &[Species] = &[
         &[Meadow, Marsh],
         ALL_YEAR,
         "three or four clear opening notes, then a jumbled, cheerful trill",
-        "A young song sparrow learns its tunes by listening to its neighbours.",
+        "A young song sparrow learns its tunes by listening to its neighbors.",
     ),
     trail(
         "mourning-dove",
@@ -677,14 +677,14 @@ pub const ALL: &[Species] = &[
     ),
     trail(
         "grey-wagtail",
-        "grey wagtail",
+        "gray wagtail",
         Voice::Piping,
         1.25,
         "MH",
         &[Riverside],
         ALL_YEAR,
         "a sharp, metallic call, two notes quick together",
-        "A grey wagtail bobs its long tail all the time, from rock to rock.",
+        "A gray wagtail bobs its long tail all the time, from rock to rock.",
     ),
     trail(
         "sand-martin",
@@ -848,7 +848,7 @@ impl Species {
             "water-rail" => "a water rail",
             "kingfisher" => "a kingfisher",
             "dipper" => "a dipper",
-            "grey-wagtail" => "a grey wagtail",
+            "grey-wagtail" => "a gray wagtail",
             "sand-martin" => "a sand martin",
             "sandpiper" => "a common sandpiper",
             "yellow-warbler" => "a yellow warbler",

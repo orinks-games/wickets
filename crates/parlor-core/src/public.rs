@@ -5,13 +5,14 @@
 // runs on the same [`Parlor`] game type, so one window, one settings file
 // and one set of rebindable controls serve the whole collection.
 
-mod actions;
+pub mod actions;
 pub mod almanac;
 pub mod band;
 pub mod briefing;
 pub mod calendar;
 pub mod challenges;
 pub mod channel;
+pub mod game_center;
 pub mod help;
 pub mod menu_sounds;
 pub mod menus;
@@ -177,6 +178,17 @@ impl hearken::Game for Parlor {
 
     fn presence(ctx: &Ctx<Self>) -> Option<hearken::Presence> {
         Some(presence::outside_story(&ctx.game))
+    }
+
+    /// Apple Game Center on iPhone and iPad: sign-in, achievements,
+    /// leaderboards and the native dashboard.
+    fn game_center() -> Option<hearken::GameCenterConfig> {
+        Some(game_center::config())
+    }
+
+    fn pump(ctx: &mut Ctx<Self>, _dt: f64) -> Vec<()> {
+        game_center::pump(ctx);
+        Vec::new()
     }
 
     /// Every language Wicket's speaks: `lang/<code>.po`, merged with the
@@ -432,9 +444,39 @@ pub struct GameInfo {
     /// When the game suits story mode best: parts of the day and seasons
     /// (see [`story`]). Plain data, so the planner runs no game code.
     pub story: story::StoryTags,
+    /// Whether the game relies on stereo panning and requires headphones.
+    pub headphones: bool,
 }
 
+/// Added to a game's launcher row label when it requires headphones.
+pub const HEADPHONES_LABEL: &str = "headphones required";
+
+/// Added to a game's launcher row help when it requires headphones.
+pub const HEADPHONES_HELP: &str = "Headphones required.";
+
 impl GameInfo {
+    /// Appends the headphone notice to a launcher row label when the game
+    /// requires headphones.
+    pub fn row_label(&self, base: impl Into<String>) -> String {
+        let base = base.into();
+        if self.headphones {
+            format!("{base}, {HEADPHONES_LABEL}")
+        } else {
+            base
+        }
+    }
+
+    /// Appends the headphone notice to a launcher row's F1 help when the
+    /// game requires headphones.
+    pub fn row_help(&self, base: impl Into<String>) -> String {
+        let base = base.into();
+        if self.headphones {
+            format!("{base} {HEADPHONES_HELP}")
+        } else {
+            base
+        }
+    }
+
     /// The `State::name` of the game's title screen, which its runs return
     /// to: the id with `_` for `-`, as every title is named.
     pub fn title_name(&self) -> String {

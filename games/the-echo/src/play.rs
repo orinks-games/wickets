@@ -276,7 +276,19 @@ impl Tuning {
                     } else {
                         format!(" That try cost {}.", points_words(crate::rules::TRY_COST))
                     };
-                    ctx.say(format!("{line}{cost}"));
+                    // The tutorial says which way to go.
+                    let way = match self.rank.pipe().off {
+                        off if !self.in_lesson || off == 0 => String::new(),
+                        off if off > 0 => format!(
+                            " It is sharp: {} lowers it.",
+                            Self::key(ctx, ParlorAction::Down)
+                        ),
+                        _ => format!(
+                            " It is flat: {} raises it.",
+                            Self::key(ctx, ParlorAction::Up)
+                        ),
+                    };
+                    ctx.say(format!("{line}{way}{cost}"));
                 }
                 Ev::AlreadyTuned => {
                     let (l, r) = (

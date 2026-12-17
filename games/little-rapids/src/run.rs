@@ -1,7 +1,7 @@
 //! A run down a stream, and the results after it.
 
 use hearken::text::{end_sentence, sentence_start};
-use hearken::touch::{Direction, Gesture, Haptic, TouchMode};
+use hearken::touch::{Gesture, Haptic, TouchMode};
 use hearken::{Bus, Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
 use parlor_core::{Challenge, Challenges, Pages, Parlor, ParlorAction, Records, Rng, ScoreResult};
@@ -516,7 +516,7 @@ impl RunScreen {
         let mode = r.course.mode;
         let mut progress = Progress::load(ctx);
         let mut title = if mode == Mode::Endless {
-            format!("The boat sank at {} metres.", r.metres())
+            format!("The boat sank at {} meters.", r.metres())
         } else {
             String::new()
         };
@@ -549,7 +549,7 @@ impl RunScreen {
                 match result {
                     ScoreResult::First => title.push_str(" Your first run here."),
                     ScoreResult::NewBest { .. } => title.push_str(" A new best."),
-                    ScoreResult::Short { best } => title.push_str(&format!(" Best {best} metres.")),
+                    ScoreResult::Short { best } => title.push_str(&format!(" Best {best} meters.")),
                 }
                 lines.push(format!("{} points on the way.", r.score));
                 Records::record(ctx, ID, "endless_score", r.score);
@@ -779,13 +779,14 @@ impl State<Parlor> for RunScreen {
                 let line = format!("The stream carries you. {}", paddle_line(ctx));
                 ctx.say(line);
             }
-            ParlorAction::Left | ParlorAction::Right => {
-                if let Some(Gesture::Flick {
-                    fingers: 1,
-                    direction,
-                }) = event.as_gesture()
-                {
-                    self.flicked = if direction == Direction::Left { -1 } else { 1 };
+            ParlorAction::Left => {
+                if event.as_gesture().is_some_and(|g| !g.is_hold()) {
+                    self.flicked = -1;
+                }
+            }
+            ParlorAction::Right => {
+                if event.as_gesture().is_some_and(|g| !g.is_hold()) {
+                    self.flicked = 1;
                 }
             }
         }
@@ -882,7 +883,12 @@ impl State<Parlor> for RunScreen {
 /// How to paddle, as a sentence: held keys, or a swipe and hold.
 fn paddle_line(ctx: &Ctx<Parlor>) -> String {
     if ctx.uses_touch() {
-        return "Swipe left or right and hold to paddle.".to_string();
+        if parlor_core::actions::default_touch_lr(ctx) {
+            return "Swipe left or right and hold to paddle.".to_string();
+        }
+        let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
+        let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
+        return format!("{} or {hr} to paddle.", sentence_start(&hl));
     }
     let l = ctx.control_name(ParlorAction::Left);
     let r = ctx.control_name(ParlorAction::Right);
@@ -895,7 +901,44 @@ pub fn controls_text(ctx: &Ctx<Parlor>) -> String {
     let hint = ctx.control_name(ParlorAction::Hint);
     let repeat = ctx.control_name(ParlorAction::Repeat);
     let paddle = if ctx.uses_touch() {
-        "Swipe left or right and hold to paddle across the stream, and flick left or right for one hard stroke.".to_string()
+        if parlor_core::actions::default_touch_lr(ctx) {
+            "Swipe left or right and hold to paddle across the stream, and flick left or right for one hard stroke.".to_string()
+        } else {
+            let hl = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Left);
+            let hr = parlor_core::actions::touch_hold_name(ctx, ParlorAction::Right);
+            let left_stroke = ctx
+                .bindings
+                .gestures(ParlorAction::Left)
+                .into_iter()
+                .find(|g| !g.is_hold());
+            let right_stroke = ctx
+                .bindings
+                .gestures(ParlorAction::Right)
+                .into_iter()
+                .find(|g| !g.is_hold());
+            match (left_stroke, right_stroke) {
+                (Some(l), Some(r)) => format!(
+                    "{} or {hr} to paddle across the stream, and {} or {} for one hard stroke.",
+                    sentence_start(&hl),
+                    l.spoken(),
+                    r.spoken()
+                ),
+                (Some(l), None) => format!(
+                    "{} or {hr} to paddle across the stream, and {} for one hard stroke.",
+                    sentence_start(&hl),
+                    l.spoken()
+                ),
+                (None, Some(r)) => format!(
+                    "{} or {hr} to paddle across the stream, and {} for one hard stroke.",
+                    sentence_start(&hl),
+                    r.spoken()
+                ),
+                (None, None) => format!(
+                    "{} or {hr} to paddle across the stream.",
+                    sentence_start(&hl)
+                ),
+            }
+        }
     } else {
         let left = ctx.control_name(ParlorAction::Left);
         let right = ctx.control_name(ParlorAction::Right);

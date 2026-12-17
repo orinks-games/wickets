@@ -144,15 +144,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "arbitrary"
-version = "1.5.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3bc62ac97cc33321f50863d514c3bc38a453947a8f9e781137e47c7401020aed"
-dependencies = [
- "derive_arbitrary",
-]
-
-[[package]]
 name = "atomic-arena"
 version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -178,7 +169,7 @@ checksum = "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06"
 
 [[package]]
 name = "basket-run"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -187,7 +178,7 @@ dependencies = [
 
 [[package]]
 name = "belfry"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -198,7 +189,7 @@ dependencies = [
 
 [[package]]
 name = "birdsong-trail"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -280,6 +271,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
+name = "cfg_aliases"
+version = "0.2.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
+
+[[package]]
 name = "chacha20"
 version = "0.10.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -315,11 +312,13 @@ dependencies = [
 
 [[package]]
 name = "clover-jig"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -360,20 +359,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8"
 
 [[package]]
-name = "core-foundation"
-version = "0.9.4"
+name = "constant_time_eq"
+version = "0.6.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "91e195e091a93c46f7102ec7818a2aa394e1e1771c3ab4825963fa03e45afb8f"
+checksum = "144e7f1de087984240b7816d47f698b414979faa6f40839c5b86d6bd47db57b7"
 dependencies = [
- "core-foundation-sys",
- "libc",
+ "rustversion",
 ]
-
-[[package]]
-name = "core-foundation-sys"
-version = "0.8.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "773648b94d0e5d620f64f280777445740e61fe701025087ec8b57f45c791888b"
 
 [[package]]
 name = "coreaudio-rs"
@@ -486,11 +478,13 @@ dependencies = [
 
 [[package]]
 name = "cupids-quiver"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -568,17 +562,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "derive_arbitrary"
-version = "1.5.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1b034bd7d5f032402a2479444dcc6f74e36a03f31854d41680fb240ef682a1ac"
-dependencies = [
- "proc-macro2",
- "quote",
- "syn 3.0.9",
-]
-
-[[package]]
 name = "digest"
 version = "0.10.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -604,6 +587,15 @@ name = "dirs"
 version = "6.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c3e8aa94d75141228480295a7d0e7feb620b1a5ad9f12bc40be62411e38cce4e"
+dependencies = [
+ "dirs-sys",
+]
+
+[[package]]
+name = "dirs"
+version = "7.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8d57d423b3c82e89b9a24ca3091fee61f456a26edbd28d26c65906f4bc1dcd8f"
 dependencies = [
  "dirs-sys",
 ]
@@ -658,11 +650,13 @@ dependencies = [
 
 [[package]]
 name = "dragon-dance"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -770,7 +764,7 @@ checksum = "aedcfb3409746eddb02b9e19ebda1c3394f759a152e48ee875a0844d1b955484"
 
 [[package]]
 name = "firefly-meadow"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -780,7 +774,7 @@ dependencies = [
 
 [[package]]
 name = "fireside-patience"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -817,12 +811,13 @@ dependencies = [
 
 [[package]]
 name = "freewheel"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -928,8 +923,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
 dependencies = [
  "cfg-if",
+ "js-sys",
  "libc",
  "r-efi",
+ "wasm-bindgen",
 ]
 
 [[package]]
@@ -952,16 +949,18 @@ dependencies = [
 
 [[package]]
 name = "graveyard-shuffle"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
 name = "harvest-feast"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -998,7 +997,7 @@ checksum = "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
 
 [[package]]
 name = "haunted-hallways"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -1008,7 +1007,7 @@ dependencies = [
 [[package]]
 name = "hearken"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "hearken-app",
  "hearken-band",
@@ -1019,14 +1018,15 @@ dependencies = [
 [[package]]
 name = "hearken-app"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "ab_glyph",
  "cc",
- "dirs",
+ "dirs 6.0.0",
  "env_logger",
  "hearken-audio",
  "hearken-discord",
+ "hearken-game-center",
  "hearken-l10n",
  "hearken-replay",
  "hearken-report",
@@ -1051,7 +1051,7 @@ dependencies = [
 [[package]]
 name = "hearken-audio"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "cpal",
  "hearken-pack",
@@ -1068,12 +1068,12 @@ dependencies = [
 [[package]]
 name = "hearken-bake"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 
 [[package]]
 name = "hearken-band"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "hearken-audio",
  "log",
@@ -1083,7 +1083,7 @@ dependencies = [
 [[package]]
 name = "hearken-discord"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "discord-rich-presence",
  "log",
@@ -1091,9 +1091,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "hearken-game-center"
+version = "0.1.0"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
+dependencies = [
+ "cc",
+ "log",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "hearken-genny"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "flate2",
 ]
@@ -1101,7 +1112,7 @@ dependencies = [
 [[package]]
 name = "hearken-l10n"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "aho-corasick",
  "log",
@@ -1112,25 +1123,27 @@ dependencies = [
 [[package]]
 name = "hearken-l10n-tools"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "regex",
 ]
 
 [[package]]
 name = "hearken-pack"
-version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+version = "0.2.0"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "chacha20poly1305",
  "getrandom 0.4.3",
  "hearken-bake",
+ "hkdf",
+ "sha2 0.11.1",
 ]
 
 [[package]]
 name = "hearken-replay"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "serde",
  "serde_json",
@@ -1140,7 +1153,7 @@ dependencies = [
 [[package]]
 name = "hearken-report"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "flate2",
  "log",
@@ -1152,7 +1165,7 @@ dependencies = [
 [[package]]
 name = "hearken-rooms"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "hearken-replay",
  "log",
@@ -1164,7 +1177,7 @@ dependencies = [
 [[package]]
 name = "hearken-seal"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "chacha20poly1305",
  "getrandom 0.4.3",
@@ -1177,7 +1190,7 @@ dependencies = [
 [[package]]
 name = "hearken-speech"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "cpal",
  "hearken-genny",
@@ -1191,7 +1204,7 @@ dependencies = [
 [[package]]
 name = "hearken-synth"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "fundsp",
  "log",
@@ -1200,7 +1213,7 @@ dependencies = [
 [[package]]
 name = "hearken-update"
 version = "0.1.0"
-source = "git+https://github.com/orinks-games/hearken?rev=63e5638ea991ab2cc544643b3a1a7845d7228e4c#63e5638ea991ab2cc544643b3a1a7845d7228e4c"
+source = "git+https://github.com/orinks-games/hearken?rev=e87e2504b94fd582145c673001b29c48b2598fc0#e87e2504b94fd582145c673001b29c48b2598fc0"
 dependencies = [
  "ed25519-dalek",
  "flate2",
@@ -1503,7 +1516,7 @@ dependencies = [
 
 [[package]]
 name = "lamplighter"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -1512,7 +1525,7 @@ dependencies = [
 
 [[package]]
 name = "lantern-lake"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -1522,7 +1535,7 @@ dependencies = [
 
 [[package]]
 name = "larkfield"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -1544,11 +1557,13 @@ checksum = "ce5d3ddc6d3fa000eb1536d85e147bfe31aacaba692ed6a876f95cb7c855be78"
 
 [[package]]
 name = "liberty-lights"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -1580,7 +1595,7 @@ checksum = "47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae"
 
 [[package]]
 name = "little-rapids"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -1590,9 +1605,9 @@ dependencies = [
 
 [[package]]
 name = "log"
-version = "0.4.34"
+version = "0.4.35"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
+checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "mach2"
@@ -1628,7 +1643,7 @@ dependencies = [
 
 [[package]]
 name = "midnight-lanes"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -1684,12 +1699,25 @@ dependencies = [
 
 [[package]]
 name = "neon-rail"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
+]
+
+[[package]]
+name = "nix"
+version = "0.32.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "77730ed34f01f4990cb2ea67fec715ecebc6fab9a6396cf83c5529b13f581bdc"
+dependencies = [
+ "bitflags 2.13.2",
+ "cfg-if",
+ "cfg_aliases",
+ "libc",
 ]
 
 [[package]]
@@ -1866,12 +1894,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
-name = "openssl-probe"
-version = "0.1.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d05e27ee213611ffe7d6348b942e8f942b37114c00cc03cec254295a4a17852e"
-
-[[package]]
 name = "option-ext"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1897,17 +1919,18 @@ dependencies = [
 
 [[package]]
 name = "pantry-mouse"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
 name = "parlor-core"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "log",
@@ -2136,7 +2159,7 @@ dependencies = [
 
 [[package]]
 name = "riverboat-dice"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -2147,7 +2170,7 @@ dependencies = [
 
 [[package]]
 name = "rooftop-garden"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -2200,28 +2223,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "rustls-native-certs"
-version = "0.7.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e5bfb394eeed242e909609f56089eecfe5fda225042e8b171791b9c95f5931e5"
-dependencies = [
- "openssl-probe",
- "rustls-pemfile",
- "rustls-pki-types",
- "schannel",
- "security-framework",
-]
-
-[[package]]
-name = "rustls-pemfile"
-version = "2.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dce314e5fee3f39953d46bb63bb8a46d40c2f8fb7cc5a3b6cab2bde9721d6e50"
-dependencies = [
- "rustls-pki-types",
-]
-
-[[package]]
 name = "rustls-pki-types"
 version = "1.15.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2258,7 +2259,7 @@ dependencies = [
 
 [[package]]
 name = "safecracker"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -2275,15 +2276,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "93fc1dc3aaa9bfed95e02e6eadabb4baf7e3078b0bd1b4d7b6b0b68378900502"
 dependencies = [
  "winapi-util",
-]
-
-[[package]]
-name = "schannel"
-version = "0.1.30"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9cb23c424d8ee841bb4d813677ca237e2a610067d594fec130f87d6093495ab5"
-dependencies = [
- "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -2311,29 +2303,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "security-framework"
-version = "2.11.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "897b2245f0b511c87893af39b033e5ca9cce68824c4d7e7630b5a1d339658d02"
-dependencies = [
- "bitflags 2.13.2",
- "core-foundation",
- "core-foundation-sys",
- "libc",
- "security-framework-sys",
-]
-
-[[package]]
-name = "security-framework-sys"
-version = "2.17.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6ce2691df843ecc5d231c0b14ece2acc3efb62c0a398c7e1d875f3983ce020e3"
-dependencies = [
- "core-foundation-sys",
- "libc",
-]
-
-[[package]]
 name = "semver"
 version = "1.0.28"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2347,9 +2316,9 @@ checksum = "cd0b0ec5f1c1ca621c432a25813d8d60c88abe6d3e08a3eb9cf37d97a0fe3d73"
 
 [[package]]
 name = "serde"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+checksum = "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
 dependencies = [
  "serde_core",
  "serde_derive",
@@ -2357,18 +2326,18 @@ dependencies = [
 
 [[package]]
 name = "serde_core"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+checksum = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
 dependencies = [
  "serde_derive",
 ]
 
 [[package]]
 name = "serde_derive"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+checksum = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -2377,9 +2346,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -2429,12 +2398,13 @@ checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
 
 [[package]]
 name = "signal-box"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2476,7 +2446,7 @@ checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 
 [[package]]
 name = "slow-kettle"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -2492,7 +2462,7 @@ checksum = "5b3dc8af474f516a851ff4bd12db780f948b9250ad37211e4eec0bccea54e01b"
 
 [[package]]
 name = "snowfall-skate"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -2503,17 +2473,18 @@ dependencies = [
 
 [[package]]
 name = "soft-landing"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
 name = "sonar-dive"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -2540,7 +2511,7 @@ checksum = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
 
 [[package]]
 name = "stargazer"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -2787,11 +2758,13 @@ dependencies = [
 
 [[package]]
 name = "the-echo"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
+ "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2845,7 +2818,7 @@ dependencies = [
 
 [[package]]
 name = "tide-pools"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -2854,12 +2827,13 @@ dependencies = [
 
 [[package]]
 name = "tightrope"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
  "serde",
  "wickets-content",
+ "wickets-rules",
 ]
 
 [[package]]
@@ -2933,6 +2907,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d2df906b07856748fa3f6e0ad0cbaa047052d4a7dd609e231c4f72cee8c36f31"
 
 [[package]]
+name = "typed-path"
+version = "0.13.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9ce898823d8cd0f028662d2f349694b1af0a5cc9be83f1d213a00d3147445e1e"
+
+[[package]]
 name = "typenum"
 version = "1.20.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2970,7 +2950,6 @@ dependencies = [
  "log",
  "once_cell",
  "rustls",
- "rustls-native-certs",
  "rustls-pki-types",
  "url",
  "webpki-roots 0.26.11",
@@ -3145,14 +3124,14 @@ dependencies = [
 
 [[package]]
 name = "wickets"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "basket-run",
  "belfry",
  "birdsong-trail",
  "clover-jig",
  "cupids-quiver",
- "dirs",
+ "dirs 7.0.0",
  "dragon-dance",
  "firefly-meadow",
  "fireside-patience",
@@ -3200,11 +3179,11 @@ dependencies = [
 
 [[package]]
 name = "wickets-content"
-version = "1.10.0"
+version = "1.10.1"
 
 [[package]]
 name = "wickets-l10n"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken-l10n-tools",
  "serde_json",
@@ -3212,7 +3191,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-rules"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken-replay",
  "libm",
@@ -3223,7 +3202,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-a"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -3234,7 +3213,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-b"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -3245,7 +3224,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-c"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -3256,7 +3235,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-d"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -3267,7 +3246,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-e"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -3279,7 +3258,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-f"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -3291,7 +3270,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-g"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -3303,7 +3282,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-h"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "log",
@@ -3316,7 +3295,7 @@ dependencies = [
 
 [[package]]
 name = "wickets-slot-i"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "log",
@@ -3557,7 +3536,7 @@ dependencies = [
 
 [[package]]
 name = "winter-wonderland"
-version = "1.10.0"
+version = "1.10.1"
 dependencies = [
  "hearken",
  "parlor-core",
@@ -3641,6 +3620,20 @@ name = "zeroize"
 version = "1.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e13084392c5e4bc371903e2935a5eaeed24905a7511356b883835e18a78f6879"
+dependencies = [
+ "zeroize_derive",
+]
+
+[[package]]
+name = "zeroize_derive"
+version = "1.5.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3c50655cbb0fe3fc43170059e702f1ce5e19b84cec58dc87b037a09935c2f328"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
+]
 
 [[package]]
 name = "zerotrie"
@@ -3677,17 +3670,21 @@ dependencies = [
 
 [[package]]
 name = "zip"
-version = "2.6.1"
+version = "9.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1dcb24d0152526ae49b9b96c1dcf71850ca1e0b882e4e28ed898a93c41334744"
+checksum = "07db37dec4a7c468df4723fba4cadb4822d1d0f10dbea367100b6a6881b2a9c9"
 dependencies = [
- "arbitrary",
+ "constant_time_eq",
  "crc32fast",
- "crossbeam-utils",
  "flate2",
+ "getrandom 0.4.3",
  "indexmap",
+ "libc",
  "memchr",
- "zopfli",
+ "nix",
+ "typed-path",
+ "windows-sys 0.61.2",
+ "zeroize",
 ]
 
 [[package]]
@@ -3701,15 +3698,3 @@ name = "zmij"
 version = "1.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
-
-[[package]]
-name = "zopfli"
-version = "0.8.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aaf7fc5d30c28483d93805c4a5e12b05bbb52407fa67c5f8bd552374cd01fb11"
-dependencies = [
- "bumpalo",
- "crc32fast",
- "log",
- "simd-adler32",
-]

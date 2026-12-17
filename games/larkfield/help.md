@@ -54,7 +54,7 @@ On steady and lively paces, a settler who stays glum much longer may decide to l
 
 ## Dreams and keepsakes
 
-Every settler carries a three-step dream, such as a proper oven or a boat on the river. Each step calls for something specific: a building, stocked goods in the larder, enough neighbours, a festival or a cheerful day. Completed steps appear in the bedtime news, and finishing all three earns a keepsake on your shelf, which you can browse from the title menu.
+Every settler carries a three-step dream, such as a proper oven or a boat on the river. Each step calls for something specific: a building, stocked goods in the larder, enough neighbors, a festival or a cheerful day. Completed steps appear in the bedtime news, and finishing all three earns a keepsake on your shelf, which you can browse from the title menu.
 
 ## Buildings
 

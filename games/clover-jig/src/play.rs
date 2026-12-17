@@ -416,6 +416,15 @@ impl Floor {
         ctx.say("Here we go. Four beats in.");
     }
 
+    /// Sets the tune up again from the top, waiting for the start key, as
+    /// the tutorial does when its live stretch ran out without a spot on.
+    pub fn tune_again(&mut self, ctx: &mut Ctx<Parlor>) {
+        self.stop_parts(ctx);
+        self.delayed.clear();
+        self.ending = None;
+        self.run = Run::new(self.run.plans.clone(), false);
+    }
+
     /// Stops the tune for `secs`, then counts it back in, so a line said
     /// now is heard before the next call.
     pub fn count_in_after(&mut self, ctx: &mut Ctx<Parlor>, secs: f64) {
@@ -843,7 +852,7 @@ pub fn after_set(n: u32, summary: String, pages: Vec<String>, saved: &SetSaved) 
 /// The results menu after practice.
 pub fn after_practice(i: usize, summary: String, pages: Vec<String>) -> Results {
     Results::new(summary, pages, Back::Title(TITLE_NAME)).again(
-        "Practise again",
+        "Practice again",
         "The same tune again, holding at each step.",
         move |ctx| {
             let f = Floor::open(ctx, Mode::Practice(i));
@@ -1065,12 +1074,11 @@ impl State<Parlor> for Floor {
 
 mod visuals_floor;
 
-/// How long after the player's last tap a double tap is reported: the
-/// recognizer waits to see whether a third tap follows.
+/// How long after the player's last tap a single or double tap is reported:
+/// the recognizer waits to see whether another tap follows.
 pub fn reported_late(event: &InputEvent) -> f64 {
-    if event.as_gesture() == Some(Gesture::DOUBLE_TAP) {
-        Tuning::default().double_tap_seconds
-    } else {
-        0.0
+    match event.as_gesture() {
+        Some(Gesture::Tap { taps, .. }) if taps < 3 => Tuning::default().double_tap_seconds,
+        _ => 0.0,
     }
 }

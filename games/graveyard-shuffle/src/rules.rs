@@ -445,6 +445,15 @@ impl Dance {
         self.hold = Some(Hold::CountIn(0));
     }
 
+    /// Like [`Dance::count_in`], with `wait_ms` of silence before the
+    /// count, so a line can be said first.
+    pub fn count_in_after(&mut self, wait_ms: i64) {
+        self.count_in();
+        if self.counting_in() {
+            self.hold = Some(Hold::CountIn(-wait_ms.max(0)));
+        }
+    }
+
     /// One millisecond.
     pub fn tick(&mut self, out: &mut Vec<Ev>) {
         if self.ended {
@@ -796,6 +805,13 @@ impl Run {
     pub fn count_in(&mut self) {
         if self.phase == Phase::Dancing {
             self.dance.count_in();
+        }
+    }
+
+    /// Counts back in after `wait_ms` of silence.
+    pub fn count_in_after(&mut self, wait_ms: i64) {
+        if self.phase == Phase::Dancing {
+            self.dance.count_in_after(wait_ms);
         }
     }
 }

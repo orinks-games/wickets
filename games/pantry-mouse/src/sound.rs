@@ -104,7 +104,7 @@ pub fn catalog() -> Vec<(&'static str, &'static str, &'static str)> {
         (SNIFF_TICK, "Sniff tick", "A tiny bright tick. Each one is a crumb, from its direction, nearest first."),
         (CAT_BELL, "Ginger cat", "A bell on its collar. It heads straight for you."),
         (CAT_PAD, "Tabby cat", "Soft padding paws. It wanders until it is 4 steps away, then chases."),
-        (CAT_PURR, "Grey cat", "A low purr. It wanders like the tabby, and joins in the monthly challenge."),
+        (CAT_PURR, "Gray cat", "A low purr. It wanders like the tabby, and joins in the monthly challenge."),
         (CAT_CLOSE, "Cat close", "A short rising meow from the cat's side. A cat is 2 steps away or nearer."),
         (CAUGHT, "Caught", "A pounce and a squeak. A cat caught you and you lose a whisker."),
         (FREEZE, "Freeze", "An indrawn breath. You keep still and the nearest cat loses track of you."),

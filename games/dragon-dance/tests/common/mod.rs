@@ -118,6 +118,16 @@ pub fn wait(h: &mut Headless<Parlor>, secs: f64) {
     }
 }
 
+/// Enter through the result pages read after a dance, to the menu.
+pub fn read_pages(h: &mut Headless<Parlor>) {
+    for _ in 0..12 {
+        if h.app.top_name() != "pages" {
+            break;
+        }
+        h.press(Key::Return);
+    }
+}
+
 /// The head's lane and the pearl's, from 0, as the dance screen's lines
 /// show them: "lane 2 of 3, pearl 2, beat 5".
 pub fn lanes(h: &Headless<Parlor>) -> (usize, usize) {

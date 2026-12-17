@@ -57,7 +57,7 @@ pub fn wish_words(item: &str) -> &'static str {
         "a heavy cookbook" => "a big cooking book for Nana",
         "a bowling ball" => "a bowling ball, a really heavy one",
         "a music box" => "a box that plays a song when you open it",
-        "a musical jewellery box" => "a box for Mum's rings that plays a tune",
+        "a musical jewelry box" => "a box for Mum's rings that plays a tune",
         "a tiny carousel" => "the little horses that go round and sing",
         _ => "a surprise",
     }

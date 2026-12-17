@@ -653,3 +653,150 @@ fn a_new_player_hears_where_to_start() {
     let said = h.spoken().join(" ");
     assert!(said.contains("Continue") && !said.contains("New here?"), "{said}");
 }
+
+#[test]
+fn lobby_game_center_row_appears_when_available() {
+    use hearken::game_center::{
+        DashboardPage, FakeBackend, GameCenter, GameCenterEvent, PlayerInfo,
+    };
+
+    // Dormant Game Center (desktop) hides the row.
+    let mut h = Headless::new(data(), Lobby::new());
+    h.frame(0.0);
+    assert!(!rows(&h)
+        .iter()
+        .any(|r| r == parlor_core::game_center::ROW_LABEL));
+
+    // Available Game Center (iOS) shows the row and opens the dashboard.
+    let fake = FakeBackend::new();
+    let state = fake.state();
+    h.app.ctx.game_center = GameCenter::with_backend(Box::new(fake.clone()));
+    h.app.ctx.replace(Lobby::new());
+    h.frame(0.0);
+    assert!(rows(&h)
+        .iter()
+        .any(|r| r == parlor_core::game_center::ROW_LABEL));
+
+    goto(&mut h, parlor_core::game_center::ROW_LABEL);
+    h.press(Key::Return);
+    assert_eq!(state.lock().unwrap().auth_calls, 1);
+
+    fake.push_event(GameCenterEvent::Authenticated(PlayerInfo {
+        game_player_id: "G:1".into(),
+        team_player_id: "T:1".into(),
+        display_name: "Orinks".into(),
+        alias: "Orinks".into(),
+        is_underage: false,
+    }));
+    h.frame(0.0);
+
+    h.press(Key::Return);
+    assert_eq!(
+        state.lock().unwrap().shown_dashboards,
+        vec![DashboardPage::Default]
+    );
+}
+
+#[test]
+fn lobby_achievements_row_opens_screen_on_desktop() {
+    let mut h = Headless::new(data(), Lobby::new());
+    h.frame(0.0);
+    assert!(rows(&h)
+        .iter()
+        .any(|r| r == parlor_core::game_center::ACHIEVEMENTS_ROW_LABEL));
+
+    goto(&mut h, parlor_core::game_center::ACHIEVEMENTS_ROW_LABEL);
+    h.press(Key::Return);
+    h.frame(0.0);
+    assert_eq!(
+        h.app.stack_names().last().copied(),
+        Some(parlor_core::game_center::ACHIEVEMENTS_SCREEN_NAME)
+    );
+
+    let items = rows(&h);
+    let total = parlor_core::game_center::ACHIEVEMENTS.len();
+    assert_eq!(items.len(), total + 2);
+    assert_eq!(items[0], format!("0 of {total} earned"));
+    assert_eq!(items[1], "Open for Business, locked");
+    assert_eq!(items[2], "Parlor Circuit, 0 of 10");
+    assert_eq!(items[total + 1], "Back");
+
+    // Activating an achievement speaks its name, status, and rule.
+    h.press(Key::Down);
+    h.clear();
+    h.press(Key::Return);
+    let said = h.spoken().join(" ");
+    assert!(said.contains("Open for Business"), "{said}");
+    assert!(said.contains("Play your first game"), "{said}");
+
+    // Escape returns to the lobby.
+    h.press(Key::Escape);
+    h.frame(0.0);
+    assert_eq!(h.app.stack_names().last().copied(), Some("lobby"));
+}
+
+#[test]
+fn headphone_games_are_labelled_in_lists_and_help() {
+    let mut h = Headless::new(data(), Lobby::new());
+    h.app.ctx.push(GameList::new(parlor_core::Category::Action));
+    h.frame(0.0);
+    let action_rows = rows(&h);
+    for g in wickets::games()
+        .into_iter()
+        .filter(|g| g.category == parlor_core::Category::Action)
+    {
+        let expected = g.row_label(g.name);
+        assert!(
+            action_rows.contains(&expected),
+            "expected {expected:?} in {action_rows:?}"
+        );
+    }
+
+    // F1 help appends the headphones notice only for headphone-required games.
+    let headphoned = wickets::games()
+        .into_iter()
+        .find(|g| g.category == parlor_core::Category::Action && g.headphones)
+        .expect("a headphone-required action game");
+    let plain = wickets::games()
+        .into_iter()
+        .find(|g| g.category == parlor_core::Category::Action && !g.headphones)
+        .expect("an action game without headphone requirement");
+
+    goto(&mut h, &headphoned.row_label(headphoned.name));
+    h.clear();
+    h.press(Key::F1);
+    let said = h.spoken().join(" ");
+    assert!(
+        said.contains(parlor_core::HEADPHONES_HELP),
+        "{} help missing notice: {said}",
+        headphoned.name
+    );
+
+    goto(&mut h, &plain.row_label(plain.name));
+    h.clear();
+    h.press(Key::F1);
+    let said = h.spoken().join(" ");
+    assert!(
+        !said.contains(parlor_core::HEADPHONES_HELP),
+        "{} help unexpectedly mentions headphones: {said}",
+        plain.name
+    );
+
+    // ChallengeList also appends the label for headphone-required games.
+    let mut h = Headless::new(data(), Lobby::new());
+    h.app.ctx.push(ChallengeList::new(Period::Daily));
+    h.frame(0.0);
+    let challenge_rows = rows(&h);
+    assert!(
+        challenge_rows
+            .iter()
+            .any(|r| r == &headphoned.row_label(headphoned.name)),
+        "expected {} in {challenge_rows:?}",
+        headphoned.row_label(headphoned.name)
+    );
+    assert!(
+        challenge_rows.iter().any(|r| r == plain.name),
+        "expected {} in {challenge_rows:?}",
+        plain.name
+    );
+}

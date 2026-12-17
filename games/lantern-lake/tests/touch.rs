@@ -6,7 +6,7 @@ use hearken::{Ctx, Headless, State};
 use lantern_lake::rules::Mode;
 use lantern_lake::screens::{controls_text, Launch, RunScreen, RUN_NAME};
 use parlor_core::help::{topics, topics_for};
-use parlor_core::Parlor;
+use parlor_core::{Parlor, ParlorAction};
 
 const KEY_NAMES: [&str; 6] = ["Space", "Escape", "F1", "Tab", "arrow", "Press S"];
 
@@ -142,4 +142,60 @@ fn the_tutorial_names_gestures_on_a_touch_screen() {
         h.gesture(Gesture::FLICK_UP);
     }
     panic!("no turning step: {:?}", h.spoken());
+}
+
+#[test]
+fn a_hold_assigned_to_someone_else_is_never_taught_as_steering() {
+    let mut h = pond();
+    let ctx = &mut h.app.ctx;
+    ctx.bindings
+        .set_gesture(ParlorAction::Primary, Gesture::HOLD_LEFT);
+    assert_eq!(
+        ctx.bindings.gesture_action_for(Gesture::HOLD_LEFT),
+        Some(ParlorAction::Primary)
+    );
+    assert_eq!(
+        ctx.bindings.gesture_action_for(Gesture::FLICK_LEFT),
+        Some(ParlorAction::Left)
+    );
+    assert!(!parlor_core::actions::default_touch_lr(ctx));
+    let turn = lantern_lake::screens::keys(ctx).turn_around;
+    assert_eq!(turn, "flick left or swipe right and hold");
+    let lesson = lantern_lake::tutorial::lesson(ctx)
+        .prompts()
+        .join(" ")
+        .to_lowercase();
+    for line in [controls_text(ctx).to_lowercase(), lesson] {
+        assert!(!line.contains("swipe and hold to keep turning"), "{line}");
+        assert!(line.contains(&turn), "{line}");
+    }
+    ctx.bindings.reset_gestures();
+    assert!(parlor_core::actions::default_touch_lr(ctx));
+}
+
+#[test]
+fn paddling_follows_the_hold_and_falls_back_to_strokes() {
+    let mut h = pond();
+    let ctx = &mut h.app.ctx;
+    ctx.bindings
+        .set_gesture(ParlorAction::Up, Gesture::TOUCH_AND_HOLD);
+    for line in [
+        controls_text(ctx),
+        lantern_lake::tutorial::lesson(ctx).prompts().join(" "),
+    ] {
+        let line = line.to_lowercase();
+        assert!(line.contains("touch and hold"), "{line}");
+        assert!(!line.contains("swipe up and hold"), "{line}");
+    }
+    ctx.bindings.reset_gestures();
+    ctx.bindings
+        .set_gesture(ParlorAction::Hint, Gesture::HOLD_UP);
+    for line in [
+        controls_text(ctx),
+        lantern_lake::tutorial::lesson(ctx).prompts().join(" "),
+    ] {
+        let line = line.to_lowercase();
+        assert!(line.contains("repeat the stroke"), "{line}");
+        assert!(!line.contains("swipe up and hold to keep"), "{line}");
+    }
 }

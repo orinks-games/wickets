@@ -1,10 +1,5 @@
-//! Every integration test of this crate, built as one test binary:
-//! each linked binary carries SDL and Prism, so one link beats several.
-//! Add a new test file here as a module.
+#[cfg(wickets_secrets)]
+include!("../../../secrets/overlay/game-graveyard-shuffle-tests.rs");
 
-mod challenges;
-mod common;
-mod rules;
-mod touch;
-mod walkthrough;
-mod year_round;
+#[cfg(not(wickets_secrets))]
+include!("public.rs");

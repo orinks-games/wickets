@@ -70,7 +70,7 @@ impl Taste {
             ],
             Taste::Warming => &[
                 "Something to warm my hands, please.",
-                "Something cosy. It is cold out there.",
+                "Something cozy. It is cold out there.",
                 "Something toasty, please, like a fireside.",
             ],
             Taste::Sweet => &[

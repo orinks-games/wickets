@@ -1,6 +1,5 @@
-//! Every integration test of this crate, built as one test binary.
+#[cfg(wickets_secrets)]
+include!("../../../secrets/overlay/game-the-echo-tests.rs");
 
-mod common;
-mod rules;
-mod touch;
-mod walkthrough;
+#[cfg(not(wickets_secrets))]
+include!("public.rs");

@@ -891,7 +891,7 @@ fn the_neighbouring_pools_are_heard_from_the_side() {
             break;
         }
     }
-    assert!(side, "something called from a neighbouring pool");
+    assert!(side, "something called from a neighboring pool");
     assert!(spoke(&t.h, "Creatures either side are in the next pools."));
 }
 

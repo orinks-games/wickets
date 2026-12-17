@@ -333,7 +333,7 @@ pub enum Kind {
 pub const CATS: [(Kind, &str); 3] = [
     (Kind::Chaser, "ginger cat"),
     (Kind::Wanderer, "tabby cat"),
-    (Kind::Wanderer, "grey cat"),
+    (Kind::Wanderer, "gray cat"),
 ];
 
 #[derive(Clone, Debug, PartialEq)]

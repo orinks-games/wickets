@@ -201,7 +201,7 @@ impl Menu for TuneSelect {
                     waits_words(set.number)
                 } else {
                     format!(
-                        "Earn a star on every song of night {} to practise the songs of {}.",
+                        "Earn a star on every song of night {} to practice the songs of {}.",
                         set.number - 1,
                         set.name
                     )

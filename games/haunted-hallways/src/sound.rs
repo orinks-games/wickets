@@ -174,7 +174,7 @@ pub fn catalog() -> Vec<(&'static str, String)> {
         ),
         (
             DRAFT,
-            "Cold draught: an open exit door. Follow it to leave the room.".to_string(),
+            "Cold draft: an open exit door. Follow it to leave the room.".to_string(),
         ),
         (
             SPIRIT,

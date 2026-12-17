@@ -64,6 +64,7 @@ pub const INFO: GameInfo = GameInfo {
         ],
         seasons: &[parlor_core::Season::Autumn, parlor_core::Season::Winter],
     },
+    headphones: true,
 };
 
 /// Opens the current `period` challenge from the launcher's list of
@@ -226,7 +227,7 @@ impl TitleGame for PantryMouse {
                 "Practice pantry",
                 |_s: &mut Title, ctx: &mut Ctx<Parlor>| ctx.push(Play::new(Mode::Practice)),
             )
-            .help("Practise the maze with one slow cat, where getting caught costs no whiskers."),
+            .help("Practice the maze with one slow cat, where getting caught costs no whiskers."),
         )
     }
 

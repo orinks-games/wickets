@@ -91,7 +91,7 @@ pub fn catalog() -> Vec<(&'static str, &'static str)> {
     vec![
         (
             LAMP_OUT,
-            "Lamp out: a thin whistle of draught across empty glass. It pulses from the wall where a lamp needs lighting, louder as you come near.",
+            "Lamp out: a thin whistle of draft across empty glass. It pulses from the wall where a lamp needs lighting, louder as you come near.",
         ),
         (
             LAMP_BURNING,
@@ -135,7 +135,7 @@ pub fn catalog() -> Vec<(&'static str, &'static str)> {
         ),
         (
             DRAUGHT,
-            "Draught: a long gust through a doorway. It blew a lamp out somewhere in the hall.",
+            "Draft: a long gust through a doorway. It blew a lamp out somewhere in the hall.",
         ),
         (
             HALL_LIT,

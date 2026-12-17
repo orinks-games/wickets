@@ -121,7 +121,7 @@ const DAILY_NAMES: [&str; 8] = [
     "the tailor's safe",
     "the auction house safe",
     "the shipping office safe",
-    "the theatre box office safe",
+    "the theater box office safe",
     "the observatory safe",
     "the racetrack safe",
     "the antique dealer's safe",

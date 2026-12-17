@@ -3,7 +3,7 @@
 //! uses for the routes the player picks.
 
 use crate::rules::{
-    Kind, Lane, Route, Run, Twist, APPROACH, BEND_CLEAR, BOOST_COOLDOWN, CROSS_STEP,
+    Kind, Lane, Route, Run, Twist, APPROACH, BEND_CLEAR, BEND_WARN, BOOST_COOLDOWN, CROSS_STEP,
     HUNTER_MIN_APPROACH, PICKUP_APPROACH,
 };
 
@@ -268,6 +268,58 @@ fn base_approach(kind: Kind) -> f64 {
     }
 }
 
+/// What an arrival of `kind` is worth at `level`.
+fn value_of(kind: Kind, level: usize) -> i32 {
+    let step = level as i32;
+    match kind {
+        Flow => 12 + 2 * step,
+        FastPasser => 18 + 2 * step,
+        Salvage => 60 + 15 * step,
+        Repair => 16 + 2 * step,
+        _ => 0,
+    }
+}
+
+/// How often an arrival brings a partner: none in the first two sectors,
+/// then more the deeper the run goes.
+pub fn pair_chance(level: usize) -> f64 {
+    if level < 2 {
+        0.0
+    } else {
+        (0.12 + 0.04 * (level - 2) as f64).min(0.4)
+    }
+}
+
+/// How much more room than usual a pair keeps from the arrivals either
+/// side of it, in seconds, so its right answer never runs into another.
+pub const PAIR_CLEAR: f64 = 0.6;
+
+/// Whether `at` falls during a bend or close to one: no pair lands there,
+/// where joining a lane could mean the outside one.
+fn near_bend(run: &Run, at: f64) -> bool {
+    run.bends.iter().any(|b| at > b.start - BEND_WARN && at < b.end + 1.0)
+}
+
+/// A second arrival to land with one of `kind`, in another lane, needing
+/// a different answer: a fast passer to join while a drone comes, debris
+/// to leave while flow comes. Every pair leaves a lane that is safe. None
+/// on Security intercept, which pairs its own hunters.
+fn partner(run: &mut Run, kind: Kind, level: usize, intercept: bool) -> Option<Kind> {
+    let choices: &[Kind] = match kind {
+        FastPasser => &[Drone, Debris],
+        Flow => &[Debris, Drone],
+        Debris => &[FastPasser, Flow],
+        Drone => &[FastPasser, Flow, Debris],
+        Unstable => &[Flow],
+        Salvage => &[Debris],
+        _ => &[],
+    };
+    if intercept || choices.is_empty() || run.rng().unit() >= pair_chance(level) {
+        return None;
+    }
+    Some(choices[run.rng().below(choices.len() as u32) as usize])
+}
+
 fn briefing(route: Route, pick: u32) -> &'static str {
     let lines: &[&str] = match route {
         Route::Departure => {
@@ -467,14 +519,7 @@ pub fn generate(
             }
             _ => Lane::from_index(run.rng().below(3) as usize),
         };
-        let step = level as i32;
-        let value = match kind {
-            Flow => 12 + 2 * step,
-            FastPasser => 18 + 2 * step,
-            Salvage => 60 + 15 * step,
-            Repair => 16 + 2 * step,
-            _ => 0,
-        };
+        let value = value_of(kind, level);
         if kind == Blockade {
             last_blockade = spawn;
         }
@@ -497,10 +542,27 @@ pub fn generate(
             for l in (0..3).filter(|&l| l != open) {
                 run.push_event(spawn, kind, Lane::from_index(l), value, approach);
             }
+        } else if let Some(partner) = (resolve - last_resolve >= PAIR_CLEAR + 0.95
+            && !near_bend(run, resolve))
+        .then(|| partner(run, kind, level, intercept))
+        .flatten()
+        {
+            // Two at once, in different lanes, each needing its own answer.
+            // Both are called out together and land together, on the
+            // longer of their warnings, so neither is rushed.
+            let other =
+                Lane::from_index((lane.index().unwrap_or(1) + 1 + run.rng().below(2) as usize) % 3);
+            let theirs = (base_approach(partner) * warn).max(shortest);
+            let both = approach.max(theirs);
+            let spawn = resolve - both;
+            run.push_event(spawn, kind, lane, value, both);
+            run.push_event(spawn, partner, other, value_of(partner, level), both);
+            // Nothing else lands close after a pair either.
+            last_resolve = resolve + PAIR_CLEAR;
         } else {
             run.push_event(spawn, kind, lane, value, approach);
         }
-        last_resolve = resolve + pair;
+        last_resolve = last_resolve.max(resolve + pair);
         spawn += gap * (0.8 + 0.45 * run.rng().unit());
     }
     if route == Route::Extraction

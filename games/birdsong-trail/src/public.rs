@@ -73,6 +73,7 @@ pub const INFO: GameInfo = GameInfo {
         ],
         seasons: &[parlor_core::Season::Spring],
     },
+    headphones: true,
 };
 
 /// The special walk the game holds on `date`, for the launcher: the dawn

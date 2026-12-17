@@ -259,7 +259,7 @@ pub fn endless_board(district: District) -> String {
     format!("endless/{}", district.id())
 }
 
-/// "1.2 kilometres", "850 metres".
+/// "1.2 kilometers", "850 meters".
 pub fn distance_words(m: f64) -> String {
     if m >= 1000.0 {
         units::long(m / 1000.0)
@@ -365,7 +365,7 @@ pub fn time_words(secs: f64) -> String {
     }
 }
 
-/// Speed in words: "29 kilometres an hour", or miles an hour with US units.
+/// Speed in words: "29 kilometers an hour", or miles an hour with US units.
 pub fn speed_words(v: f64) -> String {
     units::speed(v)
 }
@@ -375,12 +375,12 @@ pub fn kmh(v: f64) -> i64 {
     units::per_hour_value(v * 3.6)
 }
 
-/// "1 metre", "40 metres", rounded for speech; feet with US units.
+/// "1 meter", "40 meters", rounded for speech; feet with US units.
 pub fn metres_words(m: f64) -> String {
     units::length_rounded(m, 20.0)
 }
 
-/// "half a metre", "1.5 metres": a short lateral distance. With US
+/// "half a meter", "1.5 meters": a short lateral distance. With US
 /// units, whole feet: "2 feet".
 pub fn near_words(m: f64) -> String {
     if units::us() {
@@ -391,11 +391,11 @@ pub fn near_words(m: f64) -> String {
     }
     let halves = (m.max(0.0) * 2.0).round() as u32;
     match halves {
-        0 => "under half a metre".to_string(),
-        1 => "half a metre".to_string(),
-        2 => "1 metre".to_string(),
-        h if h % 2 == 0 => format!("{} metres", h / 2),
-        h => format!("{}.5 metres", h / 2),
+        0 => "under half a meter".to_string(),
+        1 => "half a meter".to_string(),
+        2 => "1 meter".to_string(),
+        h if h % 2 == 0 => format!("{} meters", h / 2),
+        h => format!("{}.5 meters", h / 2),
     }
 }
 
@@ -416,15 +416,15 @@ mod tests {
         assert_eq!(time_words(48.04), "48.0 seconds");
         assert_eq!(time_words(72.44), "1 minute 12.4 seconds");
         assert_eq!(time_words(130.0), "2 minutes 10.0 seconds");
-        assert_eq!(speed_words(8.0), "29 kilometres an hour");
+        assert_eq!(speed_words(8.0), "29 kilometers an hour");
         assert_eq!(span_words(150.0), "2 minutes 30 seconds");
         assert_eq!(span_words(180.0), "3 minutes");
         assert_eq!(span_words(61.0), "1 minute 1 second");
-        assert_eq!(metres_words(1.2), "1 metre");
-        assert_eq!(metres_words(47.0), "50 metres");
-        assert_eq!(near_words(0.4), "half a metre");
-        assert_eq!(near_words(1.6), "1.5 metres");
-        assert_eq!(near_words(0.1), "under half a metre");
+        assert_eq!(metres_words(1.2), "1 meter");
+        assert_eq!(metres_words(47.0), "50 meters");
+        assert_eq!(near_words(0.4), "half a meter");
+        assert_eq!(near_words(1.6), "1.5 meters");
+        assert_eq!(near_words(0.1), "under half a meter");
         assert_eq!(secs_words(0.3), "1 second");
         assert_eq!(CallOuts::Off.next(), CallOuts::All);
     }

@@ -132,7 +132,7 @@ pub fn turn_words(sector: u8) -> String {
     }
 }
 
-/// "about 8 metres" ("about 26 feet" with US units), "right beside you".
+/// "about 8 meters" ("about 26 feet" with US units), "right beside you".
 pub fn distance_words(metres: f32) -> String {
     if metres.round() <= 1.0 {
         return "right beside you".to_string();
@@ -246,6 +246,8 @@ pub enum Ev {
     Missed {
         bird: usize,
         tries: u32,
+        /// The first note answered wrong, from 0, and the note it should be.
+        wrong: (usize, Note),
     },
     /// A note while the bird still sings.
     Busy {
@@ -598,9 +600,16 @@ impl Walk {
                         self.phase = Phase::Walking;
                         evs.push(Ev::Befriended { bird: i });
                     } else {
+                        let wrong = bird
+                            .verse
+                            .iter()
+                            .zip(got.iter())
+                            .position(|(want, have)| want != have)
+                            .unwrap_or(0);
+                        let wrong = (wrong, bird.verse[wrong]);
                         self.birds[i].tries += 1;
                         let tries = self.birds[i].tries;
-                        evs.push(Ev::Missed { bird: i, tries });
+                        evs.push(Ev::Missed { bird: i, tries, wrong });
                         self.sing_to_you(i);
                     }
                 }

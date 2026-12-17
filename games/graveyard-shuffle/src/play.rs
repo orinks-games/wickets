@@ -287,8 +287,22 @@ impl Floor {
         let line = self.status_line(ctx);
         match self.run.phase {
             Phase::Ready => vec![line, self.start_prompt(ctx)],
+            Phase::Dancing => vec![line, self.song_line()],
             _ => vec![line],
         }
+    }
+
+    /// The second layer in a dance: the song and how the moves have gone.
+    fn song_line(&self) -> String {
+        let run = &self.run;
+        let d = &run.dance;
+        let n = run.plans.len();
+        let mut parts = vec![d.plan.tune.name.to_string()];
+        if n > 1 {
+            parts.push(format!("song {} of {n}", run.at + 1));
+        }
+        parts.push(d.tally().words());
+        format!("{}.", parts.join(", "))
     }
 
     /// The first layer of the status, in a fixed order.
@@ -322,10 +336,6 @@ impl Floor {
                         Self::step_key(ctx, step)
                     ));
                 }
-                parts.push(d.plan.tune.name.to_string());
-                if n > 1 {
-                    parts.push(format!("song {} of {n}", run.at + 1));
-                }
                 parts.push(match d.bar() {
                     0 => "counting in".to_string(),
                     b => format!("bar {b} of {TUNE_BARS}"),
@@ -336,7 +346,7 @@ impl Floor {
                     parts.push(format!("score {}", run.score()));
                     parts.push(format!("streak {}", d.streak));
                 }
-                format!("{}.", parts.join(", "))
+                sentence_start(&format!("{}.", parts.join(", ")))
             }
         }
     }
@@ -401,6 +411,24 @@ impl Floor {
         self.delayed.clear();
         self.run.start();
         ctx.say("Here we go. Four beats in.");
+    }
+
+    /// Stops the song for `secs`, then counts it back in, so a line said
+    /// now is heard before the next call.
+    pub fn count_in_after(&mut self, ctx: &mut Ctx<Parlor>, secs: f64) {
+        self.run.count_in_after((secs * 1000.0).round() as i64);
+        if self.run.dance.counting_in() {
+            self.hold_parts(ctx);
+        }
+    }
+
+    /// Sets the song up again from the top, waiting for the start key, as
+    /// the tutorial does when its last step ran out of moves.
+    pub fn song_again(&mut self, ctx: &mut Ctx<Parlor>) {
+        self.stop_parts(ctx);
+        self.delayed.clear();
+        self.ending = None;
+        self.run = Run::new(self.run.plans.clone(), false);
     }
 
     fn hold_parts(&mut self, ctx: &mut Ctx<Parlor>) {
@@ -770,7 +798,7 @@ pub fn after_set(n: u32, summary: String, pages: Vec<String>, saved: &SetSaved) 
 /// The results menu after practice.
 pub fn after_practice(i: usize, summary: String, pages: Vec<String>) -> Results {
     Results::new(summary, pages, Back::Title(TITLE_NAME)).again(
-        "Practise again",
+        "Practice again",
         "The same song again, holding for each move.",
         move |ctx| {
             let f = Floor::open(ctx, Mode::Practice(i));

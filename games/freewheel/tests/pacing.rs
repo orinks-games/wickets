@@ -360,7 +360,7 @@ fn records_course_select_and_the_title_name_both_boards() {
         "{all}"
     );
     assert!(
-        all.contains("Downtown, 1.2 kilometres, relaxed best 900 metres"),
+        all.contains("Downtown, 1.2 kilometers, relaxed best 900 meters"),
         "{all}"
     );
     assert!(!all.contains("best 0"), "{all}");
@@ -374,7 +374,7 @@ fn records_course_select_and_the_title_name_both_boards() {
     h.press(Key::F1);
     let said = h.spoken().join(" ");
     assert!(
-        said.contains("Best 1.2 kilometres, relaxed best 900 metres."),
+        said.contains("Best 1.2 kilometers, relaxed best 900 meters."),
         "{said}"
     );
     h.press(Key::Down); // More rides: no job board before a first ride
@@ -478,7 +478,7 @@ fn a_held_up_pedals_again_after_a_crash_at_every_pace() {
             (down - expected).abs() < 0.1,
             "{pace:?}: down {down} real seconds, not {expected}"
         );
-        assert!(moved > 1.5, "{pace:?}: moved {moved} metres");
+        assert!(moved > 1.5, "{pace:?}: moved {moved} meters");
     }
 }
 

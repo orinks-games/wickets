@@ -69,6 +69,11 @@ fn the_tutorial_runs_on_gestures() {
         "{:?}",
         lesson.prompts()
     );
+    for prompt in lesson.prompts() {
+        for key in ["Press ", "Enter", "Space", "Tab", "Backspace"] {
+            assert!(!prompt.contains(key), "{key:?} in touch prompt: {prompt}");
+        }
+    }
     h.app.ctx.push(lesson);
     h.frame(0.0);
     h.gesture(Gesture::DOUBLE_TAP);
@@ -92,6 +97,25 @@ fn the_tutorial_runs_on_gestures() {
         h.spoken()
     );
     assert_eq!(sky.with(|s| s.round.launches[0].pos), Pos::Right);
+
+    // Choose and launch each remaining firework by flicking down and double tapping.
+    for expected in ["Crackle.", "Whistle.", "Sparkle."] {
+        h.clear();
+        h.gesture(Gesture::FLICK_DOWN);
+        assert_eq!(last(&h), expected, "wheel did not move to {expected}");
+        h.gesture(Gesture::DOUBLE_TAP);
+    }
+    assert!(
+        spoke(&h, "Touch and hold when you are done launching."),
+        "{:?}",
+        h.spoken()
+    );
+    h.gesture(Gesture::TOUCH_AND_HOLD);
+    assert!(
+        spoke(&h, "Tutorial done."),
+        "expected tutorial to finish, got {:?}",
+        h.spoken()
+    );
 }
 
 #[test]

@@ -185,7 +185,7 @@ impl Menu for TuneSelect {
                     )
                 } else {
                     format!(
-                        "Earn a star on every tune of set {} to practise the tunes of {}.",
+                        "Earn a star on every tune of set {} to practice the tunes of {}.",
                         set.number - 1,
                         set.name
                     )
