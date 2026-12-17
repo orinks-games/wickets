@@ -73,7 +73,7 @@ jobs:
     env:
       WICKETS_MODE: stub
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/rust-setup
         with:
           token: ${{ secrets.HEARKEN_TOKEN }}
@@ -131,9 +131,9 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Check out the private overlay
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: orinks-games/wickets-secrets
           path: secrets

@@ -62,7 +62,7 @@ jobs:
       channel: ${{ steps.version.outputs.channel }}
       channels: ${{ steps.version.outputs.channels }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Name the version and channels
         id: version
         shell: bash
@@ -126,7 +126,7 @@ jobs:
       contents: write
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       # The private content (story, calendar, private games, their sounds)
       # comes from wickets-secrets through a read-only deploy key. A release
       # always builds full: WICKETS_MODE=full fails the build if the overlay
@@ -146,7 +146,7 @@ jobs:
           fi
           echo "ref=$ref" >> "$GITHUB_OUTPUT"
       - name: Check out the private overlay
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: orinks-games/wickets-secrets
           ref: ${{ steps.overlay.outputs.ref }}
@@ -453,7 +453,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Pack the kit
         id: kit
         shell: bash
