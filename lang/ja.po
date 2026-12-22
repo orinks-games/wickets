@@ -896,7 +896,7 @@ msgid "Press Enter to read this topic one page at a time."
 msgstr ""
 
 msgid "Down for the next page, Enter for the rest."
-msgstr ""
+msgstr "Downで次のページ、Enterで残りを聞けます。"
 
 #. placeholders: {n}
 msgid " {n} pages."
@@ -1302,10 +1302,10 @@ msgid "{meaning} Applies from the next run."
 msgstr "{meaning}次のプレイから適用されます。"
 
 msgid "Wait for speech: on"
-msgstr ""
+msgstr "音声を待つ：オン"
 
 msgid "Wait for speech: off"
-msgstr ""
+msgstr "音声を待つ：オフ"
 
 msgid ""
 "On, timed play waits while speech plays. Off, it keeps going. A change "
@@ -1315,11 +1315,11 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Applies from the next run."
-msgstr ""
+msgstr "次のプレイから適用されます。"
 
 #. one sentence of a longer line
 msgid "The clock waits while speech plays."
-msgstr ""
+msgstr "音声が流れている間、時間は止まります。"
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1328,7 +1328,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "The clock keeps going through speech."
-msgstr ""
+msgstr "音声が流れている間も、時間は進みます。"
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1359,13 +1359,13 @@ msgid "Enter to start."
 msgstr "Enterで始めます。"
 
 msgid "Enter for more, Escape to return."
-msgstr ""
+msgstr "Enterで続き、Escapeで戻ります。"
 
 msgid "Double tap for more, flick down with two fingers to return."
 msgstr ""
 
 msgid "Enter or Escape to return."
-msgstr ""
+msgstr "EnterかEscapeで戻ります。"
 
 msgid "Double tap or flick down with two fingers to return."
 msgstr ""
@@ -1860,7 +1860,7 @@ msgid "Press it now."
 msgstr "今押してみましょう。"
 
 msgid "Try it now."
-msgstr ""
+msgstr "今試してみましょう。"
 
 #. placeholders: {at}, {of}
 msgid "Step {at} of {of}"
@@ -1868,7 +1868,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Tutorial done."
-msgstr ""
+msgstr "チュートリアル終了です。"
 
 #. placeholders: {outro}, {go_on}
 msgid "Tutorial done. {outro}{go_on}"
@@ -3266,7 +3266,7 @@ msgid "Return."
 msgstr "戻ります。"
 
 msgid "New here? Story picks games for you. F1 explains any row."
-msgstr ""
+msgstr "はじめてですか？ストーリーがゲームを選びます。F1でどの行も説明します。"
 
 #. placeholders: {game}, {event}
 msgid "Happening today in {game}: {event}."
@@ -4275,7 +4275,7 @@ msgid ""
 msgstr ""
 
 msgid "Wait for speech sits next to Pace in Settings and is on by default."
-msgstr ""
+msgstr "音声を待つは、設定のペースの隣にあり、最初はオンです。"
 
 msgid "Turn it off and the meadow keeps going while a line plays."
 msgstr ""
@@ -4284,10 +4284,10 @@ msgid "A change applies from your next run."
 msgstr "変更は次のプレイから適用されます。"
 
 msgid "Tutorials always wait."
-msgstr ""
+msgstr "チュートリアルでは、いつも待ちます。"
 
 msgid "Scores go on the same boards either way."
-msgstr ""
+msgstr "どちらの設定でも、得点は同じランキングに載ります。"
 
 msgid ""
 "Pace in Settings controls how fast the meadow runs: relaxed, normal, or "
@@ -4700,7 +4700,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last announcement."
-msgstr ""
+msgstr "2本指で左にフリック: 直前の案内をくり返します。"
 
 msgid "Two-finger flick right: get a hint for what to do right now."
 msgstr ""
@@ -6885,7 +6885,7 @@ msgid "Two-finger flick up: help for what you are doing right now."
 msgstr ""
 
 msgid "A two-finger tap stops speech."
-msgstr ""
+msgstr "2本指でタップすると、音声が止まります。"
 
 msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
@@ -6896,7 +6896,7 @@ msgstr ""
 msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
 "title, and Back to the lobby."
-msgstr ""
+msgstr "2本指で下にフリック: 一時停止します。再開、設定、ヘルプ、タイトルに戻る、ロビーに戻るを選べます。"
 
 msgid ""
 "Flick left and flick right, on the briefing before a peal: play the sounds "
@@ -20666,7 +20666,7 @@ msgid ""
 msgstr ""
 
 msgid "Swipe and hold to keep moving."
-msgstr ""
+msgstr "スワイプしたまま押さえると、動き続けます。"
 
 msgid ""
 "Flick up and flick down: step deeper into a pile's face-up cards, or back "
@@ -22760,7 +22760,7 @@ msgid ""
 msgstr ""
 
 msgid "Flick left with two fingers to repeat the last line."
-msgstr ""
+msgstr "2本指で左にフリックすると、最後の言葉をくり返します。"
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -22819,7 +22819,7 @@ msgid ""
 msgstr ""
 
 msgid "Press R to repeat the last line."
-msgstr ""
+msgstr "Rを押すと、最後の言葉をくり返します。"
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -23188,13 +23188,13 @@ msgid "Two-finger flick right: hint for the next hazard."
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last line."
-msgstr ""
+msgstr "2本指で左にフリック: 最後の言葉をくり返します。"
 
 msgid "Two-finger flick down: pause."
 msgstr ""
 
 msgid "Two-finger flick up: help for this screen."
-msgstr ""
+msgstr "2本指で上にフリック: この画面のヘルプです。"
 
 msgid "Up arrow: pedal, while held. On the moped, it opens the throttle."
 msgstr "Up：押している間ペダルをこぎます。原付ではアクセルを開けます。"
@@ -26951,7 +26951,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick up: help for the current screen."
-msgstr ""
+msgstr "2本指で上にフリック: いまの画面のヘルプです。"
 
 msgid "Down arrow: the zombie's drag."
 msgstr "Down：ゾンビのずるずる。"
@@ -44843,7 +44843,7 @@ msgid "Backspace takes back the last firework, Enter finishes the show."
 msgstr ""
 
 msgid "Flick down with two fingers to pause."
-msgstr ""
+msgstr "2本指で下にフリックすると、一時停止します。"
 
 msgid "Hear your show"
 msgstr "ショーを聞く"
