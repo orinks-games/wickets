@@ -898,7 +898,7 @@ msgid "Press Enter to read this topic one page at a time."
 msgstr ""
 
 msgid "Down for the next page, Enter for the rest."
-msgstr ""
+msgstr "Down to następna strona, Enter czyta resztę."
 
 #. placeholders: {n}
 msgid " {n} pages."
@@ -1304,10 +1304,10 @@ msgid "{meaning} Applies from the next run."
 msgstr "{meaning} Działa od następnej rozgrywki."
 
 msgid "Wait for speech: on"
-msgstr ""
+msgstr "Czekanie na mowę: włączone"
 
 msgid "Wait for speech: off"
-msgstr ""
+msgstr "Czekanie na mowę: wyłączone"
 
 msgid ""
 "On, timed play waits while speech plays. Off, it keeps going. A change "
@@ -1317,11 +1317,11 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Applies from the next run."
-msgstr ""
+msgstr "Działa od następnej rozgrywki."
 
 #. one sentence of a longer line
 msgid "The clock waits while speech plays."
-msgstr ""
+msgstr "Zegar czeka, gdy trwa mowa."
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1330,7 +1330,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "The clock keeps going through speech."
-msgstr ""
+msgstr "Zegar idzie dalej, gdy trwa mowa."
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1361,13 +1361,13 @@ msgid "Enter to start."
 msgstr "Enter rozpoczyna."
 
 msgid "Enter for more, Escape to return."
-msgstr ""
+msgstr "Enter pokazuje więcej, Escape wraca."
 
 msgid "Double tap for more, flick down with two fingers to return."
 msgstr ""
 
 msgid "Enter or Escape to return."
-msgstr ""
+msgstr "Enter lub Escape wraca."
 
 msgid "Double tap or flick down with two fingers to return."
 msgstr ""
@@ -1880,7 +1880,7 @@ msgid "Press it now."
 msgstr "Naciśnij teraz."
 
 msgid "Try it now."
-msgstr ""
+msgstr "Wypróbuj teraz."
 
 #. placeholders: {at}, {of}
 msgid "Step {at} of {of}"
@@ -1888,7 +1888,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Tutorial done."
-msgstr ""
+msgstr "Samouczek ukończony."
 
 #. placeholders: {outro}, {go_on}
 msgid "Tutorial done. {outro}{go_on}"
@@ -3297,6 +3297,7 @@ msgstr "Wróć."
 
 msgid "New here? Story picks games for you. F1 explains any row."
 msgstr ""
+"Pierwszy raz tutaj? Fabuła wybierze gry za ciebie. F1 objaśnia każdy wiersz."
 
 #. placeholders: {game}, {event}
 msgid "Happening today in {game}: {event}."
@@ -4316,6 +4317,7 @@ msgstr ""
 
 msgid "Wait for speech sits next to Pace in Settings and is on by default."
 msgstr ""
+"Czekanie na mowę jest obok Tempa w Ustawieniach i na początku jest włączone."
 
 msgid "Turn it off and the meadow keeps going while a line plays."
 msgstr ""
@@ -4324,10 +4326,10 @@ msgid "A change applies from your next run."
 msgstr "Zmiana działa od następnej rozgrywki."
 
 msgid "Tutorials always wait."
-msgstr ""
+msgstr "Samouczki zawsze czekają."
 
 msgid "Scores go on the same boards either way."
-msgstr ""
+msgstr "W obu przypadkach wyniki trafiają do tych samych rankingów."
 
 msgid ""
 "Pace in Settings controls how fast the meadow runs: relaxed, normal, or "
@@ -4740,7 +4742,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last announcement."
-msgstr ""
+msgstr "Muśnięcie w lewo dwoma palcami: powtórz ostatni komunikat."
 
 msgid "Two-finger flick right: get a hint for what to do right now."
 msgstr ""
@@ -6993,7 +6995,7 @@ msgid "Two-finger flick up: help for what you are doing right now."
 msgstr ""
 
 msgid "A two-finger tap stops speech."
-msgstr ""
+msgstr "Puknięcie dwoma palcami zatrzymuje mowę."
 
 msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
@@ -7005,6 +7007,8 @@ msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
 "title, and Back to the lobby."
 msgstr ""
+"Muśnięcie w dół dwoma palcami: pauza, a w niej Wznów, Ustawienia, Pomoc, "
+"Wróć do ekranu tytułowego i Wróć do holu."
 
 msgid ""
 "Flick left and flick right, on the briefing before a peal: play the sounds "
@@ -21327,7 +21331,7 @@ msgid ""
 msgstr ""
 
 msgid "Swipe and hold to keep moving."
-msgstr ""
+msgstr "Przesuń i przytrzymaj, by iść dalej."
 
 msgid ""
 "Flick up and flick down: step deeper into a pile's face-up cards, or back "
@@ -23473,7 +23477,7 @@ msgid ""
 msgstr ""
 
 msgid "Flick left with two fingers to repeat the last line."
-msgstr ""
+msgstr "Muśnij w lewo dwoma palcami, by powtórzyć ostatni komunikat."
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -23532,7 +23536,7 @@ msgid ""
 msgstr ""
 
 msgid "Press R to repeat the last line."
-msgstr ""
+msgstr "Naciśnij R, by powtórzyć ostatni komunikat."
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -23903,13 +23907,13 @@ msgid "Two-finger flick right: hint for the next hazard."
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last line."
-msgstr ""
+msgstr "Muśnięcie w lewo dwoma palcami: powtórz ostatni komunikat."
 
 msgid "Two-finger flick down: pause."
 msgstr ""
 
 msgid "Two-finger flick up: help for this screen."
-msgstr ""
+msgstr "Muśnięcie w górę dwoma palcami: pomoc do tego ekranu."
 
 msgid "Up arrow: pedal, while held. On the moped, it opens the throttle."
 msgstr "Strzałka Up: pedałowanie, gdy trzymasz. Na motorowerze dodaje gazu."
@@ -27791,7 +27795,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick up: help for the current screen."
-msgstr ""
+msgstr "Muśnięcie w górę dwoma palcami: pomoc do tego ekranu."
 
 msgid "Down arrow: the zombie's drag."
 msgstr "Strzałka Down: powłóczenie zombie."
@@ -46301,7 +46305,7 @@ msgid "Backspace takes back the last firework, Enter finishes the show."
 msgstr ""
 
 msgid "Flick down with two fingers to pause."
-msgstr ""
+msgstr "Muśnij w dół dwoma palcami, by zrobić pauzę."
 
 msgid "Hear your show"
 msgstr "Posłuchaj pokazu"

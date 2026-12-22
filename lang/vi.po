@@ -898,7 +898,7 @@ msgid "Press Enter to read this topic one page at a time."
 msgstr ""
 
 msgid "Down for the next page, Enter for the rest."
-msgstr ""
+msgstr "Down để sang trang sau, Enter để nghe phần còn lại."
 
 #. placeholders: {n}
 msgid " {n} pages."
@@ -1304,10 +1304,10 @@ msgid "{meaning} Applies from the next run."
 msgstr "{meaning} Áp dụng từ lượt sau."
 
 msgid "Wait for speech: on"
-msgstr ""
+msgstr "Chờ lời nói: bật"
 
 msgid "Wait for speech: off"
-msgstr ""
+msgstr "Chờ lời nói: tắt"
 
 msgid ""
 "On, timed play waits while speech plays. Off, it keeps going. A change "
@@ -1317,11 +1317,11 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Applies from the next run."
-msgstr ""
+msgstr "Áp dụng từ lượt sau."
 
 #. one sentence of a longer line
 msgid "The clock waits while speech plays."
-msgstr ""
+msgstr "Đồng hồ chờ trong lúc đang có lời nói."
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1330,7 +1330,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "The clock keeps going through speech."
-msgstr ""
+msgstr "Đồng hồ vẫn chạy trong lúc đang có lời nói."
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1361,13 +1361,13 @@ msgid "Enter to start."
 msgstr "Enter để bắt đầu."
 
 msgid "Enter for more, Escape to return."
-msgstr ""
+msgstr "Enter để xem thêm, Escape để quay lại."
 
 msgid "Double tap for more, flick down with two fingers to return."
 msgstr ""
 
 msgid "Enter or Escape to return."
-msgstr ""
+msgstr "Enter hoặc Escape để quay lại."
 
 msgid "Double tap or flick down with two fingers to return."
 msgstr ""
@@ -1870,7 +1870,7 @@ msgid "Press it now."
 msgstr "Nhấn ngay bây giờ."
 
 msgid "Try it now."
-msgstr ""
+msgstr "Thử ngay bây giờ."
 
 #. placeholders: {at}, {of}
 msgid "Step {at} of {of}"
@@ -1878,7 +1878,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Tutorial done."
-msgstr ""
+msgstr "Đã xong phần hướng dẫn."
 
 #. placeholders: {outro}, {go_on}
 msgid "Tutorial done. {outro}{go_on}"
@@ -3287,6 +3287,7 @@ msgstr "Quay lại."
 
 msgid "New here? Story picks games for you. F1 explains any row."
 msgstr ""
+"Mới đến đây? Cốt truyện chọn trò chơi cho bạn. F1 giải thích từng dòng."
 
 #. placeholders: {game}, {event}
 msgid "Happening today in {game}: {event}."
@@ -4305,7 +4306,7 @@ msgid ""
 msgstr ""
 
 msgid "Wait for speech sits next to Pace in Settings and is on by default."
-msgstr ""
+msgstr "Chờ lời nói nằm cạnh Nhịp độ trong Cài đặt và mặc định là bật."
 
 msgid "Turn it off and the meadow keeps going while a line plays."
 msgstr ""
@@ -4314,10 +4315,10 @@ msgid "A change applies from your next run."
 msgstr "Thay đổi áp dụng từ lượt sau của bạn."
 
 msgid "Tutorials always wait."
-msgstr ""
+msgstr "Phần hướng dẫn luôn chờ."
 
 msgid "Scores go on the same boards either way."
-msgstr ""
+msgstr "Cả hai cách, điểm đều vào cùng bảng xếp hạng."
 
 msgid ""
 "Pace in Settings controls how fast the meadow runs: relaxed, normal, or "
@@ -4730,7 +4731,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last announcement."
-msgstr ""
+msgstr "Vuốt nhanh sang trái bằng hai ngón: nghe lại thông báo vừa rồi."
 
 msgid "Two-finger flick right: get a hint for what to do right now."
 msgstr ""
@@ -6957,7 +6958,7 @@ msgid "Two-finger flick up: help for what you are doing right now."
 msgstr ""
 
 msgid "A two-finger tap stops speech."
-msgstr ""
+msgstr "Chạm bằng hai ngón sẽ ngừng lời nói."
 
 msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
@@ -6969,6 +6970,8 @@ msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
 "title, and Back to the lobby."
 msgstr ""
+"Vuốt nhanh xuống bằng hai ngón: tạm dừng, có Tiếp tục, Cài đặt, Trợ giúp, "
+"Về màn hình chính và Về sảnh."
 
 msgid ""
 "Flick left and flick right, on the briefing before a peal: play the sounds "
@@ -21158,7 +21161,7 @@ msgid ""
 msgstr ""
 
 msgid "Swipe and hold to keep moving."
-msgstr ""
+msgstr "Vuốt rồi giữ để đi tiếp."
 
 msgid ""
 "Flick up and flick down: step deeper into a pile's face-up cards, or back "
@@ -23288,7 +23291,7 @@ msgid ""
 msgstr ""
 
 msgid "Flick left with two fingers to repeat the last line."
-msgstr ""
+msgstr "Vuốt nhanh sang trái bằng hai ngón để nghe lại câu vừa rồi."
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -23347,7 +23350,7 @@ msgid ""
 msgstr ""
 
 msgid "Press R to repeat the last line."
-msgstr ""
+msgstr "Nhấn R để nghe lại câu vừa rồi."
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -23717,13 +23720,13 @@ msgid "Two-finger flick right: hint for the next hazard."
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last line."
-msgstr ""
+msgstr "Vuốt nhanh sang trái bằng hai ngón: nghe lại câu vừa rồi."
 
 msgid "Two-finger flick down: pause."
 msgstr ""
 
 msgid "Two-finger flick up: help for this screen."
-msgstr ""
+msgstr "Vuốt nhanh lên bằng hai ngón: trợ giúp cho màn hình này."
 
 msgid "Up arrow: pedal, while held. On the moped, it opens the throttle."
 msgstr "Phím Up: đạp, khi giữ. Với xe gắn máy, phím này vặn ga."
@@ -27566,7 +27569,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick up: help for the current screen."
-msgstr ""
+msgstr "Vuốt nhanh lên bằng hai ngón: trợ giúp cho màn hình này."
 
 msgid "Down arrow: the zombie's drag."
 msgstr "Phím Down: lê chân của xác sống."
@@ -45975,7 +45978,7 @@ msgid "Backspace takes back the last firework, Enter finishes the show."
 msgstr ""
 
 msgid "Flick down with two fingers to pause."
-msgstr ""
+msgstr "Vuốt nhanh xuống bằng hai ngón để tạm dừng."
 
 msgid "Hear your show"
 msgstr "Nghe màn của bạn"

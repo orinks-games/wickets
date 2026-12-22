@@ -896,7 +896,7 @@ msgid "Press Enter to read this topic one page at a time."
 msgstr ""
 
 msgid "Down for the next page, Enter for the rest."
-msgstr ""
+msgstr "按Down到下一页，按Enter听其余内容。"
 
 #. placeholders: {n}
 msgid " {n} pages."
@@ -1302,10 +1302,10 @@ msgid "{meaning} Applies from the next run."
 msgstr "{meaning}下一局起生效。"
 
 msgid "Wait for speech: on"
-msgstr ""
+msgstr "等待语音：开"
 
 msgid "Wait for speech: off"
-msgstr ""
+msgstr "等待语音：关"
 
 msgid ""
 "On, timed play waits while speech plays. Off, it keeps going. A change "
@@ -1315,11 +1315,11 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Applies from the next run."
-msgstr ""
+msgstr "下一局起生效。"
 
 #. one sentence of a longer line
 msgid "The clock waits while speech plays."
-msgstr ""
+msgstr "播报时计时会等待。"
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1328,7 +1328,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "The clock keeps going through speech."
-msgstr ""
+msgstr "播报时计时照常进行。"
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1359,13 +1359,13 @@ msgid "Enter to start."
 msgstr "按Enter开始。"
 
 msgid "Enter for more, Escape to return."
-msgstr ""
+msgstr "按Enter看更多，按Escape返回。"
 
 msgid "Double tap for more, flick down with two fingers to return."
 msgstr ""
 
 msgid "Enter or Escape to return."
-msgstr ""
+msgstr "按Enter或Escape返回。"
 
 msgid "Double tap or flick down with two fingers to return."
 msgstr ""
@@ -1859,7 +1859,7 @@ msgid "Press it now."
 msgstr "现在按一下。"
 
 msgid "Try it now."
-msgstr ""
+msgstr "现在试一试。"
 
 #. placeholders: {at}, {of}
 msgid "Step {at} of {of}"
@@ -1867,7 +1867,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Tutorial done."
-msgstr ""
+msgstr "教程完成。"
 
 #. placeholders: {outro}, {go_on}
 msgid "Tutorial done. {outro}{go_on}"
@@ -3264,7 +3264,7 @@ msgid "Return."
 msgstr "返回。"
 
 msgid "New here? Story picks games for you. F1 explains any row."
-msgstr ""
+msgstr "第一次来？故事会为你挑选游戏。F1解释任意一行。"
 
 #. placeholders: {game}, {event}
 msgid "Happening today in {game}: {event}."
@@ -4273,7 +4273,7 @@ msgid ""
 msgstr ""
 
 msgid "Wait for speech sits next to Pace in Settings and is on by default."
-msgstr ""
+msgstr "等待语音在设置里的节奏旁边，默认为开。"
 
 msgid "Turn it off and the meadow keeps going while a line plays."
 msgstr ""
@@ -4282,10 +4282,10 @@ msgid "A change applies from your next run."
 msgstr "改动从你的下一局起生效。"
 
 msgid "Tutorials always wait."
-msgstr ""
+msgstr "教程总是会等待。"
 
 msgid "Scores go on the same boards either way."
-msgstr ""
+msgstr "开或关，分数都登上同样的排行榜。"
 
 msgid ""
 "Pace in Settings controls how fast the meadow runs: relaxed, normal, or "
@@ -4698,7 +4698,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last announcement."
-msgstr ""
+msgstr "两指向左轻扫：重复上一条播报。"
 
 msgid "Two-finger flick right: get a hint for what to do right now."
 msgstr ""
@@ -6879,7 +6879,7 @@ msgid "Two-finger flick up: help for what you are doing right now."
 msgstr ""
 
 msgid "A two-finger tap stops speech."
-msgstr ""
+msgstr "两指点一下，停止语音。"
 
 msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
@@ -6890,7 +6890,7 @@ msgstr ""
 msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
 "title, and Back to the lobby."
-msgstr ""
+msgstr "两指向下轻扫：暂停，可以选择继续、设置、帮助、回到标题菜单或回到大厅。"
 
 msgid ""
 "Flick left and flick right, on the briefing before a peal: play the sounds "
@@ -20644,7 +20644,7 @@ msgid ""
 msgstr ""
 
 msgid "Swipe and hold to keep moving."
-msgstr ""
+msgstr "滑动后按住，可以一直移动。"
 
 msgid ""
 "Flick up and flick down: step deeper into a pile's face-up cards, or back "
@@ -22733,7 +22733,7 @@ msgid ""
 msgstr ""
 
 msgid "Flick left with two fingers to repeat the last line."
-msgstr ""
+msgstr "两指向左轻扫，重复上一句。"
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -22792,7 +22792,7 @@ msgid ""
 msgstr ""
 
 msgid "Press R to repeat the last line."
-msgstr ""
+msgstr "按R，重复上一句。"
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -23161,13 +23161,13 @@ msgid "Two-finger flick right: hint for the next hazard."
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last line."
-msgstr ""
+msgstr "两指向左轻扫：重复上一句。"
 
 msgid "Two-finger flick down: pause."
 msgstr ""
 
 msgid "Two-finger flick up: help for this screen."
-msgstr ""
+msgstr "两指向上轻扫：这个画面的帮助。"
 
 msgid "Up arrow: pedal, while held. On the moped, it opens the throttle."
 msgstr "Up arrow：按住时蹬车。骑轻便摩托时是加油门。"
@@ -26917,7 +26917,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick up: help for the current screen."
-msgstr ""
+msgstr "两指向上轻扫：当前画面的帮助。"
 
 msgid "Down arrow: the zombie's drag."
 msgstr "Down arrow：僵尸的拖步。"
@@ -44753,7 +44753,7 @@ msgid "Backspace takes back the last firework, Enter finishes the show."
 msgstr ""
 
 msgid "Flick down with two fingers to pause."
-msgstr ""
+msgstr "两指向下轻扫，暂停。"
 
 msgid "Hear your show"
 msgstr "听你的表演"

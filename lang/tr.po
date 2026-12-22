@@ -898,7 +898,7 @@ msgid "Press Enter to read this topic one page at a time."
 msgstr ""
 
 msgid "Down for the next page, Enter for the rest."
-msgstr ""
+msgstr "Sonraki sayfa için Down, kalanı için Enter."
 
 #. placeholders: {n}
 msgid " {n} pages."
@@ -1304,10 +1304,10 @@ msgid "{meaning} Applies from the next run."
 msgstr "{meaning} Bir sonraki turdan itibaren geçerli."
 
 msgid "Wait for speech: on"
-msgstr ""
+msgstr "Konuşmayı bekle: açık"
 
 msgid "Wait for speech: off"
-msgstr ""
+msgstr "Konuşmayı bekle: kapalı"
 
 msgid ""
 "On, timed play waits while speech plays. Off, it keeps going. A change "
@@ -1317,11 +1317,11 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Applies from the next run."
-msgstr ""
+msgstr "Bir sonraki turdan itibaren geçerli."
 
 #. one sentence of a longer line
 msgid "The clock waits while speech plays."
-msgstr ""
+msgstr "Konuşma sürerken saat bekler."
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1330,7 +1330,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "The clock keeps going through speech."
-msgstr ""
+msgstr "Konuşma sürerken saat işlemeye devam eder."
 
 #. placeholders: {wait_label}
 msgid ""
@@ -1361,13 +1361,13 @@ msgid "Enter to start."
 msgstr "Başlamak için Enter."
 
 msgid "Enter for more, Escape to return."
-msgstr ""
+msgstr "Devamı için Enter, dönmek için Escape."
 
 msgid "Double tap for more, flick down with two fingers to return."
 msgstr ""
 
 msgid "Enter or Escape to return."
-msgstr ""
+msgstr "Dönmek için Enter veya Escape."
 
 msgid "Double tap or flick down with two fingers to return."
 msgstr ""
@@ -1877,7 +1877,7 @@ msgid "Press it now."
 msgstr "Şimdi basın."
 
 msgid "Try it now."
-msgstr ""
+msgstr "Şimdi deneyin."
 
 #. placeholders: {at}, {of}
 msgid "Step {at} of {of}"
@@ -1885,7 +1885,7 @@ msgstr ""
 
 #. one sentence of a longer line
 msgid "Tutorial done."
-msgstr ""
+msgstr "Eğitim tamamlandı."
 
 #. placeholders: {outro}, {go_on}
 msgid "Tutorial done. {outro}{go_on}"
@@ -3296,7 +3296,7 @@ msgid "Return."
 msgstr "Geri dön."
 
 msgid "New here? Story picks games for you. F1 explains any row."
-msgstr ""
+msgstr "Yeni misiniz? Hikâye sizin için oyun seçer. F1 her satırı açıklar."
 
 #. placeholders: {game}, {event}
 msgid "Happening today in {game}: {event}."
@@ -4313,7 +4313,7 @@ msgid ""
 msgstr ""
 
 msgid "Wait for speech sits next to Pace in Settings and is on by default."
-msgstr ""
+msgstr "Konuşmayı bekle, Ayarlar'da Tempo'nun yanındadır ve başta açıktır."
 
 msgid "Turn it off and the meadow keeps going while a line plays."
 msgstr ""
@@ -4322,10 +4322,10 @@ msgid "A change applies from your next run."
 msgstr "Değişiklik bir sonraki turunuzdan itibaren geçerli."
 
 msgid "Tutorials always wait."
-msgstr ""
+msgstr "Eğitimler her zaman bekler."
 
 msgid "Scores go on the same boards either way."
-msgstr ""
+msgstr "Puanlar iki durumda da aynı sıralamalara girer."
 
 msgid ""
 "Pace in Settings controls how fast the meadow runs: relaxed, normal, or "
@@ -4738,7 +4738,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last announcement."
-msgstr ""
+msgstr "İki parmakla sola kaydırma: son duyuruyu tekrarlar."
 
 msgid "Two-finger flick right: get a hint for what to do right now."
 msgstr ""
@@ -6987,7 +6987,7 @@ msgid "Two-finger flick up: help for what you are doing right now."
 msgstr ""
 
 msgid "A two-finger tap stops speech."
-msgstr ""
+msgstr "İki parmakla dokunma konuşmayı durdurur."
 
 msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
@@ -6999,6 +6999,8 @@ msgid ""
 "Two-finger flick down: pause, with Resume, Settings, Help, Back to the "
 "title, and Back to the lobby."
 msgstr ""
+"İki parmakla aşağı kaydırma: duraklatır. Devam, Ayarlar, Yardım, Başlangıç "
+"ekranına dön ve Lobiye dön seçenekleri çıkar."
 
 msgid ""
 "Flick left and flick right, on the briefing before a peal: play the sounds "
@@ -21245,7 +21247,7 @@ msgid ""
 msgstr ""
 
 msgid "Swipe and hold to keep moving."
-msgstr ""
+msgstr "İlerlemeyi sürdürmek için kaydırıp basılı tutun."
 
 msgid ""
 "Flick up and flick down: step deeper into a pile's face-up cards, or back "
@@ -23380,7 +23382,7 @@ msgid ""
 msgstr ""
 
 msgid "Flick left with two fingers to repeat the last line."
-msgstr ""
+msgstr "Son satırı tekrarlamak için iki parmakla sola kaydırın."
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -23439,7 +23441,7 @@ msgid ""
 msgstr ""
 
 msgid "Press R to repeat the last line."
-msgstr ""
+msgstr "Son satırı tekrarlamak için R tuşuna basın."
 
 msgid ""
 "Spoken call-outs, found in Settings from the title or pause menu, controls "
@@ -23810,13 +23812,13 @@ msgid "Two-finger flick right: hint for the next hazard."
 msgstr ""
 
 msgid "Two-finger flick left: repeat the last line."
-msgstr ""
+msgstr "İki parmakla sola kaydırma: son satırı tekrarlar."
 
 msgid "Two-finger flick down: pause."
 msgstr ""
 
 msgid "Two-finger flick up: help for this screen."
-msgstr ""
+msgstr "İki parmakla yukarı kaydırma: bu ekranın yardımı."
 
 msgid "Up arrow: pedal, while held. On the moped, it opens the throttle."
 msgstr "Up arrow: basılı tutunca pedal çevirin. Mopette gazı açar."
@@ -27706,7 +27708,7 @@ msgid ""
 msgstr ""
 
 msgid "Two-finger flick up: help for the current screen."
-msgstr ""
+msgstr "İki parmakla yukarı kaydırma: bu ekranın yardımı."
 
 msgid "Down arrow: the zombie's drag."
 msgstr "Down arrow: zombinin sürünmesi."
@@ -46170,7 +46172,7 @@ msgid "Backspace takes back the last firework, Enter finishes the show."
 msgstr ""
 
 msgid "Flick down with two fingers to pause."
-msgstr ""
+msgstr "Duraklatmak için iki parmakla aşağı kaydırın."
 
 msgid "Hear your show"
 msgstr "Gösteriyi dinle"
