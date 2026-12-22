@@ -59166,11 +59166,11 @@ msgstr "Spiżarnia {pantry}"
 #. placeholders: {name}
 #. one sentence of a longer line
 msgid "{name} clear."
-msgstr "Oczyszczone: {name}."
+msgstr "{name}: oczyszczone."
 
 #. placeholders: {name}, {bonus}
 msgid "{name} clear. Bonus {bonus}."
-msgstr "Oczyszczone: {name}. Bonus {bonus}."
+msgstr "{name}: oczyszczone. Bonus {bonus}."
 
 #. placeholders: {seconds_words}
 msgid "The next one opens in {seconds_words}."
