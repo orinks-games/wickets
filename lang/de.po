@@ -25828,10 +25828,6 @@ msgstr "Ein neuer {best_word}, besser als {previous}."
 msgid "Your {best_word} is {best}."
 msgstr "Dein {best_word} ist {best}."
 
-#. one sentence of a longer line
-msgid "Time's up."
-msgstr "Zeit um."
-
 #. placeholders: {sentence_start}, {name}, {span_words}, {record}
 msgid "Time's up. {sentence_start} in {name}, in {span_words}. {record}"
 msgstr "Zeit um. {sentence_start} in {name}, in {span_words}. {record}"
@@ -81949,6 +81945,47 @@ msgid ""
 msgstr ""
 
 msgid ""
+"One-minute tuning gives you 1 minute on the clock to tune as many pipes as "
+"you can, one pipe at a time. Each pipe starts 3 to 10 steps out of tune, "
+"and setting a pipe in tune brings up the next pipe right away."
+msgstr ""
+
+msgid ""
+"One-minute tuning gives you 1 minute on the clock to tune as many pipes as "
+"you can, one pipe at a time."
+msgstr ""
+
+msgid ""
+"Each pipe starts 3 to 10 steps out of tune, and setting a pipe in tune "
+"brings up the next pipe right away."
+msgstr ""
+
+msgid ""
+"Hints are off in one-minute tuning, and trying to set a pipe while it "
+"wobbles costs only time. Clock warnings play at 30 seconds and 10 seconds "
+"left."
+msgstr ""
+
+msgid ""
+"Hints are off in one-minute tuning, and trying to set a pipe while it "
+"wobbles costs only time."
+msgstr ""
+
+msgid "Clock warnings play at 30 seconds and 10 seconds left."
+msgstr ""
+
+msgid ""
+"Pace and Wait for speech in Settings apply to one-minute tuning. Relaxed "
+"scores are saved separately from normal and quick."
+msgstr ""
+
+msgid "Pace and Wait for speech in Settings apply to one-minute tuning."
+msgstr ""
+
+msgid "Relaxed scores are saved separately from normal and quick."
+msgstr ""
+
+msgid ""
 "Every player receives the exact same rank for each period, down to the "
 "notes and how far each pipe starts out of tune."
 msgstr ""
@@ -82125,8 +82162,33 @@ msgstr "Die Herausforderung von The Echo wird geöffnet."
 msgid "Evening tuning"
 msgstr "Abendstimmung"
 
+msgid "One-minute tuning"
+msgstr ""
+
 msgid "Practice rank"
 msgstr "Übungsregister"
+
+#. placeholders: {sentence_start3}, {k2}, {k3}
+#. one sentence of a longer line
+msgid ""
+"{sentence_start3} plays the true note alone, {k2} checks your status and "
+"time left, {k3} repeats the pipe."
+msgstr ""
+
+#. placeholders: {sentence_start}, {k}, {sentence_start2}
+#. one sentence of a longer line
+msgid ""
+"{sentence_start} and {k} raise and lower the pipe, and {sentence_start2} "
+"sets it once the wobble is still."
+msgstr ""
+
+#. placeholders: {sentence_start}, {k}, {sentence_start2}, {sentence_start3}, {k2}, {k3}, {keys_or_touch}
+msgid ""
+"{sentence_start} and {k} raise and lower the pipe, and {sentence_start2} "
+"sets it once the wobble is still. {sentence_start3} plays the true note "
+"alone, {k2} checks your status and time left, {k3} repeats the pipe. "
+"{keys_or_touch}"
+msgstr ""
 
 #. placeholders: {sentence_start3}, {k2}
 #. one sentence of a longer line
@@ -82140,13 +82202,6 @@ msgid ""
 "repeats the pipe, {k5} tells you which way it is out."
 msgstr ""
 
-#. placeholders: {sentence_start}, {k}, {sentence_start2}
-#. one sentence of a longer line
-msgid ""
-"{sentence_start} and {k} raise and lower the pipe, and {sentence_start2} "
-"sets it once the wobble is still."
-msgstr ""
-
 #. placeholders: {sentence_start}, {k}, {sentence_start2}, {sentence_start3}, {k2}, {sentence_start4}, {k3}, {k4}, {k5}, {keys_or_touch}
 msgid ""
 "{sentence_start} and {k} raise and lower the pipe, and {sentence_start2} "
@@ -82154,6 +82209,11 @@ msgid ""
 "up the rank. {sentence_start4} plays the true note alone, {k3} checks your "
 "status, {k4} repeats the pipe, {k5} tells you which way it is out. "
 "{keys_or_touch}"
+msgstr ""
+
+msgid ""
+"One-minute tuning. Tune as many pipes as you can in 1 minute. The slower "
+"the wobble, the nearer the pipe is to its note."
 msgstr ""
 
 msgid " Hints are free here."
@@ -82178,6 +82238,10 @@ msgstr ""
 "{name}. Ein Register mit {pipes_words}, von tief nach hoch. Je langsamer "
 "das Wabern, desto näher ist die Pfeife an ihrem Ton.{hints}"
 
+#. placeholders: {pipe}, {note}
+msgid "Pipe {pipe}, {note}."
+msgstr ""
+
 #. placeholders: {pipe}, {of}, {note}
 msgid "Pipe {pipe} of {of}, {note}, in tune."
 msgstr "Pfeife {pipe} von {of}, {note}, gestimmt."
@@ -82191,6 +82255,14 @@ msgstr "gestimmt"
 
 msgid "wobbling"
 msgstr "wabert"
+
+#. placeholders: {pipe}, {tuning}, {tuned}, {left}
+msgid "Pipe {pipe}, {tuning}, {tuned} tuned, {left} left."
+msgstr ""
+
+#. placeholders: {name}, {pipes_words}
+msgid "{name}, {pipes_words} tuned."
+msgstr ""
 
 #. placeholders: {pipe}, {of}, {tuning}, {tuned}
 msgid "Pipe {pipe} of {of}, {tuning}, {tuned} of {of} in tune."
@@ -82213,8 +82285,23 @@ msgstr "Das ist die tiefste Pfeife."
 msgid "This is the highest pipe."
 msgstr "Das ist die höchste Pfeife."
 
+msgid "One pipe at a time."
+msgstr ""
+
+msgid "No hints in one-minute tuning."
+msgstr ""
+
 msgid "In tune."
 msgstr "Gestimmt."
+
+#. placeholders: {tuned}
+msgid "In tune. {tuned} tuned."
+msgstr ""
+
+#. placeholders: {tuned}
+#. one sentence of a longer line
+msgid "{tuned} tuned."
+msgstr ""
 
 #. placeholders: {sentence_start}
 msgid "In tune. {sentence_start}."
@@ -82328,8 +82415,53 @@ msgstr "Register gestimmt."
 msgid "Rank tuned. {sentence_start}"
 msgstr "Register gestimmt. {sentence_start}"
 
+#. placeholders: {sentence_start}
+msgid "Time's up. {sentence_start} tuned."
+msgstr ""
+
+#. placeholders: {sentence_start}
+#. one sentence of a longer line
+msgid "{sentence_start} tuned."
+msgstr ""
+
+msgid "Time's up. No pipes tuned."
+msgstr ""
+
+#. placeholders: {n}
+msgid "all {n} at the first try"
+msgstr ""
+
+msgid "none at the first try"
+msgstr ""
+
+#. placeholders: {n}
+msgid "{n} at the first try"
+msgstr ""
+
+#. placeholders: {sentence_start}, {perfect}
+msgid "Time's up. {sentence_start} tuned, {perfect}."
+msgstr ""
+
+#. placeholders: {sentence_start}, {perfect}
+#. one sentence of a longer line
+msgid "{sentence_start} tuned, {perfect}."
+msgstr ""
+
+msgid "Your first relaxed best."
+msgstr ""
+
+msgid "Your first best."
+msgstr ""
+
+#. placeholders: {best}
+msgid "Your relaxed best is {best}."
+msgstr "Dein entspannter Bestwert ist {best}."
+
 msgid "Another practice rank, with new notes."
 msgstr "Noch ein Übungsregister, mit neuen Tönen."
+
+msgid "Another minute on the clock, with new notes."
+msgstr ""
 
 msgid "Another rank to tune, with new notes."
 msgstr "Noch ein Register zum Stimmen, mit neuen Tönen."
@@ -82345,11 +82477,29 @@ msgstr "Zurück im Keller."
 msgid "Back in the cellar. {pipe}"
 msgstr "Zurück im Keller. {pipe}"
 
+msgid "Time's up."
+msgstr "Zeit um."
+
 msgid "The Echo is playing the rank back."
 msgstr "The Echo spielt das Register zurück."
 
 msgid "The true note alone."
 msgstr "Der echte Ton allein."
+
+msgid "10 seconds left."
+msgstr ""
+
+#. placeholders: {clock_words}
+msgid "Time: {clock_words}"
+msgstr ""
+
+#. placeholders: {cur}
+msgid "Pipe: {cur}"
+msgstr ""
+
+#. placeholders: {tuned}
+msgid "In tune: {tuned}"
+msgstr ""
 
 #. placeholders: {cur}, {pipes}
 msgid "Pipe: {cur} of {pipes}"
@@ -82370,6 +82520,12 @@ msgstr ""
 #. one sentence of a longer line
 msgid "Leaving from the pause menu does not count the rank."
 msgstr "Wenn du über das Pausenmenü gehst, zählt das Register nicht."
+
+msgid "Time"
+msgstr ""
+
+msgid "timed"
+msgstr ""
 
 msgid "The Echo"
 msgstr "The Echo"
@@ -82393,6 +82549,13 @@ msgstr "1 Übungsregister"
 msgid "{n} practice ranks"
 msgstr "{n} Übungsregister"
 
+msgid "1 run"
+msgstr ""
+
+#. placeholders: {n}
+msgid "{n} runs"
+msgstr ""
+
 #. placeholders: {best}, {ranks}
 #. one sentence of a longer line
 msgid "Evening tuning: {best}, {ranks} tuned."
@@ -82410,6 +82573,13 @@ msgstr ""
 "Bisher gestimmt: {pipes_words} insgesamt, {perfect} beim ersten Versuch "
 "ohne Tipp, und {practice}."
 
+#. placeholders: {timed_best}, {timed_runs}
+msgid "One-minute tuning: {timed_best}, {timed_runs} played."
+msgstr ""
+
+msgid "one-minute tuning"
+msgstr ""
+
 #. placeholders: {PLAY}, {b}
 msgid "{PLAY}, evening tuning, best {b}"
 msgstr "{PLAY}, Abendstimmung, Bestwert {b}"
@@ -82418,10 +82588,19 @@ msgstr "{PLAY}, Abendstimmung, Bestwert {b}"
 msgid "{PLAY}, evening tuning"
 msgstr "{PLAY}, Abendstimmung"
 
+#. placeholders: {b}
+msgid "One-minute tuning, {b}"
+msgstr ""
+
 #. placeholders: {pipes_words}, {steps_words}, {steps_words2}
 msgid ""
 "Tune a rank of {pipes_words}, each starting between {steps_words} and "
 "{steps_words2} out of tune."
+msgstr ""
+
+msgid ""
+"Tune as many pipes as you can in 1 minute, one pipe at a time, with no "
+"hints."
 msgstr ""
 
 msgid ""
@@ -82457,6 +82636,21 @@ msgstr "1 Pfeife"
 #. placeholders: {n}
 msgid "{n} pipes"
 msgstr "{n} Pfeifen"
+
+msgid "1 minute 1 second"
+msgstr ""
+
+#. placeholders: {s}
+msgid "1 minute {s} seconds"
+msgstr ""
+
+#. placeholders: {m}
+msgid "{m} minutes 1 second"
+msgstr ""
+
+#. placeholders: {m}, {s}
+msgid "{m} minutes {s} seconds"
+msgstr ""
 
 msgid "A sharp"
 msgstr "Ais"
@@ -89849,10 +90043,6 @@ msgstr ""
 #. placeholders: {night}
 msgid "countdown night {night}"
 msgstr ""
-
-#. placeholders: {best}
-msgid "Your relaxed best is {best}."
-msgstr "Dein entspannter Bestwert ist {best}."
 
 msgid "Not played yet"
 msgstr "Noch nicht gespielt"

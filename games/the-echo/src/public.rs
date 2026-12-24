@@ -16,9 +16,11 @@ pub mod soundcheck;
 pub mod tutorial;
 
 use hearken::menu::MenuItem;
+use hearken::screens::SettingsRow;
 use hearken::text::end_sentence;
 use hearken::Ctx;
 use parlor_core::menus::{self, labels, TitleGame, TitleRow};
+use parlor_core::pace;
 use parlor_core::{Category, Challenge, Challenges, GameInfo, Parlor, Period, Records};
 
 pub use challenge::{ChallengeHost, ChallengesMenu, Ranks, CHALLENGES_NAME};
@@ -79,6 +81,12 @@ pub fn records_pages(ctx: &mut Ctx<Parlor>) -> Vec<String> {
         1 => "1 practice rank".to_string(),
         n => format!("{n} practice ranks"),
     };
+    let timed_best = pace::scored_bests(ctx, ID, progress::TIMED_BOARD, "best")
+        .unwrap_or_else(|| "no score yet".to_string());
+    let timed_runs = match p.timed_runs {
+        1 => "1 run".to_string(),
+        n => format!("{n} runs"),
+    };
     let challenges: Vec<String> = Period::ALL
         .into_iter()
         .map(|period| {
@@ -93,6 +101,7 @@ pub fn records_pages(ctx: &mut Ctx<Parlor>) -> Vec<String> {
             pipes_words(p.pipes as usize),
             p.perfect
         ),
+        format!("One-minute tuning: {timed_best}, {timed_runs} played."),
         format!("Challenges. {}", challenges.join(" ")),
     ]
 }
@@ -118,10 +127,21 @@ impl TitleGame for TheEcho {
         sound::title_music(ctx);
     }
 
+    fn settings(_ctx: &Ctx<Parlor>) -> Vec<SettingsRow<Parlor>> {
+        vec![
+            pace::row_for(ID, "one-minute tuning"),
+            pace::wait_row(ID),
+        ]
+    }
+
     fn play_rows(&mut self, ctx: &mut Ctx<Parlor>) -> Vec<TitleRow<Self>> {
         let label = match Records::best(ctx, ID, progress::RANK_BOARD) {
             Some(b) => format!("{}, evening tuning, best {b}", labels::PLAY),
             None => format!("{}, evening tuning", labels::PLAY),
+        };
+        let timed_label = match pace::scored_bests(ctx, ID, progress::TIMED_BOARD, "best") {
+            Some(b) => format!("One-minute tuning, {b}"),
+            None => "One-minute tuning".to_string(),
         };
         vec![
             MenuItem::new(label, |_s: &mut Title, ctx: &mut Ctx<Parlor>| {
@@ -133,6 +153,10 @@ impl TitleGame for TheEcho {
                 steps_words(RANK.near),
                 steps_words(RANK.far)
             )),
+            MenuItem::new(timed_label, |_s: &mut Title, ctx: &mut Ctx<Parlor>| {
+                ctx.push(Tuning::new(Mode::Timed))
+            })
+            .help("Tune as many pipes as you can in 1 minute, one pipe at a time, with no hints."),
         ]
     }
 

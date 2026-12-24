@@ -4,12 +4,14 @@ use hearken::text::sentence_start;
 use hearken::touch::{Haptic, TouchMode};
 use hearken::{Ctx, InputEvent, Key, Sound, State};
 use parlor_core::menus::{self, labels, Back, Leave, Results};
+use parlor_core::pace::{self, Pace, RunClock};
 use parlor_core::{Challenge, Pages, Parlor, ParlorAction, Period, ScoreResult};
 
 use crate::challenge::{self, Plan, CHALLENGES_NAME};
 use crate::progress::{self, Progress};
 use crate::rules::{
-    note_name, pipes_words, points_words, run_seed, steps_words, Ev, Layout, Rank, PRACTICE, RANK,
+    clock_words, note_name, pipes_words, points_words, run_seed, steps_words, Ev, Layout, Rank,
+    PRACTICE, RANK, TIMED_SECONDS,
 };
 use crate::{sound, HELP, ID, TITLE_NAME};
 
@@ -22,12 +24,16 @@ pub const ALONE: f64 = 2.5;
 pub const TUNE_GAP: f64 = 0.45;
 /// Seconds from the end of the tune to the results.
 pub const END_PAUSE: f64 = 2.5;
+/// Seconds from time up to the results in one-minute tuning.
+pub const TIMED_END_PAUSE: f64 = 1.5;
 
 /// What kind of rank the screen is tuning.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mode {
     /// The evening's tuning, scored.
     Rank,
+    /// One-minute tuning: tune as many pipes as possible in 1 minute.
+    Timed,
     /// The practice rank: hints are free, and nothing is scored.
     Practice,
     /// A challenge rank.
@@ -38,6 +44,7 @@ impl Mode {
     pub fn name(self) -> &'static str {
         match self {
             Mode::Rank => "Evening tuning",
+            Mode::Timed => "One-minute tuning",
             Mode::Practice => "Practice rank",
             Mode::Challenge(period) => challenge::name(period),
         }
@@ -55,8 +62,14 @@ pub struct Tuning {
     alone: Option<f64>,
     /// The Echo's tune still to play: seconds to wait, pipe index.
     tune: Vec<(f64, usize)>,
-    /// Seconds until the results, once the tune has played.
+    /// Seconds until the results, once the tune has played or time is up.
     ending: Option<f64>,
+    /// Game clock for one-minute tuning: pace and speech hold.
+    clock: RunClock,
+    /// Seconds left on the clock in one-minute tuning.
+    time_left: f64,
+    warned_30: bool,
+    warned_10: bool,
     /// In the tutorial: a tuned rank reads no results.
     in_lesson: bool,
     /// S, in layers: a second press reads the rest.
@@ -69,11 +82,12 @@ impl Tuning {
     }
 
     pub fn with_seed(mode: Mode, seed: u64) -> Tuning {
-        let layout = match mode {
-            Mode::Practice => PRACTICE,
-            _ => RANK,
+        let rank = match mode {
+            Mode::Timed => Rank::timed(seed),
+            Mode::Practice => Rank::new(PRACTICE, seed),
+            _ => Rank::new(RANK, seed),
         };
-        Tuning::on(mode, Rank::new(layout, seed))
+        Tuning::on(mode, rank)
     }
 
     fn on(mode: Mode, rank: Rank) -> Tuning {
@@ -86,9 +100,27 @@ impl Tuning {
             alone: None,
             tune: Vec::new(),
             ending: None,
+            clock: RunClock::default(),
+            time_left: if mode == Mode::Timed {
+                TIMED_SECONDS
+            } else {
+                0.0
+            },
+            warned_30: false,
+            warned_10: false,
             in_lesson: false,
             status_key: Default::default(),
         }
+    }
+
+    /// The run's game clock, for tests.
+    pub fn clock(&self) -> &RunClock {
+        &self.clock
+    }
+
+    /// Seconds left on the clock in one-minute tuning.
+    pub fn time_left(&self) -> f64 {
+        self.time_left
     }
 
     /// A rank of the challenge's.
@@ -113,6 +145,18 @@ impl Tuning {
     /// Every control, in a few sentences.
     pub fn controls(&self, ctx: &Ctx<Parlor>) -> String {
         let k = |a| Self::key(ctx, a);
+        if self.mode == Mode::Timed {
+            return format!(
+                "{} and {} raise and lower the pipe, and {} sets it once the wobble is still. {} plays the true note alone, {} checks your status and time left, {} repeats the pipe. {}",
+                sentence_start(&k(ParlorAction::Up)),
+                k(ParlorAction::Down),
+                sentence_start(&k(ParlorAction::Primary)),
+                sentence_start(&k(ParlorAction::Secondary)),
+                k(ParlorAction::Status),
+                k(ParlorAction::Repeat),
+                ctx.keys_or_touch("Escape pauses.", "A two-finger flick down pauses.")
+            );
+        }
         format!(
             "{} and {} raise and lower the pipe, and {} sets it once the wobble is still. {} and {} step down and up the rank. {} plays the true note alone, {} checks your status, {} repeats the pipe, {} tells you which way it is out. {}",
             sentence_start(&k(ParlorAction::Up)),
@@ -129,6 +173,9 @@ impl Tuning {
     }
 
     fn intro(&self) -> String {
+        if self.mode == Mode::Timed {
+            return "One-minute tuning. Tune as many pipes as you can in 1 minute. The slower the wobble, the nearer the pipe is to its note.".to_string();
+        }
         let r = &self.rank;
         let hints = if r.layout.free_hints {
             " Hints are free here."
@@ -147,6 +194,9 @@ impl Tuning {
         let r = &self.rank;
         let p = r.pipe();
         let (pipe, of, note) = (r.cur + 1, r.pipes.len(), note_name(p.note));
+        if self.mode == Mode::Timed {
+            return format!("Pipe {pipe}, {note}.");
+        }
         if p.tuned {
             format!("Pipe {pipe} of {of}, {note}, in tune.")
         } else {
@@ -160,6 +210,18 @@ impl Tuning {
         let r = &self.rank;
         let p = r.pipe();
         let tuning = if p.tuned { "in tune" } else { "wobbling" };
+        if self.mode == Mode::Timed {
+            let pipe = r.cur + 1;
+            let tuned = r.tuned();
+            let left = clock_words(self.time_left);
+            let first = format!("Pipe {pipe}, {tuning}, {tuned} tuned, {left} left.");
+            let more = format!(
+                "{}, {} tuned.",
+                self.mode.name(),
+                pipes_words(tuned)
+            );
+            return vec![first, more];
+        }
         let (pipe, of, tuned) = (r.cur + 1, r.pipes.len(), r.tuned());
         let first = format!("Pipe {pipe} of {of}, {tuning}, {tuned} of {of} in tune.");
         let more = if self.mode == Mode::Practice {
@@ -238,6 +300,9 @@ impl Tuning {
                 }
                 Ev::Limit => ctx.say("The pipe will go no further that way."),
                 Ev::Chose { .. } => {
+                    if self.mode == Mode::Timed {
+                        self.clock.reset();
+                    }
                     self.sound_pipe(ctx);
                     let words = self.pipe_words();
                     ctx.say_queued(words);
@@ -249,12 +314,23 @@ impl Tuning {
                         "This is the highest pipe."
                     });
                 }
+                Ev::SinglePipe => {
+                    self.clock.asked();
+                    ctx.say("One pipe at a time.");
+                }
+                Ev::NoHints => {
+                    self.clock.asked();
+                    ctx.say("No hints in one-minute tuning.");
+                }
                 Ev::InTune { points, .. } => {
                     sound::play(ctx, sound::IN_TUNE);
                     ctx.rumble(hearken::rumble::Effect::tap());
                     ctx.haptic(Haptic::Success);
                     if self.mode == Mode::Practice {
                         ctx.say("In tune.");
+                    } else if self.mode == Mode::Timed {
+                        let tuned = self.rank.tuned();
+                        ctx.say(format!("In tune. {tuned} tuned."));
                     } else {
                         ctx.say(format!(
                             "In tune. {}.",
@@ -271,7 +347,7 @@ impl Tuning {
                     } else {
                         "Not yet. The pipe still wobbles."
                     };
-                    let cost = if self.rank.layout.free_hints {
+                    let cost = if self.rank.layout.free_hints || self.mode == Mode::Timed {
                         String::new()
                     } else {
                         format!(" That try cost {}.", points_words(crate::rules::TRY_COST))
@@ -380,6 +456,13 @@ impl Tuning {
                     sentence_start(&pipes_words(self.rank.tuned()))
                 )],
             )
+        } else if self.mode == Mode::Timed {
+            let pace = self.clock.pace();
+            let saved = progress::save_timed(ctx, &self.rank, pace);
+            (
+                timed_summary(&self.rank),
+                timed_pages(ctx, &self.rank, pace, saved),
+            )
         } else {
             let score = progress::save_rank(ctx, &self.rank);
             (result_summary(&self.rank), result_pages(&self.rank, score))
@@ -424,10 +507,70 @@ pub fn result_pages(rank: &Rank, saved: ScoreResult) -> Vec<String> {
     vec![tuned_line(rank), sentence_start(&score)]
 }
 
-/// The results menu after an evening's tuning or a practice rank.
+/// The one-line headline of a one-minute tuning run.
+pub fn timed_summary(rank: &Rank) -> String {
+    format!(
+        "Time's up. {} tuned.",
+        sentence_start(&pipes_words(rank.tuned()))
+    )
+}
+
+/// "Time's up. 6 pipes tuned, 4 at the first try."
+pub fn timed_line(rank: &Rank) -> String {
+    let tuned = rank.tuned();
+    if tuned == 0 {
+        return "Time's up. No pipes tuned.".to_string();
+    }
+    let perfect = match rank.perfect() {
+        n if n > 0 && n == tuned => format!("all {n} at the first try"),
+        0 => "none at the first try".to_string(),
+        n => format!("{n} at the first try"),
+    };
+    format!(
+        "Time's up. {} tuned, {perfect}.",
+        sentence_start(&pipes_words(tuned))
+    )
+}
+
+/// The pages after a one-minute tuning run.
+pub fn timed_pages(
+    ctx: &mut Ctx<Parlor>,
+    rank: &Rank,
+    pace: Pace,
+    saved: Option<ScoreResult>,
+) -> Vec<String> {
+    let mut pages = vec![timed_line(rank)];
+    let relaxed = pace.separate();
+    let record = match saved {
+        Some(ScoreResult::First) if relaxed => Some("Your first relaxed best.".to_string()),
+        Some(ScoreResult::First) => Some("Your first best.".to_string()),
+        Some(ScoreResult::NewBest { previous }) if relaxed => {
+            Some(format!("A new relaxed best, beating {previous}."))
+        }
+        Some(ScoreResult::NewBest { previous }) => Some(format!("A new best, beating {previous}.")),
+        Some(ScoreResult::Short { best }) if relaxed => {
+            Some(format!("Your relaxed best is {best}."))
+        }
+        Some(ScoreResult::Short { best }) => Some(format!("Your best is {best}.")),
+        None => pace::best(ctx, ID, &pace.board(progress::TIMED_BOARD)).map(|best| {
+            if relaxed {
+                format!("Your relaxed best is {best}.")
+            } else {
+                format!("Your best is {best}.")
+            }
+        }),
+    };
+    if let Some(line) = record {
+        pages.push(line);
+    }
+    pages
+}
+
+/// The results menu after an evening's tuning, one-minute tuning, or a practice rank.
 pub fn after_rank(mode: Mode, summary: String, pages: Vec<String>) -> Results {
     let help = match mode {
         Mode::Practice => "Another practice rank, with new notes.",
+        Mode::Timed => "Another minute on the clock, with new notes.",
         _ => "Another rank to tune, with new notes.",
     };
     Results::new(summary, pages, Back::Title(TITLE_NAME)).again(
@@ -463,6 +606,9 @@ impl State<Parlor> for Tuning {
     }
 
     fn enter(&mut self, ctx: &mut Ctx<Parlor>) {
+        if self.mode == Mode::Timed {
+            self.clock = RunClock::start(ctx, ID);
+        }
         sound::cellar_bed(ctx);
         self.sound_pipe(ctx);
         let intro = self.intro();
@@ -491,6 +637,9 @@ impl State<Parlor> for Tuning {
         if self.rank.finished() {
             return;
         }
+        if self.mode == Mode::Timed {
+            self.clock.reset();
+        }
         sound::cellar_bed(ctx);
         self.sound_pipe(ctx);
         let pipe = self.pipe_words();
@@ -502,9 +651,13 @@ impl State<Parlor> for Tuning {
             return;
         }
         if self.rank.finished() {
-            // The results follow the playback; say so rather than nothing.
+            // The results follow the playback or time-up pause; say so rather than nothing.
             if !self.played_back() && matches!(event.pressed(), Some(Key::Escape | Key::Return)) {
-                ctx.say("The Echo is playing the rank back.");
+                if self.mode == Mode::Timed {
+                    ctx.say("Time's up.");
+                } else {
+                    ctx.say("The Echo is playing the rank back.");
+                }
             }
             return;
         }
@@ -527,17 +680,26 @@ impl State<Parlor> for Tuning {
             Some(ParlorAction::Primary) => self.rank.set(),
             Some(ParlorAction::Hint) => self.rank.hint(),
             Some(ParlorAction::Secondary) => {
+                if self.mode == Mode::Timed {
+                    self.clock.asked();
+                }
                 self.alone = Some(ALONE);
                 self.sound_pipe(ctx);
                 ctx.say("The true note alone.");
                 return;
             }
             Some(ParlorAction::Status) => {
+                if self.mode == Mode::Timed {
+                    self.clock.asked();
+                }
                 let layers = self.status_layers();
                 self.status_key.speak(ctx, layers);
                 return;
             }
             Some(ParlorAction::Repeat) => {
+                if self.mode == Mode::Timed {
+                    self.clock.asked();
+                }
                 let p = self.pipe_words();
                 ctx.say(p);
                 return;
@@ -569,10 +731,40 @@ impl State<Parlor> for Tuning {
                 self.sound_pipe(ctx);
             }
         }
+        if self.mode == Mode::Timed && !self.rank.finished() {
+            let game_dt = self.clock.game_dt(ctx, dt);
+            self.time_left = (self.time_left - game_dt).max(0.0);
+            if !self.warned_30 && self.time_left <= 30.0 && self.time_left > 10.0 {
+                self.warned_30 = true;
+                ctx.say_queued("30 seconds left.");
+            }
+            if !self.warned_10 && self.time_left <= 10.0 && self.time_left > 0.0 {
+                self.warned_10 = true;
+                ctx.haptic(Haptic::Warning);
+                ctx.say_queued("10 seconds left.");
+            }
+            if self.time_left <= 0.0 {
+                self.rank.finish_timed();
+                self.stop_tones(ctx);
+                sound::play(ctx, sound::RANK_TUNED);
+                ctx.rumble(hearken::rumble::Effect::celebrate(1000));
+                ctx.haptic(Haptic::Success);
+                ctx.say("Time's up.");
+                self.ending = Some(TIMED_END_PAUSE);
+            }
+        }
     }
 
     fn lines(&self, _ctx: &Ctx<Parlor>) -> Vec<String> {
         let r = &self.rank;
+        if self.mode == Mode::Timed {
+            return vec![
+                self.mode.name().to_string(),
+                format!("Time: {}", clock_words(self.time_left)),
+                format!("Pipe: {}", r.cur + 1),
+                format!("In tune: {}", r.tuned()),
+            ];
+        }
         let mut out = vec![
             self.mode.name().to_string(),
             format!("Pipe: {} of {}", r.cur + 1, r.pipes.len()),
