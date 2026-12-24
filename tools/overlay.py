@@ -87,10 +87,6 @@ def install() -> None:
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, destination)
     write_exclude(relative)
-    # A fresh mtime makes every build script look again (see wickets-content).
-    marker = ROOT / "secrets" / "WICKETS_SECRETS"
-    if marker.is_file():
-        marker.touch()
     print(f"Copied {len(files)} sound files.")
 
 

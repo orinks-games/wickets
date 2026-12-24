@@ -11,11 +11,10 @@ pub fn detect() -> bool {
     println!("cargo:rerun-if-env-changed=WICKETS_MODE");
     let root = workspace_root();
     let marker = root.join("secrets").join("WICKETS_SECRETS");
-    // A checkout moved into place keeps old mtimes, so watching the marker
-    // alone can miss it; tools/overlay.py touches the marker, and the
-    // directory itself is watched too.
+    // Only the marker is watched, and only for coming and going: rustc
+    // tracks the overlay's files itself. Watching the whole folder, or
+    // touching the marker, rebuilt every game for each change to one.
     println!("cargo:rerun-if-changed={}", marker.display());
-    println!("cargo:rerun-if-changed={}", root.join("secrets").display());
     let present = marker.is_file();
     if !present {
         // A watched path that never exists makes cargo rerun this script on
