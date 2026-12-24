@@ -9,7 +9,7 @@ impl Tuning {
         if self.mode == Mode::Timed {
             gauge(
                 &mut s,
-                165.,
+                95.,
                 "Time",
                 (self.time_left / TIMED_SECONDS).clamp(0.0, 1.0),
                 clock_words(self.time_left),
@@ -19,7 +19,7 @@ impl Tuning {
             let slice = &r.pipes[start..];
             for (i, p) in slice.iter().enumerate() {
                 let x = lane(i, slice.len());
-                let height = 160. + (p.note as f32 * 5.).rem_euclid(200.);
+                let height = 120. + (p.note as f32 * 5.).rem_euclid(200.);
                 s.rect(
                     x - 20.,
                     490. - height,
