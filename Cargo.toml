@@ -4,7 +4,7 @@ members = ["crates/*", "extras/*", "games/*"]
 exclude = ["target"]
 
 [workspace.package]
-version = "1.10.2"
+version = "1.10.3"
 edition = "2021"
 rust-version = "1.95"
 repository = "https://github.com/orinks-games/echo-parlor"
