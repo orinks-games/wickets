@@ -26,6 +26,8 @@ pub const HINT_COST: u32 = 3;
 pub const PIPE_FLOOR: u32 = 2;
 /// Notes the Echo plays back once a rank is tuned.
 pub const TUNE_LEN: usize = 8;
+/// Seconds on the clock in one-minute tuning.
+pub const TIMED_SECONDS: f64 = 60.0;
 
 /// The notes a pipe can hold, in semitones from G4, low to high: G major
 /// pentatonic from D4 to B5.
@@ -57,6 +59,14 @@ pub const PRACTICE: Layout = Layout {
     near: 2,
     far: 8,
     free_hints: true,
+};
+
+/// One-minute tuning: endless single pipes at evening tuning's spread.
+pub const TIMED: Layout = Layout {
+    pipes: 1,
+    near: 3,
+    far: 10,
+    free_hints: false,
 };
 
 /// One pipe of a rank.
@@ -113,6 +123,10 @@ pub enum Ev {
     End {
         first: bool,
     },
+    /// One-minute tuning works one pipe at a time.
+    SinglePipe,
+    /// Hints are off in one-minute tuning.
+    NoHints,
     /// The pipe was set in tune.
     InTune {
         index: usize,
@@ -144,7 +158,37 @@ pub struct Rank {
     pub score: u32,
     /// The tune the Echo plays back, as pipe indexes.
     pub tune: Vec<usize>,
+    /// Endless single-pipe mode: setting a pipe brings up the next one.
+    pub endless: bool,
+    next_seed: Option<u64>,
     done: bool,
+}
+
+fn draw_pipe(layout: Layout, rng: &mut Rng, avoid_note: Option<i32>) -> Pipe {
+    let near = layout.near.max(1);
+    let far = layout.far.max(near);
+    let mut note = NOTES[rng.below(NOTES.len() as u32) as usize];
+    if let Some(prev) = avoid_note {
+        if note == prev {
+            let idx = rng.below((NOTES.len() - 1) as u32) as usize;
+            note = NOTES
+                .iter()
+                .copied()
+                .filter(|&n| n != prev)
+                .nth(idx)
+                .unwrap_or(note);
+        }
+    }
+    let size = rng.range(near, far);
+    let off = if rng.chance(0.5) { size } else { -size };
+    Pipe {
+        note,
+        off,
+        tries: 0,
+        hints: 0,
+        tuned: false,
+        points: 0,
+    }
 }
 
 impl Rank {
@@ -182,6 +226,24 @@ impl Rank {
             cur: 0,
             score: 0,
             tune,
+            endless: false,
+            next_seed: None,
+            done: false,
+        }
+    }
+
+    /// An endless stream of pipes for one-minute tuning, drawn from `seed`.
+    pub fn timed(seed: u64) -> Rank {
+        let mut rng = Rng::seeded(seed);
+        let first = draw_pipe(TIMED, &mut rng, None);
+        Rank {
+            layout: TIMED,
+            pipes: vec![first],
+            cur: 0,
+            score: 0,
+            tune: Vec::new(),
+            endless: true,
+            next_seed: Some(rng.next_u64()),
             done: false,
         }
     }
@@ -206,8 +268,15 @@ impl Rank {
             cur: 0,
             score: 0,
             tune,
+            endless: false,
+            next_seed: None,
             done: false,
         }
+    }
+
+    /// Ends an endless timed run when the clock reaches zero.
+    pub fn finish_timed(&mut self) {
+        self.done = true;
     }
 
     pub fn finished(&self) -> bool {
@@ -253,6 +322,9 @@ impl Rank {
         if self.done {
             return Vec::new();
         }
+        if self.endless {
+            return vec![Ev::SinglePipe];
+        }
         if higher {
             if self.cur + 1 >= self.pipes.len() {
                 return vec![Ev::End { first: false }];
@@ -290,9 +362,18 @@ impl Rank {
             .saturating_sub(TRY_COST * p.tries + hint_cost)
             .max(PIPE_FLOOR);
         self.score += p.points;
+        let prev_note = p.note;
         let points = p.points;
         let mut evs = vec![Ev::InTune { index, points }];
-        if let Some(next) = (index + 1..self.pipes.len())
+        if self.endless {
+            let mut rng = Rng::seeded(self.next_seed.unwrap_or(0));
+            let next_pipe = draw_pipe(self.layout, &mut rng, Some(prev_note));
+            self.next_seed = Some(rng.next_u64());
+            self.pipes.push(next_pipe);
+            let next = self.pipes.len() - 1;
+            self.cur = next;
+            evs.push(Ev::Chose { index: next });
+        } else if let Some(next) = (index + 1..self.pipes.len())
             .chain(0..index)
             .find(|&i| !self.pipes[i].tuned)
         {
@@ -309,6 +390,9 @@ impl Rank {
     pub fn hint(&mut self) -> Vec<Ev> {
         if self.done {
             return Vec::new();
+        }
+        if self.endless {
+            return vec![Ev::NoHints];
         }
         let p = &mut self.pipes[self.cur];
         if p.tuned {
@@ -347,6 +431,23 @@ pub fn steps_words(n: i32) -> String {
     match n {
         1 => "1 step".to_string(),
         n => format!("{n} steps"),
+    }
+}
+
+/// "1 minute", "45 seconds", "1 second".
+pub fn clock_words(secs: f64) -> String {
+    let total = secs.max(0.0).ceil() as u32;
+    let mins = total / 60;
+    let rem = total % 60;
+    match (mins, rem) {
+        (0, 1) => "1 second".to_string(),
+        (0, s) => format!("{s} seconds"),
+        (1, 0) => "1 minute".to_string(),
+        (m, 0) => format!("{m} minutes"),
+        (1, 1) => "1 minute 1 second".to_string(),
+        (1, s) => format!("1 minute {s} seconds"),
+        (m, 1) => format!("{m} minutes 1 second"),
+        (m, s) => format!("{m} minutes {s} seconds"),
     }
 }
 

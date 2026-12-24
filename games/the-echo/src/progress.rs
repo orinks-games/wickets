@@ -1,7 +1,7 @@
 //! What the game remembers between visits: ranks and pipes tuned.
 
 use hearken::Ctx;
-use parlor_core::{Parlor, Records, ScoreResult};
+use parlor_core::{pace, Pace, Parlor, Records, ScoreResult};
 use serde::{Deserialize, Serialize};
 
 use crate::rules::Rank;
@@ -9,6 +9,8 @@ use crate::ID;
 
 /// The score board of the evening's tuning.
 pub const RANK_BOARD: &str = "rank";
+/// The score board of one-minute tuning (pipes tuned).
+pub const TIMED_BOARD: &str = "timed";
 
 /// The records key the progress is saved under.
 pub fn key() -> String {
@@ -30,6 +32,9 @@ pub struct Progress {
     /// Practice ranks tuned.
     #[serde(default)]
     pub practice_ranks: u32,
+    /// One-minute tuning runs finished.
+    #[serde(default)]
+    pub timed_runs: u32,
 }
 
 impl Progress {
@@ -43,7 +48,7 @@ impl Progress {
 
     /// Whether the player has tuned a pipe at all.
     pub fn any(&self) -> bool {
-        self.ranks > 0 || self.pipes > 0 || self.practice_ranks > 0
+        self.ranks > 0 || self.pipes > 0 || self.practice_ranks > 0 || self.timed_runs > 0
     }
 }
 
@@ -67,4 +72,16 @@ pub fn save_other(ctx: &mut Ctx<Parlor>, rank: &Rank, practice: bool) {
         p.perfect += rank.perfect() as u32;
     }
     p.store(ctx);
+}
+
+/// Saves a finished one-minute tuning run, recording pipes tuned on the
+/// pace's board.
+pub fn save_timed(ctx: &mut Ctx<Parlor>, rank: &Rank, pace: Pace) -> Option<ScoreResult> {
+    let tuned = rank.tuned();
+    let mut p = Progress::load(ctx);
+    p.timed_runs += 1;
+    p.pipes += tuned as u32;
+    p.perfect += rank.perfect() as u32;
+    p.store(ctx);
+    pace::record(ctx, ID, &pace.board(TIMED_BOARD), tuned as u64)
 }

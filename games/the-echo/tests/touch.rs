@@ -93,6 +93,10 @@ fn help_names_gestures_on_a_touch_screen() {
     assert!(help.contains("Double tap sets it"), "{help}");
     assert!(help.contains("A two-finger flick down pauses."), "{help}");
     no_key_names(&help);
+    let timed_help = State::help(&Tuning::with_seed(Mode::Timed, 1), &h.app.ctx);
+    assert!(timed_help.contains("Double tap sets it"), "{timed_help}");
+    assert!(timed_help.contains("time left"), "{timed_help}");
+    no_key_names(&timed_help);
 }
 
 #[test]

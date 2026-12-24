@@ -215,3 +215,40 @@ fn a_hint_on_a_pipe_already_in_tune_is_free() {
         }
     );
 }
+
+#[test]
+fn timed_rank_spawns_endless_pipes_with_no_hints_or_switching() {
+    let mut r = Rank::timed(7);
+    assert!(r.endless);
+    assert_eq!(r.pipes.len(), 1);
+    assert!((TIMED.near..=TIMED.far).contains(&r.pipe().off.abs()));
+    assert_eq!(r.choose(true), [Ev::SinglePipe]);
+    assert_eq!(r.choose(false), [Ev::SinglePipe]);
+    assert_eq!(r.hint(), [Ev::NoHints]);
+
+    let mut prev_note = r.pipe().note;
+    for i in 0..12 {
+        let evs = tune(&mut r);
+        let tail = &evs[evs.len() - 2..];
+        assert!(matches!(tail[0], Ev::InTune { index, .. } if index == i));
+        assert_eq!(tail[1], Ev::Chose { index: i + 1 });
+        assert!(!r.finished());
+        assert_eq!(r.tuned(), i + 1);
+        assert_ne!(r.pipe().note, prev_note);
+        assert!((TIMED.near..=TIMED.far).contains(&r.pipe().off.abs()));
+        prev_note = r.pipe().note;
+    }
+    r.finish_timed();
+    assert!(r.finished());
+    assert!(r.nudge(true).is_empty());
+    assert!(r.set().is_empty());
+}
+
+#[test]
+fn clock_words_formats_minutes_and_seconds() {
+    assert_eq!(clock_words(60.0), "1 minute");
+    assert_eq!(clock_words(45.0), "45 seconds");
+    assert_eq!(clock_words(1.0), "1 second");
+    assert_eq!(clock_words(0.2), "1 second");
+    assert_eq!(clock_words(0.0), "0 seconds");
+}

@@ -2,10 +2,11 @@
 
 use crate::common::*;
 use hearken::{Headless, Key};
+use parlor_core::pace::{self, ClockState};
 use parlor_core::testkit::every_action_answers;
-use parlor_core::{Challenge, Period, Records};
-use the_echo::play::PLAY_NAME;
-use the_echo::progress::RANK_BOARD;
+use parlor_core::{Challenge, Pace, Period, Records};
+use the_echo::play::{PLAY_NAME, TIMED_END_PAUSE};
+use the_echo::progress::{RANK_BOARD, TIMED_BOARD};
 use the_echo::soundcheck::SOUNDS_NAME;
 use the_echo::{sound, Mode, Progress, Tuning, ID, TITLE_NAME};
 
@@ -14,13 +15,14 @@ fn the_title_follows_the_standard_order() {
     let h = title();
     assert_eq!(
         h.spoken()[1..],
-        ["The Echo.", "Play, evening tuning. 1 of 9."]
+        ["The Echo.", "Play, evening tuning. 1 of 10."]
     );
     assert!(played(&h, sound::TITLE_MUSIC));
     assert_eq!(
         rows(&h),
         [
             "Play, evening tuning",
+            "One-minute tuning",
             "Challenges, daily not played yet",
             "Practice rank",
             "Tutorial",
@@ -449,4 +451,159 @@ fn the_tutorial_ends_promptly_when_both_pipes_are_tuned_at_once() {
     h.press(hearken::Key::Return);
     assert_eq!(h.app.top_name(), "base", "{:?}", h.spoken());
     assert!(spoke(&h, "Tutorial done."), "{:?}", h.spoken());
+}
+
+#[test]
+fn every_key_answers_in_one_minute_tuning() {
+    let (mut h, _) = play(Mode::Timed);
+    every_action_answers(&mut h);
+}
+
+#[test]
+fn one_minute_tuning_runs_clock_tunes_endlessly_and_records_best() {
+    let mut h = title();
+    pace::set(&mut h.app.ctx, ID, Pace::Quick);
+    pace::set_waits(&mut h.app.ctx, ID, false);
+    goto(&mut h, "One-minute tuning");
+    h.clear();
+    h.press(Key::Return);
+    assert_eq!(h.app.top_name(), PLAY_NAME);
+    assert!(
+        spoke(
+            &h,
+            "One-minute tuning. Tune as many pipes as you can in 1 minute."
+        ),
+        "{:?}",
+        h.spoken()
+    );
+    assert!(spoke(&h, "Pipe 1, "), "{:?}", h.spoken());
+    assert_eq!(h.played().iter().filter(|k| *k == sound::PIPE).count(), 2);
+
+    let mut twin = the_echo::rules::Rank::timed(SEED);
+    h.clear();
+    h.press(Key::Left);
+    assert!(spoke(&h, "One pipe at a time."), "{:?}", h.spoken());
+    h.clear();
+    h.press(Key::H);
+    assert!(
+        spoke(&h, "No hints in one-minute tuning."),
+        "{:?}",
+        h.spoken()
+    );
+    h.clear();
+    h.press(Key::Space);
+    twin.set();
+    assert!(played(&h, sound::NOT_YET));
+    assert!(!spoke(&h, "That try cost"), "{:?}", h.spoken());
+
+    h.clear();
+    tune_pipe(&mut h, &mut twin);
+    assert!(played(&h, sound::IN_TUNE));
+    assert!(spoke(&h, "In tune. 1 tuned."), "{:?}", h.spoken());
+    assert!(spoke(&h, "Pipe 2, "), "{:?}", h.spoken());
+
+    h.clear();
+    tune_pipe(&mut h, &mut twin);
+    assert!(spoke(&h, "In tune. 2 tuned."), "{:?}", h.spoken());
+    assert!(spoke(&h, "Pipe 3, "), "{:?}", h.spoken());
+
+    h.clear();
+    h.press(Key::S);
+    h.press(Key::S);
+    assert_eq!(
+        h.spoken(),
+        [
+            "Pipe 3, wobbling, 2 tuned, 1 minute left.",
+            "One-minute tuning, 2 pipes tuned."
+        ]
+    );
+
+    h.clear();
+    wait(&mut h, 31.0);
+    assert!(spoke(&h, "30 seconds left."), "{:?}", h.spoken());
+
+    h.clear();
+    wait(&mut h, 20.0);
+    assert!(spoke(&h, "10 seconds left."), "{:?}", h.spoken());
+
+    h.clear();
+    wait(&mut h, 10.0);
+    assert!(spoke(&h, "Time's up."), "{:?}", h.spoken());
+    assert!(played(&h, sound::RANK_TUNED));
+
+    wait(&mut h, TIMED_END_PAUSE + 0.5);
+    assert_eq!(h.app.top_name(), "pages");
+    assert!(
+        spoke(&h, "Time's up. 2 pipes tuned, 1 at the first try."),
+        "{:?}",
+        h.spoken()
+    );
+    h.press(Key::Return);
+    assert!(spoke(&h, "Your first best."), "{:?}", h.spoken());
+    read_pages(&mut h);
+    assert_eq!(h.app.top_name(), "results");
+
+    let p = Progress::load(&mut h.app.ctx);
+    assert_eq!((p.timed_runs, p.pipes, p.perfect), (1, 2, 1));
+    assert_eq!(pace::best(&mut h.app.ctx, ID, TIMED_BOARD), Some(2));
+
+    h.press(Key::Escape);
+    assert_eq!(h.app.top_name(), TITLE_NAME);
+    assert!(
+        rows(&h).iter().any(|r| r == "One-minute tuning, best 2"),
+        "{:?}",
+        rows(&h)
+    );
+    goto(&mut h, "Records");
+    h.clear();
+    h.press(Key::Return);
+    h.press(Key::Return);
+    h.clear();
+    h.press(Key::Return);
+    assert!(
+        spoke(&h, "One-minute tuning: best 2, 1 run played."),
+        "{:?}",
+        h.spoken()
+    );
+}
+
+#[test]
+fn one_minute_tuning_zero_pipes_records_no_best() {
+    let mut h = title();
+    pace::set(&mut h.app.ctx, ID, Pace::Quick);
+    pace::set_waits(&mut h.app.ctx, ID, false);
+    h.app.ctx.push(Tuning::with_seed(Mode::Timed, SEED));
+    h.frame(0.0);
+    wait(&mut h, 60.5 + TIMED_END_PAUSE);
+    assert_eq!(h.app.top_name(), "pages");
+    assert!(spoke(&h, "Time's up. No pipes tuned."), "{:?}", h.spoken());
+    read_pages(&mut h);
+    assert_eq!(h.app.top_name(), "results");
+    assert_eq!(pace::best(&mut h.app.ctx, ID, TIMED_BOARD), None);
+    h.press(Key::Escape);
+    assert!(
+        rows(&h).iter().any(|r| r == "One-minute tuning"),
+        "{:?}",
+        rows(&h)
+    );
+}
+
+#[test]
+fn one_minute_tuning_respects_pace_and_speech_hold() {
+    use hearken::State;
+    let mut h = title();
+    pace::set(&mut h.app.ctx, ID, Pace::Relaxed);
+    pace::set_waits(&mut h.app.ctx, ID, true);
+    let mut screen = Tuning::with_seed(Mode::Timed, SEED);
+    screen.enter(&mut h.app.ctx);
+    // Opening lines hold the clock while speech is busy.
+    screen.update(&mut h.app.ctx, 1.0);
+    assert_eq!(screen.clock().state(), ClockState::Held);
+    assert!((screen.time_left() - 60.0).abs() < 1e-6);
+
+    // Once speech stops, Relaxed pace runs at 0.5x game time.
+    h.app.ctx.stop_speech();
+    screen.update(&mut h.app.ctx, 2.0);
+    assert_eq!(screen.clock().state(), ClockState::Running);
+    assert!((screen.time_left() - 59.0).abs() < 1e-6);
 }

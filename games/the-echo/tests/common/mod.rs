@@ -83,6 +83,7 @@ pub fn play(mode: Mode) -> (Headless<Parlor>, Rank) {
     h.app.ctx.push(Tuning::with_seed(mode, SEED));
     h.frame(0.0);
     let twin = match mode {
+        Mode::Timed => Rank::timed(SEED),
         Mode::Practice => Rank::new(PRACTICE, SEED),
         _ => Rank::new(RANK, SEED),
     };

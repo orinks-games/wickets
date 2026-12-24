@@ -52,6 +52,14 @@ Press H to check whether the pipe is sharp or flat and how many steps out it sit
 
 The practice rank gives you 4 pipes with free hints and no score, so you can get comfortable judging the wobble at your own speed.
 
+## One-minute tuning
+
+One-minute tuning gives you 1 minute on the clock to tune as many pipes as you can, one pipe at a time. Each pipe starts 3 to 10 steps out of tune, and setting a pipe in tune brings up the next pipe right away.
+
+Hints are off in one-minute tuning, and trying to set a pipe while it wobbles costs only time. Clock warnings play at 30 seconds and 10 seconds left.
+
+Pace and Wait for speech in Settings apply to one-minute tuning. Relaxed scores are saved separately from normal and quick.
+
 ## Challenges
 
 Every player receives the exact same rank for each period, down to the notes and how far each pipe starts out of tune.
