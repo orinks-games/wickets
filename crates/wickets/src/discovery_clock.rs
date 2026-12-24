@@ -38,6 +38,11 @@ impl Anchor {
         parse_http_date(value).map(|unix_seconds| Self { unix_seconds })
     }
 
+    /// The server's time, in seconds since 1970.
+    pub fn unix_seconds(self) -> i64 {
+        self.unix_seconds
+    }
+
     /// An expired anchor cannot authorize a new discovery.
     pub fn date_after(self, elapsed: Duration) -> Option<Date> {
         if elapsed >= MAX_AGE {
@@ -142,6 +147,12 @@ pub fn status() -> Status {
     clock()
         .lock()
         .map_or(Status::Unavailable, |clock| current(&clock))
+}
+
+/// Whether this run has gone to the network for the date. The game does at
+/// start-up; tests never do, so nothing else goes to the network for them.
+pub fn asked() -> bool {
+    clock().lock().is_ok_and(|clock| clock.generation > 0)
 }
 
 /// Start or explicitly retry a check. Repeated requests while checking or
