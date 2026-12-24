@@ -19,6 +19,7 @@
 //! the full build merges the two for each language.
 
 mod batches;
+mod holes;
 mod names;
 mod rules;
 mod sources;
@@ -61,15 +62,13 @@ fn project(root: &Path, name: &str, template: &str) -> Result<Project, String> {
 fn projects() -> Result<Vec<Project>, String> {
     let root = workspace_root();
     let public = project(&root, "Wicket's", "wickets.pot")?;
-    let mut out = vec![public];
+    let public_lines = extract::template(&public)?;
+    let mut out = vec![holes::settled(public)?];
     let secrets = root.join("secrets");
     if secrets.join("lang").join("sources.txt").is_file() {
         let mut private = project(&secrets, "Wicket's", "private.pot")?;
-        private.exclude = extract::template(&out[0])?
-            .into_iter()
-            .map(|e| e.msgid)
-            .collect();
-        out.push(private);
+        private.exclude = public_lines.into_iter().map(|e| e.msgid).collect();
+        out.push(holes::settled(private)?);
     }
     Ok(out)
 }
