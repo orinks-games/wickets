@@ -99652,7 +99652,7 @@ msgstr " Pomyłka kosztuje czas, ale prezent zostaje na taśmie."
 
 #. placeholders: {ahead_keys}
 msgid "{ahead_keys} sends a gift straight ahead."
-msgstr "Naciśnij {ahead_keys}, by wysłać prezent na wprost."
+msgstr "{ahead_keys} pozwala wysłać prezent na wprost."
 
 msgid ""
 " From now on, the wishes do not say what they sound like. Think about what "
@@ -99666,7 +99666,7 @@ msgstr " Ktoś może w połowie zmienić zdanie."
 
 #. placeholders: {start_keys}
 msgid "{start_keys} starts the belt."
-msgstr "Naciśnij {start_keys}, by uruchomić taśmę."
+msgstr "{start_keys} pozwala uruchomić taśmę."
 
 msgid "The belt has not started."
 msgstr "Taśma jeszcze nie ruszyła."
@@ -100001,13 +100001,13 @@ msgstr "{text} Połowa punktów za ten prezent."
 #. placeholders: {start_keys}, {repeat_keys}
 msgid "{start_keys} starts the belt, {repeat_keys} repeats the wishes."
 msgstr ""
-"Naciśnij {start_keys}, by uruchomić taśmę, albo {repeat_keys}, by powtórzyć "
+"{start_keys} pozwala uruchomić taśmę, albo {repeat_keys}, by powtórzyć "
 "życzenia."
 
 #. placeholders: {left_keys}, {right_keys}
 #. one sentence of a longer line
 msgid "{left_keys} and {right_keys} send it."
-msgstr "Wysyłasz go, naciskając {left_keys} lub {right_keys}."
+msgstr "{left_keys} i {right_keys} wysyłają go."
 
 #. placeholders: {shake_keys}
 #. one sentence of a longer line
@@ -100025,7 +100025,7 @@ msgstr ""
 #. placeholders: {left_keys}, {ahead_keys}, {right_keys}
 #. one sentence of a longer line
 msgid "{left_keys}, {ahead_keys} and {right_keys} send it."
-msgstr "Wysyłasz go, naciskając {left_keys}, {ahead_keys} lub {right_keys}."
+msgstr "{left_keys}, {ahead_keys} i {right_keys} wysyłają go."
 
 #. placeholders: {shake_keys}, {left_keys}, {ahead_keys}, {right_keys}
 msgid ""
@@ -100120,8 +100120,7 @@ msgstr "{start_key} uruchamia taśmę."
 
 #. placeholders: {left_keys}, {right_keys}
 msgid "{left_keys} sends it left, {right_keys} right."
-msgstr ""
-"Naciśnij {left_keys}, by wysłać go w lewo, lub {right_keys}, by w prawo."
+msgstr "{left_keys} pozwala wysłać go w lewo, lub {right_keys}, by w prawo."
 
 #. placeholders: {left_keys}, {ahead_keys}, {right_keys}
 msgid ""
@@ -108689,6 +108688,27 @@ msgid "star {n} of {m}, {name}"
 msgstr "gwiazda {n} z {m}, {name}"
 
 #. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Connect an orinks.net account, {n} of {m}"
+msgstr "Połącz konto orinks.net, {n} z {m}"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Connect an orinks.net account to play online, {n} of {m}"
+msgstr "Połącz konto orinks.net, by grać online, {n} z {m}"
+
+#. A whole line as heard in play.
+#. placeholders: {firework}
+#. A whole line as heard in play.
+#. placeholders: {firework}
+msgid "{firework} in the center."
+msgstr "{firework} na środku."
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}
@@ -108806,6 +108826,31 @@ msgid "two-finger flick right gives a hint, triple tap the guide tone."
 msgstr ""
 "Muśnięcie w prawo dwoma palcami daje podpowiedź, potrójne stuknięcie ton "
 "prowadzący."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the left arrow"
+msgstr "strzałkę Left"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the right arrow"
+msgstr "strzałkę Right"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the up arrow"
+msgstr "strzałkę Up"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the down arrow"
+msgstr "strzałkę Down"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Once moving, hold the left arrow or the right arrow to lean."
+msgstr "Po ruszeniu przytrzymaj Left albo Right, by się przechylić."
 
 #. A whole line as heard in play.
 #. placeholders: {n}, {m}
@@ -109730,6 +109775,1281 @@ msgstr "{name}, w gwiazdozbiorze Baran: {steps}."
 #. placeholders: {name}, {steps}, {steps2}
 msgid "{name}, in Aries: {steps}, {steps2}."
 msgstr "{name}, w gwiazdozbiorze Baran: {steps}, {steps2}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left."
+msgstr "{cat_a}, {cell_words_a}, został 1 okruszek."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {whisker_words}."
+msgstr "{cat_a}, {cell_words_a}, został 1 okruszek, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {treat_words} left."
+msgstr "{cat_a}, {cell_words_a}, został 1 okruszek, zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, został 1 okruszek, zostało: {treat_words}, "
+"{whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left."
+msgstr ""
+"{cat_a}, {cell_words_a}, zostało {n} {n:okruszek|okruszki|okruszków}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, zostało {n} {n:okruszek|okruszki|okruszków}, "
+"{whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, zostało {n} {n:okruszek|okruszki|okruszków}, "
+"zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {n} crumbs left, {treat_words} left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, zostało {n} {n:okruszek|okruszki|okruszków}, "
+"zostało: {treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left."
+msgstr ""
+"{cat_a}, {cell_words_a}, bezruch na {seconds_words}, został 1 okruszek."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, bezruch na {seconds_words}, został 1 okruszek, "
+"{whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, bezruch na {seconds_words}, został 1 okruszek, "
+"zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, bezruch na {seconds_words}, został 1 okruszek, "
+"zostało: {treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left."
+msgstr ""
+"{cat_a}, {cell_words_a}, bezruch na {seconds_words}, zostało {n} "
+"{n:okruszek|okruszki|okruszków}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, bezruch na {seconds_words}, zostało {n} "
+"{n:okruszek|okruszki|okruszków}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, bezruch na {seconds_words}, zostało {n} "
+"{n:okruszek|okruszki|okruszków}, zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, bezruch na {seconds_words}, zostało {n} "
+"{n:okruszek|okruszki|okruszków}, zostało: {treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, został 1 okruszek."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, został 1 okruszek, "
+"{whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, został 1 okruszek, "
+"zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, został 1 okruszek, "
+"zostało: {treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, zostało {n} "
+"{n:okruszek|okruszki|okruszków}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, zostało {n} "
+"{n:okruszek|okruszki|okruszków}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, zostało {n} "
+"{n:okruszek|okruszki|okruszków}, zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, zostało {n} "
+"{n:okruszek|okruszki|okruszków}, zostało: {treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, bezruch na "
+"{seconds_words}, został 1 okruszek."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, bezruch na "
+"{seconds_words}, został 1 okruszek, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, bezruch na "
+"{seconds_words}, został 1 okruszek, zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, bezruch na "
+"{seconds_words}, został 1 okruszek, zostało: {treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, bezruch na "
+"{seconds_words}, zostało {n} {n:okruszek|okruszki|okruszków}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, bezruch na "
+"{seconds_words}, zostało {n} {n:okruszek|okruszki|okruszków}, "
+"{whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, bezruch na "
+"{seconds_words}, zostało {n} {n:okruszek|okruszki|okruszków}, zostało: "
+"{treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, bezruch na "
+"{seconds_words}, zostało {n} {n:okruszek|okruszki|okruszków}, zostało: "
+"{treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"został 1 okruszek."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"został 1 okruszek, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"został 1 okruszek, zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"został 1 okruszek, zostało: {treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"zostało {n} {n:okruszek|okruszki|okruszków}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"zostało {n} {n:okruszek|okruszki|okruszków}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"zostało {n} {n:okruszek|okruszki|okruszków}, zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"zostało {n} {n:okruszek|okruszki|okruszków}, zostało: {treat_words}, "
+"{whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"bezruch na {seconds_words}, został 1 okruszek."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"bezruch na {seconds_words}, został 1 okruszek, {whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"bezruch na {seconds_words}, został 1 okruszek, zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {treat_words} left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"bezruch na {seconds_words}, został 1 okruszek, zostało: {treat_words}, "
+"{whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"bezruch na {seconds_words}, zostało {n} {n:okruszek|okruszki|okruszków}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"bezruch na {seconds_words}, zostało {n} {n:okruszek|okruszki|okruszków}, "
+"{whisker_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"bezruch na {seconds_words}, zostało {n} {n:okruszek|okruszki|okruszków}, "
+"zostało: {treat_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {treat_words} left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"bezruch na {seconds_words}, zostało {n} {n:okruszek|okruszki|okruszków}, "
+"zostało: {treat_words}, {whisker_words}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "No seeds left."
+msgstr "Nie ma już nasion."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Steer clear."
+msgstr "Omijaj."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Take the first lit."
+msgstr "Zabieraj pierwszy zapalony."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The second lit."
+msgstr "Drugi zapalony."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "All done for today."
+msgstr "Na dziś wszystko zrobione."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Once more."
+msgstr "Jeszcze raz."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Double tap again."
+msgstr "Puknij dwa razy jeszcze raz."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Double tap again right on the firm thock to finish the snowball."
+msgstr ""
+"Puknij dwa razy jeszcze raz, dokładnie na mocne stuknięcie, żeby skończyć "
+"śnieżkę."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Triple tap again heads home."
+msgstr "Jeszcze jedno potrójne stuknięcie i wracasz do domu."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Touch and hold again heads home."
+msgstr "Dotknij i przytrzymaj jeszcze raz, by wrócić do domu."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The X button again heads home."
+msgstr "Jeszcze raz przycisk X i wracasz do domu."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Not points left."
+msgstr "To nie zwrotnice w lewo."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Wait for the next one."
+msgstr "Poczekaj na następny."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Lean in with the Up arrow to reach in."
+msgstr "Pochyl się strzałką Up, by sięgnąć do wody."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "A tired walker is here."
+msgstr "Jest tu zmęczony wędrowiec."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The far wall."
+msgstr "Ściana na końcu."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Silent under the dust."
+msgstr "Pod pyłem milczy."
+
+#. A whole line as heard in play.
+#. placeholders: {player}
+#. A whole line as heard in play.
+#. placeholders: {player}
+msgid "{player}'s turn."
+msgstr "Kolej: {player}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {score}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {score}, {count}
+msgid "Bucket {n} of {m}, score {score}, {count} sent."
+msgstr "Wiadro {n} z {m}, wynik {score}, wysłane: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {color_words}, {tea}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {color_words}, {tea}, {m}
+msgid "Steeping {n} seconds, {color_words}, {tea} likes {m} seconds."
+msgstr ""
+"Parzy się {n} {n:sekundę|sekundy|sekund}, {color_words}, {tea} lubi {m} "
+"{m:sekundę|sekundy|sekund}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} step danced."
+msgstr "Takt {n} z {m}, zatańczony {count} krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} steps danced."
+msgstr "Takt {n} z {m}, zatańczone kroki: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+msgid "Night {n}, {set_words}, {count} of 9 stars."
+msgstr "Noc {n}, {set_words}, gwiazdki: {count} z 9."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+msgid "Set {n}, {set_words}, {count} of 9 stars."
+msgstr "Zestaw {n}, {set_words}, gwiazdki: {count} z 9."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}, {num}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}, {num}
+msgid ""
+"Your star journal holds {n} of {m} constellations, {count} of {total} "
+"wonders, {num} full moons."
+msgstr ""
+"W twoim dzienniku gwiazd: gwiazdozbiory {n} z {m}, osobliwości {count} z "
+"{total}, pełnie {num}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid ""
+"Your star journal holds {n} of {m} constellations, {count} of {total} "
+"wonders, 1 full moon."
+msgstr ""
+"W twoim dzienniku gwiazd: gwiazdozbiory {n} z {m}, osobliwości {count} z "
+"{total}, pełnie 1."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Four wheels, {n} false gates a wheel."
+msgstr "Cztery krążki, fałszywe zapadki na krążek: {n}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more wood."
+msgstr "Potrzeba jeszcze: {n} drewna."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more stone."
+msgstr "Potrzeba jeszcze: {n} kamienia."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more coins."
+msgstr "Potrzeba jeszcze: monety: {n}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more wood and {m} more stone."
+msgstr "Potrzeba jeszcze: {n} drewna i {m} kamienia."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more wood and {m} more coins."
+msgstr "Potrzeba jeszcze: {n} drewna i monety: {m}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more stone and {m} more coins."
+msgstr "Potrzeba jeszcze: {n} kamienia i monety: {m}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {num}
+msgid "It needs {n} more wood and {m} more stone and {num} more coins."
+msgstr "Potrzeba jeszcze: {n} drewna, {m} kamienia i monety: {num}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} metal."
+msgstr "Potrzeba: {n} metalu."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} metal and {m} power."
+msgstr "Potrzeba: {n} metalu i {m} prądu."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Player {n}'s turn."
+msgstr "Kolej gracza {n}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Guest {n} of {m}, {count} coins earned."
+msgstr "Gość {n} z {m}, zarobione monety: {count}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The safe is lost."
+msgstr "Sejf stracony."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Two lit."
+msgstr "Dwie zapalone."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The flute"
+msgstr "Flet"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The fiddle"
+msgstr "Skrzypce"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The harp"
+msgstr "Harfa"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} move danced."
+msgstr "Takt {n} z {m}, zatańczone ruchy: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} moves danced."
+msgstr "Takt {n} z {m}, zatańczone ruchy: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more wood."
+msgstr "Dalej: {building}: potrzeba jeszcze: {n} drewna."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more wood."
+msgstr ""
+"Nic na ciebie nie czeka. Dalej: {building}: potrzeba jeszcze: {n} drewna."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more stone."
+msgstr "Dalej: {building}: potrzeba jeszcze: {n} kamienia."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more stone."
+msgstr ""
+"Nic na ciebie nie czeka. Dalej: {building}: potrzeba jeszcze: {n} kamienia."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more coins."
+msgstr "Dalej: {building}: potrzeba jeszcze: monety: {n}."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more coins."
+msgstr ""
+"Nic na ciebie nie czeka. Dalej: {building}: potrzeba jeszcze: monety: {n}."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more wood and {m} more stone."
+msgstr "Dalej: {building}: potrzeba jeszcze: {n} drewna i {m} kamienia."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"stone."
+msgstr ""
+"Nic na ciebie nie czeka. Dalej: {building}: potrzeba jeszcze: {n} drewna i "
+"{m} kamienia."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more wood and {m} more coins."
+msgstr "Dalej: {building}: potrzeba jeszcze: {n} drewna i monety: {m}."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"coins."
+msgstr ""
+"Nic na ciebie nie czeka. Dalej: {building}: potrzeba jeszcze: {n} drewna i "
+"monety: {m}."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more stone and {m} more coins."
+msgstr "Dalej: {building}: potrzeba jeszcze: {n} kamienia i monety: {m}."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more stone and {m} more "
+"coins."
+msgstr ""
+"Nic na ciebie nie czeka. Dalej: {building}: potrzeba jeszcze: {n} kamienia "
+"i monety: {m}."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+msgid ""
+"Next, {building}: It needs {n} more wood and {m} more stone and {num} more "
+"coins."
+msgstr ""
+"Dalej: {building}: potrzeba jeszcze: {n} drewna, {m} kamienia i monety: "
+"{num}."
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"stone and {num} more coins."
+msgstr ""
+"Nic na ciebie nie czeka. Dalej: {building}: potrzeba jeszcze: {n} drewna, "
+"{m} kamienia i monety: {num}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Cheese rind left, 1 step."
+msgstr "Skórka sera, lewy, 1 krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind left, {n} steps."
+msgstr "Skórka sera, lewy, {n} {n:krok|kroki|kroków}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Cheese rind right, 1 step."
+msgstr "Skórka sera, prawy, 1 krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind right, {n} steps."
+msgstr "Skórka sera, prawy, {n} {n:krok|kroki|kroków}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Cheese rind up, 1 step."
+msgstr "Skórka sera, puszczony, 1 krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind up, {n} steps."
+msgstr "Skórka sera, puszczony, {n} {n:krok|kroki|kroków}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Cheese rind down, 1 step."
+msgstr "Skórka sera, wciśnięty, 1 krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind down, {n} steps."
+msgstr "Skórka sera, wciśnięty, {n} {n:krok|kroki|kroków}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Turkey scrap left, 1 step."
+msgstr "Resztka indyka, lewy, 1 krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap left, {n} steps."
+msgstr "Resztka indyka, lewy, {n} {n:krok|kroki|kroków}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Turkey scrap right, 1 step."
+msgstr "Resztka indyka, prawy, 1 krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap right, {n} steps."
+msgstr "Resztka indyka, prawy, {n} {n:krok|kroki|kroków}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Turkey scrap up, 1 step."
+msgstr "Resztka indyka, puszczony, 1 krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap up, {n} steps."
+msgstr "Resztka indyka, puszczony, {n} {n:krok|kroki|kroków}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Turkey scrap down, 1 step."
+msgstr "Resztka indyka, wciśnięty, 1 krok."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap down, {n} steps."
+msgstr "Resztka indyka, wciśnięty, {n} {n:krok|kroki|kroków}."
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+msgid "A reindeer on the left: {way_words}."
+msgstr "Renifer po lewej: {way_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+msgid "A reindeer on the right: {way_words}."
+msgstr "Renifer po prawej: {way_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {count}
+#. A whole line as heard in play.
+#. placeholders: {count}
+msgid "Aim straight ahead, 1 arrow left, {count} hearts this round."
+msgstr "Cel na wprost, została 1 strzała, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Aim straight ahead, 1 arrow left, 1 heart this round."
+msgstr "Cel na wprost, została 1 strzała, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Aim straight ahead, 1 arrow left, no hearts this round."
+msgstr "Cel na wprost, została 1 strzała, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+msgid "Aim straight ahead, 1 arrow left, {count} of {total} hearts."
+msgstr "Cel na wprost, została 1 strzała, serca: {count} z {total}."
+
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}
+msgid "Aim straight ahead, {m} arrows left, {count} hearts this round."
+msgstr "Cel na wprost, zostało strzał: {m}, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "Aim straight ahead, {m} arrows left, 1 heart this round."
+msgstr "Cel na wprost, zostało strzał: {m}, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "Aim straight ahead, {m} arrows left, no hearts this round."
+msgstr "Cel na wprost, zostało strzał: {m}, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}, {total}
+msgid "Aim straight ahead, {m} arrows left, {count} of {total} hearts."
+msgstr "Cel na wprost, zostało strzał: {m}, serca: {count} z {total}."
+
+#. A whole line as heard in play.
+#. placeholders: {count}
+#. A whole line as heard in play.
+#. placeholders: {count}
+msgid "Aim straight ahead, no arrows left, {count} hearts this round."
+msgstr "Cel na wprost, brak strzał, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Aim straight ahead, no arrows left, 1 heart this round."
+msgstr "Cel na wprost, brak strzał, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Aim straight ahead, no arrows left, no hearts this round."
+msgstr "Cel na wprost, brak strzał, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+msgid "Aim straight ahead, no arrows left, {count} of {total} hearts."
+msgstr "Cel na wprost, brak strzał, serca: {count} z {total}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees left, 1 arrow left, {count} hearts this round."
+msgstr ""
+"Cel {n} stopni w lewo, została 1 strzała, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, 1 arrow left, 1 heart this round."
+msgstr "Cel {n} stopni w lewo, została 1 strzała, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, 1 arrow left, no hearts this round."
+msgstr "Cel {n} stopni w lewo, została 1 strzała, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees left, 1 arrow left, {count} of {total} hearts."
+msgstr "Cel {n} stopni w lewo, została 1 strzała, serca: {count} z {total}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Aim {n} degrees left, {m} arrows left, {count} hearts this round."
+msgstr ""
+"Cel {n} stopni w lewo, zostało strzał: {m}, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees left, {m} arrows left, 1 heart this round."
+msgstr "Cel {n} stopni w lewo, zostało strzał: {m}, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees left, {m} arrows left, no hearts this round."
+msgstr "Cel {n} stopni w lewo, zostało strzał: {m}, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid "Aim {n} degrees left, {m} arrows left, {count} of {total} hearts."
+msgstr ""
+"Cel {n} stopni w lewo, zostało strzał: {m}, serca: {count} z {total}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees left, no arrows left, {count} hearts this round."
+msgstr "Cel {n} stopni w lewo, brak strzał, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, no arrows left, 1 heart this round."
+msgstr "Cel {n} stopni w lewo, brak strzał, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, no arrows left, no hearts this round."
+msgstr "Cel {n} stopni w lewo, brak strzał, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees left, no arrows left, {count} of {total} hearts."
+msgstr "Cel {n} stopni w lewo, brak strzał, serca: {count} z {total}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees right, 1 arrow left, {count} hearts this round."
+msgstr ""
+"Cel {n} stopni w prawo, została 1 strzała, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, 1 arrow left, 1 heart this round."
+msgstr "Cel {n} stopni w prawo, została 1 strzała, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, 1 arrow left, no hearts this round."
+msgstr "Cel {n} stopni w prawo, została 1 strzała, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees right, 1 arrow left, {count} of {total} hearts."
+msgstr ""
+"Cel {n} stopni w prawo, została 1 strzała, serca: {count} z {total}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Aim {n} degrees right, {m} arrows left, {count} hearts this round."
+msgstr ""
+"Cel {n} stopni w prawo, zostało strzał: {m}, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees right, {m} arrows left, 1 heart this round."
+msgstr "Cel {n} stopni w prawo, zostało strzał: {m}, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees right, {m} arrows left, no hearts this round."
+msgstr ""
+"Cel {n} stopni w prawo, zostało strzał: {m}, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid "Aim {n} degrees right, {m} arrows left, {count} of {total} hearts."
+msgstr ""
+"Cel {n} stopni w prawo, zostało strzał: {m}, serca: {count} z {total}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees right, no arrows left, {count} hearts this round."
+msgstr "Cel {n} stopni w prawo, brak strzał, serca w tej rundzie: {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, no arrows left, 1 heart this round."
+msgstr "Cel {n} stopni w prawo, brak strzał, 1 serce w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, no arrows left, no hearts this round."
+msgstr "Cel {n} stopni w prawo, brak strzał, bez serc w tej rundzie."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees right, no arrows left, {count} of {total} hearts."
+msgstr "Cel {n} stopni w prawo, brak strzał, serca: {count} z {total}."
 
 #. A whole line as heard in play.
 #. placeholders: {n}

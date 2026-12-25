@@ -85,8 +85,14 @@ mod tests {
             rename("{sentence_start} and {control_name} choose what {control_name2} does."),
             "{sentence_start} and {button} choose what {button2} does."
         );
-        assert_eq!(rename("Dog {place}. {places} more"), "Dog {spot}. {places} more");
-        assert_eq!(rename("{n:one|few} {route_list}"), "{n:one|few} {path_list}");
+        assert_eq!(
+            rename("Dog {place}. {places} more"),
+            "Dog {spot}. {places} more"
+        );
+        assert_eq!(
+            rename("{n:one|few} {route_list}"),
+            "{n:one|few} {path_list}"
+        );
         assert_eq!(rename("An open { brace"), "An open { brace");
     }
 }

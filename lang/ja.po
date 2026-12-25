@@ -97194,6 +97194,27 @@ msgid "star {n} of {m}, {name}"
 msgstr "{m}つ中{n}つ目の星、{name}"
 
 #. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Connect an orinks.net account, {n} of {m}"
+msgstr "orinks.netのアカウントを接続、{m}中{n}"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Connect an orinks.net account to play online, {n} of {m}"
+msgstr "オンラインで遊ぶにはorinks.netのアカウントを接続しましょう、{m}中{n}"
+
+#. A whole line as heard in play.
+#. placeholders: {firework}
+#. A whole line as heard in play.
+#. placeholders: {firework}
+msgid "{firework} in the center."
+msgstr "{firework}中央に。"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}
@@ -97299,6 +97320,31 @@ msgstr ""
 #. A whole line as heard in play.
 msgid "two-finger flick right gives a hint, triple tap the guide tone."
 msgstr "2本指で右フリックでヒント、トリプルタップで案内音。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the left arrow"
+msgstr "Leftの矢印キー"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the right arrow"
+msgstr "Rightの矢印キー"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the up arrow"
+msgstr "Upの矢印キー"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the down arrow"
+msgstr "Downの矢印キー"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Once moving, hold the left arrow or the right arrow to lean."
+msgstr "滑り出したら、Leftの矢印キーかRightの矢印キーを押し続けると体を傾けられます。"
 
 #. A whole line as heard in play.
 #. placeholders: {n}, {m}
@@ -98223,6 +98269,1221 @@ msgstr "おひつじ座の{name}：{steps}。"
 #. placeholders: {name}, {steps}, {steps2}
 msgid "{name}, in Aries: {steps}, {steps2}."
 msgstr "おひつじ座の{name}：{steps}、{steps2}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left."
+msgstr "{cat_a}、{cell_words_a}、残りパンくず1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {whisker_words}."
+msgstr "{cat_a}、{cell_words_a}、残りパンくず1つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {treat_words} left."
+msgstr "{cat_a}、{cell_words_a}、残りパンくず1つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr "{cat_a}、{cell_words_a}、残りパンくず1つ、残り{treat_words}、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left."
+msgstr "{cat_a}、{cell_words_a}、残りパンくず{n}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {whisker_words}."
+msgstr "{cat_a}、{cell_words_a}、残りパンくず{n}つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {treat_words} left."
+msgstr "{cat_a}、{cell_words_a}、残りパンくず{n}つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {n} crumbs left, {treat_words} left, "
+"{whisker_words}."
+msgstr "{cat_a}、{cell_words_a}、残りパンくず{n}つ、残り{treat_words}、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left."
+msgstr "{cat_a}、{cell_words_a}、フリーズ中、{seconds_words}、残りパンくず1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、フリーズ中、{seconds_words}、残りパンくず1つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、フリーズ中、{seconds_words}、残りパンくず1つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、フリーズ中、{seconds_words}、残りパンくず1つ、残り{treat_words}、{whisk"
+"er_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left."
+msgstr "{cat_a}、{cell_words_a}、フリーズ中、{seconds_words}、残りパンくず{n}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、フリーズ中、{seconds_words}、残りパンくず{n}つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、フリーズ中、{seconds_words}、残りパンくず{n}つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、フリーズ中、{seconds_words}、残りパンくず{n}つ、残り{treat_words}、{whi"
+"sker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left."
+msgstr "{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、残りパンくず1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、残りパンくず1つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、残りパンくず1つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、残りパンくず1つ、残り{treat_words}、{whis"
+"ker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left."
+msgstr "{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、残りパンくず{n}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、残りパンくず{n}つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、残りパンくず{n}つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、残りパンくず{n}つ、残り{treat_words}、{wh"
+"isker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、フリーズ中、{seconds_words}、残りパンくず1つ"
+"。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、フリーズ中、{seconds_words}、残りパンくず1つ"
+"、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、フリーズ中、{seconds_words}、残りパンくず1つ"
+"、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、フリーズ中、{seconds_words}、残りパンくず1つ"
+"、残り{treat_words}、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、フリーズ中、{seconds_words}、残りパンくず{n"
+"}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、フリーズ中、{seconds_words}、残りパンくず{n"
+"}つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、フリーズ中、{seconds_words}、残りパンくず{n"
+"}つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、フリーズ中、{seconds_words}、残りパンくず{n"
+"}つ、残り{treat_words}、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、残りパンくず1"
+"つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、残りパンくず1"
+"つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、残りパンくず1"
+"つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、残りパンくず1"
+"つ、残り{treat_words}、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、残りパンくず{"
+"n}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、残りパンくず{"
+"n}つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、残りパンくず{"
+"n}つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、残りパンくず{"
+"n}つ、残り{treat_words}、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、フリーズ中、{"
+"seconds_words}、残りパンくず1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、フリーズ中、{"
+"seconds_words}、残りパンくず1つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、フリーズ中、{"
+"seconds_words}、残りパンくず1つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {treat_words} left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、フリーズ中、{"
+"seconds_words}、残りパンくず1つ、残り{treat_words}、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、フリーズ中、{"
+"seconds_words}、残りパンくず{n}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、フリーズ中、{"
+"seconds_words}、残りパンくず{n}つ、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、フリーズ中、{"
+"seconds_words}、残りパンくず{n}つ、残り{treat_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {treat_words} left, "
+"{whisker_words}."
+msgstr ""
+"{cat_a}、{cell_words_a}、{cat_b}、{cell_words_b}、{cat_c}、{cell_words_c}、フリーズ中、{"
+"seconds_words}、残りパンくず{n}つ、残り{treat_words}、{whisker_words}。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "No seeds left."
+msgstr "種はもうありません。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Steer clear."
+msgstr "よけましょう。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Take the first lit."
+msgstr "先に灯ったほうを取りましょう。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The second lit."
+msgstr "後に灯ったほうです。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "All done for today."
+msgstr "今日の分は全部終わりました。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Once more."
+msgstr "もう一度。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Double tap again."
+msgstr "もう一度ダブルタップ。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Double tap again right on the firm thock to finish the snowball."
+msgstr "しっかりしたコトッという音に合わせてもう一度ダブルタップし、雪玉を仕上げます。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Triple tap again heads home."
+msgstr "もう一度トリプルタップで帰ります。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Touch and hold again heads home."
+msgstr "もう一度長押しで帰ります。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The X button again heads home."
+msgstr "もう一度Xボタンで帰ります。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Not points left."
+msgstr "左の分岐器ではありません。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Wait for the next one."
+msgstr "次を待ちましょう。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Lean in with the Up arrow to reach in."
+msgstr "Up矢印で身を乗り出して手を入れます。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "A tired walker is here."
+msgstr "疲れた旅人がいます。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The far wall."
+msgstr "奥の壁です。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Silent under the dust."
+msgstr "砂ぼこりの下では沈黙します。"
+
+#. A whole line as heard in play.
+#. placeholders: {player}
+#. A whole line as heard in play.
+#. placeholders: {player}
+msgid "{player}'s turn."
+msgstr "{player}の番。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {score}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {score}, {count}
+msgid "Bucket {n} of {m}, score {score}, {count} sent."
+msgstr "バケツ{m}中{n}、スコア{score}、送った数{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {color_words}, {tea}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {color_words}, {tea}, {m}
+msgid "Steeping {n} seconds, {color_words}, {tea} likes {m} seconds."
+msgstr "蒸らし{n}秒、{color_words}、{tea}に合うのは{m}秒です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} step danced."
+msgstr "{m}小節中{n}小節、{count}ステップ踊りました。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} steps danced."
+msgstr "{m}小節中{n}小節、{count}ステップ踊りました。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+msgid "Night {n}, {set_words}, {count} of 9 stars."
+msgstr "第{n}夜、{set_words}、星9つ中{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+msgid "Set {n}, {set_words}, {count} of 9 stars."
+msgstr "セット{n}、{set_words}、星9つ中{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}, {num}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}, {num}
+msgid ""
+"Your star journal holds {n} of {m} constellations, {count} of {total} "
+"wonders, {num} full moons."
+msgstr "星の日記には、星座{m}個中{n}個、不思議{total}個中{count}個、満月{num}回。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid ""
+"Your star journal holds {n} of {m} constellations, {count} of {total} "
+"wonders, 1 full moon."
+msgstr "星の日記には、星座{m}個中{n}個、不思議{total}個中{count}個、満月1回。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Four wheels, {n} false gates a wheel."
+msgstr "ホイール四つ、一つにつき偽のゲート{n}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more wood."
+msgstr "あと木材{n}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more stone."
+msgstr "あと石材{n}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more coins."
+msgstr "あとコイン{n}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more wood and {m} more stone."
+msgstr "あと木材{n}と石材{m}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more wood and {m} more coins."
+msgstr "あと木材{n}とコイン{m}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more stone and {m} more coins."
+msgstr "あと石材{n}とコイン{m}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {num}
+msgid "It needs {n} more wood and {m} more stone and {num} more coins."
+msgstr "あと木材{n}、石材{m}とコイン{num}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} metal."
+msgstr "金属{n}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} metal and {m} power."
+msgstr "金属{n}と電力{m}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Player {n}'s turn."
+msgstr "プレイヤー{n}の番。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Guest {n} of {m}, {count} coins earned."
+msgstr "{m}人中{n}人目のお客さん、稼いだコイン{count}枚。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The safe is lost."
+msgstr "金庫は失われます。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Two lit."
+msgstr "二つ灯りました。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The flute"
+msgstr "フルート"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The fiddle"
+msgstr "フィドル"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "The harp"
+msgstr "ハープ"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} move danced."
+msgstr "{m}小節中{n}小節、{count}つの動きを踊りました。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} moves danced."
+msgstr "{m}小節中{n}小節、{count}つの動きを踊りました。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more wood."
+msgstr "次は{building}：あと木材{n}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more wood."
+msgstr "今やることはありません。次は{building}：あと木材{n}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more stone."
+msgstr "次は{building}：あと石材{n}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more stone."
+msgstr "今やることはありません。次は{building}：あと石材{n}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more coins."
+msgstr "次は{building}：あとコイン{n}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more coins."
+msgstr "今やることはありません。次は{building}：あとコイン{n}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more wood and {m} more stone."
+msgstr "次は{building}：あと木材{n}と石材{m}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"stone."
+msgstr "今やることはありません。次は{building}：あと木材{n}と石材{m}が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more wood and {m} more coins."
+msgstr "次は{building}：あと木材{n}とコイン{m}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"coins."
+msgstr "今やることはありません。次は{building}：あと木材{n}とコイン{m}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more stone and {m} more coins."
+msgstr "次は{building}：あと石材{n}とコイン{m}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more stone and {m} more "
+"coins."
+msgstr "今やることはありません。次は{building}：あと石材{n}とコイン{m}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+msgid ""
+"Next, {building}: It needs {n} more wood and {m} more stone and {num} more "
+"coins."
+msgstr "次は{building}：あと木材{n}、石材{m}とコイン{num}枚が必要です。"
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"stone and {num} more coins."
+msgstr "今やることはありません。次は{building}：あと木材{n}、石材{m}とコイン{num}枚が必要です。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Cheese rind left, 1 step."
+msgstr "チーズの皮、左、1歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind left, {n} steps."
+msgstr "チーズの皮、左、{n}歩。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Cheese rind right, 1 step."
+msgstr "チーズの皮、右、1歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind right, {n} steps."
+msgstr "チーズの皮、右、{n}歩。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Cheese rind up, 1 step."
+msgstr "チーズの皮、解放、1歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind up, {n} steps."
+msgstr "チーズの皮、解放、{n}歩。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Cheese rind down, 1 step."
+msgstr "チーズの皮、押下、1歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind down, {n} steps."
+msgstr "チーズの皮、押下、{n}歩。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Turkey scrap left, 1 step."
+msgstr "七面鳥の切れ端、左、1歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap left, {n} steps."
+msgstr "七面鳥の切れ端、左、{n}歩。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Turkey scrap right, 1 step."
+msgstr "七面鳥の切れ端、右、1歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap right, {n} steps."
+msgstr "七面鳥の切れ端、右、{n}歩。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Turkey scrap up, 1 step."
+msgstr "七面鳥の切れ端、解放、1歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap up, {n} steps."
+msgstr "七面鳥の切れ端、解放、{n}歩。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Turkey scrap down, 1 step."
+msgstr "七面鳥の切れ端、押下、1歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap down, {n} steps."
+msgstr "七面鳥の切れ端、押下、{n}歩。"
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+msgid "A reindeer on the left: {way_words}."
+msgstr "左のトナカイ：{way_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+msgid "A reindeer on the right: {way_words}."
+msgstr "右のトナカイ：{way_words}。"
+
+#. A whole line as heard in play.
+#. placeholders: {count}
+#. A whole line as heard in play.
+#. placeholders: {count}
+msgid "Aim straight ahead, 1 arrow left, {count} hearts this round."
+msgstr "狙いは正面、残り矢1本、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Aim straight ahead, 1 arrow left, 1 heart this round."
+msgstr "狙いは正面、残り矢1本、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Aim straight ahead, 1 arrow left, no hearts this round."
+msgstr "狙いは正面、残り矢1本、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+msgid "Aim straight ahead, 1 arrow left, {count} of {total} hearts."
+msgstr "狙いは正面、残り矢1本、ハート{total}中{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}
+msgid "Aim straight ahead, {m} arrows left, {count} hearts this round."
+msgstr "狙いは正面、残り矢{m}本、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "Aim straight ahead, {m} arrows left, 1 heart this round."
+msgstr "狙いは正面、残り矢{m}本、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "Aim straight ahead, {m} arrows left, no hearts this round."
+msgstr "狙いは正面、残り矢{m}本、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}, {total}
+msgid "Aim straight ahead, {m} arrows left, {count} of {total} hearts."
+msgstr "狙いは正面、残り矢{m}本、ハート{total}中{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {count}
+#. A whole line as heard in play.
+#. placeholders: {count}
+msgid "Aim straight ahead, no arrows left, {count} hearts this round."
+msgstr "狙いは正面、矢はなし、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Aim straight ahead, no arrows left, 1 heart this round."
+msgstr "狙いは正面、矢はなし、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Aim straight ahead, no arrows left, no hearts this round."
+msgstr "狙いは正面、矢はなし、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+msgid "Aim straight ahead, no arrows left, {count} of {total} hearts."
+msgstr "狙いは正面、矢はなし、ハート{total}中{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees left, 1 arrow left, {count} hearts this round."
+msgstr "狙いは左{n}度、残り矢1本、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, 1 arrow left, 1 heart this round."
+msgstr "狙いは左{n}度、残り矢1本、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, 1 arrow left, no hearts this round."
+msgstr "狙いは左{n}度、残り矢1本、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees left, 1 arrow left, {count} of {total} hearts."
+msgstr "狙いは左{n}度、残り矢1本、ハート{total}中{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Aim {n} degrees left, {m} arrows left, {count} hearts this round."
+msgstr "狙いは左{n}度、残り矢{m}本、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees left, {m} arrows left, 1 heart this round."
+msgstr "狙いは左{n}度、残り矢{m}本、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees left, {m} arrows left, no hearts this round."
+msgstr "狙いは左{n}度、残り矢{m}本、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid "Aim {n} degrees left, {m} arrows left, {count} of {total} hearts."
+msgstr "狙いは左{n}度、残り矢{m}本、ハート{total}中{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees left, no arrows left, {count} hearts this round."
+msgstr "狙いは左{n}度、矢はなし、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, no arrows left, 1 heart this round."
+msgstr "狙いは左{n}度、矢はなし、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, no arrows left, no hearts this round."
+msgstr "狙いは左{n}度、矢はなし、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees left, no arrows left, {count} of {total} hearts."
+msgstr "狙いは左{n}度、矢はなし、ハート{total}中{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees right, 1 arrow left, {count} hearts this round."
+msgstr "狙いは右{n}度、残り矢1本、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, 1 arrow left, 1 heart this round."
+msgstr "狙いは右{n}度、残り矢1本、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, 1 arrow left, no hearts this round."
+msgstr "狙いは右{n}度、残り矢1本、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees right, 1 arrow left, {count} of {total} hearts."
+msgstr "狙いは右{n}度、残り矢1本、ハート{total}中{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Aim {n} degrees right, {m} arrows left, {count} hearts this round."
+msgstr "狙いは右{n}度、残り矢{m}本、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees right, {m} arrows left, 1 heart this round."
+msgstr "狙いは右{n}度、残り矢{m}本、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees right, {m} arrows left, no hearts this round."
+msgstr "狙いは右{n}度、残り矢{m}本、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid "Aim {n} degrees right, {m} arrows left, {count} of {total} hearts."
+msgstr "狙いは右{n}度、残り矢{m}本、ハート{total}中{count}。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees right, no arrows left, {count} hearts this round."
+msgstr "狙いは右{n}度、矢はなし、このラウンドのハート{count}つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, no arrows left, 1 heart this round."
+msgstr "狙いは右{n}度、矢はなし、このラウンドのハート1つ。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, no arrows left, no hearts this round."
+msgstr "狙いは右{n}度、矢はなし、このラウンドのハートなし。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees right, no arrows left, {count} of {total} hearts."
+msgstr "狙いは右{n}度、矢はなし、ハート{total}中{count}。"
 
 #. A whole line as heard in play.
 #. placeholders: {n}

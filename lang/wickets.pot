@@ -117286,6 +117286,30 @@ msgid "star {n} of {m}, {name}"
 msgstr ""
 
 #. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "Connect an orinks.net account, {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "Connect an orinks.net account to play online, {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {firework}
+#. A whole line as heard in play.
+#. placeholders: {firework}
+#: lang/extra.pot
+msgid "{firework} in the center."
+msgstr ""
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}
@@ -117399,6 +117423,36 @@ msgstr ""
 #. A whole line as heard in play.
 #: lang/extra.pot
 msgid "two-finger flick right gives a hint, triple tap the guide tone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "the left arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "the right arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "the up arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "the down arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Once moving, hold the left arrow or the right arrow to lean."
 msgstr ""
 
 #. A whole line as heard in play.
@@ -118455,6 +118509,1318 @@ msgstr ""
 #. placeholders: {name}, {steps}, {steps2}
 #: lang/extra.pot
 msgid "{name}, in Aries: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {whisker_words}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {whisker_words}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {n} crumbs left, {treat_words} left, "
+"{whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}
+#: lang/extra.pot
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, "
+"{treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for "
+"{seconds_words}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"{n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, 1 crumb left, {treat_words} left, "
+"{whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+#: lang/extra.pot
+msgid ""
+"{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, "
+"frozen for {seconds_words}, {n} crumbs left, {treat_words} left, "
+"{whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "No seeds left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Steer clear."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Take the first lit."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "The second lit."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "All done for today."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Once more."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Double tap again."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Double tap again right on the firm thock to finish the snowball."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Triple tap again heads home."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Touch and hold again heads home."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "The X button again heads home."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Not points left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Wait for the next one."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Lean in with the Up arrow to reach in."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "A tired walker is here."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "The far wall."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Silent under the dust."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {player}
+#. A whole line as heard in play.
+#. placeholders: {player}
+#: lang/extra.pot
+msgid "{player}'s turn."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {score}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {score}, {count}
+#: lang/extra.pot
+msgid "Bucket {n} of {m}, score {score}, {count} sent."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {color_words}, {tea}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {color_words}, {tea}, {m}
+#: lang/extra.pot
+msgid "Steeping {n} seconds, {color_words}, {tea} likes {m} seconds."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#: lang/extra.pot
+msgid "Bar {n} of {m}, {count} step danced."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#: lang/extra.pot
+msgid "Bar {n} of {m}, {count} steps danced."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+#: lang/extra.pot
+msgid "Night {n}, {set_words}, {count} of 9 stars."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+#: lang/extra.pot
+msgid "Set {n}, {set_words}, {count} of 9 stars."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}, {num}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}, {num}
+#: lang/extra.pot
+msgid ""
+"Your star journal holds {n} of {m} constellations, {count} of {total} "
+"wonders, {num} full moons."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#: lang/extra.pot
+msgid ""
+"Your star journal holds {n} of {m} constellations, {count} of {total} "
+"wonders, 1 full moon."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Four wheels, {n} false gates a wheel."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "It needs {n} more wood."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "It needs {n} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "It needs {n} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "It needs {n} more wood and {m} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "It needs {n} more wood and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "It needs {n} more stone and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {num}
+#: lang/extra.pot
+msgid "It needs {n} more wood and {m} more stone and {num} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "It needs {n} metal."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "It needs {n} metal and {m} power."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Player {n}'s turn."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#: lang/extra.pot
+msgid "Guest {n} of {m}, {count} coins earned."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "The safe is lost."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Two lit."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "The flute"
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "The fiddle"
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "The harp"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#: lang/extra.pot
+msgid "Bar {n} of {m}, {count} move danced."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#: lang/extra.pot
+msgid "Bar {n} of {m}, {count} moves danced."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#: lang/extra.pot
+msgid "Next, {building}: It needs {n} more wood."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#: lang/extra.pot
+msgid "Nothing needs you. Next, {building}: It needs {n} more wood."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#: lang/extra.pot
+msgid "Next, {building}: It needs {n} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#: lang/extra.pot
+msgid "Nothing needs you. Next, {building}: It needs {n} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#: lang/extra.pot
+msgid "Next, {building}: It needs {n} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+#: lang/extra.pot
+msgid "Nothing needs you. Next, {building}: It needs {n} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#: lang/extra.pot
+msgid "Next, {building}: It needs {n} more wood and {m} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#: lang/extra.pot
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#: lang/extra.pot
+msgid "Next, {building}: It needs {n} more wood and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#: lang/extra.pot
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#: lang/extra.pot
+msgid "Next, {building}: It needs {n} more stone and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+#: lang/extra.pot
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more stone and {m} more "
+"coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+#: lang/extra.pot
+msgid ""
+"Next, {building}: It needs {n} more wood and {m} more stone and {num} more "
+"coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+#: lang/extra.pot
+msgid ""
+"Nothing needs you. Next, {building}: It needs {n} more wood and {m} more "
+"stone and {num} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Cheese rind left, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Cheese rind left, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Cheese rind right, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Cheese rind right, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Cheese rind up, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Cheese rind up, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Cheese rind down, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Cheese rind down, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Turkey scrap left, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Turkey scrap left, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Turkey scrap right, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Turkey scrap right, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Turkey scrap up, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Turkey scrap up, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Turkey scrap down, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Turkey scrap down, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+#: lang/extra.pot
+msgid "A reindeer on the left: {way_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+#: lang/extra.pot
+msgid "A reindeer on the right: {way_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {count}
+#. A whole line as heard in play.
+#. placeholders: {count}
+#: lang/extra.pot
+msgid "Aim straight ahead, 1 arrow left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Aim straight ahead, 1 arrow left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Aim straight ahead, 1 arrow left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+#: lang/extra.pot
+msgid "Aim straight ahead, 1 arrow left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}
+#: lang/extra.pot
+msgid "Aim straight ahead, {m} arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+#: lang/extra.pot
+msgid "Aim straight ahead, {m} arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+#: lang/extra.pot
+msgid "Aim straight ahead, {m} arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}, {total}
+#: lang/extra.pot
+msgid "Aim straight ahead, {m} arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {count}
+#. A whole line as heard in play.
+#. placeholders: {count}
+#: lang/extra.pot
+msgid "Aim straight ahead, no arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Aim straight ahead, no arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid "Aim straight ahead, no arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+#: lang/extra.pot
+msgid "Aim straight ahead, no arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, 1 arrow left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, 1 arrow left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, 1 arrow left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, 1 arrow left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, {m} arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, {m} arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, {m} arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, {m} arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, no arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, no arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, no arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#: lang/extra.pot
+msgid "Aim {n} degrees left, no arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, 1 arrow left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, 1 arrow left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, 1 arrow left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, 1 arrow left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, {m} arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, {m} arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, {m} arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, {m} arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, no arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, no arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, no arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+#: lang/extra.pot
+msgid "Aim {n} degrees right, no arrows left, {count} of {total} hearts."
 msgstr ""
 
 #. A whole line as heard in play.
