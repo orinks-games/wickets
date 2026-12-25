@@ -123521,6 +123521,45 @@ msgid "Modes, {have} of {of}"
 msgstr ""
 
 #. A whole line as heard in play.
+#. A whole line as heard in play.
+#: lang/extra.pot
+msgid ""
+"Games for blind and visually impaired players, on the Hearken engine."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+#: lang/extra.pot
+msgid "{n} meters at {c} o'clock"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "{n} meters straight ahead"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+#: lang/extra.pot
+msgid "{n} feet at {c} o'clock"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+#: lang/extra.pot
+msgid "{n} feet straight ahead"
+msgstr ""
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

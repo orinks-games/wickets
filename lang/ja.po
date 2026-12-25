@@ -102713,6 +102713,40 @@ msgid "Modes, {have} of {of}"
 msgstr "モード、{of}中{have}"
 
 #. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid ""
+"Games for blind and visually impaired players, on the Hearken engine."
+msgstr "目の見えない方や見えにくい方のためのゲーム。Hearkenエンジンで動いています。"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+msgid "{n} meters at {c} o'clock"
+msgstr "{c}時の方向{n}メートル"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} meters straight ahead"
+msgstr "正面{n}メートル"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+msgid "{n} feet at {c} o'clock"
+msgstr "{c}時の方向{n}フィート"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} feet straight ahead"
+msgstr "正面{n}フィート"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

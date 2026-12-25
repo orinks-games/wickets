@@ -112449,6 +112449,41 @@ msgid "Modes, {have} of {of}"
 msgstr "Chế độ, {have} trên {of}"
 
 #. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid ""
+"Games for blind and visually impaired players, on the Hearken engine."
+msgstr ""
+"Trò chơi cho người khiếm thị và thị lực kém, chạy trên engine Hearken."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+msgid "{n} meters at {c} o'clock"
+msgstr "{n} mét hướng {c} giờ"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} meters straight ahead"
+msgstr "{n} mét ngay phía trước"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+msgid "{n} feet at {c} o'clock"
+msgstr "{n} bộ hướng {c} giờ"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} feet straight ahead"
+msgstr "{n} bộ ngay phía trước"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}
