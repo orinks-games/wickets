@@ -39,3 +39,6669 @@ msgstr ""
 #. placeholders: {names}, {standing}
 msgid "Pebbles with {names}: {standing}"
 msgstr ""
+
+#. Results: the menu help, with where Escape goes (parlor-core results.rs).
+msgid "Use Up and Down to choose, Enter to select, and Escape to go to the title."
+msgstr ""
+
+#. Results: the menu help, with where Escape goes (parlor-core results.rs).
+msgid "Use Up and Down to choose, Enter to select, and Escape to go to the challenges."
+msgstr ""
+
+#. Online: the account row, as heard with orinks.net as the site (Hearken online.rs).
+msgid "Connect an orinks.net account"
+msgstr ""
+
+#. Online: the account row, as heard with orinks.net as the site (Hearken online.rs).
+msgid "Connect an orinks.net account to play online"
+msgstr ""
+
+#. Online: said on arrival (Hearken lobby.rs, notice_line).
+msgid "1 game waits on you."
+msgstr ""
+
+#. Online: said on arrival (Hearken lobby.rs, notice_line).
+#. placeholders: {n}
+msgid "{n} games wait on you."
+msgstr ""
+
+#. Online: said on arrival (Hearken lobby.rs, notice_line).
+msgid "1 player here."
+msgstr ""
+
+#. Online: said on arrival (Hearken lobby.rs, notice_line).
+#. placeholders: {n}
+msgid "{n} players here."
+msgstr ""
+
+#. Tide Pools: one common kind left to find (menus.rs).
+#. placeholders: {rare_missing}
+msgid "Still to find: 1 common kind and {rare_missing} rare."
+msgstr ""
+
+#. Slow Kettle tutorial: the pour was right (tutorial.rs).
+#. placeholders: {deg}
+msgid "Poured at {deg}, right for Sencha."
+msgstr ""
+
+#. Tightrope: the lean keys (screens.rs, tutorial.rs).
+#. placeholders: {sentence_start}, {right}
+msgid "{sentence_start} and {right} shift your weight once per press, opposite your lean."
+msgstr ""
+
+#. Tightrope: the lean keys (screens.rs, tutorial.rs).
+#. placeholders: {sentence_start}, {r}
+msgid "{sentence_start} and {r} shift your weight against your lean, once per press."
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "flick up"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "two-finger flick up"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "Flick up"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "Flick up with two fingers"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "flick down"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "two-finger flick down"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "Flick down"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "Flick down with two fingers"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "flick left"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "two-finger flick left"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "Flick left"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "Flick left with two fingers"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "flick right"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "two-finger flick right"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "Flick right"
+msgstr ""
+
+#. A touch gesture, as help and prompts name it (Hearken touch.rs).
+msgid "Flick right with two fingers"
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {chorus}, {count_words}
+msgid "Special walks: {chorus}, {count_words}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {n_words}
+msgid "{n_words} in the sky."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {n_words}, {join}
+msgid "{n_words} in the sky. {join}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} is lost in the woods"
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "You share {count_words} with the walker, who tells everyone about Larkfield on the way."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {day_of_season}, {name}, {year}, {n_words}, {built}, {n_words2}, {n_words3}
+msgid "Your hamlet: day {day_of_season} of {name}, year {year}. {n_words}, {built} of 8 buildings, {n_words2}, {n_words3}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {n_words}, {built}, {n_words2}, {n_words3}
+msgid "{n_words}, {built} of 8 buildings, {n_words2}, {n_words3}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "The cottage doors. {count_words} to share out."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "{count_words} to share out."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "{count_words} in the larder."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "Settlers on building jobs put it up, and {settler_name} is the best builder."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {name}, {settler_name}
+msgid "Work starts on {name}. Settlers on building jobs put it up, and {settler_name} is the best builder."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "Dusk, and {settler_name} has not come back from the woods."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "You sit with {settler_name} on the bridge for a while."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}, {settler_name}
+msgid "You sit with {settler_name} on the bridge for a while. {settler_name} feels better, and goes back to work."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} feels better, and goes back to work."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "You eat one of {settler_name}'s scones and say it is the best yet."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}, {settler_name}
+msgid "You eat one of {settler_name}'s scones and say it is the best yet. {settler_name} laughs, and goes back to work."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} laughs, and goes back to work."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "You ask {settler_name} for a different tune."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}, {settler_name}
+msgid "You ask {settler_name} for a different tune. {settler_name} plays it, smiles, and goes back to work."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} plays it, smiles, and goes back to work."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "You talk with {settler_name} for a while."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}, {settler_name}
+msgid "You talk with {settler_name} for a while. {settler_name} feels better."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} feels better."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "I need {count_words} for it."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} is cheerful"
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} is fine"
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} is glum"
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}, {what}
+msgid "{settler_name}: I'd love {what}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name}: A letter from home would be lovely."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} tells you all about the weather, twice."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name}: It's been a lonely day."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}, {doing}
+msgid "{settler_name} is {doing}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} talks all through supper."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} has seconds, and then thirds."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} stays up after everyone, watching the river."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} is first to bed, as always."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} talks about home for a while."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} grumbles about the soup, then has more."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} counts the jars in the larder twice."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} knocks over a jug."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} knocks over a jug. Nobody minds."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} tells a story about a bear."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {settler_name}
+msgid "{settler_name} tells a story about a bear. It gets bigger every time."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "Call-outs every {count_words}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}, {end}
+msgid "Call-outs already every {count_words}, {end}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "{count_words}, climbing."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}, {from_metres}
+msgid "{count_words}, falling {from_metres}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "Call-outs every {count_words}"
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}, {count_words2}, {count_words3}
+msgid "Flown so far: {count_words}, {count_words2} and {count_words3}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}
+msgid "Endless fuel and call-outs every {count_words} when slow, so you can practice landings with nothing at stake."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {join}, {n_words}
+msgid "New constellations rise: {join}, and {n_words}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start}, {count_words}
+msgid "{sentence_start}, {count_words} in the tank."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start}, {count_words}, {sentence_start2}, {first}, {at}, {of}
+msgid "{sentence_start}, {count_words} in the tank. {sentence_start2}. {first} {at} of {of}."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start}, {sentence_start2}, {n_words}, {n_words2}, {n_words3}, {n_words4}
+msgid "Midnight Countdown, between parts. {sentence_start} starts the music. {sentence_start2} repeats what was just said, {n_words} speaks the time and energy, {n_words2} lists your instruments. Try the drum with {n_words3} and the horn with {n_words4}. Escape pauses."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start2}, {n_words}, {n_words2}
+msgid "{sentence_start2} repeats what was just said, {n_words} speaks the time and energy, {n_words2} lists your instruments."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start}, {n_words}, {n_words2}, {sentence_start2}, {sentence_start3}
+msgid "Midnight Countdown. After the band's call, answer it in the next bar on the same beats. {sentence_start} plays the bell, {n_words} the drum, {n_words2} the horn. {sentence_start2} says the last call in words, {sentence_start3} speaks the time, energy and combo. Escape pauses."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start}, {n_words}, {n_words2}
+msgid "{sentence_start} plays the bell, {n_words} the drum, {n_words2} the horn."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start}, {sentence_start2}, {n_words}
+msgid "Wish Desk briefing. {sentence_start} opens the first letter. {sentence_start2} repeats the briefing, {n_words} speaks the stack, Escape pauses."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start2}, {n_words}
+msgid "{sentence_start2} repeats the briefing, {n_words} speaks the stack, Escape pauses."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start}, {n_words}, {n_words2}, {n_words3}, {sentence_start2}, {n_words4}, {sentence_start3}, {sentence_start4}, {sentence_start5}
+msgid "Wish Desk. {sentence_start} and {n_words} walk the shelf, {n_words2} and {n_words3} jump to its ends. {sentence_start2} shakes the box in front of you. Hold {n_words4} to wrap it for the letter, until it is wrapped; let go sooner to stop. {sentence_start3} reads the letter again, {sentence_start4} says where you are, {sentence_start5} gives a hint at half points. Escape pauses."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {sentence_start}, {n_words}, {n_words2}, {n_words3}
+msgid "{sentence_start} and {n_words} walk the shelf, {n_words2} and {n_words3} jump to its ends."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {count_words}, {nights_open}, {NIGHTS}
+msgid "Midnight Countdown: {count_words}, {nights_open} of {NIGHTS} nights open."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {story}, {blizzard}, {gifts}, {shifts_open}, {SHIFTS}, {desk}, {stacks_open}, {STACKS}, {muddled}, {count_words}, {nights_open}, {NIGHTS}
+msgid "Records. Story mode: {story}. Blizzard story: {blizzard}. Gift Sort: {gifts}, {shifts_open} of {SHIFTS} shifts open. Wish Desk: {desk}, {stacks_open} of {STACKS} stacks open. Muddled post: {muddled}. Midnight Countdown: {count_words}, {nights_open} of {NIGHTS} nights open."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {title}, {count_words}
+msgid "What's new in {title}, {count_words}. Down and Up read a line, Enter reads them all, Escape goes back."
+msgstr ""
+
+#. As the line above with words where a number would go ({n} and {count} only take numbers).
+#. placeholders: {n_words}, {total}
+msgid "Wish Desk, stack {n_words} of {total}."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "H points you toward what you need."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "The left bumper points you toward what you need."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "A two-finger flick right points you toward what you need."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+#. placeholders: {sentence_start2}
+msgid "H points you toward what you need. {sentence_start2} now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+#. placeholders: {sentence_start2}
+msgid "The left bumper points you toward what you need. {sentence_start2} now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+#. placeholders: {sentence_start2}
+msgid "A two-finger flick right points you toward what you need. {sentence_start2} now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "H points to the nearest unlit lamp."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "The left bumper points to the nearest unlit lamp."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "A two-finger flick right points to the nearest unlit lamp."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "H points toward a safe crumb."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "The left bumper points toward a safe crumb."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "A two-finger flick right points toward a safe crumb."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "H points toward a safe crumb. Press it now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "The left bumper points toward a safe crumb. Press it now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "A two-finger flick right points toward a safe crumb. Press it now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "H points to the nearest job."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "The left bumper points to the nearest job."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "A two-finger flick right points to the nearest job."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "H points to the nearest job. Press it now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "The left bumper points to the nearest job. Press it now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "A two-finger flick right points to the nearest job. Press it now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "H points you to the nearest treasure."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "The left bumper points you to the nearest treasure."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "A two-finger flick right points you to the nearest treasure."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "H points you to the nearest treasure. Press it now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "The left bumper points you to the nearest treasure. Press it now."
+msgstr ""
+
+#. The hint key at the start, whole: "{key} points" reads as a number of points.
+msgid "A two-finger flick right points you to the nearest treasure. Press it now."
+msgstr ""
+
+#. Tide Pools: the last sentence of a find.
+#. placeholders: {points}
+msgid "Worth {points} points."
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "1 afternoon"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+#. placeholders: {n}
+msgid "{n} afternoons"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "1 evening"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+#. placeholders: {n}
+msgid "{n} evenings"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "1 landing"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+#. placeholders: {n}
+msgid "{n} landings"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "1 practice landing"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+#. placeholders: {n}
+msgid "{n} practice landings"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+#. placeholders: {version}
+msgid "Wicket's, version {version}"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "left trigger"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "right trigger"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "left bumper"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "right bumper"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "left stick click"
+msgstr ""
+
+#. A count, a version or a controller button inside another line.
+msgid "right stick click"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Happy Thanksgiving."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {side}
+msgid "Leaf {side}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {side}
+msgid "Petal {side}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {side}
+msgid "Trinket {side}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {side}
+msgid "Lantern {side}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {side}
+msgid "Paper scrap {side}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {metres_words}
+msgid "Finish in {metres_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {metres_words}
+msgid "Curb in {metres_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {metres_words}
+msgid "Pothole in {metres_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {metres_words}
+msgid "Door in {metres_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {metres_words}
+msgid "Ramp in {metres_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {metres_words}
+msgid "Oncoming car in {metres_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {metres_words}
+msgid "Left turn in {metres_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {metres_words}
+msgid "Right turn in {metres_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {x}, {w}, {y}, {h}
+msgid "You are at column {x} of {w} from the west, row {y} of {h} from the south."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Pedal and coast."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "building {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "crafting {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "music {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "farming {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "cooking {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "grow a two-part harmony"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "grow a three-part harmony"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "grow a four-part harmony"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "grow a five-part harmony"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "grow a six-part harmony"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Grow a two-part harmony: {n} different plants in bloom and well watered at the same time."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Grow a three-part harmony: {n} different plants in bloom and well watered at the same time."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Grow a four-part harmony: {n} different plants in bloom and well watered at the same time."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Grow a five-part harmony: {n} different plants in bloom and well watered at the same time."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Grow a six-part harmony: {n} different plants in bloom and well watered at the same time."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {list_words}
+msgid "two-part harmony: {list_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {list_words}
+msgid "three-part harmony: {list_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {list_words}
+msgid "four-part harmony: {list_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {list_words}
+msgid "five-part harmony: {list_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {list_words}
+msgid "six-part harmony: {list_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Full chorus: six voices."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Full chorus: seven voices."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Full chorus: eight voices."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Chorus: six voices."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Chorus: seven voices."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Chorus: eight voices."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "A two-part harmony is {n} different plants in bloom and well watered at once."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "A three-part harmony is {n} different plants in bloom and well watered at once."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "A four-part harmony is {n} different plants in bloom and well watered at once."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "A five-part harmony is {n} different plants in bloom and well watered at once."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "A six-part harmony is {n} different plants in bloom and well watered at once."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {spot_words}
+msgid "A draft. A lamp went out, {spot_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {spot_words}
+msgid "A lamp went out, {spot_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {name_and_colour}
+msgid "{n} turned up, {name_and_colour} on top."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {name_and_colour}, {join}, {left}
+msgid "{n} turned up, {name_and_colour} on top. Under it, {join}. {left}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {spot}, {spot2}
+msgid "{n} rows left, the captain called place {spot}, bell {spot2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {spot}, {spot2}, {hint_words}
+msgid "{n} rows left, the captain called place {spot}, bell {spot2}, {hint_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {spot}, {spot2}, {hint_words}
+msgid "1 row left, the captain called place {spot}, bell {spot2}, {hint_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {solved}, {played}, {streak}, {best_streak}
+msgid "{name}: {solved} of {played} solved, streak {streak}, best streak {best_streak}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {list_words}
+msgid "Set free: {n} fireflies, notes {list_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {room}, {n}
+msgid "Out of courage, you run screaming from {room} on floor {n}, and out of the house."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name} in the north"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name} in the south"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name} in the east"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name} in the west"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name} in the northeast"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name} in the northwest"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name} in the southeast"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name} in the southwest"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick up and flick down move along the shelf, flick left and flick right choose a cup."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "double tap chooses, heats, pours and lifts the leaves."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {k2}, {k3}
+msgid "{sentence_start} and {k2} dance left and right, and {k3} hops."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {k2}, {k3}, {k4}
+msgid "{sentence_start} and {k2} dance left and right, {k3} hops, and {k4} turns."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {k2}, {k3}, {k4}, {k5}, {k6}
+msgid "{sentence_start} and {k2} dance left and right, {k3} hops, {k4} turns, and {k5} and {k6} dance forward and back."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}
+msgid "Left, {press_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}
+msgid "Left: {press_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}
+msgid "Right, {press_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}
+msgid "Right: {press_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way}, {n}, {star}
+msgid "{way}, {n} degrees up, on {star}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "same arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {feet}, {hook_words}
+msgid "Feet {feet}, same arrow, {hook_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {feet}, {aim}, {hook_words}
+msgid "Feet {feet}, target {aim}, {hook_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {round}, {rounds}, {points}, {sky}
+msgid "Round {round} of {rounds}, {points} points, {sky} in the sky."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {a}, {b}, {c}
+msgid "The barge wants {a}, {b} and {c} in the larder within 5 days."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a sunny morning."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a breezy morning."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a foggy morning."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a drizzly morning."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a sunny afternoon."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a breezy afternoon."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a foggy afternoon."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a drizzly afternoon."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a sunny evening at dusk."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a breezy evening at dusk."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a foggy evening at dusk."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a drizzly evening at dusk."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a breezy moonlit night."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a foggy moonlit night."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a drizzly moonlit night."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {shore}
+msgid "First found at {shore} on a clear moonlit night."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way}, {way2}
+msgid "Open: {way} and {way2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way}, {way2}, {way3}
+msgid "Open: {way}, {way2} and {way3}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way}, {way2}, {way3}, {way4}
+msgid "Open: {way}, {way2}, {way3} and {way4}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}
+msgid "{wheels_words} wheels, found right, left, right."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}, {decoys}
+msgid "{wheels_words} wheels, found right, left, right, {decoys} false gates a wheel."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}
+msgid "{wheels_words} wheels, found right, left, right, 1 false gate a wheel."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}
+msgid "{wheels_words} wheels, found right, left, right, left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}, {decoys}
+msgid "{wheels_words} wheels, found right, left, right, left, {decoys} false gates a wheel."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}
+msgid "{wheels_words} wheels, found right, left, right, left, 1 false gate a wheel."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}
+msgid "{wheels_words} wheels, found right, left, right, left, right."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}, {decoys}
+msgid "{wheels_words} wheels, found right, left, right, left, right, {decoys} false gates a wheel."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wheels_words}
+msgid "{wheels_words} wheels, found right, left, right, left, right, 1 false gate a wheel."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Left, fast passer."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Left, fast passer: join it or pulse."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Right, fast passer."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Right, fast passer: join it or pulse."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Center, fast passer."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Center, fast passer: join it or pulse."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {clock}, {far_words}
+msgid "The nearest lantern is behind you to the left, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {order}, {clock}, {far_words}
+msgid "Lantern {order} is lit behind you to the left, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {clock}, {far_words}
+msgid "The nearest lantern is behind you to the right, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {order}, {clock}, {far_words}
+msgid "Lantern {order} is lit behind you to the right, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {clock}, {far_words}
+msgid "The nearest lantern is ahead and to your left, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {order}, {clock}, {far_words}
+msgid "Lantern {order} is lit ahead and to your left, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {clock}, {far_words}
+msgid "The nearest lantern is ahead and to your right, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {order}, {clock}, {far_words}
+msgid "Lantern {order} is lit ahead and to your right, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {clock}, {far_words}
+msgid "The nearest lantern is to your left, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {order}, {clock}, {far_words}
+msgid "Lantern {order} is lit to your left, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {clock}, {far_words}
+msgid "The nearest lantern is to your right, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {order}, {clock}, {far_words}
+msgid "Lantern {order} is lit to your right, at {clock} o'clock, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {rest_words}
+msgid "The Kettle on the Hob, {rest_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}, {beats}
+msgid "Next: left, {press_words}, in {beats} beats."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}, {when_words}
+msgid "Next: left, {press_words}, {when_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}, {beats}
+msgid "Next: right, {press_words}, in {beats} beats."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}, {when_words}
+msgid "Next: right, {press_words}, {when_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}
+msgid "Last call: left, {press_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press_words}
+msgid "Last call: right, {press_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick left and flick right sweep the listening point round the sky, flick up and flick down raise and lower it."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "A three-finger tap puts it back."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "A three-finger tap puts them back."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {suit}, {colour}
+msgid "{n} turned up, {m} of {suit}, {colour} on top."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {stars}, {stream}
+msgid "{stars} stars on {stream}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {stream}
+msgid "1 star on {stream}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {star}, {pattern}, {steps_words}
+msgid "{star}, in {pattern}: {steps_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {star}, {pattern}, {steps_words}
+msgid "{star}, next in {pattern}: {steps_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps up"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps down"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step left"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step right"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step up"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step down"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Run total: no score yet."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {total}
+msgid "{n} of {total} made."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {a}, {b}, {c}
+msgid "Series over: game 1, {a}, game 2, {b}, game 3, {c}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {total}
+msgid "Wish Desk, stack {n} of {total}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {total}
+msgid "{n} of {total} tracks unlocked."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Touch and hold to wrap it for the letter."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {note}
+msgid "Set free: 1 firefly, note {note}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {note}
+msgid "Set free: {n} fireflies, note {note}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} tomato"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} tomato, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} squash"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} squash, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} bean"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} bean, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} sunflower"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} sunflower, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} lavender"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} lavender, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} mint"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} mint, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} strawberry"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} strawberry, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} chilli"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} chilli, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} rose"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} rose, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} jasmine"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} jasmine, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {variety}
+msgid "{variety} pumpkin"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {growth_words}
+msgid "{n} pumpkin, {growth_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {k}, {pause_words}
+msgid "{sentence_start} speaks the cats, crumbs and whiskers, twice for the rest, {k} repeats the last line, H points to a safe crumb, and {pause_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {k}, {pause_words}
+msgid "{sentence_start} speaks the cats, crumbs and whiskers, twice for the rest, {k} repeats the last line, two-finger flick right points to a safe crumb, and {pause_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {settler_name}
+msgid "{settler_name} at the gate."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {settler_name}
+msgid "{settler_name} at the cottages."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {settler_name}
+msgid "{settler_name} on the green."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {settler_name}
+msgid "{settler_name} in the fields."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {settler_name}
+msgid "{settler_name} in the yard."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {settler_name}
+msgid "{settler_name} by the river."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {settler_name}
+msgid "{settler_name} in the woods."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {t}, {s}, {rep}, {h}, {rest}
+msgid "Flick up and flick down move along the shelf, flick left and flick right choose a cup. double tap chooses, heats, pours and lifts the leaves. {t} says more about what is in front of you. {s} gives the status, twice for more, {rep} repeats, {h} gives a hint. {rest}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {h}, {t}, {s}, {rep}, {keys_or_touch}
+msgid "Flick left and flick right sweep the listening point round the sky, flick up and flick down raise and lower it. double tap traces the star you rest on. {h} gives a hint, {t} the guide tone. {s} says where you are, twice for more, {rep} repeats. {keys_or_touch}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {t}, {s}, {rep}, {h}
+msgid "Flick up and flick down move along the shelf, flick left and flick right choose a cup. double tap chooses, heats, pours and lifts the leaves. {t} says more about what is in front of you. {s} gives the status, twice for more, {rep} repeats, {h} gives a hint. F1 helps, Escape pauses."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {h}, {t}, {s}, {rep}, {else}
+msgid "Flick left and flick right sweep the listening point round the sky, flick up and flick down raise and lower it. double tap traces the star you rest on. {h} gives a hint, {t} the guide tone. {s} says where you are, twice for more, {rep} repeats. {else}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "BMX"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "e-bike"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The Up arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The Down arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The left bumper"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "US female"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "US male"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "British female"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "British male"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "US child"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} fish"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} grain"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Safe {n} open."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {height_words}, {speed_words}, {n}
+msgid "{height_words}, falling {speed_words}, fuel {n} percent."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {height_words}, {speed_words}, {n}
+msgid "{height_words}, climbing {speed_words}, fuel {n} percent."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {clock}
+msgid "Current, toward {clock} o'clock."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {distance_words}, {clock}
+msgid "The nearest treasure is a treasure chest {distance_words} at {clock} o'clock."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {distance_words}
+msgid "The nearest treasure is a treasure chest {distance_words} straight ahead."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The first page."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The last page."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {far_words}
+msgid "The nearest lantern is straight ahead, {far_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Export album, locked: {n} of {m} heard."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Tap for status, two-finger flick right for the nearest glow, two-finger flick left repeats."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "S for status, H for a hint, F1 for controls."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The Down arrow back-paddles to slow down."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Play as a guest or connect an account on orinks.net to send your runs there, or disconnect it."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Deleted space."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}, {distance_words}
+msgid "the brook {way_words}, about {distance_words}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}, {n}
+msgid "the brook {way_words}, about {n} meters."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {k2}, {k3}, {k4}
+msgid "{sentence_start}, {k2}, {k3} and {k4} walk one step; you face north."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Feet {n}, target {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Press Space on it."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "floor {n}, not yet cleared."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "A flock of {n} robins."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The Left arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The Right arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "orinks.net"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Night {n}, the old church is open."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "The exit is in the north wall, at row {n} of {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "The exit is in the north wall, at column {n} of {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "The exit is in the south wall, at row {n} of {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "The exit is in the south wall, at column {n} of {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "The exit is in the east wall, at row {n} of {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "The exit is in the east wall, at column {n} of {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "The exit is in the west wall, at row {n} of {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "The exit is in the west wall, at column {n} of {m}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Today's sky: one long round, with a far sky."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Daily, Today's sky: one long round, with a far sky."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Today's sky: one long round, with a crowded sky."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Daily, Today's sky: one long round, with a crowded sky."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The cathedral peal: 5 bells from 8, no hints."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Monthly, The cathedral peal: 5 bells from 8, no hints."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}
+msgid "Ride points: {base} for speed."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}
+msgid "{total} ride points: {base} for speed."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {leaves}
+msgid "Ride points: {base} for speed, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {leaves}
+msgid "{total} ride points: {base} for speed, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {tips}
+msgid "Ride points: {base} for speed, {tips} in tips."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {tips}
+msgid "{total} ride points: {base} for speed, {tips} in tips."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {tips}, {leaves}
+msgid "Ride points: {base} for speed, {tips} in tips, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {tips}, {leaves}
+msgid "{total} ride points: {base} for speed, {tips} in tips, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}
+msgid "Ride points: {base} for speed, {air} for airtime."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}
+msgid "{total} ride points: {base} for speed, {air} for airtime."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {leaves}
+msgid "Ride points: {base} for speed, {air} for airtime, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {leaves}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {tips}
+msgid "Ride points: {base} for speed, {air} for airtime, {tips} in tips."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {tips}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {tips} in tips."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {tips}, {leaves}
+msgid "Ride points: {base} for speed, {air} for airtime, {tips} in tips, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {tips}, {leaves}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {tips} in tips, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}
+msgid "Ride points: {base} for speed, 5000 for a clean ride."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}
+msgid "{total} ride points: {base} for speed, 5000 for a clean ride."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {leaves}
+msgid "Ride points: {base} for speed, 5000 for a clean ride, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {leaves}
+msgid "{total} ride points: {base} for speed, 5000 for a clean ride, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {tips}
+msgid "Ride points: {base} for speed, 5000 for a clean ride, {tips} in tips."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {tips}
+msgid "{total} ride points: {base} for speed, 5000 for a clean ride, {tips} in tips."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {tips}, {leaves}
+msgid "Ride points: {base} for speed, 5000 for a clean ride, {tips} in tips, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {tips}, {leaves}
+msgid "{total} ride points: {base} for speed, 5000 for a clean ride, {tips} in tips, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}
+msgid "Ride points: {base} for speed, 5000 for a clean ride, {air} for airtime."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}
+msgid "{total} ride points: {base} for speed, 5000 for a clean ride, {air} for airtime."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {leaves}
+msgid "Ride points: {base} for speed, 5000 for a clean ride, {air} for airtime, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {leaves}
+msgid "{total} ride points: {base} for speed, 5000 for a clean ride, {air} for airtime, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {tips}
+msgid "Ride points: {base} for speed, 5000 for a clean ride, {air} for airtime, {tips} in tips."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {tips}
+msgid "{total} ride points: {base} for speed, 5000 for a clean ride, {air} for airtime, {tips} in tips."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {tips}, {leaves}
+msgid "Ride points: {base} for speed, 5000 for a clean ride, {air} for airtime, {tips} in tips, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {tips}, {leaves}
+msgid "{total} ride points: {base} for speed, 5000 for a clean ride, {air} for airtime, {tips} in tips, {leaves} for leaf piles."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {cost}
+msgid "Ride points: {base} for speed, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {cost}
+msgid "{total} ride points: {base} for speed, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {leaves}, {cost}
+msgid "Ride points: {base} for speed, {leaves} for leaf piles, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {leaves}, {cost}
+msgid "{total} ride points: {base} for speed, {leaves} for leaf piles, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {tips}, {cost}
+msgid "Ride points: {base} for speed, {tips} in tips, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {tips}, {cost}
+msgid "{total} ride points: {base} for speed, {tips} in tips, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {tips}, {leaves}, {cost}
+msgid "Ride points: {base} for speed, {tips} in tips, {leaves} for leaf piles, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {tips}, {leaves}, {cost}
+msgid "{total} ride points: {base} for speed, {tips} in tips, {leaves} for leaf piles, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {cost}
+msgid "Ride points: {base} for speed, {air} for airtime, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {cost}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {leaves}, {cost}
+msgid "Ride points: {base} for speed, {air} for airtime, {leaves} for leaf piles, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {leaves}, {cost}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {leaves} for leaf piles, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {tips}, {cost}
+msgid "Ride points: {base} for speed, {air} for airtime, {tips} in tips, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {tips}, {cost}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {tips} in tips, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {tips}, {leaves}, {cost}
+msgid "Ride points: {base} for speed, {air} for airtime, {tips} in tips, {leaves} for leaf piles, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {tips}, {leaves}, {cost}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {tips} in tips, {leaves} for leaf piles, {cost} lost for 1 crash."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {cost}, {n}
+msgid "Ride points: {base} for speed, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {cost}, {n}
+msgid "{total} ride points: {base} for speed, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {leaves}, {cost}, {n}
+msgid "Ride points: {base} for speed, {leaves} for leaf piles, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {leaves}, {cost}, {n}
+msgid "{total} ride points: {base} for speed, {leaves} for leaf piles, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {tips}, {cost}, {n}
+msgid "Ride points: {base} for speed, {tips} in tips, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {tips}, {cost}, {n}
+msgid "{total} ride points: {base} for speed, {tips} in tips, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {tips}, {leaves}, {cost}, {n}
+msgid "Ride points: {base} for speed, {tips} in tips, {leaves} for leaf piles, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {tips}, {leaves}, {cost}, {n}
+msgid "{total} ride points: {base} for speed, {tips} in tips, {leaves} for leaf piles, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {cost}, {n}
+msgid "Ride points: {base} for speed, {air} for airtime, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {cost}, {n}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {leaves}, {cost}, {n}
+msgid "Ride points: {base} for speed, {air} for airtime, {leaves} for leaf piles, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {leaves}, {cost}, {n}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {leaves} for leaf piles, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {tips}, {cost}, {n}
+msgid "Ride points: {base} for speed, {air} for airtime, {tips} in tips, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {tips}, {cost}, {n}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {tips} in tips, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {base}, {air}, {tips}, {leaves}, {cost}, {n}
+msgid "Ride points: {base} for speed, {air} for airtime, {tips} in tips, {leaves} for leaf piles, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {total}, {base}, {air}, {tips}, {leaves}, {cost}, {n}
+msgid "{total} ride points: {base} for speed, {air} for airtime, {tips} in tips, {leaves} for leaf piles, {cost} lost for {n} crashes."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "gravy on the left burner"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "cranberry sauce on the left burner"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "caramel on the left burner"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "green beans on the right burner"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "potatoes on the right burner"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "hot cider on the right burner"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "maple carrots on the right burner"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "dinner rolls in the oven"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "stuffing in the oven"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "turkey in the oven"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "pumpkin pie in the oven"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "sweet potato casserole in the oven"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "pecan pie in the oven"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "corn cakes on the griddle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Brussels sprouts on the griddle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "apple fritters on the griddle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "skillet cornbread on the griddle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "celery and onions on the cutting board"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "fresh herbs on the cutting board"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "apples on the cutting board"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "whipped cream on the cutting board"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "carved turkey on the cutting board"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Dipper, new in your journal: one long flash, low and golden."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Dipper, new in your journal: one long flash, low and golden. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Twin Spark, new in your journal: two quick flashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Twin Spark, new in your journal: two quick flashes. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Slow Ember, new in your journal: one slow, deep glow."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Slow Ember, new in your journal: one slow, deep glow. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Triple Twinkle, new in your journal: three quick, high flashes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Triple Twinkle, new in your journal: three quick, high flashes. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught an Orchard Lantern, new in your journal: one bright flash with a long dark wait."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught an Orchard Lantern, new in your journal: one bright flash with a long dark wait. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Creek Glimmer, new in your journal: two flashes with a pause between."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Creek Glimmer, new in your journal: two flashes with a pause between. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Hay Flicker, new in your journal: one tiny, quick flash, often."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Hay Flicker, new in your journal: one tiny, quick flash, often. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Blue Ghost, new in your journal: a steady glow that lasts for seconds."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Blue Ghost, new in your journal: a steady glow that lasts for seconds. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Late Ember, new in your journal: one low, slow flash, far apart."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Late Ember, new in your journal: one low, slow flash, far apart. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Caught a Midsummer Chorus, new in your journal: six flashes in a row, all together."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {in_jar}
+msgid "Caught a Midsummer Chorus, new in your journal: six flashes in a row, all together. {in_jar} in the jar."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Far Reef"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {bird_words}, {way_words}, {n}
+msgid "Nearby: {bird_words}; the brook {way_words}, about {n} meters."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {bird_words}, {bird_words1}, {way_words}, {n}
+msgid "Nearby: {bird_words}; {bird_words1}; the brook {way_words}, about {n} meters."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {bird_words}, {bird_words1}, {bird_words2}, {way_words}, {n}
+msgid "Nearby: {bird_words}; {bird_words1}; {bird_words2}; the brook {way_words}, about {n} meters."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {bird_words}, {bird_words1}, {bird_words2}, {bird_words3}, {way_words}, {n}
+msgid "Nearby: {bird_words}; {bird_words1}; {bird_words2}; {bird_words3}; the brook {way_words}, about {n} meters."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {bird_words}, {bird_words1}, {bird_words2}, {bird_words3}, {bird_words4}, {way_words}, {n}
+msgid "Nearby: {bird_words}; {bird_words1}; {bird_words2}; {bird_words3}; {bird_words4}; the brook {way_words}, about {n} meters."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "on the horizon"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "star {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {name}
+msgid "star {n} of {m}, {name}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Connect an orinks.net account, {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Connect an orinks.net account to play online, {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {firework}
+msgid "{firework} in the center."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "January {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "February {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "March {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "July {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "October {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "November {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {total}, {guest}, {taste}, {count}
+msgid "Guest {n} of {total}, {guest} would like something {taste}, {count} coin earned."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {total}, {guest}, {taste}, {count}
+msgid "Guest {n} of {total}, {guest} would like something {taste}, {count} coins earned."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "the hidden wing"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The midnight masquerade, the hidden wing, the midnight masquerade."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick up and flick down move along the shelf, flick left and flick right choose a cup. double tap chooses, heats, pours and lifts the leaves. triple tap says more about what is in front of you. tap gives the status, twice for more, two-finger flick left repeats, two-finger flick right gives a hint."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick left and flick right sweep the listening point round the sky, flick up and flick down raise and lower it. double tap traces the star you rest on. two-finger flick right gives a hint, triple tap the guide tone. tap says where you are, twice for more, two-finger flick left repeats."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick left and flick right sweep the listening point round the sky, flick up and flick down raise and lower it. double tap traces the star you rest on."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "two-finger flick right gives a hint, triple tap the guide tone."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "the left arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "the right arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "the up arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "the down arrow"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Once moving, hold the left arrow or the right arrow to lean."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Ursa Major {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Ursa Major."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Ursa Major begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Ursa Major begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Ursa Major: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Ursa Major: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Cassiopeia {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Cassiopeia."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Cassiopeia begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Cassiopeia begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Cassiopeia: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Cassiopeia: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Ursa Minor {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Ursa Minor."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Ursa Minor begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Ursa Minor begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Ursa Minor: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Ursa Minor: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Cepheus {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Cepheus."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Cepheus begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Cepheus begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Cepheus: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Cepheus: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Draco {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Draco."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Draco begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Draco begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Draco: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Draco: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Orion {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Orion."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Orion begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Orion begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Orion: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Orion: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Taurus {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Taurus."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Taurus begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Taurus begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Taurus: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Taurus: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Gemini {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Gemini."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Gemini begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Gemini begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Gemini: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Gemini: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Canis Major {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Canis Major."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Canis Major begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Canis Major begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Canis Major: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Canis Major: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Perseus {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Perseus."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Perseus begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Perseus begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Perseus: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Perseus: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Leo {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Leo."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Leo begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Leo begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Leo: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Leo: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Bootes {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Bootes."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Bootes begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Bootes begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Bootes: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Bootes: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Virgo {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Virgo."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Virgo begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Virgo begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Virgo: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Virgo: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Cancer {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Cancer."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Cancer begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Cancer begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Cancer: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Cancer: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Lyra {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Lyra."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Lyra begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Lyra begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Lyra: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Lyra: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Cygnus {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Cygnus."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Cygnus begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Cygnus begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Cygnus: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Cygnus: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aquila {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Aquila."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Aquila begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Aquila begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Aquila: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Aquila: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Scorpius {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Scorpius."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Scorpius begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Scorpius begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Scorpius: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Scorpius: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Sagittarius {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Sagittarius."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Sagittarius begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Sagittarius begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Sagittarius: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Sagittarius: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Pegasus {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Pegasus."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Pegasus begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Pegasus begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Pegasus: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Pegasus: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Andromeda {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Andromeda."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Andromeda begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Andromeda begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Andromeda: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Andromeda: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aries {n} of {m}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}
+msgid "{name}, in Aries."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, where Aries begins: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, where Aries begins: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}
+msgid "{name}, in Aries: {steps}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {name}, {steps}, {steps2}
+msgid "{name}, in Aries: {steps}, {steps2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {n}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, frozen for {seconds_words}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for {seconds_words}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for {seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for {seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for {seconds_words}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for {seconds_words}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for {seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for {seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, frozen for {seconds_words}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, frozen for {seconds_words}, 1 crumb left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, frozen for {seconds_words}, 1 crumb left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, frozen for {seconds_words}, 1 crumb left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, frozen for {seconds_words}, 1 crumb left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, frozen for {seconds_words}, {n} crumbs left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, frozen for {seconds_words}, {n} crumbs left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, frozen for {seconds_words}, {n} crumbs left, {treat_words} left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, {seconds_words}, {n}, {treat_words}, {whisker_words}
+msgid "{cat_a}, {cell_words_a}, {cat_b}, {cell_words_b}, {cat_c}, {cell_words_c}, frozen for {seconds_words}, {n} crumbs left, {treat_words} left, {whisker_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "No seeds left."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Steer clear."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Take the first lit."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The second lit."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "All done for today."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Once more."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Double tap again."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Double tap again right on the firm thock to finish the snowball."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Triple tap again heads home."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Touch and hold again heads home."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The X button again heads home."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Not points left."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Wait for the next one."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Lean in with the Up arrow to reach in."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "A tired walker is here."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The far wall."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Silent under the dust."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {player}
+msgid "{player}'s turn."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {score}, {count}
+msgid "Bucket {n} of {m}, score {score}, {count} sent."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {color_words}, {tea}, {m}
+msgid "Steeping {n} seconds, {color_words}, {tea} likes {m} seconds."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} step danced."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} steps danced."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+msgid "Night {n}, {set_words}, {count} of 9 stars."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {set_words}, {count}
+msgid "Set {n}, {set_words}, {count} of 9 stars."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}, {num}
+msgid "Your star journal holds {n} of {m} constellations, {count} of {total} wonders, {num} full moons."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid "Your star journal holds {n} of {m} constellations, {count} of {total} wonders, 1 full moon."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Four wheels, {n} false gates a wheel."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more wood."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more wood and {m} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more wood and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} more stone and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {num}
+msgid "It needs {n} more wood and {m} more stone and {num} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "It needs {n} metal."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "It needs {n} metal and {m} power."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Player {n}'s turn."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Guest {n} of {m}, {count} coins earned."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The safe is lost."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Two lit."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The flute"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The fiddle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The harp"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} move danced."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Bar {n} of {m}, {count} moves danced."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more wood."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more wood."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Next, {building}: It needs {n} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}
+msgid "Nothing needs you. Next, {building}: It needs {n} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more wood and {m} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Nothing needs you. Next, {building}: It needs {n} more wood and {m} more stone."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more wood and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Nothing needs you. Next, {building}: It needs {n} more wood and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Next, {building}: It needs {n} more stone and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}
+msgid "Nothing needs you. Next, {building}: It needs {n} more stone and {m} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+msgid "Next, {building}: It needs {n} more wood and {m} more stone and {num} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {building}, {n}, {m}, {num}
+msgid "Nothing needs you. Next, {building}: It needs {n} more wood and {m} more stone and {num} more coins."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Cheese rind left, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind left, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Cheese rind right, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind right, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Cheese rind up, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind up, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Cheese rind down, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cheese rind down, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Turkey scrap left, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap left, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Turkey scrap right, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap right, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Turkey scrap up, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap up, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Turkey scrap down, 1 step."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey scrap down, {n} steps."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+msgid "A reindeer on the left: {way_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {way_words}
+msgid "A reindeer on the right: {way_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {count}
+msgid "Aim straight ahead, 1 arrow left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Aim straight ahead, 1 arrow left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Aim straight ahead, 1 arrow left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+msgid "Aim straight ahead, 1 arrow left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}
+msgid "Aim straight ahead, {m} arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "Aim straight ahead, {m} arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "Aim straight ahead, {m} arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}, {count}, {total}
+msgid "Aim straight ahead, {m} arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {count}
+msgid "Aim straight ahead, no arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Aim straight ahead, no arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Aim straight ahead, no arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {count}, {total}
+msgid "Aim straight ahead, no arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees left, 1 arrow left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, 1 arrow left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, 1 arrow left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees left, 1 arrow left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Aim {n} degrees left, {m} arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees left, {m} arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees left, {m} arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid "Aim {n} degrees left, {m} arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees left, no arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, no arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees left, no arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees left, no arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees right, 1 arrow left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, 1 arrow left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, 1 arrow left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees right, 1 arrow left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}
+msgid "Aim {n} degrees right, {m} arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees right, {m} arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Aim {n} degrees right, {m} arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}, {count}, {total}
+msgid "Aim {n} degrees right, {m} arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Aim {n} degrees right, no arrows left, {count} hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, no arrows left, 1 heart this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Aim {n} degrees right, no arrows left, no hearts this round."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}, {total}
+msgid "Aim {n} degrees right, no arrows left, {count} of {total} hearts."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} January"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} January"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} January, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} January, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} January, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} January"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} January, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} January, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} January, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} January"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} January, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} January, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} January, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} January"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} January, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} January, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} January, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} January"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} January, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} January, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} January, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} January"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} January, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} January, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} January, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} January"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} January, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} January, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} January, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} February"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} February"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} February, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} February, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} February, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} February"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} February, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} February, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} February, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} February"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} February, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} February, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} February, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} February"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} February, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} February, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} February, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} February"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} February, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} February, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} February, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} February"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} February, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} February, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} February, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} February"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} February, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} February, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} February, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} March"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} March"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} March, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} March, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} March, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} March"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} March, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} March, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} March, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} March"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} March, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} March, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} March, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} March"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} March, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} March, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} March, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} March"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} March, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} March, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} March, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} March"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} March, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} March, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} March, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} March"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} March, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} March, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} March, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} April"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} April"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} April, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} April, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} April, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} April"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} April, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} April, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} April, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} April"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} April, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} April, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} April, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} April"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} April, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} April, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} April, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} April"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} April, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} April, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} April, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} April"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} April, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} April, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} April, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} April"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} April, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} April, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} April, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} May"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} May"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} May, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} May, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} May, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} May"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} May, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} May, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} May, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} May"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} May, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} May, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} May, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} May"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} May, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} May, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} May, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} May"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} May, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} May, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} May, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} May"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} May, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} May, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} May, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} May"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} May, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} May, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} May, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} June"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} June"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} June, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} June, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} June, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} June"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} June, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} June, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} June, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} June"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} June, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} June, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} June, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} June"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} June, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} June, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} June, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} June"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} June, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} June, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} June, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} June"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} June, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} June, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} June, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} June"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} June, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} June, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} June, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} July, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} July, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} July, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} July, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} July, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} July, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} July, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} July, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} July, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} July, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} July, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} July, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} July, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} July, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} July, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} July, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} July, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} July, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} July, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} July, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} July, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} August"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} August"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} August, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} August, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} August, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} August"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} August, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} August, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} August, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} August"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} August, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} August, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} August, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} August"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} August, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} August, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} August, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} August"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} August, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} August, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} August, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} August"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} August, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} August, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} August, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} August"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} August, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} August, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} August, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} September"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} September"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} September, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} September, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} September, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} September"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} September, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} September, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} September, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} September"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} September, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} September, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} September, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} September"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} September, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} September, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} September, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} September"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} September, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} September, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} September, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} September"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} September, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} September, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} September, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} September"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} September, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} September, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} September, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} October"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} October"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} October, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} October, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} October, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} October"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} October, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} October, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} October, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} October"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} October, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} October, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} October, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} October"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} October, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} October, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} October, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} October"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} October, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} October, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} October, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} October"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} October, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} October, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} October, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} October"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} October, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} October, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} October, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} November"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} November"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} November, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} November, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} November, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} November"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} November, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} November, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} November, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} November"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} November, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} November, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} November, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} November"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} November, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} November, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} November, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} November"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} November, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} November, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} November, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} November"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} November, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} November, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} November, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} November"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} November, in {count} days"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} November, tomorrow"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} November, today"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Careful: a mine is {n} meters at {m} o'clock."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Careful: a mine is {n} meters straight ahead."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Careful: a mine is {n} meters behind you."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the {n}th of every month"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the {n}st of every month"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the {n}nd of every month"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the {n}rd of every month"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps north"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step north"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps south"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step south"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps east"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step east"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps west"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step west"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps north and {m} steps east"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps north and 1 step east"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step north and {m} steps east"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step north and 1 step east"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps east and {m} steps north"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps east and 1 step north"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step east and {m} steps north"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step east and 1 step north"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps north and {m} steps west"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps north and 1 step west"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step north and {m} steps west"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step north and 1 step west"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps west and {m} steps north"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps west and 1 step north"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step west and {m} steps north"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step west and 1 step north"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps south and {m} steps east"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps south and 1 step east"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step south and {m} steps east"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step south and 1 step east"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps east and {m} steps south"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps east and 1 step south"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step east and {m} steps south"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step east and 1 step south"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps south and {m} steps west"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps south and 1 step west"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step south and {m} steps west"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step south and 1 step west"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps west and {m} steps south"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps west and 1 step south"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step west and {m} steps south"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step west and 1 step south"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps left, {m} steps up"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps left, {m} steps up."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left, 1 step up"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left, 1 step up."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step left, {m} steps up"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step left, {m} steps up."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step left, 1 step up"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step left, 1 step up."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps left, {m} steps down"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps left, {m} steps down."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left, 1 step down"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left, 1 step down."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step left, {m} steps down"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step left, {m} steps down."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step left, 1 step down"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step left, 1 step down."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps right, {m} steps up"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps right, {m} steps up."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right, 1 step up"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right, 1 step up."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step right, {m} steps up"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step right, {m} steps up."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step right, 1 step up"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step right, 1 step up."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps right, {m} steps down"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps right, {m} steps down."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right, 1 step down"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right, 1 step down."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step right, {m} steps down"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step right, {m} steps down."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step right, 1 step down"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 step right, 1 step down."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}, {n}
+msgid "pearl in lane {pearl}, {n} lanes to your left"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+msgid "pearl in lane {pearl}, 1 lane to your left"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}, {n}
+msgid "pearl in lane {pearl}, {n} lanes to your right"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+msgid "pearl in lane {pearl}, 1 lane to your right"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+msgid "pearl in lane {pearl}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 lane to your left"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} lanes to your left"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 lane to your right"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} lanes to your right"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} minutes left"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} seconds left"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 minute left"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "1 second left"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "with 3 turns"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "in heavy traffic"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Weekly, Rush hour: {length} on the {bike}, in heavy traffic."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Weekly, Rush hour: {length} on the {bike}, in heavy traffic"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Rush hour: {length} on the {bike}, in heavy traffic"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Monthly, Cross-town ride: {length} on the {bike}, with 3 turns."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Monthly, Cross-town ride: {length} on the {bike}, with 3 turns"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Cross-town ride: {length} on the {bike}, with 3 turns"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "red envelope in lane {n} in {b} beats"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "on the pearl, red envelope in lane {n} in {b} beats"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+msgid "Lane {lane} of {lanes}, on the pearl, red envelope in lane {n} in {b} beats."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+msgid "Lane {lane} of {lanes}, on the pearl, red envelope in lane {n} in {b} beats, {more_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "red envelope in lane {n} in 1 beat"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the pearl, red envelope in lane {n} in 1 beat"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+msgid "Lane {lane} of {lanes}, on the pearl, red envelope in lane {n} in 1 beat."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+msgid "Lane {lane} of {lanes}, on the pearl, red envelope in lane {n} in 1 beat, {more_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "firecrackers in lane {n} in {b} beats"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "on the pearl, firecrackers in lane {n} in {b} beats"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+msgid "Lane {lane} of {lanes}, on the pearl, firecrackers in lane {n} in {b} beats."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+msgid "Lane {lane} of {lanes}, on the pearl, firecrackers in lane {n} in {b} beats, {more_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "firecrackers in lane {n} in 1 beat"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the pearl, firecrackers in lane {n} in 1 beat"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+msgid "Lane {lane} of {lanes}, on the pearl, firecrackers in lane {n} in 1 beat."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+msgid "Lane {lane} of {lanes}, on the pearl, firecrackers in lane {n} in 1 beat, {more_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "lantern in lane {n} in {b} beats"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "on the pearl, lantern in lane {n} in {b} beats"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+msgid "Lane {lane} of {lanes}, on the pearl, lantern in lane {n} in {b} beats."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+msgid "Lane {lane} of {lanes}, on the pearl, lantern in lane {n} in {b} beats, {more_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "lantern in lane {n} in 1 beat"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the pearl, lantern in lane {n} in 1 beat"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+msgid "Lane {lane} of {lanes}, on the pearl, lantern in lane {n} in 1 beat."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+msgid "Lane {lane} of {lanes}, on the pearl, lantern in lane {n} in 1 beat, {more_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {b}
+msgid "gong in {b} beats"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "gong in 1 beat"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {b}
+msgid "the pearl moves in {b} beats"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "the pearl moves in 1 beat"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "on the third Sunday of July"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {next_words}
+msgid "Opens on the third Sunday of July, {next_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {next_words}, {what}
+msgid "Opens on the third Sunday of July, {next_words}. {what}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {goal}
+msgid "1 heart of {goal} needed"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {hearts}, {goal}
+msgid "{hearts} hearts of {goal} needed"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {position}, {count}
+msgid "On the pearl. {position} of {count}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {t}, {jar}, {jar2}
+msgid "{t} minutes left, {jar} in the jar of {jar2}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {t}, {jar}, {jar2}, {glow_words}
+msgid "{t} minutes left, {jar} in the jar of {jar2}, nearest glow {glow_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {jar}, {jar2}
+msgid "1 minute left, {jar} in the jar of {jar2}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {jar}, {jar2}, {glow_words}
+msgid "1 minute left, {jar} in the jar of {jar2}, nearest glow {glow_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, whistle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, flute"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, trill"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, piping"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, reed"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, tinkle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, coo"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, hoot"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, drum"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flock call, honk"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flock call, bugle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flock call, whoop"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Games for blind and visually impaired players, on the Hearken engine."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+msgid "{n} meters at {c} o'clock"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} meters straight ahead"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {c}
+msgid "{n} feet at {c} o'clock"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} feet straight ahead"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Cranberry sauce {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Gravy {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Caramel {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Green beans {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Potatoes {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Hot cider {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Dinner rolls {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Stuffing {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Turkey {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Pumpkin pie {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Corn cakes {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Brussels sprouts {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Apple fritters {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Celery and onions {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Fresh herbs {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Apples {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Whipped cream {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sweet potato casserole {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Maple carrots {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Skillet cornbread {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Carved turkey {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Pecan pie {n}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "A two-finger flick down goes back. {sentence_start} repeats the briefing."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {start}
+msgid "New here? {start}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "F1 repeats this."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {places}, {p}
+msgid "Build a row of {places} bells, then {p} rings it. In place is a right bell in its place, misplaced is a right bell in the wrong place."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {year}
+msgid "Every set dance you finish updates your keepsake for {year}. Press Escape here to go back without dancing."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "Flick up to face straight ahead. Flick down to count your arrows. {sentence_start} repeats the last announcement. Letting go before full draw eases the string. Two-finger flick down pauses."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "{sentence_start} faces straight ahead."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {sentence_start2}, {sentence_start3}
+msgid "{sentence_start} faces straight ahead. {sentence_start2} eases the string or counts your arrows. {sentence_start3} repeats the last announcement. Escape pauses."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Keep your head in the pearl's lane on every beat. Catch red envelopes, keep out of firecrackers, and rear up on each gong."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The clock warns you 30 seconds before the light fades."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press}
+msgid "Walk toward a firefly, and {press} while it glows. A firefly that flashes more than once needs every flash of one blink answered."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {press}, {controls}
+msgid "The whole meadow flashes together. A late flash is a straggler: {press} with the chorus to bring it back. {controls}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {CRASH_S}
+msgid "Lost {CRASH_S} seconds. Down for 3 seconds."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {then}
+msgid "{sentence_start} starts cooking.{then}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {average}, {join}
+msgid "Average quality {average}. {join}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {floors_cleared}
+msgid "Floors cleared in all: {floors_cleared}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "No taper, so there is no clock."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {time_words}
+msgid "The taper burns for {time_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "{sentence_start} back-paddles to slow down."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {d}
+msgid "Use {d} to slow down. Paddle to the first lantern's bell."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The next lantern is to your right. Turn until it is straight ahead, and paddle to it."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {list_words}
+msgid "It takes {list_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "{sentence_start} repeats the instructions."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "{sentence_start} does what you chose."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "{sentence_start} launches it."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {my_show}
+msgid "Your saved show: {my_show}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Hear the show, then launch it back."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {sentence_start2}, {sentence_start3}, {pause}
+msgid "Catch items as they reach you, steer clear of stones and ducks, and ride the current for extra points. {sentence_start} checks your combo, and pressing it again gives your score. {sentence_start2} tells you where the current is and what comes next. {sentence_start3} repeats the last line. {pause}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Lapping water means a bank is close on that side. Paddle to one side now."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {stand}, {aim_words}
+msgid "Board {stand}, {aim_words}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {button_prompt}
+msgid "A hollow rattle is the gutter: the ball left the lane. {button_prompt} to swing again."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Each row is a strand of the story. Enter opens its logs. A locked strand says how its first log is recovered."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Logs open in order."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Recovered logs open with Enter. Locked logs need more runs, and each says how it is recovered."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {kills}, {ACE_KILLS}, {modes}
+msgid "Rail gun kills {kills} of {ACE_KILLS} for the Ace gunner license. {modes}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Shield absorbed it. 1 shield left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {left}
+msgid "Shield absorbed it. {left} shields left."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {hull}
+msgid "Dead man's switch. Hull {hull}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "Shift out when it locks or surges. {sentence_start} forces it ahead."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {status}
+msgid "Enter fits it. {status} speaks your skimmer's state."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {sentence_start2}, {sentence_start3}, {k}, {k2}, {keys_or_touch2}
+msgid "{sentence_start} sniffs for the nearest crumbs. {sentence_start2} freezes, so the nearest cat loses you. {sentence_start3} speaks the cats, crumbs and whiskers, twice for the rest, {k} repeats the last line, {k2} points to a safe crumb, and {keys_or_touch2}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {wins}, {nights}, {standings}
+msgid "You won {wins} of {nights} nights. Final totals of the last night: {standings}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "{sentence_start} stays in."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {seeds}, {kinds}
+msgid "Seeds unlocked: {seeds} of {kinds}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {day}, {day_limit}, {name}
+msgid "Day {day} of {day_limit}, {name}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {open}
+msgid "Try again: {open} opens the line."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {best}
+msgid "It keeps its own best score, apart from the night shift.{best}"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {cups_words}
+msgid "{sentence_start} pours each cup. {cups_words} to pour."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {join}
+msgid "It tastes {join}."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Happy New Year."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "A clean scrape and a ring means you landed it."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start2}, {down}
+msgid "{sentence_start2} and {down} set the throttle."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}
+msgid "{sentence_start} names the last creature to call here."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {sentence_start}, {sentence_start2}
+msgid "{sentence_start} names the last creature to call here. {sentence_start2} repeats the last message."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {score}, {stats}
+msgid "Practice score {score}. {stats} Nothing is saved from practice."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Nothing is saved from practice."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {score}, {stats}, {line}, {extra}
+msgid "Score {score}. {stats} {line}{extra}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "The call plays again."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {score}
+msgid "Gift Sort score {score}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {score}
+msgid "Story score {score}."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {score}, {line}
+msgid "Final score {score}. {line}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Enter agrees."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Enter tries again, Escape goes back."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Save the report to a file instead, to send another way?"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "In an empty field, choose a ready line in the Actions rotor."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Try again later."
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Escape stops and goes back."
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {manual}
+msgid "Your game is unchanged. Try again later. {manual}"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick up"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick up with two fingers"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick down"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick down with two fingers"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick left"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick left with two fingers"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick right"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flick right with two fingers"
+msgstr ""
+
+#. A whole line as heard in play.
+#. placeholders: {dish}, {quality}
+msgid "{dish} {quality}, perfect."
+msgstr ""

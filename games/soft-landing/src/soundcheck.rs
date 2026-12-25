@@ -67,7 +67,7 @@ fn tone_row(name: &'static str, speed: f64, meaning: &'static str) -> MenuItem<S
     })
     .select_sound(None)
     .help(sentence_start(
-        meaning.split(": ").nth(1).unwrap_or(meaning),
+        meaning.split_once(": ").map_or(meaning, |(_, m)| m),
     ))
 }
 
@@ -127,7 +127,7 @@ impl Menu for SoundCheck {
                 )
                 .select_sound(None)
                 .help(sentence_start(
-                    meaning.split(": ").nth(1).unwrap_or(meaning),
+                    meaning.split_once(": ").map_or(meaning, |(_, m)| m),
                 )),
             );
         }
