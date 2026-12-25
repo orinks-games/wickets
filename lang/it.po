@@ -19952,7 +19952,7 @@ msgstr "1 corsia alla tua {side}"
 
 #. placeholders: {n}, {side}
 msgid "{n} lanes to your {side}"
-msgstr "{n} corsie alla tua {side}"
+msgstr ""
 
 msgid "on the pearl"
 msgstr "sulla perla"
@@ -19963,7 +19963,7 @@ msgstr "perla nella corsia {pearl}, {relative}"
 
 #. placeholders: {name}, {lane}, {beats_words}
 msgid "{name} in lane {lane} in {beats_words}"
-msgstr "{name} nella corsia {lane} tra {beats_words}"
+msgstr ""
 
 #. placeholders: {lane}, {lanes}
 msgid "Lane {lane} of {lanes}"
@@ -47871,7 +47871,7 @@ msgid "big appetite"
 msgstr "buona forchetta"
 
 msgid "sunny"
-msgstr "solare"
+msgstr "soleggiato"
 
 msgid "grumbler"
 msgstr "brontolone"
@@ -112474,6 +112474,3197 @@ msgstr "Mira {n} gradi a destra, niente frecce, {count} cuori su {total}."
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}
+msgid "{n} January"
+msgstr "{n} gennaio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} January"
+msgstr "lunedì {n} gennaio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} January, in {count} days"
+msgstr "lunedì {n} gennaio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} January, tomorrow"
+msgstr "lunedì {n} gennaio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} January, today"
+msgstr "lunedì {n} gennaio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} January"
+msgstr "martedì {n} gennaio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} January, in {count} days"
+msgstr "martedì {n} gennaio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} January, tomorrow"
+msgstr "martedì {n} gennaio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} January, today"
+msgstr "martedì {n} gennaio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} January"
+msgstr "mercoledì {n} gennaio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} January, in {count} days"
+msgstr "mercoledì {n} gennaio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} January, tomorrow"
+msgstr "mercoledì {n} gennaio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} January, today"
+msgstr "mercoledì {n} gennaio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} January"
+msgstr "giovedì {n} gennaio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} January, in {count} days"
+msgstr "giovedì {n} gennaio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} January, tomorrow"
+msgstr "giovedì {n} gennaio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} January, today"
+msgstr "giovedì {n} gennaio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} January"
+msgstr "venerdì {n} gennaio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} January, in {count} days"
+msgstr "venerdì {n} gennaio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} January, tomorrow"
+msgstr "venerdì {n} gennaio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} January, today"
+msgstr "venerdì {n} gennaio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} January"
+msgstr "sabato {n} gennaio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} January, in {count} days"
+msgstr "sabato {n} gennaio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} January, tomorrow"
+msgstr "sabato {n} gennaio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} January, today"
+msgstr "sabato {n} gennaio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} January"
+msgstr "domenica {n} gennaio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} January, in {count} days"
+msgstr "domenica {n} gennaio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} January, tomorrow"
+msgstr "domenica {n} gennaio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} January, today"
+msgstr "domenica {n} gennaio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} February"
+msgstr "{n} febbraio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} February"
+msgstr "lunedì {n} febbraio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} February, in {count} days"
+msgstr "lunedì {n} febbraio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} February, tomorrow"
+msgstr "lunedì {n} febbraio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} February, today"
+msgstr "lunedì {n} febbraio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} February"
+msgstr "martedì {n} febbraio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} February, in {count} days"
+msgstr "martedì {n} febbraio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} February, tomorrow"
+msgstr "martedì {n} febbraio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} February, today"
+msgstr "martedì {n} febbraio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} February"
+msgstr "mercoledì {n} febbraio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} February, in {count} days"
+msgstr "mercoledì {n} febbraio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} February, tomorrow"
+msgstr "mercoledì {n} febbraio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} February, today"
+msgstr "mercoledì {n} febbraio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} February"
+msgstr "giovedì {n} febbraio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} February, in {count} days"
+msgstr "giovedì {n} febbraio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} February, tomorrow"
+msgstr "giovedì {n} febbraio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} February, today"
+msgstr "giovedì {n} febbraio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} February"
+msgstr "venerdì {n} febbraio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} February, in {count} days"
+msgstr "venerdì {n} febbraio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} February, tomorrow"
+msgstr "venerdì {n} febbraio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} February, today"
+msgstr "venerdì {n} febbraio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} February"
+msgstr "sabato {n} febbraio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} February, in {count} days"
+msgstr "sabato {n} febbraio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} February, tomorrow"
+msgstr "sabato {n} febbraio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} February, today"
+msgstr "sabato {n} febbraio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} February"
+msgstr "domenica {n} febbraio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} February, in {count} days"
+msgstr "domenica {n} febbraio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} February, tomorrow"
+msgstr "domenica {n} febbraio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} February, today"
+msgstr "domenica {n} febbraio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} March"
+msgstr "{n} marzo"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} March"
+msgstr "lunedì {n} marzo"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} March, in {count} days"
+msgstr "lunedì {n} marzo, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} March, tomorrow"
+msgstr "lunedì {n} marzo, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} March, today"
+msgstr "lunedì {n} marzo, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} March"
+msgstr "martedì {n} marzo"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} March, in {count} days"
+msgstr "martedì {n} marzo, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} March, tomorrow"
+msgstr "martedì {n} marzo, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} March, today"
+msgstr "martedì {n} marzo, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} March"
+msgstr "mercoledì {n} marzo"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} March, in {count} days"
+msgstr "mercoledì {n} marzo, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} March, tomorrow"
+msgstr "mercoledì {n} marzo, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} March, today"
+msgstr "mercoledì {n} marzo, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} March"
+msgstr "giovedì {n} marzo"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} March, in {count} days"
+msgstr "giovedì {n} marzo, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} March, tomorrow"
+msgstr "giovedì {n} marzo, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} March, today"
+msgstr "giovedì {n} marzo, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} March"
+msgstr "venerdì {n} marzo"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} March, in {count} days"
+msgstr "venerdì {n} marzo, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} March, tomorrow"
+msgstr "venerdì {n} marzo, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} March, today"
+msgstr "venerdì {n} marzo, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} March"
+msgstr "sabato {n} marzo"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} March, in {count} days"
+msgstr "sabato {n} marzo, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} March, tomorrow"
+msgstr "sabato {n} marzo, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} March, today"
+msgstr "sabato {n} marzo, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} March"
+msgstr "domenica {n} marzo"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} March, in {count} days"
+msgstr "domenica {n} marzo, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} March, tomorrow"
+msgstr "domenica {n} marzo, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} March, today"
+msgstr "domenica {n} marzo, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} April"
+msgstr "{n} aprile"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} April"
+msgstr "lunedì {n} aprile"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} April, in {count} days"
+msgstr "lunedì {n} aprile, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} April, tomorrow"
+msgstr "lunedì {n} aprile, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} April, today"
+msgstr "lunedì {n} aprile, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} April"
+msgstr "martedì {n} aprile"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} April, in {count} days"
+msgstr "martedì {n} aprile, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} April, tomorrow"
+msgstr "martedì {n} aprile, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} April, today"
+msgstr "martedì {n} aprile, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} April"
+msgstr "mercoledì {n} aprile"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} April, in {count} days"
+msgstr "mercoledì {n} aprile, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} April, tomorrow"
+msgstr "mercoledì {n} aprile, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} April, today"
+msgstr "mercoledì {n} aprile, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} April"
+msgstr "giovedì {n} aprile"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} April, in {count} days"
+msgstr "giovedì {n} aprile, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} April, tomorrow"
+msgstr "giovedì {n} aprile, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} April, today"
+msgstr "giovedì {n} aprile, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} April"
+msgstr "venerdì {n} aprile"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} April, in {count} days"
+msgstr "venerdì {n} aprile, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} April, tomorrow"
+msgstr "venerdì {n} aprile, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} April, today"
+msgstr "venerdì {n} aprile, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} April"
+msgstr "sabato {n} aprile"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} April, in {count} days"
+msgstr "sabato {n} aprile, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} April, tomorrow"
+msgstr "sabato {n} aprile, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} April, today"
+msgstr "sabato {n} aprile, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} April"
+msgstr "domenica {n} aprile"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} April, in {count} days"
+msgstr "domenica {n} aprile, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} April, tomorrow"
+msgstr "domenica {n} aprile, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} April, today"
+msgstr "domenica {n} aprile, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} May"
+msgstr "{n} maggio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} May"
+msgstr "lunedì {n} maggio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} May, in {count} days"
+msgstr "lunedì {n} maggio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} May, tomorrow"
+msgstr "lunedì {n} maggio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} May, today"
+msgstr "lunedì {n} maggio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} May"
+msgstr "martedì {n} maggio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} May, in {count} days"
+msgstr "martedì {n} maggio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} May, tomorrow"
+msgstr "martedì {n} maggio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} May, today"
+msgstr "martedì {n} maggio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} May"
+msgstr "mercoledì {n} maggio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} May, in {count} days"
+msgstr "mercoledì {n} maggio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} May, tomorrow"
+msgstr "mercoledì {n} maggio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} May, today"
+msgstr "mercoledì {n} maggio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} May"
+msgstr "giovedì {n} maggio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} May, in {count} days"
+msgstr "giovedì {n} maggio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} May, tomorrow"
+msgstr "giovedì {n} maggio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} May, today"
+msgstr "giovedì {n} maggio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} May"
+msgstr "venerdì {n} maggio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} May, in {count} days"
+msgstr "venerdì {n} maggio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} May, tomorrow"
+msgstr "venerdì {n} maggio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} May, today"
+msgstr "venerdì {n} maggio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} May"
+msgstr "sabato {n} maggio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} May, in {count} days"
+msgstr "sabato {n} maggio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} May, tomorrow"
+msgstr "sabato {n} maggio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} May, today"
+msgstr "sabato {n} maggio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} May"
+msgstr "domenica {n} maggio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} May, in {count} days"
+msgstr "domenica {n} maggio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} May, tomorrow"
+msgstr "domenica {n} maggio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} May, today"
+msgstr "domenica {n} maggio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} June"
+msgstr "{n} giugno"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} June"
+msgstr "lunedì {n} giugno"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} June, in {count} days"
+msgstr "lunedì {n} giugno, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} June, tomorrow"
+msgstr "lunedì {n} giugno, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} June, today"
+msgstr "lunedì {n} giugno, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} June"
+msgstr "martedì {n} giugno"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} June, in {count} days"
+msgstr "martedì {n} giugno, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} June, tomorrow"
+msgstr "martedì {n} giugno, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} June, today"
+msgstr "martedì {n} giugno, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} June"
+msgstr "mercoledì {n} giugno"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} June, in {count} days"
+msgstr "mercoledì {n} giugno, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} June, tomorrow"
+msgstr "mercoledì {n} giugno, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} June, today"
+msgstr "mercoledì {n} giugno, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} June"
+msgstr "giovedì {n} giugno"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} June, in {count} days"
+msgstr "giovedì {n} giugno, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} June, tomorrow"
+msgstr "giovedì {n} giugno, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} June, today"
+msgstr "giovedì {n} giugno, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} June"
+msgstr "venerdì {n} giugno"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} June, in {count} days"
+msgstr "venerdì {n} giugno, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} June, tomorrow"
+msgstr "venerdì {n} giugno, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} June, today"
+msgstr "venerdì {n} giugno, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} June"
+msgstr "sabato {n} giugno"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} June, in {count} days"
+msgstr "sabato {n} giugno, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} June, tomorrow"
+msgstr "sabato {n} giugno, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} June, today"
+msgstr "sabato {n} giugno, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} June"
+msgstr "domenica {n} giugno"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} June, in {count} days"
+msgstr "domenica {n} giugno, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} June, tomorrow"
+msgstr "domenica {n} giugno, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} June, today"
+msgstr "domenica {n} giugno, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} July"
+msgstr "{n} luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} July"
+msgstr "lunedì {n} luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} July, in {count} days"
+msgstr "lunedì {n} luglio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} July, tomorrow"
+msgstr "lunedì {n} luglio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} July, today"
+msgstr "lunedì {n} luglio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} July"
+msgstr "martedì {n} luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} July, in {count} days"
+msgstr "martedì {n} luglio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} July, tomorrow"
+msgstr "martedì {n} luglio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} July, today"
+msgstr "martedì {n} luglio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} July"
+msgstr "mercoledì {n} luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} July, in {count} days"
+msgstr "mercoledì {n} luglio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} July, tomorrow"
+msgstr "mercoledì {n} luglio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} July, today"
+msgstr "mercoledì {n} luglio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} July"
+msgstr "giovedì {n} luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} July, in {count} days"
+msgstr "giovedì {n} luglio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} July, tomorrow"
+msgstr "giovedì {n} luglio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} July, today"
+msgstr "giovedì {n} luglio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} July"
+msgstr "venerdì {n} luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} July, in {count} days"
+msgstr "venerdì {n} luglio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} July, tomorrow"
+msgstr "venerdì {n} luglio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} July, today"
+msgstr "venerdì {n} luglio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} July"
+msgstr "sabato {n} luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} July, in {count} days"
+msgstr "sabato {n} luglio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} July, tomorrow"
+msgstr "sabato {n} luglio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} July, today"
+msgstr "sabato {n} luglio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} July"
+msgstr "domenica {n} luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} July, in {count} days"
+msgstr "domenica {n} luglio, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} July, tomorrow"
+msgstr "domenica {n} luglio, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} July, today"
+msgstr "domenica {n} luglio, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} August"
+msgstr "{n} agosto"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} August"
+msgstr "lunedì {n} agosto"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} August, in {count} days"
+msgstr "lunedì {n} agosto, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} August, tomorrow"
+msgstr "lunedì {n} agosto, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} August, today"
+msgstr "lunedì {n} agosto, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} August"
+msgstr "martedì {n} agosto"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} August, in {count} days"
+msgstr "martedì {n} agosto, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} August, tomorrow"
+msgstr "martedì {n} agosto, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} August, today"
+msgstr "martedì {n} agosto, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} August"
+msgstr "mercoledì {n} agosto"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} August, in {count} days"
+msgstr "mercoledì {n} agosto, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} August, tomorrow"
+msgstr "mercoledì {n} agosto, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} August, today"
+msgstr "mercoledì {n} agosto, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} August"
+msgstr "giovedì {n} agosto"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} August, in {count} days"
+msgstr "giovedì {n} agosto, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} August, tomorrow"
+msgstr "giovedì {n} agosto, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} August, today"
+msgstr "giovedì {n} agosto, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} August"
+msgstr "venerdì {n} agosto"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} August, in {count} days"
+msgstr "venerdì {n} agosto, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} August, tomorrow"
+msgstr "venerdì {n} agosto, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} August, today"
+msgstr "venerdì {n} agosto, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} August"
+msgstr "sabato {n} agosto"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} August, in {count} days"
+msgstr "sabato {n} agosto, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} August, tomorrow"
+msgstr "sabato {n} agosto, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} August, today"
+msgstr "sabato {n} agosto, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} August"
+msgstr "domenica {n} agosto"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} August, in {count} days"
+msgstr "domenica {n} agosto, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} August, tomorrow"
+msgstr "domenica {n} agosto, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} August, today"
+msgstr "domenica {n} agosto, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} September"
+msgstr "{n} settembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} September"
+msgstr "lunedì {n} settembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} September, in {count} days"
+msgstr "lunedì {n} settembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} September, tomorrow"
+msgstr "lunedì {n} settembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} September, today"
+msgstr "lunedì {n} settembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} September"
+msgstr "martedì {n} settembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} September, in {count} days"
+msgstr "martedì {n} settembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} September, tomorrow"
+msgstr "martedì {n} settembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} September, today"
+msgstr "martedì {n} settembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} September"
+msgstr "mercoledì {n} settembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} September, in {count} days"
+msgstr "mercoledì {n} settembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} September, tomorrow"
+msgstr "mercoledì {n} settembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} September, today"
+msgstr "mercoledì {n} settembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} September"
+msgstr "giovedì {n} settembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} September, in {count} days"
+msgstr "giovedì {n} settembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} September, tomorrow"
+msgstr "giovedì {n} settembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} September, today"
+msgstr "giovedì {n} settembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} September"
+msgstr "venerdì {n} settembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} September, in {count} days"
+msgstr "venerdì {n} settembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} September, tomorrow"
+msgstr "venerdì {n} settembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} September, today"
+msgstr "venerdì {n} settembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} September"
+msgstr "sabato {n} settembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} September, in {count} days"
+msgstr "sabato {n} settembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} September, tomorrow"
+msgstr "sabato {n} settembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} September, today"
+msgstr "sabato {n} settembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} September"
+msgstr "domenica {n} settembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} September, in {count} days"
+msgstr "domenica {n} settembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} September, tomorrow"
+msgstr "domenica {n} settembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} September, today"
+msgstr "domenica {n} settembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} October"
+msgstr "{n} ottobre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} October"
+msgstr "lunedì {n} ottobre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} October, in {count} days"
+msgstr "lunedì {n} ottobre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} October, tomorrow"
+msgstr "lunedì {n} ottobre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} October, today"
+msgstr "lunedì {n} ottobre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} October"
+msgstr "martedì {n} ottobre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} October, in {count} days"
+msgstr "martedì {n} ottobre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} October, tomorrow"
+msgstr "martedì {n} ottobre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} October, today"
+msgstr "martedì {n} ottobre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} October"
+msgstr "mercoledì {n} ottobre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} October, in {count} days"
+msgstr "mercoledì {n} ottobre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} October, tomorrow"
+msgstr "mercoledì {n} ottobre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} October, today"
+msgstr "mercoledì {n} ottobre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} October"
+msgstr "giovedì {n} ottobre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} October, in {count} days"
+msgstr "giovedì {n} ottobre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} October, tomorrow"
+msgstr "giovedì {n} ottobre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} October, today"
+msgstr "giovedì {n} ottobre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} October"
+msgstr "venerdì {n} ottobre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} October, in {count} days"
+msgstr "venerdì {n} ottobre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} October, tomorrow"
+msgstr "venerdì {n} ottobre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} October, today"
+msgstr "venerdì {n} ottobre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} October"
+msgstr "sabato {n} ottobre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} October, in {count} days"
+msgstr "sabato {n} ottobre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} October, tomorrow"
+msgstr "sabato {n} ottobre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} October, today"
+msgstr "sabato {n} ottobre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} October"
+msgstr "domenica {n} ottobre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} October, in {count} days"
+msgstr "domenica {n} ottobre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} October, tomorrow"
+msgstr "domenica {n} ottobre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} October, today"
+msgstr "domenica {n} ottobre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} November"
+msgstr "{n} novembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} November"
+msgstr "lunedì {n} novembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Monday {n} November, in {count} days"
+msgstr "lunedì {n} novembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} November, tomorrow"
+msgstr "lunedì {n} novembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Monday {n} November, today"
+msgstr "lunedì {n} novembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} November"
+msgstr "martedì {n} novembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Tuesday {n} November, in {count} days"
+msgstr "martedì {n} novembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} November, tomorrow"
+msgstr "martedì {n} novembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Tuesday {n} November, today"
+msgstr "martedì {n} novembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} November"
+msgstr "mercoledì {n} novembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Wednesday {n} November, in {count} days"
+msgstr "mercoledì {n} novembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} November, tomorrow"
+msgstr "mercoledì {n} novembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Wednesday {n} November, today"
+msgstr "mercoledì {n} novembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} November"
+msgstr "giovedì {n} novembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Thursday {n} November, in {count} days"
+msgstr "giovedì {n} novembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} November, tomorrow"
+msgstr "giovedì {n} novembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Thursday {n} November, today"
+msgstr "giovedì {n} novembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} November"
+msgstr "venerdì {n} novembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Friday {n} November, in {count} days"
+msgstr "venerdì {n} novembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} November, tomorrow"
+msgstr "venerdì {n} novembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Friday {n} November, today"
+msgstr "venerdì {n} novembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} November"
+msgstr "sabato {n} novembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Saturday {n} November, in {count} days"
+msgstr "sabato {n} novembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} November, tomorrow"
+msgstr "sabato {n} novembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Saturday {n} November, today"
+msgstr "sabato {n} novembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} November"
+msgstr "domenica {n} novembre"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+#. A whole line as heard in play.
+#. placeholders: {n}, {count}
+msgid "Sunday {n} November, in {count} days"
+msgstr "domenica {n} novembre, tra {count} giorni"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} November, tomorrow"
+msgstr "domenica {n} novembre, domani"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Sunday {n} November, today"
+msgstr "domenica {n} novembre, oggi"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "Careful: a mine is {n} meters at {m} o'clock."
+msgstr "Attenzione: una mina a {n} metri, a ore {m}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Careful: a mine is {n} meters straight ahead."
+msgstr "Attenzione: una mina a {n} metri, dritto davanti."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "Careful: a mine is {n} meters behind you."
+msgstr "Attenzione: una mina a {n} metri, dietro di te."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the {n}th of every month"
+msgstr "il giorno {n} di ogni mese"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the {n}st of every month"
+msgstr "il giorno {n} di ogni mese"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the {n}nd of every month"
+msgstr "il giorno {n} di ogni mese"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the {n}rd of every month"
+msgstr "il giorno {n} di ogni mese"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps north"
+msgstr "{n} passi a nord"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step north"
+msgstr "1 passo a nord"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps south"
+msgstr "{n} passi a sud"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step south"
+msgstr "1 passo a sud"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps east"
+msgstr "{n} passi a est"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step east"
+msgstr "1 passo a est"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps west"
+msgstr "{n} passi a ovest"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step west"
+msgstr "1 passo a ovest"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps north and {m} steps east"
+msgstr "{n} passi a nord e {m} passi a est"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps north and 1 step east"
+msgstr "{n} passi a nord e 1 passo a est"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step north and {m} steps east"
+msgstr "1 passo a nord e {m} passi a est"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step north and 1 step east"
+msgstr "1 passo a nord e 1 passo a est"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps east and {m} steps north"
+msgstr "{n} passi a est e {m} passi a nord"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps east and 1 step north"
+msgstr "{n} passi a est e 1 passo a nord"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step east and {m} steps north"
+msgstr "1 passo a est e {m} passi a nord"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step east and 1 step north"
+msgstr "1 passo a est e 1 passo a nord"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps north and {m} steps west"
+msgstr "{n} passi a nord e {m} passi a ovest"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps north and 1 step west"
+msgstr "{n} passi a nord e 1 passo a ovest"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step north and {m} steps west"
+msgstr "1 passo a nord e {m} passi a ovest"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step north and 1 step west"
+msgstr "1 passo a nord e 1 passo a ovest"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps west and {m} steps north"
+msgstr "{n} passi a ovest e {m} passi a nord"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps west and 1 step north"
+msgstr "{n} passi a ovest e 1 passo a nord"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step west and {m} steps north"
+msgstr "1 passo a ovest e {m} passi a nord"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step west and 1 step north"
+msgstr "1 passo a ovest e 1 passo a nord"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps south and {m} steps east"
+msgstr "{n} passi a sud e {m} passi a est"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps south and 1 step east"
+msgstr "{n} passi a sud e 1 passo a est"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step south and {m} steps east"
+msgstr "1 passo a sud e {m} passi a est"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step south and 1 step east"
+msgstr "1 passo a sud e 1 passo a est"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps east and {m} steps south"
+msgstr "{n} passi a est e {m} passi a sud"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps east and 1 step south"
+msgstr "{n} passi a est e 1 passo a sud"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step east and {m} steps south"
+msgstr "1 passo a est e {m} passi a sud"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step east and 1 step south"
+msgstr "1 passo a est e 1 passo a sud"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps south and {m} steps west"
+msgstr "{n} passi a sud e {m} passi a ovest"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps south and 1 step west"
+msgstr "{n} passi a sud e 1 passo a ovest"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step south and {m} steps west"
+msgstr "1 passo a sud e {m} passi a ovest"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step south and 1 step west"
+msgstr "1 passo a sud e 1 passo a ovest"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps west and {m} steps south"
+msgstr "{n} passi a ovest e {m} passi a sud"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps west and 1 step south"
+msgstr "{n} passi a ovest e 1 passo a sud"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step west and {m} steps south"
+msgstr "1 passo a ovest e {m} passi a sud"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step west and 1 step south"
+msgstr "1 passo a ovest e 1 passo a sud"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps left, {m} steps up"
+msgstr "{n} passi a sinistra, {m} passi in su"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps left, {m} steps up."
+msgstr "{n} passi a sinistra, {m} passi in su."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left, 1 step up"
+msgstr "{n} passi a sinistra, 1 passo in su"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left, 1 step up."
+msgstr "{n} passi a sinistra, 1 passo in su."
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step left, {m} steps up"
+msgstr "1 passo a sinistra, {m} passi in su"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step left, {m} steps up."
+msgstr "1 passo a sinistra, {m} passi in su."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step left, 1 step up"
+msgstr "1 passo a sinistra, 1 passo in su"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step left, 1 step up."
+msgstr "1 passo a sinistra, 1 passo in su."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps left, {m} steps down"
+msgstr "{n} passi a sinistra, {m} passi in giù"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps left, {m} steps down."
+msgstr "{n} passi a sinistra, {m} passi in giù."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left, 1 step down"
+msgstr "{n} passi a sinistra, 1 passo in giù"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps left, 1 step down."
+msgstr "{n} passi a sinistra, 1 passo in giù."
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step left, {m} steps down"
+msgstr "1 passo a sinistra, {m} passi in giù"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step left, {m} steps down."
+msgstr "1 passo a sinistra, {m} passi in giù."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step left, 1 step down"
+msgstr "1 passo a sinistra, 1 passo in giù"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step left, 1 step down."
+msgstr "1 passo a sinistra, 1 passo in giù."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps right, {m} steps up"
+msgstr "{n} passi a destra, {m} passi in su"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps right, {m} steps up."
+msgstr "{n} passi a destra, {m} passi in su."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right, 1 step up"
+msgstr "{n} passi a destra, 1 passo in su"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right, 1 step up."
+msgstr "{n} passi a destra, 1 passo in su."
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step right, {m} steps up"
+msgstr "1 passo a destra, {m} passi in su"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step right, {m} steps up."
+msgstr "1 passo a destra, {m} passi in su."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step right, 1 step up"
+msgstr "1 passo a destra, 1 passo in su"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step right, 1 step up."
+msgstr "1 passo a destra, 1 passo in su."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps right, {m} steps down"
+msgstr "{n} passi a destra, {m} passi in giù"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+#. A whole line as heard in play.
+#. placeholders: {n}, {m}
+msgid "{n} steps right, {m} steps down."
+msgstr "{n} passi a destra, {m} passi in giù."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right, 1 step down"
+msgstr "{n} passi a destra, 1 passo in giù"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} steps right, 1 step down."
+msgstr "{n} passi a destra, 1 passo in giù."
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step right, {m} steps down"
+msgstr "1 passo a destra, {m} passi in giù"
+
+#. A whole line as heard in play.
+#. placeholders: {m}
+#. A whole line as heard in play.
+#. placeholders: {m}
+msgid "1 step right, {m} steps down."
+msgstr "1 passo a destra, {m} passi in giù."
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step right, 1 step down"
+msgstr "1 passo a destra, 1 passo in giù"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 step right, 1 step down."
+msgstr "1 passo a destra, 1 passo in giù."
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}, {n}
+#. A whole line as heard in play.
+#. placeholders: {pearl}, {n}
+msgid "pearl in lane {pearl}, {n} lanes to your left"
+msgstr "perla nella corsia {pearl}, {n} corsie alla tuasinistra"
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+msgid "pearl in lane {pearl}, 1 lane to your left"
+msgstr "perla nella corsia {pearl}, 1 corsia alla tuasinistra"
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}, {n}
+#. A whole line as heard in play.
+#. placeholders: {pearl}, {n}
+msgid "pearl in lane {pearl}, {n} lanes to your right"
+msgstr "perla nella corsia {pearl}, {n} corsie alla tuadestra"
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+msgid "pearl in lane {pearl}, 1 lane to your right"
+msgstr "perla nella corsia {pearl}, 1 corsia alla tuadestra"
+
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+#. A whole line as heard in play.
+#. placeholders: {pearl}
+msgid "pearl in lane {pearl}"
+msgstr "perla nella corsia {pearl}"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 lane to your left"
+msgstr "1 corsia alla tua sinistra"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} lanes to your left"
+msgstr "{n} corsie alla tua sinistra"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 lane to your right"
+msgstr "1 corsia alla tua destra"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} lanes to your right"
+msgstr "{n} corsie alla tua destra"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} minutes left"
+msgstr "mancano {n} minuti"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "{n} seconds left"
+msgstr "mancano {n} secondi"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 minute left"
+msgstr "manca 1 minuto"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "1 second left"
+msgstr "manca 1 secondo"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "with 3 turns"
+msgstr "con 3 svolte"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "in heavy traffic"
+msgstr "con traffico intenso"
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Weekly, Rush hour: {length} on the {bike}, in heavy traffic."
+msgstr ""
+"Settimanale, L'ora di punta: {length} con la {bike}, con traffico intenso."
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Weekly, Rush hour: {length} on the {bike}, in heavy traffic"
+msgstr ""
+"Settimanale, L'ora di punta: {length} con la {bike}, con traffico intenso"
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Rush hour: {length} on the {bike}, in heavy traffic"
+msgstr "L'ora di punta: {length} con la {bike}, con traffico intenso"
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Monthly, Cross-town ride: {length} on the {bike}, with 3 turns."
+msgstr ""
+"Mensile, La traversata della città: {length} con la {bike}, con 3 svolte."
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Monthly, Cross-town ride: {length} on the {bike}, with 3 turns"
+msgstr ""
+"Mensile, La traversata della città: {length} con la {bike}, con 3 svolte"
+
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+#. A whole line as heard in play.
+#. placeholders: {length}, {bike}
+msgid "Cross-town ride: {length} on the {bike}, with 3 turns"
+msgstr "La traversata della città: {length} con la {bike}, con 3 svolte"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "red envelope in lane {n} in {b} beats"
+msgstr "busta rossa nella corsia {n} tra {b} battiti"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "on the pearl, red envelope in lane {n} in {b} beats"
+msgstr "sulla perla, busta rossa nella corsia {n} tra {b} battiti"
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, red envelope in lane {n} in {b} beats."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, busta rossa nella corsia {n} tra {b} "
+"battiti."
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, red envelope in lane {n} in {b} "
+"beats, {more_words}."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, busta rossa nella corsia {n} tra {b} "
+"battiti, {more_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "red envelope in lane {n} in 1 beat"
+msgstr "busta rossa nella corsia {n} tra 1 battito"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the pearl, red envelope in lane {n} in 1 beat"
+msgstr "sulla perla, busta rossa nella corsia {n} tra 1 battito"
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, red envelope in lane {n} in 1 beat."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, busta rossa nella corsia {n} tra 1 "
+"battito."
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, red envelope in lane {n} in 1 beat, "
+"{more_words}."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, busta rossa nella corsia {n} tra 1 "
+"battito, {more_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "firecrackers in lane {n} in {b} beats"
+msgstr "petardi nella corsia {n} tra {b} battiti"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "on the pearl, firecrackers in lane {n} in {b} beats"
+msgstr "sulla perla, petardi nella corsia {n} tra {b} battiti"
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, firecrackers in lane {n} in {b} beats."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, petardi nella corsia {n} tra {b} "
+"battiti."
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, firecrackers in lane {n} in {b} "
+"beats, {more_words}."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, petardi nella corsia {n} tra {b} "
+"battiti, {more_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "firecrackers in lane {n} in 1 beat"
+msgstr "petardi nella corsia {n} tra 1 battito"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the pearl, firecrackers in lane {n} in 1 beat"
+msgstr "sulla perla, petardi nella corsia {n} tra 1 battito"
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, firecrackers in lane {n} in 1 beat."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, petardi nella corsia {n} tra 1 "
+"battito."
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, firecrackers in lane {n} in 1 beat, "
+"{more_words}."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, petardi nella corsia {n} tra 1 "
+"battito, {more_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "lantern in lane {n} in {b} beats"
+msgstr "lanternino nella corsia {n} tra {b} battiti"
+
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {n}, {b}
+msgid "on the pearl, lantern in lane {n} in {b} beats"
+msgstr "sulla perla, lanternino nella corsia {n} tra {b} battiti"
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, lantern in lane {n} in {b} beats."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, lanternino nella corsia {n} tra {b} "
+"battiti."
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {b}, {more_words}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, lantern in lane {n} in {b} beats, "
+"{more_words}."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, lanternino nella corsia {n} tra {b} "
+"battiti, {more_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "lantern in lane {n} in 1 beat"
+msgstr "lanternino nella corsia {n} tra 1 battito"
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
+msgid "on the pearl, lantern in lane {n} in 1 beat"
+msgstr "sulla perla, lanternino nella corsia {n} tra 1 battito"
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}
+msgid "Lane {lane} of {lanes}, on the pearl, lantern in lane {n} in 1 beat."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, lanternino nella corsia {n} tra 1 "
+"battito."
+
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+#. A whole line as heard in play.
+#. placeholders: {lane}, {lanes}, {n}, {more_words}
+msgid ""
+"Lane {lane} of {lanes}, on the pearl, lantern in lane {n} in 1 beat, "
+"{more_words}."
+msgstr ""
+"Corsia {lane} di {lanes}, sulla perla, lanternino nella corsia {n} tra 1 "
+"battito, {more_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {b}
+#. A whole line as heard in play.
+#. placeholders: {b}
+msgid "gong in {b} beats"
+msgstr "gong tra {b} battiti"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "gong in 1 beat"
+msgstr "gong tra 1 battito"
+
+#. A whole line as heard in play.
+#. placeholders: {b}
+#. A whole line as heard in play.
+#. placeholders: {b}
+msgid "the pearl moves in {b} beats"
+msgstr "la perla si sposta tra {b} battiti"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "the pearl moves in 1 beat"
+msgstr "la perla si sposta tra 1 battito"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "on the third Sunday of July"
+msgstr "la terza domenica di luglio"
+
+#. A whole line as heard in play.
+#. placeholders: {next_words}
+#. A whole line as heard in play.
+#. placeholders: {next_words}
+msgid "Opens on the third Sunday of July, {next_words}."
+msgstr "Si apre la terza domenica di luglio, {next_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {next_words}, {what}
+#. A whole line as heard in play.
+#. placeholders: {next_words}, {what}
+msgid "Opens on the third Sunday of July, {next_words}. {what}"
+msgstr "Si apre la terza domenica di luglio, {next_words}. {what}"
+
+#. A whole line as heard in play.
+#. placeholders: {goal}
+#. A whole line as heard in play.
+#. placeholders: {goal}
+msgid "1 heart of {goal} needed"
+msgstr "1 cuore su {goal} richiesti"
+
+#. A whole line as heard in play.
+#. placeholders: {hearts}, {goal}
+#. A whole line as heard in play.
+#. placeholders: {hearts}, {goal}
+msgid "{hearts} hearts of {goal} needed"
+msgstr "{hearts} cuori su {goal} richiesti"
+
+#. A whole line as heard in play.
+#. placeholders: {position}, {count}
+#. A whole line as heard in play.
+#. placeholders: {position}, {count}
+msgid "On the pearl. {position} of {count}."
+msgstr "Sulla perla. {position} di {count}."
+
+#. A whole line as heard in play.
+#. placeholders: {t}, {jar}, {jar2}
+#. A whole line as heard in play.
+#. placeholders: {t}, {jar}, {jar2}
+msgid "{t} minutes left, {jar} in the jar of {jar2}"
+msgstr "mancano {t} minuti, {jar} nel barattolo da {jar2}"
+
+#. A whole line as heard in play.
+#. placeholders: {t}, {jar}, {jar2}, {glow_words}
+#. A whole line as heard in play.
+#. placeholders: {t}, {jar}, {jar2}, {glow_words}
+msgid ""
+"{t} minutes left, {jar} in the jar of {jar2}, nearest glow {glow_words}."
+msgstr ""
+"mancano {t} minuti, {jar} nel barattolo da {jar2}, luce più vicina "
+"{glow_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {jar}, {jar2}
+#. A whole line as heard in play.
+#. placeholders: {jar}, {jar2}
+msgid "1 minute left, {jar} in the jar of {jar2}"
+msgstr "manca 1 minuto, {jar} nel barattolo da {jar2}"
+
+#. A whole line as heard in play.
+#. placeholders: {jar}, {jar2}, {glow_words}
+#. A whole line as heard in play.
+#. placeholders: {jar}, {jar2}, {glow_words}
+msgid ""
+"1 minute left, {jar} in the jar of {jar2}, nearest glow {glow_words}."
+msgstr ""
+"manca 1 minuto, {jar} nel barattolo da {jar2}, luce più vicina {glow_words}."
+
+#. A whole line as heard in play.
+#. placeholders: {n}
+#. A whole line as heard in play.
+#. placeholders: {n}
 msgid "Cranberry sauce {n}"
 msgstr "Salsa di mirtilli {n}"
 
@@ -145815,14 +149006,8 @@ msgstr "Theo"
 #~ msgid ", in heavy traffic"
 #~ msgstr ", con traffico intenso"
 
-#~ msgid "in heavy traffic"
-#~ msgstr "con traffico intenso"
-
 #~ msgid ", with 3 turns"
 #~ msgstr ", con 3 svolte"
-
-#~ msgid "with 3 turns"
-#~ msgstr "con 3 svolte"
 
 #~ msgid "{path} on the {name}{extra}"
 #~ msgstr "{path} con la {name}{extra}"
