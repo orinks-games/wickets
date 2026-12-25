@@ -11289,7 +11289,7 @@ msgstr "yön {compass}"
 
 #. placeholders: {name}
 msgid "find the {name}"
-msgstr "{name} kuşunu bulun"
+msgstr "bulunacak: {name}"
 
 #. one sentence of a longer line
 msgid "Pick it now."
