@@ -102646,6 +102646,66 @@ msgid ""
 msgstr "残り1分、瓶に{jar2}中{jar}、いちばん近い光は{glow_words}。"
 
 #. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, whistle"
+msgstr "鳥の声、口笛"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, flute"
+msgstr "鳥の声、フルート"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, trill"
+msgstr "鳥の声、トリル"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, piping"
+msgstr "鳥の声、ピーピー"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, reed"
+msgstr "鳥の声、リード"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, tinkle"
+msgstr "鳥の声、チリン"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, coo"
+msgstr "鳥の声、クークー"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, hoot"
+msgstr "鳥の声、ホーホー"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, drum"
+msgstr "鳥の声、ドラム"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, honk"
+msgstr "群れの鳴き声、ガアガア"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, bugle"
+msgstr "群れの鳴き声、ラッパ"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, whoop"
+msgstr "群れの鳴き声、コーコー"
+
+#. A whole line as heard in play.
 #. placeholders: {have}, {of}
 #. A whole line as heard in play.
 #. placeholders: {have}, {of}

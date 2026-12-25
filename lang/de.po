@@ -116208,6 +116208,66 @@ msgstr ""
 "noch 1 Minute, {jar} im Glas für {jar2}, nächstes Leuchten {glow_words}."
 
 #. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, whistle"
+msgstr "Vogelstimme, Pfiff"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, flute"
+msgstr "Vogelstimme, Flöte"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, trill"
+msgstr "Vogelstimme, Triller"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, piping"
+msgstr "Vogelstimme, Pfeifen"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, reed"
+msgstr "Vogelstimme, Rohrblatt"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, tinkle"
+msgstr "Vogelstimme, Klingeln"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, coo"
+msgstr "Vogelstimme, Gurren"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, hoot"
+msgstr "Vogelstimme, Heulen"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, drum"
+msgstr "Vogelstimme, Trommel"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, honk"
+msgstr "Schwarmruf, Schnattern"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, bugle"
+msgstr "Schwarmruf, Horn"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, whoop"
+msgstr "Schwarmruf, Trompetenruf"
+
+#. A whole line as heard in play.
 #. placeholders: {have}, {of}
 #. A whole line as heard in play.
 #. placeholders: {have}, {of}

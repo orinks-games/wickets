@@ -114257,6 +114257,66 @@ msgstr ""
 "zostało: 1 minuta, w słoiku: {jar} z {jar2}, najbliższy blask {glow_words}."
 
 #. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, whistle"
+msgstr "Ptasi głos, gwizd"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, flute"
+msgstr "Ptasi głos, flet"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, trill"
+msgstr "Ptasi głos, trel"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, piping"
+msgstr "Ptasi głos, piszczałka"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, reed"
+msgstr "Ptasi głos, stroik"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, tinkle"
+msgstr "Ptasi głos, dzwonienie"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, coo"
+msgstr "Ptasi głos, gruchanie"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, hoot"
+msgstr "Ptasi głos, pohukiwanie"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, drum"
+msgstr "Ptasi głos, bębnienie"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, honk"
+msgstr "Wołanie klucza, gęganie"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, bugle"
+msgstr "Wołanie klucza, trąbka"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, whoop"
+msgstr "Wołanie klucza, klangor"
+
+#. A whole line as heard in play.
 #. placeholders: {have}, {of}
 #. A whole line as heard in play.
 #. placeholders: {have}, {of}

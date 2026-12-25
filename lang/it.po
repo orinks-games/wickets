@@ -115662,6 +115662,66 @@ msgstr ""
 "manca 1 minuto, {jar} nel barattolo da {jar2}, luce più vicina {glow_words}."
 
 #. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, whistle"
+msgstr "Voce d'uccello, fischio"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, flute"
+msgstr "Voce d'uccello, flauto"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, trill"
+msgstr "Voce d'uccello, trillo"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, piping"
+msgstr "Voce d'uccello, zufolo"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, reed"
+msgstr "Voce d'uccello, ancia"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, tinkle"
+msgstr "Voce d'uccello, tintinnio"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, coo"
+msgstr "Voce d'uccello, tubare"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, hoot"
+msgstr "Voce d'uccello, bubolare"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, drum"
+msgstr "Voce d'uccello, tamburo"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, honk"
+msgstr "Richiamo di stormo, starnazzo"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, bugle"
+msgstr "Richiamo di stormo, squillo"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, whoop"
+msgstr "Richiamo di stormo, grido lungo"
+
+#. A whole line as heard in play.
 #. placeholders: {have}, {of}
 #. A whole line as heard in play.
 #. placeholders: {have}, {of}

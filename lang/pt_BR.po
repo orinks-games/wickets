@@ -114987,6 +114987,66 @@ msgstr ""
 "falta 1 minuto, {jar} no pote de {jar2}, brilho mais perto {glow_words}."
 
 #. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, whistle"
+msgstr "Voz de pássaro, assobio"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, flute"
+msgstr "Voz de pássaro, flauta"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, trill"
+msgstr "Voz de pássaro, trinado"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, piping"
+msgstr "Voz de pássaro, pio"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, reed"
+msgstr "Voz de pássaro, palheta"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, tinkle"
+msgstr "Voz de pássaro, tilintar"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, coo"
+msgstr "Voz de pássaro, arrulho"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, hoot"
+msgstr "Voz de pássaro, pio de coruja"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Bird voice, drum"
+msgstr "Voz de pássaro, tambor"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, honk"
+msgstr "Chamado de bando, grasnado"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, bugle"
+msgstr "Chamado de bando, clarim"
+
+#. A whole line as heard in play.
+#. A whole line as heard in play.
+msgid "Flock call, whoop"
+msgstr "Chamado de bando, grito longo"
+
+#. A whole line as heard in play.
 #. placeholders: {have}, {of}
 #. A whole line as heard in play.
 #. placeholders: {have}, {of}

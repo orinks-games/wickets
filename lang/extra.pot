@@ -6164,6 +6164,54 @@ msgid "1 minute left, {jar} in the jar of {jar2}, nearest glow {glow_words}."
 msgstr ""
 
 #. A whole line as heard in play.
+msgid "Bird voice, whistle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, flute"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, trill"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, piping"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, reed"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, tinkle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, coo"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, hoot"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Bird voice, drum"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flock call, honk"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flock call, bugle"
+msgstr ""
+
+#. A whole line as heard in play.
+msgid "Flock call, whoop"
+msgstr ""
+
+#. A whole line as heard in play.
 #. placeholders: {have}, {of}
 msgid "Modes, {have} of {of}"
 msgstr ""
