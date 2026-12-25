@@ -108864,7 +108864,7 @@ msgstr "Wielka Niedźwiedzica {n} z {m}"
 #. A whole line as heard in play.
 #. placeholders: {name}
 msgid "{name}, in Ursa Major."
-msgstr "{name}, w gwiazdozbiorze Wielka Niedźwiedzica."
+msgstr "{name}, w Wielkiej Niedźwiedzicy."
 
 #. A whole line as heard in play.
 #. placeholders: {name}, {steps}
@@ -108885,14 +108885,14 @@ msgstr "{name}, gdzie zaczyna się Wielka Niedźwiedzica: {steps}, {steps2}."
 #. A whole line as heard in play.
 #. placeholders: {name}, {steps}
 msgid "{name}, in Ursa Major: {steps}."
-msgstr "{name}, w gwiazdozbiorze Wielka Niedźwiedzica: {steps}."
+msgstr "{name}, w Wielkiej Niedźwiedzicy: {steps}."
 
 #. A whole line as heard in play.
 #. placeholders: {name}, {steps}, {steps2}
 #. A whole line as heard in play.
 #. placeholders: {name}, {steps}, {steps2}
 msgid "{name}, in Ursa Major: {steps}, {steps2}."
-msgstr "{name}, w gwiazdozbiorze Wielka Niedźwiedzica: {steps}, {steps2}."
+msgstr "{name}, w Wielkiej Niedźwiedzicy: {steps}, {steps2}."
 
 #. A whole line as heard in play.
 #. placeholders: {n}, {m}
@@ -108948,7 +108948,7 @@ msgstr "Mała Niedźwiedzica {n} z {m}"
 #. A whole line as heard in play.
 #. placeholders: {name}
 msgid "{name}, in Ursa Minor."
-msgstr "{name}, w gwiazdozbiorze Mała Niedźwiedzica."
+msgstr "{name}, w Małej Niedźwiedzicy."
 
 #. A whole line as heard in play.
 #. placeholders: {name}, {steps}
@@ -108969,14 +108969,14 @@ msgstr "{name}, gdzie zaczyna się Mała Niedźwiedzica: {steps}, {steps2}."
 #. A whole line as heard in play.
 #. placeholders: {name}, {steps}
 msgid "{name}, in Ursa Minor: {steps}."
-msgstr "{name}, w gwiazdozbiorze Mała Niedźwiedzica: {steps}."
+msgstr "{name}, w Małej Niedźwiedzicy: {steps}."
 
 #. A whole line as heard in play.
 #. placeholders: {name}, {steps}, {steps2}
 #. A whole line as heard in play.
 #. placeholders: {name}, {steps}, {steps2}
 msgid "{name}, in Ursa Minor: {steps}, {steps2}."
-msgstr "{name}, w gwiazdozbiorze Mała Niedźwiedzica: {steps}, {steps2}."
+msgstr "{name}, w Małej Niedźwiedzicy: {steps}, {steps2}."
 
 #. A whole line as heard in play.
 #. placeholders: {n}, {m}
