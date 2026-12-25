@@ -114987,6 +114987,13 @@ msgstr ""
 "falta 1 minuto, {jar} no pote de {jar2}, brilho mais perto {glow_words}."
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr "Modos, {have} de {of}"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

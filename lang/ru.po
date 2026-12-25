@@ -113913,6 +113913,13 @@ msgstr ""
 "{glow_words}."
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr "Режимы, {have} из {of}"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

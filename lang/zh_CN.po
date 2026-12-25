@@ -101135,6 +101135,13 @@ msgid ""
 msgstr "还剩1分钟，罐子里{jar}只，能装{jar2}只，最近的光点在{glow_words}。"
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr "模式，{have}个，共{of}个"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

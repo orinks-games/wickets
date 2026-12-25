@@ -115662,6 +115662,13 @@ msgstr ""
 "manca 1 minuto, {jar} nel barattolo da {jar2}, luce più vicina {glow_words}."
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr "Modalità, {have} di {of}"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

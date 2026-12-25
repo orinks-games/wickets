@@ -112382,6 +112382,13 @@ msgstr ""
 "còn 1 phút, {jar} trong hũ chứa {jar2}, ánh sáng gần nhất {glow_words}."
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr "Chế độ, {have} trên {of}"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

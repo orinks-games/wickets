@@ -123441,6 +123441,14 @@ msgid ""
 msgstr ""
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#: lang/extra.pot
+msgid "Modes, {have} of {of}"
+msgstr ""
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

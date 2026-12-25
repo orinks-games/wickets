@@ -113441,6 +113441,13 @@ msgstr ""
 "1 dakika kaldı, kavanozda {jar}, toplam {jar2}, en yakın ışıma {glow_words}."
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr "Modlar, {have}, toplam {of}"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

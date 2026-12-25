@@ -102646,6 +102646,13 @@ msgid ""
 msgstr "残り1分、瓶に{jar2}中{jar}、いちばん近い光は{glow_words}。"
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr "モード、{of}中{have}"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}

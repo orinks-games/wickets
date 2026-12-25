@@ -6164,6 +6164,11 @@ msgid "1 minute left, {jar} in the jar of {jar2}, nearest glow {glow_words}."
 msgstr ""
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr ""
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 msgid "Cranberry sauce {n}"
 msgstr ""

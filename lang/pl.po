@@ -114257,6 +114257,13 @@ msgstr ""
 "zostało: 1 minuta, w słoiku: {jar} z {jar2}, najbliższy blask {glow_words}."
 
 #. A whole line as heard in play.
+#. placeholders: {have}, {of}
+#. A whole line as heard in play.
+#. placeholders: {have}, {of}
+msgid "Modes, {have} of {of}"
+msgstr "Tryby, {have} z {of}"
+
+#. A whole line as heard in play.
 #. placeholders: {n}
 #. A whole line as heard in play.
 #. placeholders: {n}
