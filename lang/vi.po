@@ -91254,6 +91254,16 @@ msgstr ""
 msgid "Stop playing online on this computer"
 msgstr "Ngừng chơi trực tuyến trên máy tính này"
 
+msgid "Disconnect this computer"
+msgstr ""
+
+msgid "Repeat the code"
+msgstr ""
+
+#. placeholders: {site}
+msgid "Asking {site} for a code."
+msgstr "Đang xin mã từ {site}."
+
 #. placeholders: {label}, {at}, {n}
 msgid "{label}, {at} of {n}"
 msgstr "{label}, {at} trên {n}"
@@ -91263,27 +91273,16 @@ msgid "{name} port {port}"
 msgstr "{name} cổng {port}"
 
 #. placeholders: {site}
-msgid ""
-"{site} is busy. Wait a minute, then Enter asks again. Escape goes back."
-msgstr "{site} đang bận. Chờ một phút, rồi Enter hỏi lại. Escape quay lại."
-
-msgid "The code expired. Enter asks for a new one, Escape goes back."
-msgstr "Mã đã hết hạn. Enter xin mã mới, Escape quay lại."
-
-#. placeholders: {spoken}
-msgid "{spoken} Enter tries again, Escape goes back."
-msgstr "{spoken} Enter thử lại, Escape quay lại."
-
-#. placeholders: {spell_code}, {place}
-msgid ""
-"Code {spell_code}. {place} is open in your browser. Enter repeats the code."
+msgid "{site} is busy. Wait a minute."
 msgstr ""
-"Mã {spell_code}. {place} đang mở trong trình duyệt. Enter nhắc lại mã."
 
-#. placeholders: {spell_code}, {place}
-msgid ""
-"Code {spell_code}. Go to {place} and enter it. Enter repeats the code."
-msgstr "Mã {spell_code}. Vào {place} và nhập mã. Enter nhắc lại mã."
+#. placeholders: {code}, {place}
+msgid "Code {code}. {place} is open in your browser."
+msgstr ""
+
+#. placeholders: {code}, {place}
+msgid "Code {code}. Go to {place} and enter it."
+msgstr ""
 
 msgid "a guest"
 msgstr "một khách"
@@ -91292,21 +91291,13 @@ msgstr "một khách"
 msgid "Playing as guest {name}. {choice_line}"
 msgstr "Đang chơi với tư cách khách {name}. {choice_line}"
 
-#. placeholders: {site}, {name}
-msgid ""
-"Connected to {site} as {name}. Enter disconnects this computer, Escape "
-"keeps it."
+#. placeholders: {site}, {name}, {choice_line}
+msgid "Connected to {site} as {name}. {choice_line}"
 msgstr ""
-"Đã kết nối với {site} với tên {name}. Enter ngắt kết nối máy tính này, "
-"Escape giữ kết nối."
 
 #. placeholders: {choice_line}
 msgid "Not playing online. {choice_line}"
 msgstr "Không chơi trực tuyến. {choice_line}"
-
-#. placeholders: {site}
-msgid "Asking {site} for a code."
-msgstr "Đang xin mã từ {site}."
 
 #. placeholders: {name}
 msgid "Playing as guest {name}."
@@ -91356,10 +91347,9 @@ msgstr "Đã kết nối với tên {name}."
 
 #. placeholders: {site}
 msgid ""
-"Enter disconnects this computer from {site}. Escape goes back and stays "
-"connected."
+"Disconnect this computer to stop using your {site} account here. Up and "
+"Down choose, Enter picks, Escape goes back and stays connected."
 msgstr ""
-"Enter ngắt kết nối máy tính này khỏi {site}. Escape quay lại và giữ kết nối."
 
 #. placeholders: {site}
 msgid ""
@@ -91374,10 +91364,8 @@ msgstr ""
 #. placeholders: {site}
 msgid ""
 "Sign in on {site}, open its page for connecting a game, and enter the code. "
-"Enter repeats the code, Escape stops connecting."
+"Up and Down choose, Enter picks, Escape stops connecting."
 msgstr ""
-"Đăng nhập trên {site}, mở trang kết nối trò chơi, rồi nhập mã. Enter nhắc "
-"lại mã, Escape ngừng kết nối."
 
 #. placeholders: {input_name}, {action}
 msgid "{input_name} is used for {action}."
@@ -93979,6 +93967,45 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ""
+#~ "{site} is busy. Wait a minute, then Enter asks again. Escape goes back."
+#~ msgstr "{site} đang bận. Chờ một phút, rồi Enter hỏi lại. Escape quay lại."
+
+#~ msgid "The code expired. Enter asks for a new one, Escape goes back."
+#~ msgstr "Mã đã hết hạn. Enter xin mã mới, Escape quay lại."
+
+#~ msgid "{spoken} Enter tries again, Escape goes back."
+#~ msgstr "{spoken} Enter thử lại, Escape quay lại."
+
+#~ msgid ""
+#~ "Code {spell_code}. {place} is open in your browser. Enter repeats the code."
+#~ msgstr ""
+#~ "Mã {spell_code}. {place} đang mở trong trình duyệt. Enter nhắc lại mã."
+
+#~ msgid ""
+#~ "Code {spell_code}. Go to {place} and enter it. Enter repeats the code."
+#~ msgstr "Mã {spell_code}. Vào {place} và nhập mã. Enter nhắc lại mã."
+
+#~ msgid ""
+#~ "Connected to {site} as {name}. Enter disconnects this computer, Escape "
+#~ "keeps it."
+#~ msgstr ""
+#~ "Đã kết nối với {site} với tên {name}. Enter ngắt kết nối máy tính này, "
+#~ "Escape giữ kết nối."
+
+#~ msgid ""
+#~ "Enter disconnects this computer from {site}. Escape goes back and stays "
+#~ "connected."
+#~ msgstr ""
+#~ "Enter ngắt kết nối máy tính này khỏi {site}. Escape quay lại và giữ kết nối."
+
+#~ msgid ""
+#~ "Sign in on {site}, open its page for connecting a game, and enter the code. "
+#~ "Enter repeats the code, Escape stops connecting."
+#~ msgstr ""
+#~ "Đăng nhập trên {site}, mở trang kết nối trò chơi, rồi nhập mã. Enter nhắc "
+#~ "lại mã, Escape ngừng kết nối."
 
 #~ msgid "Find Sencha, then press {p} to put it in the pot."
 #~ msgstr "Tìm Sencha, rồi nhấn {p} để cho vào ấm."
