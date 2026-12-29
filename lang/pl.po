@@ -91890,6 +91890,16 @@ msgstr ""
 msgid "Stop playing online on this computer"
 msgstr "Przestań grać online na tym komputerze"
 
+msgid "Disconnect this computer"
+msgstr ""
+
+msgid "Repeat the code"
+msgstr ""
+
+#. placeholders: {site}
+msgid "Asking {site} for a code."
+msgstr "Proszę {site} o kod."
+
 #. placeholders: {label}, {at}, {n}
 msgid "{label}, {at} of {n}"
 msgstr "{label}, {at} z {n}"
@@ -91899,29 +91909,16 @@ msgid "{name} port {port}"
 msgstr "{name}, port {port}"
 
 #. placeholders: {site}
-msgid ""
-"{site} is busy. Wait a minute, then Enter asks again. Escape goes back."
+msgid "{site} is busy. Wait a minute."
 msgstr ""
-"{site} jest zajęty. Poczekaj minutę, potem Enter zapyta ponownie. Escape "
-"wraca."
 
-msgid "The code expired. Enter asks for a new one, Escape goes back."
-msgstr "Kod wygasł. Enter prosi o nowy, Escape wraca."
-
-#. placeholders: {spoken}
-msgid "{spoken} Enter tries again, Escape goes back."
-msgstr "{spoken} Enter próbuje ponownie, Escape wraca."
-
-#. placeholders: {spell_code}, {place}
-msgid ""
-"Code {spell_code}. {place} is open in your browser. Enter repeats the code."
+#. placeholders: {code}, {place}
+msgid "Code {code}. {place} is open in your browser."
 msgstr ""
-"Kod {spell_code}. {place} jest otwarte w przeglądarce. Enter powtarza kod."
 
-#. placeholders: {spell_code}, {place}
-msgid ""
-"Code {spell_code}. Go to {place} and enter it. Enter repeats the code."
-msgstr "Kod {spell_code}. Wejdź na {place} i go wpisz. Enter powtarza kod."
+#. placeholders: {code}, {place}
+msgid "Code {code}. Go to {place} and enter it."
+msgstr ""
 
 msgid "a guest"
 msgstr "gość"
@@ -91930,21 +91927,13 @@ msgstr "gość"
 msgid "Playing as guest {name}. {choice_line}"
 msgstr "Grasz jako gość {name}. {choice_line}"
 
-#. placeholders: {site}, {name}
-msgid ""
-"Connected to {site} as {name}. Enter disconnects this computer, Escape "
-"keeps it."
+#. placeholders: {site}, {name}, {choice_line}
+msgid "Connected to {site} as {name}. {choice_line}"
 msgstr ""
-"Połączono z {site} jako {name}. Enter odłącza ten komputer, Escape zostawia "
-"połączenie."
 
 #. placeholders: {choice_line}
 msgid "Not playing online. {choice_line}"
 msgstr "Nie grasz online. {choice_line}"
-
-#. placeholders: {site}
-msgid "Asking {site} for a code."
-msgstr "Proszę {site} o kod."
 
 #. placeholders: {name}
 msgid "Playing as guest {name}."
@@ -91994,10 +91983,9 @@ msgstr "Połączono jako {name}."
 
 #. placeholders: {site}
 msgid ""
-"Enter disconnects this computer from {site}. Escape goes back and stays "
-"connected."
+"Disconnect this computer to stop using your {site} account here. Up and "
+"Down choose, Enter picks, Escape goes back and stays connected."
 msgstr ""
-"Enter odłącza ten komputer od {site}. Escape wraca i zostawia połączenie."
 
 #. placeholders: {site}
 msgid ""
@@ -92012,10 +92000,8 @@ msgstr ""
 #. placeholders: {site}
 msgid ""
 "Sign in on {site}, open its page for connecting a game, and enter the code. "
-"Enter repeats the code, Escape stops connecting."
+"Up and Down choose, Enter picks, Escape stops connecting."
 msgstr ""
-"Zaloguj się na {site}, otwórz stronę łączenia gry i wpisz kod. Enter "
-"powtarza kod, Escape przerywa łączenie."
 
 #. placeholders: {input_name}, {action}
 msgid "{input_name} is used for {action}."
@@ -94630,6 +94616,47 @@ msgstr "Wicket"
 #. a name: keep it as it is
 msgid "Theo"
 msgstr "Theo"
+
+#~ msgid ""
+#~ "{site} is busy. Wait a minute, then Enter asks again. Escape goes back."
+#~ msgstr ""
+#~ "{site} jest zajęty. Poczekaj minutę, potem Enter zapyta ponownie. Escape "
+#~ "wraca."
+
+#~ msgid "The code expired. Enter asks for a new one, Escape goes back."
+#~ msgstr "Kod wygasł. Enter prosi o nowy, Escape wraca."
+
+#~ msgid "{spoken} Enter tries again, Escape goes back."
+#~ msgstr "{spoken} Enter próbuje ponownie, Escape wraca."
+
+#~ msgid ""
+#~ "Code {spell_code}. {place} is open in your browser. Enter repeats the code."
+#~ msgstr ""
+#~ "Kod {spell_code}. {place} jest otwarte w przeglądarce. Enter powtarza kod."
+
+#~ msgid ""
+#~ "Code {spell_code}. Go to {place} and enter it. Enter repeats the code."
+#~ msgstr "Kod {spell_code}. Wejdź na {place} i go wpisz. Enter powtarza kod."
+
+#~ msgid ""
+#~ "Connected to {site} as {name}. Enter disconnects this computer, Escape "
+#~ "keeps it."
+#~ msgstr ""
+#~ "Połączono z {site} jako {name}. Enter odłącza ten komputer, Escape zostawia "
+#~ "połączenie."
+
+#~ msgid ""
+#~ "Enter disconnects this computer from {site}. Escape goes back and stays "
+#~ "connected."
+#~ msgstr ""
+#~ "Enter odłącza ten komputer od {site}. Escape wraca i zostawia połączenie."
+
+#~ msgid ""
+#~ "Sign in on {site}, open its page for connecting a game, and enter the code. "
+#~ "Enter repeats the code, Escape stops connecting."
+#~ msgstr ""
+#~ "Zaloguj się na {site}, otwórz stronę łączenia gry i wpisz kod. Enter "
+#~ "powtarza kod, Escape przerywa łączenie."
 
 #~ msgid "Find Sencha, then press {p} to put it in the pot."
 #~ msgstr "Znajdź Senchę, potem naciśnij {p}, by wsypać ją do dzbanka."

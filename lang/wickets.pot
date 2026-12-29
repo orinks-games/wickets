@@ -1306,7 +1306,7 @@ msgstr ""
 msgid "Play again"
 msgstr ""
 
-#: crates/parlor-core/src/menus/labels.rs
+#: crates/parlor-core/src/menus/labels.rs hearken/crates/hearken-app/src/screens/online.rs
 msgid "Try again"
 msgstr ""
 
@@ -109920,6 +109920,19 @@ msgstr ""
 msgid "Stop playing online on this computer"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/screens/online.rs
+msgid "Disconnect this computer"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/online.rs
+msgid "Repeat the code"
+msgstr ""
+
+#. placeholders: {site}
+#: hearken/crates/hearken-app/src/screens/online.rs
+msgid "Asking {site} for a code."
+msgstr ""
+
 #. placeholders: {label}, {at}, {n}
 #: hearken/crates/hearken-app/src/screens/online.rs
 msgid "{label}, {at} of {n}"
@@ -109932,29 +109945,17 @@ msgstr ""
 
 #. placeholders: {site}
 #: hearken/crates/hearken-app/src/screens/online.rs
-msgid ""
-"{site} is busy. Wait a minute, then Enter asks again. Escape goes back."
+msgid "{site} is busy. Wait a minute."
 msgstr ""
 
+#. placeholders: {code}, {place}
 #: hearken/crates/hearken-app/src/screens/online.rs
-msgid "The code expired. Enter asks for a new one, Escape goes back."
+msgid "Code {code}. {place} is open in your browser."
 msgstr ""
 
-#. placeholders: {spoken}
+#. placeholders: {code}, {place}
 #: hearken/crates/hearken-app/src/screens/online.rs
-msgid "{spoken} Enter tries again, Escape goes back."
-msgstr ""
-
-#. placeholders: {spell_code}, {place}
-#: hearken/crates/hearken-app/src/screens/online.rs
-msgid ""
-"Code {spell_code}. {place} is open in your browser. Enter repeats the code."
-msgstr ""
-
-#. placeholders: {spell_code}, {place}
-#: hearken/crates/hearken-app/src/screens/online.rs
-msgid ""
-"Code {spell_code}. Go to {place} and enter it. Enter repeats the code."
+msgid "Code {code}. Go to {place} and enter it."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/online.rs
@@ -109966,21 +109967,14 @@ msgstr ""
 msgid "Playing as guest {name}. {choice_line}"
 msgstr ""
 
-#. placeholders: {site}, {name}
+#. placeholders: {site}, {name}, {choice_line}
 #: hearken/crates/hearken-app/src/screens/online.rs
-msgid ""
-"Connected to {site} as {name}. Enter disconnects this computer, Escape "
-"keeps it."
+msgid "Connected to {site} as {name}. {choice_line}"
 msgstr ""
 
 #. placeholders: {choice_line}
 #: hearken/crates/hearken-app/src/screens/online.rs
 msgid "Not playing online. {choice_line}"
-msgstr ""
-
-#. placeholders: {site}
-#: hearken/crates/hearken-app/src/screens/online.rs
-msgid "Asking {site} for a code."
 msgstr ""
 
 #. placeholders: {name}
@@ -110044,8 +110038,8 @@ msgstr ""
 #. placeholders: {site}
 #: hearken/crates/hearken-app/src/screens/online.rs
 msgid ""
-"Enter disconnects this computer from {site}. Escape goes back and stays "
-"connected."
+"Disconnect this computer to stop using your {site} account here. Up and "
+"Down choose, Enter picks, Escape goes back and stays connected."
 msgstr ""
 
 #. placeholders: {site}
@@ -110060,7 +110054,7 @@ msgstr ""
 #: hearken/crates/hearken-app/src/screens/online.rs
 msgid ""
 "Sign in on {site}, open its page for connecting a game, and enter the code. "
-"Enter repeats the code, Escape stops connecting."
+"Up and Down choose, Enter picks, Escape stops connecting."
 msgstr ""
 
 #. placeholders: {input_name}, {action}
