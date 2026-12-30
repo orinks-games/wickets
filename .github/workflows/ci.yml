@@ -105,7 +105,9 @@ jobs:
           if [ -z "$(find target/debug -maxdepth 1 -name SDL2.dll -print -quit 2>/dev/null)" ]; then
             cargo clean -p hearken-app
           fi
-      - uses: taiki-e/install-action@nextest
+      - uses: taiki-e/install-action@b3d649289db282fb5cba0b1d9b6407de2aa43a04 # nextest
+        with:
+          tool: nextest
       - run: cargo nextest run --workspace --locked --no-fail-fast
 
   # The leak test. The public tree must not name anything in the private
@@ -132,6 +134,9 @@ jobs:
       SDL_AUDIODRIVER: dummy
     steps:
       - uses: actions/checkout@v7
+      - uses: taiki-e/install-action@b3d649289db282fb5cba0b1d9b6407de2aa43a04 # nextest
+        with:
+          tool: nextest
       # A change made in both repositories uses the same branch name in
       # each. Use the overlay's copy of this branch when there is one,
       # otherwise its main.
@@ -163,7 +168,6 @@ jobs:
           token: ${{ secrets.HEARKEN_TOKEN }}
           cache-key: test
           save: "false"
-      - uses: taiki-e/install-action@nextest
       - name: Full build and tests (output kept private)
         env:
           WICKETS_MODE: full
