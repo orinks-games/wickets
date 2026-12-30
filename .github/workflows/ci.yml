@@ -152,10 +152,12 @@ jobs:
           ref="main"
           if [ -n "$CANDIDATE_REF" ] && [ "$CANDIDATE_REF" != "main" ]; then
             key="$(mktemp "$RUNNER_TEMP/overlay-key.XXXXXX")"
-            trap 'rm -f "$key"' EXIT
-            chmod 600 "$key"
+            known_hosts="$(mktemp "$RUNNER_TEMP/github-known-hosts.XXXXXX")"
+            trap 'rm -f "$key" "$known_hosts"' EXIT
+            chmod 600 "$key" "$known_hosts"
             printf '%s\n' "$DEPLOY_KEY" > "$key"
-            if GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" \
+            printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+            if GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null" \
               git ls-remote --exit-code --heads -- git@github.com:orinks-games/wickets-secrets.git "refs/heads/$CANDIDATE_REF" >/dev/null 2>&1; then
               ref="$CANDIDATE_REF"
             fi
