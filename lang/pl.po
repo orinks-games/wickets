@@ -91056,6 +91056,12 @@ msgstr ""
 msgid "controller"
 msgstr "kontroler"
 
+msgid "main"
+msgstr ""
+
+msgid "commentary"
+msgstr ""
+
 #. placeholders: {title}
 msgid ""
 "{title} is available. To install it, choose Check for updates in Settings."
@@ -91344,17 +91350,23 @@ msgstr ""
 msgid "ok"
 msgstr "ok"
 
-msgid "name"
-msgstr "name"
-
 msgid "your account"
 msgstr "twoje konto"
 
 msgid "token"
 msgstr ""
 
+msgid "name"
+msgstr "name"
+
 msgid "interval"
 msgstr "interval"
+
+msgid "wss"
+msgstr ""
+
+msgid "ws"
+msgstr ""
 
 msgid "A chooses"
 msgstr ""
@@ -91894,6 +91906,12 @@ msgid "Disconnect this computer"
 msgstr ""
 
 msgid "Repeat the code"
+msgstr ""
+
+#. placeholders: {name}, {site}
+msgid ""
+"{name} needs a connected account. Enter connects to {site}. After signing "
+"in, choose {name} again. Escape goes back."
 msgstr ""
 
 #. placeholders: {site}
@@ -92925,6 +92943,15 @@ msgid ""
 msgstr ""
 "Czy gra proponuje wysłanie zgłoszenia, gdy ostatnio nieoczekiwanie się "
 "zamknęła. Enter, Left lub Right to zmienia."
+
+#. placeholders: {voice_volume}
+msgid "Voice chat volume: {voice_volume} percent"
+msgstr ""
+
+msgid ""
+"Left and Right adjust other players' voices. Enter restores 80 percent. "
+"This does not turn on the microphone."
+msgstr ""
 
 msgid ""
 "Type, then press Enter. Left and Right review what you have typed, Home and "
@@ -94033,6 +94060,66 @@ msgstr ""
 msgid "phase"
 msgstr ""
 
+msgid "Invalid live world address."
+msgstr ""
+
+msgid "Invalid sign-in token."
+msgstr ""
+
+msgid "Sign in again to join."
+msgstr ""
+
+msgid "This account joined from another connection."
+msgstr ""
+
+msgid "The live world is busy or full."
+msgstr ""
+
+msgid "No active live session."
+msgstr ""
+
+msgid "Choose a channel before transmitting."
+msgstr ""
+
+msgid "Waiting for the channel change."
+msgstr ""
+
+msgid "Too many pending live messages."
+msgstr ""
+
+msgid "Invalid live command."
+msgstr ""
+
+msgid "Live message exceeds the size limit."
+msgstr ""
+
+msgid "Invalid live server message."
+msgstr ""
+
+msgid "The live server timed out."
+msgstr ""
+
+msgid "Live connection lost."
+msgstr ""
+
+msgid "The connection worker stopped."
+msgstr ""
+
+msgid "hearken-live"
+msgstr ""
+
+msgid "tune-rejected"
+msgstr ""
+
+msgid "direct-ended"
+msgstr ""
+
+msgid "invalid voice packet"
+msgstr ""
+
+msgid "localhost"
+msgstr ""
+
 msgid "everyone"
 msgstr ""
 
@@ -94140,9 +94227,6 @@ msgstr ""
 msgid "no output format: {err}"
 msgstr ""
 
-msgid "main"
-msgstr ""
-
 msgid "Genny"
 msgstr ""
 
@@ -94162,6 +94246,9 @@ msgid "pitch"
 msgstr ""
 
 msgid "volume"
+msgstr ""
+
+msgid "speech-pan-output"
 msgstr ""
 
 msgid "speech"
