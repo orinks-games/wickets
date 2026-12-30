@@ -30,6 +30,15 @@ runs:
       if: runner.os == 'Linux'
     - uses: ./.github/actions/windows-deps
       if: runner.os == 'Windows'
+    - if: runner.os == 'Windows'
+      shell: pwsh
+      run: |
+        try {
+          Add-MpPreference -ExclusionPath "${{ github.workspace }}", "$env:USERPROFILE\.cargo", "$env:USERPROFILE\.rustup" -ErrorAction Stop
+          Write-Host "Defender exclusions added for the workspace, cargo and rustup."
+        } catch {
+          Write-Host "Could not add Defender exclusions ($_); building without them."
+        }
     - shell: bash
       run: rustup show
     # Keeps the compiled dependencies (including the C builds, SDL and
