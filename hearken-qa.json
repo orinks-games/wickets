@@ -1,0 +1,25 @@
+{
+  "cargo_args": ["build", "-p", "wickets", "--features", "agent-server"],
+  "env": {
+    "WICKETS_MODE": "stub"
+  },
+  "require_audio": true,
+  "min_rms": 0.0005,
+  "min_seconds": 0.25,
+  "min_spoken": 1,
+  "min_channels": 2,
+  "require_spoken_per_screen": true,
+  "screen_names": {
+    "trees": ["crates/wickets/src", "games"],
+    "prefix_trees": ["games"],
+    "shared_names": ["results", "pages"]
+  },
+  "steps": [
+    { "type": "wait", "seconds": 0.5 },
+    { "type": "assert_screen", "non_empty": true },
+    { "type": "assert_spoken", "non_empty": true },
+    { "type": "press", "key": "down", "settle": 0.4 },
+    { "type": "assert_spoken", "non_empty": true },
+    { "type": "quit" }
+  ]
+}
