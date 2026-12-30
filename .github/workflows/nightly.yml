@@ -52,72 +52,25 @@ jobs:
             core.setOutput('build', build ? 'true' : 'false');
 
   build:
-    name: build (${{ matrix.name }})
+    name: build
     needs: gate
     if: needs.gate.outputs.build == 'true'
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          # The same images as the Release workflow, so its cache fits.
-          - name: windows-x64
-            os: windows-2025
-          - name: linux-x64
-            os: ubuntu-24.04
-          - name: macos-arm64
-            os: macos-15
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 60
-    # Nightlies are stub-only: their artifacts are downloadable, so they
-    # never carry the private overlay.
-    env:
-      WICKETS_MODE: stub
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/rust-setup
-        with:
-          token: ${{ secrets.HEARKEN_TOKEN }}
-          cache-key: release
-      - uses: orinks-games/hearken/.github/actions/setup-hearken-cli@fcb1a376fefa34f32e03b194c33f9b9b9e2d7035
-      - name: Rebuild SDL2.dll if the cache left it out
-        if: runner.os == 'Windows'
-        shell: bash
-        run: |
-          if [ -z "$(find target/release -maxdepth 1 -name SDL2.dll -print -quit)" ]; then
-            cargo clean --release -p hearken-app
-          fi
-      # Same packaging as a hand run of the release workflow, on the alpha
-      # channel; the package stays a short-lived run artifact.
-      - name: Package
-        id: package
-        shell: bash
-        env:
-          HEARKEN_SEAL_SECRET: ${{ secrets.HEARKEN_SEAL_SECRET }}
-          HEARKEN_UPDATE_SECRET: ${{ secrets.HEARKEN_UPDATE_SECRET }}
-        run: |
-          rm -rf dist
-          hearken release --channel=alpha
-          file=
-          for f in dist/wickets-*.zip dist/wickets-*.tar.gz; do
-            [ -e "$f" ] && file=$f
-          done
-          if [ -z "$file" ]; then
-            echo "::error::hearken release left no package in dist/."
-            exit 1
-          fi
-          echo "file=$file" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-artifact@v7
-        if: runner.os != 'macOS'
-        with:
-          name: nightly-${{ matrix.name }}
-          path: ${{ steps.package.outputs.file }}
-          compression-level: 0
-          retention-days: 3
-      # Drop the token from the git config once the package is built.
-      - name: Forget the Hearken token
-        if: always() && runner.os == 'Linux'
-        shell: bash
-        run: git config --global --remove-section url."https://x-access-token:${{ secrets.HEARKEN_TOKEN }}@github.com/orinks-games/hearken" 2>/dev/null || true
+    uses: orinks-games/hearken/.github/workflows/release-desktop.yml@652ea167c8ace0c3821d8214572ed9d249ca1e16
+    with:
+      hearken-rev: 652ea167c8ace0c3821d8214572ed9d249ca1e16
+      artifact-prefix: nightly
+      release-args: "--channel=alpha"
+      extra-env: "WICKETS_MODE=stub"
+      cache-key: release
+      save-cache: true
+      upload-artifacts: true
+      upload-macos-artifact: false
+      artifact-retention-days: 3
+      publish-release: false
+      timeout-minutes: 60
+    secrets:
+      HEARKEN_SEAL_SECRET: ${{ secrets.HEARKEN_SEAL_SECRET }}
+      HEARKEN_UPDATE_SECRET: ${{ secrets.HEARKEN_UPDATE_SECRET }}
 
   # The public tree must not name anything in the private overlay. Runs in
   # this trusted scheduled job only (never on pull requests), and prints
