@@ -8,6 +8,7 @@ mod lesson_sweep;
 mod menu_sounds;
 mod menus;
 mod seasonal_discovery;
+mod speech_contracts;
 mod today;
 mod touch;
 mod visuals;

@@ -111875,6 +111875,22 @@ msgstr ""
 msgid "test pad"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/testing.rs
+msgid "contract silence main probe"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/testing.rs
+msgid "contract silence event probe"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/testing.rs
+msgid "contract main routing probe"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/testing.rs
+msgid "contract event routing probe"
+msgstr ""
+
 #: hearken/crates/hearken-app/src/text.rs
 msgid "colon"
 msgstr ""
