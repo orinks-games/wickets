@@ -78,7 +78,7 @@ jobs:
         with:
           token: ${{ secrets.HEARKEN_TOKEN }}
           cache-key: release
-      - uses: ./.github/actions/hearken-cli
+      - uses: orinks-games/hearken/.github/actions/setup-hearken-cli@fcb1a376fefa34f32e03b194c33f9b9b9e2d7035
       - name: Rebuild SDL2.dll if the cache left it out
         if: runner.os == 'Windows'
         shell: bash
