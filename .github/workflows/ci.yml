@@ -105,7 +105,8 @@ jobs:
           if [ -z "$(find target/debug -maxdepth 1 -name SDL2.dll -print -quit 2>/dev/null)" ]; then
             cargo clean -p hearken-app
           fi
-      - run: cargo test --workspace --locked
+      - uses: taiki-e/install-action@nextest
+      - run: cargo nextest run --workspace --locked --no-fail-fast
 
   # The leak test. The public tree must not name anything in the private
   # overlay (holiday surprises, private games, story), and the public copies
@@ -162,13 +163,14 @@ jobs:
           token: ${{ secrets.HEARKEN_TOKEN }}
           cache-key: test
           save: "false"
+      - uses: taiki-e/install-action@nextest
       - name: Full build and tests (output kept private)
         env:
           WICKETS_MODE: full
         run: |
           python3 tools/overlay.py
           log="$RUNNER_TEMP/full.log"
-          if cargo test --workspace --locked >"$log" 2>&1; then
+          if cargo nextest run --workspace --locked --no-fail-fast >"$log" 2>&1; then
             echo "The full build and its tests passed."
           else
             echo "::error::The full build or its tests failed. The output stays private: run the tests in wickets-secrets' CI or locally."
