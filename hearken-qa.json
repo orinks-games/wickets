@@ -1,11 +1,32 @@
 {
   "binary": "target/debug/wickets",
+  "cargo_args": ["build", "-p", "wickets", "--locked", "--features", "agent-server"],
+  "env": {
+    "HEARKEN_AUDIO_BACKEND": "offline",
+    "WICKETS_MODE": "stub",
+    "SDL_VIDEODRIVER": "dummy",
+    "SDL_AUDIODRIVER": "dummy",
+    "HEARKEN_TEST_NO_SPEECH": "1"
+  },
   "require_audio": true,
   "min_rms": 0.0005,
-  "min_seconds": 0.25,
-  "min_spoken": 1,
+  "min_seconds": 1.0,
+  "min_spoken": 2,
   "min_channels": 2,
+  "max_peak": 0.99,
+  "max_clipped_samples": 0,
+  "silence_key": "f2",
+  "check_silence_key": true,
   "require_spoken_per_screen": true,
+  "windows": [
+    {
+      "label": "lobby-and-game",
+      "start_seconds": 0.0,
+      "end_seconds": 2.0,
+      "min_rms": 0.0005,
+      "max_peak": 0.99
+    }
+  ],
   "screen_names": {
     "trees": ["crates/wickets/src", "games"],
     "prefix_trees": ["games"],
@@ -15,8 +36,14 @@
     { "action": "wait", "seconds": 0.5 },
     { "action": "assert_screen", "non_empty": true },
     { "action": "assert_spoken", "non_empty": true },
-    { "action": "press", "key": "down", "settle": 0.4 },
+    { "action": "press", "key": "down", "settle": 0.3 },
     { "action": "assert_spoken", "non_empty": true },
+    { "action": "press", "key": "enter", "settle": 0.6 },
+    { "action": "assert_screen", "non_empty": true },
+    { "action": "assert_spoken", "non_empty": true },
+    { "action": "wait", "seconds": 0.5 },
+    { "action": "press", "key": "f2", "settle": 0.1 },
+    { "action": "assert_silenced" },
     { "action": "quit" }
   ]
 }

@@ -56,7 +56,6 @@ jobs:
       - run: python3 tools/render_sounds.py --check
       - run: python3 tools/check_test_targets.py
       - run: python3 tools/check_text.py
-      - run: python3 tools/check_screen_names.py
       - run: python3 -m unittest discover -s tools
 
   # Clippy runs once, on Linux: the Windows and Mac time goes to the tests.
@@ -149,6 +148,17 @@ jobs:
           ' "$SHARD" | tr -d '\r')
             cargo nextest run "${pkgs[@]}" --locked --no-fail-fast
           fi
+      - name: Install hearken-cli
+        if: runner.os == 'Linux'
+        uses: orinks-games/hearken/.github/actions/setup-hearken-cli@6dd872c124ca99177f6e12385e46c6f1a1bcc8e8
+        with:
+          rev: 6dd872c124ca99177f6e12385e46c6f1a1bcc8e8
+      - name: Screen names and offline audio QA smoke (stub)
+        if: runner.os == 'Linux'
+        run: |
+          hearken qa screen-names .
+          cargo build -p wickets --locked --features agent-server
+          hearken qa smoke . --binary=target/debug/wickets
 
   # The leak test. The public tree must not name anything in the private
   # overlay (holiday surprises, private games, story), and the public copies
