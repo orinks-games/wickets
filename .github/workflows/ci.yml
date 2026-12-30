@@ -39,6 +39,9 @@ env:
   # Prism took 5 to 15 seconds for each of the ~47 test programs; without
   # it a link takes well under a second. Release builds keep LTO.
   CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_RUSTFLAGS: "-C link-arg=-fno-lto -C link-arg=-fuse-ld=mold"
+  # Windows test links use lld-link (preinstalled on windows-2025) instead of
+  # MSVC's link.exe to link the ~53 test binaries faster.
+  CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUSTFLAGS: "-C linker=lld-link"
 
 jobs:
   # Seconds-long checks that need no build.
@@ -78,12 +81,22 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: windows-x64
+          - name: windows-x64 (crates)
             os: windows-2025
+            shard: crates
+            save: "true"
+          - name: windows-x64 (games)
+            os: windows-2025
+            shard: games
+            save: "false"
           - name: linux-x64
             os: ubuntu-24.04
+            shard: all
+            save: "true"
           - name: macos-arm64
             os: macos-15
+            shard: all
+            save: "true"
     runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     env:
@@ -95,6 +108,7 @@ jobs:
         with:
           token: ${{ secrets.HEARKEN_TOKEN }}
           cache-key: test
+          save: ${{ matrix.save }}
       # hearken-app's build script copies Hearken's SDL2.dll into
       # target/debug. A restored cache can skip the script and leave the
       # DLL out, and the tests then fail to start (STATUS_DLL_NOT_FOUND).
@@ -108,7 +122,33 @@ jobs:
       - uses: taiki-e/install-action@b3d649289db282fb5cba0b1d9b6407de2aa43a04 # nextest
         with:
           tool: nextest
-      - run: cargo nextest run --workspace --locked --no-fail-fast
+      - name: Run tests (${{ matrix.shard }})
+        shell: bash
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          if [ "$SHARD" = "all" ]; then
+            cargo nextest run --workspace --locked --no-fail-fast
+          else
+            PY="$(command -v python3 || command -v python)"
+            mapfile -t pkgs < <("$PY" -c '
+          import json, os, subprocess, sys
+          meta = json.loads(subprocess.check_output(["cargo", "metadata", "--no-deps", "--format-version", "1"]))
+          root = os.path.normpath(meta["workspace_root"])
+          crates, rest = [], []
+          for p in sorted(meta["packages"], key=lambda x: x["name"]):
+              rel = os.path.relpath(p["manifest_path"], root).replace("\\", "/")
+              if rel.startswith(("games/", "extras/")):
+                  rest.append(p["name"])
+              else:
+                  crates.append(p["name"])
+          picked = crates if sys.argv[1] == "crates" else rest
+          for name in picked:
+              print("-p")
+              print(name)
+          ' "$SHARD" | tr -d '\r')
+            cargo nextest run "${pkgs[@]}" --locked --no-fail-fast
+          fi
 
   # The leak test. The public tree must not name anything in the private
   # overlay (holiday surprises, private games, story), and the public copies
@@ -125,8 +165,12 @@ jobs:
   #   by a fork's pull request. It only restores the Linux test job's cache
   #   from main, which holds public dependencies and nothing of the overlay.
   private:
-    name: leak test and full build
+    name: leak test and full build (${{ matrix.shard }})
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [crates, games-1, games-2]
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
@@ -138,27 +182,38 @@ jobs:
         with:
           tool: nextest
       # A change made in both repositories uses the same branch name in
-      # each. Use the overlay's copy of this branch when there is one,
-      # otherwise its main.
-      - name: Check out the private overlay's matching branch
-        id: branch
-        continue-on-error: true
+      # each. Resolve the overlay ref in one ls-remote call so pull requests
+      # without a matching overlay branch do not spend ~35s in checkout retries.
+      - name: Resolve private overlay ref
+        id: overlay-ref
+        env:
+          DEPLOY_KEY: ${{ secrets.WICKETS_SECRETS_DEPLOY_KEY }}
+          CANDIDATE_REF: ${{ github.head_ref || github.ref_name }}
+        run: |
+          ref="main"
+          if [ -n "$CANDIDATE_REF" ] && [ "$CANDIDATE_REF" != "main" ]; then
+            key="$(mktemp "$RUNNER_TEMP/overlay-key.XXXXXX")"
+            known_hosts="$(mktemp "$RUNNER_TEMP/github-known-hosts.XXXXXX")"
+            trap 'rm -f "$key" "$known_hosts"' EXIT
+            chmod 600 "$key" "$known_hosts"
+            printf '%s\n' "$DEPLOY_KEY" > "$key"
+            printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+            if GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null" \
+              git ls-remote --exit-code --heads -- git@github.com:orinks-games/wickets-secrets.git "refs/heads/$CANDIDATE_REF" >/dev/null 2>&1; then
+              ref="$CANDIDATE_REF"
+            fi
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      - name: Check out the private overlay
         uses: actions/checkout@v7
         with:
           repository: orinks-games/wickets-secrets
-          ref: ${{ github.head_ref || github.ref_name }}
-          path: secrets
-          ssh-key: ${{ secrets.WICKETS_SECRETS_DEPLOY_KEY }}
-          persist-credentials: false
-      - name: Check out the private overlay's main
-        if: steps.branch.outcome != 'success'
-        uses: actions/checkout@v7
-        with:
-          repository: orinks-games/wickets-secrets
+          ref: ${{ steps.overlay-ref.outputs.ref }}
           path: secrets
           ssh-key: ${{ secrets.WICKETS_SECRETS_DEPLOY_KEY }}
           persist-credentials: false
       - name: Check the public tree for private content
+        if: matrix.shard == 'crates'
         run: |
           test -f secrets/WICKETS_SECRETS
           python3 tools/check_spoilers.py --require
@@ -171,10 +226,34 @@ jobs:
       - name: Full build and tests (output kept private)
         env:
           WICKETS_MODE: full
+          SHARD: ${{ matrix.shard }}
         run: |
+          test -f secrets/WICKETS_SECRETS
           python3 tools/overlay.py
+          mapfile -t pkgs < <(python3 -c '
+          import json, os, subprocess, sys
+          meta = json.loads(subprocess.check_output(["cargo", "metadata", "--no-deps", "--format-version", "1"]))
+          root = os.path.normpath(meta["workspace_root"])
+          crates, rest = [], []
+          for p in sorted(meta["packages"], key=lambda x: x["name"]):
+              rel = os.path.relpath(p["manifest_path"], root).replace("\\", "/")
+              if rel.startswith(("games/", "extras/")):
+                  rest.append(p["name"])
+              else:
+                  crates.append(p["name"])
+          shard = sys.argv[1]
+          if shard == "crates":
+              picked = crates
+          elif shard == "games-1":
+              picked = [n for i, n in enumerate(rest) if i % 2 == 0]
+          else:
+              picked = [n for i, n in enumerate(rest) if i % 2 == 1]
+          for name in picked:
+              print("-p")
+              print(name)
+          ' "$SHARD")
           log="$RUNNER_TEMP/full.log"
-          if cargo nextest run --workspace --locked --no-fail-fast >"$log" 2>&1; then
+          if cargo nextest run "${pkgs[@]}" --locked --no-fail-fast >"$log" 2>&1; then
             echo "The full build and its tests passed."
           else
             echo "::error::The full build or its tests failed. The output stays private: run the tests in wickets-secrets' CI or locally."
