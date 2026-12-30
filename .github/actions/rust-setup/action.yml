@@ -26,9 +26,9 @@ runs:
     - uses: ./.github/actions/hearken-access
       with:
         token: ${{ inputs.token }}
-    - uses: ./.github/actions/linux-deps
+    - uses: orinks-games/hearken/.github/actions/linux-deps@fcb1a376fefa34f32e03b194c33f9b9b9e2d7035
       if: runner.os == 'Linux'
-    - uses: ./.github/actions/windows-deps
+    - uses: orinks-games/hearken/.github/actions/windows-deps@fcb1a376fefa34f32e03b194c33f9b9b9e2d7035
       if: runner.os == 'Windows'
     - if: runner.os == 'Windows'
       shell: pwsh
