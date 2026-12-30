@@ -20,13 +20,18 @@ runs:
         $ver = (Get-Content "$vs\VC\Auxiliary\Build\Microsoft.VCToolsVersion.default.txt").Trim()
         "vs=$vs" >> $env:GITHUB_OUTPUT
         "ver=$ver" >> $env:GITHUB_OUTPUT
-        "atl=$vs\VC\Tools\MSVC\$ver\atlmfc" >> $env:GITHUB_OUTPUT
+        $atl = "$vs\VC\Tools\MSVC\$ver\atlmfc"
+        "atl=$atl" >> $env:GITHUB_OUTPUT
+        $hasAtl = if (Test-Path "$atl\include\atlbase.h") { "true" } else { "false" }
+        "has-atl=$hasAtl" >> $env:GITHUB_OUTPUT
     - uses: actions/cache/restore@v4
+      if: steps.msvc.outputs.has-atl != 'true'
       id: atl-cache
       with:
         path: ${{ runner.temp }}/atlmfc
         key: vs-atlmfc-${{ runner.os }}-${{ steps.msvc.outputs.ver }}
     - name: Add ATL to Visual Studio
+      if: steps.msvc.outputs.has-atl != 'true'
       shell: pwsh
       env:
         VS: ${{ steps.msvc.outputs.vs }}
@@ -44,7 +49,7 @@ runs:
         if (-not (Test-Path "$env:ATL\include\atlbase.h")) { throw "atlbase.h still missing" }
         if (-not (Test-Path "$env:CACHED\include\atlbase.h")) { Copy-Item "$env:ATL" "$env:CACHED" -Recurse -Force }
     - uses: actions/cache/save@v4
-      if: steps.atl-cache.outputs.cache-hit != 'true'
+      if: steps.msvc.outputs.has-atl != 'true' && steps.atl-cache.outputs.cache-hit != 'true'
       with:
         path: ${{ runner.temp }}/atlmfc
         key: vs-atlmfc-${{ runner.os }}-${{ steps.msvc.outputs.ver }}

@@ -39,6 +39,9 @@ env:
   # Prism took 5 to 15 seconds for each of the ~47 test programs; without
   # it a link takes well under a second. Release builds keep LTO.
   CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_RUSTFLAGS: "-C link-arg=-fno-lto -C link-arg=-fuse-ld=mold"
+  # Windows test links use lld-link (preinstalled on windows-2025) instead of
+  # MSVC's link.exe to link the ~53 test binaries faster.
+  CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUSTFLAGS: "-C linker=lld-link"
 
 jobs:
   # Seconds-long checks that need no build.
@@ -138,23 +141,31 @@ jobs:
         with:
           tool: nextest
       # A change made in both repositories uses the same branch name in
-      # each. Use the overlay's copy of this branch when there is one,
-      # otherwise its main.
-      - name: Check out the private overlay's matching branch
-        id: branch
-        continue-on-error: true
+      # each. Resolve the overlay ref in one ls-remote call so pull requests
+      # without a matching overlay branch do not spend ~35s in checkout retries.
+      - name: Resolve private overlay ref
+        id: overlay-ref
+        env:
+          DEPLOY_KEY: ${{ secrets.WICKETS_SECRETS_DEPLOY_KEY }}
+          CANDIDATE_REF: ${{ github.head_ref || github.ref_name }}
+        run: |
+          ref="main"
+          if [ -n "$CANDIDATE_REF" ] && [ "$CANDIDATE_REF" != "main" ]; then
+            key="$(mktemp "$RUNNER_TEMP/overlay-key.XXXXXX")"
+            trap 'rm -f "$key"' EXIT
+            chmod 600 "$key"
+            printf '%s\n' "$DEPLOY_KEY" > "$key"
+            if GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" \
+              git ls-remote --exit-code --heads -- git@github.com:orinks-games/wickets-secrets.git "refs/heads/$CANDIDATE_REF" >/dev/null 2>&1; then
+              ref="$CANDIDATE_REF"
+            fi
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      - name: Check out the private overlay
         uses: actions/checkout@v7
         with:
           repository: orinks-games/wickets-secrets
-          ref: ${{ github.head_ref || github.ref_name }}
-          path: secrets
-          ssh-key: ${{ secrets.WICKETS_SECRETS_DEPLOY_KEY }}
-          persist-credentials: false
-      - name: Check out the private overlay's main
-        if: steps.branch.outcome != 'success'
-        uses: actions/checkout@v7
-        with:
-          repository: orinks-games/wickets-secrets
+          ref: ${{ steps.overlay-ref.outputs.ref }}
           path: secrets
           ssh-key: ${{ secrets.WICKETS_SECRETS_DEPLOY_KEY }}
           persist-credentials: false
