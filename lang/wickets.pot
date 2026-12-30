@@ -30,7 +30,7 @@ msgstr ""
 msgid "secondary"
 msgstr ""
 
-#: crates/parlor-core/src/actions.rs hearken/crates/hearken-app/src/online.rs
+#: crates/parlor-core/src/actions.rs hearken/crates/hearken-app/src/online/activation.rs
 msgid "status"
 msgstr ""
 
@@ -396,7 +396,7 @@ msgstr ""
 msgid "skipping"
 msgstr ""
 
-#: crates/parlor-core/src/briefing.rs games/basket-run/src/run.rs games/little-rapids/src/run.rs games/midnight-lanes/src/play.rs hearken/crates/hearken-app/src/online.rs
+#: crates/parlor-core/src/briefing.rs games/basket-run/src/run.rs games/little-rapids/src/run.rs games/midnight-lanes/src/play.rs hearken/crates/hearken-app/src/online/activation.rs
 msgid "ready"
 msgstr ""
 
@@ -2376,7 +2376,7 @@ msgstr ""
 msgid "lesson"
 msgstr ""
 
-#: crates/parlor-core/src/story.rs hearken/crates/hearken-speech/src/capture.rs
+#: crates/parlor-core/src/story.rs hearken/crates/hearken-app/src/ctx.rs
 msgid "event"
 msgstr ""
 
@@ -108879,6 +108879,14 @@ msgstr ""
 msgid "controller"
 msgstr ""
 
+#: hearken/crates/hearken-app/src/ctx.rs
+msgid "main"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/ctx.rs
+msgid "commentary"
+msgstr ""
+
 #. placeholders: {title}
 #: hearken/crates/hearken-app/src/ctx.rs
 msgid ""
@@ -109237,20 +109245,28 @@ msgstr ""
 msgid "ok"
 msgstr ""
 
-#: hearken/crates/hearken-app/src/online.rs
-msgid "name"
-msgstr ""
-
-#: hearken/crates/hearken-app/src/online.rs
+#: hearken/crates/hearken-app/src/online/activation.rs
 msgid "your account"
 msgstr ""
 
-#: hearken/crates/hearken-app/src/online.rs
+#: hearken/crates/hearken-app/src/online/activation.rs
 msgid "token"
 msgstr ""
 
-#: hearken/crates/hearken-app/src/online.rs
+#: hearken/crates/hearken-app/src/online/activation.rs
+msgid "name"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/online/activation.rs
 msgid "interval"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/online/live.rs
+msgid "wss"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/online/live.rs
+msgid "ws"
 msgstr ""
 
 #: hearken/crates/hearken-app/src/pad_keys.rs
@@ -109926,6 +109942,13 @@ msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/online.rs
 msgid "Repeat the code"
+msgstr ""
+
+#. placeholders: {name}, {site}
+#: hearken/crates/hearken-app/src/screens/online.rs
+msgid ""
+"{name} needs a connected account. Enter connects to {site}. After signing "
+"in, choose {name} again. Escape goes back."
 msgstr ""
 
 #. placeholders: {site}
@@ -111162,6 +111185,17 @@ msgstr ""
 msgid ""
 "Whether the game offers to send a report when its last run closed "
 "unexpectedly. Enter, Left or Right changes it."
+msgstr ""
+
+#. placeholders: {voice_volume}
+#: hearken/crates/hearken-app/src/screens/settings/live.rs
+msgid "Voice chat volume: {voice_volume} percent"
+msgstr ""
+
+#: hearken/crates/hearken-app/src/screens/settings/live.rs
+msgid ""
+"Left and Right adjust other players' voices. Enter restores 80 percent. "
+"This does not turn on the microphone."
 msgstr ""
 
 #: hearken/crates/hearken-app/src/screens/text_entry.rs
@@ -112534,6 +112568,86 @@ msgstr ""
 msgid "phase"
 msgstr ""
 
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Invalid live world address."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Invalid sign-in token."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Sign in again to join."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "This account joined from another connection."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "The live world is busy or full."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "No active live session."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Choose a channel before transmitting."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Waiting for the channel change."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Too many pending live messages."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Invalid live command."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Live message exceeds the size limit."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Invalid live server message."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "The live server timed out."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "Live connection lost."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "The connection worker stopped."
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "hearken-live"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "tune-rejected"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/mod.rs
+msgid "direct-ended"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/wire.rs
+msgid "invalid voice packet"
+msgstr ""
+
+#: hearken/crates/hearken-rooms/src/live/worker.rs
+msgid "localhost"
+msgstr ""
+
 #: hearken/crates/hearken-rooms/src/lobby.rs
 msgid "everyone"
 msgstr ""
@@ -112674,10 +112788,6 @@ msgid "no output format: {err}"
 msgstr ""
 
 #: hearken/crates/hearken-speech/src/capture.rs
-msgid "main"
-msgstr ""
-
-#: hearken/crates/hearken-speech/src/capture.rs
 msgid "Genny"
 msgstr ""
 
@@ -112703,6 +112813,10 @@ msgstr ""
 
 #: hearken/crates/hearken-speech/src/live.rs
 msgid "volume"
+msgstr ""
+
+#: hearken/crates/hearken-speech/src/pan.rs
+msgid "speech-pan-output"
 msgstr ""
 
 #: hearken/crates/hearken-speech/src/threaded.rs
