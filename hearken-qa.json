@@ -1,0 +1,22 @@
+{
+  "binary": "target/debug/wickets",
+  "require_audio": true,
+  "min_rms": 0.0005,
+  "min_seconds": 0.25,
+  "min_spoken": 1,
+  "min_channels": 2,
+  "require_spoken_per_screen": true,
+  "screen_names": {
+    "trees": ["crates/wickets/src", "games"],
+    "prefix_trees": ["games"],
+    "shared_names": ["results", "pages"]
+  },
+  "steps": [
+    { "action": "wait", "seconds": 0.5 },
+    { "action": "assert_screen", "non_empty": true },
+    { "action": "assert_spoken", "non_empty": true },
+    { "action": "press", "key": "down", "settle": 0.4 },
+    { "action": "assert_spoken", "non_empty": true },
+    { "action": "quit" }
+  ]
+}
