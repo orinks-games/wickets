@@ -28,9 +28,9 @@
     }
   ],
   "screen_names": {
-    "trees": ["crates/wickets/src", "games"],
+    "trees": ["crates", "games"],
     "prefix_trees": ["games"],
-    "shared_names": ["results", "pages"]
+    "shared_names": ["results", "pages", "briefing"]
   },
   "steps": [
     { "action": "wait", "seconds": 0.5 },
