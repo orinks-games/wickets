@@ -55,16 +55,19 @@ jobs:
     name: build
     needs: gate
     if: needs.gate.outputs.build == 'true'
-    uses: orinks-games/hearken/.github/workflows/release-desktop.yml@652ea167c8ace0c3821d8214572ed9d249ca1e16
+    uses: orinks-games/hearken/.github/workflows/release-desktop.yml@8affdf7b30f196809ac1de04d3b33da4d27edd7f
     with:
-      hearken-rev: 652ea167c8ace0c3821d8214572ed9d249ca1e16
+      hearken-rev: 8affdf7b30f196809ac1de04d3b33da4d27edd7f
       artifact-prefix: nightly
       release-args: "--channel=alpha"
       extra-env: "WICKETS_MODE=stub"
-      cache-key: release
-      save-cache: true
+      shared-cache-key: release
+      save-cache: ${{ github.ref == 'refs/heads/main' }}
       upload-artifacts: true
       upload-macos-artifact: false
+      artifact-path: |
+        dist/wickets-*.zip
+        dist/wickets-*.tar.gz
       artifact-retention-days: 3
       publish-release: false
       timeout-minutes: 60
